@@ -1,0 +1,659 @@
+{
+  "schema": "exact-raw-research-checkpoint-v1",
+  "base_commit": "deb914163cfebf39dc8be25975824e312f0b4657",
+  "date": "2026-12-30",
+  "scope": "Raw preservation only, no registry promotion, no new mathematical conclusion inferred from presence; includes independently reviewed complete packets and explicitly in-progress companion sources. Each original manifest specifies scope. Current literal BGS and signed J2 remain open.",
+  "manifest_checks": {
+    "spectral-global/query-obstruction/query-obstruction-manifest.json": {
+      "verified_bound_files": 6,
+      "missing_or_changed": 0,
+      "manifest_sha256": "6e0c9575bee5e1e5d2781fb67edd2337aad09d46f24ca7aa97c8221b1f5cc52a"
+    },
+    "spectral-global/positive-cubic/cubic-palm-manifest.json": {
+      "verified_bound_files": 6,
+      "missing_or_changed": 0,
+      "manifest_sha256": "124830e187e2478648803ed8f1c9d57badf741b9dfc98cf099dbf45e15b5c32a"
+    },
+    "spectral-global/soft-cap/soft-cap-manifest.json": {
+      "verified_bound_files": 6,
+      "missing_or_changed": 0,
+      "manifest_sha256": "1ac783d4f28ca9880e7e4b472891559b2a9f59eb42ffb47f91ef91dc3205e027"
+    },
+    "spectral-global/higher-poisson/higher-poisson-manifest.json": {
+      "verified_bound_files": 6,
+      "missing_or_changed": 0,
+      "manifest_sha256": "6f208622cbe86da74158a6e98f4cbd0299fa7af4e965b98e83f14d51ba68dcb6"
+    },
+    "spectral-global/native-aperture/aperture-manifest.json": {
+      "verified_bound_files": 6,
+      "missing_or_changed": 0,
+      "manifest_sha256": "33604120a92c8012da86db3fa70d5b6b7fc3d1490ce05ba216c92ce3dc90634c"
+    },
+    "inverse-global/packet/screened-dipole-ward-manifest.json": {
+      "verified_bound_files": 7,
+      "missing_or_changed": 0,
+      "manifest_sha256": "8ed33f8a2b6325d15c95adfbf2b413f64fd3925c8a2e8f673a1e3d8272f320cc"
+    },
+    "inverse-global/packet/native-cubic-ward-poisson-manifest.json": {
+      "verified_bound_files": 8,
+      "missing_or_changed": 0,
+      "manifest_sha256": "0f900cd155b4fc5a663c41a1a7dc65b7770574438a6674316052dad0041e3460"
+    },
+    "inverse-global/packet/native-screened-ward-loop-manifest.json": {
+      "verified_bound_files": 7,
+      "missing_or_changed": 0,
+      "manifest_sha256": "5a409d7348e0821041272072b5b5923ab29108c7d99849690d01225b7436f7ac"
+    },
+    "inverse-global/packet/positive-poisson-screened-ward-manifest.json": {
+      "verified_bound_files": 8,
+      "missing_or_changed": 0,
+      "manifest_sha256": "1d7304208ef0a46abffa58a94624d927ef0a342de7a2fabcb24c434f169f8999"
+    },
+    "coherent-global/coherent-history-manifest.json": {
+      "verified_bound_files": 6,
+      "missing_or_changed": 0,
+      "manifest_sha256": "db0133f2e0406158e77dc3fd3afc75dd93dc8ef4bb3395a73dcdcf4fbf2a31c1"
+    },
+    "coherent-global/temporal-bell-cut-manifest.json": {
+      "verified_bound_files": 6,
+      "missing_or_changed": 0,
+      "manifest_sha256": "3810edfdc31ee18a61b860eb909d65de36ba28500db0fd11252188ec60827796"
+    },
+    "coherent-global/simultaneous-bond-manifest.json": {
+      "verified_bound_files": 6,
+      "missing_or_changed": 0,
+      "manifest_sha256": "aa28dfcc2c6d923d54253372dd4e9b21c74650ab552a5eb3bc3dd40833762a44"
+    },
+    "coherent-global/positive-integer-blaschke-ward-manifest.json": {
+      "verified_bound_files": 6,
+      "missing_or_changed": 0,
+      "manifest_sha256": "7ceea3ba1f2102dc5497c9f7c2d0ba41a5f07718e32634b830af7b0d73af902b"
+    },
+    "groth-next/reflection/interior-positive-ratio-manifest.json": {
+      "verified_bound_files": 9,
+      "missing_or_changed": 0,
+      "manifest_sha256": "a77027b9732844d966c4605d4ebcc174b00545ddf771a28cfd9e445e72544577"
+    },
+    "groth-next/reflection/reflection-sector-manifest.json": {
+      "verified_bound_files": 9,
+      "missing_or_changed": 0,
+      "manifest_sha256": "b287600569adde32a88fb56a7fccacaf8a4ca025e681870c9bec6524f2270b13"
+    },
+    "groth-next/reflection/all-order-reflection-manifest.json": {
+      "verified_bound_files": 9,
+      "missing_or_changed": 0,
+      "manifest_sha256": "b50c5bcf5d4a4db7c2a1b4c34e4526477e803d7af69bcf749fc6440f80db75b5"
+    },
+    "groth-next/reflection/projected-positive-ratio-manifest.json": {
+      "verified_bound_files": 9,
+      "missing_or_changed": 0,
+      "manifest_sha256": "b1f07fe6a68fe69980443a6b07a51c0e0767d8a3b72f0478fd00b899ca70a1dd"
+    },
+    "signed-next/full-repeat-manifest.json": {
+      "verified_bound_files": 7,
+      "missing_or_changed": 0,
+      "manifest_sha256": "f265130c8824a9d19e5b0883bbd06147dd8a6d6a716c083868f07c14d07a0095"
+    },
+    "signed-next/raw-box-ward-manifest-pending.json": {
+      "verified_bound_files": 6,
+      "missing_or_changed": 0,
+      "manifest_sha256": "5df25f3a1aa7f4513c6fdab1bf45cc64fa7886e7567e6b9470967bd3a58dbbe2"
+    },
+    "signed-next/ward-feedback-manifest.json": {
+      "verified_bound_files": 7,
+      "missing_or_changed": 0,
+      "manifest_sha256": "9fa97ac5809bdf0923f55e6237cacbf408dcd4dddd05de7c1d6a521054db9c04"
+    },
+    "signed-next/infinite-tower-manifest.json": {
+      "verified_bound_files": 7,
+      "missing_or_changed": 0,
+      "manifest_sha256": "161d6e8bde5af03bcbc55fd8667524ea598f5a04656fe40a58e0d2d45073bc16"
+    },
+    "dimension-global/schur-condensation-manifest.json": {
+      "verified_bound_files": 10,
+      "missing_or_changed": 0,
+      "manifest_sha256": "48481842c985ce8bfb13e9730143cb4b71563881d30cc35422733af9fbccb65f"
+    },
+    "dimension-global/blaschke-criterion-manifest.json": {
+      "verified_bound_files": 10,
+      "missing_or_changed": 0,
+      "manifest_sha256": "ddccd017aa7f750f1b78ad267f0cd4b0e416736fa1a73bbf2df96ca076938b0f"
+    },
+    "dimension-global/dimension-secular-manifest.json": {
+      "verified_bound_files": 10,
+      "missing_or_changed": 0,
+      "manifest_sha256": "1f7daf966b7c302320f65d0e6461aec7775b0c1d12e605abaa84dc0fee73dc2d"
+    }
+  },
+  "warnings": [],
+  "files": [
+    {
+      "path": "spectral-global/positive-cubic/cubic-palm-manifest.json",
+      "sha256": "124830e187e2478648803ed8f1c9d57badf741b9dfc98cf099dbf45e15b5c32a",
+      "git_blob": "26d2d4725c9e24777244b6e99bbd97ed4382620c",
+      "bytes": 1682
+    },
+    {
+      "path": "spectral-global/positive-cubic/cubic-palm-guard.txt",
+      "sha256": "9e3d16db6398e9ea3fbc31cb627103a7e22f209f6036149ff343384c3aeeb268",
+      "git_blob": "002c14ff50b6706ee0130b089ce0263748c781cf",
+      "bytes": 96
+    },
+    {
+      "path": "spectral-global/positive-cubic/native_positive_cubic_palm_partial_trace_and_weighted_krylov_gram.md",
+      "sha256": "a7fcffccb841602ebc3665f22b7e1ca48acb7f94795bd9572353aa05bbf5085c",
+      "git_blob": "6f5f667295e09abfd04726adb83faadefa14c50f",
+      "bytes": 11842
+    },
+    {
+      "path": "spectral-global/positive-cubic/NativePositiveCubicPalmGramFinite.lean",
+      "sha256": "43a641259bcd4feaaf67c0b578f207025bb0a7a249e9a937db6e00aecb26426e",
+      "git_blob": "4a53c8ab8bb6e4ef9760c24ed3540e9b510e08b5",
+      "bytes": 1845
+    },
+    {
+      "path": "spectral-global/positive-cubic/verify_native_positive_cubic_palm_partial_trace.py",
+      "sha256": "263841c323dfc2bfd600e1abcd794d310f243e7b5c9b0725efaae7aabe6cb40b",
+      "git_blob": "2b2a4817e9dc4138fc654ae1edc452f8cfafcb17",
+      "bytes": 4499
+    },
+    {
+      "path": "spectral-global/positive-cubic/cubic-palm-lean.txt",
+      "sha256": "d9454cc83414df530455805e011af671a98ef78136b7b93ce4a4e9b077566617",
+      "git_blob": "cdbd68b933bcc208ad29c40827532e4920242768",
+      "bytes": 908
+    },
+    {
+      "path": "spectral-global/positive-cubic/cubic-palm-finite.txt",
+      "sha256": "116349f1e0dcd5bb76b2456d520b7ec10d4a30d9f30113c4c5fc2e57763c44eb",
+      "git_blob": "ac4aef02a30902ef6f084ddf19826b2ac2f1c797",
+      "bytes": 245
+    },
+    {
+      "path": "spectral-global/higher-poisson/higher-poisson-manifest.json",
+      "sha256": "6f208622cbe86da74158a6e98f4cbd0299fa7af4e965b98e83f14d51ba68dcb6",
+      "git_blob": "03e4b1c6ef753347eb5208346a6a5989c735f959",
+      "bytes": 1874
+    },
+    {
+      "path": "spectral-global/higher-poisson/NativeHigherPoissonInvisibleFinite.lean",
+      "sha256": "ac030593221cc94c39309424eeaf33f61880bba48982b63b2757d74ce3de7a84",
+      "git_blob": "e41a6128a7a1adf4cea0c4327e1955ae6e6f7b87",
+      "bytes": 2071
+    },
+    {
+      "path": "spectral-global/higher-poisson/higher-poisson-finite.txt",
+      "sha256": "a12bd016051af144651553521e4208c347b38fffd692a4eb0cef8df87b946683",
+      "git_blob": "6fdd53655549c2afd2868303773bc614e1be6ffc",
+      "bytes": 216
+    },
+    {
+      "path": "spectral-global/higher-poisson/higher-poisson-guard.txt",
+      "sha256": "9e3d16db6398e9ea3fbc31cb627103a7e22f209f6036149ff343384c3aeeb268",
+      "git_blob": "002c14ff50b6706ee0130b089ce0263748c781cf",
+      "bytes": 96
+    },
+    {
+      "path": "spectral-global/higher-poisson/verify_native_all_higher_positive_poisson_moments_invisible.py",
+      "sha256": "fed8070e70b06a2c0f7e998698b9db946a0117dff3e8aa255272d87a1b1789ca",
+      "git_blob": "f6ad4b458b4fb01ae7055a449695b8834bc6e15a",
+      "bytes": 4233
+    },
+    {
+      "path": "spectral-global/higher-poisson/higher-poisson-lean.txt",
+      "sha256": "ae4fe154f88cb1eae2b2dcd7f87265f3bf0fd79258592d761011bd8d13866976",
+      "git_blob": "a3bb0f351bcbb6399bf2873c029cbfbbe4bb986e",
+      "bytes": 917
+    },
+    {
+      "path": "spectral-global/higher-poisson/native_all_higher_positive_poisson_moments_invisible_to_pair_energy_and_queries.md",
+      "sha256": "41f0cb68f36dbb7c1b3aaffdb8c66b11515b068a529dade507cd77d3397a88d4",
+      "git_blob": "ca95efa97e07d51f2848654b74a63c99def90ba0",
+      "bytes": 14678
+    },
+    {
+      "path": "inverse-global/packet/native-cubic-ward-poisson-manifest.json",
+      "sha256": "0f900cd155b4fc5a663c41a1a7dc65b7770574438a6674316052dad0041e3460",
+      "git_blob": "6197ac53097a8d8b7df8dae2498b0fed20697cc5",
+      "bytes": 1781
+    },
+    {
+      "path": "inverse-global/packet/NativeCubicWardPoissonFinite.lean",
+      "sha256": "ab8e7ff3391bf9f4285984c1f62e82c96abf9ba77f84b7716e2cd381b886ec65",
+      "git_blob": "7ad454c132ec21cbbff058db2065b3997dfd9adb",
+      "bytes": 1784
+    },
+    {
+      "path": "inverse-global/packet/native_cubic_ward_poisson_adverse.txt",
+      "sha256": "619c33de75ea91e616c488fb6bc0440143aecc7fdbcee751997cd5a91549e37f",
+      "git_blob": "028ede8225c1a2fc204c4e0bb1b07d91a07fc4fa",
+      "bytes": 260
+    },
+    {
+      "path": "inverse-global/packet/native_cubic_ward_poisson_checks.json",
+      "sha256": "bccab62ad7f4457048c07f7601174f480c0788b3c790cb115b1a2fb005302fd9",
+      "git_blob": "a62cc0ff196a36faeab945e7a4be695da4270cb2",
+      "bytes": 806
+    },
+    {
+      "path": "inverse-global/packet/native_cubic_ward_poisson_checks_opt.json",
+      "sha256": "bccab62ad7f4457048c07f7601174f480c0788b3c790cb115b1a2fb005302fd9",
+      "git_blob": "a62cc0ff196a36faeab945e7a4be695da4270cb2",
+      "bytes": 806
+    },
+    {
+      "path": "inverse-global/packet/native_cubic_ward_poisson_lean.txt",
+      "sha256": "05bd6173ded491b23aa7b576c1a2bad60b2b880cf7a56dce5c20ff923797febb",
+      "git_blob": "f86ea7dac72b6100b9a22a2b574260c6aa7cb825",
+      "bytes": 777
+    },
+    {
+      "path": "inverse-global/packet/verify_native_cubic_ward_poisson.py",
+      "sha256": "1e2cea38bd63878401ad98838731a50fefe8a4bd017217b8fdabe8c8811c8689",
+      "git_blob": "6bb0f2f3157d5b58d7aab22646b6c37603244881",
+      "bytes": 5446
+    },
+    {
+      "path": "inverse-global/packet/positive-poisson-screened-ward-manifest.json",
+      "sha256": "1d7304208ef0a46abffa58a94624d927ef0a342de7a2fabcb24c434f169f8999",
+      "git_blob": "ba3043af2f5d6808e10bd57220828b14787663cc",
+      "bytes": 1801
+    },
+    {
+      "path": "inverse-global/packet/PositivePoissonScreenedWardFinite.lean",
+      "sha256": "0a904c58c4a040b78c4248a2a9f74f0c439624b17d1eb6561c4407570fdec234",
+      "git_blob": "ca20c16cff73ca7a53bdaf9efbe5ea184c6ed56c",
+      "bytes": 1596
+    },
+    {
+      "path": "inverse-global/packet/native_positive_poisson_probes_generate_screened_marked_ward.md",
+      "sha256": "02a40a5f1b6dd18e9e2f6ba7fc42fee8ca9cebc22437ce433ba13899359a0ae7",
+      "git_blob": "7333beb6a48f64eb5590b3f0c174b48c42bda79b",
+      "bytes": 23571
+    },
+    {
+      "path": "inverse-global/packet/positive_poisson_screened_ward_adverse.txt",
+      "sha256": "8f01c8bad0036abc5c83b28dcea92b1c1500df3be3e9605aa8c751bcada872dc",
+      "git_blob": "284d57c5e72232c3fae0e832b81fd4e998ea14db",
+      "bytes": 238
+    },
+    {
+      "path": "inverse-global/packet/positive_poisson_screened_ward_checks.json",
+      "sha256": "304dfec1af09d37bd686bc91ef4d4d911fbe583dd3bb65ead630d65a56ff7d6e",
+      "git_blob": "e2d3f10a0a633b2d3b4383144001653d331cc5cc",
+      "bytes": 4324
+    },
+    {
+      "path": "inverse-global/packet/positive_poisson_screened_ward_checks_opt.json",
+      "sha256": "304dfec1af09d37bd686bc91ef4d4d911fbe583dd3bb65ead630d65a56ff7d6e",
+      "git_blob": "e2d3f10a0a633b2d3b4383144001653d331cc5cc",
+      "bytes": 4324
+    },
+    {
+      "path": "inverse-global/packet/positive_poisson_screened_ward_lean.txt",
+      "sha256": "775b8e2d0d81509bad8281b0e54c51eababd193d8598a5496e12632322e34451",
+      "git_blob": "2f9288896960405b21a510a05889fd3847e0d67a",
+      "bytes": 837
+    },
+    {
+      "path": "inverse-global/packet/verify_positive_poisson_screened_ward.py",
+      "sha256": "adcf1c8a49a6777cd7d68a105edfb161141af4ad3e75900a9c9ba5aa7ba23ae3",
+      "git_blob": "3f290403ed07bdb8f02b7dffaa8fac7c4ef66532",
+      "bytes": 7135
+    },
+    {
+      "path": "coherent-global/positive-integer-blaschke-ward-manifest.json",
+      "sha256": "7ceea3ba1f2102dc5497c9f7c2d0ba41a5f07718e32634b830af7b0d73af902b",
+      "git_blob": "5eb6d3e45a0bb09ff721a14e9f7c3ebf929c7f47",
+      "bytes": 1498
+    },
+    {
+      "path": "coherent-global/NativePositiveIntegerBlaschkeWardFinite.lean",
+      "sha256": "ca37c34a982188589e2ec69f0e2ea45fd4450f43a0a628dcd1e7628e64313d5c",
+      "git_blob": "2720a2a1c2e5222da94b9fe71cce457412d1719a",
+      "bytes": 2650
+    },
+    {
+      "path": "coherent-global/native_positive_integer_blaschke_assertion_guards.txt",
+      "sha256": "d0cb7bff7790335489182d44d20d6b7c406e19d8c46b79f9a7fc9b9b2be380ee",
+      "git_blob": "ce8cee4d83aeb4e226f5c8216122dbf11039b99e",
+      "bytes": 26
+    },
+    {
+      "path": "coherent-global/native_positive_integer_blaschke_checks.json",
+      "sha256": "d80420476dd81da8f0a76dbb70286af247437508eb541030ab3dbb23803d3391",
+      "git_blob": "db4a0deb59dbd789006ba2a9ba9d0f7756b76e0b",
+      "bytes": 548
+    },
+    {
+      "path": "coherent-global/native_positive_integer_blaschke_lean.txt",
+      "sha256": "6b99be8c65fa4c495b7f7f57381fefdbf4cf7ee34ab21ee646280a01297776ac",
+      "git_blob": "e5ef2c17e6933b6684ddd134acb5a1535e4f9d83",
+      "bytes": 852
+    },
+    {
+      "path": "coherent-global/native_positive_integer_blaschke_schur_ward_and_convex_clock_floor.md",
+      "sha256": "cab56ced12c50146c600bc4f7a849518610726565eac70edf798950fb3753c33",
+      "git_blob": "9819b0838f1fa54a9ce7fd9dd2aa38c3bc0c15b2",
+      "bytes": 20681
+    },
+    {
+      "path": "coherent-global/verify_native_positive_integer_blaschke_ward.py",
+      "sha256": "5143fec51d26fa64d458c54d2d3fc63e353f6a3d7a2fa93c275fbe2d63f345c9",
+      "git_blob": "d38b5fddd33382a8d2a4831cfda81192a28da0e0",
+      "bytes": 6933
+    },
+    {
+      "path": "groth-next/reflection/interior-positive-ratio-manifest.json",
+      "sha256": "a77027b9732844d966c4605d4ebcc174b00545ddf771a28cfd9e445e72544577",
+      "git_blob": "f35e49ee7ae37f757a7ec3ac3726794877a05241",
+      "bytes": 1879
+    },
+    {
+      "path": "groth-next/reflection/native_single_pair_interior_positive_determinant_ratio_weak_criterion.md",
+      "sha256": "847f9c46e4b09a70a8cb385bf2893a7265e89f3f505edf59d00fd611232d50d6",
+      "git_blob": "bb052e74a5cfd78ed7990b538f2ec5ff2c86453a",
+      "bytes": 13048
+    },
+    {
+      "path": "groth-next/reflection/NativePositiveInteriorRatioFinite.lean",
+      "sha256": "c882684e1283df945d3a1239c489875f95227c7f2c8e10a1450e6d162234821e",
+      "git_blob": "8a6eed6ce981f70194c243ff8487e79c54f78586",
+      "bytes": 1674
+    },
+    {
+      "path": "groth-next/reflection/verify_positive_interior_ratio_criterion.py",
+      "sha256": "1b530eb2a8cd379d3c38e40f7aec68740f0debb1ba43f8b672c07dceed0c2127",
+      "git_blob": "e816964ea09e232d6f0f7acaf75038bbc40c318e",
+      "bytes": 3142
+    },
+    {
+      "path": "groth-next/reflection/interior-finite.txt",
+      "sha256": "12ea9665f4e1351f135e4ccac6c6b340a69a33fe61d37070815b8ba055cc0c9f",
+      "git_blob": "b7c8f22364810c70bc3ffc47f8d2e0e2d7ab7977",
+      "bytes": 180
+    },
+    {
+      "path": "groth-next/reflection/interior-lean.txt",
+      "sha256": "5ffc4a5ebb3eed4012163ae8347a9248f530eabf92fa9a71cb5625c501f798ba",
+      "git_blob": "5f16e973f1248e23f4385174d2f426908cb10e20",
+      "bytes": 700
+    },
+    {
+      "path": "groth-next/reflection/interior-guard-O.txt",
+      "sha256": "74b2f7a26e87fa30d205592aa7cbeb6b45207236fff60ee6ccdd5a826cca12a6",
+      "git_blob": "e3f44d32a1c015491269f1d7058170ee045a3dba",
+      "bytes": 502
+    },
+    {
+      "path": "groth-next/reflection/interior-guard-OO.txt",
+      "sha256": "74b2f7a26e87fa30d205592aa7cbeb6b45207236fff60ee6ccdd5a826cca12a6",
+      "git_blob": "e3f44d32a1c015491269f1d7058170ee045a3dba",
+      "bytes": 502
+    },
+    {
+      "path": "groth-next/reflection/interior-guard-env.txt",
+      "sha256": "74b2f7a26e87fa30d205592aa7cbeb6b45207236fff60ee6ccdd5a826cca12a6",
+      "git_blob": "e3f44d32a1c015491269f1d7058170ee045a3dba",
+      "bytes": 502
+    },
+    {
+      "path": "dimension-global/independent_single_pair_interior_positive_ratio_audit.md",
+      "sha256": "cc857ca66436cbad426db3378cb0ed49439cde3cf64274db6e5bf51818654d6a",
+      "git_blob": "66f63c67028c8b85a1f30b2f1fdb78fa067b3f02",
+      "bytes": 5253
+    },
+    {
+      "path": "groth-next/reflection/projected-positive-ratio-manifest.json",
+      "sha256": "b1f07fe6a68fe69980443a6b07a51c0e0767d8a3b72f0478fd00b899ca70a1dd",
+      "git_blob": "82d00de44756484a27e7c2bbbaac36a87e71e011",
+      "bytes": 1786
+    },
+    {
+      "path": "groth-next/reflection/native_projected_matched_positive_interior_ratio_exact_reference.md",
+      "sha256": "a52c8b6d9616482f37e77e0ee0da960c05089255637ded4a98fa09cdf0252eb4",
+      "git_blob": "e2fc57eac73499fee027e0476beca896e928a6cd",
+      "bytes": 10326
+    },
+    {
+      "path": "groth-next/reflection/NativeProjectedPositiveRatioFinite.lean",
+      "sha256": "d72b698446ed75e49232fc13d2c6f79f4dcffe8fd551388e531fd51b236f5c8f",
+      "git_blob": "9a10f9f80a209789fbbb6d1dbc933c37ccf96e49",
+      "bytes": 1382
+    },
+    {
+      "path": "groth-next/reflection/verify_projected_positive_ratio.py",
+      "sha256": "4ae0c8fd6455bdc633864afa3540f1b92e12cbeb72a4ec3b7fd88a94a7c1fc37",
+      "git_blob": "c0443a33de635ee7675de298c029b82d6b2142b0",
+      "bytes": 2735
+    },
+    {
+      "path": "groth-next/reflection/projected-ratio-finite.txt",
+      "sha256": "9296f9965060e1750a883edfb20767fb5290a9299520e786a2abaf6cee0d0c53",
+      "git_blob": "a40f5a6157b0aba155d9b0999b06f86e942c8552",
+      "bytes": 149
+    },
+    {
+      "path": "groth-next/reflection/projected-ratio-lean.txt",
+      "sha256": "0ce870b58ac589644809832448c6b284600229df5595b3a05eeeb55db8f363b3",
+      "git_blob": "d358311353da01510fbd886745188acf0ece9c81",
+      "bytes": 566
+    },
+    {
+      "path": "groth-next/reflection/projected-ratio-guard-O.txt",
+      "sha256": "b18970a33cf4155e82dd39d1071d8a800d4c8d15eae04bc00f86ab40c8978b1e",
+      "git_blob": "88669dd0bca3e49c172e8c83292f8ad1c2cfa8dd",
+      "bytes": 493
+    },
+    {
+      "path": "groth-next/reflection/projected-ratio-guard-OO.txt",
+      "sha256": "b18970a33cf4155e82dd39d1071d8a800d4c8d15eae04bc00f86ab40c8978b1e",
+      "git_blob": "88669dd0bca3e49c172e8c83292f8ad1c2cfa8dd",
+      "bytes": 493
+    },
+    {
+      "path": "groth-next/reflection/projected-ratio-guard-env.txt",
+      "sha256": "b18970a33cf4155e82dd39d1071d8a800d4c8d15eae04bc00f86ab40c8978b1e",
+      "git_blob": "88669dd0bca3e49c172e8c83292f8ad1c2cfa8dd",
+      "bytes": 493
+    },
+    {
+      "path": "spectral-global/audit_projected_matched_positive_interior_ratio_exact_reference.md",
+      "sha256": "a6f9260706600a950384f1ebff42af129542497288a851b59548636cb2b4bafa",
+      "git_blob": "a62d5cfe6a5dd30ec7616fe637b4ff5bb2058caa",
+      "bytes": 4580
+    },
+    {
+      "path": "signed-next/raw-box-ward-manifest-pending.json",
+      "sha256": "5df25f3a1aa7f4513c6fdab1bf45cc64fa7886e7567e6b9470967bd3a58dbbe2",
+      "git_blob": "6ec58a9c99d7af8c8d451e4ab17c9126d1b2c2c5",
+      "bytes": 1397
+    },
+    {
+      "path": "signed-next/native_raw_box_ward_self_feedback_and_earlier_current.md",
+      "sha256": "0666e808dac2c95de6214c78acc8565cd0dd1a50da55ef66806ad25e42b862f1",
+      "git_blob": "26c62745fc7debf6e125e05fd4a79ed7e051eb26",
+      "bytes": 19064
+    },
+    {
+      "path": "signed-next/NativeRawBoxWardCompleteSelfFeedbackFinite.lean",
+      "sha256": "2f680d2956601c944a04e30a1866788ca792d35b3365305d980fb1c30aa91eb9",
+      "git_blob": "adff29eb6756cabc2cfde65b5cdc7dfa87585a0f",
+      "bytes": 2458
+    },
+    {
+      "path": "signed-next/verify_native_raw_box_ward_complete_self_feedback.py",
+      "sha256": "97ff0aa3e2ffb9fd89a11506bef3c0beaf3bf531bb35986cc02b8d6304d5fe9b",
+      "git_blob": "78986f053b2ced25e5bf38e4155214c2162ace74",
+      "bytes": 3979
+    },
+    {
+      "path": "signed-next/raw-box-ward-finite.json",
+      "sha256": "718085132aa09d3a8073ed17795ef413c11a1bb72091875a534744233e4e8402",
+      "git_blob": "0399a47be35a43c0ae373d339076c328a5910a34",
+      "bytes": 418
+    },
+    {
+      "path": "signed-next/raw-box-ward-lean.txt",
+      "sha256": "f1386010fbab7bc06bb7838ae760805480e60424204b9b460574f78cf9ed75ca",
+      "git_blob": "28120f27f3847a357edf55b85d552d50bde0c4ae",
+      "bytes": 1217
+    },
+    {
+      "path": "signed-next/raw-box-ward-guard.txt",
+      "sha256": "d02d4f73eaff707dbfe35d8889ed324332ddc81d9e116d43f8e1fa7629b8300a",
+      "git_blob": "6cad09ff1a9c44928e61d34665cfd1786c711d17",
+      "bytes": 32
+    },
+    {
+      "path": "signed-next/ward-feedback-manifest.json",
+      "sha256": "9fa97ac5809bdf0923f55e6237cacbf408dcd4dddd05de7c1d6a521054db9c04",
+      "git_blob": "9db629f9e7cb139aa8afbb2c17e23452bb62b458",
+      "bytes": 1333
+    },
+    {
+      "path": "signed-next/native_exact_triangular_matched_ward_and_two_single_feedback.md",
+      "sha256": "87d65df179fff1f14770871beca407e973ae99b00902d0e274f9a2118d255dbc",
+      "git_blob": "6b4680515ae5a5a1856e63f3a64b4f5f7f5a2adf",
+      "bytes": 17710
+    },
+    {
+      "path": "signed-next/NativeTriangularMatchedWardFeedbackFinite.lean",
+      "sha256": "2cf13ed80e86e41e9c37c6c9c55271546e42ed57c5de792ea36d00a0d8a9b6dd",
+      "git_blob": "401904a5148c59dad72f70807bfb8af16dda9223",
+      "bytes": 2189
+    },
+    {
+      "path": "signed-next/verify_native_triangular_matched_ward_feedback.py",
+      "sha256": "8ce78285086094e701ef9a526818a805b5a3ec329b0e47a87087da9a849cfc30",
+      "git_blob": "c90359963731947d9041f89a2067935c96f3d300",
+      "bytes": 4520
+    },
+    {
+      "path": "signed-next/ward-feedback-finite.json",
+      "sha256": "50cd9e8d3d983d928a21efbf63b92238609370b49a46a2b200695e5a9512446b",
+      "git_blob": "9421da0fb05ceeb9231acfa9fc7d0e399dbe8e3a",
+      "bytes": 441
+    },
+    {
+      "path": "signed-next/ward-feedback-lean.txt",
+      "sha256": "42961e19efabc3184500dbeadb6bc0ea5e1a9b1eb151d27fdc5fecfa4907c523",
+      "git_blob": "9b11463bd05f4498b3993ef70f407cdad0f2e2f4",
+      "bytes": 1024
+    },
+    {
+      "path": "signed-next/ward-feedback-guard.txt",
+      "sha256": "d02d4f73eaff707dbfe35d8889ed324332ddc81d9e116d43f8e1fa7629b8300a",
+      "git_blob": "6cad09ff1a9c44928e61d34665cfd1786c711d17",
+      "bytes": 32
+    },
+    {
+      "path": "groth-next/audit_exact_triangular_matched_ward_and_two_single_feedback.md",
+      "sha256": "31f845ccd21283d27086a51b79963737bf75560e44f7328a54dc6743b54e136d",
+      "git_blob": "0a32063b312c874ce55a4c7bb0e75611e2016ed5",
+      "bytes": 3737
+    },
+    {
+      "path": "signed-next/raw-box-ward-guard-env.txt",
+      "sha256": "711f2f77d8b85b2b5a9c560dcc0a0d7ec574938343654b22feb05caaa0052592",
+      "git_blob": "d14b746279ce13acf95eac756ff6688dccbc251d",
+      "bytes": 360
+    },
+    {
+      "path": "signed-next/raw-box-ward-guard--O.txt",
+      "sha256": "711f2f77d8b85b2b5a9c560dcc0a0d7ec574938343654b22feb05caaa0052592",
+      "git_blob": "d14b746279ce13acf95eac756ff6688dccbc251d",
+      "bytes": 360
+    },
+    {
+      "path": "signed-next/ward-feedback-guard--OO.txt",
+      "sha256": "f16a048299302e69082ae83b9e9509ca5fb687e74c8b12f5fe13d41bfee0a8a9",
+      "git_blob": "c0209854888a6770475a7c9b228e5d44a53237cf",
+      "bytes": 357
+    },
+    {
+      "path": "signed-next/ward-feedback-guard--O.txt",
+      "sha256": "f16a048299302e69082ae83b9e9509ca5fb687e74c8b12f5fe13d41bfee0a8a9",
+      "git_blob": "c0209854888a6770475a7c9b228e5d44a53237cf",
+      "bytes": 357
+    },
+    {
+      "path": "signed-next/ward-feedback-guard-env.txt",
+      "sha256": "f16a048299302e69082ae83b9e9509ca5fb687e74c8b12f5fe13d41bfee0a8a9",
+      "git_blob": "c0209854888a6770475a7c9b228e5d44a53237cf",
+      "bytes": 357
+    },
+    {
+      "path": "signed-next/raw-box-ward-guard--OO.txt",
+      "sha256": "711f2f77d8b85b2b5a9c560dcc0a0d7ec574938343654b22feb05caaa0052592",
+      "git_blob": "d14b746279ce13acf95eac756ff6688dccbc251d",
+      "bytes": 360
+    },
+    {
+      "path": "int-new/surgery-corrected/ExactLowTraceSurgeryFinite.lean",
+      "sha256": "b770d4b0975889c19e0e3c0881efadec9c9a58fa1f55145e94137b13824cf695",
+      "git_blob": "7e5714399b4dd3849b8de36b1a12acb9f5050626",
+      "bytes": 3128
+    },
+    {
+      "path": "int-new/surgery-corrected/surgery-lean.txt",
+      "sha256": "ab01c95b73751256de17c42371a722dc02170c838b648eae4b00a03ec8e78deb",
+      "git_blob": "b2e5649d38945730e9caa20baf9fa9c565327fca",
+      "bytes": 813
+    },
+    {
+      "path": "inverse-global/packet/native_weighted_poisson_ward_bilinear_lean.txt",
+      "sha256": "0534022b44c56c38c9a146a75858b8ce30bcbeb712fbcda91b4e52f362ce8921",
+      "git_blob": "daa0172a0c1257b22546ddaadc769bbe07e87257",
+      "bytes": 730
+    },
+    {
+      "path": "groth-next/audit_positive_poisson_probes_screened_marked_ward.md",
+      "sha256": "28ef5868474be5213b594d94ad3fcdb4f247b7adb9d4c4fb1ae23c468a164881",
+      "git_blob": "640bca41aac2f726e23cfa495ae260ad692b745c",
+      "bytes": 4908
+    },
+    {
+      "path": "groth-next/audit_all_higher_positive_poisson_moments_invisible_to_pair.md",
+      "sha256": "d2bfcdbae71604d706a193845ce7b7a97d11422ec12f61841f03e1afdce2bff5",
+      "git_blob": "22e3a29c7922e0fe38c09c688c4ccf6781d605fc",
+      "bytes": 3504
+    },
+    {
+      "path": "groth-next/audit_positive_cubic_palm_partial_trace_weighted_krylov_gram.md",
+      "sha256": "15d8e7abda6e44607a33b233a0f530d9c6e7e44014b29380644d11bc23a0b168",
+      "git_blob": "3b7f9a2c7c7d800e9926914202125c0ec47a63d9",
+      "bytes": 2844
+    },
+    {
+      "path": "dimension-global/native_positive_ratio_matched_log_normal_incompatibility_and_forced_compensation.md",
+      "sha256": "3a048a01531aa0f5a6816d425e077e3e5d9a2dfbf259f993f8645ca04724edd7",
+      "git_blob": "6565a97428ce44693e80eb47e744ca095c488418",
+      "bytes": 14852
+    },
+    {
+      "path": "dimension-global/native_positive_integer_blaschke_product_complete_weak_criterion.md",
+      "sha256": "fd0caa9a72bd55b0966d92262d097e3c6ad61cd5ea3b845ab44e372e175e7bab",
+      "git_blob": "5a818aae634473bd336e8baf477fdb6c393d5210",
+      "bytes": 11738
+    },
+    {
+      "path": "dimension-global/native_explicit_sine_blaschke_fourier_profile_and_true_clock_band.md",
+      "sha256": "03ff0e00dab3ec4a169f43813e935d76a51af3975a18a54e7c9b22857491bfdb",
+      "git_blob": "25230ef39b2d5423380d7c83dedda058718ff3c3",
+      "bytes": 14897
+    },
+    {
+      "path": "dimension-global/verify_explicit_blaschke_profile_and_integer_products.py",
+      "sha256": "0520980148fecfba32480073c6260bd59893941dba6626b903a8279fdb218c84",
+      "git_blob": "92aac0b7b02510df282238f5bc2e45e6a6990646",
+      "bytes": 7932
+    },
+    {
+      "path": "dimension-global/profile-products-finite.log",
+      "sha256": "d3323734d4a0122427945ac26d2392abc0ae4203179f462d9d789728e345bae1",
+      "git_blob": "6b07be35033a59a8abf0380578b2185bfe123aff",
+      "bytes": 381
+    }
+  ]
+}

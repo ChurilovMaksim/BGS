@@ -1,0 +1,22 @@
+{
+  "base": "89af9749eaa746e98c307ab15759389e6ec14bcd",
+  "purpose": "Actual joint triangular matched Ward pair+cubic reference Nm plus O(N); total two-single calendar feedback retaining all seams, seam-free Ward-minus-weighted-pair transform; no actual unmatched evaluation",
+  "sha256": {
+    "native_exact_triangular_matched_ward_and_two_single_feedback.md": "87d65df179fff1f14770871beca407e973ae99b00902d0e274f9a2118d255dbc",
+    "NativeTriangularMatchedWardFeedbackFinite.lean": "2cf13ed80e86e41e9c37c6c9c55271546e42ed57c5de792ea36d00a0d8a9b6dd",
+    "verify_native_triangular_matched_ward_feedback.py": "8ce78285086094e701ef9a526818a805b5a3ec329b0e47a87087da9a849cfc30",
+    "ward-feedback-finite.json": "50cd9e8d3d983d928a21efbf63b92238609370b49a46a2b200695e5a9512446b",
+    "ward-feedback-lean.txt": "42961e19efabc3184500dbeadb6bc0ea5e1a9b1eb151d27fdc5fecfa4907c523",
+    "ward-feedback-guard.txt": "d02d4f73eaff707dbfe35d8889ed324332ddc81d9e116d43f8e1fa7629b8300a"
+  },
+  "independent_reviews": {
+    "groth-next/audit_exact_triangular_matched_ward_and_two_single_feedback.md": "31f845ccd21283d27086a51b79963737bf75560e44f7328a54dc6743b54e136d"
+  },
+  "dependencies": [
+    "BGS-TRACE-1210",
+    "BGS-TRACE-1218",
+    "BGS-TRACE-1221",
+    "BGS-TRACE-632",
+    "native_screened_ward_trace_and_resolvent_split_join.md"
+  ]
+}
