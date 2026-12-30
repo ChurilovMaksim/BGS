@@ -1,0 +1,68 @@
+{
+  "base_companion": {
+    "existing_manifest_binds_all_companion_files": true,
+    "manifest_path": "inverse-global/giant-pair/manifest.json",
+    "manifest_sha256": "780f33064483a23e77e4151ecc6e200e221b04fad410fbd0aa42f353c01a43cc",
+    "source_path": "inverse-global/giant-pair/native_zero_contrast_original_giant_component_pair_transfer.md",
+    "source_sha256": "ca8d92447c95b02e9141604a28f1b4d2ffa23b089b323cc5f7bead9e6e25b5aa"
+  },
+  "claim_title": "Uniform signed Eulerian position-graph stationary bound and actual giant-support Abel-pair deletion (unified with zero-contrast original giant-component transfer)",
+  "companion_adverse_diagnostics": 20,
+  "companion_finite_counts": {
+    "degree_one_steps": 35,
+    "graph_derivative_coefficients": 405,
+    "mobius_sums": 6,
+    "multinomial_rows": 18,
+    "nonvacuous_pair_differences": 3,
+    "pair_coefficients": 21,
+    "quotient_graph_contractions": 43
+  },
+  "dependencies": {
+    "FM021_all_power_plane_comb_flatness": "6aec282e66796fde647a0751f005397d9c98cd944d13ed1704c5ef5bb2a957fd",
+    "TRACE113": "6617622fa390938539a9cd4e86fce35d8949a55a6ddb5d9bb22ff63fdc51497b",
+    "complete_edge_graph": "c88c21662a80dc811cb13eef25b85494f5e130b93953fae05ca8f5c8bf5132af"
+  },
+  "exact_adverse_diagnostics": 25,
+  "files": {
+    "NativePlaneGraphStationarySignedFinite.lean": "e138bc6481133fc6c1b35c579845c55172e56f05354b6ab3db73920adcc0ad23",
+    "adverse.txt": "79c1fb3a04cb58666fac01582fb7fb4307ec2e333891383176ebd7e02f57d49e",
+    "checks.json": "b7f59881a9787718c302b2212a63d1624ac51bd65b779146c291855f3c4dbed8",
+    "checks_oo.json": "b7f59881a9787718c302b2212a63d1624ac51bd65b779146c291855f3c4dbed8",
+    "checks_opt.json": "b7f59881a9787718c302b2212a63d1624ac51bd65b779146c291855f3c4dbed8",
+    "lean.txt": "600332d11f95929680daf501cf144d925d3ecebaee070828f6cb159221ef4e82",
+    "native_uniform_plane_graph_stationary_signed_sum_and_pair_deletion.md": "951ab86fc4e115888e415f26a1316e928842f77f8477e5379415b395ca54b10f",
+    "verify_native_plane_graph_stationary_signed_sum.py": "ba9bea8aff8be0896a57fd54927f49adf46e003737b50f2e2c0d64660bf7b805"
+  },
+  "finite_counts": {
+    "bare_four_image_phases": 27344,
+    "bare_gauss_graphs": 72,
+    "bare_signed_norm_bounds": 72,
+    "distinct_histograms": 72,
+    "length_generating_coefficients": 275,
+    "mixed_negative_controls": 11,
+    "partition_count_bounds": 45,
+    "partition_encodings": 26442,
+    "quotient_graph_histograms": 498,
+    "singular_graphs": 26,
+    "weighted_hessian_principal_minors": 92,
+    "weighted_mobius_coefficients": 44,
+    "weighted_mobius_rational_specializations": 40
+  },
+  "independent_review": [
+    {
+      "path": "groth-next/audit_uniform_plane_graph_stationary_signed_sum_working.md",
+      "scope": "root analytic PASS exact final source; reviewed new cutoff and completion",
+      "sha256": "97e4f612b0d115b2bbcb8a652dc346e5ac9e7d7ee90d95ce49c2e6226746be08"
+    },
+    {
+      "path": "spectral-global/graph-poisson-audit/independent_exact_plane_eulerian_graph_poisson_review.md",
+      "reviewed_working_source_sha256": "a41bf70d7e2dbbd1deacdde901b2f25ee9334ccad98acde67b4f4e228f2e62ad",
+      "scope": "independent second reviewer PASS of unchanged graph/contour core in working source",
+      "sha256": "8546638f0b44378bd0634e86ee6baa1463611983332069d2cb8df1fb8141bcab"
+    }
+  ],
+  "lean": "Lean 4.33.1 ten finite kernels including full finite mod-8 four-image residue identity (axiom-free), all other standard axioms only; plus seven base companion kernels",
+  "normal_O_OO_identical": true,
+  "scope": "actual all-unbarred graph uniform bound D^m N^{-(m-k)/2}, distinct label weighted Mobius, actual Abel pair preservation for all original supports up to c log N and fixed repeated-visit fraction up to eta sqrt N; no mixed-shore unrestricted bound, no remaining giant value, no J2 or BGS closure",
+  "source": "native_uniform_plane_graph_stationary_signed_sum_and_pair_deletion.md"
+}

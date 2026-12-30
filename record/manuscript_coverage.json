@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "a31d9eb21001bf27bed8b5197dbe92135f9e0f3e7222db3782215f686e4eedc1",
+  "registry_sha256": "a04d0191248e5d43133e7def4a2aa356717fbf7515f5e097a9650d780aa0d212",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -122,6 +122,7 @@
     "manuscript/unified_sections/grothendieck_native_edge_polymer_fermionic_2466_2468.tex",
     "manuscript/unified_sections/grothendieck_native_critical_eulerian_2469.tex",
     "manuscript/unified_sections/grothendieck_unmeasured_ratio_character_2470.tex",
+    "manuscript/unified_sections/grothendieck_native_plane_graph_pair_2471.tex",
     "manuscript/unified_sections/november_fixed_map_continuation.tex",
     "manuscript/unified_sections/fixed_map_symmetry_crossover_coercivity.tex",
     "manuscript/unified_sections/actual_path_theorems.tex",
@@ -189,15 +190,15 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 2407,
-    "claim_sources": 2166,
-    "claims_with_prose_locator": 2268,
+    "claims": 2408,
+    "claim_sources": 2167,
+    "claims_with_prose_locator": 2269,
     "claims_with_primary_source_breadcrumb": 747,
     "claims_with_editorial_locator": 56,
-    "claims_with_either_locator": 2407,
+    "claims_with_either_locator": 2408,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 3380,
-    "topic_paths_without_direct_registered_claim": 1225
+    "maintained_topic_paths": 3383,
+    "topic_paths_without_direct_registered_claim": 1227
   },
   "claims": [
     {
@@ -111980,6 +111981,62 @@
       ],
       "registered_boundary": "For any finite unitary including the actual literal map and repeated eigenvalues, the full original common-origin unmeasured product of p fixed positive interior determinant ratios (multiplicities as repeated probes) has an exact absolutely convergent balanced Weyl-character expansion. The rational positive and negative Fourier tails lie in recurrence spaces of dimension at most p each even for coalescing poles, so all higher excitation-depth characters cancel globally: at most p upper and p lower exterior rows, between 2 and 2p for nontrivial balanced terms, regardless of total Schur degree. Quantitative coefficient bounds and orthogonality give O(1/N) centered Haar norm squared at fixed p only. For p=1 exact two-hole wedge coefficients reduce the full signed unmeasured residual to weighted two-clock characters whose pair-sector heat rate is the same as the prior pair alternant; the hyperbolic-sine-ratio weight and cross supertrace factor are exact and do not imply a native cancellation estimate. Intra/cross charges are not four independent CAR modes; measured subset traces, edge graph support and finite-hole character depth are not identified. No literal pointwise residual bound, actual first positive ratio upper, signed J2 or weak BGS conclusion. Classical Toeplitz minor and symmetric-function framework explicitly credited; self-contained finite alternant derivation and specific rational tail/coefficients supplied.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2471",
+      "state": "proved",
+      "title": "Uniform actual signed Eulerian position-graph stationary bound and original zero-contrast Abel-pair support deletion",
+      "source": "mathematics/fixed-map/registration_trace_2471.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_native_plane_graph_pair_2471.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_native_plane_graph_pair_2471.tex",
+          "line": 6
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FM-021",
+        "BGS-TRACE-113",
+        "BGS-TRACE-2466"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_native_plane_graph_pair_2471_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_native_plane_graph_pair_2471_20261230/finite_replay.json",
+        "evidence/research/grothendieck_native_plane_graph_pair_2471_20261230/canonical_render.json",
+        "evidence/research/grothendieck_native_plane_graph_pair_2471_20261230/README.md",
+        "computations/verification/verify_native_complete_edge_graph_polymer.py",
+        "evidence/research/grothendieck_native_plane_graph_pair_2471_20261230/audits/base-audit_zero_contrast_original_giant_component_pair_transfer.md",
+        "evidence/research/grothendieck_native_plane_graph_pair_2471_20261230/audits/strong-audit_uniform_plane_graph_stationary_signed_sum_working.md",
+        "evidence/research/grothendieck_native_plane_graph_pair_2471_20261230/packets/manifest-unified/adverse.txt",
+        "evidence/research/grothendieck_native_plane_graph_pair_2471_20261230/packets/manifest-unified/checks.json",
+        "evidence/research/grothendieck_native_plane_graph_pair_2471_20261230/packets/manifest-unified/checks_oo.json",
+        "evidence/research/grothendieck_native_plane_graph_pair_2471_20261230/packets/manifest-unified/checks_opt.json",
+        "evidence/research/grothendieck_native_plane_graph_pair_2471_20261230/packets/manifest-unified/lean.txt",
+        "evidence/research/grothendieck_native_plane_graph_pair_2471_20261230/packets/manifest-unified/manifest.json",
+        "evidence/research/grothendieck_native_plane_graph_pair_2471_20261230/packets/manifest/adverse.txt",
+        "evidence/research/grothendieck_native_plane_graph_pair_2471_20261230/packets/manifest/checks.json",
+        "evidence/research/grothendieck_native_plane_graph_pair_2471_20261230/packets/manifest/checks_oo.json",
+        "evidence/research/grothendieck_native_plane_graph_pair_2471_20261230/packets/manifest/checks_opt.json",
+        "evidence/research/grothendieck_native_plane_graph_pair_2471_20261230/packets/manifest/lean.txt",
+        "evidence/research/grothendieck_native_plane_graph_pair_2471_20261230/packets/manifest/manifest.json",
+        "evidence/research/grothendieck_native_plane_graph_pair_2471_20261230/packets/secondary-core/independent_exact_plane_eulerian_graph_poisson_review.md",
+        "evidence/research/grothendieck_native_plane_graph_pair_2471_20261230/packets/secondary-core/native_uniform_plane_graph_stationary_signed_sum_working.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_giant_component_pair_transfer.py",
+        "computations/verification/verify_native_plane_graph_stationary_signed_sum.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeGiantComponentPairFinite.lean",
+        "formalization/Bgs/NativePlaneGraphStationarySignedFinite.lean"
+      ],
+      "registered_boundary": "For the literal original physical unitary at sufficiently large odd dimensions, use the exact complete-edge ratio graph representation and zero-contrast first derivative; the completing compression is identically 1 at zero contrast, so every removed original rooted word support coefficient is deleted without changing retained original components. The base all-power concatenation and weighted partition Möbius yield signed deletion of every original component on at most kappa log N/loglog N vertices. The stronger exact one-step four-image plane Poisson/contour estimate gives uniform |S_M|≤D^m N^{−(m−k)/2} for every connected Eulerian multigraph with k occupied vertices and m unbarred edges; no arbitrary marks. Distinct-label weighted Möbius costs at most exp(k²/(2 sqrt N)). Consequently for any fixed c<1/log D one may delete ALL original supports k≤c log N, and for each fixed repeated-visit fraction epsilon>0 delete k≤eta sqrt N with k≤(1−epsilon)m for sufficiently small fixed eta>0. All supported activities have analytic small-compression representation at zero contrast; signed derivative l1 error tends to zero, hence the actual Abel pair energy L_N(s) changes by o(1) WITHOUT pair UI or boundedness. No positive-contrast deletion for these new sparse classes, no mixed U/conjugate-U stationary estimate (explicit adverse example), no surviving near-simple Heisenberg giant or beyond-cutoff value, no actual signed J2 or BGS weak Sine2 conclusion.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -126399,6 +126456,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_uniform_plane_graph_stationary_signed_sum_and_pair_deletion.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_uniform_polynomial_kick_eigenbasis_overlap_critical_rails.md",
       "topics": [
         "fixed-map"
@@ -126873,6 +126937,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1191"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_zero_contrast_original_giant_component_pair_transfer.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_zero_force_full_position_tv_and_single_offset_selection.md",
@@ -138001,6 +138072,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-2470"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2471.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2471"
       ]
     },
     {

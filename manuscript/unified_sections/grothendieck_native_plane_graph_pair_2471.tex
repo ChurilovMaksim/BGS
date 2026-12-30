@@ -1,0 +1,209 @@
+% Unified actual zero contrast pair and plane graph signed stationary proof; finite kernels only.
+\begingroup\sloppy\setlength{\emergencystretch}{5em}
+\newcommand{\GrothPlaneGraphDisplay}[2]{\par\begingroup\smallskip\noindent\makebox[\linewidth][c]{\sbox0{\(\displaystyle #1\)}\ifdim\wd0>.91\linewidth\resizebox{.91\linewidth}{!}{\usebox0}\else\usebox0\fi\hspace{.5em}#2}\par\smallskip\endgroup}
+
+% exact source ca8d92447c95b02e9141604a28f1b4d2ffa23b089b323cc5f7bead9e6e25b5aa
+\noindent\textbf{BGS-TRACE-2471.} \BgsSource{mathematics/fixed-map/native_zero_contrast_original_giant_component_pair_transfer.md}{Proof source.}\par
+\subsection{Actual boundary Abel pair transfer by signed deletion of every small original Eulerian component}
+
+\textbf{Native scope.} Use the literal physical U\_N along all odd dimensions, the exact complete-edge graph coefficient and compression-completed inclusion-exclusion of source \nolinkurl{c88c21662a80dc811cb13eef25b85494f5e130b93953fae05ca8f5c8bf5132af}, and the actual uniform all-power entrywise and trace estimates of \nolinkurl{fixed_power_plane_comb_flatness.md} (SHA \nolinkurl{6aec282e66796fde647a0751f005397d9c98cd944d13ed1704c5ef5bb2a957fd}; C\_0=200) and TRACE113 \nolinkurl{fixed_kick_uniform_trace_bound.md} (SHA \nolinkurl{6617622fa390938539a9cd4e86fce35d8949a55a6ddb5d9bb22ff63fdc51497b}; \textbar p\_m\textbar\textless=C beta\^{}m, beta\textgreater1). These have a common sufficiently-large odd N threshold independent of each positive power m. We establish actual deletion at the \textbf{zero-contrast pair derivative} of \emph{every} original small connected component, including sparse components. There is no modification of the coefficients of the surviving large original components. This result is independent of positive-contrast Cauchy transfer, pair-energy boundedness, or pair uniform integrability. No value of the surviving giant-support sum is claimed.
+
+Fix s\textgreater0, 0\textless kappa\textless1/2, A=exp(-s/N), T(v)=exp(v/N), C(v)=A T(v), and
+
+
+\GrothPlaneGraphDisplay{F_Q(v,z)=\frac{\det(I-C(v)zQ)}{\det(I-AzQ)},\qquad
+ L_N(s)=N^{-2}\sum_{m\ge1}A^{2m}|p_m|^2.}{}
+
+
+Let K\_N=floor(kappa log N/loglog N) for large N. Define F\^{}big\_N(v,z) by removing from the original full exact complete-edge graph expansion all connected components on \textless=K\_N position labels, irrespective of total edge multiplicity, then using the exact compression-completed formula for this trimmed analytic function. At finite N put D(v)=e\^{}(-v) E\_origin \textbar F\_U(v,z)\textbar\textsuperscript{2} and D\_big(v) likewise with F\^{}big\_N, for real v near zero. We prove
+
+
+\GrothPlaneGraphDisplay{\boxed{\big|L_N(s)-\tfrac12(D_{\rm big}''(0)-1)\big|\le N^{-1/2+\kappa+o(1)}+N^{-1+2\kappa+o(1)}=o(1).}}{(1)}
+
+
+Equivalently L\_N(s) is unchanged up to o(1) by retaining only graph components supported on \textgreater K\_N labels in this exact original representation, at the pair derivative. All errors are for fixed s and actual original phase; no independent phases or phase-average surrogate is used.
+
+\subsubsection{1. Exact derivative of graph deletion at the boundary}
+
+For labeled connected Eulerian M with k positive row sums n\_i and total m, the complete-edge coefficient is
+
+
+\GrothPlaneGraphDisplay{a_{M,N}(v)=A^m c(M)\det(I-T(v)P_M),\quad c(M)=\frac{\prod_i n_i!}{\prod_{ij}m_{ij}!},\quad (P_M)_{ij}=m_{ij}/n_i .}{}
+
+
+It multiplies z\^{}m times the product of U edge entries. P\_M is row-stochastic, hence has an eigenvalue 1 and every eigenvalue in the closed disk. Therefore a\_M(0)=0, and, factoring that eigenvalue out of the characteristic determinant (with algebraic multiplicity, irrespective of diagonalizability),
+
+
+\GrothPlaneGraphDisplay{|a'_{M,N}(0)|\le N^{-1} A^m 2^{k-1} c(M).}{(2)}
+
+
+The derivative is zero if there is another unit eigenvalue 1; (2) still holds. Let b\_S(v,z) be the complete sum of connected graph activities on each fixed bad support S. The small-support positive cycle majorant (6) of the original source applies on a radius R\textgreater1 and in a sufficiently small complex v-neighborhood of zero: for \textbar v\textbar{} bounded and Re v\textless s, both source moduli are at most one, and \textbar A\^{}d-C(v)\^{}d\textbar/d\textless=C/N by the finite geometric factor (fixed v bound). With k\textless=K\_N, the absolute entrywise row sum q=Lk/sqrt N\textless1/2 for all large N. Thus the small-support b\_S are analytic in that neighborhood and on \textbar z\textbar\textless=1 (indeed beyond). The inclusion-exclusion identity proves analytic F\^{}big\_N there using finitely many compression functions, with exactly the specified retained formal coefficients. There is no absolute convergence assumption for the giant graph expansion itself at \textbar z\textbar=1.
+
+At v=0 every b\_S(0,z)=0 and every F\_Q(0,z)=1, even for nonnormal principal compressions. Hence, differentiating the finite compression formula, every family containing two or more bad components vanishes, and the single-family derivative of its completing compression vanishes as well. Exactly,
+
+
+\GrothPlaneGraphDisplay{\partial_v(F_U-F^{{\rm big}}_N)(0,z)=\sum_{1\le |S|\le K_N} b'_S(0,z)=:B_N(z).}{(3)}
+
+
+We bound the ordinary coefficient l\textsuperscript{1} norm \textbar\textbar B\_N\textbar\textbar\_1=sum\_m \textbar{[}z\^{}m{]}B\_N\textbar{} after the signed position sum for sparse components.
+
+\subsubsection{2. All-edge-density deep components: absolute derivative sum}
+
+The derivative at v=0 of the full small-support cycle exponential is simply its logarithm derivative, since its constant-in-v value is one. The logarithm is sum\_\{m\textgreater=1\}(A\^{}m-C(v)\^{}m) z\^{}m Tr Q\^{}m/m. At zero its derivative is -N\^{}-1 sum\_\{m\textgreater=1\}A\^{}m z\^{}m Tr Q\^{}m. Coefficientwise in the formal edge variables this means the absolute sum of differentiated connected coefficients with exactly m edges on S is bounded by the positive cycle weight
+
+
+\GrothPlaneGraphDisplay{N^{-1}A^m\operatorname{Tr}(|U_S|^{[m]})\le (k/N) q^m,
+ \qquad q=Lk/\sqrt N,}{}
+
+
+where \textbar U\_S\textbar{} is entrywise modulus, its power is ordinary matrix power, and allowing smaller supports inside S only increases the bound. There are no disconnected derivative coefficients (each component itself has zero value at v=0). Summing m\textgreater=2k\ensuremath{\mathord{-}}1 gives at most (k/N)q\^{}(2k\ensuremath{\mathord{-}}1)/(1\ensuremath{\mathord{-}}q). Summing supports using binom(N,k)\textless=(eN/k)\^{}k yields
+
+
+\GrothPlaneGraphDisplay{\|B_N^{\rm dense}\|_1\le C\sum_{k=1}^{K_N}(k/N)(eN/k)^k(Lk/\sqrt N)^{2k-1}
+ \le N^{-1/2+\kappa+o(1)}.}{(4)}
+
+
+The powers of N are -1/2 and powers of k are k in each summand, exactly as in the earlier dense deletion proof. This includes every singleton, with unbounded edge multiplicity, and the tail bound concerns all m.
+
+\subsubsection{3. Unrestricted weighted-graph contraction, including quotient graphs}
+
+Let G be any finite connected Eulerian directed multigraph with positive degrees, m edges, and each edge carrying a positive integer clock length. Write M\_total for the sum of those lengths (initially M\_total=m). For each assignment of all graph vertices to arbitrary physical labels, including coincidences, multiply the corresponding entries of U raised to the indicated edge powers, and sum over all assignments. This unrestricted signed sum has modulus \textless=C D\^{}M\_total, with fixed D\textgreater=max(200,beta,1), by the following direct contraction.
+
+Whenever a vertex v has degree one (indegree=outdegree=1, with multiplicities), its two incident edges cannot be a self-loop unless it is the entire connected one-vertex graph. Otherwise sum its label exactly. Two incident edges with clock lengths r,t concatenate into one directed edge, of clock length r+t, by exact U\^{}r U\^{}t=U\^{}(r+t). This includes coinciding predecessor/successor vertices, yielding a loop in that case. The connected Eulerian property on remaining vertices and all their degrees are preserved. The total clock M\_total is unchanged. Iterate while such a vertex exists, except a solitary loop at the only vertex. If all vertices form a degree-one directed cycle, the final result is directly p\_(M\_total) (including the one-loop case), bounded by TRACE113. In every other case the process ends with a nonempty connected core on k' vertices, each indegree=outdegree\textgreater=2, so m'\textgreater=2k' remaining edges (loops and multiplicities included). By actual entrywise all-power flatness, the product is bounded in modulus by 200\^{}M\_total N\^{}(-m'/2) per assignment. There are N\^{}k' unrestricted assignments. Thus the full signed sum is bounded by 200\^{}M\_total, proving the claim in all cases. These contractions are unmarked and use no completion-kernel approximation; this is precisely where (3), specific to zero contrast, is indispensable.
+
+For an abstract labeled connected Eulerian M on k vertices and m ordinary edges, now impose \textbf{all distinct labels}. The partition-lattice inclusion-exclusion identity says the distinct-label sum equals sum over partitions pi of {[}k{]} of mu(pi) times the unrestricted sum for the quotient M/pi, where mu(pi)=product over blocks B of (-1)\^{}(\textbar B\textbar\ensuremath{\mathord{-}}1)(\textbar B\textbar\ensuremath{\mathord{-}}1)!. Indeed for each original assignment whose equality partition is rho, the sum over pi refining rho is one for rho discrete and zero otherwise, by the cycle-sign sum of permutations within each block of rho. Each quotient remains connected Eulerian with positive degrees and total m (loops created by identifications are allowed). Therefore the unrestricted estimate proves
+
+
+\GrothPlaneGraphDisplay{\big|\sum_{\text{distinct labels }i_1,\ldots,i_k}\prod_{r,t}U_{i_r i_t}^{m_{rt}}\big|\le C D^m\sum_\pi|\mu(\pi)|= C k! D^m.}{(5)}
+
+
+The last equality counts permutations of {[}k{]} by their cycle partitions: there are product\_B (\textbar B\textbar\ensuremath{\mathord{-}}1)! permutations with exactly those cycle supports. This identity is used before absolute estimates on M, so the signed cancellation includes all repeated-edge and loop quotient strata.
+
+\subsubsection{4. Sparse signed derivative sum, including all fixed critical types}
+
+For size k use all abstract labeled matrices M and all distinct position tuples and divide by k!: each physical graph has one abstract matrix for each of its k! labelings, irrespective of automorphisms. This cancels the exact k! from (5). For any m, the combinatorial coefficient sum is bounded by
+
+
+\GrothPlaneGraphDisplay{\begin{gathered}\sum_{\substack{M\ {\rm connected,Eulerian}\\ n_i>0,\ \sum n_i=m}}c(M)
+ \le \sum_{n_1+\cdots+n_k=m,\ n_i>0}\prod_i\left(\sum_{\sum_j m_{ij}=n_i}\frac{n_i!}{\prod_j m_{ij}!}\right)
+ =\binom{m-1}{k-1}k^m\le2^m k^m.\end{gathered}}{(6)}
+
+
+The right side only discards restrictions, so row multinomial theorem proves it. Combining (2), (5), (6), and A\^{}m\textless=1, then summing the remaining sparse and critical range k\textless=m\textless=2k\ensuremath{\mathord{-}}2 (k\textgreater=2), gives
+
+
+\GrothPlaneGraphDisplay{\|B_N^{\rm sparse}\|_1\le (C/N)\sum_{2\le k\le K_N}\sum_{k\le m\le2k-2}2^{k-1}(2Dk)^m
+ \le N^{-1+2\kappa+o(1)}.}{(7)}
+
+
+In the last inequality log of each numerator term is \textless=2K\_N log K\_N+O(K\_N)=(2kappa+o(1))log N, and the count of terms is N\^{}\{o(1)\}. This includes all fixed critical graphs as well as strictly sparse graphs. In particular no flatness of arbitrary weighted matrix products, no averaged finite-feature approximation with growing size, and no small-contrast derivative limit from an interior estimate is used.
+
+\subsubsection{5. Exact passage to the actual Abel energy without pair UI}
+
+Since F\_U(0,z)=F\^{}big\_N(0,z)=1 and both functions have constant z coefficient one identically in v, all v derivatives of positive order have zero origin mean. Direct finite-N differentiation at real v=0 gives
+
+
+\GrothPlaneGraphDisplay{D''(0)=1+2\,\|\partial_v F_U(0,\cdot)\|_{L^2}^2=1+2L_N(s),
+ \qquad D_{\rm big}''(0)=1+2\,\|\partial_v F^big_N(0,\cdot)\|_{L^2}^2.}{}
+
+
+Here \([z^m]\partial_v F_U(0,z)=-N^{-1}A^m p_m\), of modulus at most A\^{}m\textless=1 exactly by unitarity. Thus, writing b\_m={[}z\^{}m{]}B\_N, the inner-product difference is controlled coefficientwise, not by an uncontrolled global L\textsuperscript{2} norm:
+
+
+\GrothPlaneGraphDisplay{|L_N(s)-\tfrac12(D_{\rm big}''(0)-1)|\le2\sum_m|b_m|+\sum_m|b_m|^2\le2\|B_N\|_1+\|B_N\|_1^2.}{}
+
+
+Apply (4),(7), proving (1). For each fixed s this rate is actual; the corresponding normalized Fourier coefficients of the pair derivative are changed by an o(1) l\textsuperscript{1} amount. As an optional stronger-cutoff but altered representation, the original short-cycle log deletion at H=floor(c log N) with c log beta\textless1 removes at this derivative exactly the m\textless=H true p\_m with total l\textsuperscript{1} O(beta\^{}H/N)=o(1). Then every remaining component has \textgreater=H+1 edges; deleting all supports k\textless=H/(2+eta) by the same positive derivative tail as in (4) costs exp(\ensuremath{\mathord{-}}c' log\textsuperscript{2}N). This latter route changes giant graph weights in the full v-dependent ratio, unlike (1); neither route computes the surviving giant Abel pair contribution. In particular the CUE value (1\ensuremath{\mathord{-}}exp(\ensuremath{\mathord{-}}2s))/(4s\textsuperscript{2}), J2, and Sine\textsubscript{2} remain unproved.
+
+
+% exact source 951ab86fc4e115888e415f26a1316e928842f77f8477e5379415b395ca54b10f
+\noindent\textbf{Companion proof.} \BgsSource{mathematics/fixed-map/native_uniform_plane_graph_stationary_signed_sum_and_pair_deletion.md}{Proof source.}\par
+\subsection{Uniform signed Eulerian position-graph stationary bound and actual giant-support Abel-pair deletion}
+
+\textbf{Actual physical input:} FM021 \nolinkurl{fixed_power_plane_comb_flatness.md} (source SHA \nolinkurl{6aec282e66796fde647a0751f005397d9c98cd944d13ed1704c5ef5bb2a957fd}) exact one-step kernel and exact four-image periodization (b=4), with literal tau and common odd comb scalar zeta\_N. At h=(2 pi N)\^{}(-1), F=F0+G, F0(Q,q)=\ensuremath{\mathord{-}}(3Q\textsuperscript{2}\ensuremath{\mathord{-}}2Qq+3q\textsuperscript{2})/8, B\_h analytic and bounded by 2 on a fixed strip, G has uniformly small spatial Hessian there as in FM021. Exact physical entries are
+
+U\_xy=(zeta\_N/N) C\_h sum\_\{ell=0\}\^{}3 e\^{}\{i F(x/N,y/N+ell)/h\} B\_h(x/N,y/N+ell), \textbar C\_h\textbar=(8 pi h)\^{}(-1/2).
+
+Let M be any connected Eulerian directed multigraph with k vertices of positive degree n\_i, total m edges, all edge multiplicities counted. Its unrestricted signed position sum is S\_M=sum\_\{all x\_1,\ldots,x\_k mod N\} product\_\{edges i-\textgreater j\} U\_\{x\_i,x\_j\}. We prove the genuinely stronger actual bound, uniform in every m,k,
+
+
+\GrothPlaneGraphDisplay{\boxed{|S_M|\le D^m N^{-(m-k)/2}}}{(P)}
+
+
+for some constant D independent of m,k,N. This is a new oscillatory estimate; not a claim that the phase-free graph majorant has this size. No weighted arbitrary diagonal marks are admitted. As a consequence, at the exact zero-contrast derivative of the original full graph representation and with no modification of the retained graph coefficients, we delete all connected components on \textless=c log N vertices and all components with a fixed repeated-visit fraction on \textless=eta sqrt N vertices (for sufficiently small positive c and eta). The actual Abel pair energy L\_N(s) changes by o(1), without any pair-energy cap. Neither the remaining near-simple giant pair sum nor the BGS limit is evaluated.
+
+\subsubsection{Exact grid unfolding and Poisson summation}
+
+Define w(z)=exp(\ensuremath{\mathord{-}}z\textsuperscript{2})/sum\_\{n in Z\}exp(\ensuremath{\mathord{-}}(z+n)\textsuperscript{2}). The denominator is analytic periodic, positive on the real axis, so compactness on a real period gives a fixed nonzero strip; shrink the common FM021 strip accordingly. On it \textbar w(x+iy)\textbar\textless=C exp(\ensuremath{\mathord{-}}x\textsuperscript{2}), and sum\_\{n in Z\}w(x+n)=1 for real x. Since the full physical grid product is periodic in every coordinate modulo N, replace its residue sum by the full N\^{}-1 Z grid with weight product\_i w(x\_i). Apply this partition to the \emph{full} entry product before expanding each of its 4\^{}m images; no individual image is asserted periodic. For each fixed edge image list ell, the phase is S(x)=sum\_edges F(x\_i,x\_j+ell\_e), and amplitude a(x)=product\_i w(x\_i) product\_edges B\_h(x\_i,x\_j+ell\_e). The function a exp(iS/h) on R\^{}k has integrable derivatives and is Schwartz: quadratic F0, all strip-bounded derivatives of G,B\_h on a smaller strip, and Gaussian w, at each fixed N,k,m. Standard Poisson summation gives the exact weighted grid sum as N\^{}k times the sum over integer aliases r of integrals of a(x) exp(i(S(x)\ensuremath{\mathord{-}}r\ensuremath{\cdot}x)/h) dx. The factor 2pi N from Poisson equals 1/h. Absolute control of these alias integrals is shown below, not assumed uniform from the initial Schwartz fact.
+
+\subsubsection{Weighted Hessian and contour per alias}
+
+Each F0 edge Hessian on its two arguments is \ensuremath{\mathord{-}}{[}{[}3,\ensuremath{\mathord{-}}1{]},{[}\ensuremath{\mathord{-}}1,3{]}{]}/4, with negative gap 1/2 before identifying variables. For a loop the two arguments receive the same increment, so the same bound on the duplicated vector holds. The small G Hessian on the strip preserves a fixed real negative gap. Summing over edges gives \ensuremath{\mathord{-}}Hess S \textgreater= c diag(n\_i) in real quadratic forms because each coordinate occurs exactly twice n\_i times counting incoming and outgoing endpoints (including duplicated loop endpoints). Therefore for every integer r the real phase S\ensuremath{\mathord{-}}r\ensuremath{\cdot}x is strongly concave and coercive, with unique global maximum x\_*(r) satisfying grad S(x\_*)=r. The real bounded perturbation and quadratic/linear terms give coercivity, independently of any choice of cutoffs.
+
+Center coordinates at x\_* and subtract the phase value there. Use the fixed odd monotone saturated contour x\_i=x\_\{*,i\}+u\_i\ensuremath{\mathord{-}}i psi(u\_i), with psi as FM021, \textbar psi\textbar{} within the common strip, psi equal to u near zero, \textbar psi(u)\textbar\textless=\textbar u\textbar, 0\textless=psi'\textless=1, and u psi(u)\textgreater=\textbar u\textbar min(\textbar u\textbar,a0) for some a0\textgreater0. As in that proof subtract each edge's linear jet; the jets with the alias linear term sum to zero. For F0 the imaginary quadratic increment per edge is \textgreater=(1/2)(u\_i psi\_i+u\_j psi\_j), because u\_i psi\_j+u\_j psi\_i \textless=u\_i psi\_i+u\_j psi\_j by monotonicity (also true for duplicate endpoints). For G, integrate along the vertical segment after subtracting its real linear jet at center. The small strip Hessian controls the modulus by a sufficiently small constant times (\textbar u\_i\textbar+\textbar u\_j\textbar)(\textbar psi\_i\textbar+\textbar psi\_j\textbar); \textbar psi\textbar\textless=\textbar u\textbar{} absorbs vertical increments. Rearrangement of the two nonnegative pairs, using monotonicity of \textbar psi(u)\textbar{} as a function of \textbar u\textbar, bounds this by twice the sum \textbar u\_i\textbar\textbar psi\_i\textbar+\textbar u\_j\textbar\textbar psi\_j\textbar. The constant is the same small fixed one in FM021 and leaves a positive margin. Hence uniformly in the graph and alias,
+
+Im(S(x\_*+u\ensuremath{\mathord{-}}i psi)\ensuremath{\mathord{-}}r\ensuremath{\cdot}(x\_*+u\ensuremath{\mathord{-}}i psi))\textgreater=c sum\_i n\_i u\_i psi\_i.
+
+The deformation is valid first on finite rectangular contours, then taking sides to infinity. For each fixed N,m,k, the Gaussian decay of product w dominates the at-most-exponential-linear-in-real-variables modulus introduced by the bounded imaginary shifts of the quadratic phase; G and B are bounded on the strip, and the alias term has bounded imaginary displacement. Cauchy theorem in one variable at a time and dominated side bounds justify the simultaneous product contour. On that contour \textbar w(x\_*+u\ensuremath{\mathord{-}}i psi)\textbar\textless=C exp(\ensuremath{\mathord{-}}c1 \textbar x\_*\textbar) exp(c1 \textbar u\textbar) coordinatewise (use Gaussian and triangle inequality), and contour Jacobians are bounded. For h sufficiently small the factor exp(c1 \textbar u\textbar) can be absorbed into the tail exp(\ensuremath{\mathord{-}}c n\_i u psi/h), with fixed constant on the central region. The scalar integrals are at most C sqrt(h/n\_i) uniformly for n\_i\textgreater=1, by splitting central quadratic and saturated linear tails exactly as FM021. Thus each alias integral has absolute value at most
+
+C\^{}(m+k) h\^{}(k/2) product\_i n\_i\^{}(-1/2) exp(\ensuremath{\mathord{-}}c1 \textbar\textbar x\_*(r)\textbar\textbar\_1).
+
+\subsubsection{Exact alias count and physical normalization}
+
+For every integer unit cube Q=j+{[}0,1{]}\^{}k, the image of grad S restricted to Q has each i coordinate lying in an interval of length \textless=C n\_i: each incident edge contributes uniformly bounded second derivatives and there are 2n\_i incident endpoints, including loops. The mean-value bound uses the l-infinity cube diameter, not Euclidean diameter, so no extra k enters. Consequently there are at most product\_i C n\_i integer aliases r with x\_*(r) in that cube. Summing exp(\ensuremath{\mathord{-}}c1\textbar\textbar x\_*\textbar\textbar\_1) over aliases is at most C\^{}k product\_i n\_i, using product of the one-dimensional exponential cube weight sums (take a fixed half-open convention). Combining the last bounds, summing the 4\^{}m image lists, and multiplying N\^{}k from Poisson and (\textbar C\_h\textbar/N)\^{}m\textless=C\^{}m N\^{}(-m/2), gives
+
+\textbar S\_M\textbar{} \textless= C\^{}(m+k) N\^{}\{-(m-k)/2\} product\_i sqrt(n\_i).
+
+Since k\textless=m and sum n\_i=m, product sqrt(n\_i)\textless=exp(m/2); absorb all constants into D\^{}m. This proves (P). There is no restriction to Ehrenfest length in the argument, since the one-step phase is used directly, with uniform small Hessian and strip. For m\textasciitilde N, D\^{}m can still be enormous; near-simple long graph trajectories remain unestimated.
+
+\subsubsection{Exact distinct-label bound and support-selective boundary derivative}
+
+Every quotient by partition pi of the k vertices is again connected Eulerian with k\_pi vertices and m edges. Applying partition Möbius as in source ca8d9244\ldots{} to (P) gives
+
+\textbar S\_M\^{}distinct\textbar{} \textless= D\^{}m N\^{}\{-(m-k)/2\} sum\_pi \textbar mu(pi)\textbar{} N\^{}\{-(k-k\_pi)/2\} = D\^{}m N\^{}\{-(m-k)/2\} product\_\{j=0\}\^{}\{k-1\}(1+j/sqrt N) \textless= D\^{}m N\^{}\{-(m-k)/2\} exp(k\textsuperscript{2}/(2 sqrt N)).
+
+The weighted permutation cycle enumerator follows by insertion: each successive element is either a new singleton cycle or has j insertion places in existing cycles (each contributes one extra to permutation length k\ensuremath{\mathord{-}}\#cycles). For m cyclic chronological trace slots, exact support-k sub-sum p\_m\footnote{k} is the sum over set partitions of those m slots into k distinct-label blocks; each supplies one connected Eulerian quotient cycle. Thus
+
+\textbar p\_m\footnote{k}\textbar\textless=Stirling2(m,k) D\^{}m N\^{}\{-(m-k)/2\} exp(k\textsuperscript{2}/(2sqrt N)).
+
+This controls the genuine signed sum, including all collision classes, without positing a bound on each rooted path. We now sum this estimate without taking absolute values of individual rooted paths, then apply the exact boundary derivative transfer of source \nolinkurl{ca8d92447c95b02e9141604a28f1b4d2ffa23b089b323cc5f7bead9e6e25b5aa}. In that source A=exp(-s/N), T(v)=exp(v/N), and every connected graph component has zero value at v=0, so the first derivative of the compression-completed deletion is exactly the sum of single removed component derivatives, with every completing compression equal to one. The derivative of the cycle logarithm has coefficient \ensuremath{\mathord{-}}A\^{}m/N times the root-word coefficient: the m from differentiating T\^{}m cancels the 1/m logarithmic factor. No division by m remains. Hence a prescribed support/length selector removes derivative coefficients \ensuremath{\mathord{-}}A\^{}m/N times the signed sum of the corresponding p\_m\footnote{k}, and it suffices to bound their summed coefficient l\textsuperscript{1}. This is a finite-N boundary calculation, not differentiation of a positive-contrast limiting estimate.
+
+\paragraph{All original small supports up to logarithmic size}
+
+Take D\textgreater1 if necessary, and fix 0\textless c\textless1/log D. Let K=floor(c log N). Write m=k+e, e\textgreater=0. Encode a partition into k blocks by its ordered minimal representatives (choose their set of k positions) and the assignment of the remaining e positions to one of these k blocks. This is injective, so
+
+Stirling2(k+e,k)\textless=binom(k+e,k) k\^{}e.
+
+Consequently the full sum over all lengths m\textgreater=k obeys
+
+
+\GrothPlaneGraphDisplay{\sum_{m\ge k}|p_m^{[k]}|\le e^{k^2/(2\sqrt N)}D^k\sum_{e\ge0}\binom{k+e}{k}(Dk/\sqrt N)^e
+ =e^{k^2/(2\sqrt N)}D^k(1-Dk/\sqrt N)^{-(k+1)}.}{(L)}
+
+
+The generating sum is the binomial identity (or the kth derivative of the geometric series), and its argument lies below one for all these k and sufficiently large N. Uniformly for k\textless=K the two factors apart from D\^{}k are 1+o(1), since k\textsuperscript{2}/sqrt N=o(1). Summing k and dividing by N proves the l\textsuperscript{1} rate N\^{}(-1+c log D+o(1))=o(1). This removes every original complete component on \textless=K vertices, irrespective of total number of edges, including simple cycles and all sparse components. No coefficient of a retained original component is changed.
+
+\paragraph{Polynomial and square-root support at fixed repeated-visit fraction}
+
+Fix 0\textless epsilon\textless1. Stirling2(m,k)\textless=k\^{}m/k!\textless=e\^{}k k\^{}(m-k). For any k\textless=eta sqrt N and k\textless=(1\ensuremath{\mathord{-}}epsilon)m, the signed bound above becomes
+
+
+\GrothPlaneGraphDisplay{|p_m^{[k]}|\le D^m e^{(1+\eta/2)k}(k/\sqrt N)^{m-k}
+ \le [D e^{1+\eta/2}\eta^\epsilon]^m.}{(R)}
+
+
+Choose fixed eta\textgreater0 sufficiently small that eta\textless1, eta L\textless1/2 (L is the one-step entrywise flatness constant), and the bracket alpha is strictly below one. This is possible for every fixed epsilon. The total selected derivative l\textsuperscript{1} is at most N\^{}-1 sum\_\{m\textgreater=1\} m alpha\^{}m=O(N\^{}-1). In particular all polynomial supports k\textless=N\^{}delta, any delta\textless1/2, in this repeated-visit fraction are eventually included. One may also obtain their stronger m-dependent exponential bound directly because then k/sqrt N\textless=N\^{}\{delta\ensuremath{\mathord{-}}1/2\}.
+
+For both selected classes and their union, every bad support has k\textless=max(K,eta sqrt N), so the small-support analytic condition for the compression-completed identity of ca8d9244\ldots{} holds: its nonnegative entrywise row sum is at most Lk/sqrt N\textless1/2 for all sufficiently large N. In a complex v-neighborhood of zero the support activity series converge past the physical z disk by the same cycle majorant; the finite inclusion-exclusion is therefore a legitimate analytic trimmed function. No requirement of absolute full graph convergence is invoked. Let F\_trim(v,z) retain exactly the other original components and D\_trim(v)=exp(-v) E\_origin\textbar F\_trim(v,z)\textbar\textsuperscript{2} at real v. Because all positive v derivatives have zero constant z coefficient, D\_trim'\,'(0)=1+2\textbar\textbar partial\_v F\_trim(0)\textbar\textbar\_2\textsuperscript{2}; the original derivative coefficients have modulus \textless=1 by unitarity. Thus, for the union with fixed s,c,epsilon and eta as above,
+
+
+\GrothPlaneGraphDisplay{|L_N(s)-\tfrac12(D_{\rm trim}''(0)-1)|\le 2\|B_N\|_1+\|B_N\|_1^2
+ \le N^{-1+c\log D+o(1)}+O(N^{-1})=o(1),}{(A)}
+
+
+where B\_N is the removed single-component derivative and the last bound absorbs fixed constants into o(1) exponents. This is the actual Abel energy for the single common origin physical U\_N, with no BGS pair value asserted. It is not a proof of positive-contrast ratio deletion for these new sparse classes: arbitrary completing compression marks would obstruct the contour argument. The surviving near-simple Heisenberg giant sector, and also the signed contributions on large repeated-support sectors beyond the stated square-root cutoff, are open. At linear m,k the factor D\^{}m and partition multiplicity cannot simply be absorbed; cancellation of the stationary alias phases or a different global signed mechanism is required.
+
+\textbf{Strict phase-sign scope.} The proof uses all unbarred edges so the negative edge Hessians add. It cannot be extended to signed mixtures of U and conjugate U by the same modulus estimate. For example, on an odd bare flat chirp unitary \textbar U\_ij\textbar=N\^{}-1/2, the connected two-vertex four-edge mixed product U\_ij U\_ji times the conjugates of both has unrestricted sum exactly one, whereas a purported extension of (P) would give D\^{}4/N. This is a counterexample to that extension, not to the actual unbarred theorem or to the fixed kicked BGS statement. Finite tests exercise the exact bare four-image chirp, bare quadratic graph alias count, weighted Möbius and partition encodings, and this opposite-sign negative control. They and the bounded Lean kernels are finite constituent checks, not formal proofs of the analytic contour or physical asymptotic conclusion.
+
+
+\endgroup

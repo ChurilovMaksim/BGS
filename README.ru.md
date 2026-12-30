@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2407 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2470.**
-Доказано в заявленном объёме: 2336; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**2408 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2471.**
+Доказано в заявленном объёме: 2337; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,7 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-2471](mathematics/fixed-map/registration_trace_2471.md) | Uniform actual signed Eulerian position-graph stationary bound and original zero-contrast Abel-pair support deletion | proved |
 | [BGS-TRACE-2470](mathematics/fixed-map/registration_trace_2470.md) | Exact unmeasured finite-hole character cancellation of the full positive determinant-ratio hierarchy | proved |
 | [BGS-TRACE-2469](mathematics/fixed-map/registration_trace_2469.md) | Actual signed common-origin deletion of every fixed critical Eulerian graph component by degree-one contraction and finite-rank completion polarization | proved |
 | [BGS-TRACE-2468](mathematics/fixed-map/registration_trace_2468.md) | Actual signed common-origin deletion of all simple two-cycle connected components by finite-rank completion polarization | proved |
@@ -143,7 +144,6 @@ $$
 | [BGS-TRACE-2458](mathematics/fixed-map/registration_trace_2458.md) | Actual simultaneous temporal bond synthesis and all-shore signed coefficient cost | proved |
 | [BGS-TRACE-2457](mathematics/fixed-map/registration_trace_2457.md) | Actual temporal Bell cycle and sharp constrained coherent synthesis at every chronological cut | proved |
 | [BGS-TRACE-2456](mathematics/fixed-map/registration_trace_2456.md) | Actual lossless all-time coherent history reversibility and sharp multi-shore frame duality | proved |
-| [BGS-TRACE-2455](mathematics/fixed-map/registration_trace_2455.md) | Actual dimension echo forces full auxiliary Schur partition condensation | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

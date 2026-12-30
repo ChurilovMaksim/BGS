@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2407 registered claims; latest TRACE: BGS-TRACE-2470.**
-Proved at stated scope: 2336; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**2408 registered claims; latest TRACE: BGS-TRACE-2471.**
+Proved at stated scope: 2337; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,7 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-2471](mathematics/fixed-map/registration_trace_2471.md) | Uniform actual signed Eulerian position-graph stationary bound and original zero-contrast Abel-pair support deletion | proved |
 | [BGS-TRACE-2470](mathematics/fixed-map/registration_trace_2470.md) | Exact unmeasured finite-hole character cancellation of the full positive determinant-ratio hierarchy | proved |
 | [BGS-TRACE-2469](mathematics/fixed-map/registration_trace_2469.md) | Actual signed common-origin deletion of every fixed critical Eulerian graph component by degree-one contraction and finite-rank completion polarization | proved |
 | [BGS-TRACE-2468](mathematics/fixed-map/registration_trace_2468.md) | Actual signed common-origin deletion of all simple two-cycle connected components by finite-rank completion polarization | proved |
@@ -143,7 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-2458](mathematics/fixed-map/registration_trace_2458.md) | Actual simultaneous temporal bond synthesis and all-shore signed coefficient cost | proved |
 | [BGS-TRACE-2457](mathematics/fixed-map/registration_trace_2457.md) | Actual temporal Bell cycle and sharp constrained coherent synthesis at every chronological cut | proved |
 | [BGS-TRACE-2456](mathematics/fixed-map/registration_trace_2456.md) | Actual lossless all-time coherent history reversibility and sharp multi-shore frame duality | proved |
-| [BGS-TRACE-2455](mathematics/fixed-map/registration_trace_2455.md) | Actual dimension echo forces full auxiliary Schur partition condensation | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 
