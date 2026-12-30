@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "scope": "Inert complete portable dispatch plan only, not a full hosted computation. All exact prior 2433 invocation rows remain, plus one separately reviewed standalone verification row for the signed difference-level theorem. Exact prior #698 remote science tree; final pre-receipt exact science and local structural/strict receipt tree; newly recorded parity receipt itself is not a verifier.",
+  "prior_count": 2433,
+  "final_count": 2434,
+  "prior_plan_sha256": "6fbf6e870ac840c2bf2d791ac8f4d72553c1c89087b0cb26116159e07b43c085",
+  "final_plan_sha256": "16d3e0a44a3530b269fd3aa261460aa010d2dcc810d7a8d6bbe1be15b539bf22",
+  "pre_receipt_input_commit": "8380e9558767c845cca4dbbd57c95ddca0cb5b35",
+  "pre_receipt_source_files": 43357,
+  "pre_receipt_source_tree_sha256": "cd691f90e378149be41158ff5ca99cc7e773fc8425338719a352f9c6d4747974",
+  "pre_receipt_plan_json_sha256": "8a0aa330f19aa7f292f7cb6e32e2891b7ee991e3db4c5e08cf857f7eadbc9d67",
+  "new_invocations": [
+    {
+      "name": "verify_native_signed_difference_level_coproduct",
+      "source": "computations/verification/verify_native_signed_difference_level_coproduct.py",
+      "command": [
+        "$PYTHON",
+        "$ROOT/computations/verification/verify_native_signed_difference_level_coproduct.py"
+      ],
+      "producer": null
+    }
+  ],
+  "all_prior_rows_exact": true,
+  "no_historical_replay_change": true
+}
