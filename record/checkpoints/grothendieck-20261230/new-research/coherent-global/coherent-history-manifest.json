@@ -1,0 +1,32 @@
+{
+  "baseline": "89af9749eaa746e98c307ab15759389e6ec14bcd",
+  "dependencies": [
+    "BGS-TRACE-2333",
+    "BGS-TRACE-2334",
+    "BGS-TRACE-2336 (scope comparison)"
+  ],
+  "evidence": {
+    "NativeCoherentHistoryReversibilityFrameFinite.lean": "6acaf5223e11b3cc77aa372f1a96f5c9d072059a6415618b472457ea7fde67f4",
+    "native_all_time_coherent_history_reversibility_and_sharp_frame_duality.md": "279999c87974eb44a655bc42915e4af9322b1862e31b5a50baf842e7caa2a25a",
+    "native_coherent_history_assertion_guards.txt": "d0cb7bff7790335489182d44d20d6b7c406e19d8c46b79f9a7fc9b9b2be380ee",
+    "native_coherent_history_checks.json": "4bed26d5f9bdb416069fe464ccb4b07fb478c9b08566b7d690efed8c8cb5efc7",
+    "native_coherent_history_lean.txt": "16c5ca78dc3f0fb5fa7411a5f1b16aea532bcbe6472621bd15f27095ab3665e5",
+    "verify_native_coherent_history_reversibility_frame.py": "f344ff2ba048dba88e823d410535b4a1ee2e43e222ca671c248d12b049912d04"
+  },
+  "external_credit": [
+    {
+      "arxiv": "quant-ph/0403092v1",
+      "doi": "10.1063/1.1758320",
+      "locators": "Proposition 4 eq. (18), PDF p. 8; eq. (22), PDF p. 9",
+      "use": "Known finite end-feedback fidelity formula; proof reproduced independently"
+    },
+    {
+      "arxiv": "quant-ph/0209025v1",
+      "doi": "10.1080/09500340308234541",
+      "locators": "Proposition 2, PDF pp. 4\u20135",
+      "use": "Known environment-assisted reversibility principle; finite POVM order realization direct"
+    }
+  ],
+  "scope": "actual physical measured fixed native instrument, not original unmeasured BGS; general algebra Lean + finite controls; independent analytic audit pending",
+  "title": "Actual lossless history records: exponential classical recovery obstruction and exact coherent all-shore frame duality"
+}

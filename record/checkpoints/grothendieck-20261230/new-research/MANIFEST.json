@@ -1,0 +1,823 @@
+{
+  "schema": "exact-raw-research-checkpoint-v1",
+  "base_commit": "b0b06bc05ea7dacabee7a4d8dd56064603c49a59",
+  "date": "2026-12-30",
+  "scope": "Raw preservation only, no registry promotion, no new mathematical conclusion inferred from presence; includes independently reviewed complete packets and explicitly in-progress companion sources. Each original manifest specifies scope. Current literal BGS and signed J2 remain open.",
+  "manifest_checks": {
+    "spectral-global/query-obstruction/query-obstruction-manifest.json": {
+      "verified_bound_files": 6,
+      "missing_or_changed": 0,
+      "manifest_sha256": "6e0c9575bee5e1e5d2781fb67edd2337aad09d46f24ca7aa97c8221b1f5cc52a"
+    },
+    "spectral-global/soft-cap/soft-cap-manifest.json": {
+      "verified_bound_files": 6,
+      "missing_or_changed": 0,
+      "manifest_sha256": "1ac783d4f28ca9880e7e4b472891559b2a9f59eb42ffb47f91ef91dc3205e027"
+    },
+    "spectral-global/native-aperture/aperture-manifest.json": {
+      "verified_bound_files": 6,
+      "missing_or_changed": 0,
+      "manifest_sha256": "33604120a92c8012da86db3fa70d5b6b7fc3d1490ce05ba216c92ce3dc90634c"
+    },
+    "inverse-global/packet/screened-dipole-ward-manifest.json": {
+      "verified_bound_files": 7,
+      "missing_or_changed": 0,
+      "manifest_sha256": "8ed33f8a2b6325d15c95adfbf2b413f64fd3925c8a2e8f673a1e3d8272f320cc"
+    },
+    "coherent-global/coherent-history-manifest.json": {
+      "verified_bound_files": 6,
+      "missing_or_changed": 0,
+      "manifest_sha256": "db0133f2e0406158e77dc3fd3afc75dd93dc8ef4bb3395a73dcdcf4fbf2a31c1"
+    },
+    "coherent-global/temporal-bell-cut-manifest.json": {
+      "verified_bound_files": 6,
+      "missing_or_changed": 0,
+      "manifest_sha256": "3810edfdc31ee18a61b860eb909d65de36ba28500db0fd11252188ec60827796"
+    },
+    "groth-next/reflection/reflection-sector-manifest.json": {
+      "verified_bound_files": 9,
+      "missing_or_changed": 0,
+      "manifest_sha256": "b287600569adde32a88fb56a7fccacaf8a4ca025e681870c9bec6524f2270b13"
+    },
+    "groth-next/reflection/all-order-reflection-manifest.json": {
+      "verified_bound_files": 9,
+      "missing_or_changed": 0,
+      "manifest_sha256": "b50c5bcf5d4a4db7c2a1b4c34e4526477e803d7af69bcf749fc6440f80db75b5"
+    },
+    "signed-next/full-repeat-manifest.json": {
+      "verified_bound_files": 7,
+      "missing_or_changed": 0,
+      "manifest_sha256": "f265130c8824a9d19e5b0883bbd06147dd8a6d6a716c083868f07c14d07a0095"
+    },
+    "signed-next/infinite-tower-manifest.json": {
+      "verified_bound_files": 7,
+      "missing_or_changed": 0,
+      "manifest_sha256": "161d6e8bde5af03bcbc55fd8667524ea598f5a04656fe40a58e0d2d45073bc16"
+    }
+  },
+  "warnings": [],
+  "files": [
+    {
+      "path": "spectral-global/query-obstruction/query-obstruction-manifest.json",
+      "sha256": "6e0c9575bee5e1e5d2781fb67edd2337aad09d46f24ca7aa97c8221b1f5cc52a",
+      "git_blob": "1dfe6fc634586a35c3b25e271ac55d71f625a9e6",
+      "bytes": 1852
+    },
+    {
+      "path": "spectral-global/query-obstruction/native_arbitrary_subheisenberg_query_indistinguishability.md",
+      "sha256": "f76c380b9687134ad5760857b28b02afa942164e7ada546ae6e3fe4deb0409b9",
+      "git_blob": "d19a2303c194fe2d75598607d4159803fa97137a",
+      "bytes": 18361
+    },
+    {
+      "path": "spectral-global/query-obstruction/query-obstruction-finite.txt",
+      "sha256": "c6c2c6ca48a1e4f4cc1e23b5c5a4fbda2e97c863be42a36bcea329ca53874852",
+      "git_blob": "143b0d35f79585ccbe32c67154cc2210713ee3ed",
+      "bytes": 314
+    },
+    {
+      "path": "spectral-global/query-obstruction/NativeSubheisenbergQueryObstructionFinite.lean",
+      "sha256": "665580c7860e7b1a2bea3af47b7aa380c67648cb58b2e0cbfd717e7689b24bd4",
+      "git_blob": "afedde4accb2ea47f1ecbd02622095e2daba1155",
+      "bytes": 2261
+    },
+    {
+      "path": "spectral-global/query-obstruction/verify_native_subheisenberg_query_indistinguishability.py",
+      "sha256": "889cf1899794a0d5f967c97c10cbcdcc7021ca6a2db75c4b03e19c7f969dbc37",
+      "git_blob": "bf24993ba8b9dc4b9cbc592a86a2e22c6bf6a510",
+      "bytes": 5363
+    },
+    {
+      "path": "spectral-global/query-obstruction/query-obstruction-guard.txt",
+      "sha256": "9e3d16db6398e9ea3fbc31cb627103a7e22f209f6036149ff343384c3aeeb268",
+      "git_blob": "002c14ff50b6706ee0130b089ce0263748c781cf",
+      "bytes": 96
+    },
+    {
+      "path": "spectral-global/query-obstruction/query-obstruction-lean.txt",
+      "sha256": "86e41960814adb8b5a0a186f52d0adead8bf8409f06373dfdece56b26eb5ec68",
+      "git_blob": "e39f511931714e5820bca052af9acef51bf1d155",
+      "bytes": 945
+    },
+    {
+      "path": "spectral-global/soft-cap/soft-cap-manifest.json",
+      "sha256": "1ac783d4f28ca9880e7e4b472891559b2a9f59eb42ffb47f91ef91dc3205e027",
+      "git_blob": "ad04d8beb43fbba6a26ab475d5b7204a1b50f273",
+      "bytes": 1358
+    },
+    {
+      "path": "spectral-global/soft-cap/verify_subheisenberg_soft_energy_compactness.py",
+      "sha256": "75f281d70b7d84135b976acc045c76f345dfd181f916bbe366fef77f2ce7e955",
+      "git_blob": "1a3358eb74e54068a631ade720785d1fab5b8ff1",
+      "bytes": 4360
+    },
+    {
+      "path": "spectral-global/soft-cap/soft-cap-guard.txt",
+      "sha256": "9e3d16db6398e9ea3fbc31cb627103a7e22f209f6036149ff343384c3aeeb268",
+      "git_blob": "002c14ff50b6706ee0130b089ce0263748c781cf",
+      "bytes": 96
+    },
+    {
+      "path": "spectral-global/soft-cap/native_subheisenberg_log_trace_cap_and_soft_energy_compactness.md",
+      "sha256": "97277399310c444d8bc682711ce89776d7a64b898b28de5ce39a2f0348e0efa5",
+      "git_blob": "9e74295c07e1a9f11132644f3797b806e63f52ec",
+      "bytes": 11778
+    },
+    {
+      "path": "spectral-global/soft-cap/soft-cap-lean.txt",
+      "sha256": "87502f0bbbf5da0bf2d62504c4ae6c317d6f44faf39d6fe22c05b019dba30497",
+      "git_blob": "9967ae35be5bf0da45e42bc307b39efb66fb037b",
+      "bytes": 845
+    },
+    {
+      "path": "spectral-global/soft-cap/soft-cap-finite.txt",
+      "sha256": "1a4c3730eabfdbabaaebde4b622ef9b0230404918bc37adedbf33f33fe4808ee",
+      "git_blob": "5e6e6746c81f805b4d2c7a4ccc2f2fcc450147c4",
+      "bytes": 216
+    },
+    {
+      "path": "spectral-global/soft-cap/NativeSoftTraceCapFinite.lean",
+      "sha256": "1fc69e315957563a8156d000bb31fcd66e9dd1977ea94e1e30f90b44c56ac2ac",
+      "git_blob": "4def1167924d91bf86212e012d96e06298e34bc5",
+      "bytes": 2249
+    },
+    {
+      "path": "spectral-global/native-aperture/aperture-manifest.json",
+      "sha256": "33604120a92c8012da86db3fa70d5b6b7fc3d1490ce05ba216c92ce3dc90634c",
+      "git_blob": "c3d80dd3dea554f7fe71bb9ad677397c01a66f42",
+      "bytes": 1564
+    },
+    {
+      "path": "spectral-global/native-aperture/aperture-guard.txt",
+      "sha256": "9e3d16db6398e9ea3fbc31cb627103a7e22f209f6036149ff343384c3aeeb268",
+      "git_blob": "002c14ff50b6706ee0130b089ce0263748c781cf",
+      "bytes": 96
+    },
+    {
+      "path": "spectral-global/native-aperture/native_rank_linear_heisenberg_aperture_exact_observability.md",
+      "sha256": "76cd71fbe05acca42de5c26ab61c7e9ba1a0b9e2e60c67c744f38ccc5d6a25d1",
+      "git_blob": "5c1042750b6257e3a554e3c91156c66b2d7b05fe",
+      "bytes": 7795
+    },
+    {
+      "path": "spectral-global/native-aperture/aperture-finite.txt",
+      "sha256": "4cfdeb8d08880c8acb64a2527cb9fa93d0fec86f4675e5ded1b082140d356f23",
+      "git_blob": "8619c10f89dab11e0fe7b283934cb8ed7d406fee",
+      "bytes": 879
+    },
+    {
+      "path": "spectral-global/native-aperture/aperture-lean.txt",
+      "sha256": "231ddbd92f9e35644331fa61fb994e2ac19d1c5acd567186126a6cd487150ed6",
+      "git_blob": "1777d59f5dd812841728b87d112c8c3c5a65d827",
+      "bytes": 801
+    },
+    {
+      "path": "spectral-global/native-aperture/NativeRankLinearHeisenbergApertureFinite.lean",
+      "sha256": "783b8888eb1e302a0c6551c598a498494943ba21687ee18ff54e2f3d14c82f32",
+      "git_blob": "2a6bf64f7728c8c446151a2e3a3b81f936490315",
+      "bytes": 1782
+    },
+    {
+      "path": "spectral-global/native-aperture/verify_native_rank_linear_heisenberg_aperture.py",
+      "sha256": "42dc7addbaf34dda36244b8b8920a57f4a17fa387d058daf16bc1a166cf88030",
+      "git_blob": "6fe43b08e7ffbc48aaa0676953937f5e27129939",
+      "bytes": 4447
+    },
+    {
+      "path": "inverse-global/packet/screened-dipole-ward-manifest.json",
+      "sha256": "8ed33f8a2b6325d15c95adfbf2b413f64fd3925c8a2e8f673a1e3d8272f320cc",
+      "git_blob": "11ce549411bbc5b75e4dbe5207d15a00b40420f3",
+      "bytes": 1777
+    },
+    {
+      "path": "inverse-global/packet/ScreenedDipoleWardFinite.lean",
+      "sha256": "7b2c1a78feebe6b129620ceff66ce387e846f9272246b43aa5767b3c8196dc4e",
+      "git_blob": "a4f2d30459d09738ddaeec075bb9dd3ccf5003bf",
+      "bytes": 2604
+    },
+    {
+      "path": "inverse-global/packet/screened_dipole_ward_adverse.txt",
+      "sha256": "c780a109c39989841e2ef58c5e9638a6f35f1b81a8f73efd3a200fa3a8dfe0f6",
+      "git_blob": "3081ff13a7a5d5be7c55df902fdc6191cabf1529",
+      "bytes": 408
+    },
+    {
+      "path": "inverse-global/packet/screened_dipole_ward_checks.json",
+      "sha256": "7971caa34f60ba21df6343f3996d63cdb03c8b3970286a4900f0575298d164f3",
+      "git_blob": "2f5be94006bc5b6f95b1f2ed17ca50ea8c7a9379",
+      "bytes": 2413
+    },
+    {
+      "path": "inverse-global/packet/screened_dipole_ward_checks_opt.json",
+      "sha256": "7971caa34f60ba21df6343f3996d63cdb03c8b3970286a4900f0575298d164f3",
+      "git_blob": "2f5be94006bc5b6f95b1f2ed17ca50ea8c7a9379",
+      "bytes": 2413
+    },
+    {
+      "path": "inverse-global/packet/screened_dipole_ward_full_dlr_and_weak_sine.md",
+      "sha256": "2b5cdcac976aec0cdf311f7d15df3ce06c4ad25c59d7a6fa324e8cd392021619",
+      "git_blob": "be5e4070820947eb970becb288b128a9046f6cae",
+      "bytes": 31209
+    },
+    {
+      "path": "inverse-global/packet/screened_dipole_ward_lean.txt",
+      "sha256": "70d38eee036585af4cd18c2d9cc2d0257a98ca39f865f0494d60174bcba6e5c0",
+      "git_blob": "f217fbe46c70b7a39a38d05e4d0ffed95609ce9c",
+      "bytes": 990
+    },
+    {
+      "path": "inverse-global/packet/verify_screened_dipole_ward.py",
+      "sha256": "79f171964767abfbcd8991d71c7ea14b775f1d205d8cf42240aded1e378aa645",
+      "git_blob": "5a830d4c68e9ef87b1b50a68530ea5d391ee289e",
+      "bytes": 9343
+    },
+    {
+      "path": "coherent-global/coherent-history-manifest.json",
+      "sha256": "db0133f2e0406158e77dc3fd3afc75dd93dc8ef4bb3395a73dcdcf4fbf2a31c1",
+      "git_blob": "6d9ba22c7e4c295b07c6f20c873a320b6640545e",
+      "bytes": 1758
+    },
+    {
+      "path": "coherent-global/NativeCoherentHistoryReversibilityFrameFinite.lean",
+      "sha256": "6acaf5223e11b3cc77aa372f1a96f5c9d072059a6415618b472457ea7fde67f4",
+      "git_blob": "1b6bc03c1febd44f0ca435b2fc81d80fa5fa8ea2",
+      "bytes": 3828
+    },
+    {
+      "path": "coherent-global/native_all_time_coherent_history_reversibility_and_sharp_frame_duality.md",
+      "sha256": "279999c87974eb44a655bc42915e4af9322b1862e31b5a50baf842e7caa2a25a",
+      "git_blob": "1a7eddd9dc2ae285e9165731f133feabcb249fbe",
+      "bytes": 23213
+    },
+    {
+      "path": "coherent-global/native_coherent_history_assertion_guards.txt",
+      "sha256": "d0cb7bff7790335489182d44d20d6b7c406e19d8c46b79f9a7fc9b9b2be380ee",
+      "git_blob": "ce8cee4d83aeb4e226f5c8216122dbf11039b99e",
+      "bytes": 26
+    },
+    {
+      "path": "coherent-global/native_coherent_history_checks.json",
+      "sha256": "4bed26d5f9bdb416069fe464ccb4b07fb478c9b08566b7d690efed8c8cb5efc7",
+      "git_blob": "aa681373469750f58ae68c2fd20d489bd86d5fa8",
+      "bytes": 655
+    },
+    {
+      "path": "coherent-global/native_coherent_history_lean.txt",
+      "sha256": "16c5ca78dc3f0fb5fa7411a5f1b16aea532bcbe6472621bd15f27095ab3665e5",
+      "git_blob": "f46dc2d8c1cc264a9ce55ad987de89f6c169c4d6",
+      "bytes": 728
+    },
+    {
+      "path": "coherent-global/verify_native_coherent_history_reversibility_frame.py",
+      "sha256": "f344ff2ba048dba88e823d410535b4a1ee2e43e222ca671c248d12b049912d04",
+      "git_blob": "f3bd3ad3462f29a9adf65bcd665ab2a9555b06e1",
+      "bytes": 11652
+    },
+    {
+      "path": "coherent-global/temporal-bell-cut-manifest.json",
+      "sha256": "3810edfdc31ee18a61b860eb909d65de36ba28500db0fd11252188ec60827796",
+      "git_blob": "8d608cd43a7563987919c8282b523369a3aa2685",
+      "bytes": 1327
+    },
+    {
+      "path": "coherent-global/NativeTemporalBellCycleCutFinite.lean",
+      "sha256": "1d4d91e7e89fe3655ea9e4f2afed67d5e8f57bb48d9401515fc9303287e5b87d",
+      "git_blob": "ce71c5758f50a704a0e161d34c246c61623515d0",
+      "bytes": 3098
+    },
+    {
+      "path": "coherent-global/native_temporal_bell_assertion_guards.txt",
+      "sha256": "d0cb7bff7790335489182d44d20d6b7c406e19d8c46b79f9a7fc9b9b2be380ee",
+      "git_blob": "ce8cee4d83aeb4e226f5c8216122dbf11039b99e",
+      "bytes": 26
+    },
+    {
+      "path": "coherent-global/native_temporal_bell_checks.json",
+      "sha256": "f122fef6dfd5856e84d94e07ab29a4b8ca634784c83eec22d807807dde96f986",
+      "git_blob": "9bb6c427a9f59d7bd6f8ff348ceb80f0df6aa07d",
+      "bytes": 560
+    },
+    {
+      "path": "coherent-global/native_temporal_bell_cycle_and_sharp_cut_constrained_synthesis.md",
+      "sha256": "9bf0c6310cefdee904f0a9ce0eb67fca8a824988a754e3604bdb89fb2a0d859b",
+      "git_blob": "f652bee01b14b8a3cea7edd6090fe57c2597036e",
+      "bytes": 23727
+    },
+    {
+      "path": "coherent-global/native_temporal_bell_lean.txt",
+      "sha256": "492934a1651465ae101db81b12e62b197c43a0b849e0d9a8ac96927685824537",
+      "git_blob": "d305b03ae7e8b0fc0e4b3d6c8d4cccacb8e3bbab",
+      "bytes": 778
+    },
+    {
+      "path": "coherent-global/verify_native_temporal_bell_cycle_cut.py",
+      "sha256": "6544de66c1db38e63ba89eaf35cd0dd1101e5f2f84ce2a056309ed84f59bba04",
+      "git_blob": "c86c87ea808e41fec3da94eea82fa8a19266b50d",
+      "bytes": 11361
+    },
+    {
+      "path": "groth-next/reflection/reflection-sector-manifest.json",
+      "sha256": "b287600569adde32a88fb56a7fccacaf8a4ca025e681870c9bec6524f2270b13",
+      "git_blob": "1d34cb00f00b3f03ee9bf5b85ed9e1f1e81fe126",
+      "bytes": 1991
+    },
+    {
+      "path": "groth-next/reflection/guard-OO.txt",
+      "sha256": "03bd5f28966e60449d03916f8cb0a903d07db5c59368cc3e65992b978b720f04",
+      "git_blob": "7ed161291c82fdfcb8f4778089ceabd4b83f11bc",
+      "bytes": 350
+    },
+    {
+      "path": "groth-next/reflection/verify_reflection_pair_sector.py",
+      "sha256": "b29509988b7bfa2323a0437a6520c8c82b361ebd5bfc1e2d6b03326dd6ec8d58",
+      "git_blob": "9e7ab35ef94d9b3bbcd80ab0b5dfbefd0da627ab",
+      "bytes": 4987
+    },
+    {
+      "path": "groth-next/reflection/guard-env.txt",
+      "sha256": "03bd5f28966e60449d03916f8cb0a903d07db5c59368cc3e65992b978b720f04",
+      "git_blob": "7ed161291c82fdfcb8f4778089ceabd4b83f11bc",
+      "bytes": 350
+    },
+    {
+      "path": "groth-next/reflection/NativeReflectionFermionSectorFinite.lean",
+      "sha256": "92c4525d7c0cf965465d2123210207c9df05cc186c1d84aa36e17284ca5e2275",
+      "git_blob": "ae6418774ef28788f83af4b2f043c147e0db5658",
+      "bytes": 2257
+    },
+    {
+      "path": "groth-next/reflection/lean.txt",
+      "sha256": "fe7f9d6b1f24499386a08da60838579d53459b766f786572d72b1cc24de139ba",
+      "git_blob": "04c8aade7ea345f9adecf3cb615bb528eaec157e",
+      "bytes": 845
+    },
+    {
+      "path": "groth-next/reflection/guard-O.txt",
+      "sha256": "03bd5f28966e60449d03916f8cb0a903d07db5c59368cc3e65992b978b720f04",
+      "git_blob": "7ed161291c82fdfcb8f4778089ceabd4b83f11bc",
+      "bytes": 350
+    },
+    {
+      "path": "groth-next/reflection/finite.txt",
+      "sha256": "1bb0ae8cbcc8f2dbe21238ec2cbaf52c798f5f6f1636be7c598c039d9c64009b",
+      "git_blob": "465c23738a9db683ac800b2785bcf50b60290a4f",
+      "bytes": 258
+    },
+    {
+      "path": "groth-next/reflection/native_postheisenberg_pair_fermionic_reflection_relaxation.md",
+      "sha256": "1af265952abb1ef48e655cd12e18d934b2277b9e1fbccf45f3351631911fcc63",
+      "git_blob": "5507b5cb29ea9df7a0d1e247c5cd79837f8b66f0",
+      "bytes": 11391
+    },
+    {
+      "path": "spectral-global/audit_postheisenberg_pair_fermionic_reflection_relaxation.md",
+      "sha256": "f8b3e14efd1c3674d0c9b935c8e2616ae50d10ed955898baa5dfbab42fd4ecb6",
+      "git_blob": "0c671b33e4e4c7a659b0182afd6707a174156ec1",
+      "bytes": 5079
+    },
+    {
+      "path": "groth-next/reflection/all-order-reflection-manifest.json",
+      "sha256": "b50c5bcf5d4a4db7c2a1b4c34e4526477e803d7af69bcf749fc6440f80db75b5",
+      "git_blob": "ecf8e5ed19c62b98666e00a27f74716ddf13ac73",
+      "bytes": 1736
+    },
+    {
+      "path": "groth-next/reflection/native_all_order_factorial_fermionic_reflection_relaxation.md",
+      "sha256": "03f1dece660e18a649377cfedb4b6f754303f533272fbfe9ce8e3ef3ccb99e96",
+      "git_blob": "3420c38141736f6d19c2d06640d6c2e15059fd66",
+      "bytes": 7258
+    },
+    {
+      "path": "groth-next/reflection/NativeAllOrderFermionSectorFinite.lean",
+      "sha256": "01567f2f0c9b617c8f47e6c20d06a602cbedeb81f31a5ac9c67aa4b8843b6ed1",
+      "git_blob": "a382f3f0881e62f01a4d56592ad3be1fb906fb5f",
+      "bytes": 1690
+    },
+    {
+      "path": "groth-next/reflection/verify_all_order_fermion_sector.py",
+      "sha256": "078bfaa58eb346b698257c1e22f1c1f7fbb6e5d3c304102c03a196d577591f4e",
+      "git_blob": "0a84ddec55515fffb506b5b98b3f3a9c9dba2d96",
+      "bytes": 3200
+    },
+    {
+      "path": "groth-next/reflection/all-order-finite.txt",
+      "sha256": "9cb510357d07795d54e9ee9351b38441ebd33011097a75c2160ab4d7d4b446ff",
+      "git_blob": "80defd0a5969d53bfff090c9d05e98d532f8ed6e",
+      "bytes": 172
+    },
+    {
+      "path": "groth-next/reflection/all-order-lean.txt",
+      "sha256": "0df44e87017c68390938d903879354dbc3e474220a41204d9262afd280dd1469",
+      "git_blob": "d5f2109c8e0d20989d75d9215ca2415f847e9c2c",
+      "bytes": 590
+    },
+    {
+      "path": "groth-next/reflection/all-order-guard-O.txt",
+      "sha256": "a554cac2404915cb01c3da9820a141fc6768b73e741b813425705f956d25ccd0",
+      "git_blob": "4ce2970d491a2d51b9672afb8dd0c49c4420c294",
+      "bytes": 493
+    },
+    {
+      "path": "groth-next/reflection/all-order-guard-OO.txt",
+      "sha256": "a554cac2404915cb01c3da9820a141fc6768b73e741b813425705f956d25ccd0",
+      "git_blob": "4ce2970d491a2d51b9672afb8dd0c49c4420c294",
+      "bytes": 493
+    },
+    {
+      "path": "groth-next/reflection/all-order-guard-env.txt",
+      "sha256": "a554cac2404915cb01c3da9820a141fc6768b73e741b813425705f956d25ccd0",
+      "git_blob": "4ce2970d491a2d51b9672afb8dd0c49c4420c294",
+      "bytes": 493
+    },
+    {
+      "path": "spectral-global/audit_all_order_factorial_fermionic_reflection_relaxation.md",
+      "sha256": "581290d5404130455d1529b6a8b96cd08ac5aa97746ead94a00064ff19aeae68",
+      "git_blob": "05e1df119ae993e5a2749fdf569ed55bf3809cb6",
+      "bytes": 3873
+    },
+    {
+      "path": "signed-next/full-repeat-manifest.json",
+      "sha256": "f265130c8824a9d19e5b0883bbd06147dd8a6d6a716c083868f07c14d07a0095",
+      "git_blob": "8c2e2368eac9e3f208318b05d9edf5148b73e4c3",
+      "bytes": 1321
+    },
+    {
+      "path": "signed-next/native_infinite_tower_full_marked_repeat_cap_companion.md",
+      "sha256": "8e03ec179fe2cf71eea91185c9b3df83679bb1cafa0b4615063cbfc4d96d3dc6",
+      "git_blob": "787fc3eef39ab3a2599be65f67e224ff42e7b081",
+      "bytes": 12265
+    },
+    {
+      "path": "signed-next/NativeInfiniteTowerMarkedRepeatFinite.lean",
+      "sha256": "c189e3caf23c61c55490cf75d40228d3666871d2a82e940438f313c6a0bf5736",
+      "git_blob": "d0217f5af69003dadd858b232d2df2d5b56ea130",
+      "bytes": 2779
+    },
+    {
+      "path": "signed-next/verify_infinite_tower_full_marked_repeat_cap.py",
+      "sha256": "6115b7b4e0fc257480106e3c883d2dcf6b74c23c252725b147c1c5a42fa2e92f",
+      "git_blob": "122e8f609c982f0c9046406ae60bd8c8acc47f2d",
+      "bytes": 3706
+    },
+    {
+      "path": "signed-next/full-repeat-finite.json",
+      "sha256": "4b56e519ccab8b48b611820f8b18a0fbe537a4c5e3c94699230d5f05ec67f89d",
+      "git_blob": "fd552a9614288252f2b8fffe5a02601ca239fe1d",
+      "bytes": 443
+    },
+    {
+      "path": "signed-next/full-repeat-lean.txt",
+      "sha256": "6e9af731d1a7aaf0af7e7a8a45c5a834ed99321d206433d54c920758f600549d",
+      "git_blob": "1dd80c9ef96f37cc96be2898993a936a0e76201c",
+      "bytes": 698
+    },
+    {
+      "path": "signed-next/full-repeat-guard.txt",
+      "sha256": "d02d4f73eaff707dbfe35d8889ed324332ddc81d9e116d43f8e1fa7629b8300a",
+      "git_blob": "6cad09ff1a9c44928e61d34665cfd1786c711d17",
+      "bytes": 32
+    },
+    {
+      "path": "groth-next/audit_infinite_tower_full_marked_repeat_cap.md",
+      "sha256": "f09c9f599e1697c7c09e17d6989bf6636fbc90bb4fd91dd092980c1f4e747583",
+      "git_blob": "2abe80c8cdb4b1a90a4eb9ac0ea07408e5379454",
+      "bytes": 3310
+    },
+    {
+      "path": "signed-next/infinite-tower-manifest.json",
+      "sha256": "161d6e8bde5af03bcbc55fd8667524ea598f5a04656fe40a58e0d2d45073bc16",
+      "git_blob": "4cc826a6483c91c51faa670a71a6fc0f291fe020",
+      "bytes": 1579
+    },
+    {
+      "path": "signed-next/native_infinite_tower_continuous_action_exact_unitary_obstructions.md",
+      "sha256": "e485b0c04aff7f0780b360e092b72f9c60569977c7f48ffd73d6112c0b2438f5",
+      "git_blob": "4cc91a3aac1bcb6d61c8514fc32c638a0a8f82f3",
+      "bytes": 28880
+    },
+    {
+      "path": "signed-next/NativeInfiniteTowerLacunaryPhaseFinite.lean",
+      "sha256": "fe88148e3774190afb0f11fd4fe6d6a950b108945db646c332497ea69138d19b",
+      "git_blob": "b7e11a41d0e4886ca790579ffa44999d799541b1",
+      "bytes": 3427
+    },
+    {
+      "path": "signed-next/verify_infinite_tower_lacunary_phase_obstructions.py",
+      "sha256": "606e801414feca819a89b63e87a7319faf9729755f6a8d8935082c497e615bc4",
+      "git_blob": "08e606aaae71719e5ae7bc498fb5c5a3160b0571",
+      "bytes": 6903
+    },
+    {
+      "path": "signed-next/infinite-tower-finite.json",
+      "sha256": "cd7ee69bc33c52e2fcd3b6a28b1da12d53a8a4cdb10a7f993b27415bd4f05ac2",
+      "git_blob": "35a44cb5a10fa3ce91f12c45558e6ed172c8e66a",
+      "bytes": 454
+    },
+    {
+      "path": "signed-next/infinite-tower-lean.txt",
+      "sha256": "246daefd6b10b5f1fd90c6216d4ba7973811828b2523e2413b6adcda18995f36",
+      "git_blob": "ce015e23afbb603f031b4f70fe8d95816818f986",
+      "bytes": 841
+    },
+    {
+      "path": "signed-next/infinite-tower-guard.txt",
+      "sha256": "d02d4f73eaff707dbfe35d8889ed324332ddc81d9e116d43f8e1fa7629b8300a",
+      "git_blob": "6cad09ff1a9c44928e61d34665cfd1786c711d17",
+      "bytes": 32
+    },
+    {
+      "path": "groth-next/audit_infinite_tower_continuous_action_obstruction.md",
+      "sha256": "45ace7adebc584d29e389f28b1204e65f209dc2d6e269c51a5664fbd95f288a0",
+      "git_blob": "90443c40ba27b4d0efd4d2b2326c9cc5bd14b8f3",
+      "bytes": 4608
+    },
+    {
+      "path": "groth-next/audit_all_time_coherent_history_reversibility.md",
+      "sha256": "dc963491f1b05ca6bc25a2c12ea2129c603c28e6bd4787b40a416baac05dc7b7",
+      "git_blob": "fbe0118afcccf251481ed7ca8229f721866a3561",
+      "bytes": 4295
+    },
+    {
+      "path": "groth-next/audit_arbitrary_subheisenberg_query_indistinguishability.md",
+      "sha256": "a5564c18d77dc2c62f0fd4575cc8143f0f3a3c2fc3e87f257d0b66911bd426d5",
+      "git_blob": "a177c6426bfef1267e47dc5debfb16306f241b42",
+      "bytes": 3859
+    },
+    {
+      "path": "groth-next/audit_native_rank_linear_heisenberg_aperture.md",
+      "sha256": "c2283e1b4832c208a330e589daeeea4e12615235a4a0fb665a3c5897ee430628",
+      "git_blob": "1334da86c6c051d86271ca7684f949fa9254cb21",
+      "bytes": 2067
+    },
+    {
+      "path": "groth-next/audit_screened_dipole_ward_full_dlr.md",
+      "sha256": "ea1f5dfbd96733743c2b1ba478671d16a221ef3ef0e5fdaf75c95db0ee4853b5",
+      "git_blob": "4c8beb98b1159863f056499e39ae99e3118859bd",
+      "bytes": 5099
+    },
+    {
+      "path": "groth-next/audit_temporal_bell_cycle_cut_synthesis.md",
+      "sha256": "e4afd3f1eec9190902c1ce5b62d1abd2a11d5ba1d1e6efee5ad8054423406cb5",
+      "git_blob": "9ba0c980e6e23d541f7323a7b3e638e2b4727ec3",
+      "bytes": 3986
+    },
+    {
+      "path": "groth-next/audit_hilbert_single_exterior_positive_energy_pin.md",
+      "sha256": "1b1d450d87a40fe7ff86f3da71a95f099dade9715e01f09ff10ccd1995f9340a",
+      "git_blob": "4f10483866e363b5b240453e8b3fc91d97af421b",
+      "bytes": 3671
+    },
+    {
+      "path": "groth-next/audit_general_plateau_and_soft_trace.md",
+      "sha256": "56df6450f3741a0ef6e41a80a88f555a5d622d60417753322bf2c7fdd9dffd84",
+      "git_blob": "038f79755f01caaa167fc6ee03d2b9b512dda29e",
+      "bytes": 5977
+    },
+    {
+      "path": "groth-next/audit_dimension_rotation_secular_compactification.md",
+      "sha256": "6d05fd47b5dcf52d5d7b2637178ef6eb5adbbff01feaa8bb9c65211c83d55e38",
+      "git_blob": "e2408b140a84a004b7e59066d69f2b0c0f835830",
+      "bytes": 4600
+    },
+    {
+      "path": "groth-next/audit_native_screened_trace_resolvent_split_join.md",
+      "sha256": "de1201d65044669e135f7a98d6b8b9d888b0de757b877d23515fd321b040b5f2",
+      "git_blob": "b498bb0eeba06bfb1731b3257cce8c8a3cc0c937",
+      "bytes": 3250
+    },
+    {
+      "path": "groth-next/audit_dimension_echo_full_schur_partition_condensation.md",
+      "sha256": "6c4b4a45100dab17ebfdd370a065b9e220ea0889855df9ba79c8fc31026ea16f",
+      "git_blob": "502c94701dc9e139d1828002682fe832bf33028f",
+      "bytes": 2856
+    },
+    {
+      "path": "groth-next/general_plateau_independent_check.txt",
+      "sha256": "7539fafad527ac6e729f201b85287662cdd05076a171a3dfc9076041c0d7e1fc",
+      "git_blob": "4be88e9b22dbac2515d850a83e3eae65469d630e",
+      "bytes": 83
+    },
+    {
+      "path": "groth-next/relay_checkpoint_20261230.md",
+      "sha256": "7e08ca93def70a490093f42e0954ffd59d2ead61a0292797cb1386ae8077fb3a",
+      "git_blob": "bcf616eb7f08a96621ceca9fe1761a862ced47f3",
+      "bytes": 4868
+    },
+    {
+      "path": "dimension-global/native_single_radius_blaschke_fourier_full_weak_criterion_and_schur_shape.md",
+      "sha256": "e2d92edeb8109765ce5e48a3cfab8a19f19e52704edc99bf9d0821bcfc065ac9",
+      "git_blob": "bd8f530a99987bacbe7013704695d9982790ad7e",
+      "bytes": 24992
+    },
+    {
+      "path": "dimension-global/native_dimension_echo_full_schur_partition_condensation.md",
+      "sha256": "111d1a084cb671a88ce381905d46ffe4d35c2eabeadc1d3578824ce023d929d0",
+      "git_blob": "d357a59e7240291f1d4f51e4d80955e8d08e3ae7",
+      "bytes": 17083
+    },
+    {
+      "path": "dimension-global/native_dimension_rotation_secular_compactification_and_fixed_radius_explosion.md",
+      "sha256": "65817544e4ec8616f3ab4db4da5979e6e446535432fdfd407845a6d040ab2f08",
+      "git_blob": "310d1b932ed2bbbf3cc392e8301f8e20a66fc165",
+      "bytes": 23152
+    },
+    {
+      "path": "dimension-global/verify_dimension_secular_rotation.py",
+      "sha256": "cb684426cec798a62c0f6984bf11705b5166b3fbca750c919fd6e6dd5a543617",
+      "git_blob": "5f2396fe08625e0b468c910d502f5ae3a1a53c24",
+      "bytes": 10364
+    },
+    {
+      "path": "dimension-global/verify_schur_partition_condensation.py",
+      "sha256": "a9b9440d7060238f9559302dc20fc2ce367ec43a550d39f1d22be67fd6fc6a4f",
+      "git_blob": "019a2ed8b96e0db886660b32c335d7bf3ea2ae68",
+      "bytes": 7043
+    },
+    {
+      "path": "dimension-global/NativeSchurPartitionCondensationFinite.lean",
+      "sha256": "5dffa540447a661bb02c5c185dedfa7f70332fdfe803be556336154537246278",
+      "git_blob": "3cb9892529d79a6a3ce36487317ddf33183474ee",
+      "bytes": 3100
+    },
+    {
+      "path": "dimension-global/NativeDimensionSecularRotationFinite.lean",
+      "sha256": "fa831a84620ea2940333e763a509f9bce1ff6303f5e64689c054c56101147ca1",
+      "git_blob": "a7694ea18e423d384b872512538c81e7075c34f4",
+      "bytes": 4535
+    },
+    {
+      "path": "dimension-global/schur-finite.log",
+      "sha256": "6f21967a1e66683814561136cb1d166bdc86cb1fa0fbe9214df88d42b9919cbf",
+      "git_blob": "0a22e7ca481667f389414276d270e8bcdce94352",
+      "bytes": 268
+    },
+    {
+      "path": "dimension-global/finite.log",
+      "sha256": "380e59511aa67feafe6de29be7c7150c79c271266bc7944cc43a8445996cef36",
+      "git_blob": "55a882f88122f3967c041f772ca0cf53cde128c3",
+      "bytes": 365
+    },
+    {
+      "path": "dimension-global/lean.log",
+      "sha256": "ad5d22669142a05691096f89676a95bdade25f6c83969f4dc452d0c03f907a6c",
+      "git_blob": "44715819015d9c5b2691b4f1c9bd5c306c8e355b",
+      "bytes": 846
+    },
+    {
+      "path": "dimension-global/schur-lean.log",
+      "sha256": "27db50254047da276d8e9b96febe9b4d4f22a9645947d352e4b84e640f184f92",
+      "git_blob": "10679f78d19b86ff53aaadbc899c090943178c51",
+      "bytes": 765
+    },
+    {
+      "path": "dimension-global/guard--O.log",
+      "sha256": "bad2881df91f30f41dab149f5bce6f3e769c464e15fb17714148c443cd14e1cd",
+      "git_blob": "932ca502091fadaddce87d2a9dccd768ce3b97a6",
+      "bytes": 349
+    },
+    {
+      "path": "dimension-global/guard--OO.log",
+      "sha256": "bad2881df91f30f41dab149f5bce6f3e769c464e15fb17714148c443cd14e1cd",
+      "git_blob": "932ca502091fadaddce87d2a9dccd768ce3b97a6",
+      "bytes": 349
+    },
+    {
+      "path": "dimension-global/guard-env.log",
+      "sha256": "bad2881df91f30f41dab149f5bce6f3e769c464e15fb17714148c443cd14e1cd",
+      "git_blob": "932ca502091fadaddce87d2a9dccd768ce3b97a6",
+      "bytes": 349
+    },
+    {
+      "path": "dimension-global/guard-negative.log",
+      "sha256": "059850bff8acff117df31e21ecabe227f670f3794b6bda766cb38dc7b5b8571d",
+      "git_blob": "b42d57e419be24cdd6b85109c2c8c8ae5ccf8948",
+      "bytes": 586
+    },
+    {
+      "path": "dimension-global/guards.txt",
+      "sha256": "b53c0c231c189192dc410e8ed7bfac513d2f293f56fcf9d9132b0f564a079364",
+      "git_blob": "430e0f4bb7b1faf592d126999db7436009d579ab",
+      "bytes": 48
+    },
+    {
+      "path": "inverse-global/packet/verify_native_screened_ward_loop.py",
+      "sha256": "116d8fdf8bb2701444593dfbc3de52a8b30e93abb34ae6c8c04188ed8742702e",
+      "git_blob": "d527784e5d5cba0623ef1c2bd4de61766b4bd3b8",
+      "bytes": 5416
+    },
+    {
+      "path": "inverse-global/packet/native_screened_ward_loop_checks_opt.json",
+      "sha256": "a628e905d197b9c524a5565aed565b02ba47841713585efc2d85070299b7a887",
+      "git_blob": "7ece099127f72eab5412eeb6071eee73ae3066af",
+      "bytes": 902
+    },
+    {
+      "path": "inverse-global/packet/native_screened_ward_loop_adverse.txt",
+      "sha256": "6e871ec34d03f41b85ad0ee90774e293b96621ac9f710d27072a2e53322b1028",
+      "git_blob": "c060fea6501b00bb8cf8f6ff4c1380735be68436",
+      "bytes": 256
+    },
+    {
+      "path": "inverse-global/packet/native_screened_ward_loop_lean.txt",
+      "sha256": "a6675ac5a7698884a6718042ac5f3236148409f30d331073e4753f8de0482c5d",
+      "git_blob": "15927f7533cc70455f77b5e1e5b3b612f08e41cc",
+      "bytes": 793
+    },
+    {
+      "path": "inverse-global/packet/native_screened_ward_loop_checks.json",
+      "sha256": "a628e905d197b9c524a5565aed565b02ba47841713585efc2d85070299b7a887",
+      "git_blob": "7ece099127f72eab5412eeb6071eee73ae3066af",
+      "bytes": 902
+    },
+    {
+      "path": "inverse-global/packet/native_screened_ward_trace_and_resolvent_split_join.md",
+      "sha256": "acac04f05b67baef8c7c85d341e5dfee69173c0654c5d25144c01ebe85c5d2b7",
+      "git_blob": "b8d07dfb8ba27757795b880e09271026e130ce20",
+      "bytes": 13655
+    },
+    {
+      "path": "inverse-global/packet/NativeScreenedWardLoopFinite.lean",
+      "sha256": "6a0afc201ceaef7eb548d23245b075663e14d0acce3c28e4c3c1734e430250fe",
+      "git_blob": "dacf0d9f6534d16252964971e093ee69fd1e85ad",
+      "bytes": 1353
+    },
+    {
+      "path": "fundamental-route/exact_low_trace_surgery_and_sharp_discriminant_energy_indistinguishability.md",
+      "sha256": "f3a0c9217f39edf28412ec1c8552c5e507e8238906eb7e1c75b1f778ecec71e8",
+      "git_blob": "64667291a715061291b0ea9c02f7ea1638275bb8",
+      "bytes": 18029
+    },
+    {
+      "path": "fundamental-route/verify_exact_low_trace_surgery.py",
+      "sha256": "47e194a167ce3dd9ece9d37fe955322c4f69b418907cdbbe54dd56e74908cc53",
+      "git_blob": "a7a89c8ad5ece5f981144928231e1b1992aa77af",
+      "bytes": 6512
+    },
+    {
+      "path": "fundamental-route/ExactLowTraceSurgeryFinite.lean",
+      "sha256": "c563349bcf69887587d470eb1e85ea186d4638ae5daa2d4a7f7946c856e61222",
+      "git_blob": "9745a2a96a747604cb95e69d7ba4fb8cfcbd6c1d",
+      "bytes": 3121
+    },
+    {
+      "path": "fundamental-route/surgery-finite.log",
+      "sha256": "e90821f471b1d2b92bbaeac546e5b10f0a96c324d104187a5f7dd95dd62e7d98",
+      "git_blob": "b7a630c45522de49ef43b581f5d3ffc922ebd0c4",
+      "bytes": 439
+    },
+    {
+      "path": "fundamental-route/surgery-lean.log",
+      "sha256": "3732b735af8e8027fd558761662646727ef682b67634c17d04969980d7708987",
+      "git_blob": "0c3bfc0eb9b587f13bfa2551dca962a88626364a",
+      "bytes": 1018
+    },
+    {
+      "path": "gaussian-frontier/packet/native_pressure_saturation_intensity_loss_and_canonical_band_divergence.md",
+      "sha256": "e3f7aed5301eac1da19ec3655237a91f8a538cfc570d1cf01573b92bc2b23e54",
+      "git_blob": "19b7f67e94b18fc143e1fd185dbfc1ea733c2fa6",
+      "bytes": 18499
+    },
+    {
+      "path": "pairs-live/native_every_plateau_test_forced_unmatched_signed_variation.md",
+      "sha256": "34254cfdce03f206412af0337cfdbbf34c37c2b4afda2ddbe1388a9a12f3cd73",
+      "git_blob": "88f0064ddf9dd9ea0403181b3a01f1d2df17caa1",
+      "bytes": 13798
+    },
+    {
+      "path": "pairs-live/NativeEveryPlateauVariationFinite.lean",
+      "sha256": "c3f3db0f278d3d5b068fde889b335364853e2195328b083bdb120b81288280d6",
+      "git_blob": "096cf96545a339c699d8a03d9db461e0905959cd",
+      "bytes": 2182
+    },
+    {
+      "path": "pairs-live/verify_every_plateau_test_forced_variation.py",
+      "sha256": "5ab5e5025b9ecae48e9d3cd649d101d0cc2ec0c1833b58619933c2ed2821233c",
+      "git_blob": "d12940e56148eea44430d4b007595148d90cc931",
+      "bytes": 2873
+    },
+    {
+      "path": "pairs-live/every-plateau-finite.json",
+      "sha256": "6afd2c72c1e5e7e5759f9bd32efc30637ce38f4481e9e7a11b9294f7e842004f",
+      "git_blob": "6c3f17d50a6d3ec1a04a8f38ae1617ba742fe903",
+      "bytes": 478
+    },
+    {
+      "path": "pairs-live/every-plateau-lean.txt",
+      "sha256": "eb4b94833c257b0b8569546a274a5bb4646d6fb10f1a0be23be8b0223bde14f0",
+      "git_blob": "af6176a6b7faef0996f56e55dbdea562f61fecc0",
+      "bytes": 532
+    },
+    {
+      "path": "groth-restart/audit_exact_low_trace_surgery_and_sharp_discriminant_energy_indistinguishability.md",
+      "sha256": "9cf3f21644b7d055b7a2713c5aa7c4a3492d15db03deb101c6f1f568cf74b31d",
+      "git_blob": "6461a41f4ecd33b3e60dbf6fcdb135f917f136fd",
+      "bytes": 3503
+    },
+    {
+      "path": "groth-restart/audit_pressure_saturation_intensity_loss_and_canonical_band_divergence.md",
+      "sha256": "d1665ecd453f6c261f289b501c153c48c237e12502e4e123dd664ad14570352c",
+      "git_blob": "c6a0dc5a8a3e002f724ca14e58c31e320f97443c",
+      "bytes": 4092
+    }
+  ]
+}

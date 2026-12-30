@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/2405303300ef/dimension-global/verify_dimension_secular_rotation.py", line 205, in <module>
+    if __name__=='__main__': main()
+                             ^^^^^^
+  File "/workspace/scratch/2405303300ef/dimension-global/verify_dimension_secular_rotation.py", line 198, in main
+    assert sum(max(v,0) for v in (1,2,-1)) == sum(max(-v,0) for v in (1,2,-1)), "deliberate nonzero-mean corruption"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: deliberate nonzero-mean corruption
