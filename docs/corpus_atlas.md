@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**3392 maintained proof notes; 10 topic views; 2412 core claim IDs.**
+**3394 maintained proof notes; 10 topic views; 2413 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 2341 |
+| proved | 2342 |
 | refuted | 1 |
 | verification-pending | 4 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 3190 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 3192 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -937,6 +937,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Exact native pure-primitive zero divisor and uniform sharp-count reconstruction](../mathematics/fixed-map/native_exact_pure_primitive_zero_divisor_sharp_count.md) | `BGS-TRACE-1237` (proved) |
 | [Exact zero quantum modulus pressure via the actual all-twist unitary return transfer](../mathematics/fixed-map/native_exact_quantum_modulus_pressure_zero_bloch_transfer.md) | `BGS-TRACE-1249` (proved) |
 | [An exact, clock-independent signed short pulse for the unmarked pin, with sharp full-channel cost](../mathematics/fixed-map/native_exact_short_pulse_signed_pin_transfer_and_sharp_channel_cost.md) | Consult proof and full ledger |
+| [Exact signed difference-level coproduct, invariant Bell erasure and relative interaction obstruction](../mathematics/fixed-map/native_exact_signed_difference_level_coproduct_and_bell_erasure.md) | Consult proof and full ledger |
 | [Actual exact stationary quantum norm gap and occupancy-free near-pair classical rigidity](../mathematics/fixed-map/native_exact_stationary_collective_root_gap_and_quantitative_near_pair_rigidity.md) | `BGS-TRACE-1296` (proved) |
 | [Exact absorption-or-transparency dichotomy for the true chronological quantum packet cocycle](../mathematics/fixed-map/native_exact_subshift_absorption_or_transparent_packet_splitting.md) | Consult proof and full ledger |
 | [A uniform one-step quantum norm gap for every exact total Weyl character](../mathematics/fixed-map/native_exact_total_character_quantum_uniform_log_gap.md) | `BGS-TRACE-2048` (proved) |
@@ -3130,6 +3131,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [BGS-TRACE-2473: Literal actual four-image phase rigidity and global selected near-equal-directed branch-mismatch cancellation on linear canonical clocks](../mathematics/fixed-map/registration_trace_2473.md) | `BGS-TRACE-2473` (proved) |
 | [BGS-TRACE-2474: Canonical additive theta Cartan multiplication: exponential coisometry and actual nonzero-kick fixed-time operator-norm nonintertwining](../mathematics/fixed-map/registration_trace_2474.md) | `BGS-TRACE-2474` (proved) |
 | [BGS-TRACE-2475: Exact global additive quantum-level center-relative coproduct with fully interacting dynamics and complete finite twisted deck trace decomposition](../mathematics/fixed-map/registration_trace_2475.md) | `BGS-TRACE-2475` (proved) |
+| [BGS-TRACE-2476: Exact signed difference-level center-relative coproduct, invariant Bell erasure and actual relative interaction obstruction](../mathematics/fixed-map/registration_trace_2476.md) | `BGS-TRACE-2476` (proved) |
 | [Finite-jet interpolation at the literal map: all prescribed short trace data can survive](../mathematics/fixed-map/relative_primitive_actions_preserve_native_jets_20261211.md) | `BGS-TRACE-493` (proved) |
 | [Residual-125 packets and uniform second-order splitting](../mathematics/fixed-map/residual125_uniform_splitting.md) | Consult proof and full ledger |
 | [Residual-25 affine-return discriminator](../mathematics/fixed-map/residual25_affine_dictionary.md) | Consult proof and full ledger |

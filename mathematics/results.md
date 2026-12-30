@@ -1,5 +1,12 @@
 # Theorem families and their limits
 
+## 2026-12-30: Exact signed difference-level coproduct, invariant Bell erasure and relative interaction
+
+- **BGS-TRACE-2476 (proved):** [Exact signed difference-level center-relative coproduct, invariant Bell erasure and actual relative interaction obstruction](../mathematics/fixed-map/registration_trace_2476.md). For any original odd levels N>M>0 at literal fixed coupling, use ordinary real half-phase signed Weyl on geometric X_n, conjugation at the same coordinate, h=gcd(N,M), a=M/h,b=N/h,kappa=b-a,K=N-M=h kappa and R=h a b kappa=NMK/h². Exact signed weighted isogeny for F=diag(N,-M), center difference level K and negative relative level -R; explicit finite isometry of all source tensor states into auxiliary signed ordinary comb (even and negative auxiliary, not original even dynamics). Exact signed comb phases and full correlated physical generator/bare dynamics intertwine actual U_N tensor conjugate U_M and yield exact cross-level trace identity at EVERY integer clock; K=0 same-level case excluded. For coprime odd N,M, including adjacent odd N,N-2, exact invariant Bell encoding with center marginal maximally mixed and P(B tensor I)P=(Tr B/K)P, no logical center information. Quantitative normalized HS product leakage/relative Bell cancellation; conditional trace error rates are sufficient upper bounds only, not a necessity for signed sums or an actual approximation. For each fixed nonzero Fourier label the actual logical relative Weyl law tends to Haar with vanishing nonzero moments exactly eventually; along N-M fixed, normalized single-mode difference singular law tends to 2|sin(Theta/2)|, no density-one low-relative-action cancellation. Exact centered full Hamiltonian normalized HS square on code (N²+M²) sum_{d nonzero}|g_d|², centered center-only compression scalar in coprime case. Generator statement only, no fixed-time/Heisenberg exponential bound, no adjacent dimension trace continuity/recursion, no same-level K=0 continuation, no actual cross-echo evaluation or J2/BGS closure.
+
+Independent reviews: [evidence/research/grothendieck_native_signed_coproduct_2476_20261230](../evidence/research/grothendieck_native_signed_coproduct_2476_20261230/README.md).
+
+
 ## 2026-12-30: Exact additive center-relative interacting coproduct and complete twisted deck trace decomposition
 
 - **BGS-TRACE-2475 (proved):** [Exact global additive quantum-level center-relative coproduct with fully interacting dynamics and complete finite twisted deck trace decomposition](../mathematics/fixed-map/registration_trace_2475.md). For any fixed r≥2 positive odd source levels n_i, K=sum n_i and F=diag(n_i), explicit integer weighted isogeny A with center column ones and D=A^T F A=diag(K,d_1,...,d_{r-1}), relative d_k=S_k n_{k+1} S_{k+1}/gcd(S_k,n_{k+1})² positive even integer. Exact parity and weighted symplectic line multipliers. There is a finite isometry J to the auxiliary ordinary comb tensor levels d_a (even levels auxiliary only, no original physical even family), with exact grid range and joint Weyl covariance; full correlated actual kick and auxiliary bare dynamics intertwine original tensor U exactly up to the stated scalar convention. This gives exact trace at ALL clocks, no phase average or asymptotic truncation. For equal source levels n_i=N, d=(rN,2N,6N,...,r(r-1)N), Delta=|det A|=r!. The ordinary interacting generator is explicitly not asymptotically decoupled on the full auxiliary space (exact positive normalized HS correction), and the equal odd triple center-only generator has exact positive compressed range leakage; not a full fixed-time exponent comparison. Complete abelian deck group of order Delta² gives exact finite Fourier projector for zero-twist J range, exact twisted standard comb character sectors with explicit bare twist permutation and interacting same physical generator covariance, and full auxiliary all-clock trace decomposition over returned source-sector products. For equal N the (r!)² sectors are constant in N and clock; exact zero-twist coefficient gives product_i Tr U_{n_i}^m (positive shores only). Modulus yields |p_m|² in equal pair, or appropriate 2/3 power for equal odd triple. Relative modes and all nonlinear phases are retained; no independent Haar averaging, no scalar relative-vacuum reduction or separate interacting trace evaluation, no signed conjugate theorem here, no J2 or BGS weak Sine2 conclusion.
@@ -1739,7 +1746,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2412 registered claims: 2341 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2413 registered claims: 2342 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1906,7 +1913,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (2302 claims)
+### TRACE family (2303 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -4212,5 +4219,6 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2473` | **PROVED** | Literal actual four-image phase rigidity and global selected near-equal-directed branch-mismatch cancellation on linear canonical clocks |
 | `BGS-TRACE-2474` | **PROVED** | Canonical additive theta Cartan multiplication: exponential coisometry and actual nonzero-kick fixed-time operator-norm nonintertwining |
 | `BGS-TRACE-2475` | **PROVED** | Exact global additive quantum-level center-relative coproduct with fully interacting dynamics and complete finite twisted deck trace decomposition |
+| `BGS-TRACE-2476` | **PROVED** | Exact signed difference-level center-relative coproduct, invariant Bell erasure and actual relative interaction obstruction |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

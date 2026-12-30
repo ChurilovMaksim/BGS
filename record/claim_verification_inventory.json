@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "4ed52fd17eeee228203a5dde059f0ba2e34039c3",
+  "source_blob_sha": "f7c7bf0d8a72c1d088bc37b714a8873153f2a1db",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -96767,6 +96767,50 @@
         "evidence": 20,
         "verifiers": 2,
         "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2476",
+      "title": "Exact signed difference-level center-relative coproduct, invariant Bell erasure and actual relative interaction obstruction",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For any original odd levels N>M>0 at literal fixed coupling, use ordinary real half-phase signed Weyl on geometric X_n, conjugation at the same coordinate, h=gcd(N,M), a=M/h,b=N/h,kappa=b-a,K=N-M=h kappa and R=h a b kappa=NMK/h². Exact signed weighted isogeny for F=diag(N,-M), center difference level K and negative relative level -R; explicit finite isometry of all source tensor states into auxiliary signed ordinary comb (even and negative auxiliary, not original even dynamics). Exact signed comb phases and full correlated physical generator/bare dynamics intertwine actual U_N tensor conjugate U_M and yield exact cross-level trace identity at EVERY integer clock; K=0 same-level case excluded. For coprime odd N,M, including adjacent odd N,N-2, exact invariant Bell encoding with center marginal maximally mixed and P(B tensor I)P=(Tr B/K)P, no logical center information. Quantitative normalized HS product leakage/relative Bell cancellation; conditional trace error rates are sufficient upper bounds only, not a necessity for signed sums or an actual approximation. For each fixed nonzero Fourier label the actual logical relative Weyl law tends to Haar with vanishing nonzero moments exactly eventually; along N-M fixed, normalized single-mode difference singular law tends to 2|sin(Theta/2)|, no density-one low-relative-action cancellation. Exact centered full Hamiltonian normalized HS square on code (N²+M²) sum_{d nonzero}|g_d|², centered center-only compression scalar in coprime case. Generator statement only, no fixed-time/Heisenberg exponential bound, no adjacent dimension trace continuity/recursion, no same-level K=0 continuation, no actual cross-echo evaluation or J2/BGS closure.",
+      "evidence": [
+        "evidence/research/grothendieck_native_signed_coproduct_2476_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_native_signed_coproduct_2476_20261230/finite_replay.json",
+        "evidence/research/grothendieck_native_signed_coproduct_2476_20261230/canonical_render.json",
+        "evidence/research/grothendieck_native_signed_coproduct_2476_20261230/README.md",
+        "evidence/research/grothendieck_native_signed_coproduct_2476_20261230/audits/audit_exact_signed_difference_level_coproduct_bell_erasure.md",
+        "evidence/research/grothendieck_native_signed_coproduct_2476_20261230/audits/independent_signed_difference_level_source_audit.md",
+        "evidence/research/grothendieck_native_signed_coproduct_2476_20261230/packets/finite-recovered.json",
+        "evidence/research/grothendieck_native_signed_coproduct_2476_20261230/packets/guard-recovered.json",
+        "evidence/research/grothendieck_native_signed_coproduct_2476_20261230/packets/lean-recovered.log",
+        "evidence/research/grothendieck_native_signed_coproduct_2476_20261230/packets/manifest-recovered-final.json",
+        "evidence/research/grothendieck_native_signed_coproduct_2476_20261230/packets/manifest-recovered.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_signed_difference_level_coproduct.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeSignedDifferenceLevelCoproductFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 11,
+        "verifiers": 1,
+        "formalization": 1
       },
       "methods": [
         "analytic_proof",
