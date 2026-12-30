@@ -1,0 +1,7 @@
+# Attribution addendum: exact previously known infinite-lattice heated kernel
+
+Independent priority check: Makoto Katori and Hideki Tanemura, *Non-Equilibrium Dynamics of Dyson's Model with an Infinite Number of Particles*, [arXiv:0812.4108v3](https://arxiv.org/pdf/0812.4108v3), Eq. (1.5), printed p.4 / PDF index 3, Theorem 2.2 printed p.7 / PDF index 6, proof §4.3 printed pp.20–21 / PDF indices 19–20. The primary PDF was checked directly. Their Eq. (1.5) gives the full multitime lattice-start Dyson kernel on the line. At equal microscopic time $s=t$, writing $k=2\pi v$ and using the theta series in their Eq. (1.6), it becomes
+\[
+ \sum_{r\in\mathbb Z} e^{2\pi i r x}e^{-2\pi^2s r^2}\int_{-1/2}^{1/2} e^{2\pi iv(y-x)}e^{4\pi^2srv}\,dv.
+\]
+Relabel $r\mapsto-r$ to identify this with the transpose of Eq. (13) of the circular slow-diffeomorphism/Bragg source. Transposition does not change equal-time determinantal correlations. Their proof of Eq. (1.7), printed p.21, already displays the $O(1/s)$ relaxation bound with the same leading first-harmonic exponential expression. Thus the exact diagonal coefficient $a_1(s)=(1-e^{-4\pi^2s})/(4\pi^2s)$ is directly contained in the known lattice kernel. No priority claim is made for the infinite-lattice kernel or that coefficient. The circular finite-period passage, rooted Bragg witness, slow-diffeomorphism comparison with actual native-prefix crystal, and the actual native heat transfer/shoulder bounds in the companion retain their stated scopes.

@@ -1,0 +1,134 @@
+{
+  "scope": "Exact original evidence files retained; explicit AST-equivalent assert to RuntimeError guards and canonical same-directory verifier import; no mathematical predicate or numerical computation changed.",
+  "adaptations": [
+    {
+      "tag": "fixed-echo-verify_native_fixed_difference_echo",
+      "original": "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/packets/fixed-echo-verify_native_fixed_difference_echo-original-verify_native_fixed_difference_echo.py.txt",
+      "original_sha256": "6ea2b5945974df9bf3a64211a5396c6d2de3dd6486e7f40ae2339d6edf10e7ad",
+      "maintained": "computations/verification/verify_native_fixed_difference_echo.py",
+      "maintained_sha256": "5856833d77d2eadf906b16c5c054d178185e5dfb301ce3c38af3a3938c0237ce",
+      "kind": "sibling",
+      "changes": [
+        {
+          "kind": "canonical_same_directory_import",
+          "old": "str(Path(__file__).resolve().parents[1]/'signed-coproduct-recovered')",
+          "new": "str(Path(__file__).resolve().parent)"
+        }
+      ]
+    },
+    {
+      "tag": "wide-verify_native_wide_ratio_heat",
+      "original": "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/packets/wide-verify_native_wide_ratio_heat-original-verify_native_wide_ratio_heat.py.txt",
+      "original_sha256": "741e87a217ebce3fde4982cfe9844c8f5c8cd8e89e1a44fcbadf00808256ec5e",
+      "maintained": "computations/verification/verify_native_wide_ratio_heat.py",
+      "maintained_sha256": "741e87a217ebce3fde4982cfe9844c8f5c8cd8e89e1a44fcbadf00808256ec5e",
+      "kind": "guarded",
+      "changes": []
+    },
+    {
+      "tag": "cmv-depth-replay_native_gaussian_seed_depth",
+      "original": "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/packets/cmv-depth-replay_native_gaussian_seed_depth-original-replay_native_gaussian_seed_depth.py.txt",
+      "original_sha256": "c44a9d6c8589e6150cf5adf7c3b454dc13915e49161a2ad874038f09a43d7a79",
+      "maintained": "computations/verification/verify_replay_native_gaussian_seed_depth.py",
+      "maintained_sha256": "d89f71c4c3f1fefe501ed274f4db5a338824cc19a27e114ec5e26e1a2ce1e1b8",
+      "kind": "explicit",
+      "changes": [
+        {
+          "kind": "assert_AST_to_explicit_runtime_error",
+          "count": 11,
+          "original_bytes_retained": true
+        },
+        {
+          "kind": "optimizer_refusal"
+        }
+      ]
+    },
+    {
+      "tag": "cmv-depth-replay_adaptive_backward_current_state",
+      "original": "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/packets/cmv-depth-replay_adaptive_backward_current_state-original-replay_adaptive_backward_current_state.py.txt",
+      "original_sha256": "2efbea2d1c8e16f9cbd0621eabfbc879d82b2b71912724cde48b0969a2d50ed0",
+      "maintained": "computations/verification/verify_replay_adaptive_backward_current_state.py",
+      "maintained_sha256": "bf13acbd7e0a408834e840d6b3ed1c0c29379ce67bcb0192c32a8c612c4031df",
+      "kind": "explicit",
+      "changes": [
+        {
+          "kind": "assert_AST_to_explicit_runtime_error",
+          "count": 3,
+          "original_bytes_retained": true
+        },
+        {
+          "kind": "optimizer_refusal"
+        }
+      ]
+    },
+    {
+      "tag": "mask-verify_native_coherent_mask_deletion",
+      "original": "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/packets/mask-verify_native_coherent_mask_deletion-original-verify_native_coherent_mask_deletion.py.txt",
+      "original_sha256": "b44cf0048f2a1b183942e7d7b1fde564f49d0717c2f93f9328e8bb3ea6b828de",
+      "maintained": "computations/verification/verify_native_coherent_mask_deletion.py",
+      "maintained_sha256": "e8dc1569f42822533eb19f84089add4a9734519e60ab5e5725c87928816ffc38",
+      "kind": "sibling",
+      "changes": [
+        {
+          "kind": "canonical_same_directory_import",
+          "old": "str(Path(__file__).resolve().parents[1]/'signed-coproduct-recovered')",
+          "new": "str(Path(__file__).resolve().parent)"
+        }
+      ]
+    },
+    {
+      "tag": "calendar-finite_heated_two_single_check",
+      "original": "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/packets/calendar-finite_heated_two_single_check-original-finite-heated-two-single-check.py.txt",
+      "original_sha256": "54ae6358c66176a78c14deecd745861b92730599b938bfe52182b628eea9523b",
+      "maintained": "computations/verification/verify_finite_heated_two_single_check.py",
+      "maintained_sha256": "2101be73aa6f287354b47114899b6614c2c63554326201429e89a9792a826ced",
+      "kind": "explicit",
+      "changes": [
+        {
+          "kind": "assert_AST_to_explicit_runtime_error",
+          "count": 11,
+          "original_bytes_retained": true
+        },
+        {
+          "kind": "optimizer_refusal"
+        }
+      ]
+    },
+    {
+      "tag": "slow-replay_heat_diffeomorphism_bragg",
+      "original": "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/packets/slow-replay_heat_diffeomorphism_bragg-original-replay_heat_diffeomorphism_bragg.py.txt",
+      "original_sha256": "ef131a075177d0b7e525f201553237dd99f279efe10f72a09f99e23e3e0958a5",
+      "maintained": "computations/verification/verify_replay_heat_diffeomorphism_bragg.py",
+      "maintained_sha256": "6995176bc60c0b3ca772bdfecdca0db19d6f7d65c7d505f57e8d397a59fa2b42",
+      "kind": "explicit",
+      "changes": [
+        {
+          "kind": "assert_AST_to_explicit_runtime_error",
+          "count": 6,
+          "original_bytes_retained": true
+        },
+        {
+          "kind": "optimizer_refusal"
+        }
+      ]
+    },
+    {
+      "tag": "slow-replay_heat_low_charge_shoulder",
+      "original": "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/packets/slow-replay_heat_low_charge_shoulder-original-replay_heat_low_charge_shoulder.py.txt",
+      "original_sha256": "f0c80e701e50e2ca394c62d65aecb74670c18220292d907c574eb67262de8508",
+      "maintained": "computations/verification/verify_replay_heat_low_charge_shoulder.py",
+      "maintained_sha256": "94c92fa4fe1d56c89332c5f536ba578383e8fb6dc9c12245b88e2e0691ca6669",
+      "kind": "explicit",
+      "changes": [
+        {
+          "kind": "assert_AST_to_explicit_runtime_error",
+          "count": 1,
+          "original_bytes_retained": true
+        },
+        {
+          "kind": "optimizer_refusal"
+        }
+      ]
+    }
+  ]
+}

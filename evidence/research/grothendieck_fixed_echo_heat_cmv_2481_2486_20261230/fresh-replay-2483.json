@@ -1,0 +1,152 @@
+[
+  {
+    "claim": "BGS-TRACE-2483",
+    "path": "computations/verification/verify_replay_native_gaussian_seed_depth.py",
+    "sha256": "d89f71c4c3f1fefe501ed274f4db5a338824cc19a27e114ec5e26e1a2ce1e1b8",
+    "mode": "positive-normal-cmv-depth-replay_native_gaussian_seed_depth",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"scope\": \"finite deterministic synthetic supports, exact rational subset/cumulant checks and numerical Gram/Verblunsky identities, not native asymptotic verification\",\n  \"exact\": {\n    \"exact_subset_Gram_cases\": 18,\n    \"exact_covariance_fourth_expansion_cases\": 8\n  },\n  \"numerical\": [\n    {\n      \"N\": 11,\n      \"checks\": [\n        {\n          \"j\": 1,\n          \"reflection_Gram_error\": 1.1102230246251565e-16,\n          \"logsum_upper_slack\": 0.4259160787355849\n        },\n        {\n          \"j\": 2,\n          \"reflection_Gram_error\": 1.1102230246251565e-16,\n          \"logsum_upper_slack\": 0.7541567286411157\n        },\n        {\n          \"j\": 5,\n          \"reflection_Gram_error\": 1.1102230246251565e-16,\n          \"logsum_upper_slack\": 1.1248294848279126\n        },\n        {\n          \"j\": 8,\n          \"reflection_Gram_error\": 0.0,\n          \"logsum_upper_slack\": 0.8955063429015713\n        },\n        {\n          \"j\": 11,\n          \"reflection_Gram_error\": 8.881784197001252e-15,\n          \"logsum_upper_slack\": 0.0\n        }\n      ],\n      \"endpoint_budget_error\": 7.105427357601002e-15,\n      \"entropy_correction_over_N\": 0.4259160787355847\n    },\n    {\n      \"N\": 31,\n      \"checks\": [\n        {\n          \"j\": 1,\n          \"reflection_Gram_error\": 2.2204460492503136e-16,\n          \"logsum_upper_slack\": 0.7191692658754322\n        },\n        {\n          \"j\": 2,\n          \"reflection_Gram_error\": 1.940721888749053e-16,\n          \"logsum_upper_slack\": 1.4348138558676207\n        },\n        {\n          \"j\": 7,\n          \"reflection_Gram_error\": 1.7763568394002505e-15,\n          \"logsum_upper_slack\": 4.678723471582428\n        },\n        {\n          \"j\": 15,\n          \"reflection_Gram_error\": 5.773159728050814e-15,\n          \"logsum_upper_slack\": 8.00083651236486\n        },\n        {\n          \"j\": 24,\n          \"reflection_Gram_error\": 2.1316282072803006e-14,\n          \"logsum_upper_slack\": 8.408714324405185\n        },\n        {\n          \"j\": 31,\n          \"reflection_Gram_error\": 3.623767952376511e-13,\n          \"logsum_upper_slack\": -1.2434497875801753e-13\n        }\n      ],\n      \"endpoint_budget_error\": 2.5579538487363607e-13,\n      \"entropy_correction_over_N\": 0.7191692658754327\n    },\n    {\n      \"N\": 81,\n      \"checks\": [\n        {\n          \"j\": 1,\n          \"reflection_Gram_error\": 0.0,\n          \"logsum_upper_slack\": 0.6037776920847001\n        },\n        {\n          \"j\": 2,\n          \"reflection_Gram_error\": 2.42861286636753e-17,\n          \"logsum_upper_slack\": 1.180036112541014\n        },\n        {\n          \"j\": 20,\n          \"reflection_Gram_error\": 2.220446049250313e-15,\n          \"logsum_upper_slack\": 9.265640953999254\n        },\n        {\n          \"j\": 40,\n          \"reflection_Gram_error\": 1.7763568394002505e-15,\n          \"logsum_upper_slack\": 13.334684264640256\n        },\n        {\n          \"j\": 64,\n          \"reflection_Gram_error\": 7.105427357601002e-14,\n          \"logsum_upper_slack\": 11.308858901825207\n        },\n        {\n          \"j\": 81,\n          \"reflection_Gram_error\": 4.263256414560601e-13,\n          \"logsum_upper_slack\": -5.684341886080802e-14\n        }\n      ],\n      \"endpoint_budget_error\": 3.979039320256561e-13,\n      \"entropy_correction_over_N\": 0.6037776920846998\n    },\n    {\n      \"N\": 161,\n      \"checks\": [\n        {\n          \"j\": 1,\n          \"reflection_Gram_error\": 2.2204460492503128e-16,\n          \"logsum_upper_slack\": 0.49098920440935545\n        },\n        {\n          \"j\": 2,\n          \"reflection_Gram_error\": 2.636779683484747e-16,\n          \"logsum_upper_slack\": 0.9773801351027491\n        },\n        {\n          \"j\": 40,\n          \"reflection_Gram_error\": 7.993605777301127e-15,\n          \"logsum_upper_slack\": 15.47561631791725\n        },\n        {\n          \"j\": 80,\n          \"reflection_Gram_error\": 4.263256414560601e-14,\n          \"logsum_upper_slack\": 23.456579408463693\n        },\n        {\n          \"j\": 128,\n          \"reflection_Gram_error\": 1.4921397450962104e-13,\n          \"logsum_upper_slack\": 18.855145241077423\n        },\n        {\n          \"j\": 161,\n          \"reflection_Gram_error\": 1.5631940186722204e-13,\n          \"logsum_upper_slack\": 1.4210854715202004e-14\n        }\n      ],\n      \"endpoint_budget_error\": 2.2737367544323206e-13,\n      \"entropy_correction_over_N\": 0.490989204409356\n    }\n  ]\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2483",
+    "path": "computations/verification/verify_replay_native_gaussian_seed_depth.py",
+    "sha256": "d89f71c4c3f1fefe501ed274f4db5a338824cc19a27e114ec5e26e1a2ce1e1b8",
+    "mode": "positive-repeat-cmv-depth-replay_native_gaussian_seed_depth",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"scope\": \"finite deterministic synthetic supports, exact rational subset/cumulant checks and numerical Gram/Verblunsky identities, not native asymptotic verification\",\n  \"exact\": {\n    \"exact_subset_Gram_cases\": 18,\n    \"exact_covariance_fourth_expansion_cases\": 8\n  },\n  \"numerical\": [\n    {\n      \"N\": 11,\n      \"checks\": [\n        {\n          \"j\": 1,\n          \"reflection_Gram_error\": 1.1102230246251565e-16,\n          \"logsum_upper_slack\": 0.4259160787355849\n        },\n        {\n          \"j\": 2,\n          \"reflection_Gram_error\": 1.1102230246251565e-16,\n          \"logsum_upper_slack\": 0.7541567286411157\n        },\n        {\n          \"j\": 5,\n          \"reflection_Gram_error\": 1.1102230246251565e-16,\n          \"logsum_upper_slack\": 1.1248294848279126\n        },\n        {\n          \"j\": 8,\n          \"reflection_Gram_error\": 0.0,\n          \"logsum_upper_slack\": 0.8955063429015713\n        },\n        {\n          \"j\": 11,\n          \"reflection_Gram_error\": 8.881784197001252e-15,\n          \"logsum_upper_slack\": 0.0\n        }\n      ],\n      \"endpoint_budget_error\": 7.105427357601002e-15,\n      \"entropy_correction_over_N\": 0.4259160787355847\n    },\n    {\n      \"N\": 31,\n      \"checks\": [\n        {\n          \"j\": 1,\n          \"reflection_Gram_error\": 2.2204460492503136e-16,\n          \"logsum_upper_slack\": 0.7191692658754322\n        },\n        {\n          \"j\": 2,\n          \"reflection_Gram_error\": 1.940721888749053e-16,\n          \"logsum_upper_slack\": 1.4348138558676207\n        },\n        {\n          \"j\": 7,\n          \"reflection_Gram_error\": 1.7763568394002505e-15,\n          \"logsum_upper_slack\": 4.678723471582428\n        },\n        {\n          \"j\": 15,\n          \"reflection_Gram_error\": 5.773159728050814e-15,\n          \"logsum_upper_slack\": 8.00083651236486\n        },\n        {\n          \"j\": 24,\n          \"reflection_Gram_error\": 2.1316282072803006e-14,\n          \"logsum_upper_slack\": 8.408714324405185\n        },\n        {\n          \"j\": 31,\n          \"reflection_Gram_error\": 3.623767952376511e-13,\n          \"logsum_upper_slack\": -1.2434497875801753e-13\n        }\n      ],\n      \"endpoint_budget_error\": 2.5579538487363607e-13,\n      \"entropy_correction_over_N\": 0.7191692658754327\n    },\n    {\n      \"N\": 81,\n      \"checks\": [\n        {\n          \"j\": 1,\n          \"reflection_Gram_error\": 0.0,\n          \"logsum_upper_slack\": 0.6037776920847001\n        },\n        {\n          \"j\": 2,\n          \"reflection_Gram_error\": 2.42861286636753e-17,\n          \"logsum_upper_slack\": 1.180036112541014\n        },\n        {\n          \"j\": 20,\n          \"reflection_Gram_error\": 2.220446049250313e-15,\n          \"logsum_upper_slack\": 9.265640953999254\n        },\n        {\n          \"j\": 40,\n          \"reflection_Gram_error\": 1.7763568394002505e-15,\n          \"logsum_upper_slack\": 13.334684264640256\n        },\n        {\n          \"j\": 64,\n          \"reflection_Gram_error\": 7.105427357601002e-14,\n          \"logsum_upper_slack\": 11.308858901825207\n        },\n        {\n          \"j\": 81,\n          \"reflection_Gram_error\": 4.263256414560601e-13,\n          \"logsum_upper_slack\": -5.684341886080802e-14\n        }\n      ],\n      \"endpoint_budget_error\": 3.979039320256561e-13,\n      \"entropy_correction_over_N\": 0.6037776920846998\n    },\n    {\n      \"N\": 161,\n      \"checks\": [\n        {\n          \"j\": 1,\n          \"reflection_Gram_error\": 2.2204460492503128e-16,\n          \"logsum_upper_slack\": 0.49098920440935545\n        },\n        {\n          \"j\": 2,\n          \"reflection_Gram_error\": 2.636779683484747e-16,\n          \"logsum_upper_slack\": 0.9773801351027491\n        },\n        {\n          \"j\": 40,\n          \"reflection_Gram_error\": 7.993605777301127e-15,\n          \"logsum_upper_slack\": 15.47561631791725\n        },\n        {\n          \"j\": 80,\n          \"reflection_Gram_error\": 4.263256414560601e-14,\n          \"logsum_upper_slack\": 23.456579408463693\n        },\n        {\n          \"j\": 128,\n          \"reflection_Gram_error\": 1.4921397450962104e-13,\n          \"logsum_upper_slack\": 18.855145241077423\n        },\n        {\n          \"j\": 161,\n          \"reflection_Gram_error\": 1.5631940186722204e-13,\n          \"logsum_upper_slack\": 1.4210854715202004e-14\n        }\n      ],\n      \"endpoint_budget_error\": 2.2737367544323206e-13,\n      \"entropy_correction_over_N\": 0.490989204409356\n    }\n  ]\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2483",
+    "path": "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/packets/cmv-depth-replay_native_gaussian_seed_depth-original-replay_native_gaussian_seed_depth.py.txt",
+    "sha256": "c44a9d6c8589e6150cf5adf7c3b454dc13915e49161a2ad874038f09a43d7a79",
+    "mode": "original-normal-cmv-depth-replay_native_gaussian_seed_depth",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"scope\": \"finite deterministic synthetic supports, exact rational subset/cumulant checks and numerical Gram/Verblunsky identities, not native asymptotic verification\",\n  \"exact\": {\n    \"exact_subset_Gram_cases\": 18,\n    \"exact_covariance_fourth_expansion_cases\": 8\n  },\n  \"numerical\": [\n    {\n      \"N\": 11,\n      \"checks\": [\n        {\n          \"j\": 1,\n          \"reflection_Gram_error\": 1.1102230246251565e-16,\n          \"logsum_upper_slack\": 0.4259160787355849\n        },\n        {\n          \"j\": 2,\n          \"reflection_Gram_error\": 1.1102230246251565e-16,\n          \"logsum_upper_slack\": 0.7541567286411157\n        },\n        {\n          \"j\": 5,\n          \"reflection_Gram_error\": 1.1102230246251565e-16,\n          \"logsum_upper_slack\": 1.1248294848279126\n        },\n        {\n          \"j\": 8,\n          \"reflection_Gram_error\": 0.0,\n          \"logsum_upper_slack\": 0.8955063429015713\n        },\n        {\n          \"j\": 11,\n          \"reflection_Gram_error\": 8.881784197001252e-15,\n          \"logsum_upper_slack\": 0.0\n        }\n      ],\n      \"endpoint_budget_error\": 7.105427357601002e-15,\n      \"entropy_correction_over_N\": 0.4259160787355847\n    },\n    {\n      \"N\": 31,\n      \"checks\": [\n        {\n          \"j\": 1,\n          \"reflection_Gram_error\": 2.2204460492503136e-16,\n          \"logsum_upper_slack\": 0.7191692658754322\n        },\n        {\n          \"j\": 2,\n          \"reflection_Gram_error\": 1.940721888749053e-16,\n          \"logsum_upper_slack\": 1.4348138558676207\n        },\n        {\n          \"j\": 7,\n          \"reflection_Gram_error\": 1.7763568394002505e-15,\n          \"logsum_upper_slack\": 4.678723471582428\n        },\n        {\n          \"j\": 15,\n          \"reflection_Gram_error\": 5.773159728050814e-15,\n          \"logsum_upper_slack\": 8.00083651236486\n        },\n        {\n          \"j\": 24,\n          \"reflection_Gram_error\": 2.1316282072803006e-14,\n          \"logsum_upper_slack\": 8.408714324405185\n        },\n        {\n          \"j\": 31,\n          \"reflection_Gram_error\": 3.623767952376511e-13,\n          \"logsum_upper_slack\": -1.2434497875801753e-13\n        }\n      ],\n      \"endpoint_budget_error\": 2.5579538487363607e-13,\n      \"entropy_correction_over_N\": 0.7191692658754327\n    },\n    {\n      \"N\": 81,\n      \"checks\": [\n        {\n          \"j\": 1,\n          \"reflection_Gram_error\": 0.0,\n          \"logsum_upper_slack\": 0.6037776920847001\n        },\n        {\n          \"j\": 2,\n          \"reflection_Gram_error\": 2.42861286636753e-17,\n          \"logsum_upper_slack\": 1.180036112541014\n        },\n        {\n          \"j\": 20,\n          \"reflection_Gram_error\": 2.220446049250313e-15,\n          \"logsum_upper_slack\": 9.265640953999254\n        },\n        {\n          \"j\": 40,\n          \"reflection_Gram_error\": 1.7763568394002505e-15,\n          \"logsum_upper_slack\": 13.334684264640256\n        },\n        {\n          \"j\": 64,\n          \"reflection_Gram_error\": 7.105427357601002e-14,\n          \"logsum_upper_slack\": 11.308858901825207\n        },\n        {\n          \"j\": 81,\n          \"reflection_Gram_error\": 4.263256414560601e-13,\n          \"logsum_upper_slack\": -5.684341886080802e-14\n        }\n      ],\n      \"endpoint_budget_error\": 3.979039320256561e-13,\n      \"entropy_correction_over_N\": 0.6037776920846998\n    },\n    {\n      \"N\": 161,\n      \"checks\": [\n        {\n          \"j\": 1,\n          \"reflection_Gram_error\": 2.2204460492503128e-16,\n          \"logsum_upper_slack\": 0.49098920440935545\n        },\n        {\n          \"j\": 2,\n          \"reflection_Gram_error\": 2.636779683484747e-16,\n          \"logsum_upper_slack\": 0.9773801351027491\n        },\n        {\n          \"j\": 40,\n          \"reflection_Gram_error\": 7.993605777301127e-15,\n          \"logsum_upper_slack\": 15.47561631791725\n        },\n        {\n          \"j\": 80,\n          \"reflection_Gram_error\": 4.263256414560601e-14,\n          \"logsum_upper_slack\": 23.456579408463693\n        },\n        {\n          \"j\": 128,\n          \"reflection_Gram_error\": 1.4921397450962104e-13,\n          \"logsum_upper_slack\": 18.855145241077423\n        },\n        {\n          \"j\": 161,\n          \"reflection_Gram_error\": 1.5631940186722204e-13,\n          \"logsum_upper_slack\": 1.4210854715202004e-14\n        }\n      ],\n      \"endpoint_budget_error\": 2.2737367544323206e-13,\n      \"entropy_correction_over_N\": 0.490989204409356\n    }\n  ]\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2483",
+    "path": "computations/verification/verify_replay_native_gaussian_seed_depth.py",
+    "sha256": "d89f71c4c3f1fefe501ed274f4db5a338824cc19a27e114ec5e26e1a2ce1e1b8",
+    "mode": "optimizer-refusal-cmv-depth-replay_native_gaussian_seed_depth-O",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_replay_native_gaussian_seed_depth.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2483",
+    "path": "computations/verification/verify_replay_native_gaussian_seed_depth.py",
+    "sha256": "d89f71c4c3f1fefe501ed274f4db5a338824cc19a27e114ec5e26e1a2ce1e1b8",
+    "mode": "optimizer-refusal-cmv-depth-replay_native_gaussian_seed_depth-OO",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_replay_native_gaussian_seed_depth.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2483",
+    "path": "computations/verification/verify_replay_native_gaussian_seed_depth.py",
+    "sha256": "d89f71c4c3f1fefe501ed274f4db5a338824cc19a27e114ec5e26e1a2ce1e1b8",
+    "mode": "optimizer-refusal-cmv-depth-replay_native_gaussian_seed_depth-env1",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_replay_native_gaussian_seed_depth.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2483",
+    "path": "computations/verification/verify_replay_native_gaussian_seed_depth.py",
+    "sha256": "d89f71c4c3f1fefe501ed274f4db5a338824cc19a27e114ec5e26e1a2ce1e1b8",
+    "mode": "optimizer-refusal-cmv-depth-replay_native_gaussian_seed_depth-env2",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_replay_native_gaussian_seed_depth.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2483",
+    "path": "computations/verification/verify_replay_adaptive_backward_current_state.py",
+    "sha256": "bf13acbd7e0a408834e840d6b3ed1c0c29379ce67bcb0192c32a8c612c4031df",
+    "mode": "positive-normal-cmv-depth-replay_adaptive_backward_current_state",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"scope\": \"synthetic fixed coefficients: adaptive q-bound and explicit current-state quadrature checks; Euler reference generator normalization only; no native inference or full reference diffusion simulation\",\n  \"cases\": [\n    {\n      \"N\": 127,\n      \"block_L\": 5,\n      \"sparse_peak_alpha\": 0.13283340342014782,\n      \"Q_total\": 0.12269898704649575,\n      \"mesh\": 8192,\n      \"num_blocks\": 21,\n      \"adaptive_remainder_scaled_max\": 5.910884628644338,\n      \"marked_Hardy_scaled_max\": 0.00167679050987803,\n      \"current_state_Taylor_scaled_max\": 85.23021186363273,\n      \"telescoping_total_error\": 0.14019438537632445,\n      \"sum_uniform_Taylor_errors\": 7.1730693672650006,\n      \"Euler_generator_scaled_max\": 104.55956155363926,\n      \"Euler_quadrature_vs_exact_Gaussian\": 4.718447854656915e-15\n    },\n    {\n      \"N\": 511,\n      \"block_L\": 7,\n      \"sparse_peak_alpha\": 0.10055041428938245,\n      \"Q_total\": 0.13876102898241843,\n      \"mesh\": 8192,\n      \"num_blocks\": 59,\n      \"adaptive_remainder_scaled_max\": 5.413270365927036,\n      \"marked_Hardy_scaled_max\": 0.003552710162883319,\n      \"current_state_Taylor_scaled_max\": 79.23641927367501,\n      \"telescoping_total_error\": 0.006951336193615765,\n      \"sum_uniform_Taylor_errors\": 4.4107124287336195,\n      \"Euler_generator_scaled_max\": 148.9439478115258,\n      \"Euler_quadrature_vs_exact_Gaussian\": 7.771561172376096e-16\n    },\n    {\n      \"N\": 1023,\n      \"block_L\": 9,\n      \"sparse_peak_alpha\": 0.08751709986450712,\n      \"Q_total\": 0.13254993185299235,\n      \"mesh\": 8192,\n      \"num_blocks\": 91,\n      \"adaptive_remainder_scaled_max\": 5.248664945204054,\n      \"marked_Hardy_scaled_max\": 0.0012023062080062166,\n      \"current_state_Taylor_scaled_max\": 87.2468297084254,\n      \"telescoping_total_error\": 0.015153996471444442,\n      \"sum_uniform_Taylor_errors\": 3.791331035722145,\n      \"Euler_generator_scaled_max\": 113.69988153858702,\n      \"Euler_quadrature_vs_exact_Gaussian\": 5.88418203051333e-15\n    }\n  ]\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2483",
+    "path": "computations/verification/verify_replay_adaptive_backward_current_state.py",
+    "sha256": "bf13acbd7e0a408834e840d6b3ed1c0c29379ce67bcb0192c32a8c612c4031df",
+    "mode": "positive-repeat-cmv-depth-replay_adaptive_backward_current_state",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"scope\": \"synthetic fixed coefficients: adaptive q-bound and explicit current-state quadrature checks; Euler reference generator normalization only; no native inference or full reference diffusion simulation\",\n  \"cases\": [\n    {\n      \"N\": 127,\n      \"block_L\": 5,\n      \"sparse_peak_alpha\": 0.13283340342014782,\n      \"Q_total\": 0.12269898704649575,\n      \"mesh\": 8192,\n      \"num_blocks\": 21,\n      \"adaptive_remainder_scaled_max\": 5.910884628644338,\n      \"marked_Hardy_scaled_max\": 0.00167679050987803,\n      \"current_state_Taylor_scaled_max\": 85.23021186363273,\n      \"telescoping_total_error\": 0.14019438537632445,\n      \"sum_uniform_Taylor_errors\": 7.1730693672650006,\n      \"Euler_generator_scaled_max\": 104.55956155363926,\n      \"Euler_quadrature_vs_exact_Gaussian\": 4.718447854656915e-15\n    },\n    {\n      \"N\": 511,\n      \"block_L\": 7,\n      \"sparse_peak_alpha\": 0.10055041428938245,\n      \"Q_total\": 0.13876102898241843,\n      \"mesh\": 8192,\n      \"num_blocks\": 59,\n      \"adaptive_remainder_scaled_max\": 5.413270365927036,\n      \"marked_Hardy_scaled_max\": 0.003552710162883319,\n      \"current_state_Taylor_scaled_max\": 79.23641927367501,\n      \"telescoping_total_error\": 0.006951336193615765,\n      \"sum_uniform_Taylor_errors\": 4.4107124287336195,\n      \"Euler_generator_scaled_max\": 148.9439478115258,\n      \"Euler_quadrature_vs_exact_Gaussian\": 7.771561172376096e-16\n    },\n    {\n      \"N\": 1023,\n      \"block_L\": 9,\n      \"sparse_peak_alpha\": 0.08751709986450712,\n      \"Q_total\": 0.13254993185299235,\n      \"mesh\": 8192,\n      \"num_blocks\": 91,\n      \"adaptive_remainder_scaled_max\": 5.248664945204054,\n      \"marked_Hardy_scaled_max\": 0.0012023062080062166,\n      \"current_state_Taylor_scaled_max\": 87.2468297084254,\n      \"telescoping_total_error\": 0.015153996471444442,\n      \"sum_uniform_Taylor_errors\": 3.791331035722145,\n      \"Euler_generator_scaled_max\": 113.69988153858702,\n      \"Euler_quadrature_vs_exact_Gaussian\": 5.88418203051333e-15\n    }\n  ]\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2483",
+    "path": "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/packets/cmv-depth-replay_adaptive_backward_current_state-original-replay_adaptive_backward_current_state.py.txt",
+    "sha256": "2efbea2d1c8e16f9cbd0621eabfbc879d82b2b71912724cde48b0969a2d50ed0",
+    "mode": "original-normal-cmv-depth-replay_adaptive_backward_current_state",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"scope\": \"synthetic fixed coefficients: adaptive q-bound and explicit current-state quadrature checks; Euler reference generator normalization only; no native inference or full reference diffusion simulation\",\n  \"cases\": [\n    {\n      \"N\": 127,\n      \"block_L\": 5,\n      \"sparse_peak_alpha\": 0.13283340342014782,\n      \"Q_total\": 0.12269898704649575,\n      \"mesh\": 8192,\n      \"num_blocks\": 21,\n      \"adaptive_remainder_scaled_max\": 5.910884628644338,\n      \"marked_Hardy_scaled_max\": 0.00167679050987803,\n      \"current_state_Taylor_scaled_max\": 85.23021186363273,\n      \"telescoping_total_error\": 0.14019438537632445,\n      \"sum_uniform_Taylor_errors\": 7.1730693672650006,\n      \"Euler_generator_scaled_max\": 104.55956155363926,\n      \"Euler_quadrature_vs_exact_Gaussian\": 4.718447854656915e-15\n    },\n    {\n      \"N\": 511,\n      \"block_L\": 7,\n      \"sparse_peak_alpha\": 0.10055041428938245,\n      \"Q_total\": 0.13876102898241843,\n      \"mesh\": 8192,\n      \"num_blocks\": 59,\n      \"adaptive_remainder_scaled_max\": 5.413270365927036,\n      \"marked_Hardy_scaled_max\": 0.003552710162883319,\n      \"current_state_Taylor_scaled_max\": 79.23641927367501,\n      \"telescoping_total_error\": 0.006951336193615765,\n      \"sum_uniform_Taylor_errors\": 4.4107124287336195,\n      \"Euler_generator_scaled_max\": 148.9439478115258,\n      \"Euler_quadrature_vs_exact_Gaussian\": 7.771561172376096e-16\n    },\n    {\n      \"N\": 1023,\n      \"block_L\": 9,\n      \"sparse_peak_alpha\": 0.08751709986450712,\n      \"Q_total\": 0.13254993185299235,\n      \"mesh\": 8192,\n      \"num_blocks\": 91,\n      \"adaptive_remainder_scaled_max\": 5.248664945204054,\n      \"marked_Hardy_scaled_max\": 0.0012023062080062166,\n      \"current_state_Taylor_scaled_max\": 87.2468297084254,\n      \"telescoping_total_error\": 0.015153996471444442,\n      \"sum_uniform_Taylor_errors\": 3.791331035722145,\n      \"Euler_generator_scaled_max\": 113.69988153858702,\n      \"Euler_quadrature_vs_exact_Gaussian\": 5.88418203051333e-15\n    }\n  ]\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2483",
+    "path": "computations/verification/verify_replay_adaptive_backward_current_state.py",
+    "sha256": "bf13acbd7e0a408834e840d6b3ed1c0c29379ce67bcb0192c32a8c612c4031df",
+    "mode": "optimizer-refusal-cmv-depth-replay_adaptive_backward_current_state-O",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_replay_adaptive_backward_current_state.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2483",
+    "path": "computations/verification/verify_replay_adaptive_backward_current_state.py",
+    "sha256": "bf13acbd7e0a408834e840d6b3ed1c0c29379ce67bcb0192c32a8c612c4031df",
+    "mode": "optimizer-refusal-cmv-depth-replay_adaptive_backward_current_state-OO",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_replay_adaptive_backward_current_state.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2483",
+    "path": "computations/verification/verify_replay_adaptive_backward_current_state.py",
+    "sha256": "bf13acbd7e0a408834e840d6b3ed1c0c29379ce67bcb0192c32a8c612c4031df",
+    "mode": "optimizer-refusal-cmv-depth-replay_adaptive_backward_current_state-env1",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_replay_adaptive_backward_current_state.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2483",
+    "path": "computations/verification/verify_replay_adaptive_backward_current_state.py",
+    "sha256": "bf13acbd7e0a408834e840d6b3ed1c0c29379ce67bcb0192c32a8c612c4031df",
+    "mode": "optimizer-refusal-cmv-depth-replay_adaptive_backward_current_state-env2",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_replay_adaptive_backward_current_state.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2483",
+    "path": "formalization/Bgs/GaussianSeedDepthBudgetFinite.lean",
+    "sha256": "b9b2dffa1cc9586cc907881d54feacf014a91899bf6f101413949cfe4cf774db",
+    "mode": "lean",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'Bgs.GaussianSeedDepthBudgetFinite.triangleAppend' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.GaussianSeedDepthBudgetFinite.adaptiveBlockCubic' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.GaussianSeedDepthBudgetFinite.squareLeMaximum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.GaussianSeedDepthBudgetFinite.telescopeDifferences' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.GaussianSeedDepthBudgetFinite.risingFactorial' depends on axioms: [propext, Quot.sound]\n'Bgs.GaussianSeedDepthBudgetFinite.oneMinusProductLeMass' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.GaussianSeedDepthBudgetFinite.weightedBound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.GaussianSeedDepthBudgetFinite.exponentialCumulant' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.GaussianSeedDepthBudgetFinite.fixedCardinalityMass' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.GaussianSeedDepthBudgetFinite.prefixBudgetObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "stderr": ""
+  }
+]

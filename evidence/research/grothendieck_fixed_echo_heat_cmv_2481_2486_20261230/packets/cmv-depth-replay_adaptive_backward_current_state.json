@@ -1,0 +1,50 @@
+{
+  "scope": "synthetic fixed coefficients: adaptive q-bound and explicit current-state quadrature checks; Euler reference generator normalization only; no native inference or full reference diffusion simulation",
+  "cases": [
+    {
+      "N": 127,
+      "block_L": 5,
+      "sparse_peak_alpha": 0.13283340342014782,
+      "Q_total": 0.12269898704649575,
+      "mesh": 8192,
+      "num_blocks": 21,
+      "adaptive_remainder_scaled_max": 5.910884628644338,
+      "marked_Hardy_scaled_max": 0.00167679050987803,
+      "current_state_Taylor_scaled_max": 85.23021186363273,
+      "telescoping_total_error": 0.14019438537632445,
+      "sum_uniform_Taylor_errors": 7.1730693672650006,
+      "Euler_generator_scaled_max": 104.55956155363926,
+      "Euler_quadrature_vs_exact_Gaussian": 4.718447854656915e-15
+    },
+    {
+      "N": 511,
+      "block_L": 7,
+      "sparse_peak_alpha": 0.10055041428938245,
+      "Q_total": 0.13876102898241843,
+      "mesh": 8192,
+      "num_blocks": 59,
+      "adaptive_remainder_scaled_max": 5.413270365927036,
+      "marked_Hardy_scaled_max": 0.003552710162883319,
+      "current_state_Taylor_scaled_max": 79.23641927367501,
+      "telescoping_total_error": 0.006951336193615765,
+      "sum_uniform_Taylor_errors": 4.4107124287336195,
+      "Euler_generator_scaled_max": 148.9439478115258,
+      "Euler_quadrature_vs_exact_Gaussian": 7.771561172376096e-16
+    },
+    {
+      "N": 1023,
+      "block_L": 9,
+      "sparse_peak_alpha": 0.08751709986450712,
+      "Q_total": 0.13254993185299235,
+      "mesh": 8192,
+      "num_blocks": 91,
+      "adaptive_remainder_scaled_max": 5.248664945204054,
+      "marked_Hardy_scaled_max": 0.0012023062080062166,
+      "current_state_Taylor_scaled_max": 87.2468297084254,
+      "telescoping_total_error": 0.015153996471444442,
+      "sum_uniform_Taylor_errors": 3.791331035722145,
+      "Euler_generator_scaled_max": 113.69988153858702,
+      "Euler_quadrature_vs_exact_Gaussian": 5.88418203051333e-15
+    }
+  ]
+}

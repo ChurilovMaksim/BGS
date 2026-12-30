@@ -1,0 +1,152 @@
+[
+  {
+    "claim": "BGS-TRACE-2486",
+    "path": "computations/verification/verify_replay_heat_diffeomorphism_bragg.py",
+    "sha256": "6995176bc60c0b3ca772bdfecdca0db19d6f7d65c7d505f57e8d397a59fa2b42",
+    "mode": "positive-normal-slow-replay_heat_diffeomorphism_bragg",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"scope\": \"finite high-precision cotangent pair bounds and explicit clock limit kernel; not native heated Sine proof\",\n  \"pair\": {\n    \"high_precision_cases\": 810,\n    \"max_distortion_scaled\": 2.0099465017070393,\n    \"max_absorbed_pair_upper_scaled\": 0.9534508641269356\n  },\n  \"clock\": [\n    {\n      \"s\": 0.03,\n      \"r_cut\": 15,\n      \"first_Bragg\": 0.5860212883110882,\n      \"persistent_pair_excess\": 0.7143759006995214,\n      \"integer_separation\": 10,\n      \"root_pair_intensity\": 1.7146588601388049,\n      \"finite_diagonal_max_errors\": [\n        3.357528011949107e-06,\n        2.1299787877904208e-07,\n        1.3362307593745015e-08\n      ]\n    },\n    {\n      \"s\": 0.2,\n      \"r_cut\": 9,\n      \"first_Bragg\": 0.1266043212157055,\n      \"persistent_pair_excess\": 0.032057309412933055,\n      \"integer_separation\": 10,\n      \"root_pair_intensity\": 1.0325401735703972,\n      \"finite_diagonal_max_errors\": [\n        3.2232693481681896e-05,\n        2.0451402499011007e-06,\n        1.283021045517252e-07\n      ]\n    },\n    {\n      \"s\": 1.0,\n      \"r_cut\": 7,\n      \"first_Bragg\": 0.025330295910584444,\n      \"persistent_pair_excess\": 0.001283247781835417,\n      \"integer_separation\": 10,\n      \"root_pair_intensity\": 1.0014408515185693,\n      \"finite_diagonal_max_errors\": [\n        0.00016053654914696333,\n        1.0226734731968307e-05,\n        6.417385507127837e-07\n      ]\n    },\n    {\n      \"s\": 5.0,\n      \"r_cut\": 7,\n      \"first_Bragg\": 0.005066059182116889,\n      \"persistent_pair_excess\": 5.132991127343445e-05,\n      \"integer_separation\": 100,\n      \"root_pair_intensity\": 1.0000551124764034,\n      \"finite_diagonal_max_errors\": [\n        0.0007246774406205409,\n        5.0788941457760237e-05,\n        3.207327574143888e-06\n      ]\n    },\n    {\n      \"s\": 20.0,\n      \"r_cut\": 7,\n      \"first_Bragg\": 0.0012665147955292222,\n      \"persistent_pair_excess\": 3.208119454534142e-06,\n      \"integer_separation\": 100,\n      \"root_pair_intensity\": 1.0000027670544254,\n      \"finite_diagonal_max_errors\": [\n        0.0010677666291869965,\n        0.00018360832889186582,\n        1.274452888709132e-05\n      ]\n    }\n  ]\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2486",
+    "path": "computations/verification/verify_replay_heat_diffeomorphism_bragg.py",
+    "sha256": "6995176bc60c0b3ca772bdfecdca0db19d6f7d65c7d505f57e8d397a59fa2b42",
+    "mode": "positive-repeat-slow-replay_heat_diffeomorphism_bragg",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"scope\": \"finite high-precision cotangent pair bounds and explicit clock limit kernel; not native heated Sine proof\",\n  \"pair\": {\n    \"high_precision_cases\": 810,\n    \"max_distortion_scaled\": 2.0099465017070393,\n    \"max_absorbed_pair_upper_scaled\": 0.9534508641269356\n  },\n  \"clock\": [\n    {\n      \"s\": 0.03,\n      \"r_cut\": 15,\n      \"first_Bragg\": 0.5860212883110882,\n      \"persistent_pair_excess\": 0.7143759006995214,\n      \"integer_separation\": 10,\n      \"root_pair_intensity\": 1.7146588601388049,\n      \"finite_diagonal_max_errors\": [\n        3.357528011949107e-06,\n        2.1299787877904208e-07,\n        1.3362307593745015e-08\n      ]\n    },\n    {\n      \"s\": 0.2,\n      \"r_cut\": 9,\n      \"first_Bragg\": 0.1266043212157055,\n      \"persistent_pair_excess\": 0.032057309412933055,\n      \"integer_separation\": 10,\n      \"root_pair_intensity\": 1.0325401735703972,\n      \"finite_diagonal_max_errors\": [\n        3.2232693481681896e-05,\n        2.0451402499011007e-06,\n        1.283021045517252e-07\n      ]\n    },\n    {\n      \"s\": 1.0,\n      \"r_cut\": 7,\n      \"first_Bragg\": 0.025330295910584444,\n      \"persistent_pair_excess\": 0.001283247781835417,\n      \"integer_separation\": 10,\n      \"root_pair_intensity\": 1.0014408515185693,\n      \"finite_diagonal_max_errors\": [\n        0.00016053654914696333,\n        1.0226734731968307e-05,\n        6.417385507127837e-07\n      ]\n    },\n    {\n      \"s\": 5.0,\n      \"r_cut\": 7,\n      \"first_Bragg\": 0.005066059182116889,\n      \"persistent_pair_excess\": 5.132991127343445e-05,\n      \"integer_separation\": 100,\n      \"root_pair_intensity\": 1.0000551124764034,\n      \"finite_diagonal_max_errors\": [\n        0.0007246774406205409,\n        5.0788941457760237e-05,\n        3.207327574143888e-06\n      ]\n    },\n    {\n      \"s\": 20.0,\n      \"r_cut\": 7,\n      \"first_Bragg\": 0.0012665147955292222,\n      \"persistent_pair_excess\": 3.208119454534142e-06,\n      \"integer_separation\": 100,\n      \"root_pair_intensity\": 1.0000027670544254,\n      \"finite_diagonal_max_errors\": [\n        0.0010677666291869965,\n        0.00018360832889186582,\n        1.274452888709132e-05\n      ]\n    }\n  ]\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2486",
+    "path": "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/packets/slow-replay_heat_diffeomorphism_bragg-original-replay_heat_diffeomorphism_bragg.py.txt",
+    "sha256": "ef131a075177d0b7e525f201553237dd99f279efe10f72a09f99e23e3e0958a5",
+    "mode": "original-normal-slow-replay_heat_diffeomorphism_bragg",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"scope\": \"finite high-precision cotangent pair bounds and explicit clock limit kernel; not native heated Sine proof\",\n  \"pair\": {\n    \"high_precision_cases\": 810,\n    \"max_distortion_scaled\": 2.0099465017070393,\n    \"max_absorbed_pair_upper_scaled\": 0.9534508641269356\n  },\n  \"clock\": [\n    {\n      \"s\": 0.03,\n      \"r_cut\": 15,\n      \"first_Bragg\": 0.5860212883110882,\n      \"persistent_pair_excess\": 0.7143759006995214,\n      \"integer_separation\": 10,\n      \"root_pair_intensity\": 1.7146588601388049,\n      \"finite_diagonal_max_errors\": [\n        3.357528011949107e-06,\n        2.1299787877904208e-07,\n        1.3362307593745015e-08\n      ]\n    },\n    {\n      \"s\": 0.2,\n      \"r_cut\": 9,\n      \"first_Bragg\": 0.1266043212157055,\n      \"persistent_pair_excess\": 0.032057309412933055,\n      \"integer_separation\": 10,\n      \"root_pair_intensity\": 1.0325401735703972,\n      \"finite_diagonal_max_errors\": [\n        3.2232693481681896e-05,\n        2.0451402499011007e-06,\n        1.283021045517252e-07\n      ]\n    },\n    {\n      \"s\": 1.0,\n      \"r_cut\": 7,\n      \"first_Bragg\": 0.025330295910584444,\n      \"persistent_pair_excess\": 0.001283247781835417,\n      \"integer_separation\": 10,\n      \"root_pair_intensity\": 1.0014408515185693,\n      \"finite_diagonal_max_errors\": [\n        0.00016053654914696333,\n        1.0226734731968307e-05,\n        6.417385507127837e-07\n      ]\n    },\n    {\n      \"s\": 5.0,\n      \"r_cut\": 7,\n      \"first_Bragg\": 0.005066059182116889,\n      \"persistent_pair_excess\": 5.132991127343445e-05,\n      \"integer_separation\": 100,\n      \"root_pair_intensity\": 1.0000551124764034,\n      \"finite_diagonal_max_errors\": [\n        0.0007246774406205409,\n        5.0788941457760237e-05,\n        3.207327574143888e-06\n      ]\n    },\n    {\n      \"s\": 20.0,\n      \"r_cut\": 7,\n      \"first_Bragg\": 0.0012665147955292222,\n      \"persistent_pair_excess\": 3.208119454534142e-06,\n      \"integer_separation\": 100,\n      \"root_pair_intensity\": 1.0000027670544254,\n      \"finite_diagonal_max_errors\": [\n        0.0010677666291869965,\n        0.00018360832889186582,\n        1.274452888709132e-05\n      ]\n    }\n  ]\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2486",
+    "path": "computations/verification/verify_replay_heat_diffeomorphism_bragg.py",
+    "sha256": "6995176bc60c0b3ca772bdfecdca0db19d6f7d65c7d505f57e8d397a59fa2b42",
+    "mode": "optimizer-refusal-slow-replay_heat_diffeomorphism_bragg-O",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_replay_heat_diffeomorphism_bragg.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2486",
+    "path": "computations/verification/verify_replay_heat_diffeomorphism_bragg.py",
+    "sha256": "6995176bc60c0b3ca772bdfecdca0db19d6f7d65c7d505f57e8d397a59fa2b42",
+    "mode": "optimizer-refusal-slow-replay_heat_diffeomorphism_bragg-OO",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_replay_heat_diffeomorphism_bragg.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2486",
+    "path": "computations/verification/verify_replay_heat_diffeomorphism_bragg.py",
+    "sha256": "6995176bc60c0b3ca772bdfecdca0db19d6f7d65c7d505f57e8d397a59fa2b42",
+    "mode": "optimizer-refusal-slow-replay_heat_diffeomorphism_bragg-env1",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_replay_heat_diffeomorphism_bragg.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2486",
+    "path": "computations/verification/verify_replay_heat_diffeomorphism_bragg.py",
+    "sha256": "6995176bc60c0b3ca772bdfecdca0db19d6f7d65c7d505f57e8d397a59fa2b42",
+    "mode": "optimizer-refusal-slow-replay_heat_diffeomorphism_bragg-env2",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_replay_heat_diffeomorphism_bragg.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2486",
+    "path": "computations/verification/verify_replay_heat_low_charge_shoulder.py",
+    "sha256": "94c92fa4fe1d56c89332c5f536ba578383e8fb6dc9c12245b88e2e0691ca6669",
+    "mode": "positive-normal-slow-replay_heat_low_charge_shoulder",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"scope\": \"exact rational circle supports (synthetic), positive and inverted interpolation remainders only\",\n  \"exact_low_charge_coefficient_cases\": 150\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2486",
+    "path": "computations/verification/verify_replay_heat_low_charge_shoulder.py",
+    "sha256": "94c92fa4fe1d56c89332c5f536ba578383e8fb6dc9c12245b88e2e0691ca6669",
+    "mode": "positive-repeat-slow-replay_heat_low_charge_shoulder",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"scope\": \"exact rational circle supports (synthetic), positive and inverted interpolation remainders only\",\n  \"exact_low_charge_coefficient_cases\": 150\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2486",
+    "path": "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/packets/slow-replay_heat_low_charge_shoulder-original-replay_heat_low_charge_shoulder.py.txt",
+    "sha256": "f0c80e701e50e2ca394c62d65aecb74670c18220292d907c574eb67262de8508",
+    "mode": "original-normal-slow-replay_heat_low_charge_shoulder",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"scope\": \"exact rational circle supports (synthetic), positive and inverted interpolation remainders only\",\n  \"exact_low_charge_coefficient_cases\": 150\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2486",
+    "path": "computations/verification/verify_replay_heat_low_charge_shoulder.py",
+    "sha256": "94c92fa4fe1d56c89332c5f536ba578383e8fb6dc9c12245b88e2e0691ca6669",
+    "mode": "optimizer-refusal-slow-replay_heat_low_charge_shoulder-O",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_replay_heat_low_charge_shoulder.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2486",
+    "path": "computations/verification/verify_replay_heat_low_charge_shoulder.py",
+    "sha256": "94c92fa4fe1d56c89332c5f536ba578383e8fb6dc9c12245b88e2e0691ca6669",
+    "mode": "optimizer-refusal-slow-replay_heat_low_charge_shoulder-OO",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_replay_heat_low_charge_shoulder.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2486",
+    "path": "computations/verification/verify_replay_heat_low_charge_shoulder.py",
+    "sha256": "94c92fa4fe1d56c89332c5f536ba578383e8fb6dc9c12245b88e2e0691ca6669",
+    "mode": "optimizer-refusal-slow-replay_heat_low_charge_shoulder-env1",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_replay_heat_low_charge_shoulder.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2486",
+    "path": "computations/verification/verify_replay_heat_low_charge_shoulder.py",
+    "sha256": "94c92fa4fe1d56c89332c5f536ba578383e8fb6dc9c12245b88e2e0691ca6669",
+    "mode": "optimizer-refusal-slow-replay_heat_low_charge_shoulder-env2",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_replay_heat_low_charge_shoulder.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2486",
+    "path": "formalization/Bgs/SlowDiffeomorphismHeatFinite.lean",
+    "sha256": "94600e3706e6e928da6c6fa5113c04acc5a9025db6576f50dca22e7917c6d1d5",
+    "mode": "lean",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'Bgs.SlowDiffeomorphismHeatFinite.pairAbsorption' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.SlowDiffeomorphismHeatFinite.transformedPairSplit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.SlowDiffeomorphismHeatFinite.youngEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.SlowDiffeomorphismHeatFinite.pairContributionCount' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.SlowDiffeomorphismHeatFinite.braggNumerator' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "stderr": ""
+  }
+]

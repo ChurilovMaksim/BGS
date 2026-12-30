@@ -1,0 +1,82 @@
+[
+  {
+    "claim": "BGS-TRACE-2482",
+    "path": "computations/verification/verify_native_wide_ratio_heat.py",
+    "sha256": "741e87a217ebce3fde4982cfe9844c8f5c8cd8e89e1a44fcbadf00808256ec5e",
+    "mode": "positive-normal-wide-verify_native_wide_ratio_heat",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\"circular_blocks\": 300, \"max_drift_over_r2\": 0.8567083887876934, \"maximum_external_covariance\": -3.4788133215494415e-06, \"scaled_derivative_max\": [4.462966784139495, 25.111478106641684, 551.2290766570209], \"scaled_g_lower_min\": 0.1023032764331625, \"scaled_pair_max\": 550.5371628663495, \"screened_pair_cases\": 6000}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2482",
+    "path": "computations/verification/verify_native_wide_ratio_heat.py",
+    "sha256": "741e87a217ebce3fde4982cfe9844c8f5c8cd8e89e1a44fcbadf00808256ec5e",
+    "mode": "positive-repeat-wide-verify_native_wide_ratio_heat",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\"circular_blocks\": 300, \"max_drift_over_r2\": 0.8567083887876934, \"maximum_external_covariance\": -3.4788133215494415e-06, \"scaled_derivative_max\": [4.462966784139495, 25.111478106641684, 551.2290766570209], \"scaled_g_lower_min\": 0.1023032764331625, \"scaled_pair_max\": 550.5371628663495, \"screened_pair_cases\": 6000}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2482",
+    "path": "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/packets/wide-verify_native_wide_ratio_heat-original-verify_native_wide_ratio_heat.py.txt",
+    "sha256": "741e87a217ebce3fde4982cfe9844c8f5c8cd8e89e1a44fcbadf00808256ec5e",
+    "mode": "original-normal-wide-verify_native_wide_ratio_heat",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\"circular_blocks\": 300, \"max_drift_over_r2\": 0.8567083887876934, \"maximum_external_covariance\": -3.4788133215494415e-06, \"scaled_derivative_max\": [4.462966784139495, 25.111478106641684, 551.2290766570209], \"scaled_g_lower_min\": 0.1023032764331625, \"scaled_pair_max\": 550.5371628663495, \"screened_pair_cases\": 6000}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2482",
+    "path": "computations/verification/verify_native_wide_ratio_heat.py",
+    "sha256": "741e87a217ebce3fde4982cfe9844c8f5c8cd8e89e1a44fcbadf00808256ec5e",
+    "mode": "optimizer-refusal-wide-verify_native_wide_ratio_heat-O",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "FAIL CLOSED: optimized Python is forbidden\n"
+  },
+  {
+    "claim": "BGS-TRACE-2482",
+    "path": "computations/verification/verify_native_wide_ratio_heat.py",
+    "sha256": "741e87a217ebce3fde4982cfe9844c8f5c8cd8e89e1a44fcbadf00808256ec5e",
+    "mode": "optimizer-refusal-wide-verify_native_wide_ratio_heat-OO",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "FAIL CLOSED: optimized Python is forbidden\n"
+  },
+  {
+    "claim": "BGS-TRACE-2482",
+    "path": "computations/verification/verify_native_wide_ratio_heat.py",
+    "sha256": "741e87a217ebce3fde4982cfe9844c8f5c8cd8e89e1a44fcbadf00808256ec5e",
+    "mode": "optimizer-refusal-wide-verify_native_wide_ratio_heat-env1",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "FAIL CLOSED: optimized Python is forbidden\n"
+  },
+  {
+    "claim": "BGS-TRACE-2482",
+    "path": "computations/verification/verify_native_wide_ratio_heat.py",
+    "sha256": "741e87a217ebce3fde4982cfe9844c8f5c8cd8e89e1a44fcbadf00808256ec5e",
+    "mode": "optimizer-refusal-wide-verify_native_wide_ratio_heat-env2",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "FAIL CLOSED: optimized Python is forbidden\n"
+  },
+  {
+    "claim": "BGS-TRACE-2482",
+    "path": "formalization/Bgs/NativeWideRatioHeatFinite.lean",
+    "sha256": "c174f70ce15138a2534a847405fffba7de7d90dc4ea56eb392c5b00c8cfbcad2",
+    "mode": "lean",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'NativeWideRatioHeatFinite.pairComparable' depends on axioms: [propext, Classical.choice, Quot.sound]\n'NativeWideRatioHeatFinite.pairNonComparable' depends on axioms: [propext, Classical.choice, Quot.sound]\n'NativeWideRatioHeatFinite.screenedBulk' depends on axioms: [propext, Classical.choice, Quot.sound]\n'NativeWideRatioHeatFinite.diffusionScale' depends on axioms: [propext, Classical.choice, Quot.sound]\n'NativeWideRatioHeatFinite.positiveWeightedCutoff' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "stderr": ""
+  }
+]

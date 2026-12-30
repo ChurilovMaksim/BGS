@@ -1,5 +1,7 @@
 # BGS research brief
 
+Six independently scoped fixed-difference echo, wide heat, CMV depth, native coherent mask, fixed-microscopic calendar and slow diffeomorphism results; literal all-odd common-origin microscopic Sine2 and J2 remain open.
+
 General genuine fixed-positive-microscopic-time retrospective Sine₂ and controlled common-target injectivity: terminal overcrowding forces global subGaussian limiting ratio growth, giving mixed free PDE backward uniqueness; independently audited backward finite-N moment/UI transfer. Native fixed-s heated Sine₂/fourth UI and original J2/BGS remain open.
 
 Three independently reviewed scoped results: uniform microscopic Dyson noise removal and exact balanced dual; deterministic signed CMV block/terminal criterion with native marked assumptions open; exact actual positive Gaussian relative Weyl mark geometry without a cross-echo bound. Original files and finite/Lean scope pinned. No fixed-positive retrospective convergence theorem in this packet and no actual J2/BGS closure.
