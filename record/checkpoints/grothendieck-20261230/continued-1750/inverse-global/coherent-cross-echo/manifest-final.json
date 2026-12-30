@@ -1,0 +1,35 @@
+{
+  "files": {
+    "groth-next/coherent-cross-echo-audit/audit_fixed_difference_echo.md": "cdfb1223cc6fcbf88649b43ed1d645d35a060858ece2cbebfad055eef72b18f6",
+    "groth-next/coherent-cross-echo-audit/quantitative_exact_binding.md": "ea1390def175647f8d1b6a423876e86f34dde0bcb909482a4250c522c7e7fdfa",
+    "inverse-global/coherent-cross-echo/NativeFixedDifferenceEchoFinite.lean": "f4073ad28398c58cd6a33944027686faa388954dbccece5e1c83ac174c8af1f8",
+    "inverse-global/coherent-cross-echo/finite.json": "b1ac692f31aa11123d44ed69e079b685ee1d75e763c2cf51511e5559e7a3429d",
+    "inverse-global/coherent-cross-echo/guards.json": "8f3a7bf5ccd5bf1526c8ee568e9743b9f5317c4a9bf0cfaa7e7877ed550a080c",
+    "inverse-global/coherent-cross-echo/lean.log": "7980149d1e7616f264ea6fc3e1d43d90447ce389a73c589d54f1ab24322c9919",
+    "inverse-global/coherent-cross-echo/native_fixed_difference_coherent_echo_logarithmic_uniform_long_clock_rate.md": "3f99f3a6b8c7088c2c1c42d62c04e77fa2bcf8c4f65b89d4a755393f58b50253",
+    "inverse-global/coherent-cross-echo/native_fixed_difference_prequantum_coherent_cross_echo_long_clock_decay.md": "fcd09f39ff2a940509e89522c44faee4212ac285e9f2ddf8e7cea599b7824644",
+    "inverse-global/coherent-cross-echo/verify_native_fixed_difference_echo.py": "6ea2b5945974df9bf3a64211a5396c6d2de3dd6486e7f40ae2339d6edf10e7ad",
+    "inverse-global/signed-coproduct-recovered/native_exact_positive_gaussian_relative_weyl_mark_working.md": "751d94876f99a5f2d421701659cd1f9fad9c39b139d8d371370693b869764274",
+    "inverse-global/signed-coproduct-recovered/verify_native_signed_difference_level_coproduct.py": "968cd8198aa8a08b719345758978c81c255b39809e9ce6c907acf0b401e62e13"
+  },
+  "finite_replay": "OPENBLAS_NUM_THREADS=1 python inverse-global/coherent-cross-echo/verify_native_fixed_difference_echo.py",
+  "finite_summary": {
+    "exact_adverse_diagnostics": 20,
+    "exact_critical_gaussian_sampling_cases": 18,
+    "exact_signed_sampled_ordinary_phase_checks": 16200,
+    "large_compact_parameter_pairs": 6,
+    "literal_note": "Literal kick 10^-80 included analytically, numerically unresolvable; literal bare-limit checks and independent NONLITERAL .002 RK4/FFT full kick stress separated. Initial compact-limit errors for K4 near onset nonmonotone; recorded, not asserted otherwise. Larger compact cases verify decreasing errors.",
+    "pointwise_uniform_comb_countercontrol": 1,
+    "sampled_actual_source_pairs": 6,
+    "shifted_positive_fejer_checks": 120
+  },
+  "initial_manifest_sha256": "e9c6ed93edc1be35b0c817b88881279d098d8326c6c32d2d274d7140170478f8",
+  "lean_replay": "R=$PWD; export LEAN_PATH=$(find \"$R/verify-new/lean-baseline/.lake/packages\" -path \"*/.lake/build/lib/lean\" -type d|paste -sd:); \"$R/verify-new/tools/lean-4.33.1-linux/bin/lean\" inverse-global/coherent-cross-echo/NativeFixedDifferenceEchoFinite.lean",
+  "lean_scope": "11 finite arithmetic, scalar connection, matrix word, radial and Fejer weight inequalities; no formalization of Hopf/Anosov, Ruelle theorem, full strong sampling or all-long transfer.",
+  "primary_external": [
+    "Anosov--Sinai Some smooth ergodic systems, DOI 10.1070/RM1967v022n05ABEH001228, Lecture4 theorem4.5 + Lecture5 pp146\u2013163",
+    "Faure--Tsujii arXiv:1206.0282v2 Theorem1.15 fixed-mode anisotropic spectral theorem; Definitions1.9,1.11,7.12."
+  ],
+  "scope": "Fixed K even>0 original coprime odd N,M=N\u2212K, critical rank-K positive Gaussian relative state and exact microscopic Weyl uniformization. Actual difference-angle distribution has no mass in shrinking arcs in limit, quantitative arbitrary-start long-band mean-square O_K(1/min(T,log N)). No same-level BGS or full cross trace estimate. No linear-time norm propagation used.",
+  "status": "ANALYTIC PASS exact main and exact quantitative companion; root exact-hash binding and detailed audit; finite replay PASS, 20 exact adverse diagnostics PASS, Lean4.33.1 11 kernels PASS without warnings. One unified result, fixed-K marked cross only."
+}
