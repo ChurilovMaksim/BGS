@@ -1,0 +1,72 @@
+{
+  "analytic_reviews": [
+    "root-audit/native_pressure_void_crystallization_audit.md",
+    "frontier/audit_unheated_pressure_void.md"
+  ],
+  "author_finite": {
+    "counts": {
+      "actual_finite_inner_unweighted_boundary": 30,
+      "actual_largest_gap_from_distinct_poles": 40,
+      "anchored_true_pressure_count_Herglotz_transport": 600,
+      "boundary_and_bulk_uniform_f_minus_zk_h": 2970,
+      "cannot_assume_fitted_phase_independent_of_origin": 1,
+      "direct_clamped_clock_integral": 4,
+      "full_real_array_Herglotz_scaled": 600,
+      "genuine_local_ordered_pairs_all_distinct_labels_in_tooth": 120,
+      "global_hit_exact_circle_covers_all_labels": 120,
+      "hyperbolic_envelope_with_nonzero_complex_schur_prefix": 1980,
+      "incorrect_vacuum_implies_sharp_floor_falsified": 1,
+      "point_hit_inside_specific_near_extremal_boundary_window": 120,
+      "pointwise_min_of_two_harmonic_signs": 256,
+      "single_clamp_harmonic_excess_bounds_interior_inner_loss": 60,
+      "strict_Jensen_gap_all_drift_angles": 256,
+      "true_equal_atom_exact_prefix_to_roundoff": 40,
+      "unheated_exact_disk_bound": 180
+    },
+    "numerical_max_errors": {
+      "actual_finite_inner_unweighted_boundary": 1.9984014443252818e-15,
+      "actual_largest_gap_from_distinct_poles": 2.042810365310288e-14,
+      "direct_clamped_clock_integral": 5.090532440021889e-10,
+      "full_real_array_Herglotz_scaled": 1.0598763744110541e-13,
+      "global_hit_exact_circle_covers_all_labels": 3.2855662635000726e-15,
+      "pointwise_min_of_two_harmonic_signs": 1.2836953722228372e-15
+    },
+    "scope": "unheated equal-weight arrays with repeated and distinct phases, general finite-inner disk factors, exact circle union and distinct-pair adversaries; no claim that an actual asymptotic gap or saturation exists",
+    "source": "02e07866a04828fede86d748903d5be9cfe1503fac0a6ad4efa936d03afbd623",
+    "total": 7378
+  },
+  "context_only": [
+    "I. Chalendar, P. Gorkin, J.R. Partington, W.T. Ross (2018), Clark measures and a theorem of Ritt, Math. Scand. 122 277–298, DOI 10.7146/math.scand.a-104444. Classical finite inner/Clark background; no unstated theorem import."
+  ],
+  "direct_dependencies": [
+    "TRACE632: true native short pressure traces and angular discrepancy",
+    "20ea1617 §I, critical all-angle native pressure: actual first k Schur-parameter sum and exact interior hyperbolic modulus bound"
+  ],
+  "formalization": {
+    "receipt": "spectral62/unheated_pressure_void_lean_replay.txt",
+    "scope": "Bounded discrete/real-algebra cores incl variance identity and ordered distinct label crowding for arbitrary finite cell lists, boundary absorption and harmonic clamp identity; no formalization of complex/limiting universality. No warnings, sorry or nonstandard axioms.",
+    "source": "spectral62/NativeUnheatedPressureVoidFinite.lean",
+    "theorems": 14,
+    "toolchain": "Lean 4.33.1"
+  },
+  "independent_finite": {
+    "receipt": "frontier/audit_unheated_pressure_void.json",
+    "scope": "Blaschke/Clark root residue, actual genuine equal-atom clock and pair vs hit checks; no claim that native maximum gaps saturate",
+    "source": "frontier/audit_unheated_pressure_void.py",
+    "total": 579
+  },
+  "proof": "spectral62/native_unheated_pressure_void_crystallization_and_microscopic_hitting.md",
+  "scope": "Entirely unmodified unheated spectrum: every literal near maximal pressure-scale void forces neighboring comb and genuine distinct-label crowding plus local microscopic vacuum. True single pressure-height clamped-density excess bounds original common-origin microscale hit probability. Neither near-extreme gaps nor global clamp saturation, native I=1, or original Sine selection are asserted.",
+  "sha256": {
+    "frontier/audit_unheated_pressure_void.json": "c5fa8829547a68d4a2daf90f216c98dd0407c91222f2dca8e846554aa1d3b00f",
+    "frontier/audit_unheated_pressure_void.md": "07d33a949e87269b3a42f34728904cf12ed5a9f3f27eb502ea1464b3bb8aca2d",
+    "frontier/audit_unheated_pressure_void.py": "e1dc05bd79bc2bc1b4bdeec0e772ce6053d8cb67e6630facd0e15288be53bcc8",
+    "root-audit/native_pressure_void_crystallization_audit.md": "87f67cec84d4dde18a4c4f0cf75df3d6a6dcfc85ae6630f7081df12eec762951",
+    "spectral62/NativeUnheatedPressureVoidFinite.lean": "bea556c8542992be1a8fbdac4bfa123bf82e3c5a74f5624ce06314e8db37e8d5",
+    "spectral62/native_unheated_pressure_void_crystallization_and_microscopic_hitting.md": "02e07866a04828fede86d748903d5be9cfe1503fac0a6ad4efa936d03afbd623",
+    "spectral62/unheated_pressure_void_lean_replay.txt": "6b855a70ea0457b622ce6fcb05807ed8cb07ed14d55b06ffa1ec326d70b350c2",
+    "spectral62/unheated_pressure_void_replay.json": "fd32ac4ed64dd3b9bdb811a5426d849269f2bf02d158f1c94395ff3e07e88382",
+    "spectral62/verify_unheated_pressure_void.py": "4b0686c8a24507cc1532e0387ac5b37397d84c94539bcb4e46f75442d1210521"
+  },
+  "source_sha256": "02e07866a04828fede86d748903d5be9cfe1503fac0a6ad4efa936d03afbd623"
+}
