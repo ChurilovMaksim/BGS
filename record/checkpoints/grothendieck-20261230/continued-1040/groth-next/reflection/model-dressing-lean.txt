@@ -1,0 +1,51 @@
+groth-next/reflection/NativeModelSpaceDPPDressingFinite.lean:10:26: error(lean.unknownIdentifier): Unknown identifier `le_min`
+groth-next/reflection/NativeModelSpaceDPPDressingFinite.lean:14:6: error(lean.unknownIdentifier): Unknown identifier `min_eq_right`
+groth-next/reflection/NativeModelSpaceDPPDressingFinite.lean:13:23: error: unsolved goals
+a h : Rat
+ha : 0 ≤ a
+hh : 0 ≤ h
+hha : h ≤ a
+⊢ min a h * h = h * h
+groth-next/reflection/NativeModelSpaceDPPDressingFinite.lean:17:36: error(lean.unknownIdentifier): Unknown identifier `min_eq_left`
+groth-next/reflection/NativeModelSpaceDPPDressingFinite.lean:17:29: error: unsolved goals
+a h L : Rat
+hah : a ≤ h
+hhL : h ≤ L
+⊢ min a h * min L h = a * h
+groth-next/reflection/NativeModelSpaceDPPDressingFinite.lean:20:36: error(lean.unknownIdentifier): Unknown identifier `min_eq_left`
+groth-next/reflection/NativeModelSpaceDPPDressingFinite.lean:20:29: error: unsolved goals
+a L h : Rat
+hah : a ≤ h
+hLh : L ≤ h
+⊢ min a h * min L h = a * L
+groth-next/reflection/NativeModelSpaceDPPDressingFinite.lean:23:27: error: Application type mismatch: The argument
+  a
+has type
+  Rat
+of sort `Type` but is expected to have type
+  0 ≤ ?m.31
+of sort `Prop` in the application
+  Rat.mul_nonneg a
+groth-next/reflection/NativeModelSpaceDPPDressingFinite.lean:22:77: error: unsolved goals
+a b : Rat
+ha : 0 ≤ a
+hb : 0 ≤ b
+⊢ (a + b) ^ 2 ≥ a ^ 2
+'Bgs.NativeModelSpaceDPPDressingFinite.atomTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bgs.NativeModelSpaceDPPDressingFinite.minTwoBounds' depends on axioms: [sorryAx]
+'Bgs.NativeModelSpaceDPPDressingFinite.shortRangeProduct' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'Bgs.NativeModelSpaceDPPDressingFinite.middleRangeProduct' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'Bgs.NativeModelSpaceDPPDressingFinite.longRangeProduct' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'Bgs.NativeModelSpaceDPPDressingFinite.symmetricDefect' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
