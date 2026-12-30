@@ -1555,3 +1555,9 @@ import Bgs.NativeFixedKickChargeCutoffFinite
 import Bgs.NativeFixedKickSignedOccupationEntropyFinite
 import Bgs.NativePrefixFullJointSecularFinite
 import Bgs.NativeResonantPhaseCycleDetectorFinite
+import Bgs.NativeFixedKickCentralModerateFinite
+import Bgs.NativeFullPhysicalCanonicalCurrentFinite
+import Bgs.NativeHigherDefectCubicSchurFinite
+import Bgs.NativeSingleAbelSpectralFlowFinite
+import Bgs.NativeTaggedHigherDefectFinite
+import Bgs.OneSidedTaggedDriftTailsFinite

@@ -1,0 +1,792 @@
+{
+  "schema": "hilbert-scoped-exact-rerun-v1",
+  "python": "3.13.5 (main, Aug 10 2026, 12:06:59) [GCC 14.2.0]",
+  "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "rows": [
+    {
+      "source": "independent_complete_physical_current.py",
+      "sha256": "43de6e4f951cdf1ee25c65523c53c73fdb0a6e81033afa5803843fda5eb64237",
+      "kind": "normal",
+      "flag": "",
+      "extra_environment": {},
+      "exit": 0,
+      "stdout": "{\n  \"bare41\": {\n    \"V\": \"21.2586981\",\n    \"first\": \"-0.003589838342\",\n    \"first_change_at_literal_1e80_scaled\": \"-12997.30849\",\n    \"second\": \"-7.731890831\",\n    \"third_bound\": \"2692.18499\"\n  },\n  \"counts\": {\n    \"literal_n41_cyclic_taylor_cross_controls\": 6,\n    \"literal_n41_epoch_variance\": 24,\n    \"literal_n41_masked_two_ended_currents\": 90,\n    \"literal_n41_per_clock_arcsine_paths\": 120,\n    \"nonnormal_radial_angular_block_tests\": 384,\n    \"one_shore_no_normality_radial_moments\": 32\n  },\n  \"scope\": \"N=41 literal native Fourier chart, curvature, complex nonnormal angularized frames at finite scale. No limiting energy or actual unfiltered pin.\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "source": "independent_complete_physical_current.py",
+      "sha256": "43de6e4f951cdf1ee25c65523c53c73fdb0a6e81033afa5803843fda5eb64237",
+      "kind": "guard",
+      "flag": "-O",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/independent_complete_physical_current.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "independent_complete_physical_current.py",
+      "sha256": "43de6e4f951cdf1ee25c65523c53c73fdb0a6e81033afa5803843fda5eb64237",
+      "kind": "guard",
+      "flag": "-OO",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/independent_complete_physical_current.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "independent_complete_physical_current.py",
+      "sha256": "43de6e4f951cdf1ee25c65523c53c73fdb0a6e81033afa5803843fda5eb64237",
+      "kind": "guard",
+      "flag": "",
+      "extra_environment": {
+        "PYTHONOPTIMIZE": "1"
+      },
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/independent_complete_physical_current.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "independent_correlated_drift_and_lattice_tails.py",
+      "sha256": "b818014dce106ad4e2f818f02e49ab2e87438147909cae916459e962e0800ad5",
+      "kind": "normal",
+      "flag": "",
+      "extra_environment": {},
+      "exit": 0,
+      "stdout": "{\n  \"method\": \"correlated meromorphic disks; alternating asymmetric lattice tails; rational saturated Laurent products\",\n  \"counts\": {\n    \"alternating_lattice_principal_moment\": 24,\n    \"coupled_analytic_disk_mean\": 156,\n    \"exact_saturated_second_moments\": 133,\n    \"extreme_tagged_intensity\": 130,\n    \"independent_intensity_countercontrol\": 26,\n    \"off_zero_compensated_fourier_limit\": 144,\n    \"positivity_and_strict_drift_branch\": 13,\n    \"separate_lattice_tail_interval\": 48,\n    \"separate_sign_drift_tails\": 130,\n    \"zero_conditional_principal_moment\": 65\n  },\n  \"maxima\": {\n    \"off_zero_lattice_weak_error\": 1.7460719361e-07,\n    \"x_times_abs_truncated_drift\": 0.054018341495,\n    \"x_times_one_sided_tail_bias\": 0.014082207099\n  }\n}\n",
+      "stderr": ""
+    },
+    {
+      "source": "independent_correlated_drift_and_lattice_tails.py",
+      "sha256": "b818014dce106ad4e2f818f02e49ab2e87438147909cae916459e962e0800ad5",
+      "kind": "guard",
+      "flag": "-O",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/independent_correlated_drift_and_lattice_tails.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "independent_correlated_drift_and_lattice_tails.py",
+      "sha256": "b818014dce106ad4e2f818f02e49ab2e87438147909cae916459e962e0800ad5",
+      "kind": "guard",
+      "flag": "-OO",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/independent_correlated_drift_and_lattice_tails.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "independent_correlated_drift_and_lattice_tails.py",
+      "sha256": "b818014dce106ad4e2f818f02e49ab2e87438147909cae916459e962e0800ad5",
+      "kind": "guard",
+      "flag": "",
+      "extra_environment": {
+        "PYTHONOPTIMIZE": "1"
+      },
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/independent_correlated_drift_and_lattice_tails.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "independent_macrotagged_defect.py",
+      "sha256": "64bf9f4ec132285e76ae5d4aa038bbc257338772a324013e8ea47c51c07de02d",
+      "kind": "normal",
+      "flag": "",
+      "extra_environment": {},
+      "exit": 0,
+      "stdout": "{\n  \"counts\": {\n    \"exact_continuous_weighted_tagged_tuple_sums\": 64,\n    \"full_nonlinear_two_grid_moment_determinant_and_order\": 36,\n    \"large_exact_reserve_full_mixed_Holder\": 36,\n    \"localized_macro_harmonics_entire_comparison\": 72,\n    \"regular_bulk_plant_cross_controls\": 36\n  },\n  \"max_absolute_tag_replacement_measured\": \"0.004867989\",\n  \"max_low_trace_reproduction_error\": \"2.916062e-11\",\n  \"min_grid_spacing_ratio\": \"0.4959394\",\n  \"scope\": \"Exact overlap calculus; bare Gauss target with absolute true prefix difference <=h*N^2*1e-80*||A||, nonlinear DFT response tested at N=41^2,41^3. Comparison data, not a local law of U.\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "source": "independent_macrotagged_defect.py",
+      "sha256": "64bf9f4ec132285e76ae5d4aa038bbc257338772a324013e8ea47c51c07de02d",
+      "kind": "guard",
+      "flag": "-O",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/independent_macrotagged_defect.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "independent_macrotagged_defect.py",
+      "sha256": "64bf9f4ec132285e76ae5d4aa038bbc257338772a324013e8ea47c51c07de02d",
+      "kind": "guard",
+      "flag": "-OO",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/independent_macrotagged_defect.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "independent_macrotagged_defect.py",
+      "sha256": "64bf9f4ec132285e76ae5d4aa038bbc257338772a324013e8ea47c51c07de02d",
+      "kind": "guard",
+      "flag": "",
+      "extra_environment": {
+        "PYTHONOPTIMIZE": "1"
+      },
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/independent_macrotagged_defect.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "independent_tagged_drift_tails.py",
+      "sha256": "204facee34d6021444feb52444d9bae4ef4438b9cfdecc45fda8245ba624b546",
+      "kind": "normal",
+      "flag": "",
+      "extra_environment": {},
+      "exit": 0,
+      "stdout": "{\n  \"counts\": {\n    \"correlated_saturated_character_identities\": 5,\n    \"explicit_uncentered_stable_limit_controls\": 5,\n    \"pure_singular_macrotags_cotangent_branches\": 24,\n    \"rational_density_direct_one_sided_integrals\": 72,\n    \"saturated_nonintegrable_edge_controls\": 6,\n    \"symmetric_tagged_principal_means\": 60,\n    \"tagged_one_sided_tail_masses\": 144,\n    \"verified_nonnegative_tagged_densities\": 468\n  },\n  \"mixed_singular_example\": {\n    \"last_weighted_sign_tail_mass\": 0.4872782298327,\n    \"last_weighted_truncated_center\": 0.1977559037213\n  },\n  \"saturated_cov_W_R2_beyond_orthogonality\": 0.002123286724,\n  \"scaled_nonintegrable_edge_density\": [\n    0.219807305,\n    0.207738015,\n    0.201707033,\n    0.200414857,\n    0.200134661,\n    0.200065889\n  ],\n  \"status\": \"PASS\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "source": "independent_tagged_drift_tails.py",
+      "sha256": "204facee34d6021444feb52444d9bae4ef4438b9cfdecc45fda8245ba624b546",
+      "kind": "guard",
+      "flag": "-O",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/independent_tagged_drift_tails.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "independent_tagged_drift_tails.py",
+      "sha256": "204facee34d6021444feb52444d9bae4ef4438b9cfdecc45fda8245ba624b546",
+      "kind": "guard",
+      "flag": "-OO",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/independent_tagged_drift_tails.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "independent_tagged_drift_tails.py",
+      "sha256": "204facee34d6021444feb52444d9bae4ef4438b9cfdecc45fda8245ba624b546",
+      "kind": "guard",
+      "flag": "",
+      "extra_environment": {
+        "PYTHONOPTIMIZE": "1"
+      },
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/independent_tagged_drift_tails.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "verify_higher_correlation_frontier.py",
+      "sha256": "6dc729d538969366e4b95143266d42df60805c55f97e9447652b91363ba526f1",
+      "kind": "normal",
+      "flag": "",
+      "extra_environment": {},
+      "exit": 0,
+      "stdout": "{\n  \"counts\": {\n    \"all sampled nonnegatively weighted slices Gram-factor while cubic Schur still excludes the tensor\": 64,\n    \"all symmetrized cubic cloud tensors obey Schur and pair-spread inequalities\": 216,\n    \"exact algebraic nonnegative three-row Gram slice\": 1,\n    \"explicit mixed P^{l/k-1} integer exponent suppression\": 48,\n    \"full oriented displacement table from all proper occurrence-partition embeddings\": 15,\n    \"geometric-coordinate distinctness fails exactly when multiplicities matter\": 15,\n    \"mixed tuples under exactly ONE common shift independently of within-cloud dependence\": 48,\n    \"ordered finite tuple multiplicity checks\": 95030,\n    \"sharp constructive ray decomposition\": 216,\n    \"unmodified unmarked bispectrum sign/phase/zero-sum vs exactly integrated nonsymmetric waveform\": 243\n  },\n  \"scope\": \"Finite interface controls of the higher excess classification, not the fixed-map conjecture.\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "source": "verify_higher_correlation_frontier.py",
+      "sha256": "6dc729d538969366e4b95143266d42df60805c55f97e9447652b91363ba526f1",
+      "kind": "guard",
+      "flag": "-O",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_higher_correlation_frontier.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "verify_higher_correlation_frontier.py",
+      "sha256": "6dc729d538969366e4b95143266d42df60805c55f97e9447652b91363ba526f1",
+      "kind": "guard",
+      "flag": "-OO",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_higher_correlation_frontier.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "verify_higher_correlation_frontier.py",
+      "sha256": "6dc729d538969366e4b95143266d42df60805c55f97e9447652b91363ba526f1",
+      "kind": "guard",
+      "flag": "",
+      "extra_environment": {
+        "PYTHONOPTIMIZE": "1"
+      },
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_higher_correlation_frontier.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "verify_independent_fixed_kick_central_moderate.py",
+      "sha256": "de097c21590ff46c1bf5f3a2ebfb4e57466d5880b11de6fcdd4ec1044542f943",
+      "kind": "normal",
+      "flag": "",
+      "extra_environment": {},
+      "exit": 0,
+      "stdout": "{\n  \"full_conjugate_two_copy_AW_Jensen_ranks\": 620,\n  \"nonreversible_Gibbs_prefactor_and_paired_pressure_curvature\": 20,\n  \"scope\": \"Finite transfer, frame and pressure tests only; no native moving-window limit inferred.\",\n  \"separate_nonnormal_clock_and_radius_freezes\": 270,\n  \"status\": \"PASS\",\n  \"true_paired_reciprocal_trace_and_frame_bounds\": 135,\n  \"whole_flag_stoploss_levels\": 2106\n}\n",
+      "stderr": ""
+    },
+    {
+      "source": "verify_independent_fixed_kick_central_moderate.py",
+      "sha256": "de097c21590ff46c1bf5f3a2ebfb4e57466d5880b11de6fcdd4ec1044542f943",
+      "kind": "guard",
+      "flag": "-O",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_independent_fixed_kick_central_moderate.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "verify_independent_fixed_kick_central_moderate.py",
+      "sha256": "de097c21590ff46c1bf5f3a2ebfb4e57466d5880b11de6fcdd4ec1044542f943",
+      "kind": "guard",
+      "flag": "-OO",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_independent_fixed_kick_central_moderate.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "verify_independent_fixed_kick_central_moderate.py",
+      "sha256": "de097c21590ff46c1bf5f3a2ebfb4e57466d5880b11de6fcdd4ec1044542f943",
+      "kind": "guard",
+      "flag": "",
+      "extra_environment": {
+        "PYTHONOPTIMIZE": "1"
+      },
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_independent_fixed_kick_central_moderate.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "verify_independent_higher_defect_cubic.py",
+      "sha256": "d7526a4981cfb731fb3c713d7fb75dbc801760936a51a94bf6e701180027d1a2",
+      "kind": "normal",
+      "flag": "",
+      "extra_environment": {},
+      "exit": 0,
+      "stdout": "{\"checks\": {\"literal_symmetrized_tensor\": 512, \"periodic_cloud_anchor_tuple\": 4650, \"raw_factorial_occurrence_partition\": 12, \"slice_CP_vs_cubic\": 1}, \"scope\": \"finite controls only\"}\n",
+      "stderr": ""
+    },
+    {
+      "source": "verify_independent_higher_defect_cubic.py",
+      "sha256": "d7526a4981cfb731fb3c713d7fb75dbc801760936a51a94bf6e701180027d1a2",
+      "kind": "guard",
+      "flag": "-O",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_independent_higher_defect_cubic.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "verify_independent_higher_defect_cubic.py",
+      "sha256": "d7526a4981cfb731fb3c713d7fb75dbc801760936a51a94bf6e701180027d1a2",
+      "kind": "guard",
+      "flag": "-OO",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_independent_higher_defect_cubic.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "verify_independent_higher_defect_cubic.py",
+      "sha256": "d7526a4981cfb731fb3c713d7fb75dbc801760936a51a94bf6e701180027d1a2",
+      "kind": "guard",
+      "flag": "",
+      "extra_environment": {
+        "PYTHONOPTIMIZE": "1"
+      },
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_independent_higher_defect_cubic.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "verify_independent_physical_canonical_current.py",
+      "sha256": "2c7a1220ad98db8a67f9f37b7bf3f203e06841b84b0dd8a00f3e49c13183a2e4",
+      "kind": "normal",
+      "flag": "",
+      "extra_environment": {},
+      "exit": 0,
+      "stdout": "{\n  \"arcsine_equality_critical_and_saturated_clocks\": 303,\n  \"exact_rational_canonical_moments\": 3,\n  \"noncommutative_Taylor_vs_holomorphic_vector_Cauchy_coefficients\": 1440,\n  \"real_clock_vector_current_and_deficits\": 648,\n  \"rotated_degenerate_bases_same_current\": 12,\n  \"scope\": \"Independent finite frame, endpoint deficit, holomorphic derivatives, symmetric physical-energy, and exact tent tests.\",\n  \"short_frame_bounds_multiple_starts\": 108,\n  \"status\": \"PASS\",\n  \"two_sided_real_energy_quadratic_and_quartic_checks\": 32,\n  \"uncentered_raw_derivative_countercontrol\": 1\n}\n",
+      "stderr": ""
+    },
+    {
+      "source": "verify_independent_physical_canonical_current.py",
+      "sha256": "2c7a1220ad98db8a67f9f37b7bf3f203e06841b84b0dd8a00f3e49c13183a2e4",
+      "kind": "guard",
+      "flag": "-O",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_independent_physical_canonical_current.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "verify_independent_physical_canonical_current.py",
+      "sha256": "2c7a1220ad98db8a67f9f37b7bf3f203e06841b84b0dd8a00f3e49c13183a2e4",
+      "kind": "guard",
+      "flag": "-OO",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_independent_physical_canonical_current.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "verify_independent_physical_canonical_current.py",
+      "sha256": "2c7a1220ad98db8a67f9f37b7bf3f203e06841b84b0dd8a00f3e49c13183a2e4",
+      "kind": "guard",
+      "flag": "",
+      "extra_environment": {
+        "PYTHONOPTIMIZE": "1"
+      },
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_independent_physical_canonical_current.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "verify_native_fixed_kick_central_moderate.py",
+      "sha256": "97d1d57791032e405b42525e81fdd239b10dd10ab2809c1f88194a838f7244c4",
+      "kind": "normal",
+      "flag": "",
+      "extra_environment": {},
+      "exit": 0,
+      "stdout": "{\n  \"counts\": {\n    \"absolute_weighted_two_shore_frames\": 24,\n    \"analytic_endpoint_projection\": 24,\n    \"convex_exponentials\": 5832,\n    \"grid_ordinary_weyl_multiplier\": 196,\n    \"literal_nonnormal_two_shore_readers\": 8,\n    \"moving_denom_and_radial_freezing\": 384,\n    \"ordered_schur_all_rank_comparisons\": 1488,\n    \"paired_centered_mgf_variance\": 12,\n    \"rational_all_flag_stop_loss\": 32076,\n    \"tight_frame_scalar_berezin_upper\": 20\n  },\n  \"frame_examples\": [\n    [\n      0.04,\n      3.7e-06,\n      3.8e-06,\n      1.0000783\n    ],\n    [\n      0.23,\n      6.34e-05,\n      6.57e-05,\n      1.0009204\n    ],\n    [\n      0.75,\n      0.0003274,\n      0.000337,\n      1.007073\n    ]\n  ],\n  \"literal_imaginary_reader_minus_bare\": [\n    [\n      3,\n      2,\n      \"1.554842494865e-80\"\n    ],\n    [\n      3,\n      3,\n      \"-1.195057498892e-79\"\n    ],\n    [\n      5,\n      2,\n      \"1.686144639128e-79\"\n    ],\n    [\n      5,\n      3,\n      \"5.129249362468e-80\"\n    ]\n  ],\n  \"scope\": \"Finite controls, not evidence of a true Heisenberg limiting law.\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "source": "verify_native_fixed_kick_central_moderate.py",
+      "sha256": "97d1d57791032e405b42525e81fdd239b10dd10ab2809c1f88194a838f7244c4",
+      "kind": "guard",
+      "flag": "-O",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_fixed_kick_central_moderate.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "verify_native_fixed_kick_central_moderate.py",
+      "sha256": "97d1d57791032e405b42525e81fdd239b10dd10ab2809c1f88194a838f7244c4",
+      "kind": "guard",
+      "flag": "-OO",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_fixed_kick_central_moderate.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "verify_native_fixed_kick_central_moderate.py",
+      "sha256": "97d1d57791032e405b42525e81fdd239b10dd10ab2809c1f88194a838f7244c4",
+      "kind": "guard",
+      "flag": "",
+      "extra_environment": {
+        "PYTHONOPTIMIZE": "1"
+      },
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_fixed_kick_central_moderate.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "verify_native_full_physical_canonical_current.py",
+      "sha256": "d43481e88ffec63d08e427afbf7e3abbd995ba0d52d349d4afe3567c12e4f724",
+      "kind": "normal",
+      "flag": "",
+      "extra_environment": {},
+      "exit": 0,
+      "stdout": "{\n  \"counts\": {\n    \"arbitrary_mask_two_ended_actual_currents\": 36,\n    \"entire_vector_contour_vs_exact_block_jets\": 225,\n    \"exact_squared_tent_moments\": 3,\n    \"exceptional_peak_arcsine_and_current_equality\": 48,\n    \"high_precision_literal_native_full_band_derivatives\": 6,\n    \"literal_centered_energy_second_remainders\": 36,\n    \"sharp_positive_frame_variance_rational\": 1770\n  },\n  \"literal\": [\n    {\n      \"V\": \"1.975308641975309\",\n      \"actual_tangent_minus_bare_tangent\": \"-6.15385637037e-80\",\n      \"n\": 3,\n      \"second\": \"-0.68376181893004\"\n    },\n    {\n      \"V\": \"0.4608\",\n      \"actual_tangent_minus_bare_tangent\": \"2.80062404348e-79\",\n      \"n\": 5,\n      \"second\": \"1.1202496173924\"\n    },\n    {\n      \"V\": \"2.038713610730072\",\n      \"actual_tangent_minus_bare_tangent\": \"5.04901761758e-79\",\n      \"n\": 9,\n      \"second\": \"0.62333550834341\"\n    }\n  ],\n  \"scope\": \"Finite mathematical controls only; no claimed numerical 41-tower limiting current, Sine law or 8/3.\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "source": "verify_native_full_physical_canonical_current.py",
+      "sha256": "d43481e88ffec63d08e427afbf7e3abbd995ba0d52d349d4afe3567c12e4f724",
+      "kind": "guard",
+      "flag": "-O",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_full_physical_canonical_current.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "verify_native_full_physical_canonical_current.py",
+      "sha256": "d43481e88ffec63d08e427afbf7e3abbd995ba0d52d349d4afe3567c12e4f724",
+      "kind": "guard",
+      "flag": "-OO",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_full_physical_canonical_current.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "verify_native_full_physical_canonical_current.py",
+      "sha256": "d43481e88ffec63d08e427afbf7e3abbd995ba0d52d349d4afe3567c12e4f724",
+      "kind": "guard",
+      "flag": "",
+      "extra_environment": {
+        "PYTHONOPTIMIZE": "1"
+      },
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_full_physical_canonical_current.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "verify_native_higher_defect_cubic_frontier.py",
+      "sha256": "690f8a0759e5690b5de5c35e8af3159a36a5abbd51a44ecc8bc61fcded5c3a38",
+      "kind": "normal",
+      "flag": "",
+      "extra_environment": {},
+      "exit": 0,
+      "stdout": "{\n  \"all_positive_slices_CP\": true,\n  \"finite_counts\": {\n    \"all_translated_mixed_slot_factorizations\": 1792,\n    \"complete_common_origin_bispectral_readings\": 540,\n    \"exact_general_Schur_and_three_ray_cubics\": 2197,\n    \"exact_positive_matrix_slice_Gram_factors\": 576,\n    \"exact_tapered_higher_local_tails\": 2088,\n    \"exact_tower_first_missing_order_moments\": 385,\n    \"occurrence_partition_pushforward_tuples\": 13163,\n    \"periodic_tensor_complete_lag_motifs\": 556,\n    \"zero_sum_bispectral_terms_including_origin\": 32940\n  },\n  \"max_finite_bispectral_identity_error\": 1.55e-15,\n  \"scope\": \"Finite algebra and countermodels; no literal limiting kth correlation law is inferred.\",\n  \"status\": \"PASS\",\n  \"three_site_obstruction\": \"-1/10\",\n  \"wrong_bispectrum_orientation_countercontrols\": 246\n}\n",
+      "stderr": ""
+    },
+    {
+      "source": "verify_native_higher_defect_cubic_frontier.py",
+      "sha256": "690f8a0759e5690b5de5c35e8af3159a36a5abbd51a44ecc8bc61fcded5c3a38",
+      "kind": "guard",
+      "flag": "-O",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_higher_defect_cubic_frontier.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "verify_native_higher_defect_cubic_frontier.py",
+      "sha256": "690f8a0759e5690b5de5c35e8af3159a36a5abbd51a44ecc8bc61fcded5c3a38",
+      "kind": "guard",
+      "flag": "-OO",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_higher_defect_cubic_frontier.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "verify_native_higher_defect_cubic_frontier.py",
+      "sha256": "690f8a0759e5690b5de5c35e8af3159a36a5abbd51a44ecc8bc61fcded5c3a38",
+      "kind": "guard",
+      "flag": "",
+      "extra_environment": {
+        "PYTHONOPTIMIZE": "1"
+      },
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_higher_defect_cubic_frontier.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "verify_native_single_abel_spectral_flow.py",
+      "sha256": "aecaef87d3d89f07bf3cdd144fd53ae5eea9b7665a45634a32fea9c3916e5673",
+      "kind": "normal",
+      "flag": "",
+      "extra_environment": {},
+      "exit": 0,
+      "stdout": "{\n  \"continuous_control_roots\": [\n    2.1162261090039425,\n    2.1115810667218207,\n    2.0827155099349444,\n    2.1255370158133076\n  ],\n  \"finite_tests\": {\n    \"dimension_alias_countercontrols\": 72,\n    \"finite_competitor_configurations\": 45760,\n    \"fixed_distance_near_datum\": 20,\n    \"formal_radial_degree_guard\": 140,\n    \"gaussian_exact_pole_bezout\": 200,\n    \"gaussian_exact_progression_coefficients\": 440,\n    \"homometric_countercontrol\": 1,\n    \"noncoprime_global_countercontrols\": 124,\n    \"rational_kernel_values\": 60\n  },\n  \"literal_41\": [\n    {\n      \"D\": 41,\n      \"absolute_error_lt\": \"1e-145\",\n      \"b\": 42,\n      \"native_minus_bare_abel\": \"1.10720024322739981e-77\",\n      \"s\": \"0.5\"\n    },\n    {\n      \"D\": 61,\n      \"absolute_error_lt\": \"1e-145\",\n      \"b\": 62,\n      \"native_minus_bare_abel\": \"2.93549431204770336e-78\",\n      \"s\": \"1.0\"\n    },\n    {\n      \"D\": 62,\n      \"absolute_error_lt\": \"1e-145\",\n      \"b\": 61,\n      \"native_minus_bare_abel\": \"-1.26210378983365327e-77\",\n      \"s\": \"0.75\"\n    }\n  ],\n  \"scope\": \"Finite controls; no uniform reconstruction from finite precision.\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "source": "verify_native_single_abel_spectral_flow.py",
+      "sha256": "aecaef87d3d89f07bf3cdd144fd53ae5eea9b7665a45634a32fea9c3916e5673",
+      "kind": "guard",
+      "flag": "-O",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_single_abel_spectral_flow.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "verify_native_single_abel_spectral_flow.py",
+      "sha256": "aecaef87d3d89f07bf3cdd144fd53ae5eea9b7665a45634a32fea9c3916e5673",
+      "kind": "guard",
+      "flag": "-OO",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_single_abel_spectral_flow.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "verify_native_single_abel_spectral_flow.py",
+      "sha256": "aecaef87d3d89f07bf3cdd144fd53ae5eea9b7665a45634a32fea9c3916e5673",
+      "kind": "guard",
+      "flag": "",
+      "extra_environment": {
+        "PYTHONOPTIMIZE": "1"
+      },
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_single_abel_spectral_flow.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "verify_native_tagged_higher_defect.py",
+      "sha256": "0da4b94a7368f749854e5e67ea71b4bfc092aecedef639cbc8711c77ea641d7a",
+      "kind": "normal",
+      "flag": "",
+      "extra_environment": {},
+      "exit": 0,
+      "stdout": "{\"checks\": {\"direct_mesoscopic_mixed_tuple_bound\": 36, \"exact_single_origin_tagged_overlap\": 135, \"spaced_reserve_local_moment\": 216, \"tagged_cloud_coefficients\": 702}, \"scope\": \"finite controls only\"}\n",
+      "stderr": ""
+    },
+    {
+      "source": "verify_native_tagged_higher_defect.py",
+      "sha256": "0da4b94a7368f749854e5e67ea71b4bfc092aecedef639cbc8711c77ea641d7a",
+      "kind": "guard",
+      "flag": "-O",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_tagged_higher_defect.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "verify_native_tagged_higher_defect.py",
+      "sha256": "0da4b94a7368f749854e5e67ea71b4bfc092aecedef639cbc8711c77ea641d7a",
+      "kind": "guard",
+      "flag": "-OO",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_tagged_higher_defect.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "verify_native_tagged_higher_defect.py",
+      "sha256": "0da4b94a7368f749854e5e67ea71b4bfc092aecedef639cbc8711c77ea641d7a",
+      "kind": "guard",
+      "flag": "",
+      "extra_environment": {
+        "PYTHONOPTIMIZE": "1"
+      },
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_tagged_higher_defect.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "verify_one_sided_tagged_drift_tails.py",
+      "sha256": "80d9212a39b01ee867a6ca7b47bb0efd0df35fdd180a5ee0f5018ca7bcdcb5a2",
+      "kind": "normal",
+      "flag": "",
+      "extra_environment": {},
+      "exit": 0,
+      "stdout": "{\n  \"counts\": {\n    \"analytic conditional middle law with variable actual component widths\": 12,\n    \"both uncentered singular and pure Hilbert tails recover the atom-tag weight with correct separate signs\": 32,\n    \"bounded analytic mean for correlated intensity and real center\": 48,\n    \"each centered conditional Cauchy tail isolates only the diffuse missed density\": 32,\n    \"explicit nonintegrable saturated Hilbert transform lower at exponentially separated scales\": 9,\n    \"independently resolved asymmetric positive/negative tails\": 60,\n    \"known singular Cauchy principal mean agrees with imaginary linear term\": 60,\n    \"lossless second-moment covariance and nonzero variance exact\": 12,\n    \"nonergodic dependent analytic disk with a Cauchy loss, both exact conditional tails\": 96,\n    \"off-zero probability tightness via positive sinc minorant\": 501,\n    \"symmetric physical cutoff retains genuine distributional Hilbert coefficient rather than a naive mean\": 16,\n    \"uncentered complex characteristic slope recovers precisely pi times missing intensity\": 48\n  },\n  \"metrics\": {\n    \"max_abs_truncated_Hilbert_coefficient_error_at_1050\": 0.001970659706726441,\n    \"max_absolute_uncentered_tail_error_at_1050\": 0.0004944423158548261\n  },\n  \"scope\": \"Finite interface controls of analytic mean, singular tagging, and actual two-sided events, not native BGS.\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "source": "verify_one_sided_tagged_drift_tails.py",
+      "sha256": "80d9212a39b01ee867a6ca7b47bb0efd0df35fdd180a5ee0f5018ca7bcdcb5a2",
+      "kind": "guard",
+      "flag": "-O",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_one_sided_tagged_drift_tails.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "verify_one_sided_tagged_drift_tails.py",
+      "sha256": "80d9212a39b01ee867a6ca7b47bb0efd0df35fdd180a5ee0f5018ca7bcdcb5a2",
+      "kind": "guard",
+      "flag": "-OO",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_one_sided_tagged_drift_tails.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "verify_one_sided_tagged_drift_tails.py",
+      "sha256": "80d9212a39b01ee867a6ca7b47bb0efd0df35fdd180a5ee0f5018ca7bcdcb5a2",
+      "kind": "guard",
+      "flag": "",
+      "extra_environment": {
+        "PYTHONOPTIMIZE": "1"
+      },
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_one_sided_tagged_drift_tails.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "verify_passive_abel_spectral_flow.py",
+      "sha256": "b7f9b0d885c722306d12ce334648633ddd9a5a79e0a520790b8b3599920aa773",
+      "kind": "normal",
+      "flag": "",
+      "extra_environment": {},
+      "exit": 0,
+      "stdout": "{\n  \"counts\": {\n    \"a purely phase-tagged instead of real damping would mix algebraic frequencies\": 24,\n    \"all maximal cliques are the full projective row/column alternatives\": 7,\n    \"arithmetic diagonal competitors stay projectively separated despite converging passive datum\": 27,\n    \"noncommuting physical matrix-space resolvent equals direct sparse intensity train and reflected-flow rational datum\": 96,\n    \"shared-pole coprime powers recombine without losing gap labels\": 952,\n    \"truncated positive 2J-date encoding from the ordinary finite family\": 96,\n    \"two directed formal gaps can be followed by a third exactly for common numerator or denominator\": 5663\n  },\n  \"scope\": \"Finite algebra and continuity controls only; no empirical transcendence or reconstructibility claim.\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "source": "verify_passive_abel_spectral_flow.py",
+      "sha256": "b7f9b0d885c722306d12ce334648633ddd9a5a79e0a520790b8b3599920aa773",
+      "kind": "guard",
+      "flag": "-O",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_passive_abel_spectral_flow.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "verify_passive_abel_spectral_flow.py",
+      "sha256": "b7f9b0d885c722306d12ce334648633ddd9a5a79e0a520790b8b3599920aa773",
+      "kind": "guard",
+      "flag": "-OO",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_passive_abel_spectral_flow.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "verify_passive_abel_spectral_flow.py",
+      "sha256": "b7f9b0d885c722306d12ce334648633ddd9a5a79e0a520790b8b3599920aa773",
+      "kind": "guard",
+      "flag": "",
+      "extra_environment": {
+        "PYTHONOPTIMIZE": "1"
+      },
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_passive_abel_spectral_flow.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "NativeFixedKickCentralModerateFinite.lean",
+      "sha256": "06468dde8ec827b85a1bae886989a5fd0e69081198e82b616b4fcf2f42d79236",
+      "kind": "compiled",
+      "exit": 0,
+      "stdout": "'Bgs.NativeFixedKickCentralModerate.stop_append' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeFixedKickCentralModerate.stop_high' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeFixedKickCentralModerate.stop_low' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeFixedKickCentralModerate.stop_leader' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeFixedKickCentralModerate.stop_nonnegative' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeFixedKickCentralModerate.weak_majorization_stop' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeFixedKickCentralModerate.scaled_fourier_register' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFixedKickCentralModerate.paired_variance' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFixedKickCentralModerate.two_shore_legendre' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFixedKickCentralModerate.one_clock_legendre' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFixedKickCentralModerate.dyadic_speed' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFixedKickCentralModerate.freeze_inverse_identity' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    {
+      "source": "NativeFixedKickCentralModerateFinite.lean",
+      "sha256": "06468dde8ec827b85a1bae886989a5fd0e69081198e82b616b4fcf2f42d79236",
+      "kind": "axiom_check_on_exact_source_plus_prints",
+      "declarations": [
+        "Bgs.NativeFixedKickCentralModerate.stop_append",
+        "Bgs.NativeFixedKickCentralModerate.stop_high",
+        "Bgs.NativeFixedKickCentralModerate.stop_low",
+        "Bgs.NativeFixedKickCentralModerate.stop_leader",
+        "Bgs.NativeFixedKickCentralModerate.stop_nonnegative",
+        "Bgs.NativeFixedKickCentralModerate.weak_majorization_stop",
+        "Bgs.NativeFixedKickCentralModerate.scaled_fourier_register",
+        "Bgs.NativeFixedKickCentralModerate.paired_variance",
+        "Bgs.NativeFixedKickCentralModerate.two_shore_legendre",
+        "Bgs.NativeFixedKickCentralModerate.one_clock_legendre",
+        "Bgs.NativeFixedKickCentralModerate.dyadic_speed",
+        "Bgs.NativeFixedKickCentralModerate.freeze_inverse_identity"
+      ],
+      "exit": 0,
+      "stdout": "'Bgs.NativeFixedKickCentralModerate.stop_append' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeFixedKickCentralModerate.stop_high' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeFixedKickCentralModerate.stop_low' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeFixedKickCentralModerate.stop_leader' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeFixedKickCentralModerate.stop_nonnegative' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeFixedKickCentralModerate.weak_majorization_stop' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeFixedKickCentralModerate.scaled_fourier_register' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFixedKickCentralModerate.paired_variance' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFixedKickCentralModerate.two_shore_legendre' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFixedKickCentralModerate.one_clock_legendre' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFixedKickCentralModerate.dyadic_speed' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFixedKickCentralModerate.freeze_inverse_identity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFixedKickCentralModerate.stop_append' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeFixedKickCentralModerate.stop_high' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeFixedKickCentralModerate.stop_low' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeFixedKickCentralModerate.stop_leader' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeFixedKickCentralModerate.stop_nonnegative' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeFixedKickCentralModerate.weak_majorization_stop' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeFixedKickCentralModerate.scaled_fourier_register' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFixedKickCentralModerate.paired_variance' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFixedKickCentralModerate.two_shore_legendre' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFixedKickCentralModerate.one_clock_legendre' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFixedKickCentralModerate.dyadic_speed' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFixedKickCentralModerate.freeze_inverse_identity' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    {
+      "source": "NativeFullPhysicalCanonicalCurrentFinite.lean",
+      "sha256": "da24f40b4bf9d364a4e40439d3d9dee4db2995ad0418b2dabe41c421078f26d7",
+      "kind": "compiled",
+      "exit": 0,
+      "stdout": "'Bgs.NativeFullPhysicalCurrent.finite_sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFullPhysicalCurrent.sum_centered' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFullPhysicalCurrent.centered_variance' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFullPhysicalCurrent.two_ended_current' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFullPhysicalCurrent.single_mode_turning' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFullPhysicalCurrent.tent_mass' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFullPhysicalCurrent.first_tent_moment' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFullPhysicalCurrent.square_root_transport' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFullPhysicalCurrent.symmetric_lin_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFullPhysicalCurrent.physical_scaling' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFullPhysicalCurrent.rank_budget_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    {
+      "source": "NativeFullPhysicalCanonicalCurrentFinite.lean",
+      "sha256": "da24f40b4bf9d364a4e40439d3d9dee4db2995ad0418b2dabe41c421078f26d7",
+      "kind": "axiom_check_on_exact_source_plus_prints",
+      "declarations": [
+        "Bgs.NativeFullPhysicalCurrent.finite_sum_le",
+        "Bgs.NativeFullPhysicalCurrent.sum_centered",
+        "Bgs.NativeFullPhysicalCurrent.centered_variance",
+        "Bgs.NativeFullPhysicalCurrent.two_ended_current",
+        "Bgs.NativeFullPhysicalCurrent.single_mode_turning",
+        "Bgs.NativeFullPhysicalCurrent.tent_mass",
+        "Bgs.NativeFullPhysicalCurrent.first_tent_moment",
+        "Bgs.NativeFullPhysicalCurrent.square_root_transport",
+        "Bgs.NativeFullPhysicalCurrent.symmetric_lin_cancel",
+        "Bgs.NativeFullPhysicalCurrent.physical_scaling",
+        "Bgs.NativeFullPhysicalCurrent.rank_budget_decomposition"
+      ],
+      "exit": 0,
+      "stdout": "'Bgs.NativeFullPhysicalCurrent.finite_sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFullPhysicalCurrent.sum_centered' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFullPhysicalCurrent.centered_variance' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFullPhysicalCurrent.two_ended_current' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFullPhysicalCurrent.single_mode_turning' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFullPhysicalCurrent.tent_mass' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFullPhysicalCurrent.first_tent_moment' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFullPhysicalCurrent.square_root_transport' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFullPhysicalCurrent.symmetric_lin_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFullPhysicalCurrent.physical_scaling' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFullPhysicalCurrent.rank_budget_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFullPhysicalCurrent.finite_sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFullPhysicalCurrent.sum_centered' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFullPhysicalCurrent.centered_variance' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFullPhysicalCurrent.two_ended_current' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFullPhysicalCurrent.single_mode_turning' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFullPhysicalCurrent.tent_mass' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFullPhysicalCurrent.first_tent_moment' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFullPhysicalCurrent.square_root_transport' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFullPhysicalCurrent.symmetric_lin_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFullPhysicalCurrent.physical_scaling' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFullPhysicalCurrent.rank_budget_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    {
+      "source": "NativeHigherDefectCubicSchurFinite.lean",
+      "sha256": "15048bb29ba6e336cc181a0f2df18037f4a7dbe66c1bfcc1e5c49a441f443e06",
+      "kind": "compiled",
+      "exit": 0,
+      "stdout": "'Bgs.NativeHigherDefectCubicSchurFinite.sq_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeHigherDefectCubicSchurFinite.ordered_cubic_identity' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeHigherDefectCubicSchurFinite.ordered_cubic_schur' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeHigherDefectCubicSchurFinite.full_cubic_schur' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeHigherDefectCubicSchurFinite.positive_mixed_balance' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeHigherDefectCubicSchurFinite.schur_dual' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeHigherDefectCubicSchurFinite.simplicial_coefficients' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeHigherDefectCubicSchurFinite.simplex_necessity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeHigherDefectCubicSchurFinite.positive_slice_factorization' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeHigherDefectCubicSchurFinite.strict_cubic_counterexample' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeHigherDefectCubicSchurFinite.single_origin_zero_sum' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeHigherDefectCubicSchurFinite.lower_mixed_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    {
+      "source": "NativeHigherDefectCubicSchurFinite.lean",
+      "sha256": "15048bb29ba6e336cc181a0f2df18037f4a7dbe66c1bfcc1e5c49a441f443e06",
+      "kind": "axiom_check_on_exact_source_plus_prints",
+      "declarations": [
+        "Bgs.NativeHigherDefectCubicSchurFinite.sq_nonneg",
+        "Bgs.NativeHigherDefectCubicSchurFinite.ordered_cubic_identity",
+        "Bgs.NativeHigherDefectCubicSchurFinite.ordered_cubic_schur",
+        "Bgs.NativeHigherDefectCubicSchurFinite.full_cubic_schur",
+        "Bgs.NativeHigherDefectCubicSchurFinite.positive_mixed_balance",
+        "Bgs.NativeHigherDefectCubicSchurFinite.schur_dual",
+        "Bgs.NativeHigherDefectCubicSchurFinite.simplicial_coefficients",
+        "Bgs.NativeHigherDefectCubicSchurFinite.simplex_necessity",
+        "Bgs.NativeHigherDefectCubicSchurFinite.positive_slice_factorization",
+        "Bgs.NativeHigherDefectCubicSchurFinite.strict_cubic_counterexample",
+        "Bgs.NativeHigherDefectCubicSchurFinite.single_origin_zero_sum",
+        "Bgs.NativeHigherDefectCubicSchurFinite.lower_mixed_exponent"
+      ],
+      "exit": 0,
+      "stdout": "'Bgs.NativeHigherDefectCubicSchurFinite.sq_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeHigherDefectCubicSchurFinite.ordered_cubic_identity' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeHigherDefectCubicSchurFinite.ordered_cubic_schur' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeHigherDefectCubicSchurFinite.full_cubic_schur' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeHigherDefectCubicSchurFinite.positive_mixed_balance' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeHigherDefectCubicSchurFinite.schur_dual' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeHigherDefectCubicSchurFinite.simplicial_coefficients' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeHigherDefectCubicSchurFinite.simplex_necessity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeHigherDefectCubicSchurFinite.positive_slice_factorization' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeHigherDefectCubicSchurFinite.strict_cubic_counterexample' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeHigherDefectCubicSchurFinite.single_origin_zero_sum' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeHigherDefectCubicSchurFinite.lower_mixed_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeHigherDefectCubicSchurFinite.sq_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeHigherDefectCubicSchurFinite.ordered_cubic_identity' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeHigherDefectCubicSchurFinite.ordered_cubic_schur' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeHigherDefectCubicSchurFinite.full_cubic_schur' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeHigherDefectCubicSchurFinite.positive_mixed_balance' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeHigherDefectCubicSchurFinite.schur_dual' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeHigherDefectCubicSchurFinite.simplicial_coefficients' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeHigherDefectCubicSchurFinite.simplex_necessity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeHigherDefectCubicSchurFinite.positive_slice_factorization' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeHigherDefectCubicSchurFinite.strict_cubic_counterexample' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeHigherDefectCubicSchurFinite.single_origin_zero_sum' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeHigherDefectCubicSchurFinite.lower_mixed_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    {
+      "source": "NativeSingleAbelSpectralFlowFinite.lean",
+      "sha256": "c1714eee340203f6ac3648512b9278a5f2d7af81b2e283ebb00280e95c01a59b",
+      "kind": "compiled",
+      "exit": 0,
+      "stdout": "'Bgs.NativeSingleAbelSpectralFlowFinite.realDegreeSeparation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeSingleAbelSpectralFlowFinite.jointFrequency' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeSingleAbelSpectralFlowFinite.bezoutDealias' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeSingleAbelSpectralFlowFinite.edgeStar' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeSingleAbelSpectralFlowFinite.distinctPoleBudget' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeSingleAbelSpectralFlowFinite.shiftRemainder' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeSingleAbelSpectralFlowFinite.pairedDeterminantSlope' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeSingleAbelSpectralFlowFinite.equalFiniteObservations' does not depend on any axioms\n"
+    },
+    {
+      "source": "NativeSingleAbelSpectralFlowFinite.lean",
+      "sha256": "c1714eee340203f6ac3648512b9278a5f2d7af81b2e283ebb00280e95c01a59b",
+      "kind": "axiom_check_on_exact_source_plus_prints",
+      "declarations": [
+        "Bgs.NativeSingleAbelSpectralFlowFinite.realDegreeSeparation",
+        "Bgs.NativeSingleAbelSpectralFlowFinite.jointFrequency",
+        "Bgs.NativeSingleAbelSpectralFlowFinite.bezoutDealias",
+        "Bgs.NativeSingleAbelSpectralFlowFinite.edgeStar",
+        "Bgs.NativeSingleAbelSpectralFlowFinite.distinctPoleBudget",
+        "Bgs.NativeSingleAbelSpectralFlowFinite.shiftRemainder",
+        "Bgs.NativeSingleAbelSpectralFlowFinite.pairedDeterminantSlope",
+        "Bgs.NativeSingleAbelSpectralFlowFinite.equalFiniteObservations"
+      ],
+      "exit": 0,
+      "stdout": "'Bgs.NativeSingleAbelSpectralFlowFinite.realDegreeSeparation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeSingleAbelSpectralFlowFinite.jointFrequency' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeSingleAbelSpectralFlowFinite.bezoutDealias' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeSingleAbelSpectralFlowFinite.edgeStar' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeSingleAbelSpectralFlowFinite.distinctPoleBudget' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeSingleAbelSpectralFlowFinite.shiftRemainder' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeSingleAbelSpectralFlowFinite.pairedDeterminantSlope' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeSingleAbelSpectralFlowFinite.equalFiniteObservations' does not depend on any axioms\n'Bgs.NativeSingleAbelSpectralFlowFinite.realDegreeSeparation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeSingleAbelSpectralFlowFinite.jointFrequency' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeSingleAbelSpectralFlowFinite.bezoutDealias' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeSingleAbelSpectralFlowFinite.edgeStar' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeSingleAbelSpectralFlowFinite.distinctPoleBudget' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeSingleAbelSpectralFlowFinite.shiftRemainder' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeSingleAbelSpectralFlowFinite.pairedDeterminantSlope' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeSingleAbelSpectralFlowFinite.equalFiniteObservations' does not depend on any axioms\n"
+    },
+    {
+      "source": "NativeTaggedHigherDefectFinite.lean",
+      "sha256": "66a0517b68f800c7f252f952e1e9271766213653eb98bdf291e9c23778079943",
+      "kind": "compiled",
+      "exit": 0,
+      "stdout": "'NativeTaggedHigherDefectFinite.overlap_nonnegative' depends on axioms: [propext, Quot.sound]\n'NativeTaggedHigherDefectFinite.tag_offset_distance' depends on axioms: [propext, Classical.choice, Quot.sound]\n'NativeTaggedHigherDefectFinite.count_two_pow' depends on axioms: [propext, Quot.sound]\n'NativeTaggedHigherDefectFinite.spaced_reserve_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    {
+      "source": "NativeTaggedHigherDefectFinite.lean",
+      "sha256": "66a0517b68f800c7f252f952e1e9271766213653eb98bdf291e9c23778079943",
+      "kind": "axiom_check_on_exact_source_plus_prints",
+      "declarations": [
+        "NativeTaggedHigherDefectFinite.overlap_nonnegative",
+        "NativeTaggedHigherDefectFinite.tag_offset_distance",
+        "NativeTaggedHigherDefectFinite.count_two_pow",
+        "NativeTaggedHigherDefectFinite.spaced_reserve_bound"
+      ],
+      "exit": 0,
+      "stdout": "'NativeTaggedHigherDefectFinite.overlap_nonnegative' depends on axioms: [propext, Quot.sound]\n'NativeTaggedHigherDefectFinite.tag_offset_distance' depends on axioms: [propext, Classical.choice, Quot.sound]\n'NativeTaggedHigherDefectFinite.count_two_pow' depends on axioms: [propext, Quot.sound]\n'NativeTaggedHigherDefectFinite.spaced_reserve_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'NativeTaggedHigherDefectFinite.overlap_nonnegative' depends on axioms: [propext, Quot.sound]\n'NativeTaggedHigherDefectFinite.tag_offset_distance' depends on axioms: [propext, Classical.choice, Quot.sound]\n'NativeTaggedHigherDefectFinite.count_two_pow' depends on axioms: [propext, Quot.sound]\n'NativeTaggedHigherDefectFinite.spaced_reserve_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    {
+      "source": "OneSidedTaggedDriftTailsFinite.lean",
+      "sha256": "f0e5bc9b922bfbb264d8444cbc7ac7b3e4ac40188dd9284687be70da63325584",
+      "kind": "compiled",
+      "exit": 0,
+      "stdout": "'Bgs.OneSidedTaggedDrift.missing_splits' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.OneSidedTaggedDrift.saturated_removes_only_diffuse_loss' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.OneSidedTaggedDrift.tagged_linear' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.OneSidedTaggedDrift.square_moment_complex_real' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.OneSidedTaggedDrift.isotropic_moment_deduced' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.OneSidedTaggedDrift.centered_second_imaginary' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.OneSidedTaggedDrift.cutoff_sign_split' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.OneSidedTaggedDrift.two_opposite_jumps_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.OneSidedTaggedDrift.variance_two_point' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.OneSidedTaggedDrift.circle_rotation_quadrature' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.OneSidedTaggedDrift.uniform_partial_mass' depends on axioms: [propext, Quot.sound]\n'Bgs.OneSidedTaggedDrift.weighted_cutoff_stability' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    {
+      "source": "OneSidedTaggedDriftTailsFinite.lean",
+      "sha256": "f0e5bc9b922bfbb264d8444cbc7ac7b3e4ac40188dd9284687be70da63325584",
+      "kind": "axiom_check_on_exact_source_plus_prints",
+      "declarations": [
+        "Bgs.OneSidedTaggedDrift.missing_splits",
+        "Bgs.OneSidedTaggedDrift.saturated_removes_only_diffuse_loss",
+        "Bgs.OneSidedTaggedDrift.tagged_linear",
+        "Bgs.OneSidedTaggedDrift.square_moment_complex_real",
+        "Bgs.OneSidedTaggedDrift.isotropic_moment_deduced",
+        "Bgs.OneSidedTaggedDrift.centered_second_imaginary",
+        "Bgs.OneSidedTaggedDrift.cutoff_sign_split",
+        "Bgs.OneSidedTaggedDrift.two_opposite_jumps_cancel",
+        "Bgs.OneSidedTaggedDrift.variance_two_point",
+        "Bgs.OneSidedTaggedDrift.circle_rotation_quadrature",
+        "Bgs.OneSidedTaggedDrift.uniform_partial_mass",
+        "Bgs.OneSidedTaggedDrift.weighted_cutoff_stability"
+      ],
+      "exit": 0,
+      "stdout": "'Bgs.OneSidedTaggedDrift.missing_splits' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.OneSidedTaggedDrift.saturated_removes_only_diffuse_loss' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.OneSidedTaggedDrift.tagged_linear' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.OneSidedTaggedDrift.square_moment_complex_real' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.OneSidedTaggedDrift.isotropic_moment_deduced' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.OneSidedTaggedDrift.centered_second_imaginary' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.OneSidedTaggedDrift.cutoff_sign_split' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.OneSidedTaggedDrift.two_opposite_jumps_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.OneSidedTaggedDrift.variance_two_point' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.OneSidedTaggedDrift.circle_rotation_quadrature' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.OneSidedTaggedDrift.uniform_partial_mass' depends on axioms: [propext, Quot.sound]\n'Bgs.OneSidedTaggedDrift.weighted_cutoff_stability' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.OneSidedTaggedDrift.missing_splits' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.OneSidedTaggedDrift.saturated_removes_only_diffuse_loss' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.OneSidedTaggedDrift.tagged_linear' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.OneSidedTaggedDrift.square_moment_complex_real' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.OneSidedTaggedDrift.isotropic_moment_deduced' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.OneSidedTaggedDrift.centered_second_imaginary' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.OneSidedTaggedDrift.cutoff_sign_split' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.OneSidedTaggedDrift.two_opposite_jumps_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.OneSidedTaggedDrift.variance_two_point' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.OneSidedTaggedDrift.circle_rotation_quadrature' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.OneSidedTaggedDrift.uniform_partial_mass' depends on axioms: [propext, Quot.sound]\n'Bgs.OneSidedTaggedDrift.weighted_cutoff_stability' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    }
+  ]
+}

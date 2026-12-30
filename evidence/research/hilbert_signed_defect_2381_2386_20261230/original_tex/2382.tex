@@ -1,0 +1,281 @@
+\section{The first missing order of a local spectrum: the full higher
+correlation cone and a sharp cubic
+test}\label{the-first-missing-order-of-a-local-spectrum-the-full-higher-correlation-cone-and-a-sharp-cubic-test}
+
+\textbf{Statement.} Fix an integer \(k\ge3\). At one common uniform
+origin, let \(X_N\) be the period-\(N\) unfolded point measure of an
+arbitrary deterministic \(N\)-spectrum, and let \(X\) be a stationary
+point process on the line of unit intensity and finite local \(k\)th
+moment. Multiplicities are allowed in \(X\) and are counted as different
+occurrences. For the raw ordered \(j\)-point moment, \(j\ge2\), write
+its anchored reduction as the measure on \(\mathbb R^{j-1}\)
+\[\gamma_X^{[j]}(g)=\mathbb E\sum_{x_1\in X\cap[0,1)}\sum_{x_2,\ldots,x_j\in X}
+          g(x_2-x_1,\ldots,x_j-x_1).\] Raw sums allow reuse of the very
+same occurrence. Factorial sums require different occurrences, without
+requiring geometrically different coordinates. At finite \(N\) the same
+formula is the periodized all-tuples sum divided by \(N\); all shifts
+use the same origin. For a compact finite nonnegative measure \(\mu\),
+let \(C_k(\mu)\) be the push-forward of \(\mu^{\otimes k}\) by
+\((x_1,\ldots,x_k)\mapsto(x_2-x_1,\ldots,x_k-x_1)\). Write
+\(\mathcal C_k\) for the \textbf{vague closure} of finite sums of these
+measures. Positive scalar coefficients are absorbed as \(k\)th roots in
+\(\mu\).
+
+Under \(X_N\Rightarrow X\) and \(\sup_N\mathbb E X_N([0,1))^k<\infty\),
+every lower raw and factorial local correlation of orders \(j<k\)
+converges to the target, but the \(k\)th one can have an excess. The set
+of \textbf{all possible} \(D\) such that
+\[\gamma_N^{[k]}\longrightarrow\gamma_X^{[k]}+D
+        \quad\text{vaguely on }\mathbb R^{k-1}                           \tag{1}\]
+is exactly \(\mathcal C_k\). The same \(D\) is the excess of the
+factorial measure; it is not required to vanish on geometric diagonals.
+If \(D\ne0\), for some fixed bounded interval \(I\) and \textbf{every}
+\(\epsilon>0\), any such full convergent realization satisfies
+\(\mathbb E X_N(I)^{k+\epsilon}\to\infty\). Thus this is a
+classification of the first potentially missing order under its own
+moment bound, not a simultaneous assignment of independent finite
+defects at successive orders.
+
+All \(D\in\mathcal C_k\) are realized by simple comparison matrices on
+the literal tower \(N=41^n\), with the exact native determinant,
+eigenvector basis, bare reference \(M_N\), and all the complex traces of
+the true zero-characteristic \(U_N=e^{iN10^{-80}A_N}M_N\) up to
+\(H=\lfloor c_k\log N\rfloor\), with
+\(\|\widetilde U_N-U_N\|_{\rm op}\to0\). The fixed small prefix constant
+may depend on \(k\); no common growing order or \(k\)-uniform rate is
+asserted. For \(X={\rm Sine}_2\) this shows which higher profiles the
+prefix and weak law leave undetermined, \textbf{not} which profile the
+true matrix has.
+
+\subsection{1. Necessity, lower orders and collision
+strata}\label{necessity-lower-orders-and-collision-strata}
+
+The uniform one-interval \(k\)th moment implies the same bound on each
+fixed larger interval by a finite covering, stationarity and
+\((\sum_{\ell=1}^n a_\ell)^k\le n^{k-1}\sum_{\ell=1}^n a_\ell^k\) for
+nonnegative \(a_\ell\). For \(j<k\), this bounds the \(j\)th powers
+uniformly integrably since on a tail at count \(T\) they cost at most
+\(T^{j-k}\) times the \(k\)th powers. Truncation then transfers compact
+local joint tests of degrees at most \(k-1\) to the weak limit. Endpoint
+restrictions are harmless by stationarity and finite intensity.
+
+For the centered interval \(I_T=[-T,T]\) set \[q_{T,k}(\mathbf r)
+       =\left(1-\frac{\max(0,r_2,\ldots,r_k)-\min(0,r_2,\ldots,r_k)}{2T}\right)_+ .\]
+Stationarity gives the exact identity
+\[(2T)^{-1}\mathbb E C_k(X|_{I_T})=q_{T,k}\gamma_X^{[k]},               \tag{2}\]
+also for \(X_N\). Indeed the first spatial coordinate of the joint
+moment measure in first-point/displacement coordinates is Lebesgue
+measure times its anchored reduction; the permitted interval for that
+coordinate has length \(2Tq_{T,k}\). This also transfers local moment
+convergence of each lower order to convergence of its full reduced
+measure: first use a larger \(T\) than the displacement support and
+divide by the strictly positive overlap there.
+
+Suppose (1) holds. At fixed \(T\), truncate the measure on the left of
+(2) to \(X_N(I_T)\le K\). It converges to the corresponding bounded
+truncated target because no point lies at either endpoint almost surely
+and total count is integer-valued. The complementary expectation is in
+\(\mathcal C_k\): each outcome contributes a compact positive cloud's
+\(k\)-correlation and its integrable finitely many test values can be
+approximated in mean by convex combinations. Subtract the truncated
+part, pass first in \(N\), then \(K\to\infty\), using the finite local
+target moment. This proves \(q_{T,k}D\in\mathcal C_k\). Let
+\(T\to\infty\) to obtain \(D\in\mathcal C_k\). If \(D\ne0\), positivity
+and (2) give \(D(q_{T,k})>0\) for large fixed \(T\), hence a strict
+excess of \(\mathbb E X_N(I_T)^k\) above its target. Had any
+\((k+\epsilon)\)th moment on that interval remained bounded along a
+subsequence, its \(k\)th powers there would be UI and the excess would
+be zero, a contradiction.
+
+For factorial vs raw, partition the index tuple according to
+\textbf{equality of occurrences}. Each nondiscrete partition with
+\(j<k\) blocks produces a copy of the \(j\)-factorial measure pushed by
+the coordinate-repetition map, in the anchored convention ordering the
+block of index one first. It is not a restriction to geometrically
+distinct positions. This linear embedding is proper on displacement
+spaces since all distinct block coordinates occur among the resulting
+coordinates. Induction or the ordinary index-partition identity
+therefore proves that lower-order raw and factorial measures have their
+target limits, and that subtracting the nontrivial partition terms at
+order \(k\) leaves (1) with exactly the same excess \(D\). This remains
+valid even when simple approximants pile up at one coordinate in the
+limit.
+
+\subsection{2. Realization, including mixed
+tuples}\label{realization-including-mixed-tuples}
+
+A regular background of any prescribed large cardinality \(d\) with
+\(X_d\Rightarrow X\) and local \(k\)th-power UI exists by the following
+construction. Concatenate independent samples of \(X|_{[0,L)}\) for
+fixed integer \(L\), with uniform position in a tile. A fixed local
+window crosses a seam on a fraction \(O(1/L)\), and, conditional on
+offset, its count is bounded by the sum of at most two target counts in
+fixed enlarged windows when \(L\) is large. Their \(k\)th powers are UI
+since the target has a finite \(k\)th moment. Thus as \(L\to\infty\) the
+tiled laws approach \(X\) with the requisite UI, including for
+nonergodic \(X\). For each \(L\), periodize a long typical sample of
+\(b\) iid tiles. Ergodic averages over tiles approximate a countable
+testing family and the truncated local \(k\)th power tails; the edge
+tiles have \(k\)th powers of their total sizes \(o(b)\) almost surely by
+summability of \(\Pr(Y>\epsilon b)\) for integrable \(Y\). So closing
+the period does not change those limits. Its point total \(p\) satisfies
+\(p/(bL)\to1\). Rescaling to period \(p\) preserves the bounded local
+weak tests and local UI (use a fixed enlarged window). A diagonal choice
+over \(L,b\) gives regular prototypes \(p_j\to\infty\). Split any
+coincidences by tending-to-zero distinct displacements. At every desired
+\(d\), repeat the selected prototype with \(p_j=o(d^{1/k})\) tending to
+infinity slowly, then fill the single leftover length and cardinality
+\(<p_j\) by a unit grid. Altering the two wrap seams costs
+\(O_R(p_j^k/d)=o(1)\) in any fixed local \(k\)th moment; the filler
+itself has bounded local counts. This constructs simple regular bulks,
+also for a dilated period \(P\) with \(d/P\to1\).
+
+For a fixed \(D_0=\sum_\ell C_k(\mu_\ell)\) it suffices to take finite
+positive atomic clouds; compact weak approximations approximate their
+product push-forwards. In a long cell of length \(P\), plant
+\(\lfloor P^{1/k}a\rfloor\) points per atom of mass \(a\), with
+vanishing displacements to keep all positions distinct. Put the finitely
+many clouds macroscopically apart. Within each, its empirical measure
+divided by \(P^{1/k}\) converges to \(\mu_\ell\), so its within-cloud
+\(k\)-correlation divided by \(P\) converges to \(C_k(\mu_\ell)\). A
+compact displacement test cannot see two different clouds at once
+eventually. There are \(u=O_{D_0}(P^{1/k})\) plants.
+
+It is important not to bound a mixed tuple by the full pure \(k\)th
+moment: this would not make it vanish. Temporarily uniformly translate
+all the plants together relative to the regular bulk. For \(1\le l<k\)
+prescribed plant slots, their total number of ordered \(l\)-tuples is
+\(O(P^{l/k})\), even with repetitions allowed. The number of bulk
+\((k-l)\)-tuples with all mutual circular distances \(\le 2R\) is
+\(O_R(P)\), by the regular bulk's bounded local \((k-l)\)th moment and
+(2) with a window larger than the tested displacements. For large \(P\)
+the tuples in question admit unambiguous bounded lifts around an anchor,
+up to wrapping at the common seam. A fixed plant tuple and a fixed bulk
+tuple can be jointly within the displacement support \([-R,R]^{k-1}\)
+only if, for example, one plant anchor is within \(2R\) of a chosen bulk
+anchor, of probability \(O_R(1/P)\). With the final \(1/P\)
+normalization, the expected mixed mass on that compact is
+\(O(P^{l/k-1})=o(1)\). There are finitely many slot choices. Positive
+cutoffs and diagonalization choose a single deterministic placement for
+all compact tests, avoiding exact collisions. The pure bulk tends to the
+target by UI; the probability of seeing a plant in a fixed local window
+is \(O_R(u/P)=o(1)\). Thus the weak law does not change. Slowly choosing
+successive finite cloud sums converging to a general
+\(D\in\mathcal C_k\), with a growing countably determining test list,
+realizes (1). Bounded local \(k\)th moments follow from (2) applied to a
+cutoff which equals one on the support of \(q_{T,k}\). No rapid
+approximation of an arbitrary point of the cone is required.
+
+For the native constraints choose \(c_k\) small in the exponential
+TRACE113 estimate so the \textbf{unnormalized} true traces have
+magnitude \(\le A_0=N^{1/(2k)}\) through \(H\). As in the exact prefix
+construction, take the first tower divisor \(J>H\), cell length
+\(P=N/J\) and reserve a multiple \(r\) of \(J\) of order
+\((A_0+H+1)(H+1)^3=o(N^{1/k})\). Use \(d=P-r/J-u\) bulk points and
+repeat the constructed cell identically in all \(J\) sectors, preserving
+its local law and reduced correlations and annihilating the entire
+initial prefix. For each increasing \(h\le H\), match its residual using
+pairs of rotated regular \(h\)-gons (no earlier moment changes); the
+number of new points is at most the residual modulus plus \(6h\). Only
+proper-divisor stages contribute to that residual, and
+\(\sum_{d\mid h,\ d<h}d^2\le0.65h^2\), hence at most \(24(A_0+H+1)h^2\)
+points at each stage. The remaining two polygons of degrees above \(H\)
+fix the determinant. With a sufficiently large constant in \(r\), their
+degrees and the freely varying pairs give simple points as in the
+resonant phase-cycle construction. The marginal Haar laws permit sorted
+\(o(1)\) angle matching in the true eigenbasis, with \(M_N\) unchanged.
+For the local count \(Z\) of the reserve,
+\(\mathbb E Z^k\le r^{k-1}\mathbb E Z=O_R(r^k/N)=o(1)\). Mixed terms
+with the old local counts tend to zero by Hölder, with exponents
+\(k/l,k/(k-l)\); no per-point independence is assumed. The reserve
+therefore leaves (1) untouched. This stronger \(o(N^{1/k})\) requirement
+cannot simply be replaced by the quadratic \(o(\sqrt N)\) bound when
+\(k>2\).
+
+\subsection{3. Periodic motifs, a sharp cubic threshold, and the
+original
+bispectrum}\label{periodic-motifs-a-sharp-cubic-threshold-and-the-original-bispectrum}
+
+Given a scalar motif \(c(\mathbf n)\) on \(\mathbb Z^{k-1}\) that is
+\(q\)-periodic in every coordinate, let
+\(D_c=\sum_{\mathbf n}c(\mathbf n)\delta_{\mathbf n}\). Its exact
+realizability condition is that the \textbf{whole} real \(k\)-tensor
+\[T_{i_1,\ldots,i_k}=c(i_2-i_1,\ldots,i_k-i_1),\qquad 0\le i_j<q,
+ \quad\text{admits } T=\sum_\alpha v_\alpha^{\otimes k},\quad v_\alpha\ge0.       \tag{3}\]
+The condition includes all required permutation symmetries; no
+simultaneous reflection of arbitrary higher correlations is assumed. To
+prove necessity take a nonnegative continuous bump \(f\) of support
+width \(<1/2\) and \(f_i(x)=f(x-i)\). For a cloud \(\mu\), the
+contraction of \(C_k(\mu)\) against
+\(\int f_{i_1}(u)\prod_{a\ge2}f_{i_a}(u+r_a)\,du\) is an integral of
+nonnegative vector \(k\)-fold tensor powers, by Fubini with \(u=z+x_1\).
+This finite-dimensional cone is closed: normalization by the sum of all
+entries gives the convex hull of \(v^{\otimes k}\) over the compact
+positive simplex \(\|v\|_1=1\). At an integer motif only the exact
+prescribed displacement tuple survives the test, with coefficient
+\(\int f^k>0\). Conversely average (3) over common cyclic shifts of all
+labels, so
+\(c(\mathbf n)=q^{-1}\sum_{\alpha,j}v_{\alpha,j}\prod_{a\ge2}v_{\alpha,j+n_a\bmod q}\).
+Repeat each positive motif over \(2R+1\) successive periods and divide
+its weights by \((q(2R+1))^{1/k}\). At any fixed integer displacement
+tuple at most \(O_{\mathbf n}(1)\) boundary copies are lost. The
+resulting finite sum of \(C_k\) converges vaguely to \(D_c\).
+
+For \(k=q=3\), suppose additionally the entries are invariant under
+relabeling the three sites. Write \(A=T_{iii}\), \(B=T_{iij}\) for
+\(i\ne j\), \(C=T_{ijk}\) for three different sites. Then the exact
+frontier is the simplicial cone
+\[C\ge0,\qquad B\ge C,\qquad A+C\ge2B.             \tag{4}\] Indeed, for
+any nonnegative vector \((x,y,z)\),
+\(\sum_{\rm sym}x^2y-6xyz=\sum_{\rm cyc}x(y-z)^2\ge0\), giving
+\(B\ge C\) after symmetrization. Schur's cubic
+\[S(x,y,z)=\sum_{\rm cyc} x(x-y)(x-z)
+     =x^3+y^3+z^3-\sum_{\rm sym}x^2y+3xyz\ge0\] gives \(A-2B+C\ge0\).
+For \(x\ge y\ge z\ge0\) this is exactly
+\((x-y)^2(x+y-z)+z(x-z)(y-z)\ge0\); permutation symmetry covers every
+ordering. Conversely symmetrized singleton, two equal neighbors, and
+all-three-equal nonnegative vectors generate respectively the three rays
+\((1,0,0),(2,1,0),(1,1,1)\) up to positive normalization. Use their
+coefficients \(A-2B+C\), \(B-C\) and \(C\) to obtain precisely (4).
+
+The value \((A,B,C)=(7/5,1,1/2)\) is impossible although \textbf{every
+nonnegatively weighted matrix contraction in one slot is completely
+positive}. By symmetry it suffices to inspect the first coordinate
+slice. Its nonnegative Gram rows are \((1,1/\sqrt3,1/\sqrt{15})\),
+\((1,0,0)\) and \((1/2,\sqrt3/2,0)\): the diagonal is \((7/5,1,1)\) and
+the off-diagonals are \((1,1,1/2)\). The other slices are permutations
+and their positive combinations stay in the matrix cone. Yet
+\(A-2B+C=-1/10\). Thus the cubic obstruction is strictly stronger than
+applying the entire quadratic positivity test to each positively
+conditioned slice.
+
+There is a direct \textbf{signed unmodified bispectrum} implication. For
+real nonnegative \(f\in C_c^\infty\), let
+\(Y_i=\langle f(\cdot-i),X_N\rangle\) for \(i=0,1,2\). Already under
+weak Sine without any third-moment bound the one-origin polynomial obeys
+\(\liminf_N\mathbb ES(Y_0,Y_1,Y_2)\ge\mathbb E_{\rm sine}S(Y_0,Y_1,Y_2)\)
+by positivity and Portmanteau. This is measured in the full native
+traces \(p_h=\operatorname{Tr}U^h\): every term is given by the exact
+Fourier sum \[\mathbb EY_iY_jY_l=
+  N^{-3}\sum_{h,n\in\mathbb Z} p_hp_np_{-h-n}
+       \widehat f(h/N)\widehat f(n/N)\widehat f(-(h+n)/N)
+       e^{-2\pi i[h(i-l)+n(j-l)]/N}.                                  \tag{5}\]
+Expand the periodized \(f\) and integrate one common origin to impose
+the single zero sum. Rapid Fourier decay ensures absolute convergence at
+fixed \(N\). The negative coefficients are genuine; for instance the
+fully repeated two-label monomials have coefficients \(-1\). No
+independent origins, phase averaging of \(U\), or diagonal-only
+approximation is used.
+
+\textbf{Priority and scope.} The quadratic-defect classification is the
+order-two predecessor; its proof does not itself settle the mixed
+\(k\)-tuples, factorial collision strata, \(k\)-dependent exact-prefix
+reservoir or the cubic frontier. Completely positive tensors and
+nonnegative symmetric factorization are classical (L. Qi, C. Xu and Y.
+Xu, SIAM J. Matrix Anal. Appl. 35 (2014),
+\href{https://doi.org/10.1137/13092232X}{DOI}); Schur's inequality is
+classical as well. The claims here concern their exact role in the
+one-origin weak-spectrum defect law, realizability with fixed native
+data, and the explicit cubic-site decision rule and bispectral test.
+They neither prove native weak Sine nor evaluate its deterministic
+signed canonical remainder.

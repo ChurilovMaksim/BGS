@@ -1,5 +1,15 @@
 # Theorem families and their limits
 
+## 2026-12-30: actual signed central scales, tagged drift tails and full higher-correlation defects
+
+- **BGS-TRACE-2381 (proved at stated scope):** [Shrinking central-charge bounds and the critical Gaussian envelope for actual fixed-kick signed Heisenberg traces](../mathematics/fixed-map/registration_trace_2381.md). At literal kick strength, on each compact positive Heisenberg clock band, the complete coherent pair sum has a quantitative Gaussian moderate-deviation upper exponent for every shrinking charge window with diverging logarithmic speed. A critical complex Gaussian upper envelope and an improved whole-band N/log N budget follow; neither a probability law, a matching lower bound nor the signed canonical remainder is asserted.
+- **BGS-TRACE-2382 (proved at stated scope):** [Complete first-missing-order correlation cones and a sharp cubic Schur frontier under exact native-prefix comparisons](../mathematics/fixed-map/registration_trace_2382.md). For every fixed order at least three, with a stationary unit-intensity weak limit of finite local moment of that order and a uniform corresponding moment bound, the possible raw and factorial excess measures are exactly the vaguely closed positive cone of displaced product clouds. All lower orders converge; nonzero excess forces divergence of every higher local moment on some interval. Simple exact-native-prefix comparison spectra realize the cone; the cubic tests do not prescribe the native limit.
+- **BGS-TRACE-2383 (proved at stated scope):** [Full physical canonical current deficit and two-sided coupling stability at shrinking scales](../mathematics/fixed-map/registration_trace_2383.md). For the true fixed generator, the full two-shore signed current has the stated uniform normalized charge and whole-band bounds. Symmetric changes of the physical coupling on the inverse-square Heisenberg scale have the proved absolute stability under the stated shrinking displacement; this varies the operator itself, not just an angle or a phase-averaged surrogate. No central cancellation or Sine limit follows.
+- **BGS-TRACE-2384 (proved at stated scope):** [Separate positive and negative macro-tagged drift tails and conditional variance for joint one-origin limits](../mathematics/fixed-map/registration_trace_2384.md). Each one-sided drift tail recovers the full missing intensity measure including singular macro mass, while after conditional centering the tail defect is the local density minus conditional intensity. The masked principal expectation does not require absolute integrability. Under local saturation and finite conditional width second moment, the conditional drift variance and drift-width covariance obey the exact stated identities. This does not establish native saturation.
+- **BGS-TRACE-2385 (proved at stated scope):** [Full macro-tagged higher correlation defect cone with exact native short spectra](../mathematics/fixed-map/registration_trace_2385.md). For fixed order at least two, a tagged stationary target with componentwise unit mean intensity and the stated finite local moments has exactly the positive tagged product-cloud excess cone. Conditional excess can concentrate singularly in the macroscopic tag, while all lower correlations have their target limits. Simple native-prefix comparison spectra realize every allowed tagged defect. There is no claim of native drift, native excess or an evaluated fixed-spectrum limit.
+- **BGS-TRACE-2386 (proved at stated scope):** [Exact passive decimated Abel datum pins the full sparse physical spectral flow but cannot be stably inverted](../mathematics/fixed-map/registration_trace_2386.md). In the specified algebraic same-dimension class, one exact positive real-attenuation decimated Abel measurement at a nonzero real algebraic coupling, with coprime progression parameters and the prescribed transcendental attenuation, identifies the entire projective spectral flow up to a single scalar character and one global orientation. A finite consecutive-coefficient encoding also suffices; exact equality is essential and uniform inverse stability fails even in fixed dimension. No microscopic universality is asserted.
+
+
 ## 2026-12-30: conditional Jensen completeness, full signed physical entropy and the quadratic-defect frontier
 
 - **BGS-TRACE-2374 (proved at stated scope):** [Complete conditional Jensen realization of unrestricted secular center-width laws under one uniform origin](../mathematics/fixed-map/registration_trace_2374.md). At Haar macro law, an arbitrary measurable finite closed-half-plane conditional center-width kernel is realizable by equal-weight simple spectra in every sufficiently large dimension exactly when it is conditionally Jensen at i*pi for bounded continuous subharmonic tests. The full limiting field can be realized by conditional uniform lattice translates, or a constant real field at zero intensity. No bounded-support, second-moment or intensity-saturation hypothesis; not a native law.
@@ -1532,7 +1542,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2317 registered claims: 2246 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2323 registered claims: 2252 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1699,7 +1709,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (2207 claims)
+### TRACE family (2213 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3910,5 +3920,11 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2378` | **PROVED** | One calibrated resonant Heisenberg scalar detects the full quadratic occupation defect and all punctured tests can miss it |
 | `BGS-TRACE-2379` | **PROVED** | Full nonergodic secular law freedom under the exact native logarithmic spectrum, determinant and near-maximal band energy |
 | `BGS-TRACE-2380` | **PROVED** | Complete positive-autocorrelation cone of quadratic defects at arbitrary stationary background and a strict pentagon obstruction |
+| `BGS-TRACE-2381` | **PROVED** | Shrinking central-charge bounds and the critical Gaussian envelope for actual fixed-kick signed Heisenberg traces |
+| `BGS-TRACE-2382` | **PROVED** | Complete first-missing-order correlation cones and a sharp cubic Schur frontier under exact native-prefix comparisons |
+| `BGS-TRACE-2383` | **PROVED** | Full physical canonical current deficit and two-sided coupling stability at shrinking scales |
+| `BGS-TRACE-2384` | **PROVED** | Separate positive and negative macro-tagged drift tails and conditional variance for joint one-origin limits |
+| `BGS-TRACE-2385` | **PROVED** | Full macro-tagged higher correlation defect cone with exact native short spectra |
+| `BGS-TRACE-2386` | **PROVED** | Exact passive decimated Abel datum pins the full sparse physical spectral flow but cannot be stably inverted |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

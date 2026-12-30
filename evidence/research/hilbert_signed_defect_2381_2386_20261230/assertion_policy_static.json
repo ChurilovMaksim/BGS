@@ -1,0 +1,17 @@
+{
+  "schema": "official-cumulative-assertion-coverage-v1",
+  "command": [
+    "python",
+    "computations/maintenance/assertion_policy.py"
+  ],
+  "exit": 0,
+  "stdout": "Assertion-entry static coverage passed (not a mathematical certificate).\n",
+  "stdout_sha256": "86b7692d1575dc81f05107ac7d8c7b56e4edfb0d17e13e9ffe00cb3de3c9cc2c",
+  "official_policy_sha256": "81e587f3c3a84e63e0bd3abf9e77ec212505779872a90bd8c04d923feb2f393d",
+  "new_maintained_sources": 15,
+  "new_individual_negative_modes": 195,
+  "new_static_deletion_controls": 15,
+  "cumulative_repaired_sources_in_six_packet_receipts": 56,
+  "cumulative_individual_mode_receipts": 728,
+  "scope": "Whole repository static coverage. Independent per-new-source negative controls and finite-proof replays are separate; not full hosted CI or complete formalization of the analytic claims."
+}
