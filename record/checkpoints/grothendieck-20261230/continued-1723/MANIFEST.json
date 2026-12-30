@@ -1,0 +1,38 @@
+{
+  "schema": "exact-raw-research-checkpoint-v1",
+  "base_commit": "e004542fcef660c5cc0f2495ad48921f050eb5d6",
+  "date": "2026-12-30",
+  "scope": "Raw current heat noise-removal/dual PDE working source and candidate finite/Lean, root independent audit/replay exact. Final source manifest still pending; no registration or main/PR change. No native microscopic heat relaxation, backward heat proof or J2 closure.",
+  "files": [
+    {
+      "path": "groth-next/heat-dual-audit/audit_uniform_heat_dual.md",
+      "sha256": "bb78d292ddf4aaca5dc65efac6c3ed28590a9d5a53b5eef1bdeb28919e1d6360",
+      "git_blob": "58d58751cbca5c676287dc2623c216d20ad468d6",
+      "bytes": 4803
+    },
+    {
+      "path": "groth-next/heat-dual-audit/replay_heat_dual.py",
+      "sha256": "9610d658f61acaf84f4bda8f5193d29457aa22b6d11645f9523fcf834b0e99cc",
+      "git_blob": "33a1bfec0a9e16839c624ed18d3baef1003f6e8d",
+      "bytes": 1994
+    },
+    {
+      "path": "global-character-new/packet/NativeMicroscopicDysonDualFinite.lean",
+      "sha256": "4ec0b210e8eddf7134f55768f8e88b1d254b9c065d5da5da17d53e9b155f4e1d",
+      "git_blob": "7d55faa9a70b80150cab648bce0d36f18d18a357",
+      "bytes": 1757
+    },
+    {
+      "path": "global-character-new/packet/heat-transfer-global-20261230.md",
+      "sha256": "79b6ad382da5b530ce01f158fc7f5658a0dfbc6ba2acde4d4e9af215fbe0cf05",
+      "git_blob": "73c298b2e724d7ea9812855be14f776efbc12d8a",
+      "bytes": 20395
+    },
+    {
+      "path": "global-character-new/packet/heat-transfer-global-check.py",
+      "sha256": "b509295d14435e14200f28b75f92761f3a32b585bfe024808634c83bfeda96ab",
+      "git_blob": "9438a144be05b3a558d2063bbd9b3cb5383cdd3e",
+      "bytes": 3162
+    }
+  ]
+}
