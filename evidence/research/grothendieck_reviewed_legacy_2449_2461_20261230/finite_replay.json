@@ -1,0 +1,1066 @@
+{
+  "scope": "Fresh invocations of each exact source in separate empty directories. Thirteen finite algorithms, twelve new Lean modules, two prior active modules for the all-odd scope and one standalone exact chirp axiom-print evidence replay (not imported as duplicate module). The all-odd maintained verifier changes only the fail-closed guard message to the canonical exact repository wording; original verifier and receipts are preserved. For all assertion-bearing producers five optimized invocations and a native or synthetic adverse control fail closed. No convergence theorem inferred from a run.",
+  "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "runs": [
+    {
+      "claim": "BGS-TRACE-2449",
+      "path": "computations/verification/verify_native_rank_linear_heisenberg_aperture.py",
+      "sha256": "42dc7addbaf34dda36244b8b8920a57f4a17fa387d058daf16bc1a166cf88030",
+      "mode": "positive",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "PASS: 2827442 all bare orbit labels, 1118 exact primitive period tests, 8000 modular raw kernel checks, 15 numerical toy actual odd-dimensional hard aperture norms (not asymptotic gap).\ntoy monitored norms: [(3, 0.0, np.float64(1.1635717042773409e-15)), (3, 0.05, np.float64(0.0835945949252611)), (3, 0.17, np.float64(0.2754763988993972)), (5, 0.0, np.float64(1.092562475400275e-15)), (5, 0.05, np.float64(0.16987607361562485)), (5, 0.17, np.float64(0.5453464423110944)), (7, 0.0, np.float64(3.8524164197584475e-16)), (7, 0.05, np.float64(4.4008964458201957e-16)), (7, 0.17, np.float64(4.1184210081670273e-16)), (9, 0.0, np.float64(6.933793877427969e-15)), (9, 0.05, np.float64(0.17507914346772502)), (9, 0.17, np.float64(0.5527297556826193)), (11, 0.0, np.float64(4.4863051645311415e-15)), (11, 0.05, np.float64(0.2548501739107916)), (11, 0.17, np.float64(0.7514081705342194))]\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2449",
+      "path": "computations/verification/verify_native_rank_linear_heisenberg_aperture.py",
+      "sha256": "42dc7addbaf34dda36244b8b8920a57f4a17fa387d058daf16bc1a166cf88030",
+      "mode": "-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_rank_linear_heisenberg_aperture.py\", line 6, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2449",
+      "path": "computations/verification/verify_native_rank_linear_heisenberg_aperture.py",
+      "sha256": "42dc7addbaf34dda36244b8b8920a57f4a17fa387d058daf16bc1a166cf88030",
+      "mode": "-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_rank_linear_heisenberg_aperture.py\", line 6, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2449",
+      "path": "computations/verification/verify_native_rank_linear_heisenberg_aperture.py",
+      "sha256": "42dc7addbaf34dda36244b8b8920a57f4a17fa387d058daf16bc1a166cf88030",
+      "mode": "env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_rank_linear_heisenberg_aperture.py\", line 6, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2449",
+      "path": "computations/verification/verify_native_rank_linear_heisenberg_aperture.py",
+      "sha256": "42dc7addbaf34dda36244b8b8920a57f4a17fa387d058daf16bc1a166cf88030",
+      "mode": "env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_rank_linear_heisenberg_aperture.py\", line 6, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2449",
+      "path": "computations/verification/verify_native_rank_linear_heisenberg_aperture.py",
+      "sha256": "42dc7addbaf34dda36244b8b8920a57f4a17fa387d058daf16bc1a166cf88030",
+      "mode": "import-optimized",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"computations/verification/verify_native_rank_linear_heisenberg_aperture.py\", line 6, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2449",
+      "path": "computations/verification/verify_native_rank_linear_heisenberg_aperture.py",
+      "sha256": "42dc7addbaf34dda36244b8b8920a57f4a17fa387d058daf16bc1a166cf88030",
+      "mode": "mutant",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_native_rank_linear_heisenberg_aperture.py\", line 7, in <module>\n    assert False, \"injected false predicate\"\n           ^^^^^\nAssertionError: injected false predicate\n"
+    },
+    {
+      "claim": "BGS-TRACE-2449",
+      "path": "formalization/Bgs/NativeRankLinearHeisenbergApertureFinite.lean",
+      "sha256": "783b8888eb1e302a0c6551c598a498494943ba21687ee18ff54e2f3d14c82f32",
+      "mode": "lean",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "'Bgs.NativeRankLinearHeisenbergApertureFinite.fifthLift' does not depend on any axioms\n'Bgs.NativeRankLinearHeisenbergApertureFinite.liftInvertible' does not depend on any axioms\n'Bgs.NativeRankLinearHeisenbergApertureFinite.primitiveCount' does not depend on any axioms\n'Bgs.NativeRankLinearHeisenbergApertureFinite.apertureRank' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeRankLinearHeisenbergApertureFinite.rankLinear' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeRankLinearHeisenbergApertureFinite.hitPositive' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeRankLinearHeisenbergApertureFinite.telescopeContradiction' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeRankLinearHeisenbergApertureFinite.rankExcess' depends on axioms: [propext, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2450",
+      "path": "computations/verification/verify_infinite_tower_lacunary_phase_obstructions.py",
+      "sha256": "606e801414feca819a89b63e87a7319faf9729755f6a8d8935082c497e615bc4",
+      "mode": "positive",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\n  \"activation_schedule_cases\": 4542,\n  \"forbidden_repeat_modes\": 2736,\n  \"gaussian_rational_fourier_moments\": 360,\n  \"negative_controls\": \"base2 digit collision; first k=40,41 exceptions; no native orbit or asymptotic proof\",\n  \"numerical_cdf_inverse_points\": 85504,\n  \"numerical_joint_phase_targets\": 4,\n  \"numerical_max_cdf_error\": 4.085620730620576e-14,\n  \"numerical_max_joint_target_error\": 4.394991948939245e-08,\n  \"signed_digits_checked\": 9840\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2450",
+      "path": "computations/verification/verify_infinite_tower_lacunary_phase_obstructions.py",
+      "sha256": "606e801414feca819a89b63e87a7319faf9729755f6a8d8935082c497e615bc4",
+      "mode": "-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_infinite_tower_lacunary_phase_obstructions.py\", line 10, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2450",
+      "path": "computations/verification/verify_infinite_tower_lacunary_phase_obstructions.py",
+      "sha256": "606e801414feca819a89b63e87a7319faf9729755f6a8d8935082c497e615bc4",
+      "mode": "-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_infinite_tower_lacunary_phase_obstructions.py\", line 10, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2450",
+      "path": "computations/verification/verify_infinite_tower_lacunary_phase_obstructions.py",
+      "sha256": "606e801414feca819a89b63e87a7319faf9729755f6a8d8935082c497e615bc4",
+      "mode": "env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_infinite_tower_lacunary_phase_obstructions.py\", line 10, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2450",
+      "path": "computations/verification/verify_infinite_tower_lacunary_phase_obstructions.py",
+      "sha256": "606e801414feca819a89b63e87a7319faf9729755f6a8d8935082c497e615bc4",
+      "mode": "env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_infinite_tower_lacunary_phase_obstructions.py\", line 10, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2450",
+      "path": "computations/verification/verify_infinite_tower_lacunary_phase_obstructions.py",
+      "sha256": "606e801414feca819a89b63e87a7319faf9729755f6a8d8935082c497e615bc4",
+      "mode": "import-optimized",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"computations/verification/verify_infinite_tower_lacunary_phase_obstructions.py\", line 10, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2450",
+      "path": "computations/verification/verify_infinite_tower_lacunary_phase_obstructions.py",
+      "sha256": "606e801414feca819a89b63e87a7319faf9729755f6a8d8935082c497e615bc4",
+      "mode": "mutant",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_infinite_tower_lacunary_phase_obstructions.py\", line 11, in <module>\n    assert False, \"injected false predicate\"\n           ^^^^^\nAssertionError: injected false predicate\n"
+    },
+    {
+      "claim": "BGS-TRACE-2450",
+      "path": "formalization/Bgs/NativeInfiniteTowerLacunaryPhaseFinite.lean",
+      "sha256": "fe88148e3774190afb0f11fd4fe6d6a950b108945db646c332497ea69138d19b",
+      "mode": "lean",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "'Bgs.NativeInfiniteTowerLacunaryPhaseFinite.unique_signed_digits' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeInfiniteTowerLacunaryPhaseFinite.missing_multiples' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeInfiniteTowerLacunaryPhaseFinite.symmetric_frequency_collisions' does not depend on any axioms\n'Bgs.NativeInfiniteTowerLacunaryPhaseFinite.density_factor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeInfiniteTowerLacunaryPhaseFinite.fixed_point_margin' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeInfiniteTowerLacunaryPhaseFinite.repeat_concentration_exponent' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeInfiniteTowerLacunaryPhaseFinite.lower_digit_block' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2451",
+      "path": "computations/verification/verify_infinite_tower_full_marked_repeat_cap.py",
+      "sha256": "6115b7b4e0fc257480106e3c883d2dcf6b74c23c252725b147c1c5a42fa2e92f",
+      "mode": "positive",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\n  \"divisor_prefactor_cases\": 12068,\n  \"exact_first_target_bounds\": 5000,\n  \"exact_squared_Riesz_coefficient_bounds\": 44281,\n  \"geometric_majorant_partial_sums\": 401,\n  \"max_verified_repeat_exponent\": \"335566482753810\",\n  \"negative_controls\": \"k=40,41,42 resonances retained; no signed mean-zero assertion at general k\",\n  \"repeat_rate_slack_cases\": 9999,\n  \"resonant_anchor_repeat_pairs\": 66339,\n  \"signed_digits_through_length_10\": 88572\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2451",
+      "path": "computations/verification/verify_infinite_tower_full_marked_repeat_cap.py",
+      "sha256": "6115b7b4e0fc257480106e3c883d2dcf6b74c23c252725b147c1c5a42fa2e92f",
+      "mode": "-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_infinite_tower_full_marked_repeat_cap.py\", line 10, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2451",
+      "path": "computations/verification/verify_infinite_tower_full_marked_repeat_cap.py",
+      "sha256": "6115b7b4e0fc257480106e3c883d2dcf6b74c23c252725b147c1c5a42fa2e92f",
+      "mode": "-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_infinite_tower_full_marked_repeat_cap.py\", line 10, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2451",
+      "path": "computations/verification/verify_infinite_tower_full_marked_repeat_cap.py",
+      "sha256": "6115b7b4e0fc257480106e3c883d2dcf6b74c23c252725b147c1c5a42fa2e92f",
+      "mode": "env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_infinite_tower_full_marked_repeat_cap.py\", line 10, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2451",
+      "path": "computations/verification/verify_infinite_tower_full_marked_repeat_cap.py",
+      "sha256": "6115b7b4e0fc257480106e3c883d2dcf6b74c23c252725b147c1c5a42fa2e92f",
+      "mode": "env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_infinite_tower_full_marked_repeat_cap.py\", line 10, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2451",
+      "path": "computations/verification/verify_infinite_tower_full_marked_repeat_cap.py",
+      "sha256": "6115b7b4e0fc257480106e3c883d2dcf6b74c23c252725b147c1c5a42fa2e92f",
+      "mode": "import-optimized",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"computations/verification/verify_infinite_tower_full_marked_repeat_cap.py\", line 10, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2451",
+      "path": "computations/verification/verify_infinite_tower_full_marked_repeat_cap.py",
+      "sha256": "6115b7b4e0fc257480106e3c883d2dcf6b74c23c252725b147c1c5a42fa2e92f",
+      "mode": "mutant",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_infinite_tower_full_marked_repeat_cap.py\", line 11, in <module>\n    assert False, \"injected false predicate\"\n           ^^^^^\nAssertionError: injected false predicate\n"
+    },
+    {
+      "claim": "BGS-TRACE-2451",
+      "path": "formalization/Bgs/NativeInfiniteTowerMarkedRepeatFinite.lean",
+      "sha256": "c189e3caf23c61c55490cf75d40228d3666871d2a82e940438f313c6a0bf5736",
+      "mode": "lean",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "'Bgs.NativeInfiniteTowerMarkedRepeatFinite.signed_digit_magnitude' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeInfiniteTowerMarkedRepeatFinite.append_high_digit' depends on axioms: [propext]\n'Bgs.NativeInfiniteTowerMarkedRepeatFinite.highest_resonance_scale' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeInfiniteTowerMarkedRepeatFinite.centered_repeat_margin' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeInfiniteTowerMarkedRepeatFinite.final_rate_margin' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeInfiniteTowerMarkedRepeatFinite.divisor_prefactor' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2452",
+      "path": "computations/verification/verify_reflection_pair_sector.py",
+      "sha256": "b29509988b7bfa2323a0437a6520c8c82b361ebd5bfc1e2d6b03326dd6ec8d58",
+      "mode": "positive",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "PASS: 56 exact finite-field determinant identities, 7120 assignment sign cases, 16626 rational gap ratios, 5542 exact dimension quotients; 4 continuum contractions; edge ratios [1.099643688495644, 1.0230671166533405, 1.0056571757151702, 1.0014075233870028].\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2452",
+      "path": "computations/verification/verify_reflection_pair_sector.py",
+      "sha256": "b29509988b7bfa2323a0437a6520c8c82b361ebd5bfc1e2d6b03326dd6ec8d58",
+      "mode": "-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_reflection_pair_sector.py\", line 5, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2452",
+      "path": "computations/verification/verify_reflection_pair_sector.py",
+      "sha256": "b29509988b7bfa2323a0437a6520c8c82b361ebd5bfc1e2d6b03326dd6ec8d58",
+      "mode": "-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_reflection_pair_sector.py\", line 5, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2452",
+      "path": "computations/verification/verify_reflection_pair_sector.py",
+      "sha256": "b29509988b7bfa2323a0437a6520c8c82b361ebd5bfc1e2d6b03326dd6ec8d58",
+      "mode": "env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_reflection_pair_sector.py\", line 5, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2452",
+      "path": "computations/verification/verify_reflection_pair_sector.py",
+      "sha256": "b29509988b7bfa2323a0437a6520c8c82b361ebd5bfc1e2d6b03326dd6ec8d58",
+      "mode": "env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_reflection_pair_sector.py\", line 5, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2452",
+      "path": "computations/verification/verify_reflection_pair_sector.py",
+      "sha256": "b29509988b7bfa2323a0437a6520c8c82b361ebd5bfc1e2d6b03326dd6ec8d58",
+      "mode": "import-optimized",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"computations/verification/verify_reflection_pair_sector.py\", line 5, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2452",
+      "path": "computations/verification/verify_reflection_pair_sector.py",
+      "sha256": "b29509988b7bfa2323a0437a6520c8c82b361ebd5bfc1e2d6b03326dd6ec8d58",
+      "mode": "mutant",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_reflection_pair_sector.py\", line 6, in <module>\n    assert False, \"injected false predicate\"\n           ^^^^^\nAssertionError: injected false predicate\n"
+    },
+    {
+      "claim": "BGS-TRACE-2452",
+      "path": "formalization/Bgs/NativeReflectionFermionSectorFinite.lean",
+      "sha256": "92c4525d7c0cf965465d2123210207c9df05cc186c1d84aa36e17284ca5e2275",
+      "mode": "lean",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "'Bgs.NativeReflectionFermionSectorFinite.balancedAssignments' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeReflectionFermionSectorFinite.alternativeClock' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeReflectionFermionSectorFinite.exteriorShift' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeReflectionFermionSectorFinite.exteriorNegShift' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeReflectionFermionSectorFinite.signedAssignment' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeReflectionFermionSectorFinite.gapProduct' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeReflectionFermionSectorFinite.edgeConstant' does not depend on any axioms\n'Bgs.NativeReflectionFermionSectorFinite.rankBudget' depends on axioms: [propext, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2453",
+      "path": "computations/verification/verify_all_order_fermion_sector.py",
+      "sha256": "078bfaa58eb346b698257c1e22f1c1f7fbb6e5d3c304102c03a196d577591f4e",
+      "mode": "positive",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "PASS: 192 exact independent factorial identities, 97110 row assignments, 41628 aggregated coefficient bounds, 2207 rational hard-gap tests, 126 depth-cardinality controls.\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2453",
+      "path": "computations/verification/verify_all_order_fermion_sector.py",
+      "sha256": "078bfaa58eb346b698257c1e22f1c1f7fbb6e5d3c304102c03a196d577591f4e",
+      "mode": "-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_all_order_fermion_sector.py\", line 4, in <module>\n    if not __debug__: raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2453",
+      "path": "computations/verification/verify_all_order_fermion_sector.py",
+      "sha256": "078bfaa58eb346b698257c1e22f1c1f7fbb6e5d3c304102c03a196d577591f4e",
+      "mode": "-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_all_order_fermion_sector.py\", line 4, in <module>\n    if not __debug__: raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2453",
+      "path": "computations/verification/verify_all_order_fermion_sector.py",
+      "sha256": "078bfaa58eb346b698257c1e22f1c1f7fbb6e5d3c304102c03a196d577591f4e",
+      "mode": "env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_all_order_fermion_sector.py\", line 4, in <module>\n    if not __debug__: raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2453",
+      "path": "computations/verification/verify_all_order_fermion_sector.py",
+      "sha256": "078bfaa58eb346b698257c1e22f1c1f7fbb6e5d3c304102c03a196d577591f4e",
+      "mode": "env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_all_order_fermion_sector.py\", line 4, in <module>\n    if not __debug__: raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2453",
+      "path": "computations/verification/verify_all_order_fermion_sector.py",
+      "sha256": "078bfaa58eb346b698257c1e22f1c1f7fbb6e5d3c304102c03a196d577591f4e",
+      "mode": "import-optimized",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"computations/verification/verify_all_order_fermion_sector.py\", line 4, in <module>\n    if not __debug__: raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2453",
+      "path": "computations/verification/verify_all_order_fermion_sector.py",
+      "sha256": "078bfaa58eb346b698257c1e22f1c1f7fbb6e5d3c304102c03a196d577591f4e",
+      "mode": "mutant",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_all_order_fermion_sector.py\", line 5, in <module>\n    assert False, \"injected false predicate\"\n           ^^^^^\nAssertionError: injected false predicate\n"
+    },
+    {
+      "claim": "BGS-TRACE-2453",
+      "path": "formalization/Bgs/NativeAllOrderFermionSectorFinite.lean",
+      "sha256": "01567f2f0c9b617c8f47e6c20d06a602cbedeb81f31a5ac9c67aa4b8843b6ed1",
+      "mode": "lean",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "'Bgs.NativeAllOrderFermionSectorFinite.oneHoleImpossible' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeAllOrderFermionSectorFinite.finalCoordinate' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeAllOrderFermionSectorFinite.depthLower' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeAllOrderFermionSectorFinite.countNormalization' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeAllOrderFermionSectorFinite.depthSplit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeAllOrderFermionSectorFinite.cubicDepth' depends on axioms: [propext, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2454",
+      "path": "computations/verification/verify_dimension_secular_rotation.py",
+      "sha256": "cb684426cec798a62c0f6984bf11705b5166b3fbca750c919fd6e6dd5a543617",
+      "mode": "positive",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\"box_count_cases\": 372, \"character_geometric_cases\": 3720, \"exact_dual_coefficients\": 3360, \"exact_inverse_homogeneous_shells\": 132, \"exact_positive_schur_moments\": 48, \"exact_sign_radius_checks\": 1844, \"finite_join_cases\": 372, \"max_coefficient_error\": 3.2315882365247814e-15, \"numeric_two_sided_moments\": 576, \"radial_coefficient_checks\": 720, \"status\": \"PASS\"}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2454",
+      "path": "computations/verification/verify_dimension_secular_rotation.py",
+      "sha256": "cb684426cec798a62c0f6984bf11705b5166b3fbca750c919fd6e6dd5a543617",
+      "mode": "-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_dimension_secular_rotation.py\", line 6, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2454",
+      "path": "computations/verification/verify_dimension_secular_rotation.py",
+      "sha256": "cb684426cec798a62c0f6984bf11705b5166b3fbca750c919fd6e6dd5a543617",
+      "mode": "-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_dimension_secular_rotation.py\", line 6, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2454",
+      "path": "computations/verification/verify_dimension_secular_rotation.py",
+      "sha256": "cb684426cec798a62c0f6984bf11705b5166b3fbca750c919fd6e6dd5a543617",
+      "mode": "env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_dimension_secular_rotation.py\", line 6, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2454",
+      "path": "computations/verification/verify_dimension_secular_rotation.py",
+      "sha256": "cb684426cec798a62c0f6984bf11705b5166b3fbca750c919fd6e6dd5a543617",
+      "mode": "env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_dimension_secular_rotation.py\", line 6, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2454",
+      "path": "computations/verification/verify_dimension_secular_rotation.py",
+      "sha256": "cb684426cec798a62c0f6984bf11705b5166b3fbca750c919fd6e6dd5a543617",
+      "mode": "import-optimized",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"computations/verification/verify_dimension_secular_rotation.py\", line 6, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2454",
+      "path": "computations/verification/verify_dimension_secular_rotation.py",
+      "sha256": "cb684426cec798a62c0f6984bf11705b5166b3fbca750c919fd6e6dd5a543617",
+      "mode": "mutant",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_dimension_secular_rotation.py\", line 239, in <module>\n    if __name__=='__main__': main()\n                             ^^^^^^\n  File \"computations/verification/verify_dimension_secular_rotation.py\", line 231, in main\n    assert sum(max(v,0) for v in (1,2,-1)) == sum(max(-v,0) for v in (1,2,-1)), \"deliberate nonzero-mean corruption\"\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: deliberate nonzero-mean corruption\n"
+    },
+    {
+      "claim": "BGS-TRACE-2454",
+      "path": "formalization/Bgs/NativeDimensionSecularRotationFinite.lean",
+      "sha256": "fa831a84620ea2940333e763a509f9bce1ff6303f5e64689c054c56101147ca1",
+      "mode": "lean",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "'Bgs.DimensionSecularRotation.splitSigns' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.DimensionSecularRotation.equalSignMass' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.DimensionSecularRotation.weightedFourierBound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.DimensionSecularRotation.expClip' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.DimensionSecularRotation.explicitRadius' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.DimensionSecularRotation.boxDiffCount' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.DimensionSecularRotation.coefficientMomentBudget' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.DimensionSecularRotation.dualPoleConvolution' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2455",
+      "path": "computations/verification/verify_schur_partition_condensation.py",
+      "sha256": "a9b9440d7060238f9559302dc20fc2ce367ec43a550d39f1d22be67fd6fc6a4f",
+      "mode": "positive",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\"exact_branch_checks\": 556, \"exact_pieri_checks\": 1692, \"exact_specialized_cauchy_coefficients\": 132, \"full_joint_product_laws\": 24, \"max_tail_tv_n_ge_64\": 6.289437019015801e-17, \"numeric_coherent_identity_checks\": 600, \"status\": \"PASS\", \"two_variable_degrees\": 320}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2455",
+      "path": "computations/verification/verify_schur_partition_condensation.py",
+      "sha256": "a9b9440d7060238f9559302dc20fc2ce367ec43a550d39f1d22be67fd6fc6a4f",
+      "mode": "-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_schur_partition_condensation.py\", line 7, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2455",
+      "path": "computations/verification/verify_schur_partition_condensation.py",
+      "sha256": "a9b9440d7060238f9559302dc20fc2ce367ec43a550d39f1d22be67fd6fc6a4f",
+      "mode": "-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_schur_partition_condensation.py\", line 7, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2455",
+      "path": "computations/verification/verify_schur_partition_condensation.py",
+      "sha256": "a9b9440d7060238f9559302dc20fc2ce367ec43a550d39f1d22be67fd6fc6a4f",
+      "mode": "env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_schur_partition_condensation.py\", line 7, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2455",
+      "path": "computations/verification/verify_schur_partition_condensation.py",
+      "sha256": "a9b9440d7060238f9559302dc20fc2ce367ec43a550d39f1d22be67fd6fc6a4f",
+      "mode": "env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_schur_partition_condensation.py\", line 7, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2455",
+      "path": "computations/verification/verify_schur_partition_condensation.py",
+      "sha256": "a9b9440d7060238f9559302dc20fc2ce367ec43a550d39f1d22be67fd6fc6a4f",
+      "mode": "import-optimized",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"computations/verification/verify_schur_partition_condensation.py\", line 7, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2455",
+      "path": "computations/verification/verify_schur_partition_condensation.py",
+      "sha256": "a9b9440d7060238f9559302dc20fc2ce367ec43a550d39f1d22be67fd6fc6a4f",
+      "mode": "mutant",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_schur_partition_condensation.py\", line 152, in <module>\n    if __name__=='__main__': main()\n                             ^^^^^^\n  File \"computations/verification/verify_schur_partition_condensation.py\", line 148, in main\n    assert interlace((1,1),(2,1)), 'corrupted horizontal-strip direction'\n           ^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: corrupted horizontal-strip direction\n"
+    },
+    {
+      "claim": "BGS-TRACE-2455",
+      "path": "formalization/Bgs/NativeSchurPartitionCondensationFinite.lean",
+      "sha256": "5dffa540447a661bb02c5c185dedfa7f70332fdfe803be556336154537246278",
+      "mode": "lean",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "formalization/Bgs/NativeSchurPartitionCondensationFinite.lean:27:48: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n'Bgs.SchurCondensation.coherentDistanceAlgebra' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.SchurCondensation.normalizationRatio' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.SchurCondensation.jointProductTV' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.SchurCondensation.weightedDegreeBudget' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.SchurCondensation.degreeDeficitWeight' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2456",
+      "path": "computations/verification/verify_native_coherent_history_reversibility_frame.py",
+      "sha256": "f344ff2ba048dba88e823d410535b4a1ee2e43e222ca671c248d12b049912d04",
+      "mode": "positive",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\n  \"complex_rank_telescope_words\": 1521,\n  \"complex_schatten_minimum_compressions\": 140,\n  \"exact_cartesian_budgets\": 80,\n  \"exact_completed_durations\": 5,\n  \"exact_completed_words\": 1089,\n  \"exact_effect_principal_minors\": 31,\n  \"exact_rank_telescope_words\": 992,\n  \"exact_rectangular_compression_cases\": 33,\n  \"exact_unitary_coefficient_cases\": 95,\n  \"heralded_fidelity_bounds\": 117,\n  \"literal_pin_high_precision_target_reconstructions\": 12,\n  \"polar_feedback_optimum_checks\": 117,\n  \"scope\": \"finite algebra and literal fixed-pin targets in a toy full matrix-unit frame; no asymptotic inference\",\n  \"status\": \"PASS\",\n  \"wrong_order_witnesses\": 960\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2456",
+      "path": "computations/verification/verify_native_coherent_history_reversibility_frame.py",
+      "sha256": "f344ff2ba048dba88e823d410535b4a1ee2e43e222ca671c248d12b049912d04",
+      "mode": "-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_coherent_history_reversibility_frame.py\", line 6, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2456",
+      "path": "computations/verification/verify_native_coherent_history_reversibility_frame.py",
+      "sha256": "f344ff2ba048dba88e823d410535b4a1ee2e43e222ca671c248d12b049912d04",
+      "mode": "-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_coherent_history_reversibility_frame.py\", line 6, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2456",
+      "path": "computations/verification/verify_native_coherent_history_reversibility_frame.py",
+      "sha256": "f344ff2ba048dba88e823d410535b4a1ee2e43e222ca671c248d12b049912d04",
+      "mode": "env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_coherent_history_reversibility_frame.py\", line 6, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2456",
+      "path": "computations/verification/verify_native_coherent_history_reversibility_frame.py",
+      "sha256": "f344ff2ba048dba88e823d410535b4a1ee2e43e222ca671c248d12b049912d04",
+      "mode": "env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_coherent_history_reversibility_frame.py\", line 6, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2456",
+      "path": "computations/verification/verify_native_coherent_history_reversibility_frame.py",
+      "sha256": "f344ff2ba048dba88e823d410535b4a1ee2e43e222ca671c248d12b049912d04",
+      "mode": "import-optimized",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"computations/verification/verify_native_coherent_history_reversibility_frame.py\", line 6, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2456",
+      "path": "computations/verification/verify_native_coherent_history_reversibility_frame.py",
+      "sha256": "f344ff2ba048dba88e823d410535b4a1ee2e43e222ca671c248d12b049912d04",
+      "mode": "mutant",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_native_coherent_history_reversibility_frame.py\", line 7, in <module>\n    assert False, \"injected false predicate\"\n           ^^^^^\nAssertionError: injected false predicate\n"
+    },
+    {
+      "claim": "BGS-TRACE-2456",
+      "path": "formalization/Bgs/NativeCoherentHistoryReversibilityFrameFinite.lean",
+      "sha256": "6acaf5223e11b3cc77aa372f1a96f5c9d072059a6415618b472457ea7fde67f4",
+      "mode": "lean",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "'Bgs.NativeCoherentHistoryReversibilityFrameFinite.orderedFirstRankTelescope' depends on axioms: [propext]\n'Bgs.NativeCoherentHistoryReversibilityFrameFinite.cartesianResidual' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeCoherentHistoryReversibilityFrameFinite.heraldedMargin' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeCoherentHistoryReversibilityFrameFinite.heraldedSquared' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeCoherentHistoryReversibilityFrameFinite.rectangularSection' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeCoherentHistoryReversibilityFrameFinite.completionTwoBlocks' depends on axioms: [propext]\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2457",
+      "path": "computations/verification/verify_native_temporal_bell_cycle_cut.py",
+      "sha256": "6544de66c1db38e63ba89eaf35cd0dd1101e5f2f84ce2a056309ed84f59bba04",
+      "mode": "positive",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\n  \"bell_cycle_schmidt_cuts\": 63,\n  \"complex_frame_cut_schmidt_laws\": 16,\n  \"complex_rank_constrained_probability_checks\": 42,\n  \"complex_signed_pair_cost_checks\": 22,\n  \"exact_orthogonality_families\": 126,\n  \"exact_shore_pair_contractions\": 546,\n  \"finite_state_cut_rank_checks\": 186,\n  \"literal_pin_boundary_pair_checks\": 83,\n  \"relative_approximation_checks\": 22,\n  \"scope\": \"exact matrix-unit, numerical finite frame and literal high-precision pin boundary algebra; no WKB or unmarked BGS extrapolation\",\n  \"status\": \"PASS\",\n  \"wrong_pin_witnesses\": 15\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2457",
+      "path": "computations/verification/verify_native_temporal_bell_cycle_cut.py",
+      "sha256": "6544de66c1db38e63ba89eaf35cd0dd1101e5f2f84ce2a056309ed84f59bba04",
+      "mode": "-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_temporal_bell_cycle_cut.py\", line 5, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2457",
+      "path": "computations/verification/verify_native_temporal_bell_cycle_cut.py",
+      "sha256": "6544de66c1db38e63ba89eaf35cd0dd1101e5f2f84ce2a056309ed84f59bba04",
+      "mode": "-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_temporal_bell_cycle_cut.py\", line 5, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2457",
+      "path": "computations/verification/verify_native_temporal_bell_cycle_cut.py",
+      "sha256": "6544de66c1db38e63ba89eaf35cd0dd1101e5f2f84ce2a056309ed84f59bba04",
+      "mode": "env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_temporal_bell_cycle_cut.py\", line 5, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2457",
+      "path": "computations/verification/verify_native_temporal_bell_cycle_cut.py",
+      "sha256": "6544de66c1db38e63ba89eaf35cd0dd1101e5f2f84ce2a056309ed84f59bba04",
+      "mode": "env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_temporal_bell_cycle_cut.py\", line 5, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2457",
+      "path": "computations/verification/verify_native_temporal_bell_cycle_cut.py",
+      "sha256": "6544de66c1db38e63ba89eaf35cd0dd1101e5f2f84ce2a056309ed84f59bba04",
+      "mode": "import-optimized",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"computations/verification/verify_native_temporal_bell_cycle_cut.py\", line 5, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2457",
+      "path": "computations/verification/verify_native_temporal_bell_cycle_cut.py",
+      "sha256": "6544de66c1db38e63ba89eaf35cd0dd1101e5f2f84ce2a056309ed84f59bba04",
+      "mode": "mutant",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_native_temporal_bell_cycle_cut.py\", line 6, in <module>\n    assert False, \"injected false predicate\"\n           ^^^^^\nAssertionError: injected false predicate\n"
+    },
+    {
+      "claim": "BGS-TRACE-2457",
+      "path": "formalization/Bgs/NativeTemporalBellCycleCutFinite.lean",
+      "sha256": "1d4d91e7e89fe3655ea9e4f2afed67d5e8f57bb48d9401515fc9303287e5b87d",
+      "mode": "lean",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "'Bgs.NativeTemporalBellCycleCutFinite.crossingParity' depends on axioms: [propext]\n'Bgs.NativeTemporalBellCycleCutFinite.cycleEven' depends on axioms: [propext]\n'Bgs.NativeTemporalBellCycleCutFinite.interfaceCard' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeTemporalBellCycleCutFinite.calendarCutRank' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeTemporalBellCycleCutFinite.boundaryPair' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeTemporalBellCycleCutFinite.freeIndexCount' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeTemporalBellCycleCutFinite.singleCutScale' depends on axioms: [propext]\n'Bgs.NativeTemporalBellCycleCutFinite.doubledCutCount' depends on axioms: [propext]\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2458",
+      "path": "computations/verification/verify_native_simultaneous_temporal_bond.py",
+      "sha256": "e7219ea6950aa72847b03d36001be9617609f13bb17cbd7a5b308f8cc9512e3f",
+      "mode": "positive",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\n  \"canonical_rectangular_hs_budgets\": 192,\n  \"complex_arbitrary_mps_upper_checks\": 72,\n  \"complex_doubled_operator_bond_cost_checks\": 6,\n  \"complex_sharp_lower_bond_checks\": 54,\n  \"exact_orthogonal_unitary_paths\": 1111,\n  \"exact_rectangular_exterior_compositions\": 20,\n  \"exact_virtual_bond_lists\": 85,\n  \"literal_pin_high_precision_paths\": 192,\n  \"robust_tail_and_wedge_checks\": 240,\n  \"scope\": \"finite algebra, synthetic frames, literal high-precision pin path targets; no native WKB or unmarked BGS extrapolation\",\n  \"status\": \"PASS\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2458",
+      "path": "computations/verification/verify_native_simultaneous_temporal_bond.py",
+      "sha256": "e7219ea6950aa72847b03d36001be9617609f13bb17cbd7a5b308f8cc9512e3f",
+      "mode": "-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_simultaneous_temporal_bond.py\", line 5, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2458",
+      "path": "computations/verification/verify_native_simultaneous_temporal_bond.py",
+      "sha256": "e7219ea6950aa72847b03d36001be9617609f13bb17cbd7a5b308f8cc9512e3f",
+      "mode": "-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_simultaneous_temporal_bond.py\", line 5, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2458",
+      "path": "computations/verification/verify_native_simultaneous_temporal_bond.py",
+      "sha256": "e7219ea6950aa72847b03d36001be9617609f13bb17cbd7a5b308f8cc9512e3f",
+      "mode": "env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_simultaneous_temporal_bond.py\", line 5, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2458",
+      "path": "computations/verification/verify_native_simultaneous_temporal_bond.py",
+      "sha256": "e7219ea6950aa72847b03d36001be9617609f13bb17cbd7a5b308f8cc9512e3f",
+      "mode": "env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_simultaneous_temporal_bond.py\", line 5, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2458",
+      "path": "computations/verification/verify_native_simultaneous_temporal_bond.py",
+      "sha256": "e7219ea6950aa72847b03d36001be9617609f13bb17cbd7a5b308f8cc9512e3f",
+      "mode": "import-optimized",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"computations/verification/verify_native_simultaneous_temporal_bond.py\", line 5, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2458",
+      "path": "computations/verification/verify_native_simultaneous_temporal_bond.py",
+      "sha256": "e7219ea6950aa72847b03d36001be9617609f13bb17cbd7a5b308f8cc9512e3f",
+      "mode": "mutant",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_native_simultaneous_temporal_bond.py\", line 6, in <module>\n    assert False, \"injected false predicate\"\n           ^^^^^\nAssertionError: injected false predicate\n"
+    },
+    {
+      "claim": "BGS-TRACE-2458",
+      "path": "formalization/Bgs/NativeSimultaneousTemporalBondFinite.lean",
+      "sha256": "4c94aecb35a2620fc6df613c8f3c13ef4f9f9966e1fcab3c7e464e33e360ba4c",
+      "mode": "lean",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "'Bgs.NativeSimultaneousTemporalBondFinite.virtualChainCancels' depends on axioms: [propext]\n'Bgs.NativeSimultaneousTemporalBondFinite.equalWeightExterior' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeSimultaneousTemporalBondFinite.simultaneousProduct' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeSimultaneousTemporalBondFinite.approximateTailFloor' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeSimultaneousTemporalBondFinite.virtualPathCount' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2459",
+      "path": "computations/verification/verify_native_strictly_shorter_two_mode_compression.py",
+      "sha256": "fe359506d7f0a102b7223337706008de40baf1ef61eb86a8177c56a6fb12af73",
+      "mode": "positive",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\n  \"exact_shorter_projection_cases\": 5049,\n  \"orthogonal_two_mode_norm_cases\": 5049,\n  \"scope\": \"finite exact rational vector algebra only\",\n  \"shifted_identity_boundary_cases\": 9440\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2459",
+      "path": "computations/verification/verify_native_strictly_shorter_two_mode_compression.py",
+      "sha256": "fe359506d7f0a102b7223337706008de40baf1ef61eb86a8177c56a6fb12af73",
+      "mode": "-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_strictly_shorter_two_mode_compression.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2459",
+      "path": "computations/verification/verify_native_strictly_shorter_two_mode_compression.py",
+      "sha256": "fe359506d7f0a102b7223337706008de40baf1ef61eb86a8177c56a6fb12af73",
+      "mode": "-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_strictly_shorter_two_mode_compression.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2459",
+      "path": "computations/verification/verify_native_strictly_shorter_two_mode_compression.py",
+      "sha256": "fe359506d7f0a102b7223337706008de40baf1ef61eb86a8177c56a6fb12af73",
+      "mode": "env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_strictly_shorter_two_mode_compression.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2459",
+      "path": "computations/verification/verify_native_strictly_shorter_two_mode_compression.py",
+      "sha256": "fe359506d7f0a102b7223337706008de40baf1ef61eb86a8177c56a6fb12af73",
+      "mode": "env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_strictly_shorter_two_mode_compression.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2459",
+      "path": "computations/verification/verify_native_strictly_shorter_two_mode_compression.py",
+      "sha256": "fe359506d7f0a102b7223337706008de40baf1ef61eb86a8177c56a6fb12af73",
+      "mode": "import-optimized",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"computations/verification/verify_native_strictly_shorter_two_mode_compression.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2459",
+      "path": "computations/verification/verify_native_strictly_shorter_two_mode_compression.py",
+      "sha256": "fe359506d7f0a102b7223337706008de40baf1ef61eb86a8177c56a6fb12af73",
+      "mode": "mutant",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_native_strictly_shorter_two_mode_compression.py\", line 5, in <module>\n    assert False, \"injected false predicate\"\n           ^^^^^\nAssertionError: injected false predicate\n"
+    },
+    {
+      "claim": "BGS-TRACE-2459",
+      "path": "formalization/Bgs/NativeStrictlyShorterTwoModeCompressionFinite.lean",
+      "sha256": "bc19cc2a22d1a2b3273753232faaddf10d0a70dc0cc20ad1d7d91714ccdd7049",
+      "mode": "lean",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "'Bgs.NativeStrictlyShorterTwoModeCompressionFinite.exact_u_projection' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeStrictlyShorterTwoModeCompressionFinite.u_norm_sq' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeStrictlyShorterTwoModeCompressionFinite.v_center_sum' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeStrictlyShorterTwoModeCompressionFinite.v_norm_sq' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeStrictlyShorterTwoModeCompressionFinite.exact_v_projection' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeStrictlyShorterTwoModeCompressionFinite.compressed_mode_pair' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2460",
+      "path": "computations/verification/verify_native_high_clock_two_particle_hole_heat.py",
+      "sha256": "b28c7fe7d4e5da0075f44eb06bcb61023b63254272ba1b35c88bfdb443845a00",
+      "mode": "positive",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\n  \"exact_cross_clock_overlap_tables\": 39710,\n  \"exact_determinant_ratio_identities\": 39,\n  \"exact_full_Ward_derivative_identities\": 39,\n  \"excitation_rate_and_signature_cases\": 422530,\n  \"scope\": \"finite algebra and integer signature covariance; actual initial spectrum not evaluated\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2460",
+      "path": "computations/verification/verify_native_high_clock_two_particle_hole_heat.py",
+      "sha256": "b28c7fe7d4e5da0075f44eb06bcb61023b63254272ba1b35c88bfdb443845a00",
+      "mode": "-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_high_clock_two_particle_hole_heat.py\", line 5, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2460",
+      "path": "computations/verification/verify_native_high_clock_two_particle_hole_heat.py",
+      "sha256": "b28c7fe7d4e5da0075f44eb06bcb61023b63254272ba1b35c88bfdb443845a00",
+      "mode": "-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_high_clock_two_particle_hole_heat.py\", line 5, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2460",
+      "path": "computations/verification/verify_native_high_clock_two_particle_hole_heat.py",
+      "sha256": "b28c7fe7d4e5da0075f44eb06bcb61023b63254272ba1b35c88bfdb443845a00",
+      "mode": "env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_high_clock_two_particle_hole_heat.py\", line 5, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2460",
+      "path": "computations/verification/verify_native_high_clock_two_particle_hole_heat.py",
+      "sha256": "b28c7fe7d4e5da0075f44eb06bcb61023b63254272ba1b35c88bfdb443845a00",
+      "mode": "env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_high_clock_two_particle_hole_heat.py\", line 5, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2460",
+      "path": "computations/verification/verify_native_high_clock_two_particle_hole_heat.py",
+      "sha256": "b28c7fe7d4e5da0075f44eb06bcb61023b63254272ba1b35c88bfdb443845a00",
+      "mode": "import-optimized",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"computations/verification/verify_native_high_clock_two_particle_hole_heat.py\", line 5, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2460",
+      "path": "computations/verification/verify_native_high_clock_two_particle_hole_heat.py",
+      "sha256": "b28c7fe7d4e5da0075f44eb06bcb61023b63254272ba1b35c88bfdb443845a00",
+      "mode": "mutant",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_native_high_clock_two_particle_hole_heat.py\", line 6, in <module>\n    assert False, \"injected false predicate\"\n           ^^^^^\nAssertionError: injected false predicate\n"
+    },
+    {
+      "claim": "BGS-TRACE-2460",
+      "path": "formalization/Bgs/NativeHighClockTwoParticleHoleHeatFinite.lean",
+      "sha256": "e53a52fc9033acf371eeb6dab8106151615a63811488e83e7885746ad354605a",
+      "mode": "lean",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "'Bgs.NativeHighClockTwoParticleHoleHeatFinite.casimir_two_moves' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeHighClockTwoParticleHoleHeatFinite.both_outside' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeHighClockTwoParticleHoleHeatFinite.rate_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeHighClockTwoParticleHoleHeatFinite.swapped_signature' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeHighClockTwoParticleHoleHeatFinite.swapped_rates' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeHighClockTwoParticleHoleHeatFinite.canonical_fast_gap' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2461",
+      "path": "computations/verification/verify_native_all_odd_fixed_return_scope.py",
+      "sha256": "ca922aae0f83bf03fc9ca9c1f2361034d6abd70fcd76928e4fb97870a8f3d2aa",
+      "mode": "positive",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\"exact_trace_geometric_orbit\": 20200, \"exact_weyl_product\": 6000, \"integer_nonvertical_homology\": 300, \"numeric_odd_bare_covariance\": 686}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2461",
+      "path": "computations/verification/verify_native_all_odd_fixed_return_scope.py",
+      "sha256": "ca922aae0f83bf03fc9ca9c1f2361034d6abd70fcd76928e4fb97870a8f3d2aa",
+      "mode": "-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_all_odd_fixed_return_scope.py\", line 3, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2461",
+      "path": "computations/verification/verify_native_all_odd_fixed_return_scope.py",
+      "sha256": "ca922aae0f83bf03fc9ca9c1f2361034d6abd70fcd76928e4fb97870a8f3d2aa",
+      "mode": "-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_all_odd_fixed_return_scope.py\", line 3, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2461",
+      "path": "computations/verification/verify_native_all_odd_fixed_return_scope.py",
+      "sha256": "ca922aae0f83bf03fc9ca9c1f2361034d6abd70fcd76928e4fb97870a8f3d2aa",
+      "mode": "env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_all_odd_fixed_return_scope.py\", line 3, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2461",
+      "path": "computations/verification/verify_native_all_odd_fixed_return_scope.py",
+      "sha256": "ca922aae0f83bf03fc9ca9c1f2361034d6abd70fcd76928e4fb97870a8f3d2aa",
+      "mode": "env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_all_odd_fixed_return_scope.py\", line 3, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2461",
+      "path": "computations/verification/verify_native_all_odd_fixed_return_scope.py",
+      "sha256": "ca922aae0f83bf03fc9ca9c1f2361034d6abd70fcd76928e4fb97870a8f3d2aa",
+      "mode": "import-optimized",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"computations/verification/verify_native_all_odd_fixed_return_scope.py\", line 3, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2461",
+      "path": "computations/verification/verify_native_all_odd_fixed_return_scope.py",
+      "sha256": "ca922aae0f83bf03fc9ca9c1f2361034d6abd70fcd76928e4fb97870a8f3d2aa",
+      "mode": "mutant",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_native_all_odd_fixed_return_scope.py\", line 4, in <module>\n    assert False, \"injected false predicate\"\n           ^^^^^\nAssertionError: injected false predicate\n"
+    },
+    {
+      "claim": "BGS-TRACE-2461",
+      "path": "formalization/Bgs/AllDimensionsChirpArith.lean",
+      "sha256": "b22cb792119f344682d97bf2551e08ce23ad63c022bf1e48c7a524f1a94af64d",
+      "mode": "lean",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2461",
+      "path": "formalization/Bgs/NativePoissonAnovaInfluenceFinite.lean",
+      "sha256": "f00c3a34fc8598488d9630c08b583c2536f811d062b515f3bd9aa39563ae961f",
+      "mode": "lean",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "'Bgs.NativePoissonAnovaInfluenceFinite.disk_automorphism_gap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePoissonAnovaInfluenceFinite.recession_cross' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePoissonAnovaInfluenceFinite.finite_return_gap_step' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativePoissonAnovaInfluenceFinite.singleton_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePoissonAnovaInfluenceFinite.scalar_mask_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePoissonAnovaInfluenceFinite.mask_defect_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePoissonAnovaInfluenceFinite.support_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePoissonAnovaInfluenceFinite.pair_inclusion' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePoissonAnovaInfluenceFinite.normalized_variance_scale' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2461",
+      "path": "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/all-odd-scope-manifest/all-odd-chirp-arithmetic-replay.lean",
+      "sha256": "7c103b8e42da7cdcc9a6792850406ffa71fc7a36123591e3ad655b531e5211a7",
+      "mode": "lean-evidence",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "'Bgs.AllDimensionsChirpArith.chirp_period' depends on axioms: [propext]\n'Bgs.AllDimensionsChirpArith.chirp_shift' depends on axioms: [propext]\n'Bgs.AllDimensionsChirpArith.three_shears' depends on axioms: [propext]\n'Bgs.AllDimensionsChirpArith.two_sign_exponents_even' depends on axioms: [propext]\n",
+      "stderr": ""
+    }
+  ]
+}

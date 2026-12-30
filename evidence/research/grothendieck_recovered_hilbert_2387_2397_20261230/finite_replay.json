@@ -1,0 +1,1656 @@
+{
+  "scope": "Fresh exact local author and independent finite verifier entry/optimized/adverse tests and finite Lean kernels; no asymptotic formalization.",
+  "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "rows": [
+    {
+      "id": "2387",
+      "path": "computations/verification/verify_native_full_symbol_pressure_enclosure.py",
+      "sha256": "49b878dd4743a154f758f0fd76921e660bbb9fed8bd78a2c1a90433d5cac7434",
+      "mode": "normal",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\n  \"convex_checks\": [\n    {\n      \"diameter_bracket\": [\n        \"1159/1000\",\n        \"1161/1000\"\n      ],\n      \"lower_convex_guard\": [\n        \"9701999/20000000000\",\n        \"11951739/20000000000\"\n      ],\n      \"name\": \"sharp_geometric\"\n    },\n    {\n      \"diameter_bracket\": [\n        \"146/125\",\n        \"117/100\"\n      ],\n      \"lower_convex_guard\": [\n        \"8499999/20000000000\",\n        \"8654691/20000000000\"\n      ],\n      \"name\": \"conservative_log_6\"\n    }\n  ],\n  \"counts\": {\n    \"direct_bivariate_toral_words\": 137256,\n    \"positive_derivative_and_contraction_rows\": 79992,\n    \"signed_resolvent_rows_checked\": 53328,\n    \"strict_actual_normalized_canonical_exponents\": 3\n  },\n  \"edges\": 685563,\n  \"pressure_interval\": [\n    [\n      \"63/40\",\n      \"9461727/10000000\",\n      \"4731091/5000000\"\n    ],\n    [\n      \"13/8\",\n      \"627241/625000\",\n      \"10036371/10000000\"\n    ],\n    [\n      \"67/40\",\n      \"10624621/10000000\",\n      \"10625217/10000000\"\n    ]\n  ],\n  \"scope\": \"Full ordinary symbol. Rigorous pressure enclosure for the signed-path entropy upper exponent, not an actual path-law rate or scalar BGS value.\",\n  \"states\": 4445,\n  \"verified_resolvents\": [\n    {\n      \"derivative_upper_thousandths\": 6,\n      \"error_upper_in_millionths\": 2,\n      \"min_positive_contraction_gap\": 99997350102541,\n      \"radii\": [\n        [\n          \"1575637/1000000\",\n          -1,\n          4903729048890499814727860\n        ],\n        [\n          \"39391/25000\",\n          1,\n          2682413623353211598045800\n        ]\n      ],\n      \"t\": \"63/40\"\n    },\n    {\n      \"derivative_upper_thousandths\": 129,\n      \"error_upper_in_millionths\": 1,\n      \"min_positive_contraction_gap\": 99996640999601,\n      \"radii\": [\n        [\n          \"817411/500000\",\n          -1,\n          3980293361965083312085088\n        ],\n        [\n          \"65393/40000\",\n          1,\n          3027260319020350915782392\n        ]\n      ],\n      \"t\": \"-63/40\"\n    },\n    {\n      \"derivative_upper_thousandths\": 7,\n      \"error_upper_in_millionths\": 2,\n      \"min_positive_contraction_gap\": 99996500453449,\n      \"radii\": [\n        [\n          \"404411/250000\",\n          -1,\n          4762360368654182144654712\n        ],\n        [\n          \"1617647/1000000\",\n          1,\n          2856270052159836963955998\n        ]\n      ],\n      \"t\": \"13/8\"\n    },\n    {\n      \"derivative_upper_thousandths\": 153,\n      \"error_upper_in_millionths\": 1,\n      \"min_positive_contraction_gap\": 99995954302777,\n      \"radii\": [\n        [\n          \"210809/125000\",\n          -1,\n          3554538269693264301777212\n        ],\n        [\n          \"67459/40000\",\n          1,\n          2840201426448352356018174\n        ]\n      ],\n      \"t\": \"-13/8\"\n    },\n    {\n      \"derivative_upper_thousandths\": 7,\n      \"error_upper_in_millionths\": 2,\n      \"min_positive_contraction_gap\": 99996726544781,\n      \"radii\": [\n        [\n          \"1661629/1000000\",\n          -1,\n          3480431161748306551335000\n        ],\n        [\n          \"25963/15625\",\n          1,\n          3907972568898422810892282\n        ]\n      ],\n      \"t\": \"67/40\"\n    },\n    {\n      \"derivative_upper_thousandths\": 182,\n      \"error_upper_in_millionths\": 2,\n      \"min_positive_contraction_gap\": 99995809929186,\n      \"radii\": [\n        [\n          \"435351/250000\",\n          -1,\n          2966425847382418467498118\n        ],\n        [\n          \"1741407/1000000\",\n          1,\n          3113522576159453206474364\n        ]\n      ],\n      \"t\": \"-67/40\"\n    }\n  ]\n}\n",
+      "stderr": "tilt 63/40 9461727/10000000 4731091/5000000\ntilt 13/8 627241/625000 10036371/10000000\ntilt 67/40 10624621/10000000 10625217/10000000\n"
+    },
+    {
+      "id": "2387",
+      "path": "computations/verification/verify_native_full_symbol_pressure_enclosure.py",
+      "sha256": "49b878dd4743a154f758f0fd76921e660bbb9fed8bd78a2c1a90433d5cac7434",
+      "mode": "-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_full_symbol_pressure_enclosure.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2387",
+      "path": "computations/verification/verify_native_full_symbol_pressure_enclosure.py",
+      "sha256": "49b878dd4743a154f758f0fd76921e660bbb9fed8bd78a2c1a90433d5cac7434",
+      "mode": "-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_full_symbol_pressure_enclosure.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2387",
+      "path": "computations/verification/verify_native_full_symbol_pressure_enclosure.py",
+      "sha256": "49b878dd4743a154f758f0fd76921e660bbb9fed8bd78a2c1a90433d5cac7434",
+      "mode": "env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_full_symbol_pressure_enclosure.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2387",
+      "path": "computations/verification/verify_native_full_symbol_pressure_enclosure.py",
+      "sha256": "49b878dd4743a154f758f0fd76921e660bbb9fed8bd78a2c1a90433d5cac7434",
+      "mode": "env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_full_symbol_pressure_enclosure.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2387",
+      "path": "computations/verification/verify_native_full_symbol_pressure_enclosure.py",
+      "sha256": "49b878dd4743a154f758f0fd76921e660bbb9fed8bd78a2c1a90433d5cac7434",
+      "mode": "import-optimized",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"computations/verification/verify_native_full_symbol_pressure_enclosure.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2387",
+      "path": "computations/verification/verify_native_full_symbol_pressure_enclosure.py",
+      "sha256": "49b878dd4743a154f758f0fd76921e660bbb9fed8bd78a2c1a90433d5cac7434",
+      "mode": "mutant",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_native_full_symbol_pressure_enclosure.py\", line 5, in <module>\n    assert False, \"injected predicate\"\n           ^^^^^\nAssertionError: injected predicate\n"
+    },
+    {
+      "id": "2387",
+      "path": "computations/verification/verify_independent_full_symbol_pressure.py",
+      "sha256": "f2a6c839ad2faaa9a4f1bded6a1bac9e0df8c83e4d658b6e93929d0b2d519125",
+      "mode": "normal",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\n  \"certificates\": [\n    {\n      \"derivative_upper_ppm\": 5350,\n      \"origin_SCC\": 2873,\n      \"positive_gap\": 99998106977425,\n      \"reverse_edges\": 390643,\n      \"signed_endpoint_slacks\": [\n        1886051923586824376278924022,\n        1127553360355195186944724188\n      ],\n      \"t\": \"63/40\"\n    },\n    {\n      \"derivative_upper_ppm\": 126500,\n      \"origin_SCC\": 2873,\n      \"positive_gap\": 99998417733289,\n      \"reverse_edges\": 367031,\n      \"signed_endpoint_slacks\": [\n        1870979334648430450342653516,\n        1497774424346574250588658214\n      ],\n      \"t\": \"-63/40\"\n    },\n    {\n      \"derivative_upper_ppm\": 5848,\n      \"origin_SCC\": 2935,\n      \"positive_gap\": 99998040539063,\n      \"reverse_edges\": 401121,\n      \"signed_endpoint_slacks\": [\n        1826667632454491906264685030,\n        1188332004275073403712197396\n      ],\n      \"t\": \"13/8\"\n    },\n    {\n      \"derivative_upper_ppm\": 150934,\n      \"origin_SCC\": 2873,\n      \"positive_gap\": 99997838105998,\n      \"reverse_edges\": 367031,\n      \"signed_endpoint_slacks\": [\n        1904421689947124903272863464,\n        1535743973087951951516331644\n      ],\n      \"t\": \"-13/8\"\n    },\n    {\n      \"derivative_upper_ppm\": 6374,\n      \"origin_SCC\": 2935,\n      \"positive_gap\": 99998026697905,\n      \"reverse_edges\": 405145,\n      \"signed_endpoint_slacks\": [\n        1452879016898952071326535602,\n        1563531690765231274245120832\n      ],\n      \"t\": \"67/40\"\n    },\n    {\n      \"derivative_upper_ppm\": 179000,\n      \"origin_SCC\": 2873,\n      \"positive_gap\": 99997924623467,\n      \"reverse_edges\": 372931,\n      \"signed_endpoint_slacks\": [\n        1778524002098450358616701288,\n        1743154371398775477867999206\n      ],\n      \"t\": \"-67/40\"\n    }\n  ],\n  \"exact_separable_full_symbol_coefficient_arrays\": 6,\n  \"global_three_tilt_lower_support_and_upper_canonical_exponents\": 8,\n  \"scope\": \"Independent full Gaussian-integer coefficients; exact SCC-return, reverse signed transfer endpoint and global convexity certificates. No new physical threshold claim.\",\n  \"status\": \"PASS\",\n  \"unbounded_signed_and_positive_inverse_certified_rows\": 86780\n}\n",
+      "stderr": ""
+    },
+    {
+      "id": "2387",
+      "path": "computations/verification/verify_independent_full_symbol_pressure.py",
+      "sha256": "f2a6c839ad2faaa9a4f1bded6a1bac9e0df8c83e4d658b6e93929d0b2d519125",
+      "mode": "-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_independent_full_symbol_pressure.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2387",
+      "path": "computations/verification/verify_independent_full_symbol_pressure.py",
+      "sha256": "f2a6c839ad2faaa9a4f1bded6a1bac9e0df8c83e4d658b6e93929d0b2d519125",
+      "mode": "-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_independent_full_symbol_pressure.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2387",
+      "path": "computations/verification/verify_independent_full_symbol_pressure.py",
+      "sha256": "f2a6c839ad2faaa9a4f1bded6a1bac9e0df8c83e4d658b6e93929d0b2d519125",
+      "mode": "env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_independent_full_symbol_pressure.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2387",
+      "path": "computations/verification/verify_independent_full_symbol_pressure.py",
+      "sha256": "f2a6c839ad2faaa9a4f1bded6a1bac9e0df8c83e4d658b6e93929d0b2d519125",
+      "mode": "env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_independent_full_symbol_pressure.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2387",
+      "path": "computations/verification/verify_independent_full_symbol_pressure.py",
+      "sha256": "f2a6c839ad2faaa9a4f1bded6a1bac9e0df8c83e4d658b6e93929d0b2d519125",
+      "mode": "import-optimized",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"computations/verification/verify_independent_full_symbol_pressure.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2387",
+      "path": "computations/verification/verify_independent_full_symbol_pressure.py",
+      "sha256": "f2a6c839ad2faaa9a4f1bded6a1bac9e0df8c83e4d658b6e93929d0b2d519125",
+      "mode": "mutant",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_independent_full_symbol_pressure.py\", line 5, in <module>\n    assert False, \"injected predicate\"\n           ^^^^^\nAssertionError: injected predicate\n"
+    },
+    {
+      "id": "2387",
+      "path": "formalization/Bgs/NativeFullSymbolPressureFirstReturnFinite.lean",
+      "sha256": "45c82f2e8c65dfe0cc32df0c9cf279f6f80a87a64b198c54128b8bc0969ee26e",
+      "mode": "lean",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "'Bgs.NativeFullSymbolPressure.exact_recover' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeFullSymbolPressure.exact_forward' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeFullSymbolPressure.direct_zero_relation' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeFullSymbolPressure.exact_closure' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeFullSymbolPressure.upper_signed_residual' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFullSymbolPressure.lower_signed_residual' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFullSymbolPressure.derivative_positive' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFullSymbolPressure.reflected_inner_guard' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFullSymbolPressure.precise_threeguard' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFullSymbolPressure.loose_threeguard' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFullSymbolPressure.native_sharp_excision' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFullSymbolPressure.native_loose_excision' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFullSymbolPressure.stronger_old_excision' depends on axioms: [propext, Classical.choice, Quot.sound]\nExact full-symbol Fourier graph: 4445 integer states, 685563 edges.\n",
+      "stderr": ""
+    },
+    {
+      "id": "2388",
+      "path": "computations/verification/verify_native_positive_physical_coupling_windows.py",
+      "sha256": "68fb47c94f107497da7534b39df180541c1cc1b86bc23469d2f088550e176fec",
+      "mode": "normal",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\n  \"Gaussian_light_tail_exact_Christoffel_adversaries\": 21,\n  \"complex_centered_frequency_dictionary_controls\": 135,\n  \"direct_local_positive_minus_negative_plateau_quadratures\": 135,\n  \"exact_Jackson_all_charges_rational\": 12320,\n  \"high_precision_finite_Matern_sharp_evaluation_dictionary\": 45,\n  \"local_guard_support_contacts\": 4480,\n  \"native_Jackson_aggregate_exact_band_comparison\": 1,\n  \"scope\": \"Actual finite native n=3 in addition to independent-style window and finite-kernel checks; no native limiting mean or entropy exponent computed.\",\n  \"status\": \"PASS\",\n  \"true_complete_four_word_sum_frequency_channels\": 8281,\n  \"true_positive_parametric_integrals_independent_of_word_expansion\": 4,\n  \"true_two_shore_occupation_coefficient_pairs\": 666,\n  \"true_unrestricted_literal_generator_words\": 324\n}\n",
+      "stderr": ""
+    },
+    {
+      "id": "2388",
+      "path": "computations/verification/verify_native_positive_physical_coupling_windows.py",
+      "sha256": "68fb47c94f107497da7534b39df180541c1cc1b86bc23469d2f088550e176fec",
+      "mode": "-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_positive_physical_coupling_windows.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2388",
+      "path": "computations/verification/verify_native_positive_physical_coupling_windows.py",
+      "sha256": "68fb47c94f107497da7534b39df180541c1cc1b86bc23469d2f088550e176fec",
+      "mode": "-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_positive_physical_coupling_windows.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2388",
+      "path": "computations/verification/verify_native_positive_physical_coupling_windows.py",
+      "sha256": "68fb47c94f107497da7534b39df180541c1cc1b86bc23469d2f088550e176fec",
+      "mode": "env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_positive_physical_coupling_windows.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2388",
+      "path": "computations/verification/verify_native_positive_physical_coupling_windows.py",
+      "sha256": "68fb47c94f107497da7534b39df180541c1cc1b86bc23469d2f088550e176fec",
+      "mode": "env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_positive_physical_coupling_windows.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2388",
+      "path": "computations/verification/verify_native_positive_physical_coupling_windows.py",
+      "sha256": "68fb47c94f107497da7534b39df180541c1cc1b86bc23469d2f088550e176fec",
+      "mode": "import-optimized",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"computations/verification/verify_native_positive_physical_coupling_windows.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2388",
+      "path": "computations/verification/verify_native_positive_physical_coupling_windows.py",
+      "sha256": "68fb47c94f107497da7534b39df180541c1cc1b86bc23469d2f088550e176fec",
+      "mode": "mutant",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_native_positive_physical_coupling_windows.py\", line 5, in <module>\n    assert False, \"injected predicate\"\n           ^^^^^\nAssertionError: injected predicate\n"
+    },
+    {
+      "id": "2388",
+      "path": "computations/verification/verify_independent_positive_physical_windows.py",
+      "sha256": "4e3640ce352181b0374649553a1d14dac230d70d66f0bc1c6f4d5139f732b248",
+      "mode": "normal",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\n  \"exact_all_charge_full_band_relative_pin\": 3,\n  \"exact_clamped_halfline_variational_directions\": 32,\n  \"exact_five_simplex_band_points\": 3968,\n  \"mean_sd_uniform_shrinking_window_tail\": 15,\n  \"noncommuting_frequency_and_power_trace_checks\": 24,\n  \"nonuniform_endpoint_or_interior_centered_gram\": 36,\n  \"nonuniform_full_gram\": 54,\n  \"out_of_band_nonplateau_controls\": 4030,\n  \"true_common_parameter_four_word_vs_product_mean_controls\": 9\n}\n",
+      "stderr": ""
+    },
+    {
+      "id": "2388",
+      "path": "computations/verification/verify_independent_positive_physical_windows.py",
+      "sha256": "4e3640ce352181b0374649553a1d14dac230d70d66f0bc1c6f4d5139f732b248",
+      "mode": "-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_independent_positive_physical_windows.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2388",
+      "path": "computations/verification/verify_independent_positive_physical_windows.py",
+      "sha256": "4e3640ce352181b0374649553a1d14dac230d70d66f0bc1c6f4d5139f732b248",
+      "mode": "-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_independent_positive_physical_windows.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2388",
+      "path": "computations/verification/verify_independent_positive_physical_windows.py",
+      "sha256": "4e3640ce352181b0374649553a1d14dac230d70d66f0bc1c6f4d5139f732b248",
+      "mode": "env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_independent_positive_physical_windows.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2388",
+      "path": "computations/verification/verify_independent_positive_physical_windows.py",
+      "sha256": "4e3640ce352181b0374649553a1d14dac230d70d66f0bc1c6f4d5139f732b248",
+      "mode": "env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_independent_positive_physical_windows.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2388",
+      "path": "computations/verification/verify_independent_positive_physical_windows.py",
+      "sha256": "4e3640ce352181b0374649553a1d14dac230d70d66f0bc1c6f4d5139f732b248",
+      "mode": "import-optimized",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"computations/verification/verify_independent_positive_physical_windows.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2388",
+      "path": "computations/verification/verify_independent_positive_physical_windows.py",
+      "sha256": "4e3640ce352181b0374649553a1d14dac230d70d66f0bc1c6f4d5139f732b248",
+      "mode": "mutant",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_independent_positive_physical_windows.py\", line 5, in <module>\n    assert False, \"injected predicate\"\n           ^^^^^\nAssertionError: injected predicate\n"
+    },
+    {
+      "id": "2388",
+      "path": "formalization/Bgs/NativePositivePhysicalCouplingWindowsFinite.lean",
+      "sha256": "ee975d18c79886394eca297ae76b9fa1e09a77cc6e3c59c921571e38b488f831",
+      "mode": "lean",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "'Bgs.NativePositivePhysicalCouplingWindows.jacksonPlateau' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePositivePhysicalCouplingWindows.jacksonTwoPositiveLaws' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativePositivePhysicalCouplingWindows.boundedAbsoluteAmplification' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativePositivePhysicalCouplingWindows.linearWholeBand' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePositivePhysicalCouplingWindows.flatFunctionalExact' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativePositivePhysicalCouplingWindows.halfLineCapacity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePositivePhysicalCouplingWindows.centerConstantRemoved' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativePositivePhysicalCouplingWindows.frequencyWidths' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePositivePhysicalCouplingWindows.compactPowerTail' depends on axioms: [propext, Quot.sound]\n'Bgs.NativePositivePhysicalCouplingWindows.squareRootResidual' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "id": "2389",
+      "path": "computations/verification/verify_native_one_positive_mean_defect.py",
+      "sha256": "b83db390742e194033ca8421a8f110ebdb2cdb7a45be4bbbbba140b3b13bd7c0",
+      "mode": "normal",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\n  \"ambient_rare_spike_exact_linear_excess_saturation\": 405,\n  \"coherent_vector_derivative_Cauchy_control\": 594,\n  \"exact_shifted_complex_boundary_jets_capacity\": 75,\n  \"high_precision_shifted_frequency_capacities\": 45,\n  \"independently_redrawn_origin_countercontrol\": 1,\n  \"native_complete_periodized_pulse_and_exact_band_Parseval\": 1024,\n  \"same_origin_analytic_vector_full_center_subtractions\": 36,\n  \"scope\": \"Finite native Fourier pulse, shifted Sobolev capacity and excess/coherence controls; no limiting physical benchmark is assumed verified.\",\n  \"status\": \"PASS\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "id": "2389",
+      "path": "computations/verification/verify_native_one_positive_mean_defect.py",
+      "sha256": "b83db390742e194033ca8421a8f110ebdb2cdb7a45be4bbbbba140b3b13bd7c0",
+      "mode": "-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_one_positive_mean_defect.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2389",
+      "path": "computations/verification/verify_native_one_positive_mean_defect.py",
+      "sha256": "b83db390742e194033ca8421a8f110ebdb2cdb7a45be4bbbbba140b3b13bd7c0",
+      "mode": "-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_one_positive_mean_defect.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2389",
+      "path": "computations/verification/verify_native_one_positive_mean_defect.py",
+      "sha256": "b83db390742e194033ca8421a8f110ebdb2cdb7a45be4bbbbba140b3b13bd7c0",
+      "mode": "env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_one_positive_mean_defect.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2389",
+      "path": "computations/verification/verify_native_one_positive_mean_defect.py",
+      "sha256": "b83db390742e194033ca8421a8f110ebdb2cdb7a45be4bbbbba140b3b13bd7c0",
+      "mode": "env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_one_positive_mean_defect.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2389",
+      "path": "computations/verification/verify_native_one_positive_mean_defect.py",
+      "sha256": "b83db390742e194033ca8421a8f110ebdb2cdb7a45be4bbbbba140b3b13bd7c0",
+      "mode": "import-optimized",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"computations/verification/verify_native_one_positive_mean_defect.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2389",
+      "path": "computations/verification/verify_native_one_positive_mean_defect.py",
+      "sha256": "b83db390742e194033ca8421a8f110ebdb2cdb7a45be4bbbbba140b3b13bd7c0",
+      "mode": "mutant",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_native_one_positive_mean_defect.py\", line 5, in <module>\n    assert False, \"injected predicate\"\n           ^^^^^\nAssertionError: injected predicate\n"
+    },
+    {
+      "id": "2389",
+      "path": "computations/verification/verify_positive_excess_common_bulk.py",
+      "sha256": "559019962630559b2208c81b5414010b95842d953b19699d24caec6763bc5874",
+      "mode": "normal",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\n  \"counts\": {\n    \"actual complex paired differences separate weak L1 from persistent second moment\": 288,\n    \"ambient rare pulse attains exact finite excess norm after shared bulk subtraction\": 288,\n    \"dense true dictionary approaches shifted evaluation capacities\": 6,\n    \"independently periodized actual complex pulse versus normalized trace vector\": 36,\n    \"noncentered scalar exact physical rotation destroys coherent response at perfect marginal energy\": 12,\n    \"off-diagonal enclosing calculation restricts to correct shifted multiplier\": 24,\n    \"whole four-point sharp capacity dominates finite dictionary in PSD order\": 24\n  },\n  \"max_errors\": {\n    \"raw periodization error\": 3.29e-05\n  },\n  \"scope\": \"independent finite controls; rare-cohort examples are not literal native matrices\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "id": "2389",
+      "path": "computations/verification/verify_positive_excess_common_bulk.py",
+      "sha256": "559019962630559b2208c81b5414010b95842d953b19699d24caec6763bc5874",
+      "mode": "-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_positive_excess_common_bulk.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2389",
+      "path": "computations/verification/verify_positive_excess_common_bulk.py",
+      "sha256": "559019962630559b2208c81b5414010b95842d953b19699d24caec6763bc5874",
+      "mode": "-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_positive_excess_common_bulk.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2389",
+      "path": "computations/verification/verify_positive_excess_common_bulk.py",
+      "sha256": "559019962630559b2208c81b5414010b95842d953b19699d24caec6763bc5874",
+      "mode": "env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_positive_excess_common_bulk.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2389",
+      "path": "computations/verification/verify_positive_excess_common_bulk.py",
+      "sha256": "559019962630559b2208c81b5414010b95842d953b19699d24caec6763bc5874",
+      "mode": "env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_positive_excess_common_bulk.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2389",
+      "path": "computations/verification/verify_positive_excess_common_bulk.py",
+      "sha256": "559019962630559b2208c81b5414010b95842d953b19699d24caec6763bc5874",
+      "mode": "import-optimized",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"computations/verification/verify_positive_excess_common_bulk.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2389",
+      "path": "computations/verification/verify_positive_excess_common_bulk.py",
+      "sha256": "559019962630559b2208c81b5414010b95842d953b19699d24caec6763bc5874",
+      "mode": "mutant",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_positive_excess_common_bulk.py\", line 5, in <module>\n    assert False, \"injected predicate\"\n           ^^^^^\nAssertionError: injected predicate\n"
+    },
+    {
+      "id": "2389",
+      "path": "formalization/Bgs/NativeOnePositivePhysicalMeanDefectFinite.lean",
+      "sha256": "c0ec4a2f46ad2f5149356f5f85544c9a6a6258e754d0f16761ee5afc71a09a23",
+      "mode": "lean",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "'Bgs.NativeOnePositivePhysicalMeanDefect.singleBulk' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeOnePositivePhysicalMeanDefect.sharedVectorEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeOnePositivePhysicalMeanDefect.truncationBulk' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeOnePositivePhysicalMeanDefect.excessAfterCenter' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeOnePositivePhysicalMeanDefect.saturation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeOnePositivePhysicalMeanDefect.rareSpikeAddedEnergy' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeOnePositivePhysicalMeanDefect.positiveCapacitySplit' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeOnePositivePhysicalMeanDefect.interiorJetSquare' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeOnePositivePhysicalMeanDefect.normalizedHalfLines' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeOnePositivePhysicalMeanDefect.threeTermTransfer' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "id": "2390",
+      "path": "computations/verification/verify_native_sharp_exterior_coupling_pin.py",
+      "sha256": "ca2c9768bda080d1a4ae1e9a318ead8dcc23211d8f0622c4d038533051d68658",
+      "mode": "normal",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\n  \"N41_cases\": [\n    [\n      0.27,\n      6,\n      \"1.683303\",\n      \"20.1750513\",\n      \"17.0029494\",\n      \"21.25880475\"\n    ],\n    [\n      0.27,\n      12,\n      \"1.7034479\",\n      \"20.0724617\",\n      \"16.6998267\",\n      \"21.25869827\"\n    ],\n    [\n      0.27,\n      22,\n      \"1.7160498\",\n      \"20.0035485\",\n      \"16.4977882\",\n      \"21.2586981\"\n    ],\n    [\n      0.75,\n      6,\n      \"10.349036\",\n      \"15.7613211\",\n      \"14.5847874\",\n      \"21.26104942\"\n    ],\n    [\n      0.75,\n      12,\n      \"10.796846\",\n      \"15.385958\",\n      \"14.1870531\",\n      \"21.258702\"\n    ],\n    [\n      0.75,\n      22,\n      \"11.078643\",\n      \"15.1399051\",\n      \"13.9256954\",\n      \"21.2586981\"\n    ]\n  ],\n  \"N41_reference\": \"21.2586980994\",\n  \"counts\": {\n    \"all_band_exterior_Fourier_readings_including_edges\": 84,\n    \"analytic_wave_plus_minus_independent_density\": 126,\n    \"exact_Picard_time_integrals\": 135,\n    \"exact_finite_dual_variation_calculations\": 196,\n    \"literal_N41_strictly_exterior_two_mean_reconstructions\": 6,\n    \"strict_exterior_alternating_equality_set\": 384\n  },\n  \"scope\": \"Actual generator and bare N=41 spectral benchmark; replacing M by the literal 1e-80 kick shifts every complete real read by at most 2*sum(w*m)*N*1e-80*norm(A). No limit of measured means or physical BGS claim.\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "id": "2390",
+      "path": "computations/verification/verify_native_sharp_exterior_coupling_pin.py",
+      "sha256": "ca2c9768bda080d1a4ae1e9a318ead8dcc23211d8f0622c4d038533051d68658",
+      "mode": "-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_sharp_exterior_coupling_pin.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2390",
+      "path": "computations/verification/verify_native_sharp_exterior_coupling_pin.py",
+      "sha256": "ca2c9768bda080d1a4ae1e9a318ead8dcc23211d8f0622c4d038533051d68658",
+      "mode": "-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_sharp_exterior_coupling_pin.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2390",
+      "path": "computations/verification/verify_native_sharp_exterior_coupling_pin.py",
+      "sha256": "ca2c9768bda080d1a4ae1e9a318ead8dcc23211d8f0622c4d038533051d68658",
+      "mode": "env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_sharp_exterior_coupling_pin.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2390",
+      "path": "computations/verification/verify_native_sharp_exterior_coupling_pin.py",
+      "sha256": "ca2c9768bda080d1a4ae1e9a318ead8dcc23211d8f0622c4d038533051d68658",
+      "mode": "env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_sharp_exterior_coupling_pin.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2390",
+      "path": "computations/verification/verify_native_sharp_exterior_coupling_pin.py",
+      "sha256": "ca2c9768bda080d1a4ae1e9a318ead8dcc23211d8f0622c4d038533051d68658",
+      "mode": "import-optimized",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"computations/verification/verify_native_sharp_exterior_coupling_pin.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2390",
+      "path": "computations/verification/verify_native_sharp_exterior_coupling_pin.py",
+      "sha256": "ca2c9768bda080d1a4ae1e9a318ead8dcc23211d8f0622c4d038533051d68658",
+      "mode": "mutant",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_native_sharp_exterior_coupling_pin.py\", line 5, in <module>\n    assert False, \"injected predicate\"\n           ^^^^^\nAssertionError: injected predicate\n"
+    },
+    {
+      "id": "2390",
+      "path": "computations/verification/verify_independent_sharp_exterior_coupling.py",
+      "sha256": "4546c97f609e2a40a437a581bfe0526019e5fbd5301e4f7b9ba6df85ebf69476",
+      "mode": "normal",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\n  \"complex_phase_tv_dual_extrema_controls\": 36,\n  \"explicit_signed_Bessel_and_positive_dual_ODE_measures\": 126,\n  \"full_band_plateau_endpoints_and_arithmetic_tail\": 288,\n  \"guard_taper_global_budget_error_calibration\": 15,\n  \"nonzero_center_native_compact_two_positive_window_power_sums\": 16,\n  \"scope\": \"Two-sided physical windows and stable exterior dual only; finite diagnostics do not evaluate native universal limits.\",\n  \"status\": \"PASS\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "id": "2390",
+      "path": "computations/verification/verify_independent_sharp_exterior_coupling.py",
+      "sha256": "4546c97f609e2a40a437a581bfe0526019e5fbd5301e4f7b9ba6df85ebf69476",
+      "mode": "-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_independent_sharp_exterior_coupling.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2390",
+      "path": "computations/verification/verify_independent_sharp_exterior_coupling.py",
+      "sha256": "4546c97f609e2a40a437a581bfe0526019e5fbd5301e4f7b9ba6df85ebf69476",
+      "mode": "-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_independent_sharp_exterior_coupling.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2390",
+      "path": "computations/verification/verify_independent_sharp_exterior_coupling.py",
+      "sha256": "4546c97f609e2a40a437a581bfe0526019e5fbd5301e4f7b9ba6df85ebf69476",
+      "mode": "env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_independent_sharp_exterior_coupling.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2390",
+      "path": "computations/verification/verify_independent_sharp_exterior_coupling.py",
+      "sha256": "4546c97f609e2a40a437a581bfe0526019e5fbd5301e4f7b9ba6df85ebf69476",
+      "mode": "env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_independent_sharp_exterior_coupling.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2390",
+      "path": "computations/verification/verify_independent_sharp_exterior_coupling.py",
+      "sha256": "4546c97f609e2a40a437a581bfe0526019e5fbd5301e4f7b9ba6df85ebf69476",
+      "mode": "import-optimized",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"computations/verification/verify_independent_sharp_exterior_coupling.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2390",
+      "path": "computations/verification/verify_independent_sharp_exterior_coupling.py",
+      "sha256": "4546c97f609e2a40a437a581bfe0526019e5fbd5301e4f7b9ba6df85ebf69476",
+      "mode": "mutant",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_independent_sharp_exterior_coupling.py\", line 5, in <module>\n    assert False, \"injected predicate\"\n           ^^^^^\nAssertionError: injected predicate\n"
+    },
+    {
+      "id": "2390",
+      "path": "formalization/Bgs/NativeSharpExteriorCouplingPinFinite.lean",
+      "sha256": "868ddaa2ef8f16def7e3bf10517289844cdf721afd3ecf1c52b655b5556fa569",
+      "mode": "lean",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "'Bgs.NativeSharpExteriorCouplingPinFinite.single_dual_price' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeSharpExteriorCouplingPinFinite.finite_dual_price' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeSharpExteriorCouplingPinFinite.robust_approximate_price' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeSharpExteriorCouplingPinFinite.jordan_masses' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeSharpExteriorCouplingPinFinite.strict_both_jordan' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeSharpExteriorCouplingPinFinite.attained_at_dual_extrema' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeSharpExteriorCouplingPinFinite.positive_benchmark_transfer' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeSharpExteriorCouplingPinFinite.normalized_tail_identity' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeSharpExteriorCouplingPinFinite.even_factorial_step' depends on axioms: [propext]\n'Bgs.NativeSharpExteriorCouplingPinFinite.additive_wave_majorant' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeSharpExteriorCouplingPinFinite.exterior_square_gap' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeSharpExteriorCouplingPinFinite.interval_frequency_damping' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "id": "2391",
+      "path": "computations/verification/verify_native_single_exterior_window_frontier.py",
+      "sha256": "356825091b36ba66b4667d9ea3bcaffb07552982a2d8136183b504bf342be274",
+      "mode": "normal",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\n  \"N41_full_pin\": \"21.2586980994\",\n  \"N41_readings\": [\n    [\n      0.31,\n      \"0.55\",\n      \"17.963153\",\n      \"26.344893\"\n    ],\n    [\n      0.31,\n      \"0.7734627\",\n      \"18.815306\",\n      \"21.614849\"\n    ],\n    [\n      0.31,\n      \"0.83\",\n      \"19.030905\",\n      \"20.187916\"\n    ],\n    [\n      0.31,\n      \"0.945\",\n      \"19.469446\",\n      \"16.998586\"\n    ],\n    [\n      0.7,\n      \"0.55\",\n      \"14.822424\",\n      \"36.069903\"\n    ],\n    [\n      0.7,\n      \"0.5672638\",\n      \"14.852728\",\n      \"36.0942\"\n    ],\n    [\n      0.7,\n      \"0.83\",\n      \"15.313916\",\n      \"36.237316\"\n    ],\n    [\n      0.7,\n      \"0.945\",\n      \"15.515778\",\n      \"36.166113\"\n    ]\n  ],\n  \"counts\": {\n    \"entire_real_N41_single_remote_mean_and_true_variance\": 8,\n    \"exact_joint_dual_bounds_same_probability\": 3069,\n    \"finite_nonnegative_square_simultaneous_extremizers\": 40,\n    \"mean_optimal_probability_blind_to_nonnegative_variance\": 4,\n    \"two_channel_sharpness_and_minimum_exact\": 1881\n  },\n  \"scope\": \"Finite controls on true-family normalizations with negligible O(N^3*10^-80) bare baseline at N=41; no actual limiting law/variance.\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "id": "2391",
+      "path": "computations/verification/verify_native_single_exterior_window_frontier.py",
+      "sha256": "356825091b36ba66b4667d9ea3bcaffb07552982a2d8136183b504bf342be274",
+      "mode": "-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_single_exterior_window_frontier.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2391",
+      "path": "computations/verification/verify_native_single_exterior_window_frontier.py",
+      "sha256": "356825091b36ba66b4667d9ea3bcaffb07552982a2d8136183b504bf342be274",
+      "mode": "-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_single_exterior_window_frontier.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2391",
+      "path": "computations/verification/verify_native_single_exterior_window_frontier.py",
+      "sha256": "356825091b36ba66b4667d9ea3bcaffb07552982a2d8136183b504bf342be274",
+      "mode": "env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_single_exterior_window_frontier.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2391",
+      "path": "computations/verification/verify_native_single_exterior_window_frontier.py",
+      "sha256": "356825091b36ba66b4667d9ea3bcaffb07552982a2d8136183b504bf342be274",
+      "mode": "env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_single_exterior_window_frontier.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2391",
+      "path": "computations/verification/verify_native_single_exterior_window_frontier.py",
+      "sha256": "356825091b36ba66b4667d9ea3bcaffb07552982a2d8136183b504bf342be274",
+      "mode": "import-optimized",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"computations/verification/verify_native_single_exterior_window_frontier.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2391",
+      "path": "computations/verification/verify_native_single_exterior_window_frontier.py",
+      "sha256": "356825091b36ba66b4667d9ea3bcaffb07552982a2d8136183b504bf342be274",
+      "mode": "mutant",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_native_single_exterior_window_frontier.py\", line 5, in <module>\n    assert False, \"injected predicate\"\n           ^^^^^\nAssertionError: injected predicate\n"
+    },
+    {
+      "id": "2391",
+      "path": "computations/verification/verify_independent_exterior_pareto.py",
+      "sha256": "10ab044e76ac2221a3e5850be65cea7130512515d6f5fbaf364e3f8d4708345e",
+      "mode": "normal",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\"arbitrary_exterior_laws\": 1875, \"boundary\": 30, \"direct_fourier_samples\": 76, \"dual_variance\": 500, \"pareto_delta\": 500}\n",
+      "stderr": ""
+    },
+    {
+      "id": "2391",
+      "path": "computations/verification/verify_independent_exterior_pareto.py",
+      "sha256": "10ab044e76ac2221a3e5850be65cea7130512515d6f5fbaf364e3f8d4708345e",
+      "mode": "-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_independent_exterior_pareto.py\", line 4, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2391",
+      "path": "computations/verification/verify_independent_exterior_pareto.py",
+      "sha256": "10ab044e76ac2221a3e5850be65cea7130512515d6f5fbaf364e3f8d4708345e",
+      "mode": "-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_independent_exterior_pareto.py\", line 4, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2391",
+      "path": "computations/verification/verify_independent_exterior_pareto.py",
+      "sha256": "10ab044e76ac2221a3e5850be65cea7130512515d6f5fbaf364e3f8d4708345e",
+      "mode": "env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_independent_exterior_pareto.py\", line 4, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2391",
+      "path": "computations/verification/verify_independent_exterior_pareto.py",
+      "sha256": "10ab044e76ac2221a3e5850be65cea7130512515d6f5fbaf364e3f8d4708345e",
+      "mode": "env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_independent_exterior_pareto.py\", line 4, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2391",
+      "path": "computations/verification/verify_independent_exterior_pareto.py",
+      "sha256": "10ab044e76ac2221a3e5850be65cea7130512515d6f5fbaf364e3f8d4708345e",
+      "mode": "import-optimized",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"computations/verification/verify_independent_exterior_pareto.py\", line 4, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2391",
+      "path": "computations/verification/verify_independent_exterior_pareto.py",
+      "sha256": "10ab044e76ac2221a3e5850be65cea7130512515d6f5fbaf364e3f8d4708345e",
+      "mode": "mutant",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_independent_exterior_pareto.py\", line 5, in <module>\n    assert False, \"injected predicate\"\n           ^^^^^\nAssertionError: injected predicate\n"
+    },
+    {
+      "id": "2391",
+      "path": "formalization/Bgs/NativeSingleExteriorWindowFrontierFinite.lean",
+      "sha256": "987a4016941ac77da88b0d82b718776c242a09c52ea4260ac972ead1f439311b",
+      "mode": "lean",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "'Bgs.NativeSingleExteriorWindowFrontierFinite.one_square_budget' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeSingleExteriorWindowFrontierFinite.second_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeSingleExteriorWindowFrontierFinite.witness_variance_budget' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeSingleExteriorWindowFrontierFinite.dual_overlap_mean' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeSingleExteriorWindowFrontierFinite.endpoint_variance_constant' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeSingleExteriorWindowFrontierFinite.extremizing_endpoint_variance' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeSingleExteriorWindowFrontierFinite.sharp_minimum_square' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeSingleExteriorWindowFrontierFinite.exact_pareto_derivative_numerator' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeSingleExteriorWindowFrontierFinite.signed_center_difference' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeSingleExteriorWindowFrontierFinite.two_channel_variance' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeSingleExteriorWindowFrontierFinite.positive_mean_upper' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeSingleExteriorWindowFrontierFinite.mean_only_degeneracy' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "id": "2392",
+      "path": "computations/verification/verify_analytic_physical_ergodic_mixture_pin.py",
+      "sha256": "29e84e4330cc06c9e2fbe2f633d6311b3576e5f69e9bc4d1cbd773f8a2250f59",
+      "mode": "normal",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\"adjoint_vs_inverse_negative_controls\": 300, \"holomorphic_laplace_bounds\": 750, \"isolated_rounding_controls\": 12, \"matrix_strip_cases\": 750, \"max_matrix_identity_error\": 7.451835505497175e-14, \"periodized_poisson\": 450, \"real_unitary_score_controls\": 450, \"reflected_mixed_CR_controls\": 150, \"strip_disk_identity\": 18}\n",
+      "stderr": ""
+    },
+    {
+      "id": "2392",
+      "path": "computations/verification/verify_analytic_physical_ergodic_mixture_pin.py",
+      "sha256": "29e84e4330cc06c9e2fbe2f633d6311b3576e5f69e9bc4d1cbd773f8a2250f59",
+      "mode": "-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_analytic_physical_ergodic_mixture_pin.py\", line 6, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2392",
+      "path": "computations/verification/verify_analytic_physical_ergodic_mixture_pin.py",
+      "sha256": "29e84e4330cc06c9e2fbe2f633d6311b3576e5f69e9bc4d1cbd773f8a2250f59",
+      "mode": "-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_analytic_physical_ergodic_mixture_pin.py\", line 6, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2392",
+      "path": "computations/verification/verify_analytic_physical_ergodic_mixture_pin.py",
+      "sha256": "29e84e4330cc06c9e2fbe2f633d6311b3576e5f69e9bc4d1cbd773f8a2250f59",
+      "mode": "env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_analytic_physical_ergodic_mixture_pin.py\", line 6, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2392",
+      "path": "computations/verification/verify_analytic_physical_ergodic_mixture_pin.py",
+      "sha256": "29e84e4330cc06c9e2fbe2f633d6311b3576e5f69e9bc4d1cbd773f8a2250f59",
+      "mode": "env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_analytic_physical_ergodic_mixture_pin.py\", line 6, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2392",
+      "path": "computations/verification/verify_analytic_physical_ergodic_mixture_pin.py",
+      "sha256": "29e84e4330cc06c9e2fbe2f633d6311b3576e5f69e9bc4d1cbd773f8a2250f59",
+      "mode": "import-optimized",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"computations/verification/verify_analytic_physical_ergodic_mixture_pin.py\", line 6, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2392",
+      "path": "computations/verification/verify_analytic_physical_ergodic_mixture_pin.py",
+      "sha256": "29e84e4330cc06c9e2fbe2f633d6311b3576e5f69e9bc4d1cbd773f8a2250f59",
+      "mode": "mutant",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_analytic_physical_ergodic_mixture_pin.py\", line 7, in <module>\n    assert False, \"injected predicate\"\n           ^^^^^\nAssertionError: injected predicate\n"
+    },
+    {
+      "id": "2392",
+      "path": "computations/verification/verify_analytic_mixture_pin.py",
+      "sha256": "78fa99945f1410781e14b1ddd993a996ab8e678b6a28c47289281a3640728627",
+      "mode": "normal",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\n  \"counts\": {\n    \"all pure holomorphic moments blind to crystal versus clump\": 90,\n    \"bounded Poisson readout retains the intensity-deficient limit\": 12,\n    \"complete two-site interlace at every parameter\": 24,\n    \"exact strip-to-disk zero weight both sides\": 36,\n    \"first moment fails whereas bounded Laplace readout converges\": 12,\n    \"fixed diagonal Hermitian generator interpolates both pins\": 24,\n    \"minimum gap is translation invariant and distinguishes mixture components\": 72,\n    \"mixed absolute moment separates crystal from clump\": 90,\n    \"mixed and drift-free Laplace contour coefficients\": 18,\n    \"real field inverts to exact unrounded native power trace\": 162,\n    \"two distinct bounded readouts at the same origin\": 792\n  },\n  \"max_errors\": {\n    \"Fourier_inversion_trace\": 1.21e-10,\n    \"contour_negative_modes_and_center\": 5.55e-17\n  },\n  \"scope\": \"finite independent controls only\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "id": "2392",
+      "path": "computations/verification/verify_analytic_mixture_pin.py",
+      "sha256": "78fa99945f1410781e14b1ddd993a996ab8e678b6a28c47289281a3640728627",
+      "mode": "-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_analytic_mixture_pin.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2392",
+      "path": "computations/verification/verify_analytic_mixture_pin.py",
+      "sha256": "78fa99945f1410781e14b1ddd993a996ab8e678b6a28c47289281a3640728627",
+      "mode": "-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_analytic_mixture_pin.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2392",
+      "path": "computations/verification/verify_analytic_mixture_pin.py",
+      "sha256": "78fa99945f1410781e14b1ddd993a996ab8e678b6a28c47289281a3640728627",
+      "mode": "env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_analytic_mixture_pin.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2392",
+      "path": "computations/verification/verify_analytic_mixture_pin.py",
+      "sha256": "78fa99945f1410781e14b1ddd993a996ab8e678b6a28c47289281a3640728627",
+      "mode": "env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_analytic_mixture_pin.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2392",
+      "path": "computations/verification/verify_analytic_mixture_pin.py",
+      "sha256": "78fa99945f1410781e14b1ddd993a996ab8e678b6a28c47289281a3640728627",
+      "mode": "import-optimized",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"computations/verification/verify_analytic_mixture_pin.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2392",
+      "path": "computations/verification/verify_analytic_mixture_pin.py",
+      "sha256": "78fa99945f1410781e14b1ddd993a996ab8e678b6a28c47289281a3640728627",
+      "mode": "mutant",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_analytic_mixture_pin.py\", line 5, in <module>\n    assert False, \"injected predicate\"\n           ^^^^^\nAssertionError: injected predicate\n"
+    },
+    {
+      "id": "2392",
+      "path": "formalization/Bgs/AnalyticPhysicalMixturePinFinite.lean",
+      "sha256": "dee7b4ccbeb339f8acae99a1143a7b1ab2ec46396ee34b3a343db38eff0a3e57",
+      "mode": "lean",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "'AnalyticPhysicalMixturePinFinite.cayley_square_delta' depends on axioms: [propext, Quot.sound]\n'AnalyticPhysicalMixturePinFinite.cayley_modulus_smaller' depends on axioms: [propext, Quot.sound]\n'AnalyticPhysicalMixturePinFinite.parameter_support_mass_split' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'AnalyticPhysicalMixturePinFinite.disjoint_probe_strip' depends on axioms: [propext, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "id": "2393",
+      "path": "computations/verification/verify_native_complex_spectral_transport.py",
+      "sha256": "7d28f08835ce265c57ccbf33dae2041d9a98e0b9c31db6c95fb9e95362958dcc",
+      "mode": "normal",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\n  \"counts\": {\n    \"actual nonnormal spectra against literal reference, high-precision eigenvalues\": 6,\n    \"after-origin maximizer truly improves on fixed parameter but full planar pole law stays locally flat\": 3,\n    \"both horizontal escape faces create one affine coefficient, not spurious poles\": 144,\n    \"direct spatial complex sinc pulse equals full single-origin finite clock vector\": 36,\n    \"exact complex cotangent derivative L1 normalization\": 27,\n    \"exact full finite-time coboundary coefficient\": 2850,\n    \"exact triangular conjugator budget\": 75,\n    \"full native odd Weyl generator and metaplectic unitarity at 112 digits\": 4,\n    \"genuine complete complex log-spectrum Hungarian transport\": 225,\n    \"joint tagged pole recovery cannot be replaced by angular and radial marginals\": 8,\n    \"literal nonzero quantum kick resolved beyond 80 decimal places\": 4,\n    \"nonunitary matrix inverse and complex logarithmic poles agree\": 2250,\n    \"nonzero Schur departure with exactly fixed poles\": 24,\n    \"off-real cotangent common-origin upper score transport\": 450,\n    \"single eigenvalue full Jordan chain under a genuine near-unitary perturbation\": 24,\n    \"single power of time in Duhamel operator remainder\": 225,\n    \"singular-log determinant protects defective spectrum matching\": 225,\n    \"small normalized HS alone admits macroscopic radial change\": 8,\n    \"small normalized HS without a lower singular bound fails uniform log transport\": 4,\n    \"tested true near-unitary matrices meet operator hypothesis\": 225,\n    \"true 41-level nonreal perturbation retains its literal-vs-bare difference\": 1,\n    \"true conjugating direction for noncommuting arrays\": 75,\n    \"true entire pulse recovered by one real coupling convolution\": 36,\n    \"true nonnormal involution has unchanged whole spectrum\": 16,\n    \"true nonunitary spectra have both bounded log-modulus signs\": 225,\n    \"two-coordinate positive Schur error algebra\": 7400,\n    \"unfolded vertical scalar sign and factor\": 16,\n    \"whole complex derivative recovered by different real convolution\": 36,\n    \"wrong coboundary sign fails to cancel directional linear term\": 180\n  },\n  \"native_112_digit_kick_HS\": {\n    \"3\": \"3.5003594e-80\",\n    \"41\": \"1.6865387e-78\",\n    \"5\": \"6.7343859e-80\",\n    \"9\": \"1.724047e-79\"\n  },\n  \"scope\": \"finite actual and abstract tests; not a computation of a limiting BGS law, rate optimality or mean energy\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "id": "2393",
+      "path": "computations/verification/verify_native_complex_spectral_transport.py",
+      "sha256": "7d28f08835ce265c57ccbf33dae2041d9a98e0b9c31db6c95fb9e95362958dcc",
+      "mode": "-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_complex_spectral_transport.py\", line 5, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2393",
+      "path": "computations/verification/verify_native_complex_spectral_transport.py",
+      "sha256": "7d28f08835ce265c57ccbf33dae2041d9a98e0b9c31db6c95fb9e95362958dcc",
+      "mode": "-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_complex_spectral_transport.py\", line 5, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2393",
+      "path": "computations/verification/verify_native_complex_spectral_transport.py",
+      "sha256": "7d28f08835ce265c57ccbf33dae2041d9a98e0b9c31db6c95fb9e95362958dcc",
+      "mode": "env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_complex_spectral_transport.py\", line 5, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2393",
+      "path": "computations/verification/verify_native_complex_spectral_transport.py",
+      "sha256": "7d28f08835ce265c57ccbf33dae2041d9a98e0b9c31db6c95fb9e95362958dcc",
+      "mode": "env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_complex_spectral_transport.py\", line 5, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2393",
+      "path": "computations/verification/verify_native_complex_spectral_transport.py",
+      "sha256": "7d28f08835ce265c57ccbf33dae2041d9a98e0b9c31db6c95fb9e95362958dcc",
+      "mode": "import-optimized",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"computations/verification/verify_native_complex_spectral_transport.py\", line 5, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2393",
+      "path": "computations/verification/verify_native_complex_spectral_transport.py",
+      "sha256": "7d28f08835ce265c57ccbf33dae2041d9a98e0b9c31db6c95fb9e95362958dcc",
+      "mode": "mutant",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_native_complex_spectral_transport.py\", line 6, in <module>\n    assert False, \"injected predicate\"\n           ^^^^^\nAssertionError: injected predicate\n"
+    },
+    {
+      "id": "2393",
+      "path": "computations/verification/verify_independent_complex_spectral_transport.py",
+      "sha256": "2c64253cfffaa7f6536ad8116f5251eaaac2dfdaf1da4b388579065f9f8a59cd",
+      "mode": "normal",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\"anticommuting\": 9, \"complex_similarity\": 540, \"max_ratio_to_Ndelta\": 0.17895075539186944, \"max_remainder_over_t2T\": 0.5052034850473867, \"pole_compensation\": 18, \"schur_matching\": 240}\n",
+      "stderr": ""
+    },
+    {
+      "id": "2393",
+      "path": "computations/verification/verify_independent_complex_spectral_transport.py",
+      "sha256": "2c64253cfffaa7f6536ad8116f5251eaaac2dfdaf1da4b388579065f9f8a59cd",
+      "mode": "-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_independent_complex_spectral_transport.py\", line 4, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2393",
+      "path": "computations/verification/verify_independent_complex_spectral_transport.py",
+      "sha256": "2c64253cfffaa7f6536ad8116f5251eaaac2dfdaf1da4b388579065f9f8a59cd",
+      "mode": "-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_independent_complex_spectral_transport.py\", line 4, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2393",
+      "path": "computations/verification/verify_independent_complex_spectral_transport.py",
+      "sha256": "2c64253cfffaa7f6536ad8116f5251eaaac2dfdaf1da4b388579065f9f8a59cd",
+      "mode": "env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_independent_complex_spectral_transport.py\", line 4, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2393",
+      "path": "computations/verification/verify_independent_complex_spectral_transport.py",
+      "sha256": "2c64253cfffaa7f6536ad8116f5251eaaac2dfdaf1da4b388579065f9f8a59cd",
+      "mode": "env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_independent_complex_spectral_transport.py\", line 4, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2393",
+      "path": "computations/verification/verify_independent_complex_spectral_transport.py",
+      "sha256": "2c64253cfffaa7f6536ad8116f5251eaaac2dfdaf1da4b388579065f9f8a59cd",
+      "mode": "import-optimized",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"computations/verification/verify_independent_complex_spectral_transport.py\", line 4, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2393",
+      "path": "computations/verification/verify_independent_complex_spectral_transport.py",
+      "sha256": "2c64253cfffaa7f6536ad8116f5251eaaac2dfdaf1da4b388579065f9f8a59cd",
+      "mode": "mutant",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_independent_complex_spectral_transport.py\", line 5, in <module>\n    assert False, \"injected predicate\"\n           ^^^^^\nAssertionError: injected predicate\n"
+    },
+    {
+      "id": "2393",
+      "path": "formalization/Bgs/NativeComplexSpectralTransportFinite.lean",
+      "sha256": "8125bfd99cb3df651d46159a9e5855b456b30584f239fac400d9c6d906366f5c",
+      "mode": "lean",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "'Bgs.NativeComplexSpectralTransport.shift_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeComplexSpectralTransport.exact_all_times_coboundary' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeComplexSpectralTransport.linear_similarity_sign' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeComplexSpectralTransport.opposite_sign_residual' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeComplexSpectralTransport.determinant_schur_from_scalar_logs' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeComplexSpectralTransport.projected_radial_part' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeComplexSpectralTransport.reduced_singular_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeComplexSpectralTransport.doubly_stochastic_mass' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeComplexSpectralTransport.finite_planar_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeComplexSpectralTransport.common_origin_interpolation' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeComplexSpectralTransport.infinity_compensator_numerator' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeComplexSpectralTransport.escaping_both_faces_gives_one_slope' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeComplexSpectralTransport.a_nonzero_residue_survives_affine_addition' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeComplexSpectralTransport.similarity_time_error_budget' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "id": "2394",
+      "path": "computations/verification/verify_native_central_sparse_encounter.py",
+      "sha256": "7e6ad0931294c1d36de4366db8508b275e5d6e856b9a6ba6c471954d5d64e3e0",
+      "mode": "normal",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\n  \"circular_interlacing_at_actual_combined_endpoints\": 3033,\n  \"exact_neutral_positive_bandwidth_isolation_records\": 42,\n  \"literal_matrix_word_encounter_and_repeated_hit_phase\": 36,\n  \"literal_once_counted_twoshore_pairs\": 196830,\n  \"literal_single_generator_words\": 324,\n  \"moving_dilated_reader_scales\": 27,\n  \"noncommuting_compression_coeff_zero_return\": 108,\n  \"sharp_identity_exact_record_canonical_scale\": 16\n}\n",
+      "stderr": ""
+    },
+    {
+      "id": "2394",
+      "path": "computations/verification/verify_native_central_sparse_encounter.py",
+      "sha256": "7e6ad0931294c1d36de4366db8508b275e5d6e856b9a6ba6c471954d5d64e3e0",
+      "mode": "-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_central_sparse_encounter.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2394",
+      "path": "computations/verification/verify_native_central_sparse_encounter.py",
+      "sha256": "7e6ad0931294c1d36de4366db8508b275e5d6e856b9a6ba6c471954d5d64e3e0",
+      "mode": "-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_central_sparse_encounter.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2394",
+      "path": "computations/verification/verify_native_central_sparse_encounter.py",
+      "sha256": "7e6ad0931294c1d36de4366db8508b275e5d6e856b9a6ba6c471954d5d64e3e0",
+      "mode": "env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_central_sparse_encounter.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2394",
+      "path": "computations/verification/verify_native_central_sparse_encounter.py",
+      "sha256": "7e6ad0931294c1d36de4366db8508b275e5d6e856b9a6ba6c471954d5d64e3e0",
+      "mode": "env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_central_sparse_encounter.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2394",
+      "path": "computations/verification/verify_native_central_sparse_encounter.py",
+      "sha256": "7e6ad0931294c1d36de4366db8508b275e5d6e856b9a6ba6c471954d5d64e3e0",
+      "mode": "import-optimized",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"computations/verification/verify_native_central_sparse_encounter.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2394",
+      "path": "computations/verification/verify_native_central_sparse_encounter.py",
+      "sha256": "7e6ad0931294c1d36de4366db8508b275e5d6e856b9a6ba6c471954d5d64e3e0",
+      "mode": "mutant",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_native_central_sparse_encounter.py\", line 5, in <module>\n    assert False, \"injected predicate\"\n           ^^^^^\nAssertionError: injected predicate\n"
+    },
+    {
+      "id": "2394",
+      "path": "computations/verification/verify_independent_central_charge_fiber_observer.py",
+      "sha256": "9e9fae04b23df4577d4abd98c813f3861310b8def706281ef053fc71011eac97",
+      "mode": "normal",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\n  \"all_exact_gaussian_doubled_rooted_words\": 65610,\n  \"arbitrary_center_empirical_phase_clock_dilation_controls\": 192,\n  \"arbitrary_cut_unitary_rank_count_interlacing\": 216,\n  \"exact_dp_complement_histogram_atoms\": 588,\n  \"exact_group_parseval_at_clock_after_real_empirical_gate\": 64,\n  \"exact_nonseparable_twist_trace_minus_avoid\": 32,\n  \"exact_tent_second_difference_variation_bounds\": 176,\n  \"moving_noncoordinate_port_constant_coefficient_deletions\": 108,\n  \"scope\": \"Independent finite controls for the unnormalized complete hit fiber; no assumed fixed-map limiting energy.\",\n  \"status\": \"PASS\",\n  \"wrong_absolute_record_sum_controls\": 1\n}\n",
+      "stderr": ""
+    },
+    {
+      "id": "2394",
+      "path": "computations/verification/verify_independent_central_charge_fiber_observer.py",
+      "sha256": "9e9fae04b23df4577d4abd98c813f3861310b8def706281ef053fc71011eac97",
+      "mode": "-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_independent_central_charge_fiber_observer.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2394",
+      "path": "computations/verification/verify_independent_central_charge_fiber_observer.py",
+      "sha256": "9e9fae04b23df4577d4abd98c813f3861310b8def706281ef053fc71011eac97",
+      "mode": "-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_independent_central_charge_fiber_observer.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2394",
+      "path": "computations/verification/verify_independent_central_charge_fiber_observer.py",
+      "sha256": "9e9fae04b23df4577d4abd98c813f3861310b8def706281ef053fc71011eac97",
+      "mode": "env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_independent_central_charge_fiber_observer.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2394",
+      "path": "computations/verification/verify_independent_central_charge_fiber_observer.py",
+      "sha256": "9e9fae04b23df4577d4abd98c813f3861310b8def706281ef053fc71011eac97",
+      "mode": "env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_independent_central_charge_fiber_observer.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2394",
+      "path": "computations/verification/verify_independent_central_charge_fiber_observer.py",
+      "sha256": "9e9fae04b23df4577d4abd98c813f3861310b8def706281ef053fc71011eac97",
+      "mode": "import-optimized",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"computations/verification/verify_independent_central_charge_fiber_observer.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2394",
+      "path": "computations/verification/verify_independent_central_charge_fiber_observer.py",
+      "sha256": "9e9fae04b23df4577d4abd98c813f3861310b8def706281ef053fc71011eac97",
+      "mode": "mutant",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_independent_central_charge_fiber_observer.py\", line 5, in <module>\n    assert False, \"injected predicate\"\n           ^^^^^\nAssertionError: injected predicate\n"
+    },
+    {
+      "id": "2394",
+      "path": "formalization/Bgs/NativeCentralSparseEncounterFinite.lean",
+      "sha256": "984dc4760bc721e1f7f301eed10bd1cef885d25c67179b19e9413564468e8616",
+      "mode": "lean",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "'Bgs.NativeCentralSparseEncounter.hit_complement' depends on axioms: [propext]\n'Bgs.NativeCentralSparseEncounter.hit_tag_power' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeCentralSparseEncounter.zero_tag_is_survivor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeCentralSparseEncounter.once_counted' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeCentralSparseEncounter.telescoping_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeCentralSparseEncounter.scalar_reader_rescale' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeCentralSparseEncounter.real_center_clock' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeCentralSparseEncounter.square_record_unmix' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeCentralSparseEncounter.circulant_gram_two' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeCentralSparseEncounter.removal_normalization' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeCentralSparseEncounter.cutoff_neutral_single' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "id": "2395",
+      "path": "computations/verification/verify_conditional_strip_hardy.py",
+      "sha256": "552b52ff33ddb91851b479fa6a99c4757f5a02cd912345c7bbd79892b0883017",
+      "mode": "normal",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\n  \"counts\": {\n    \"Cauchy-to-log map assigns correct edge masses\": 60,\n    \"Green positivity on nonergodic variable-height data\": 147,\n    \"bounded radial conjugate extremizers approach the exact zero-mean Pichorides ratio from both roles\": 18,\n    \"correlated bent middle disc stays in strip\": 3,\n    \"exact even-p centered moment including subtraction of the real mean\": 9,\n    \"full nonsaturated lower-edge density equals explicit logistic convolution, pointwise\": 24,\n    \"full strip horizontal variance equals vertical exit variance, yields squared coupling cost\": 15,\n    \"full strip physical exit at either sign has exactly half the optimized probability\": 60,\n    \"joint two edge Fourier identities preserving the correlation between X and variable heights\": 15,\n    \"massless positive deficit collapses causing joint two-edge equality\": 5,\n    \"one-sided threshold directly attained on sampled upper half-disk vertical exit\": 60,\n    \"positive Green-deficit total mass equals exactly the nonsaturated imaginary loss\": 3,\n    \"removed concentrated positive height controls real shift without L2-smallness\": 20,\n    \"two-edge integrated positive exponential attains sharp cosine ratio\": 60,\n    \"upper-edge signed correction has positive far tail despite lower total mass\": 6,\n    \"upper-edge signed correction is negative near center\": 3\n  },\n  \"scope\": \"Finite interface controls of strip geometry, optimal barrier and edge kernels, not fixed-map verification.\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "id": "2395",
+      "path": "computations/verification/verify_conditional_strip_hardy.py",
+      "sha256": "552b52ff33ddb91851b479fa6a99c4757f5a02cd912345c7bbd79892b0883017",
+      "mode": "-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_conditional_strip_hardy.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2395",
+      "path": "computations/verification/verify_conditional_strip_hardy.py",
+      "sha256": "552b52ff33ddb91851b479fa6a99c4757f5a02cd912345c7bbd79892b0883017",
+      "mode": "-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_conditional_strip_hardy.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2395",
+      "path": "computations/verification/verify_conditional_strip_hardy.py",
+      "sha256": "552b52ff33ddb91851b479fa6a99c4757f5a02cd912345c7bbd79892b0883017",
+      "mode": "env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_conditional_strip_hardy.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2395",
+      "path": "computations/verification/verify_conditional_strip_hardy.py",
+      "sha256": "552b52ff33ddb91851b479fa6a99c4757f5a02cd912345c7bbd79892b0883017",
+      "mode": "env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_conditional_strip_hardy.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2395",
+      "path": "computations/verification/verify_conditional_strip_hardy.py",
+      "sha256": "552b52ff33ddb91851b479fa6a99c4757f5a02cd912345c7bbd79892b0883017",
+      "mode": "import-optimized",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"computations/verification/verify_conditional_strip_hardy.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2395",
+      "path": "computations/verification/verify_conditional_strip_hardy.py",
+      "sha256": "552b52ff33ddb91851b479fa6a99c4757f5a02cd912345c7bbd79892b0883017",
+      "mode": "mutant",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_conditional_strip_hardy.py\", line 4, in <module>\n    assert False, \"injected predicate\"\n           ^^^^^\nAssertionError: injected predicate\n"
+    },
+    {
+      "id": "2395",
+      "path": "computations/verification/independent_strip_hardy.py",
+      "sha256": "8ce631165ab41c7a4042b140c643137a747a9e9c1bc54b94a05337f8571b681f",
+      "mode": "normal",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\n  \"counts\": {\n    \"analytic_joint_centered_powers\": 60,\n    \"both_clamped_circular_Pichorides_inequalities\": 144,\n    \"clamp_real_and_imaginary_weak_tail_controls\": 144,\n    \"exact_centered_nearcritical_extremizer_norm_ratio\": 5,\n    \"full_2D_exit_edge_characteristics_for_correlated_fields\": 96,\n    \"genuinely_joint_exponential_convex_order_probe\": 36,\n    \"independent_sine_series_for_half_strip_hitting_and_full_exit\": 180\n  },\n  \"largest_relative_extremizer_gap\": \"4.914084e-07\",\n  \"scope\": \"Boundary Hardy/Jensen and strip geometry tests; no actual native drift or fixed-map claim.\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "id": "2395",
+      "path": "computations/verification/independent_strip_hardy.py",
+      "sha256": "8ce631165ab41c7a4042b140c643137a747a9e9c1bc54b94a05337f8571b681f",
+      "mode": "-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/independent_strip_hardy.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2395",
+      "path": "computations/verification/independent_strip_hardy.py",
+      "sha256": "8ce631165ab41c7a4042b140c643137a747a9e9c1bc54b94a05337f8571b681f",
+      "mode": "-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/independent_strip_hardy.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2395",
+      "path": "computations/verification/independent_strip_hardy.py",
+      "sha256": "8ce631165ab41c7a4042b140c643137a747a9e9c1bc54b94a05337f8571b681f",
+      "mode": "env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/independent_strip_hardy.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2395",
+      "path": "computations/verification/independent_strip_hardy.py",
+      "sha256": "8ce631165ab41c7a4042b140c643137a747a9e9c1bc54b94a05337f8571b681f",
+      "mode": "env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/independent_strip_hardy.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2395",
+      "path": "computations/verification/independent_strip_hardy.py",
+      "sha256": "8ce631165ab41c7a4042b140c643137a747a9e9c1bc54b94a05337f8571b681f",
+      "mode": "import-optimized",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"computations/verification/independent_strip_hardy.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2395",
+      "path": "computations/verification/independent_strip_hardy.py",
+      "sha256": "8ce631165ab41c7a4042b140c643137a747a9e9c1bc54b94a05337f8571b681f",
+      "mode": "mutant",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/independent_strip_hardy.py\", line 5, in <module>\n    assert False, \"injected predicate\"\n           ^^^^^\nAssertionError: injected predicate\n"
+    },
+    {
+      "id": "2395",
+      "path": "computations/verification/independent_strip_lattice_green_hardy.py",
+      "sha256": "f4d09c82f97dd1ed08e87d32bd1c731d3275e53baba065a4b42f4c987dc4f066",
+      "mode": "normal",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\n  \"scope\": \"finite independent checks, not a fully formalized limiting theorem\",\n  \"counts\": {\n    \"correlated_green_positive_density\": 72,\n    \"direct_complex_green_transform\": 54,\n    \"double_hilbert_mean_zero\": 31,\n    \"double_sided_pichorides_controls\": 248,\n    \"green_positive_loss_mass\": 9,\n    \"joint_centered_complex_moment\": 217,\n    \"killed_lattice_mean_value\": 192,\n    \"lattice_wall_boundary\": 356,\n    \"real_space_logistic_transform\": 54,\n    \"sharp_one_sided_by_finite_difference\": 192,\n    \"two_complex_edge_symbols\": 54,\n    \"variable_dependent_loss\": 9\n  },\n  \"maxima\": {\n    \"grid_scaled_halfstrip_error\": 1.65134739757\n  }\n}\n",
+      "stderr": ""
+    },
+    {
+      "id": "2395",
+      "path": "computations/verification/independent_strip_lattice_green_hardy.py",
+      "sha256": "f4d09c82f97dd1ed08e87d32bd1c731d3275e53baba065a4b42f4c987dc4f066",
+      "mode": "-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/independent_strip_lattice_green_hardy.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2395",
+      "path": "computations/verification/independent_strip_lattice_green_hardy.py",
+      "sha256": "f4d09c82f97dd1ed08e87d32bd1c731d3275e53baba065a4b42f4c987dc4f066",
+      "mode": "-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/independent_strip_lattice_green_hardy.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2395",
+      "path": "computations/verification/independent_strip_lattice_green_hardy.py",
+      "sha256": "f4d09c82f97dd1ed08e87d32bd1c731d3275e53baba065a4b42f4c987dc4f066",
+      "mode": "env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/independent_strip_lattice_green_hardy.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2395",
+      "path": "computations/verification/independent_strip_lattice_green_hardy.py",
+      "sha256": "f4d09c82f97dd1ed08e87d32bd1c731d3275e53baba065a4b42f4c987dc4f066",
+      "mode": "env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/independent_strip_lattice_green_hardy.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2395",
+      "path": "computations/verification/independent_strip_lattice_green_hardy.py",
+      "sha256": "f4d09c82f97dd1ed08e87d32bd1c731d3275e53baba065a4b42f4c987dc4f066",
+      "mode": "import-optimized",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"computations/verification/independent_strip_lattice_green_hardy.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2395",
+      "path": "computations/verification/independent_strip_lattice_green_hardy.py",
+      "sha256": "f4d09c82f97dd1ed08e87d32bd1c731d3275e53baba065a4b42f4c987dc4f066",
+      "mode": "mutant",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/independent_strip_lattice_green_hardy.py\", line 4, in <module>\n    assert False, \"injected predicate\"\n           ^^^^^\nAssertionError: injected predicate\n"
+    },
+    {
+      "id": "2395",
+      "path": "formalization/Bgs/ConditionalStripHardyFinite.lean",
+      "sha256": "efdee46b4197bc1751af38ce0dbe0c5172875106cf8e7710ed069f56f184639c",
+      "mode": "lean",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "'Bgs.ConditionalStripHardy.common_sinh_numerator' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.ConditionalStripHardy.green_mass_numerator' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.ConditionalStripHardy.endpoint_martingale' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.ConditionalStripHardy.edge_variance' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.ConditionalStripHardy.joint_transport_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.ConditionalStripHardy.endpoint_coupling_is_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.ConditionalStripHardy.two_coordinate_variances_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.ConditionalStripHardy.sharp_halving' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.ConditionalStripHardy.stop_probability_from_symmetric_exit' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.ConditionalStripHardy.lower_edge_loss_consistency' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.ConditionalStripHardy.conditional_variance_upper' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.ConditionalStripHardy.mean_clipping_change' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.ConditionalStripHardy.edge_kernel_has_positive_pair_weights' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "id": "2396",
+      "path": "computations/verification/verify_native_actual_matern_means_rank.py",
+      "sha256": "afb2dc0148f36b529cb8c19803d5f6bbdc2c03d744c2eda9e6ad0d39ab0fc971",
+      "mode": "normal",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\n  \"all_width_remote_positive_density_and_sharp_scale_controls\": 18,\n  \"exact_confluent_alternants\": 246,\n  \"exact_distinct_level_valuation_conductors\": 924,\n  \"exact_native_bare_canonical_clock_sums\": 18,\n  \"explicit_failure_or_extra_hypothesis_controls\": 3,\n  \"full_signed_jacobian_occupation_assignments\": 59797,\n  \"literal_unrestricted_rooted_words\": 324,\n  \"nonzero_exact_aggregated_leading_wedge_with_collisions\": 171,\n  \"positive_physical_width_jet_quadratures_vs_full_words\": 12,\n  \"scope\": \"Exact finite wedge, repeated-width and native finite tail checks. Not a proof by computation of the arithmetic or the limit of the physical pin.\",\n  \"status\": \"PASS\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "id": "2396",
+      "path": "computations/verification/verify_native_actual_matern_means_rank.py",
+      "sha256": "afb2dc0148f36b529cb8c19803d5f6bbdc2c03d744c2eda9e6ad0d39ab0fc971",
+      "mode": "-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_actual_matern_means_rank.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2396",
+      "path": "computations/verification/verify_native_actual_matern_means_rank.py",
+      "sha256": "afb2dc0148f36b529cb8c19803d5f6bbdc2c03d744c2eda9e6ad0d39ab0fc971",
+      "mode": "-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_actual_matern_means_rank.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2396",
+      "path": "computations/verification/verify_native_actual_matern_means_rank.py",
+      "sha256": "afb2dc0148f36b529cb8c19803d5f6bbdc2c03d744c2eda9e6ad0d39ab0fc971",
+      "mode": "env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_actual_matern_means_rank.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2396",
+      "path": "computations/verification/verify_native_actual_matern_means_rank.py",
+      "sha256": "afb2dc0148f36b529cb8c19803d5f6bbdc2c03d744c2eda9e6ad0d39ab0fc971",
+      "mode": "env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_actual_matern_means_rank.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2396",
+      "path": "computations/verification/verify_native_actual_matern_means_rank.py",
+      "sha256": "afb2dc0148f36b529cb8c19803d5f6bbdc2c03d744c2eda9e6ad0d39ab0fc971",
+      "mode": "import-optimized",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"computations/verification/verify_native_actual_matern_means_rank.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2396",
+      "path": "computations/verification/verify_native_actual_matern_means_rank.py",
+      "sha256": "afb2dc0148f36b529cb8c19803d5f6bbdc2c03d744c2eda9e6ad0d39ab0fc971",
+      "mode": "mutant",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_native_actual_matern_means_rank.py\", line 5, in <module>\n    assert False, \"injected predicate\"\n           ^^^^^\nAssertionError: injected predicate\n"
+    },
+    {
+      "id": "2396",
+      "path": "computations/verification/verify_independent_matern_exterior_and_bare_mass.py",
+      "sha256": "6f6a74e3dbaf72e3287d3bfe84658e3d7b382fc648b42a0d0d87839606f79ebe",
+      "mode": "normal",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\n  \"counts\": {\n    \"complete_block_order_sign_controls\": 40,\n    \"exact_all_width_optimality_certificates\": 150,\n    \"exact_confluent_schur_minors\": 130,\n    \"exact_primary_denominator_and_shift_controls\": 2200,\n    \"full_leading_exponent_and_all_signed_wedge_coordinates\": 85,\n    \"illegal_identical_width_readout_controls\": 3,\n    \"independent_bare_window_analytic_cdf_controls\": 28,\n    \"independent_supports_exhausted\": 690,\n    \"nonzero_sparse_exterior_polynomial_states\": 5163\n  },\n  \"scope\": \"Exact formal exterior-polynomial, frequency conductor and normalized window controls; not a computation of the true fixed-coupling limit.\",\n  \"status\": \"PASS\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "id": "2396",
+      "path": "computations/verification/verify_independent_matern_exterior_and_bare_mass.py",
+      "sha256": "6f6a74e3dbaf72e3287d3bfe84658e3d7b382fc648b42a0d0d87839606f79ebe",
+      "mode": "-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_independent_matern_exterior_and_bare_mass.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2396",
+      "path": "computations/verification/verify_independent_matern_exterior_and_bare_mass.py",
+      "sha256": "6f6a74e3dbaf72e3287d3bfe84658e3d7b382fc648b42a0d0d87839606f79ebe",
+      "mode": "-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_independent_matern_exterior_and_bare_mass.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2396",
+      "path": "computations/verification/verify_independent_matern_exterior_and_bare_mass.py",
+      "sha256": "6f6a74e3dbaf72e3287d3bfe84658e3d7b382fc648b42a0d0d87839606f79ebe",
+      "mode": "env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_independent_matern_exterior_and_bare_mass.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2396",
+      "path": "computations/verification/verify_independent_matern_exterior_and_bare_mass.py",
+      "sha256": "6f6a74e3dbaf72e3287d3bfe84658e3d7b382fc648b42a0d0d87839606f79ebe",
+      "mode": "env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_independent_matern_exterior_and_bare_mass.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2396",
+      "path": "computations/verification/verify_independent_matern_exterior_and_bare_mass.py",
+      "sha256": "6f6a74e3dbaf72e3287d3bfe84658e3d7b382fc648b42a0d0d87839606f79ebe",
+      "mode": "import-optimized",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"computations/verification/verify_independent_matern_exterior_and_bare_mass.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2396",
+      "path": "computations/verification/verify_independent_matern_exterior_and_bare_mass.py",
+      "sha256": "6f6a74e3dbaf72e3287d3bfe84658e3d7b382fc648b42a0d0d87839606f79ebe",
+      "mode": "mutant",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_independent_matern_exterior_and_bare_mass.py\", line 5, in <module>\n    assert False, \"injected predicate\"\n           ^^^^^\nAssertionError: injected predicate\n"
+    },
+    {
+      "id": "2396",
+      "path": "formalization/Bgs/NativeActualMaternMeansRankFinite.lean",
+      "sha256": "88a6c6946ab2be5f25dba82c9f42e18f811ded04a53e81ef50369d294b84cc15",
+      "mode": "lean",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "'Bgs.NativeActualMaternMeansRank.exchange' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeActualMaternMeansRank.strictRearrangement' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeActualMaternMeansRank.monomialRecovery' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeActualMaternMeansRank.confluentTwo' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeActualMaternMeansRank.confluentThree' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeActualMaternMeansRank.baselineKernelIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeActualMaternMeansRank.duplicateDerivativeFail' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeActualMaternMeansRank.sparseSecondZero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeActualMaternMeansRank.positiveKernelScaleSharpFactor' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeActualMaternMeansRank.bareBenchmarkGap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeActualMaternMeansRank.pairGridPositive' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "id": "2397",
+      "path": "computations/verification/verify_analytic_single_exterior_positive_energy_pin.py",
+      "sha256": "8ed973f49157c99ad513e756b93f1d6a99a7b33162eba24ec496df4b42246377",
+      "mode": "normal",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\"canonical_parseval\": 12, \"complex_energy\": 81, \"exterior_gram\": 27, \"finite_smallest_exterior_gram_ratio\": 4.446536618831161e-05, \"positive_mean_separation\": 6}\n",
+      "stderr": ""
+    },
+    {
+      "id": "2397",
+      "path": "computations/verification/verify_analytic_single_exterior_positive_energy_pin.py",
+      "sha256": "8ed973f49157c99ad513e756b93f1d6a99a7b33162eba24ec496df4b42246377",
+      "mode": "-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_analytic_single_exterior_positive_energy_pin.py\", line 4, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2397",
+      "path": "computations/verification/verify_analytic_single_exterior_positive_energy_pin.py",
+      "sha256": "8ed973f49157c99ad513e756b93f1d6a99a7b33162eba24ec496df4b42246377",
+      "mode": "-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_analytic_single_exterior_positive_energy_pin.py\", line 4, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2397",
+      "path": "computations/verification/verify_analytic_single_exterior_positive_energy_pin.py",
+      "sha256": "8ed973f49157c99ad513e756b93f1d6a99a7b33162eba24ec496df4b42246377",
+      "mode": "env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_analytic_single_exterior_positive_energy_pin.py\", line 4, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2397",
+      "path": "computations/verification/verify_analytic_single_exterior_positive_energy_pin.py",
+      "sha256": "8ed973f49157c99ad513e756b93f1d6a99a7b33162eba24ec496df4b42246377",
+      "mode": "env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_analytic_single_exterior_positive_energy_pin.py\", line 4, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2397",
+      "path": "computations/verification/verify_analytic_single_exterior_positive_energy_pin.py",
+      "sha256": "8ed973f49157c99ad513e756b93f1d6a99a7b33162eba24ec496df4b42246377",
+      "mode": "import-optimized",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"computations/verification/verify_analytic_single_exterior_positive_energy_pin.py\", line 4, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "id": "2397",
+      "path": "computations/verification/verify_analytic_single_exterior_positive_energy_pin.py",
+      "sha256": "8ed973f49157c99ad513e756b93f1d6a99a7b33162eba24ec496df4b42246377",
+      "mode": "mutant",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_analytic_single_exterior_positive_energy_pin.py\", line 5, in <module>\n    assert False, \"injected predicate\"\n           ^^^^^\nAssertionError: injected predicate\n"
+    },
+    {
+      "id": "2397",
+      "path": "formalization/Bgs/AnalyticSingleExteriorEnergyPinFinite.lean",
+      "sha256": "29fc73310f06ad83534e1c763dcb74fb4ba3e8ace469637684dd1b99bc7ad4c8",
+      "mode": "lean",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "'AnalyticSingleExteriorEnergyPinFinite.no_positive_excess' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AnalyticSingleExteriorEnergyPinFinite.two_cell_saturation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AnalyticSingleExteriorEnergyPinFinite.weighted_no_excess' depends on axioms: [propext, Quot.sound]\n'AnalyticSingleExteriorEnergyPinFinite.weighted_norm_add' depends on axioms: [propext, Quot.sound]\n",
+      "stderr": ""
+    }
+  ]
+}

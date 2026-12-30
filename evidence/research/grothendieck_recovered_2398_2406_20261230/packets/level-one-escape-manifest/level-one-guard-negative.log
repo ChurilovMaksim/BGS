@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/2405303300ef/fundamental-route/verify_unmarked_level_one_echo_escape.py", line 123, in <module>
+    verify_case([1],2,2,1,mutate=True)
+  File "/workspace/scratch/2405303300ef/fundamental-route/verify_unmarked_level_one_echo_escape.py", line 26, in verify_case
+    assert 2*K*len(pairs)>=n-K+int(mutate), "positive lag count / deliberate mutation"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: positive lag count / deliberate mutation

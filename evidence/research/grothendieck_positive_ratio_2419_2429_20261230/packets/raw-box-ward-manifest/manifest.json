@@ -1,0 +1,23 @@
+{
+  "base": "89af9749eaa746e98c307ab15759389e6ec14bcd",
+  "purpose": "Actual raw box complete maximal period self-feedback (including split joins), earlier-only current and pair, exact tail constraints, pressure matched Ward, all strictly earlier macro two-single raw profile; no native BGS closure",
+  "sha256": {
+    "native_raw_box_ward_self_feedback_and_earlier_current.md": "0666e808dac2c95de6214c78acc8565cd0dd1a50da55ef66806ad25e42b862f1",
+    "NativeRawBoxWardCompleteSelfFeedbackFinite.lean": "2f680d2956601c944a04e30a1866788ca792d35b3365305d980fb1c30aa91eb9",
+    "verify_native_raw_box_ward_complete_self_feedback.py": "97ff0aa3e2ffb9fd89a11506bef3c0beaf3bf531bb35986cc02b8d6304d5fe9b",
+    "raw-box-ward-finite.json": "718085132aa09d3a8073ed17795ef413c11a1bb72091875a534744233e4e8402",
+    "raw-box-ward-lean.txt": "f1386010fbab7bc06bb7838ae760805480e60424204b9b460574f78cf9ed75ca",
+    "raw-box-ward-guard.txt": "d02d4f73eaff707dbfe35d8889ed324332ddc81d9e116d43f8e1fa7629b8300a"
+  },
+  "independent_reviews": {
+    "groth-next/audit_raw_box_ward_self_feedback_and_earlier_current.md": "d8ff968b3399fa32f68651ea7eb190bad78bf1f54da779d22b9bdd50a1481109"
+  },
+  "dependencies": [
+    "BGS-TRACE-1220",
+    "BGS-TRACE-1221",
+    "BGS-TRACE-1224",
+    "BGS-TRACE-1225",
+    "BGS-TRACE-1218",
+    "native_exact_triangular_matched_ward_and_two_single_feedback.md"
+  ]
+}

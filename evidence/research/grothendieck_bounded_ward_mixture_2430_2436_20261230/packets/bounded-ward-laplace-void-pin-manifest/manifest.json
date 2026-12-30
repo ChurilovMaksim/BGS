@@ -1,0 +1,32 @@
+{
+  "adverse_rejections": 4,
+  "base": "89af9749eaa746e98c307ab15759389e6ec14bcd",
+  "claim_title": "Entirely bounded weak-Sine2 criterion from one Laplace or void upper pin and bounded marked Ward",
+  "external_input": "EXT-SOSH-2000 arXiv:math/0002099v4 §1 Theorem 3 and eq.1.35–1.36 printed p13/PDF index12, Janossy interpretation p14",
+  "files": {
+    "BoundedWardLaplaceVoidPinFinite.lean": "21fbbc40d6d930cef7ee0bce76a88741232af5e99ae9d84cfc940ce72cd6a3da",
+    "bounded_ward_laplace_void_pin_adverse.txt": "804ada5ededeb1f363eb269f989dabc9e430cd169b89527d0536c3ad6fd5155d",
+    "bounded_ward_laplace_void_pin_checks.json": "44d3ce415ad228e785b724e395b42ad2bb0a80878431151d299b0c961f67e086",
+    "bounded_ward_laplace_void_pin_checks_opt.json": "44d3ce415ad228e785b724e395b42ad2bb0a80878431151d299b0c961f67e086",
+    "bounded_ward_laplace_void_pin_lean.txt": "da1407a97aa6809d5d4d972e3f065200c243a1bccbdd901d6d0ff06bfd32cd2b",
+    "native_bounded_ward_one_laplace_or_void_upper_pin.md": "32f8896e3f22f2f3c257042cfc4e8c8b49aabe92b44f9452f91ab6f3dcfa4ff0",
+    "verify_bounded_ward_laplace_void_pin.py": "9808a13d92fb3de073ea6a1596b9a55fc5a21a986b28ca8ea3b28bd9df8a9bf2",
+    "verify_native_screened_ward_loop.py": "116d8fdf8bb2701444593dfbc3de52a8b30e93abb34ae6c8c04188ed8742702e"
+  },
+  "finite_counts": {
+    "convex": 24,
+    "duality": 12,
+    "janossy": 18,
+    "mixture": 8,
+    "sylvester": 1200,
+    "void_event_cases": 16720
+  },
+  "independent_review": {
+    "path": "inverse-global/audit_bounded_ward_one_laplace_or_void_upper_pin.md",
+    "sha256": "2cbd9724d1a654dc3ff35d0e506cdc98bd477b65adece36c945a55112e16a676"
+  },
+  "lean": "4.33.1 (5 core kernels, only propext Classical.choice Quot.sound)",
+  "normal_optimized_identical": true,
+  "scope": "Conditional single bounded pin, no actual native upper evaluation",
+  "source": "native_bounded_ward_one_laplace_or_void_upper_pin.md"
+}

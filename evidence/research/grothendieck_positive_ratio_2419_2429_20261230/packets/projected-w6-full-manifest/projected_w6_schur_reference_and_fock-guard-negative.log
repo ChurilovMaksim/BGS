@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/2405303300ef/dimension-global/verify_projected_w6_schur_reference_and_fock.py", line 211, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/workspace/scratch/2405303300ef/dimension-global/verify_projected_w6_schur_reference_and_fock.py", line 207, in main
+    assert frobenius((3,2,1))[1][0]<2, 'corrupted leg cutoff (length 3 has leg 2)'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: corrupted leg cutoff (length 3 has leg 2)

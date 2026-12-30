@@ -42,12 +42,9 @@ jobs:
       - name: Validate maintained text bytes before computation
         run: python computations/verification/text_control_audit.py
 
-  computation:
+  computation-preflight:
     needs: [scientific-registry, repository-structure]
     runs-on: ubuntu-latest
-    # The complete verifier/replay suite has grown substantially. The outer
-    # job budget allows all checks to finish on slower runners; per-verifier
-    # timeouts, command list and failure conditions are unchanged.
     timeout-minutes: 360
     env:
       OPENBLAS_NUM_THREADS: '1'
@@ -57,22 +54,82 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.13'
-      - name: Install dependencies and build all C++ verifiers
+      - name: Install dependencies
         run: |
           python -m pip install -r requirements.txt
           sudo apt-get update
           sudo apt-get install -y libboost-dev
-          cmake -S . -B "$RUNNER_TEMP/bgs-build" -DCMAKE_BUILD_TYPE=Release
-          cmake --build "$RUNNER_TEMP/bgs-build" -j2
-      - name: Compile and execute every maintained Python and C++ verifier
+      - name: Compile maintained Python and run maintenance unit tests
         run: |
           # SyntaxWarning is an error for all code except the registered, byte-identical frozen
           # evidence packet files (computations/maintenance/frozen_evidence_packets.json), which must still compile.
+          python computations/maintenance/explicit_replay_receipt.py --start "$RUNNER_TEMP/computation-preflight-source.json"
           python computations/maintenance/frozen_packets.py --check
           python computations/maintenance/frozen_packets.py --compile-check
           python -m compileall -q computations
           python -m unittest discover -s computations/maintenance/tests -v
-          python computations/maintenance/verify_workspace.py --build "$RUNNER_TEMP/bgs-build" --logs "$RUNNER_TEMP/checks" --output "$RUNNER_TEMP/workspace.json"
+          python computations/maintenance/explicit_replay_receipt.py --start "$RUNNER_TEMP/computation-preflight-source.json" --check-source
+
+  computation-workspace:
+    needs: [scientific-registry, repository-structure, computation-preflight]
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7]
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Install dependencies
+        run: |
+          python -m pip install -r requirements.txt
+          sudo apt-get update
+          sudo apt-get install -y libboost-dev
+      - name: Build all C++ verifiers on their dedicated shard
+        if: matrix.shard == 0
+        run: |
+          cmake -S . -B "$RUNNER_TEMP/bgs-build" -DCMAKE_BUILD_TYPE=Release
+          cmake --build "$RUNNER_TEMP/bgs-build" -j2
+      - name: Execute deterministic workspace shard
+        run: |
+          python computations/maintenance/verify_workspace.py --build "$RUNNER_TEMP/bgs-build" --logs "$RUNNER_TEMP/workspace-shard/checks" --output "$RUNNER_TEMP/workspace-shard/workspace.json" --shard-count 8 --shard-index ${{ matrix.shard }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          # Receipts are attempt-scoped; retry the complete workflow, not failed jobs only.
+          name: workspace-shard-${{ github.run_id }}-${{ github.run_attempt }}-${{ matrix.shard }}
+          path: ${{ runner.temp }}/workspace-shard/
+          if-no-files-found: error
+          include-hidden-files: true
+          retention-days: 7
+
+  computation-replays:
+    needs: [scientific-registry, repository-structure, computation-preflight]
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Install dependencies for the historical replay sequence
+        run: |
+          python -m pip install -r requirements.txt
+          sudo apt-get update
+          sudo apt-get install -y libboost-dev
+      - name: Preserve source provenance and replay the fixed-map supplement
+        run: |
+          mkdir -p "$RUNNER_TEMP/checks"
+          python computations/maintenance/explicit_replay_receipt.py --start "$RUNNER_TEMP/explicit-replay-before.json"
           python computations/maintenance/verify_fixed_map_supplement.py --output-dir "$RUNNER_TEMP/fixed-map-replay"
       - name: Replay half-clock geometric collision counts
         run: |
@@ -965,14 +1022,79 @@ jobs:
           set -o pipefail
           python -B computations/verification/replay_optimal_canonical_mass_threshold.py | tee "$RUNNER_TEMP/checks/optimal-canonical-mass.txt"
           python -B -OO computations/verification/replay_optimal_canonical_mass_threshold.py | cmp - "$RUNNER_TEMP/checks/optimal-canonical-mass.txt"
+      - name: Bind all replay logs and supplement after all checks passed
+        run: |
+          python computations/maintenance/explicit_replay_receipt.py --start "$RUNNER_TEMP/explicit-replay-before.json" --finish "$RUNNER_TEMP/explicit-replay-receipt.json" --logs "$RUNNER_TEMP/checks" --supplement "$RUNNER_TEMP/fixed-map-replay/verification.json"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: independent-computation-${{ github.run_id }}
+          name: explicit-replay-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            ${{ runner.temp }}/checks/
+            ${{ runner.temp }}/fixed-map-replay/verification.json
+            ${{ runner.temp }}/explicit-replay-receipt.json
+          if-no-files-found: error
+          include-hidden-files: true
+          retention-days: 7
+
+  computation:
+    # Preserve the existing required check name. It cannot be skipped when a
+    # prerequisite fails, and only a complete verified shard union may pass.
+    needs: [scientific-registry, repository-structure, computation-preflight, computation-workspace, computation-replays]
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - name: Require all computation prerequisites
+        env:
+          REGISTRY_RESULT: ${{ needs.scientific-registry.result }}
+          STRUCTURE_RESULT: ${{ needs.repository-structure.result }}
+          PREFLIGHT_RESULT: ${{ needs.computation-preflight.result }}
+          WORKSPACE_RESULT: ${{ needs.computation-workspace.result }}
+          REPLAY_RESULT: ${{ needs.computation-replays.result }}
+        run: |
+          test "$REGISTRY_RESULT" = success
+          test "$STRUCTURE_RESULT" = success
+          test "$PREFLIGHT_RESULT" = success
+          test "$WORKSPACE_RESULT" = success
+          test "$REPLAY_RESULT" = success
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Install dependencies for aggregate and explicit replays
+        run: |
+          python -m pip install -r requirements.txt
+          sudo apt-get update
+          sudo apt-get install -y libboost-dev
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: workspace-shard-${{ github.run_id }}-${{ github.run_attempt }}-*
+          path: ${{ runner.temp }}/workspace-downloads
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: explicit-replay-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/explicit-replay-download
+      - name: Validate exact complete workspace from all shard receipts
+        run: |
+          python computations/maintenance/verify_workspace.py --build "$RUNNER_TEMP/bgs-build" --logs "$RUNNER_TEMP/workspace-plan-logs" --output "$RUNNER_TEMP/workspace-plan.json" --plan-only
+          python computations/maintenance/aggregate_workspace_shards.py --plan "$RUNNER_TEMP/workspace-plan.json" --downloads "$RUNNER_TEMP/workspace-downloads" --artifact-prefix "workspace-shard-${{ github.run_id }}-${{ github.run_attempt }}-" --shard-count 8 --logs "$RUNNER_TEMP/checks" --output "$RUNNER_TEMP/workspace.json" --expected-commit "${{ github.sha }}"
+          python computations/maintenance/assemble_explicit_replays.py --download "$RUNNER_TEMP/explicit-replay-download" --logs "$RUNNER_TEMP/checks" --supplement "$RUNNER_TEMP/fixed-map-replay/verification.json" --workspace "$RUNNER_TEMP/workspace.json" --expected-commit "${{ github.sha }}"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          # Retain the historical first-attempt name; never overwrite earlier evidence on rerun.
+          name: independent-computation-${{ github.run_id }}${{ github.run_attempt != '1' && format('-attempt-{0}', github.run_attempt) || '' }}
           path: |
             ${{ runner.temp }}/checks/
             ${{ runner.temp }}/workspace.json
             ${{ runner.temp }}/fixed-map-replay/verification.json
+          if-no-files-found: error
+          include-hidden-files: true
 
   formalization:
     needs: [scientific-registry, repository-structure]

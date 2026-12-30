@@ -1,5 +1,21 @@
 # BGS research brief
 
+Lossless recovery of already independently reviewed older exact native aperture, artificial infinite-action obstruction, auxiliary Haar reflection and Brownian heat sectors, actual dimension echo and Schur condensation, physical coherent measured-history synthesis and exact shorter-prefix two-mode compression. New all-odd fixed-date diagonal return extends actual Poisson ANOVA influence and radial mask to all odd dimensions (TRACE2461). Neither all-odd W6 matched evaluation, the projected upper pin, marked Ward signed residuals, weak Sine2 nor J2 is established.
+
+The true native Poisson phase ANOVA total coordinate influence converges exactly to 2b at any fixed pair of interior radii. Its nonempty support mass is still unresolved, but the entire Bernoulli support mask asymptotically homogenizes to scalar radial damping and smaller Poisson noise, with a universal finite positive coarse-density variance bound. The actual projected upper pin, signed marked Ward residuals, weak Sine2 and J2 remain open.
+
+General stationary Hermitian DPPs now have magnetic/convolution normal form, including measurable noncanonical diagonal laws with a unique Poisson defect, and sharp conditional scalar pair and cubic rigidity on the line. Exact positive integer Blaschke/Schur reference profile and convex clock identities are separate tools. Most directly, actual bounded marked Ward residuals reduce to fixed signed combinations of complete projected unmatched positive ratios at one radial pair per test. The actual signed combinations and first triangular projected upper remain open; no native DPP law or BGS is claimed.
+
+Bounded positive marked Ward residuals alone classify every weak limit as a density mixture of Sine2 without prelimit count or energy hypotheses. A single positive moment, or one bounded Laplace/void or first projected unmatched upper, pins that mixture to unit density. Full projected unmatched tests have a deterministic exponential degree tail and a uniform model-space DPP dressing compares actual weak laws. The actual marked residuals and single upper pin remain open, as does the literal Sine2 law and J2.
+
+A bounded positive full weak-law criterion uses one fixed pair of actual interior determinant radii. All fixed multishift projected native W6 matched contributions now equal the complete finite CUE references, including correlated repeats and the infinite total-degree tail. The actual complete aggregated projected unmatched terms remain the missing mechanism. Genuine raw-box feedback, positive cubic partial-trace transfer and new marked Ward criteria sharpen the direct native target; Sine2 and J2 remain open.
+
+The complete actual signed calendar cannot be removed in total variation. Positive fixed-fraction trace cap gives microscopic pair compactness. Exact low-prefix nonnative obstructions, screened dipole Ward criterion and combined native cubic Poisson/triangular matched identities isolate the outstanding full signed residual. Fixed-window Sine2 and the literal canonical signed limit remain open.
+
+Unconditional literal fixed-coupling mesoscopic Haar obstructions, complete actual Heisenberg pulse path-law profile decomposition, weak-law discriminant costs, all-clock varying-coupling pair collapse and syndetic native Pell trace echoes. Fixed-window Sine₂ and the unmasked canonical signed limit remain open.
+
+Recovered exact independently reviewed Hilbert packet: full-symbol physical pressure bounds, positive exterior mean/variance Pareto frontier, one external physical experiment pins every real weak law and entire canonical energy under the stated averaged premises, complex spectral transport, central sparse excision, conditional strip/Hardy drift, and actual Matérn arithmetic rank. Neither original full BGS nor signed J₂ is closed.
+
 30 December: actual disjoint physical Bell monitors admit uniform order control, a convergent normalized grand series and a relative square-root block-count law at fixed Heisenberg clocks. Historical determinant and crossover results are credited; no unmeasured local law follows.
 
 

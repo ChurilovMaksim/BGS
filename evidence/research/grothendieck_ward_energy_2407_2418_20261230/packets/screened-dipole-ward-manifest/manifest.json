@@ -1,0 +1,35 @@
+{
+  "adverse_rejections": 8,
+  "base": "89af9749eaa746e98c307ab15759389e6ec14bcd",
+  "claim_title": "Screened dipole Ward identifies full canonical DLR equilibrium and weak Sine₂ law",
+  "external_inputs": [
+    "TRACE1576/1577 KMD Assumption 1.2 and Theorem 1.3, arXiv:1703.02349v2",
+    "TRACE1963 for scope of phase-family identity"
+  ],
+  "files": {
+    "ScreenedDipoleWardFinite.lean": "7b2c1a78feebe6b129620ceff66ce387e846f9272246b43aa5767b3c8196dc4e",
+    "screened_dipole_ward_adverse.txt": "c780a109c39989841e2ef58c5e9638a6f35f1b81a8f73efd3a200fa3a8dfe0f6",
+    "screened_dipole_ward_checks.json": "7971caa34f60ba21df6343f3996d63cdb03c8b3970286a4900f0575298d164f3",
+    "screened_dipole_ward_checks_opt.json": "7971caa34f60ba21df6343f3996d63cdb03c8b3970286a4900f0575298d164f3",
+    "screened_dipole_ward_full_dlr_and_weak_sine.md": "2b5cdcac976aec0cdf311f7d15df3ce06c4ad25c59d7a6fa324e8cd392021619",
+    "screened_dipole_ward_lean.txt": "70d38eee036585af4cd18c2d9cc2d0257a98ca39f865f0494d60174bcba6e5c0",
+    "verify_screened_dipole_ward.py": "79f171964767abfbcd8991d71c7ea14b775f1d205d8cf42240aded1e378aa645"
+  },
+  "finite_counts": {
+    "collision_patterns": 4192,
+    "continuum": 12,
+    "crystal": 1,
+    "dipole_rows": 7796,
+    "reciprocal": 1700,
+    "reservoir_pairs": 45833,
+    "tail": 2500
+  },
+  "independent_review": {
+    "path": "groth-next/audit_screened_dipole_ward_full_dlr.md",
+    "sha256": "ea1f5dfbd96733743c2b1ba478671d16a221ef3ef0e5fdaf75c95db0ee4853b5"
+  },
+  "lean": "4.33.1 (9 core kernels, only propext Classical.choice Quot.sound)",
+  "normal_optimized_identical": true,
+  "scope": "Conditional deterministic one-origin criterion; no native Ward estimate or BGS closure",
+  "source": "screened_dipole_ward_full_dlr_and_weak_sine.md"
+}

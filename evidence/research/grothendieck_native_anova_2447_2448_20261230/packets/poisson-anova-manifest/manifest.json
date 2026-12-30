@@ -1,0 +1,34 @@
+{
+  "files": {
+    "NativePoissonAnovaInfluenceFinite.lean": "f00c3a34fc8598488d9630c08b583c2536f811d062b515f3bd9aa39563ae961f",
+    "independent_poisson_anova_influence_mask_and_coarse_density_audit.md": "900c0aced968e62392dad389887dba878d651bc8704a699de7102ab58a74e23d",
+    "native_poisson_phase_mask_radial_homogenization_and_density_stability.md": "f00bb32d48e68cb74fbbd0fbb71feecb62c95f0729982e5fe0b68655d1d2c7a0",
+    "native_positive_ratio_poisson_phase_anova_and_exact_influence.md": "abc478823db80ace28dd5fc0d2db6b5eb42b88c47d9b7fcc9c8c99d857b6c49e",
+    "poisson-anova-finite.json": "5854baa736565253be2881a647ca2d1fda7a649209249cb6a6d8b3ce921ef357",
+    "poisson-anova-guard--O.txt": "c766d7f88ac4c428f3f4565d6df5e38129b62184cbaced663e4be070fadfede0",
+    "poisson-anova-guard--OO.txt": "c766d7f88ac4c428f3f4565d6df5e38129b62184cbaced663e4be070fadfede0",
+    "poisson-anova-guard-env.txt": "c766d7f88ac4c428f3f4565d6df5e38129b62184cbaced663e4be070fadfede0",
+    "poisson-anova-guard.txt": "00b904c981bb86e94ba0622f1e468cc9ba77f5d881c58579276bd05613c4898a",
+    "poisson-anova-lean.txt": "44fe53bfe1d908d461adfaf4d3985e7482a0839a8e355267dd31d5cb09c198bd",
+    "verify_native_poisson_anova_influence.py": "849eaaaddc2529f51b2f14c35b0ca5acd9fcff5be46bd06b48c1be3791f7fa9d"
+  },
+  "finite": {
+    "coarse_holomorphic_mean": 384,
+    "coarse_variance_bound": 8,
+    "determinant_singleton": 800,
+    "exact_mask": 400,
+    "exact_recession": 1331,
+    "exact_schur_gaps": 3420,
+    "full_mask_finite_direction": 320,
+    "mobius_and_scaled": 1100,
+    "terminal_influence_bounds": 10,
+    "wrong_equal_variance_rejected": 220
+  },
+  "lean_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "Joint evidence for two actual native Poisson ANOVA packages. Exact I_N->2b; uniform mask-to-scalar radial homogenization and universal finite coarse density variance. No single unmatched upper pin or BGS/J2 closure.",
+  "status": "analytic independent PASS (exact final sources), finite PASS, 9 exact Lean scalar kernels, optimization guards PASS"
+}

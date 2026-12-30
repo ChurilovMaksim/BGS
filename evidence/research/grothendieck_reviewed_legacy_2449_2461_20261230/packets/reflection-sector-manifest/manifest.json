@@ -1,0 +1,22 @@
+{
+  "scope": "Auxiliary tilted exact Haar reflection chain, finite complete post-Heisenberg two-particle/two-hole character sector and sharp canonical relaxation. No native stationarity or BGS closure.",
+  "external": {
+    "authors": "Metcalfe–O’Connell–Warren",
+    "doi": "10.1214/08-AIHP305",
+    "source": "https://maths.ucd.ie/~noconnell/pubs/mow09.pdf",
+    "locator": "Section 5 Eq.23 printed 1180/PDF 16, normalization 1181/PDF17, proof Prop2.1 multiplier 1183/PDF19; Weyl character formula and ordinary Haar character orthogonality also standard."
+  },
+  "files": {
+    "groth-next/reflection/guard-OO.txt": "03bd5f28966e60449d03916f8cb0a903d07db5c59368cc3e65992b978b720f04",
+    "groth-next/reflection/verify_reflection_pair_sector.py": "b29509988b7bfa2323a0437a6520c8c82b361ebd5bfc1e2d6b03326dd6ec8d58",
+    "groth-next/reflection/guard-env.txt": "03bd5f28966e60449d03916f8cb0a903d07db5c59368cc3e65992b978b720f04",
+    "groth-next/reflection/NativeReflectionFermionSectorFinite.lean": "92c4525d7c0cf965465d2123210207c9df05cc186c1d84aa36e17284ca5e2275",
+    "groth-next/reflection/lean.txt": "fe7f9d6b1f24499386a08da60838579d53459b766f786572d72b1cc24de139ba",
+    "groth-next/reflection/guard-O.txt": "03bd5f28966e60449d03916f8cb0a903d07db5c59368cc3e65992b978b720f04",
+    "groth-next/reflection/finite.txt": "1bb0ae8cbcc8f2dbe21238ec2cbaf52c798f5f6f1636be7c598c039d9c64009b",
+    "groth-next/reflection/native_postheisenberg_pair_fermionic_reflection_relaxation.md": "1af265952abb1ef48e655cd12e18d934b2277b9e1fbccf45f3351631911fcc63",
+    "spectral-global/audit_postheisenberg_pair_fermionic_reflection_relaxation.md": "f8b3e14efd1c3674d0c9b935c8e2616ae50d10ed955898baa5dfbab42fd4ecb6"
+  },
+  "finite": "56 finite-field alternant, 7120 sign, 16626 rational gap, 5542 exact dimension quotient; 4 continuum checks and 4 numerical edge ratios",
+  "lean": "Lean 4.33.1: 8 explicitly finite algebraic kernels, no analytic theorem formalization; 3 expected fail-closed guards"
+}

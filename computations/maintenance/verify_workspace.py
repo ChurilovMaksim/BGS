@@ -24,6 +24,7 @@ import time
 import tempfile
 
 from workspace_sources import git_root, read_manifest, validate
+from workspace_sharding import digest as plan_digest, make_plan, owner
 
 ROOT=Path(__file__).resolve().parents[2]
 
@@ -253,6 +254,89 @@ HILBERT_STANDALONE_CHECKS = frozenset({
 # Keep this explicit: other top-level programs may be library fragments or heavy
 # generators and must not enter default CI solely from lexical heuristics.
 REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
+    'verify_native_rank_linear_heisenberg_aperture',
+    'verify_infinite_tower_lacunary_phase_obstructions',
+    'verify_infinite_tower_full_marked_repeat_cap',
+    'verify_reflection_pair_sector',
+    'verify_all_order_fermion_sector',
+    'verify_dimension_secular_rotation',
+    'verify_schur_partition_condensation',
+    'verify_native_coherent_history_reversibility_frame',
+    'verify_native_temporal_bell_cycle_cut',
+    'verify_native_simultaneous_temporal_bond',
+    'verify_native_strictly_shorter_two_mode_compression',
+    'verify_native_high_clock_two_particle_hole_heat',
+    'verify_native_all_odd_fixed_return_scope',
+    'verify_native_poisson_anova_influence',
+    'verify_translation_invariant_dpp_cubic_ward',
+    'verify_stationary_dpp_magnetic_gauge',
+    'verify_stationary_operator_dpp_continuous_gauge',
+    'verify_stationary_hermitian_diagonal_poisson',
+    'verify_explicit_blaschke_profile_and_integer_products',
+    'verify_positive_ratio_matched_compensation',
+    'verify_native_positive_integer_blaschke_ward',
+    'verify_native_integer_schur_zero_atom_sine_edge',
+    'verify_marked_ward_fixed_ratio_unmatched',
+    'verify_paired_height_ward_localization',
+    'verify_bounded_ward_mixture_pair_pin',
+    'verify_bounded_degree_unmatched_tail',
+    'verify_model_space_dpp_dressing',
+    'verify_bounded_ward_cubic_dc_pin',
+    'verify_bounded_ward_laplace_void_pin',
+    'verify_bounded_ward_projected_positive_ratio_pin',
+    'verify_blaschke_single_radius_criterion',
+    'verify_positive_interior_ratio_criterion',
+    'verify_projected_positive_ratio',
+    'verify_projected_w6_schur_reference_and_fock',
+    'verify_native_raw_box_ward_complete_self_feedback',
+    'verify_native_positive_cubic_palm_partial_trace',
+    'verify_native_static_exterior_partial_trace_cubic_cap',
+    'verify_positive_poisson_screened_ward',
+    'verify_native_weighted_poisson_ward_bilinears',
+    'verify_native_all_higher_positive_poisson_moments_invisible',
+    'verify_complete_signed_long_imbalance_calendars',
+    'verify_canonical_signed_calendar_variation_floor',
+    'verify_every_plateau_test_forced_variation',
+    'verify_log_count_energy_and_defect_budget',
+    'verify_canonical_energy_pair_transfer',
+    'verify_subheisenberg_soft_energy_compactness',
+    'verify_exact_low_trace_surgery',
+    'verify_native_subheisenberg_query_indistinguishability',
+    'verify_screened_dipole_ward',
+    'verify_native_screened_ward_loop',
+    'verify_native_cubic_ward_poisson',
+    'verify_native_triangular_matched_ward_feedback',
+    'verify_heisenberg_pulse_concentration_peeling',
+    'verify_punctured_ramp_dc_and_superband',
+    'verify_complete_heisenberg_profiles',
+    'verify_dimension_echo_mesoscopic',
+    'verify_unmarked_level_one_echo_escape',
+    'verify_density_one_pair_collapse_and_literal_composite_excess',
+    'verify_sharp_discriminant_count_energy',
+    'verify_dc_superreciprocal_cost',
+    'verify_syndetic_odd_dimension_pell_echoes',
+    'independent_strip_hardy',
+    'independent_strip_lattice_green_hardy',
+    'verify_analytic_mixture_pin',
+    'verify_analytic_physical_ergodic_mixture_pin',
+    'verify_analytic_single_exterior_positive_energy_pin',
+    'verify_conditional_strip_hardy',
+    'verify_independent_central_charge_fiber_observer',
+    'verify_independent_complex_spectral_transport',
+    'verify_independent_exterior_pareto',
+    'verify_independent_full_symbol_pressure',
+    'verify_independent_matern_exterior_and_bare_mass',
+    'verify_independent_positive_physical_windows',
+    'verify_independent_sharp_exterior_coupling',
+    'verify_native_actual_matern_means_rank',
+    'verify_native_central_sparse_encounter',
+    'verify_native_complex_spectral_transport',
+    'verify_native_full_symbol_pressure_enclosure',
+    'verify_native_one_positive_mean_defect',
+    'verify_native_positive_physical_coupling_windows',
+    'verify_native_sharp_exterior_coupling_pin',
+    'verify_native_single_exterior_window_frontier',
+    'verify_positive_excess_common_bulk',
     'independent_complete_physical_current',
     'independent_correlated_drift_and_lattice_tails',
     'independent_macrotagged_defect',
@@ -1020,7 +1104,19 @@ def main() -> None:
                         help='Record but do not reject a dirty initial Git worktree.')
     parser.add_argument('--only',action='append',default=[],
                         help='Run only named checks; repeat for a focused verification group.')
+    parser.add_argument('--shard-count',type=int)
+    parser.add_argument('--shard-index',type=int)
+    parser.add_argument('--plan-only',action='store_true',
+                        help='Write the complete portable invocation plan, NOT a verification receipt.')
     args=parser.parse_args()
+    sharded=args.shard_count is not None or args.shard_index is not None
+    if sharded and (args.shard_count is None or args.shard_index is None
+                    or args.shard_count < 1 or not 0 <= args.shard_index < args.shard_count):
+        parser.error('Supply a positive shard count and an in-range shard index together.')
+    if (sharded or args.plan_only) and args.only:
+        parser.error('A complete plan or shard cannot be combined with --only.')
+    if sharded and args.plan_only:
+        parser.error('--plan-only does not execute a shard.')
     if args.workers<1:parser.error('--workers must be positive')
     archive_mode=args.archive_manifest is not None
     if archive_mode and git_root(ROOT):
@@ -1197,6 +1293,36 @@ def main() -> None:
         # 8 is the ND.10 radius-eight certificate radius.
         if p.stem=='resonance_complex_replay':cmd+=['8']
         items.append(('cpp_'+p.stem,cmd,p))
+    # Define the two dependent commands once, for both complete and sharded execution.
+    dependencies=[]
+    if not args.only:
+        if deferred_checker is None or not extremal_producer:
+            parser.error('A required certificate producer/checker is missing.')
+        cmd=[sys.executable,str(deferred_checker),str(resonance_certificate),
+             '--output',str(certificate_directory/'resonance_certificate_replay.json')]
+        dependencies.append((('check_resonance_certificate',cmd,deferred_checker),
+                             'resonance_nondegeneracy_certificate',resonance_certificate))
+        source=ROOT/'computations/cpp/extremal_resonance_replay.cpp'
+        dependencies.append((('extremal_independent_replay',
+                             [str(args.build/'extremal_resonance_replay'),str(extremal_replay)],source),
+                             'extremal_resonance',extremal_replay))
+    anchors={'root':str(ROOT),'build':str(args.build),'logs':str(args.logs),
+             'certificates':str(certificate_directory),'python':sys.executable}
+    complete_plan=make_plan(items,dependencies,anchors)
+    complete_plan_sha256=plan_digest(complete_plan)
+    if args.plan_only:
+        args.output.parent.mkdir(parents=True,exist_ok=True)
+        args.output.write_text(json.dumps({'kind':'workspace-plan-only-not-verification',
+            'input_commit':input_commit,'source_manifest':source_manifest_before,
+            'source_tree_sha256':source_tree_sha256_before,'plan':complete_plan,
+            'complete_plan_sha256':complete_plan_sha256},indent=2)+'\n')
+        return
+    if sharded:
+        items=[item for item in items if owner(item[0],args.shard_count)==args.shard_index]
+        dependencies=[entry for entry in dependencies if
+                      owner(entry[0][0],args.shard_count,entry[1])==args.shard_index]
+    selection=({'mode':'workspace-shard','index':args.shard_index,'count':args.shard_count}
+               if sharded else args.only or 'complete Python/C++ surface')
     if args.only:
         missing=set(args.only)-{item[0] for item in items}
         if missing:parser.error('Unknown checks: '+', '.join(sorted(missing)))
@@ -1277,23 +1403,11 @@ def main() -> None:
     with progress_path.open('x', encoding='utf-8') as progress:
         progress_event(progress, 'run_started', input_commit=input_commit,
                        source_tree_sha256=source_tree_sha256_before,
-                       selection=args.only or 'complete Python/C++ surface',
+                       selection=selection,
                        workers=args.workers, checks=[item[0] for item in items])
         rows=collect_checks(items,check,args.workers,progress)
-        if not args.only and (deferred_checker is None or not extremal_producer):
-            progress_event(progress, 'runner_error', detail='A required certificate producer/checker is missing.')
-            raise SystemExit('A required certificate producer/checker is missing.')
-        if not args.only:
-            cmd=[sys.executable,str(deferred_checker),str(resonance_certificate),
-                 '--output',str(certificate_directory/'resonance_certificate_replay.json')]
-            rows.append(dependent_replay(('check_resonance_certificate',cmd,deferred_checker),
-                                         'resonance_nondegeneracy_certificate',resonance_certificate,
-                                         rows,check,args.logs))
-            progress_event(progress, 'check_completed', index=len(rows)-1, row=rows[-1])
-            source=ROOT/'computations/cpp/extremal_resonance_replay.cpp'
-            rows.append(dependent_replay(('extremal_independent_replay',
-                               [str(args.build/'extremal_resonance_replay'),str(extremal_replay)],source),
-                               'extremal_resonance',extremal_replay,rows,check,args.logs))
+        for item,producer,artifact in dependencies:
+            rows.append(dependent_replay(item,producer,artifact,rows,check,args.logs))
             progress_event(progress, 'check_completed', index=len(rows)-1, row=rows[-1])
     source_error=None
     try:
@@ -1339,7 +1453,9 @@ def main() -> None:
           'progress_receipt':str(progress_path),
           'progress_receipt_sha256':sha256(progress_path),
           'progress_receipt_scope':'Partial/completed check and source events only; final receipt and process exit remain mandatory.',
-          'selection':args.only or 'complete Python/C++ surface',
+          'selection':selection,
+          'complete_plan_sha256':complete_plan_sha256,
+          'path_anchors':anchors,
           'python_assertions':'Child PYTHONOPTIMIZE=0; verifier assert statements enabled.',
           'cpp_build_provenance':'Prebuilt executable hashes are recorded; this runner does not establish source-to-binary correspondence.',
           'passed':sum(r['exit_code']==0 for r in rows),'total':len(rows),

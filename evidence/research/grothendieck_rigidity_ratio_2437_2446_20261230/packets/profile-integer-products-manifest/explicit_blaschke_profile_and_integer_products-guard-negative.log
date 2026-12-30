@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/2405303300ef/dimension-global/verify_explicit_blaschke_profile_and_integer_products.py", line 161, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/workspace/scratch/2405303300ef/dimension-global/verify_explicit_blaschke_profile_and_integer_products.py", line 157, in main
+    assert sum(T**(2*j) for j in range(min(m,n)))==sum(T**(2*j) for j in range(min(m,n)-1)), 'corrupted hook degree cutoff'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: corrupted hook degree cutoff

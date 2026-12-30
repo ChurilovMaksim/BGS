@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2323 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2386.**
-Доказано в заявленном объёме: 2252; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**2398 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2461.**
+Доказано в заявленном объёме: 2327; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,22 +128,22 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
-| [BGS-TRACE-2386](mathematics/fixed-map/registration_trace_2386.md) | Exact passive decimated Abel datum pins the full sparse physical spectral flow but cannot be stably inverted | proved |
-| [BGS-TRACE-2385](mathematics/fixed-map/registration_trace_2385.md) | Full macro-tagged higher correlation defect cone with exact native short spectra | proved |
-| [BGS-TRACE-2384](mathematics/fixed-map/registration_trace_2384.md) | Separate positive and negative macro-tagged drift tails and conditional variance for joint one-origin limits | proved |
-| [BGS-TRACE-2383](mathematics/fixed-map/registration_trace_2383.md) | Full physical canonical current deficit and two-sided coupling stability at shrinking scales | proved |
-| [BGS-TRACE-2382](mathematics/fixed-map/registration_trace_2382.md) | Complete first-missing-order correlation cones and a sharp cubic Schur frontier under exact native-prefix comparisons | proved |
-| [BGS-TRACE-2381](mathematics/fixed-map/registration_trace_2381.md) | Shrinking central-charge bounds and the critical Gaussian envelope for actual fixed-kick signed Heisenberg traces | proved |
-| [BGS-TRACE-2380](mathematics/fixed-map/registration_trace_2380.md) | Complete positive-autocorrelation cone of quadratic defects at arbitrary stationary background and a strict pentagon obstruction | proved |
-| [BGS-TRACE-2379](mathematics/fixed-map/registration_trace_2379.md) | Full nonergodic secular law freedom under the exact native logarithmic spectrum, determinant and near-maximal band energy | proved |
-| [BGS-TRACE-2378](mathematics/fixed-map/registration_trace_2378.md) | One calibrated resonant Heisenberg scalar detects the full quadratic occupation defect and all punctured tests can miss it | proved |
-| [BGS-TRACE-2377](mathematics/fixed-map/registration_trace_2377.md) | Strict physical signed canonical charge cutoff from one-dimensional pressure and its small-charge curvature | proved |
-| [BGS-TRACE-2376](mathematics/fixed-map/registration_trace_2376.md) | Actual fixed-kick entropy upper spectrum for the complete signed coherent occupation charges | proved |
-| [BGS-TRACE-2375](mathematics/fixed-map/registration_trace_2375.md) | Complete joint one-origin classification of macroscopic origin, point process and invariant secular field | proved |
-| [BGS-TRACE-2374](mathematics/fixed-map/registration_trace_2374.md) | Complete conditional Jensen realization of unrestricted secular center-width laws under one uniform origin | proved |
-| [BGS-TRACE-2373](mathematics/fixed-map/registration_trace_2373.md) | Sharp sparse-label threshold at the unchanged native spectrum, preserving all clocks and complete hard registers | proved |
-| [BGS-TRACE-2372](mathematics/fixed-map/registration_trace_2372.md) | Conditional Jensen obstruction on the actual one-origin invariant secular drift beyond all analytic Cauchy projections | proved |
-| [BGS-TRACE-2371](mathematics/fixed-map/registration_trace_2371.md) | Exact unbiased inverse of an unconditional critical sewing readout with at most one calendar query per trial | proved |
+| [BGS-TRACE-2461](mathematics/fixed-map/registration_trace_2461.md) | All-odd extension of actual native Poisson ANOVA influence and radial-mask homogenization | proved |
+| [BGS-TRACE-2460](mathematics/fixed-map/registration_trace_2460.md) | Exact finite high-clock two-particle-hole Brownian heat compensation and cross-clock covariance | proved |
+| [BGS-TRACE-2459](mathematics/fixed-map/registration_trace_2459.md) | Exact actual shorter-only raw prefix two-mode compression and matched identity limit | proved |
+| [BGS-TRACE-2458](mathematics/fixed-map/registration_trace_2458.md) | Actual simultaneous temporal bond synthesis and all-shore signed coefficient cost | proved |
+| [BGS-TRACE-2457](mathematics/fixed-map/registration_trace_2457.md) | Actual temporal Bell cycle and sharp constrained coherent synthesis at every chronological cut | proved |
+| [BGS-TRACE-2456](mathematics/fixed-map/registration_trace_2456.md) | Actual lossless all-time coherent history reversibility and sharp multi-shore frame duality | proved |
+| [BGS-TRACE-2455](mathematics/fixed-map/registration_trace_2455.md) | Actual dimension echo forces full auxiliary Schur partition condensation | proved |
+| [BGS-TRACE-2454](mathematics/fixed-map/registration_trace_2454.md) | Actual dimension-rotation analytic secular compactification and fixed-radius determinant moment explosion | proved |
+| [BGS-TRACE-2453](mathematics/fixed-map/registration_trace_2453.md) | Exact all-order factorial balanced Fourier observables lie in finite-hole fermionic sectors with auxiliary reflection relaxation | proved |
+| [BGS-TRACE-2452](mathematics/fixed-map/registration_trace_2452.md) | Exact post-Heisenberg pair two-particle/two-hole fermionic sector and sharp auxiliary reflection relaxation | proved |
+| [BGS-TRACE-2451](mathematics/fixed-map/registration_trace_2451.md) | Infinite common real-action comparison preserves the full numerical marked repeat cap | proved |
+| [BGS-TRACE-2450](mathematics/fixed-map/registration_trace_2450.md) | Infinite common real-action exact finite unitary Euler-polynomial comparison obstruction | proved |
+| [BGS-TRACE-2449](mathematics/fixed-map/registration_trace_2449.md) | An explicit rank-linear physical Weyl aperture observes every actual state by the bare Heisenberg horizon | proved |
+| [BGS-TRACE-2448](mathematics/fixed-map/registration_trace_2448.md) | Actual native Bernoulli Poisson phase-mask radial homogenization and exact coarse-density stability | proved |
+| [BGS-TRACE-2447](mathematics/fixed-map/registration_trace_2447.md) | Actual native positive determinant-ratio Poisson phase ANOVA has exact sharp total coordinate influence limit | proved |
+| [BGS-TRACE-2446](mathematics/fixed-map/registration_trace_2446.md) | Entire actual bounded marked screened Ward family reduces to fixed signed combinations of complete Schur-projected positive ratio unmatched moments | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 
