@@ -1,0 +1,50 @@
+{
+  "scope": "Fresh exact manifest-bound countercontrols on maintained code; for other checks one actual scientific predicate forced false, no analytic inference.",
+  "runs": [
+    {
+      "tag": "slow-heated-1-finite_short_heat_check",
+      "mode": "actual_scientific_predicate_false_control",
+      "source_sha256": "297537f28adbb41aaf22a12db11a23406a83db628b60f9c8802b92563f00349d",
+      "mutant_sha256": "33d296744f83205787795b1e63e8046f85986934e568185303987fbdab21eff2",
+      "line": 21,
+      "exit": 1,
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_finite_short_heat_check.py\", line 22, in <module>\n    raise RuntimeError(mx)\nRuntimeError: 2.7002277593661189936454001452029999666507893914527460387401204103e-39\n"
+    },
+    {
+      "tag": "poisson-one-ratio-1-replay_poisson_pair_heat",
+      "mode": "actual_scientific_predicate_false_control",
+      "source_sha256": "82e13fcadb8a102172c5e0a2d70dd1a957b29365e7a7ec3b87d189970fe2d78d",
+      "mutant_sha256": "bfd840d71dc58dee560ad0f64c8be3361c44d70d01442f5302515486485aa93c",
+      "line": 37,
+      "exit": 1,
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_replay_poisson_pair_heat.py\", line 38, in <module>\n    raise RuntimeError((N, trial, direct, predicted, err))\nRuntimeError: (1, 0, np.complex128(1.654621635802629-1.5547517892215659e-18j), np.float64(1.6546216358026293), np.float64(2.2205004802845533e-16))\n"
+    },
+    {
+      "tag": "poisson-one-ratio-1-replay_one_ratio_heat",
+      "mode": "actual_scientific_predicate_false_control",
+      "source_sha256": "344c1c2eff227c1e90054132cba0fe32367597e6c14c18034d66d0169d97c216",
+      "mutant_sha256": "105ff9e1070dc51affead2f66972ff8cdf21177929164c6e651b653909c05e1a",
+      "line": 40,
+      "exit": 1,
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_replay_one_ratio_heat.py\", line 41, in <module>\n    raise RuntimeError((N, trial, prediction, direct, er))\nRuntimeError: (1, 0, np.float64(0.590144697724117), np.complex128(0.590144697724117-6.761625275631442e-20j), np.float64(6.761625275631442e-20))\n"
+    },
+    {
+      "tag": "time-average-band-1-finite_moving_diagonal_flux_check",
+      "mode": "actual_scientific_predicate_false_control",
+      "source_sha256": "6bc07c46af3ff981a6f149d7797f3ac5a2ca9396d197a7fae46c61491a5ea6e2",
+      "mutant_sha256": "7ffac718b740464c5e9bb89192837edeef9ae3fd6a8f694def0e45daab0675be",
+      "line": 55,
+      "exit": 1,
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_finite_moving_diagonal_flux_check.py\", line 56, in <module>\n    raise RuntimeError(maxerr)\nRuntimeError: 9.606826433526636833096530969264342690641374973646191244197786841e-60\n"
+    },
+    {
+      "tag": "time-average-band-2-verify_native_heat_band_transport",
+      "mode": "actual_scientific_predicate_false_control",
+      "source_sha256": "5c58ce9dcca19562d82eb82c65ec7580fa8dad669b22bf0ba080bdd0f70fd874",
+      "mutant_sha256": "df90cce9350496ffeb530e17603c50a57732b8c10a5e0953bec3831ff21f3422",
+      "line": 5,
+      "exit": 1,
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_native_heat_band_transport.py\", line 45, in <module>\n    require(np.max(np.abs(np.abs(Ba) - 1)) < 2e-10, 'modulus')\n  File \"<isolated-test>/verify_native_heat_band_transport.py\", line 8, in require\n    raise RuntimeError(msg)\nRuntimeError: modulus\n"
+    }
+  ]
+}

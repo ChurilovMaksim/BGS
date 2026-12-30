@@ -1,0 +1,269 @@
+{
+  "E": "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230",
+  "C": "manuscript/unified_sections/grothendieck_heated_poisson_transport_2487_2489.tex",
+  "base": "ef7fb8d229d86a4f3d3f59fd47c80a5128d08767",
+  "tree": "0ec5eaf879843682c06dc638a0311d70ece1ecdb",
+  "parts": [
+    {
+      "id": "2487",
+      "name": "slow-heated",
+      "proof": "native_slow_dyson_local_sine_and_mesoscopic_echo_escape.md",
+      "verifiers": [
+        "verify_finite_short_heat_check.py"
+      ],
+      "lean_info": [
+        {
+          "path": "formalization/Bgs/NativeShortHeatTraceFinite.lean",
+          "decl_count": 3,
+          "namespace": "Bgs.NativeShortHeatTraceFinite."
+        }
+      ],
+      "italics": []
+    },
+    {
+      "id": "2488",
+      "name": "poisson-one-ratio",
+      "proof": "poisson_pair_heat_global_complement.md",
+      "verifiers": [
+        "verify_replay_poisson_pair_heat.py",
+        "verify_replay_one_ratio_heat.py"
+      ],
+      "lean_info": [
+        {
+          "path": "formalization/Bgs/PoissonPairComplementFinite.lean",
+          "decl_count": 8,
+          "namespace": ""
+        },
+        {
+          "path": "formalization/Bgs/OneRatioHeatFinite.lean",
+          "decl_count": 4,
+          "namespace": ""
+        }
+      ],
+      "italics": [
+        "Poisson second-moment family",
+        "unheated"
+      ]
+    },
+    {
+      "id": "2488",
+      "name": "poisson-one-ratio",
+      "proof": "one_ratio_heat_mean_trace_and_time_average_endpoints.md",
+      "italics": [
+        "full"
+      ]
+    },
+    {
+      "id": "2489",
+      "name": "time-average-band",
+      "proof": "positive_blaschke_moving_diagonal_time_average_and_radial_flux.md",
+      "verifiers": [
+        "verify_finite_moving_diagonal_flux_check.py",
+        "verify_native_heat_band_transport.py"
+      ],
+      "lean_info": [
+        {
+          "path": "formalization/Bgs/NativeMovingBlaschkeFinite.lean",
+          "decl_count": 7,
+          "namespace": "Bgs.NativeMovingBlaschkeFinite."
+        },
+        {
+          "path": "formalization/Bgs/NativeHeatBandTransportFinite.lean",
+          "decl_count": 6,
+          "namespace": ""
+        }
+      ],
+      "italics": []
+    },
+    {
+      "id": "2489",
+      "name": "time-average-band",
+      "proof": "native_microscopic_heat_positive_band_transport_radial_holder.md",
+      "italics": []
+    }
+  ],
+  "assets": {
+    "BGS-TRACE-2487": {
+      "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/slow-heated-1-manifest.json": "dbd8362823295207a97f1d36769a01462b2fc464b931df50acdffa3f25fb6297",
+      "mathematics/fixed-map/native_slow_dyson_local_sine_and_mesoscopic_echo_escape.md": "92883655920c410563f3498cac22ff1501b211b4f05524d0b899b0be7896e819",
+      "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/slow-heated-1-finite_short_heat_check-original-finite-short-heat-check.py.txt": "c42e8b55f6c9fae871522083cf3e650cf185f5ab64397e49ac7d20a385d43224",
+      "computations/verification/verify_finite_short_heat_check.py": "297537f28adbb41aaf22a12db11a23406a83db628b60f9c8802b92563f00349d",
+      "formalization/Bgs/NativeShortHeatTraceFinite.lean": "09ec3abeb551d6ad92366fd59ecfcf7fe429b0b17d63d8ba63f3d8a872f9e48d",
+      "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/slow-heated-1-check-log.txt": "8e00a908dbb2f876eaec786bac9d68bc5cb2996e6af4cbd6fc76a0cb93d94a61",
+      "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/audits/slow-heated-root_radial_transport_and_slow_heat_audit.md": "330d51c54f0d11995b94b20db053954ba6b1322bb9d90198ea0e30082b5fc68e",
+      "mathematics/fixed-map/quadratic_noise_clock_limit.md": "30ec09bac22b555c0da9fd58dce5cf2f2c2c9ed7d66dcf6f9b9025bca230c2b7",
+      "mathematics/fixed-map/circular_dyson_actual_start.md": "148d2daf09c8d77f4580a0f6d17b304ed76dcdcb3f7475c7cf81442568d959f3",
+      "mathematics/spectral_research/proofs/research_continuation_2026_10_20/odd_trace_and_algebraic_rigidity.md": "ec642c6527ba0de1a6cc916172962f7a16345872b36a7f7188cab0d61949d73f",
+      "mathematics/spectral_research/proofs/research_continuation_2026_10_20/exact_amplitude.md": "491b18729aca4a2d36fd26463fe8c573d67883abcc515e70a3ddb057f7cd6db8",
+      "mathematics/spectral_research/proofs/research_continuation_2026_10_20/gaussian_cocycle_and_modulus.md": "96822adf0d1511b736a6a758395a647e3da5e7610e63850d32f63dd5834548bb",
+      "mathematics/fixed-map/native_quantization_dimension_echo_and_loglog_mesoscopic_CUE_failure.md": "a2743c70e908acb5cdff4ffea98cc45f080677921b88774b141597a408d62d3f",
+      "mathematics/fixed-map/slow_diffeomorphism_dyson_stability_and_native_prefix_bragg_memory.md": "821270753c06e08d37869f7f9e671e306daae97adda69d698776e93be58d6b96",
+      "mathematics/fixed-map/coboundary_mobius_diffusion.md": "4d35753e7af44bc4bd319353e3d86bf22feb2b585df87856013ab5c77e15841e",
+      "mathematics/fixed-map/clock_structure_and_noise_scale.md": "5591065704ed58492cae4127f53c8e4631bd6b5620e5ced1f355fb3f2aec518d",
+      "mathematics/fixed-map/native_diffuse_phase_dlr_transfer_and_static_charge_filter.md": "89ddbef62e34e0975d4054b330a0c0be609b37ac9fa4125100422e7580e1ee27",
+      "mathematics/fixed-map/native_crowding_weighted_planck_canonical_stability_and_smooth_angle_transport.md": "7ef4976c605fc2c9fa622fd1d0ef579d6cce37992c873547e809b44d885401ff",
+      "mathematics/fixed-map/native_unconditional_static_scattering_signed_positive_transfer.md": "82a8db6e6252d6738970ef35fdf998db30166c528078744ee85d27129ddbc472",
+      "mathematics/fixed-map/native_circular_dlr_residual_transport_and_primitive_purification.md": "fb0f0ed80fc2956f5ed99f2bee3ca24c4f67f3280c60761cc1ef3c8335a195a6",
+      "mathematics/fixed-map/exact_low_trace_surgery_and_sharp_discriminant_energy_indistinguishability.md": "f3a0c9217f39edf28412ec1c8552c5e507e8238906eb7e1c75b1f778ecec71e8",
+      "mathematics/fixed-map/registration_trace_2487.md": "a945085df9a42ae4a90bc5eebafdd238203252929813d0d180eae9b71eaa15f7"
+    },
+    "BGS-TRACE-2488": {
+      "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/poisson-one-ratio-1-manifest.json": "4b00770afda5c60dd754a2ed9f3ba3136b13063f98501d181c609b8d0a3cbd18",
+      "mathematics/fixed-map/poisson_pair_heat_global_complement.md": "553c285cb257a74d854ddde364c761433267fb7548b070cabffa5c811be1292b",
+      "mathematics/fixed-map/one_ratio_heat_mean_trace_and_time_average_endpoints.md": "9494d686de84c8bfe37a6e95b9b68f64430a09c1f1d4e28a67dc38788d36266b",
+      "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/poisson-one-ratio-1-replay_poisson_pair_heat-original-replay_poisson_pair_heat.py.txt": "9e8cd25591bcd1632a629c72499a86ecee6133a0db4c0fe27ae3d4605c6ea49e",
+      "computations/verification/verify_replay_poisson_pair_heat.py": "82e13fcadb8a102172c5e0a2d70dd1a957b29365e7a7ec3b87d189970fe2d78d",
+      "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/poisson-one-ratio-1-replay_one_ratio_heat-original-replay_one_ratio_heat.py.txt": "4f4ec44f3ebea3a9101183467da08f23cda12789437739dfa66e1c9de6ffbf18",
+      "computations/verification/verify_replay_one_ratio_heat.py": "344c1c2eff227c1e90054132cba0fe32367597e6c14c18034d66d0169d97c216",
+      "formalization/Bgs/PoissonPairComplementFinite.lean": "af0558d3c1eadb6f5dca8abfdf4cfbcd1a87e6405d857b9b03a4bc59efdd16eb",
+      "formalization/Bgs/OneRatioHeatFinite.lean": "84cdd6633d04549ac00c9b4e841016af787ec790c8acc7908560c0a20bcb04f8",
+      "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/poisson-one-ratio-1-OneRatioHeatFinite.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/poisson-one-ratio-1-PoissonPairComplementFinite.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/poisson-one-ratio-1-replay_one_ratio_heat.json": "5028733d57cbf1174185453ba082daca7f70b518253ddbf50d45397d053ebec3",
+      "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/poisson-one-ratio-1-replay_poisson_pair_heat.json": "3b4e8449afd8c9cc4f9869c04271550d27f06fd1ad6e28492375781e51d4ccfd",
+      "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/audits/poisson-one-ratio-audit_poisson_pair_heat_global_complement.md": "390d10cd50fc483e9a540360af9aa2c9dad0b450b96383e13936be4a92dd7faa",
+      "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/audits/poisson-one-ratio-final_reattestation.md": "2e212dff392b1708fca86a1e686f7d4be4b86aed47c8684c263ae866a0afde52",
+      "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/audits/poisson-one-ratio-one_ratio_companion_audit.md": "991d3735df2d93c5fa003296d95f40b96f9a3a8f9628c07d5dad7b5532254e40",
+      "mathematics/fixed-map/native_high_clock_exact_two_particle_hole_heat_and_cross_covariance.md": "eb166df9a855452df96880c9f0d6f44cf7034d42c5ea93a978f9162ab616e812",
+      "mathematics/fixed-map/native_full_positive_ratio_finite_hole_character_cancellation.md": "54de9f0994e6e7cb80a235a29b986c2ddea34d6004a14ae94cef341955c8a293",
+      "mathematics/fixed-map/exact_multi_probe_finite_schur_projection_and_sine_positive_ratio_reference.md": "4a9125775f80733587d512cd62fcae175b0b067570ddb6f3ae9b342200fb18b8",
+      "mathematics/fixed-map/native_postheisenberg_pair_fermionic_reflection_relaxation.md": "1343287ef37b0b58bf62c640f8575bdf8329eba12ea4c6a7131fade1ea2d21f5",
+      "mathematics/fixed-map/all_odd_full_schur_scope_working_20261230.md": "fdade70f9dfe7cd8631c78d6984d17a34a729a61793fd44319fc7fa0712b58a4",
+      "mathematics/fixed-map/all_odd_triangular_matched_scope_working_20261230.md": "29764f14d2c2560b44c8ba03c210dcbf8d98524bf706e74aee800a56e5b78ba2",
+      "mathematics/fixed-map/heat_transfer_global_microscopic_positive_ratio_dual.md": "df0ce1ee76d66ce226aa3b909ed5b3874cdab5ad692d6534001c568f572081a4",
+      "mathematics/fixed-map/native_rational_character_casimir_shell_microscopic_heat_scale.md": "d926c2f4b86d1d09b7e792e25b7d7d0bff3724a6c6bfa0677530dd71dbc31a58",
+      "mathematics/fixed-map/circular_dyson_actual_start.md": "148d2daf09c8d77f4580a0f6d17b304ed76dcdcb3f7475c7cf81442568d959f3",
+      "mathematics/fixed-map/native_wide_ratio_heat_and_ergodic_intensity_invariance.md": "60ca64a24a1dedbc86c8f69d15786d31a92ca2220ade351e7d1a50c8134f1efb",
+      "mathematics/fixed-map/registration_trace_2488.md": "65ca57e656473d56a935f293cc75b13c3b4fd97b5ff640ec66f6e754260c084c"
+    },
+    "BGS-TRACE-2489": {
+      "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/time-average-band-1-manifest.json": "2279d46d86bf4015513f82f54235524de2ab7cde8d1b9189241bf9447ae88962",
+      "mathematics/fixed-map/positive_blaschke_moving_diagonal_time_average_and_radial_flux.md": "77ab15d40d029bd8a8ebeff95e2c0eae013963ee5ac06d1cb876ae0f54c2411e",
+      "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/time-average-band-1-finite_moving_diagonal_flux_check-original-finite-moving-diagonal-flux-check.py.txt": "50fcc5b776ee41ab214369ae1ad025d40e1764102d21fb7c49524a52321936a0",
+      "computations/verification/verify_finite_moving_diagonal_flux_check.py": "6bc07c46af3ff981a6f149d7797f3ac5a2ca9396d197a7fae46c61491a5ea6e2",
+      "formalization/Bgs/NativeMovingBlaschkeFinite.lean": "ab7f0b086c50f0040841b006d78e4a9db3b8e95fe4ae0ab43f497597f235566d",
+      "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/time-average-band-1-check-log.txt": "bfe25729e15a95495c65b0ded331e08e7efceab34203548ac967ed2aa2302189",
+      "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/time-average-band-2-manifest.json": "0b4a7aa417e84918ee40d6d739e394350be40c770004d667241ff03ec9c79860",
+      "mathematics/fixed-map/native_microscopic_heat_positive_band_transport_radial_holder.md": "720b45787b66abc721868a3e61d5bcb1d1e28ad4e45c959181ea9a49878e91db",
+      "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/time-average-band-2-verify_native_heat_band_transport-original-verify_native_heat_band_transport.py.txt": "5c58ce9dcca19562d82eb82c65ec7580fa8dad669b22bf0ba080bdd0f70fd874",
+      "computations/verification/verify_native_heat_band_transport.py": "5c58ce9dcca19562d82eb82c65ec7580fa8dad669b22bf0ba080bdd0f70fd874",
+      "formalization/Bgs/NativeHeatBandTransportFinite.lean": "96e3db23b7bf9e6228b0b58e5dcf726b85d02d31b96b04077cd985a6255cb5c6",
+      "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/time-average-band-2-lean-replay.log": "d474ecef768dc69db2adab75e2280156af74d44603745494a5f0e60386493307",
+      "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/time-average-band-2-replay-1.json": "ac29936339fdc03db7e186697899c6484d95b5f4db3c5c377a0f3350ccb58e95",
+      "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/time-average-band-2-replay-2.json": "ac29936339fdc03db7e186697899c6484d95b5f4db3c5c377a0f3350ccb58e95",
+      "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/time-average-band-2-root-opt-O.log": "b59bb11f4327deaeb5ef5fae40071145f86b6bea5d432c42a0d0deae8810c408",
+      "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/time-average-band-2-root-opt-OO.log": "b59bb11f4327deaeb5ef5fae40071145f86b6bea5d432c42a0d0deae8810c408",
+      "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/time-average-band-2-root-opt-env1.log": "b59bb11f4327deaeb5ef5fae40071145f86b6bea5d432c42a0d0deae8810c408",
+      "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/time-average-band-2-root-opt-env2.log": "b59bb11f4327deaeb5ef5fae40071145f86b6bea5d432c42a0d0deae8810c408",
+      "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/audits/time-average-band-audit_moving_blaschke_time_average.md": "a7dbb0b5340f081718f27aee75f1950e288f0b4a1680f0d7223040c61f8ffc6e",
+      "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/audits/time-average-band-root_radial_transport_and_slow_heat_audit.md": "330d51c54f0d11995b94b20db053954ba6b1322bb9d90198ea0e30082b5fc68e",
+      "mathematics/fixed-map/fixed_positive_microscopic_dyson_time_retrospective_sine2.md": "f2cadd8fdca6e792165a3aff375f9e8949450907221d4c0e390d790e58da1248",
+      "mathematics/fixed-map/fixed_micro_dyson_backward_count_moment_corollary.md": "ee84cf28d3c3dfa0a7807fc41a6cd3cb0e9cc93ac52686b54fd4b8b9bb8c2334",
+      "mathematics/fixed-map/heat_transfer_global_microscopic_positive_ratio_dual.md": "df0ce1ee76d66ce226aa3b909ed5b3874cdab5ad692d6534001c568f572081a4",
+      "mathematics/fixed-map/jacobi_overcrowding_halo.md": "c30ca89a9a98ff6d3c9d64872ed7c59032b56d379f4766cfd44cac87074c57d8",
+      "mathematics/fixed-map/native_discriminant_quantitative_canonical_pair_transfer.md": "61c029a7e8d1e81a11f2971be31b71e6735a1ef573952ddcb44e1abb23504217",
+      "mathematics/fixed-map/weak_sine2_fixed_grid_energy_defect.md": "1935d5fd1a4b14ce74964b45f68d35fda75d8b40d5537ca67cb85c275f27fefd",
+      "mathematics/fixed-map/circular_dyson_actual_start.md": "148d2daf09c8d77f4580a0f6d17b304ed76dcdcb3f7475c7cf81442568d959f3",
+      "mathematics/fixed-map/native_wide_ratio_heat_and_ergodic_intensity_invariance.md": "60ca64a24a1dedbc86c8f69d15786d31a92ca2220ade351e7d1a50c8134f1efb",
+      "mathematics/fixed-map/native_full_positive_ratio_finite_hole_character_cancellation.md": "54de9f0994e6e7cb80a235a29b986c2ddea34d6004a14ae94cef341955c8a293",
+      "mathematics/fixed-map/native_high_clock_exact_two_particle_hole_heat_and_cross_covariance.md": "eb166df9a855452df96880c9f0d6f44cf7034d42c5ea93a978f9162ab616e812",
+      "mathematics/fixed-map/native_rational_character_casimir_shell_microscopic_heat_scale.md": "d926c2f4b86d1d09b7e792e25b7d7d0bff3724a6c6bfa0677530dd71dbc31a58",
+      "mathematics/fixed-map/native_fixed_micro_heat_lower_calendar_signed_reversal.md": "fd5ce81ea138458821fc8705462c77fc0bc507822ea5c83a01db31067ed27e80",
+      "mathematics/fixed-map/native_w6_projected_matched_full_canonical_plateau.md": "959dfe7da6b6fac467ae257cb89a83a0e789caa851f40ab3a1b6e940a68c1c51",
+      "mathematics/fixed-map/native_triangular_two_primitive_early_clock_feedback.md": "287d1d9e3cc8fabb440da096c7bfdb1142c9c2ce5b1ab18f8a51daefb70e9e8b",
+      "mathematics/fixed-map/native_lower_secular_channel_exact_rational_characters_and_cue_hs_scale.md": "e22c44cb4085044bf8ebb123668dac043b194f95bd5a96b82bde7ab9db0144b3",
+      "mathematics/fixed-map/native_companion_two_minor_lower_channel_hs_barrier.md": "8a5dcc7cda9dd14e002a88bdb410ce6355c94f90914a93664a91ce8009d48c2c",
+      "mathematics/fixed-map/poisson_pair_heat_global_complement.md": "553c285cb257a74d854ddde364c761433267fb7548b070cabffa5c811be1292b",
+      "mathematics/fixed-map/one_ratio_heat_mean_trace_and_time_average_endpoints.md": "9494d686de84c8bfe37a6e95b9b68f64430a09c1f1d4e28a67dc38788d36266b",
+      "mathematics/fixed-map/exact_multi_probe_finite_schur_projection_and_sine_positive_ratio_reference.md": "4a9125775f80733587d512cd62fcae175b0b067570ddb6f3ae9b342200fb18b8",
+      "mathematics/fixed-map/native_postheisenberg_pair_fermionic_reflection_relaxation.md": "1343287ef37b0b58bf62c640f8575bdf8329eba12ea4c6a7131fade1ea2d21f5",
+      "mathematics/fixed-map/all_odd_full_schur_scope_working_20261230.md": "fdade70f9dfe7cd8631c78d6984d17a34a729a61793fd44319fc7fa0712b58a4",
+      "mathematics/fixed-map/all_odd_triangular_matched_scope_working_20261230.md": "29764f14d2c2560b44c8ba03c210dcbf8d98524bf706e74aee800a56e5b78ba2",
+      "mathematics/fixed-map/registration_trace_2489.md": "7832adaba56127de471ca77ea57e858ecdbf314e36d3c736962ae95c7873f38a"
+    }
+  },
+  "normalizations": {},
+  "adaptations": [
+    {
+      "tag": "slow-heated-1-finite_short_heat_check",
+      "original": "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/slow-heated-1-finite_short_heat_check-original-finite-short-heat-check.py.txt",
+      "original_sha256": "c42e8b55f6c9fae871522083cf3e650cf185f5ab64397e49ac7d20a385d43224",
+      "maintained": "computations/verification/verify_finite_short_heat_check.py",
+      "maintained_sha256": "297537f28adbb41aaf22a12db11a23406a83db628b60f9c8802b92563f00349d",
+      "kind": "explicit",
+      "changes": [
+        {
+          "kind": "assert_AST_to_explicit_runtime_error",
+          "count": 1,
+          "original_bytes_retained": true
+        },
+        {
+          "kind": "optimizer_refusal"
+        }
+      ]
+    },
+    {
+      "tag": "poisson-one-ratio-1-replay_poisson_pair_heat",
+      "original": "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/poisson-one-ratio-1-replay_poisson_pair_heat-original-replay_poisson_pair_heat.py.txt",
+      "original_sha256": "9e8cd25591bcd1632a629c72499a86ecee6133a0db4c0fe27ae3d4605c6ea49e",
+      "maintained": "computations/verification/verify_replay_poisson_pair_heat.py",
+      "maintained_sha256": "82e13fcadb8a102172c5e0a2d70dd1a957b29365e7a7ec3b87d189970fe2d78d",
+      "kind": "explicit",
+      "changes": [
+        {
+          "kind": "assert_AST_to_explicit_runtime_error",
+          "count": 8,
+          "original_bytes_retained": true
+        },
+        {
+          "kind": "optimizer_refusal"
+        }
+      ]
+    },
+    {
+      "tag": "poisson-one-ratio-1-replay_one_ratio_heat",
+      "original": "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/poisson-one-ratio-1-replay_one_ratio_heat-original-replay_one_ratio_heat.py.txt",
+      "original_sha256": "4f4ec44f3ebea3a9101183467da08f23cda12789437739dfa66e1c9de6ffbf18",
+      "maintained": "computations/verification/verify_replay_one_ratio_heat.py",
+      "maintained_sha256": "344c1c2eff227c1e90054132cba0fe32367597e6c14c18034d66d0169d97c216",
+      "kind": "explicit",
+      "changes": [
+        {
+          "kind": "assert_AST_to_explicit_runtime_error",
+          "count": 7,
+          "original_bytes_retained": true
+        },
+        {
+          "kind": "optimizer_refusal"
+        }
+      ]
+    },
+    {
+      "tag": "time-average-band-1-finite_moving_diagonal_flux_check",
+      "original": "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/time-average-band-1-finite_moving_diagonal_flux_check-original-finite-moving-diagonal-flux-check.py.txt",
+      "original_sha256": "50fcc5b776ee41ab214369ae1ad025d40e1764102d21fb7c49524a52321936a0",
+      "maintained": "computations/verification/verify_finite_moving_diagonal_flux_check.py",
+      "maintained_sha256": "6bc07c46af3ff981a6f149d7797f3ac5a2ca9396d197a7fae46c61491a5ea6e2",
+      "kind": "explicit",
+      "changes": [
+        {
+          "kind": "assert_AST_to_explicit_runtime_error",
+          "count": 6,
+          "original_bytes_retained": true
+        },
+        {
+          "kind": "optimizer_refusal"
+        }
+      ]
+    },
+    {
+      "tag": "time-average-band-2-verify_native_heat_band_transport",
+      "original": "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/time-average-band-2-verify_native_heat_band_transport-original-verify_native_heat_band_transport.py.txt",
+      "original_sha256": "5c58ce9dcca19562d82eb82c65ec7580fa8dad669b22bf0ba080bdd0f70fd874",
+      "maintained": "computations/verification/verify_native_heat_band_transport.py",
+      "maintained_sha256": "5c58ce9dcca19562d82eb82c65ec7580fa8dad669b22bf0ba080bdd0f70fd874",
+      "kind": "guarded",
+      "changes": []
+    }
+  ]
+}
