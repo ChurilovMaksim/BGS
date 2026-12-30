@@ -1,5 +1,22 @@
 # Theorem families and their limits
 
+## 2026-12-30: Recovered literal physical positive-window, pressure and secular frontier
+
+- **BGS-TRACE-2387 (proved):** [Full native two-dimensional signed first-return pressure certificate and strict smooth canonical charge excision](../mathematics/fixed-map/registration_trace_2387.md). For the literal ordinary fixed kick, rigorous signed first-return pressure computations for the complete two-dimensional symbol enclose the entropy-upper-exponent cutoff 1.159<d_c(Lambda_*)<1.161, and separately 1.168<d_c(log 6)<1.170. Absolute complete coherent clock subtotals filtered on |D|≥1.161 are O(N^−1/1000). The intervals concern distinct upper-exponent constants, not measured true signed thresholds; the central signed remainder is not evaluated.
+- **BGS-TRACE-2388 (proved):** [Two positive physical coupling windows reconstruct the full literal canonical pin](../mathematics/fixed-map/registration_trace_2388.md). At the genuine single-real-coupling subprincipal variation h/N², two fixed honest positive means of the full unfiltered canonical statistic determine V(0) up to O(N^−epsilon), with coefficients 11/7 and −4/7 and amplification 15/7. Conditional pin recovery requires no convergence rate or variance hypothesis. A further exact four-word and Matérn construction distinguishes positive mean from a signed approximation; no benchmark convergence is proved.
+- **BGS-TRACE-2389 (proved):** [One positive physical mean defect controls the full coherent canonical response](../mathematics/fixed-map/registration_trace_2389.md). For one true Matérn scalar coupling density and the same common-origin pulse on all clocks, weak convergence of the one-band complex variable or point law and a limsup averaged second moment bound imply a quantitative inequality for the pin and full coherent variation, with the escaped excess as the defect. Vanishing excess gives literal pin recovery, uniformly on bounded moving physical offsets. The actual averaged weak law or moment equality is not established.
+- **BGS-TRACE-2390 (proved):** [Sharp exterior blind-interval physical pin and unilateral total variation obstruction](../mathematics/fixed-map/registration_trace_2390.md). For every fixed scaled exclusion R there exist two positive absolutely continuous exterior physical read laws reconstructing the unchanged canonical pin exactly at every dimension, with total amplification arbitrarily close to cosh(BR); compact O(log N) exterior windows attain any prescribed polynomial error. The universal full-band minimax total variation infimum is cosh(BR), not a lower bound specific to the native curve. Uniform bounded-amplification one-sided reproduction is impossible.
+- **BGS-TRACE-2391 (proved):** [Complete sharp Pareto frontier for one positive exterior physical mean and true variance](../mathematics/fixed-map/registration_trace_2391.md). For nonnegative bandlimited square-energy polynomials, simultaneous pin/mean and centered SD constants have exact Pareto frontier K=M/theta and C=(M−theta)/sqrt(theta(1−theta)), M=cosh²(AR), theta in [M/T,1], T=cosh(2AR). One actual exterior probability attains both constants; compact continuous native protocol preserves unconditional scope. The native mean and variance limits are not evaluated.
+- **BGS-TRACE-2392 (proved):** [Analytic de-averaging of one exterior coupling ensemble to every moving physical pin](../mathematics/fixed-map/registration_trace_2392.md). For arbitrary deterministic unitary sequences with uniformly bounded self-adjoint generators and true physical scaling exp(ihA/N), a fixed positive scalar mixture of same-origin local laws converging to a stationary translation-ergodic limit along a parameter support with finite accumulation point implies locally uniform convergence for every bounded moving deterministic parameter, even across a blind central gap. No count UI, rate, or actual ensemble convergence is asserted.
+- **BGS-TRACE-2393 (proved):** [Actual entire complex spectral transport and simultaneous common-origin flatness through nonnormality](../mathematics/fixed-map/registration_trace_2393.md). The literal physical matrix under complex displacement h/N² has a periodic complex spectral matching with RMS error C(|h|/sqrt(log N)+|h|²log N/N) in unfolded units. All deterministic h=o(sqrt(log N)) have the same local law subsequences; on every fixed complex compact the common-origin point measures are uniformly close in probability, including bounded adaptive choices. No analytic eigenlabel continuation or microscopic weak limit is assumed or proved.
+- **BGS-TRACE-2394 (proved):** [Exact central charge fiber sparse encounter deletion at the additive original canonical scale](../mathematics/fixed-map/registration_trace_2394.md). For the complete actual signed rooted generator-basis pair weights, the once-counted hit of any r simultaneous vertex pairs contributes O(r/N) to a canonical tested clock/charge Fourier sum uniformly in arbitrarily fine smooth or exact central charge gates, including D=0 and arbitrary discrete abelian labels. This removes r=o(N) cells at additive scale; no generic dense complement or actual full J₂ is evaluated.
+- **BGS-TRACE-2395 (proved):** [Conditional strip law and sharp Hardy thresholds for the invariant secular drift](../mathematics/fixed-map/registration_trace_2395.md). At a valid macro tag, conditional Jensen law on a bounded intensity strip has a sharp harmonic-exit convex order envelope and exact one-sided threshold extremizers at saturation, including the complete joint two-height law and critical exponential moment scale. Away from saturation a Hardy drift tail records intensity loss rather than assuming integrability. This is a sharp necessary and realized comparator mechanism for allowed conditional laws, not an actual native local limit.
+- **BGS-TRACE-2396 (proved):** [Exact arithmetic rank of true physical positive Matérn coupling means and compulsory bare-window mass](../mathematics/fixed-map/registration_trace_2396.md). True positive means and jets of the full canonical physical energy at algebraic nonbare centers have transcendence degree min(d_N,total jet length) over the complete raw phase field, with divergent d_N and algebraic independence across distinct prescribed tower levels under exact valuation conditions. A distant physical bare neighborhood contributes the explicit positive excess lower asymptotic. No probabilistic independence, effective separation or actual limiting means follows.
+- **BGS-TRACE-2397 (proved):** [Analytic single-exterior weak law and positive energy pin under exact common-origin transport](../mathematics/fixed-map/registration_trace_2397.md). For arbitrary deterministic U_N and uniformly bounded self-adjoint A_N, one fixed exterior scalar positive mixture dominating a polynomial tail, converging weakly to a translation-ergodic local law with finite target band energy, and limsup of the same mixture's energy ≤ target energy, forces locally uniform entire continuation of the true reflected canonical energy to the target, all positive derivatives to zero, and weak convergence at every bounded moving real pin. No actual averaged premise or native BGS law is established.
+
+Independent reviews: [evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230](../evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/README.md).
+
+
 ## 2026-12-30: actual signed central scales, tagged drift tails and full higher-correlation defects
 
 - **BGS-TRACE-2381 (proved at stated scope):** [Shrinking central-charge bounds and the critical Gaussian envelope for actual fixed-kick signed Heisenberg traces](../mathematics/fixed-map/registration_trace_2381.md). At literal kick strength, on each compact positive Heisenberg clock band, the complete coherent pair sum has a quantitative Gaussian moderate-deviation upper exponent for every shrinking charge window with diverging logarithmic speed. A critical complex Gaussian upper envelope and an improved whole-band N/log N budget follow; neither a probability law, a matching lower bound nor the signed canonical remainder is asserted.
@@ -1542,7 +1559,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2323 registered claims: 2252 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2334 registered claims: 2263 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1709,7 +1726,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (2213 claims)
+### TRACE family (2224 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3926,5 +3943,16 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2384` | **PROVED** | Separate positive and negative macro-tagged drift tails and conditional variance for joint one-origin limits |
 | `BGS-TRACE-2385` | **PROVED** | Full macro-tagged higher correlation defect cone with exact native short spectra |
 | `BGS-TRACE-2386` | **PROVED** | Exact passive decimated Abel datum pins the full sparse physical spectral flow but cannot be stably inverted |
+| `BGS-TRACE-2387` | **PROVED** | Full native two-dimensional signed first-return pressure certificate and strict smooth canonical charge excision |
+| `BGS-TRACE-2388` | **PROVED** | Two positive physical coupling windows reconstruct the full literal canonical pin |
+| `BGS-TRACE-2389` | **PROVED** | One positive physical mean defect controls the full coherent canonical response |
+| `BGS-TRACE-2390` | **PROVED** | Sharp exterior blind-interval physical pin and unilateral total variation obstruction |
+| `BGS-TRACE-2391` | **PROVED** | Complete sharp Pareto frontier for one positive exterior physical mean and true variance |
+| `BGS-TRACE-2392` | **PROVED** | Analytic de-averaging of one exterior coupling ensemble to every moving physical pin |
+| `BGS-TRACE-2393` | **PROVED** | Actual entire complex spectral transport and simultaneous common-origin flatness through nonnormality |
+| `BGS-TRACE-2394` | **PROVED** | Exact central charge fiber sparse encounter deletion at the additive original canonical scale |
+| `BGS-TRACE-2395` | **PROVED** | Conditional strip law and sharp Hardy thresholds for the invariant secular drift |
+| `BGS-TRACE-2396` | **PROVED** | Exact arithmetic rank of true physical positive Matérn coupling means and compulsory bare-window mass |
+| `BGS-TRACE-2397` | **PROVED** | Analytic single-exterior weak law and positive energy pin under exact common-origin transport |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

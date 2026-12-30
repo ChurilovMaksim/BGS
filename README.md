@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2323 registered claims; latest TRACE: BGS-TRACE-2386.**
-Proved at stated scope: 2252; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**2334 registered claims; latest TRACE: BGS-TRACE-2397.**
+Proved at stated scope: 2263; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,22 +128,22 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-2397](mathematics/fixed-map/registration_trace_2397.md) | Analytic single-exterior weak law and positive energy pin under exact common-origin transport | proved |
+| [BGS-TRACE-2396](mathematics/fixed-map/registration_trace_2396.md) | Exact arithmetic rank of true physical positive Matérn coupling means and compulsory bare-window mass | proved |
+| [BGS-TRACE-2395](mathematics/fixed-map/registration_trace_2395.md) | Conditional strip law and sharp Hardy thresholds for the invariant secular drift | proved |
+| [BGS-TRACE-2394](mathematics/fixed-map/registration_trace_2394.md) | Exact central charge fiber sparse encounter deletion at the additive original canonical scale | proved |
+| [BGS-TRACE-2393](mathematics/fixed-map/registration_trace_2393.md) | Actual entire complex spectral transport and simultaneous common-origin flatness through nonnormality | proved |
+| [BGS-TRACE-2392](mathematics/fixed-map/registration_trace_2392.md) | Analytic de-averaging of one exterior coupling ensemble to every moving physical pin | proved |
+| [BGS-TRACE-2391](mathematics/fixed-map/registration_trace_2391.md) | Complete sharp Pareto frontier for one positive exterior physical mean and true variance | proved |
+| [BGS-TRACE-2390](mathematics/fixed-map/registration_trace_2390.md) | Sharp exterior blind-interval physical pin and unilateral total variation obstruction | proved |
+| [BGS-TRACE-2389](mathematics/fixed-map/registration_trace_2389.md) | One positive physical mean defect controls the full coherent canonical response | proved |
+| [BGS-TRACE-2388](mathematics/fixed-map/registration_trace_2388.md) | Two positive physical coupling windows reconstruct the full literal canonical pin | proved |
+| [BGS-TRACE-2387](mathematics/fixed-map/registration_trace_2387.md) | Full native two-dimensional signed first-return pressure certificate and strict smooth canonical charge excision | proved |
 | [BGS-TRACE-2386](mathematics/fixed-map/registration_trace_2386.md) | Exact passive decimated Abel datum pins the full sparse physical spectral flow but cannot be stably inverted | proved |
 | [BGS-TRACE-2385](mathematics/fixed-map/registration_trace_2385.md) | Full macro-tagged higher correlation defect cone with exact native short spectra | proved |
 | [BGS-TRACE-2384](mathematics/fixed-map/registration_trace_2384.md) | Separate positive and negative macro-tagged drift tails and conditional variance for joint one-origin limits | proved |
 | [BGS-TRACE-2383](mathematics/fixed-map/registration_trace_2383.md) | Full physical canonical current deficit and two-sided coupling stability at shrinking scales | proved |
 | [BGS-TRACE-2382](mathematics/fixed-map/registration_trace_2382.md) | Complete first-missing-order correlation cones and a sharp cubic Schur frontier under exact native-prefix comparisons | proved |
-| [BGS-TRACE-2381](mathematics/fixed-map/registration_trace_2381.md) | Shrinking central-charge bounds and the critical Gaussian envelope for actual fixed-kick signed Heisenberg traces | proved |
-| [BGS-TRACE-2380](mathematics/fixed-map/registration_trace_2380.md) | Complete positive-autocorrelation cone of quadratic defects at arbitrary stationary background and a strict pentagon obstruction | proved |
-| [BGS-TRACE-2379](mathematics/fixed-map/registration_trace_2379.md) | Full nonergodic secular law freedom under the exact native logarithmic spectrum, determinant and near-maximal band energy | proved |
-| [BGS-TRACE-2378](mathematics/fixed-map/registration_trace_2378.md) | One calibrated resonant Heisenberg scalar detects the full quadratic occupation defect and all punctured tests can miss it | proved |
-| [BGS-TRACE-2377](mathematics/fixed-map/registration_trace_2377.md) | Strict physical signed canonical charge cutoff from one-dimensional pressure and its small-charge curvature | proved |
-| [BGS-TRACE-2376](mathematics/fixed-map/registration_trace_2376.md) | Actual fixed-kick entropy upper spectrum for the complete signed coherent occupation charges | proved |
-| [BGS-TRACE-2375](mathematics/fixed-map/registration_trace_2375.md) | Complete joint one-origin classification of macroscopic origin, point process and invariant secular field | proved |
-| [BGS-TRACE-2374](mathematics/fixed-map/registration_trace_2374.md) | Complete conditional Jensen realization of unrestricted secular center-width laws under one uniform origin | proved |
-| [BGS-TRACE-2373](mathematics/fixed-map/registration_trace_2373.md) | Sharp sparse-label threshold at the unchanged native spectrum, preserving all clocks and complete hard registers | proved |
-| [BGS-TRACE-2372](mathematics/fixed-map/registration_trace_2372.md) | Conditional Jensen obstruction on the actual one-origin invariant secular drift beyond all analytic Cauchy projections | proved |
-| [BGS-TRACE-2371](mathematics/fixed-map/registration_trace_2371.md) | Exact unbiased inverse of an unconditional critical sewing readout with at most one calendar query per trial | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

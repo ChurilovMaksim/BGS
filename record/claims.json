@@ -76298,6 +76298,441 @@
         "mathematics/fixed-map/native_single_passive_abel_datum_sparse_spectral_flow_rigidity.md"
       ],
       "boundary": "In the specified algebraic same-dimension class, one exact positive real-attenuation decimated Abel measurement at a nonzero real algebraic coupling, with coprime progression parameters and the prescribed transcendental attenuation, identifies the entire projective spectral flow up to a single scalar character and one global orientation. A finite consecutive-coefficient encoding also suffices; exact equality is essential and uniform inverse stability fails even in fixed dimension. No microscopic universality is asserted."
+    },
+    {
+      "id": "BGS-TRACE-2387",
+      "title": "Full native two-dimensional signed first-return pressure certificate and strict smooth canonical charge excision",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2387.md",
+      "dependencies": [
+        "BGS-TRACE-2376",
+        "BGS-TRACE-2377",
+        "BGS-TRACE-2381"
+      ],
+      "dependency_scope": "For the literal ordinary fixed kick, rigorous signed first-return pressure computations for the complete two-dimensional symbol enclose the entropy-upper-exponent cutoff 1.159<d_c(Lambda_*)<1.161, and separately 1.168<d_c(log 6)<1.170. Absolute complete coherent clock subtotals filtered on |D|≥1.161 are O(N^−1/1000). The intervals concern distinct upper-exponent constants, not measured true signed thresholds; the central signed remainder is not evaluated. Exact independently audited proof at its stated scope. Finite Python controls and finite Lean constituents are not a formalization of the full analytic theorem. Prior physical hypotheses retain their original scope.",
+      "external_dependencies": [
+        "EXT-PP-1990",
+        "EXT-BOWEN-1975-GIBBS-ANOSOV"
+      ],
+      "evidence": [
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/README.md",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/finite_replay.json",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/canonical_render.json",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/2387/audits/independent_full_symbol_first_return_pressure.md",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/2387/finite/full_symbol_pressure_enclosure_checks.json",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/2387/finite/independent_full_symbol_pressure_finite.json",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/2387/finite/full_symbol_first_return_lean.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_full_symbol_pressure_enclosure.py",
+        "computations/verification/verify_independent_full_symbol_pressure.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeFullSymbolPressureFirstReturnFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/grothendieck_recovered_hilbert_2387_2397.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_full_symbol_pressure_first_return_and_canonical_excision.md"
+      ],
+      "boundary": "For the literal ordinary fixed kick, rigorous signed first-return pressure computations for the complete two-dimensional symbol enclose the entropy-upper-exponent cutoff 1.159<d_c(Lambda_*)<1.161, and separately 1.168<d_c(log 6)<1.170. Absolute complete coherent clock subtotals filtered on |D|≥1.161 are O(N^−1/1000). The intervals concern distinct upper-exponent constants, not measured true signed thresholds; the central signed remainder is not evaluated."
+    },
+    {
+      "id": "BGS-TRACE-2388",
+      "title": "Two positive physical coupling windows reconstruct the full literal canonical pin",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2388.md",
+      "dependencies": [
+        "BGS-TRACE-2377",
+        "BGS-TRACE-2383",
+        "BGS-TRACE-2387"
+      ],
+      "dependency_scope": "At the genuine single-real-coupling subprincipal variation h/N², two fixed honest positive means of the full unfiltered canonical statistic determine V(0) up to O(N^−epsilon), with coefficients 11/7 and −4/7 and amplification 15/7. Conditional pin recovery requires no convergence rate or variance hypothesis. A further exact four-word and Matérn construction distinguishes positive mean from a signed approximation; no benchmark convergence is proved. Exact independently audited proof at its stated scope. Finite Python controls and finite Lean constituents are not a formalization of the full analytic theorem. Prior physical hypotheses retain their original scope.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/README.md",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/finite_replay.json",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/canonical_render.json",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/2388/audits/independent_positive_physical_coupling_windows.md",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/2388/audits/independent_positive_physical_windows_review.md",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/2388/finite/positive_physical_coupling_windows_finite.json",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/2388/finite/positive_physical_coupling_windows_lean.log",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/2388/finite/independent_positive_physical_windows.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_positive_physical_coupling_windows.py",
+        "computations/verification/verify_independent_positive_physical_windows.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePositivePhysicalCouplingWindowsFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/grothendieck_recovered_hilbert_2387_2397.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_positive_physical_coupling_windows_and_signed_canonical_pin.md"
+      ],
+      "boundary": "At the genuine single-real-coupling subprincipal variation h/N², two fixed honest positive means of the full unfiltered canonical statistic determine V(0) up to O(N^−epsilon), with coefficients 11/7 and −4/7 and amplification 15/7. Conditional pin recovery requires no convergence rate or variance hypothesis. A further exact four-word and Matérn construction distinguishes positive mean from a signed approximation; no benchmark convergence is proved."
+    },
+    {
+      "id": "BGS-TRACE-2389",
+      "title": "One positive physical mean defect controls the full coherent canonical response",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2389.md",
+      "dependencies": [
+        "BGS-TRACE-416",
+        "BGS-TRACE-420",
+        "BGS-TRACE-2377",
+        "BGS-TRACE-2383",
+        "BGS-TRACE-2388"
+      ],
+      "dependency_scope": "For one true Matérn scalar coupling density and the same common-origin pulse on all clocks, weak convergence of the one-band complex variable or point law and a limsup averaged second moment bound imply a quantitative inequality for the pin and full coherent variation, with the escaped excess as the defect. Vanishing excess gives literal pin recovery, uniformly on bounded moving physical offsets. The actual averaged weak law or moment equality is not established. Exact independently audited proof at its stated scope. Finite Python controls and finite Lean constituents are not a formalization of the full analytic theorem. Prior physical hypotheses retain their original scope.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/README.md",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/finite_replay.json",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/canonical_render.json",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/2389/audits/independent_one_positive_excess_pin.md",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/2389/finite/one_positive_physical_mean_defect_finite.json",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/2389/finite/one_positive_physical_mean_defect_lean.log",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/2389/finite/positive_excess_common_bulk.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_one_positive_mean_defect.py",
+        "computations/verification/verify_positive_excess_common_bulk.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeOnePositivePhysicalMeanDefectFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/grothendieck_recovered_hilbert_2387_2397.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_one_positive_physical_mean_defect_and_full_coherent_pin.md"
+      ],
+      "boundary": "For one true Matérn scalar coupling density and the same common-origin pulse on all clocks, weak convergence of the one-band complex variable or point law and a limsup averaged second moment bound imply a quantitative inequality for the pin and full coherent variation, with the escaped excess as the defect. Vanishing excess gives literal pin recovery, uniformly on bounded moving physical offsets. The actual averaged weak law or moment equality is not established."
+    },
+    {
+      "id": "BGS-TRACE-2390",
+      "title": "Sharp exterior blind-interval physical pin and unilateral total variation obstruction",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2390.md",
+      "dependencies": [
+        "BGS-TRACE-2388"
+      ],
+      "dependency_scope": "For every fixed scaled exclusion R there exist two positive absolutely continuous exterior physical read laws reconstructing the unchanged canonical pin exactly at every dimension, with total amplification arbitrarily close to cosh(BR); compact O(log N) exterior windows attain any prescribed polynomial error. The universal full-band minimax total variation infimum is cosh(BR), not a lower bound specific to the native curve. Uniform bounded-amplification one-sided reproduction is impossible. Exact independently audited proof at its stated scope. Finite Python controls and finite Lean constituents are not a formalization of the full analytic theorem. Prior physical hypotheses retain their original scope.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/README.md",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/finite_replay.json",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/canonical_render.json",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/2390/audits/independent_sharp_exterior_coupling_pin.md",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/2390/finite/native_sharp_exterior_coupling_pin_checks.json",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/2390/finite/native_sharp_exterior_coupling_pin_lean.txt",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/2390/finite/independent_sharp_exterior_coupling_finite.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_sharp_exterior_coupling_pin.py",
+        "computations/verification/verify_independent_sharp_exterior_coupling.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeSharpExteriorCouplingPinFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/grothendieck_recovered_hilbert_2387_2397.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_sharp_exterior_coupling_pin_and_unilateral_barrier.md"
+      ],
+      "boundary": "For every fixed scaled exclusion R there exist two positive absolutely continuous exterior physical read laws reconstructing the unchanged canonical pin exactly at every dimension, with total amplification arbitrarily close to cosh(BR); compact O(log N) exterior windows attain any prescribed polynomial error. The universal full-band minimax total variation infimum is cosh(BR), not a lower bound specific to the native curve. Uniform bounded-amplification one-sided reproduction is impossible."
+    },
+    {
+      "id": "BGS-TRACE-2391",
+      "title": "Complete sharp Pareto frontier for one positive exterior physical mean and true variance",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2391.md",
+      "dependencies": [
+        "BGS-TRACE-2390"
+      ],
+      "dependency_scope": "For nonnegative bandlimited square-energy polynomials, simultaneous pin/mean and centered SD constants have exact Pareto frontier K=M/theta and C=(M−theta)/sqrt(theta(1−theta)), M=cosh²(AR), theta in [M/T,1], T=cosh(2AR). One actual exterior probability attains both constants; compact continuous native protocol preserves unconditional scope. The native mean and variance limits are not evaluated. Exact independently audited proof at its stated scope. Finite Python controls and finite Lean constituents are not a formalization of the full analytic theorem. Prior physical hypotheses retain their original scope.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/README.md",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/finite_replay.json",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/canonical_render.json",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/2391/audits/independent_exterior_pareto_final_review.md",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/2391/finite/native_single_exterior_window_frontier_checks.json",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/2391/finite/native_single_exterior_window_frontier_lean.txt",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/2391/finite/independent_exterior_pareto_checks.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_single_exterior_window_frontier.py",
+        "computations/verification/verify_independent_exterior_pareto.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeSingleExteriorWindowFrontierFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/grothendieck_recovered_hilbert_2387_2397.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_single_exterior_positive_window_sharp_mean_variance_frontier.md"
+      ],
+      "boundary": "For nonnegative bandlimited square-energy polynomials, simultaneous pin/mean and centered SD constants have exact Pareto frontier K=M/theta and C=(M−theta)/sqrt(theta(1−theta)), M=cosh²(AR), theta in [M/T,1], T=cosh(2AR). One actual exterior probability attains both constants; compact continuous native protocol preserves unconditional scope. The native mean and variance limits are not evaluated."
+    },
+    {
+      "id": "BGS-TRACE-2392",
+      "title": "Analytic de-averaging of one exterior coupling ensemble to every moving physical pin",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2392.md",
+      "dependencies": [
+        "BGS-TRACE-2351",
+        "BGS-TRACE-2375",
+        "BGS-TRACE-2383"
+      ],
+      "dependency_scope": "For arbitrary deterministic unitary sequences with uniformly bounded self-adjoint generators and true physical scaling exp(ihA/N), a fixed positive scalar mixture of same-origin local laws converging to a stationary translation-ergodic limit along a parameter support with finite accumulation point implies locally uniform convergence for every bounded moving deterministic parameter, even across a blind central gap. No count UI, rate, or actual ensemble convergence is asserted. Exact independently audited proof at its stated scope. Finite Python controls and finite Lean constituents are not a formalization of the full analytic theorem. Prior physical hypotheses retain their original scope.",
+      "external_dependencies": [
+        "EXT-KATO-ANALYTIC-EIGENBRANCHES"
+      ],
+      "evidence": [
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/README.md",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/finite_replay.json",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/canonical_render.json",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/2392/audits/independent_analytic_physical_mixture_pin_final.md",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/2392/finite/analytic_physical_ergodic_mixture_pin_checks.json",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/2392/finite/analytic_physical_ergodic_mixture_pin_lean.txt",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/2392/finite/analytic_mixture_pin_checks.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_analytic_physical_ergodic_mixture_pin.py",
+        "computations/verification/verify_analytic_mixture_pin.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/AnalyticPhysicalMixturePinFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/grothendieck_recovered_hilbert_2387_2397.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/analytic_physical_ergodic_mixture_pin.md"
+      ],
+      "boundary": "For arbitrary deterministic unitary sequences with uniformly bounded self-adjoint generators and true physical scaling exp(ihA/N), a fixed positive scalar mixture of same-origin local laws converging to a stationary translation-ergodic limit along a parameter support with finite accumulation point implies locally uniform convergence for every bounded moving deterministic parameter, even across a blind central gap. No count UI, rate, or actual ensemble convergence is asserted."
+    },
+    {
+      "id": "BGS-TRACE-2393",
+      "title": "Actual entire complex spectral transport and simultaneous common-origin flatness through nonnormality",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2393.md",
+      "dependencies": [
+        "BGS-TRACE-416",
+        "BGS-TRACE-420",
+        "BGS-TRACE-2383",
+        "BGS-TRACE-2392"
+      ],
+      "dependency_scope": "The literal physical matrix under complex displacement h/N² has a periodic complex spectral matching with RMS error C(|h|/sqrt(log N)+|h|²log N/N) in unfolded units. All deterministic h=o(sqrt(log N)) have the same local law subsequences; on every fixed complex compact the common-origin point measures are uniformly close in probability, including bounded adaptive choices. No analytic eigenlabel continuation or microscopic weak limit is assumed or proved. Exact independently audited proof at its stated scope. Finite Python controls and finite Lean constituents are not a formalization of the full analytic theorem. Prior physical hypotheses retain their original scope.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/README.md",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/finite_replay.json",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/canonical_render.json",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/2393/audits/independent_complex_spectral_transport_review.md",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/2393/finite/native_complex_spectral_transport_checks.json",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/2393/finite/native_complex_spectral_transport_lean.txt",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/2393/finite/independent_complex_spectral_transport_checks.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_complex_spectral_transport.py",
+        "computations/verification/verify_independent_complex_spectral_transport.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeComplexSpectralTransportFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/grothendieck_recovered_hilbert_2387_2397.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_complex_spectral_transport_and_entire_common_origin.md"
+      ],
+      "boundary": "The literal physical matrix under complex displacement h/N² has a periodic complex spectral matching with RMS error C(|h|/sqrt(log N)+|h|²log N/N) in unfolded units. All deterministic h=o(sqrt(log N)) have the same local law subsequences; on every fixed complex compact the common-origin point measures are uniformly close in probability, including bounded adaptive choices. No analytic eigenlabel continuation or microscopic weak limit is assumed or proved."
+    },
+    {
+      "id": "BGS-TRACE-2394",
+      "title": "Exact central charge fiber sparse encounter deletion at the additive original canonical scale",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2394.md",
+      "dependencies": [
+        "BGS-TRACE-2376",
+        "BGS-TRACE-2381"
+      ],
+      "dependency_scope": "For the complete actual signed rooted generator-basis pair weights, the once-counted hit of any r simultaneous vertex pairs contributes O(r/N) to a canonical tested clock/charge Fourier sum uniformly in arbitrarily fine smooth or exact central charge gates, including D=0 and arbitrary discrete abelian labels. This removes r=o(N) cells at additive scale; no generic dense complement or actual full J₂ is evaluated. Exact independently audited proof at its stated scope. Finite Python controls and finite Lean constituents are not a formalization of the full analytic theorem. Prior physical hypotheses retain their original scope.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/README.md",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/finite_replay.json",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/canonical_render.json",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/2394/audits/independent_central_charge_fiber_observer.md",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/2394/finite/central_sparse_encounter_checks.json",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/2394/finite/central_sparse_encounter_lean.txt",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/2394/finite/independent_central_charge_fiber_finite.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_central_sparse_encounter.py",
+        "computations/verification/verify_independent_central_charge_fiber_observer.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCentralSparseEncounterFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/grothendieck_recovered_hilbert_2387_2397.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_central_charge_fiber_observer_and_sparse_encounter_excision.md"
+      ],
+      "boundary": "For the complete actual signed rooted generator-basis pair weights, the once-counted hit of any r simultaneous vertex pairs contributes O(r/N) to a canonical tested clock/charge Fourier sum uniformly in arbitrarily fine smooth or exact central charge gates, including D=0 and arbitrary discrete abelian labels. This removes r=o(N) cells at additive scale; no generic dense complement or actual full J₂ is evaluated."
+    },
+    {
+      "id": "BGS-TRACE-2395",
+      "title": "Conditional strip law and sharp Hardy thresholds for the invariant secular drift",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2395.md",
+      "dependencies": [
+        "BGS-TRACE-2372",
+        "BGS-TRACE-2374",
+        "BGS-TRACE-2375",
+        "BGS-TRACE-2384"
+      ],
+      "dependency_scope": "At a valid macro tag, conditional Jensen law on a bounded intensity strip has a sharp harmonic-exit convex order envelope and exact one-sided threshold extremizers at saturation, including the complete joint two-height law and critical exponential moment scale. Away from saturation a Hardy drift tail records intensity loss rather than assuming integrability. This is a sharp necessary and realized comparator mechanism for allowed conditional laws, not an actual native local limit. Exact independently audited proof at its stated scope. Finite Python controls and finite Lean constituents are not a formalization of the full analytic theorem. Prior physical hypotheses retain their original scope.",
+      "external_dependencies": [
+        "EXT-POLETSKY-1992-JENSEN-DISKS",
+        "EXT-PICHORIDES-1972-HILBERT"
+      ],
+      "evidence": [
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/README.md",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/finite_replay.json",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/canonical_render.json",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/2395/audits/independent_complete_strip_green_hardy.md",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/2395/audits/independent_strip_hardy_review.md",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/2395/finite/conditional_strip_hardy_checks.json",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/2395/finite/conditional_strip_hardy_lean.txt",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/2395/finite/independent_strip_hardy.json",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/2395/finite/independent_strip_lattice_green_hardy.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_conditional_strip_hardy.py",
+        "computations/verification/independent_strip_hardy.py",
+        "computations/verification/independent_strip_lattice_green_hardy.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/ConditionalStripHardyFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/grothendieck_recovered_hilbert_2387_2397.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/conditional_strip_law_and_sharp_hardy_drift.md"
+      ],
+      "boundary": "At a valid macro tag, conditional Jensen law on a bounded intensity strip has a sharp harmonic-exit convex order envelope and exact one-sided threshold extremizers at saturation, including the complete joint two-height law and critical exponential moment scale. Away from saturation a Hardy drift tail records intensity loss rather than assuming integrability. This is a sharp necessary and realized comparator mechanism for allowed conditional laws, not an actual native local limit."
+    },
+    {
+      "id": "BGS-TRACE-2396",
+      "title": "Exact arithmetic rank of true physical positive Matérn coupling means and compulsory bare-window mass",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2396.md",
+      "dependencies": [
+        "BGS-TRACE-382",
+        "BGS-TRACE-826",
+        "BGS-TRACE-899",
+        "BGS-TRACE-1163",
+        "BGS-TRACE-1295",
+        "BGS-TRACE-1474",
+        "BGS-TRACE-2388"
+      ],
+      "dependency_scope": "True positive means and jets of the full canonical physical energy at algebraic nonbare centers have transcendence degree min(d_N,total jet length) over the complete raw phase field, with divergent d_N and algebraic independence across distinct prescribed tower levels under exact valuation conditions. A distant physical bare neighborhood contributes the explicit positive excess lower asymptotic. No probabilistic independence, effective separation or actual limiting means follows. Exact independently audited proof at its stated scope. Finite Python controls and finite Lean constituents are not a formalization of the full analytic theorem. Prior physical hypotheses retain their original scope.",
+      "external_dependencies": [
+        "EXT-POPESCU-2023"
+      ],
+      "evidence": [
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/README.md",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/finite_replay.json",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/canonical_render.json",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/2396/audits/independent_actual_matern_positive_means_rank.md",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/2396/finite/actual_matern_means_rank_finite.json",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/2396/finite/actual_matern_means_rank_lean.txt",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/2396/finite/independent_matern_exterior_and_bare_mass.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_actual_matern_means_rank.py",
+        "computations/verification/verify_independent_matern_exterior_and_bare_mass.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeActualMaternMeansRankFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/grothendieck_recovered_hilbert_2387_2397.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_actual_matern_means_exact_rank_and_bare_window_mass.md"
+      ],
+      "boundary": "True positive means and jets of the full canonical physical energy at algebraic nonbare centers have transcendence degree min(d_N,total jet length) over the complete raw phase field, with divergent d_N and algebraic independence across distinct prescribed tower levels under exact valuation conditions. A distant physical bare neighborhood contributes the explicit positive excess lower asymptotic. No probabilistic independence, effective separation or actual limiting means follows."
+    },
+    {
+      "id": "BGS-TRACE-2397",
+      "title": "Analytic single-exterior weak law and positive energy pin under exact common-origin transport",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2397.md",
+      "dependencies": [
+        "BGS-TRACE-2392",
+        "BGS-TRACE-2389",
+        "BGS-TRACE-2390"
+      ],
+      "dependency_scope": "For arbitrary deterministic U_N and uniformly bounded self-adjoint A_N, one fixed exterior scalar positive mixture dominating a polynomial tail, converging weakly to a translation-ergodic local law with finite target band energy, and limsup of the same mixture's energy ≤ target energy, forces locally uniform entire continuation of the true reflected canonical energy to the target, all positive derivatives to zero, and weak convergence at every bounded moving real pin. No actual averaged premise or native BGS law is established. Exact independently audited proof at its stated scope. Finite Python controls and finite Lean constituents are not a formalization of the full analytic theorem. Prior physical hypotheses retain their original scope.",
+      "external_dependencies": [
+        "EXT-KATO-ANALYTIC-EIGENBRANCHES"
+      ],
+      "evidence": [
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/README.md",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/finite_replay.json",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/canonical_render.json",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/2397/audits/audit_hilbert_single_exterior_positive_energy_pin.md",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/2397/finite/analytic_single_exterior_positive_energy_pin_checks.json",
+        "evidence/research/grothendieck_recovered_hilbert_2387_2397_20261230/2397/finite/analytic_single_exterior_positive_energy_pin_lean.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_analytic_single_exterior_positive_energy_pin.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/AnalyticSingleExteriorEnergyPinFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/grothendieck_recovered_hilbert_2387_2397.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/analytic_single_exterior_positive_energy_pin.md"
+      ],
+      "boundary": "For arbitrary deterministic U_N and uniformly bounded self-adjoint A_N, one fixed exterior scalar positive mixture dominating a polynomial tail, converging weakly to a translation-ergodic local law with finite target band energy, and limsup of the same mixture's energy ≤ target energy, forces locally uniform entire continuation of the true reflected canonical energy to the target, all positive derivatives to zero, and weak convergence at every bounded moving real pin. No actual averaged premise or native BGS law is established."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
