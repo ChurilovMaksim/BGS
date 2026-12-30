@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/2405303300ef/dimension-global/verify_blaschke_single_radius_criterion.py", line 138, in <module>
+    if __name__=='__main__': main()
+                             ^^^^^^
+  File "/workspace/scratch/2405303300ef/dimension-global/verify_blaschke_single_radius_criterion.py", line 134, in main
+    assert abs(a-b)<1e-12, 'deliberately omitted integer winding rounding'
+           ^^^^^^^^^^^^^^
+AssertionError: deliberately omitted integer winding rounding

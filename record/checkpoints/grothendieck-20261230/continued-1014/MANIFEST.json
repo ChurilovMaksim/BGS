@@ -1,0 +1,284 @@
+{
+  "schema": "exact-raw-research-checkpoint-v1",
+  "base_commit": "19de1cdf29be1343df1a662b41d0ad95db856d92",
+  "date": "2026-12-30",
+  "scope": "Raw preservation only, no registry promotion, no new mathematical conclusion inferred from presence; includes independently reviewed complete packets and explicitly in-progress companion sources. Each original manifest specifies scope. Current literal BGS and signed J2 remain open.",
+  "manifest_checks": {
+    "spectral-global/query-obstruction/query-obstruction-manifest.json": {
+      "verified_bound_files": 6,
+      "missing_or_changed": 0,
+      "manifest_sha256": "6e0c9575bee5e1e5d2781fb67edd2337aad09d46f24ca7aa97c8221b1f5cc52a"
+    },
+    "spectral-global/soft-cap/soft-cap-manifest.json": {
+      "verified_bound_files": 6,
+      "missing_or_changed": 0,
+      "manifest_sha256": "1ac783d4f28ca9880e7e4b472891559b2a9f59eb42ffb47f91ef91dc3205e027"
+    },
+    "spectral-global/native-aperture/aperture-manifest.json": {
+      "verified_bound_files": 6,
+      "missing_or_changed": 0,
+      "manifest_sha256": "33604120a92c8012da86db3fa70d5b6b7fc3d1490ce05ba216c92ce3dc90634c"
+    },
+    "inverse-global/packet/screened-dipole-ward-manifest.json": {
+      "verified_bound_files": 7,
+      "missing_or_changed": 0,
+      "manifest_sha256": "8ed33f8a2b6325d15c95adfbf2b413f64fd3925c8a2e8f673a1e3d8272f320cc"
+    },
+    "inverse-global/packet/native-screened-ward-loop-manifest.json": {
+      "verified_bound_files": 7,
+      "missing_or_changed": 0,
+      "manifest_sha256": "5a409d7348e0821041272072b5b5923ab29108c7d99849690d01225b7436f7ac"
+    },
+    "coherent-global/coherent-history-manifest.json": {
+      "verified_bound_files": 6,
+      "missing_or_changed": 0,
+      "manifest_sha256": "db0133f2e0406158e77dc3fd3afc75dd93dc8ef4bb3395a73dcdcf4fbf2a31c1"
+    },
+    "coherent-global/temporal-bell-cut-manifest.json": {
+      "verified_bound_files": 6,
+      "missing_or_changed": 0,
+      "manifest_sha256": "3810edfdc31ee18a61b860eb909d65de36ba28500db0fd11252188ec60827796"
+    },
+    "coherent-global/simultaneous-bond-manifest.json": {
+      "verified_bound_files": 6,
+      "missing_or_changed": 0,
+      "manifest_sha256": "aa28dfcc2c6d923d54253372dd4e9b21c74650ab552a5eb3bc3dd40833762a44"
+    },
+    "groth-next/reflection/reflection-sector-manifest.json": {
+      "verified_bound_files": 9,
+      "missing_or_changed": 0,
+      "manifest_sha256": "b287600569adde32a88fb56a7fccacaf8a4ca025e681870c9bec6524f2270b13"
+    },
+    "groth-next/reflection/all-order-reflection-manifest.json": {
+      "verified_bound_files": 9,
+      "missing_or_changed": 0,
+      "manifest_sha256": "b50c5bcf5d4a4db7c2a1b4c34e4526477e803d7af69bcf749fc6440f80db75b5"
+    },
+    "signed-next/full-repeat-manifest.json": {
+      "verified_bound_files": 7,
+      "missing_or_changed": 0,
+      "manifest_sha256": "f265130c8824a9d19e5b0883bbd06147dd8a6d6a716c083868f07c14d07a0095"
+    },
+    "signed-next/infinite-tower-manifest.json": {
+      "verified_bound_files": 7,
+      "missing_or_changed": 0,
+      "manifest_sha256": "161d6e8bde5af03bcbc55fd8667524ea598f5a04656fe40a58e0d2d45073bc16"
+    },
+    "dimension-global/schur-condensation-manifest.json": {
+      "verified_bound_files": 10,
+      "missing_or_changed": 0,
+      "manifest_sha256": "48481842c985ce8bfb13e9730143cb4b71563881d30cc35422733af9fbccb65f"
+    },
+    "dimension-global/blaschke-criterion-manifest.json": {
+      "verified_bound_files": 10,
+      "missing_or_changed": 0,
+      "manifest_sha256": "ddccd017aa7f750f1b78ad267f0cd4b0e416736fa1a73bbf2df96ca076938b0f"
+    },
+    "dimension-global/dimension-secular-manifest.json": {
+      "verified_bound_files": 10,
+      "missing_or_changed": 0,
+      "manifest_sha256": "1f7daf966b7c302320f65d0e6461aec7775b0c1d12e605abaa84dc0fee73dc2d"
+    }
+  },
+  "warnings": [],
+  "files": [
+    {
+      "path": "inverse-global/packet/native-screened-ward-loop-manifest.json",
+      "sha256": "5a409d7348e0821041272072b5b5923ab29108c7d99849690d01225b7436f7ac",
+      "git_blob": "1d6b013e47fca131e4384834f32490f4514db371",
+      "bytes": 1667
+    },
+    {
+      "path": "coherent-global/simultaneous-bond-manifest.json",
+      "sha256": "aa28dfcc2c6d923d54253372dd4e9b21c74650ab552a5eb3bc3dd40833762a44",
+      "git_blob": "4a545d42a5d885ae677c3e424b2f37bc8f3494c1",
+      "bytes": 1361
+    },
+    {
+      "path": "coherent-global/NativeSimultaneousTemporalBondFinite.lean",
+      "sha256": "4c94aecb35a2620fc6df613c8f3c13ef4f9f9966e1fcab3c7e464e33e360ba4c",
+      "git_blob": "ac205f6ca228f46fa10bda96b400198a608bdb89",
+      "bytes": 2792
+    },
+    {
+      "path": "coherent-global/native_simultaneous_bond_assertion_guards.txt",
+      "sha256": "d0cb7bff7790335489182d44d20d6b7c406e19d8c46b79f9a7fc9b9b2be380ee",
+      "git_blob": "ce8cee4d83aeb4e226f5c8216122dbf11039b99e",
+      "bytes": 26
+    },
+    {
+      "path": "coherent-global/native_simultaneous_bond_checks.json",
+      "sha256": "3edeb0127d879c3b185df02f69fb47de87992e0e5960120e67cc177c2a01fe28",
+      "git_blob": "639ce4c97610f64e2e46347bef19cf31e34ef198",
+      "bytes": 541
+    },
+    {
+      "path": "coherent-global/native_simultaneous_bond_lean.txt",
+      "sha256": "fb6d2fa1acd4216fb21cdf81a8940c96f2dfe9c4d6ace94eefc97b34f94e73d3",
+      "git_blob": "2cfdf4c8e1b61c4c11e6a61c6ad323c019bfa9c1",
+      "bytes": 584
+    },
+    {
+      "path": "coherent-global/native_simultaneous_temporal_bond_synthesis_and_all_shore_signed_cost.md",
+      "sha256": "10a93fb0ffa109c9b8fcba237b236271f3a2c24f7f1ab6c5cb12773406fa5e70",
+      "git_blob": "aa80273b01fcfd1e7fdbc82f3b7ca7a82f7d1f07",
+      "bytes": 15365
+    },
+    {
+      "path": "coherent-global/verify_native_simultaneous_temporal_bond.py",
+      "sha256": "e7219ea6950aa72847b03d36001be9617609f13bb17cbd7a5b308f8cc9512e3f",
+      "git_blob": "5b32d409c160343939b07508309a0838adad6ea4",
+      "bytes": 9817
+    },
+    {
+      "path": "dimension-global/schur-condensation-manifest.json",
+      "sha256": "48481842c985ce8bfb13e9730143cb4b71563881d30cc35422733af9fbccb65f",
+      "git_blob": "05a6536ac34f5e6234a615f2df6ca29901b35c01",
+      "bytes": 1871
+    },
+    {
+      "path": "dimension-global/schur_partition_condensation-guard--O.log",
+      "sha256": "7dfebda6d70de9c776ea1ef7a72b4ba58804dfd8ba3cdfa7815c2317802794c9",
+      "git_blob": "a7ccd331cae0e424572c296e8704d9c5a7c65976",
+      "bytes": 351
+    },
+    {
+      "path": "dimension-global/schur_partition_condensation-guard--OO.log",
+      "sha256": "7dfebda6d70de9c776ea1ef7a72b4ba58804dfd8ba3cdfa7815c2317802794c9",
+      "git_blob": "a7ccd331cae0e424572c296e8704d9c5a7c65976",
+      "bytes": 351
+    },
+    {
+      "path": "dimension-global/schur_partition_condensation-guard-env.log",
+      "sha256": "7dfebda6d70de9c776ea1ef7a72b4ba58804dfd8ba3cdfa7815c2317802794c9",
+      "git_blob": "a7ccd331cae0e424572c296e8704d9c5a7c65976",
+      "bytes": 351
+    },
+    {
+      "path": "dimension-global/schur_partition_condensation-guard-negative.log",
+      "sha256": "17ba46ab661e031b15f1079fab4dfd051bf19f3ba9c96468f58df827de29d7ad",
+      "git_blob": "19a04052894feed817f7a4240f8afac43b58a485",
+      "bytes": 504
+    },
+    {
+      "path": "dimension-global/schur_partition_condensation-guards.txt",
+      "sha256": "b53c0c231c189192dc410e8ed7bfac513d2f293f56fcf9d9132b0f564a079364",
+      "git_blob": "430e0f4bb7b1faf592d126999db7436009d579ab",
+      "bytes": 48
+    },
+    {
+      "path": "dimension-global/blaschke-criterion-manifest.json",
+      "sha256": "ddccd017aa7f750f1b78ad267f0cd4b0e416736fa1a73bbf2df96ca076938b0f",
+      "git_blob": "57c7a27d28827f3b4909a7fe61d5347888787712",
+      "bytes": 2031
+    },
+    {
+      "path": "dimension-global/NativeBlaschkeSingleRadiusFinite.lean",
+      "sha256": "58b9c59d0e1f924f2f7b300056c3f4bed70bfba8d9e8d8a6608f95d8d3a5d255",
+      "git_blob": "d7aee3a48255bc2c1dac23924ae762ffd5f905ae",
+      "bytes": 2916
+    },
+    {
+      "path": "dimension-global/blaschke-finite.log",
+      "sha256": "94515c6d2e0dc1af1f761ad692387c0d43ca8d8ee956223be8bb482546a0bcc5",
+      "git_blob": "b8be7e9112b43ad938c758681ed546c86ce8cc75",
+      "bytes": 374
+    },
+    {
+      "path": "dimension-global/blaschke-lean.log",
+      "sha256": "550d529d3a986dff576c4d80e9ce2830cdd89020bbef48edb35b69a3654edcb4",
+      "git_blob": "9296bb4c71e6ab1555214cfefa07e1a934aacbc4",
+      "bytes": 832
+    },
+    {
+      "path": "dimension-global/blaschke_single_radius_criterion-guard--O.log",
+      "sha256": "6a3f29a5789fdc4815ad2cd4265a620fed77e65e8f44aaa195b78d5c810401f8",
+      "git_blob": "c30a1fa86875a3c06d3ee7c99f0511d5377bbe05",
+      "bytes": 355
+    },
+    {
+      "path": "dimension-global/blaschke_single_radius_criterion-guard--OO.log",
+      "sha256": "6a3f29a5789fdc4815ad2cd4265a620fed77e65e8f44aaa195b78d5c810401f8",
+      "git_blob": "c30a1fa86875a3c06d3ee7c99f0511d5377bbe05",
+      "bytes": 355
+    },
+    {
+      "path": "dimension-global/blaschke_single_radius_criterion-guard-env.log",
+      "sha256": "6a3f29a5789fdc4815ad2cd4265a620fed77e65e8f44aaa195b78d5c810401f8",
+      "git_blob": "c30a1fa86875a3c06d3ee7c99f0511d5377bbe05",
+      "bytes": 355
+    },
+    {
+      "path": "dimension-global/blaschke_single_radius_criterion-guard-negative.log",
+      "sha256": "c82396287a0cf9bc743433788a0c297d38c1c1ea78e48f37013b2704473dba29",
+      "git_blob": "3fde9b32aefc5431470ff3abcf2b7fe278d39ced",
+      "bytes": 514
+    },
+    {
+      "path": "dimension-global/blaschke_single_radius_criterion-guards.txt",
+      "sha256": "b53c0c231c189192dc410e8ed7bfac513d2f293f56fcf9d9132b0f564a079364",
+      "git_blob": "430e0f4bb7b1faf592d126999db7436009d579ab",
+      "bytes": 48
+    },
+    {
+      "path": "dimension-global/verify_blaschke_single_radius_criterion.py",
+      "sha256": "fcd38c550c554844913ddd8e8c22fc69bb8d4aadeb88b1bbe7af643fdd91d532",
+      "git_blob": "7c02d61758075dd74de28ab4519e0d3ad3161677",
+      "bytes": 6652
+    },
+    {
+      "path": "dimension-global/dimension-secular-manifest.json",
+      "sha256": "1f7daf966b7c302320f65d0e6461aec7775b0c1d12e605abaa84dc0fee73dc2d",
+      "git_blob": "434d43ef884173126dc85c38d3066c9133d3217d",
+      "bytes": 1976
+    },
+    {
+      "path": "dimension-global/dimension_secular_rotation-guard--O.log",
+      "sha256": "bad2881df91f30f41dab149f5bce6f3e769c464e15fb17714148c443cd14e1cd",
+      "git_blob": "932ca502091fadaddce87d2a9dccd768ce3b97a6",
+      "bytes": 349
+    },
+    {
+      "path": "dimension-global/dimension_secular_rotation-guard--OO.log",
+      "sha256": "bad2881df91f30f41dab149f5bce6f3e769c464e15fb17714148c443cd14e1cd",
+      "git_blob": "932ca502091fadaddce87d2a9dccd768ce3b97a6",
+      "bytes": 349
+    },
+    {
+      "path": "dimension-global/dimension_secular_rotation-guard-env.log",
+      "sha256": "bad2881df91f30f41dab149f5bce6f3e769c464e15fb17714148c443cd14e1cd",
+      "git_blob": "932ca502091fadaddce87d2a9dccd768ce3b97a6",
+      "bytes": 349
+    },
+    {
+      "path": "dimension-global/dimension_secular_rotation-guard-negative.log",
+      "sha256": "f35bdc6de534c55cf11333433fd0108bd534c46dc1cdaa404a95bdb6f2ec023b",
+      "git_blob": "ec390f7716807bf85b52b7deff7fcb256ac6db55",
+      "bytes": 586
+    },
+    {
+      "path": "dimension-global/dimension_secular_rotation-guards.txt",
+      "sha256": "b53c0c231c189192dc410e8ed7bfac513d2f293f56fcf9d9132b0f564a079364",
+      "git_blob": "430e0f4bb7b1faf592d126999db7436009d579ab",
+      "bytes": 48
+    },
+    {
+      "path": "inverse-global/packet/native_combined_ward_positive_cubic_poisson_and_log_variance.md",
+      "sha256": "c76becfc0081a7a252b076675004bad983ceda12dc4b7b3e6a390c5cff33a529",
+      "git_blob": "cb1a3580e44b21efa9434856d92917479e364db6",
+      "bytes": 15019
+    },
+    {
+      "path": "groth-next/audit_single_radius_blaschke_full_weak_criterion.md",
+      "sha256": "fd1b859616992573599265bb046fae2a6a75ac4112a51ad45dc27c0090b215fe",
+      "git_blob": "1753df0e8222f08497ee8603a5455e3089820a3f",
+      "bytes": 4415
+    },
+    {
+      "path": "groth-next/audit_combined_ward_positive_cubic_poisson.md",
+      "sha256": "9565b1544579a3e1893eabafc8ccf44d536dc2d6f1a2539855ec17c248b96a34",
+      "git_blob": "19e4a3e2f61c1833e891ff26485e57cad7f7fdf0",
+      "bytes": 3350
+    }
+  ]
+}
