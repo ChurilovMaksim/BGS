@@ -1,0 +1,65 @@
+{
+  "analytic_reviews": [
+    "root-audit/blaschke_crystallization_audit.md",
+    "frontier/audit_blaschke_crystallization.md"
+  ],
+  "direct_project_inputs": [
+    "companion:reciprocal_offshell_scalar.md",
+    "BGS-TRACE-2420 (existing fixed-height unheated determinant criterion)"
+  ],
+  "external_context_only": [
+    "Gluchoff--Hartmann, https://doi.org/10.1007/978-1-4614-5341-3_9 (not needed logically)"
+  ],
+  "formal": {
+    "dependencies": "import Lean, no mathlib",
+    "lemmas": 11,
+    "scope": "finite kernels only; no analytic theorem formalization",
+    "version": "Lean 4.33.1"
+  },
+  "new_imported_external_contracts": [],
+  "numeric": {
+    "author": {
+      "checks": {
+        "exact_analytic_coupling_L2_zero_iff_regular": 156,
+        "exact_area_defect_sandwich": 156,
+        "exact_bounded_extrema": 156,
+        "fiber_positive_part_and_strictness": 19530,
+        "mobius_G_exact_zero_and_inner": 39,
+        "quadrature_generic_strict_extrema": 60,
+        "quadrature_rotated_regular_closed_form": 20,
+        "strict_higher_order_endpoint": 78,
+        "strict_max_iff_coincident": 156,
+        "strict_min_iff_regular": 156,
+        "subharmonic_orders_two_four_six": 78,
+        "unit_mass_F_rational_Gram": 39
+      },
+      "scope": "finite arithmetic and expressly labeled numerical controls only",
+      "total": 20624
+    },
+    "independent": {
+      "checks": {
+        "detector_symmetry": 9,
+        "direct_heat_scan": 576,
+        "floor": 9,
+        "offshell_formula": 18,
+        "regular": 64
+      },
+      "scope": "exact rational finite controls; direct Weyl alternant heat, independent inner coefficient recurrence, rigorous tails",
+      "total": 676
+    }
+  },
+  "scope": "All finite Blaschke subharmonic order; actual two-height bounded functional sharp endpoints, and dimension-uniform finite failure probability O(delta/eta²) for local clock coupling. Not a claim that the native spectrum saturates, nor new priority for all classical ingredients.",
+  "sha256": {
+    "frontier/audit_blaschke_crystallization.md": "3c00673fa5bf66eb0b66d97c2eec29b9caf9ed24d5b63a24f586af10ae732419",
+    "root-audit/blaschke_crystallization_audit.md": "2f574442023b77c74470938506adc363251657e6ab37b49a21db50e151a8cdd8",
+    "root-audit/offshell_blaschke_exact.json": "8f77261abe17fa69fa7885017851142f4a4cbdfbafa928c88f0ba5e25e607e99",
+    "root-audit/verify_offshell_blaschke_exact.py": "3b0feee7790fec1f198769c5923ae16f5716df942ce2be4b6d095b8f66ebf672",
+    "spectral62/BlaschkeCrystallizationFinite.lean": "707700c19ba9ca75bd5a89834ccb2aed7c16c308f26fc8d364e51f28137bfc10",
+    "spectral62/BlaschkeCrystallizationFinite_receipt.txt": "235afc34dc9003ef06ecc47edb740c101d6c759a576a1afb41a26e1b6ece150d",
+    "spectral62/blaschke_subharmonic_crystallization.md": "243609c91add2463c19d171dd0a18a4150e82be60d3f266089b81caaed481491",
+    "spectral62/crystallization_replay.json": "7567eb15ca7fb929f0086566949b9e06fa0484f8f009984c887adc2597c10783",
+    "spectral62/offshell_prior_attribution.md": "d62f88d107efc85ba01fcb30ecce6919ce7173b44f2930d95b38fdcaecbce9e3",
+    "spectral62/verify_blaschke_subharmonic_crystallization.py": "d67a1625c8362e357420fe606c90137847fd985d62b77f1bccadee34a16a3827"
+  },
+  "source": "blaschke_subharmonic_crystallization.md"
+}
