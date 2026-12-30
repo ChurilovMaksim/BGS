@@ -1,0 +1,15 @@
+# Fixed occupation joint last-exit determinant (working algebra, no giant estimate)
+
+For literal U or the actual composite Q=U tensor conjugate U, fix a support S of k coordinate labels and positive occupations n_i, total m. Let A_n(Q)=sum over all rooted cycles with exactly n_i visits to each i in S of product Q_{a_t,a_(t+1)}. For each fixed root w∈S, the connected Eulerian edge-array coefficient by the last-exit tree expansion (equivalently the zero-contrast derivative of the complete-edge resummation) is
+
+A_n=m prod_i (n_i−1)! sum_{M: row=col=n} t_w(M) prod_ij Q_ij^(m_ij)/m_ij!,
+
+where t_w(M) is the directed matrix-tree determinant counting spanning last-exit trees toward w with actual edge multiplicities. Arrays with disconnected support have t_w(M)=0. The coefficient is independent of root w because row and column sums agree. Expand t_w as sum of trees t of abstract directed edge pairs with weight prod_{(i,j) in t}m_ij. Shifting each M by its one-per-nonroot-outedge tree gives residual bosonic margins a_i=n_i−1_{i≠w}, b_j=n_j−indegree_t(j), with m−k+1 residual edges. Crucially a is independent of t but b depends on it. The residual weighted sum is the normalized occupation matrix element of Sym^(m−k+1) Q restricted to S, divided by sqrt(prod a_i! b_i!). This is a contraction matrix element, but not a common scalar across trees.
+
+A more direct exact form sums the tree signs first. Write x=Q_S y, and L(y)=diag(x)−Q_S diag(y). Tree forward orientation uses edge weight Q_ij y_j. The rowwise multinomial coefficient of the residual arrays is prod_i x_i^{a_i}/a_i!. Summing all trees by the weighted matrix-tree theorem and multiplying the occupation factorials gives
+
+A_n(Q)= (m/n_w) [y^n] x_w prod_i x_i^(n_i−1) det L(y)_{hat w}.
+
+This is an exact joint fermionic tree determinant times bosonic polynomial, with degree k−1 and m−k+1 respectively. It is not a determinant of Q_S alone: diagonal entries of L involve full row sums with y. When n_i=1 all i, allowed trees have indegree≤1 so they are directed Hamiltonian paths toward w, with one residual edge closing the cycle. Thus the formula reduces exactly to the original Hamiltonian cycle amplitude, not to an elementary principal determinant; replacing the tree determinant by a generic bound loses the required signs and overcounts intermediate indegree profiles if the coefficient is not extracted.
+
+For composite Q, |Q_ij|<=C/N, k∼N. A unit-circle coefficient estimate with Hadamard gives row cap |x_i|+C sqrt(k)/N. Typical x_i over independent auxiliary phases y have scale sqrt(k)/N, but even a uniform determinant estimate at that scale would cost (sqrt(k)/N)^k≈N^(−k/2), before summing the binom(N²,k)≈N^k physical support sets. Thus the modulus estimate does not close almost-simple giant. Any actual improvement must use the joint determinant/cycle signs across different supports or edge arrays, rather than estimating the weighted tree determinant or the residual permanent separately. No new asymptotic evaluation or registered result is claimed.
