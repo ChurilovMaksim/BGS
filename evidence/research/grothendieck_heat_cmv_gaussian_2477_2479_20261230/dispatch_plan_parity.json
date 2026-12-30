@@ -1,0 +1,61 @@
+{
+  "status": "PASS",
+  "scope": "Inert complete portable dispatch plan only, not a full hosted computation. All exact prior 2434 invocation rows remain, plus five separately reviewed standalone verification rows for the three scoped heat/CMV/Gaussian theorems. Exact prior TRACE2476 remote science tree; final pre-receipt exact science and local structural/strict receipt tree; newly recorded parity receipt itself is not a verifier.",
+  "prior_count": 2434,
+  "final_count": 2439,
+  "prior_plan_sha256": "16d3e0a44a3530b269fd3aa261460aa010d2dcc810d7a8d6bbe1be15b539bf22",
+  "final_plan_sha256": "3f747782331197261c15d0015d142f50338861109b15020a01e3febd5bd76c0c",
+  "pre_receipt_input_commit": "2ec7d148d2309ecd6c90acc268d68cad26ab86d6",
+  "pre_receipt_source_files": 43403,
+  "pre_receipt_source_tree_sha256": "ea168bbc15cdcc067aa0ddf9a9facf36eed84e3aa57da12d4bce606995913b2b",
+  "pre_receipt_plan_json_sha256": "377f627e1175ec1ddd073cb1fb79ca3c2c2d099dbffbd6082a3687cc535059fd",
+  "new_invocations": [
+    {
+      "name": "verify_deterministic_cmv_block_closure",
+      "source": "computations/verification/verify_deterministic_cmv_block_closure.py",
+      "command": [
+        "$PYTHON",
+        "$ROOT/computations/verification/verify_deterministic_cmv_block_closure.py"
+      ],
+      "producer": null
+    },
+    {
+      "name": "verify_deterministic_cmv_terminal_independent",
+      "source": "computations/verification/verify_deterministic_cmv_terminal_independent.py",
+      "command": [
+        "$PYTHON",
+        "$ROOT/computations/verification/verify_deterministic_cmv_terminal_independent.py"
+      ],
+      "producer": null
+    },
+    {
+      "name": "verify_native_gaussian_relative",
+      "source": "computations/verification/verify_native_gaussian_relative.py",
+      "command": [
+        "$PYTHON",
+        "$ROOT/computations/verification/verify_native_gaussian_relative.py"
+      ],
+      "producer": null
+    },
+    {
+      "name": "verify_native_microscopic_dyson_dual",
+      "source": "computations/verification/verify_native_microscopic_dyson_dual.py",
+      "command": [
+        "$PYTHON",
+        "$ROOT/computations/verification/verify_native_microscopic_dyson_dual.py"
+      ],
+      "producer": null
+    },
+    {
+      "name": "verify_native_microscopic_dyson_dual_independent",
+      "source": "computations/verification/verify_native_microscopic_dyson_dual_independent.py",
+      "command": [
+        "$PYTHON",
+        "$ROOT/computations/verification/verify_native_microscopic_dyson_dual_independent.py"
+      ],
+      "producer": null
+    }
+  ],
+  "all_prior_rows_exact": true,
+  "no_historical_replay_change": true
+}
