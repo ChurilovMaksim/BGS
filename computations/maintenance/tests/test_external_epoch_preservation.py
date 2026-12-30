@@ -215,9 +215,45 @@ class ExternalEpochPreservation(unittest.TestCase):
                         with self.assertRaisesRegex(RuntimeError,'newly admitted Paley-Wiener contract differs'):
                             check_external_epoch(root,epoch)
 
+    def test_secular_law_reviewed_contract_mutations(self):
+        """Pin the three explicitly admitted recent contracts, not only their total count."""
+        for name in ('EXT-AIZENMAN-WARZEL-2015-STATIONARY-CAUCHY',
+                     'EXT-CHHAIBI-NAJNUDEL-NIKEGHBALI-2014-MICROSCOPIC-CUE-ENTIRE',
+                     'EXT-POLETSKY-1992-JENSEN-DISKS'):
+            with tempfile.TemporaryDirectory() as temporary:
+                root=Path(temporary); epoch, registry, _=self.fixture(root)
+                base=next(r for r in registry['dependencies'] if r['id']==name)
+                self.assertEqual(epoch['external_dependency_extension']['added_ids'].count(name),1)
+                for field in ('authors','title','identifier','pinned_version','locator',
+                              'checked_on','mapping','dependency_role','project_sources','source_url'):
+                    with self.subTest(id=name,field=field):
+                        altered=copy.deepcopy(registry)
+                        row=next(r for r in altered['dependencies'] if r['id']==name)
+                        row[field]=['unreviewed-substitute'] if isinstance(base[field],list) else 'unreviewed substitute'
+                        self.save(root,altered)
+                        with self.assertRaisesRegex(RuntimeError,'newly admitted secular-law contract differs'):
+                            check_external_epoch(root,epoch)
+                # Omission must fail even when the registry and its declaration agree.
+                missing=copy.deepcopy(registry)
+                missing['dependencies']=[r for r in missing['dependencies'] if r['id']!=name]
+                self.save(root,missing)
+                altered_epoch=copy.deepcopy(epoch)
+                altered_epoch['external_dependency_extension']['added_ids'].remove(name)
+                with self.assertRaisesRegex(RuntimeError,'external extension requires explicit epoch review'):
+                    check_external_epoch(root,altered_epoch)
+                # A replacement ID, self-declared in both layers, is also forbidden.
+                replacement=copy.deepcopy(registry)
+                next(r for r in replacement['dependencies'] if r['id']==name)['id']=name+'-MUTATED'
+                self.save(root,replacement)
+                altered_epoch=copy.deepcopy(epoch)
+                ids=altered_epoch['external_dependency_extension']['added_ids']
+                ids[ids.index(name)]=name+'-MUTATED'
+                with self.assertRaisesRegex(RuntimeError,'external extension requires explicit epoch review'):
+                    check_external_epoch(root,altered_epoch)
+
     def test_current_epoch_preserves_39_contracts(self):
         epoch=json.loads((ROOT/'record/claim_integration_epochs.json').read_text())
-        self.assertEqual(check_external_epoch(ROOT,epoch),(39,138))
+        self.assertEqual(check_external_epoch(ROOT,epoch),(39,141))
 
     def test_exact_dr_operator_extension_rejects_all_unreviewed_mutations(self):
         epoch=json.loads((ROOT/'record/claim_integration_epochs.json').read_text())
@@ -305,7 +341,7 @@ class ExternalEpochPreservation(unittest.TestCase):
                  for path in sealed['project_sources']]
             self.save_store(root,[self.amendment(sealed,'project_sources',new)])
             self.save(root,self.relocated_registry(registry,'project_sources',new))
-            self.assertEqual(check_external_epoch(root,epoch),(39,138))
+            self.assertEqual(check_external_epoch(root,epoch),(39,141))
 
     def test_tampered_amended_value_rejected(self):
         with tempfile.TemporaryDirectory() as temporary:
