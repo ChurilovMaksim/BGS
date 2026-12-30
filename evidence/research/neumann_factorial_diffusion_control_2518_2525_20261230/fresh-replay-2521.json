@@ -1,0 +1,95 @@
+[
+  {
+    "claim": "BGS-TRACE-2521",
+    "path": "computations/verification/verify_native_full_signed_planck_trace.py",
+    "sha256": "a411375f3748de57aa8ec663b6e57e80fa7b48f93877e95eaa070460d9c9d574",
+    "mode": "positive-normal-signed-1-verify_native_full_signed_planck_trace",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"counts\": {\n    \"calendars\": 40,\n    \"jacobian\": 240,\n    \"noncommuting\": 80,\n    \"raw_fft\": 285,\n    \"sine_remainders\": 112,\n    \"wrong_scalar\": 10\n  },\n  \"literal_centered_signed_response_over_tau\": \"-15.707963267948966192313216916397514420985\",\n  \"literal_fixed_root_linf\": \"0.0\",\n  \"literal_flat_trace_derivative\": \"31.4159265358979323846264338327950288419716\",\n  \"max_errors\": {\n    \"bare_calendar\": 5.773162943052169e-15,\n    \"cyclic\": 5.915491139837291e-13,\n    \"physical_fft\": 2.0655503916206297e-15\n  },\n  \"nonlinear_stress\": [\n    {\n      \"actual_bell_subtracted_response\": 9.517198465536225e-06,\n      \"actual_both_subtracted_response\": -0.00021822161515267483,\n      \"classical_target\": -0.002711113245018937,\n      \"error\": 0.002720630443484473,\n      \"n\": 31,\n      \"nonnative_strength\": 0.00013\n    },\n    {\n      \"actual_bell_subtracted_response\": -0.00011131796292995766,\n      \"actual_both_subtracted_response\": 3.658196728901665e-05,\n      \"classical_target\": -0.002711113245018937,\n      \"error\": 0.002599795282088979,\n      \"n\": 61,\n      \"nonnative_strength\": 0.00013\n    },\n    {\n      \"actual_bell_subtracted_response\": -0.00046576230746581126,\n      \"actual_both_subtracted_response\": -0.00020755114182797178,\n      \"classical_target\": -0.002711113245018937,\n      \"error\": 0.0022453509375531255,\n      \"n\": 101,\n      \"nonnative_strength\": 0.00013\n    },\n    {\n      \"actual_bell_subtracted_response\": -0.0010189038606184253,\n      \"actual_both_subtracted_response\": -0.0008203179269967358,\n      \"classical_target\": -0.002711113245018937,\n      \"error\": 0.0016922093844005115,\n      \"n\": 181,\n      \"nonnative_strength\": 0.00013\n    },\n    {\n      \"actual_bell_subtracted_response\": -0.0013730113686574175,\n      \"actual_both_subtracted_response\": -0.001225248550875639,\n      \"classical_target\": -0.002711113245018937,\n      \"error\": 0.0013381018763615193,\n      \"n\": 263,\n      \"nonnative_strength\": 0.00013\n    },\n    {\n      \"actual_bell_subtracted_response\": -0.0019192378842375346,\n      \"actual_both_subtracted_response\": -0.0018404127306826234,\n      \"classical_target\": -0.002711113245018937,\n      \"error\": 0.0007918753607814022,\n      \"n\": 521,\n      \"nonnative_strength\": 0.00013\n    },\n    {\n      \"actual_bell_subtracted_response\": -0.0022785269590249735,\n      \"actual_both_subtracted_response\": -0.0022381232310164766,\n      \"classical_target\": -0.002711113245018937,\n      \"error\": 0.0004325862859939633,\n      \"n\": 1031,\n      \"nonnative_strength\": 0.00013\n    },\n    {\n      \"actual_bell_subtracted_response\": -0.0024282708822652155,\n      \"actual_both_subtracted_response\": -0.002402490442618667,\n      \"classical_target\": -0.002711113245018937,\n      \"error\": 0.0002828423627537213,\n      \"n\": 1621,\n      \"nonnative_strength\": 0.00013\n    },\n    {\n      \"actual_bell_subtracted_response\": -0.002501317518141144,\n      \"actual_both_subtracted_response\": -0.0024824154091348223,\n      \"classical_target\": -0.002711113245018937,\n      \"error\": 0.0002097957268777928,\n      \"n\": 2213,\n      \"nonnative_strength\": 0.00013\n    }\n  ],\n  \"scope\": \"Actual periodized frame and original Fresnel comb; stress 0.00013 explicitly nonliteral, and separately 200-digit classical original literal flow with rigorous remainder in the theorem. No direct double resolution of quantum tau.\",\n  \"status\": \"PASS\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2521",
+    "path": "computations/verification/verify_native_full_signed_planck_trace.py",
+    "sha256": "a411375f3748de57aa8ec663b6e57e80fa7b48f93877e95eaa070460d9c9d574",
+    "mode": "positive-repeat-signed-1-verify_native_full_signed_planck_trace",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"counts\": {\n    \"calendars\": 40,\n    \"jacobian\": 240,\n    \"noncommuting\": 80,\n    \"raw_fft\": 285,\n    \"sine_remainders\": 112,\n    \"wrong_scalar\": 10\n  },\n  \"literal_centered_signed_response_over_tau\": \"-15.707963267948966192313216916397514420985\",\n  \"literal_fixed_root_linf\": \"0.0\",\n  \"literal_flat_trace_derivative\": \"31.4159265358979323846264338327950288419716\",\n  \"max_errors\": {\n    \"bare_calendar\": 5.773162943052169e-15,\n    \"cyclic\": 5.915491139837291e-13,\n    \"physical_fft\": 2.0655503916206297e-15\n  },\n  \"nonlinear_stress\": [\n    {\n      \"actual_bell_subtracted_response\": 9.517198465536225e-06,\n      \"actual_both_subtracted_response\": -0.00021822161515267483,\n      \"classical_target\": -0.002711113245018937,\n      \"error\": 0.002720630443484473,\n      \"n\": 31,\n      \"nonnative_strength\": 0.00013\n    },\n    {\n      \"actual_bell_subtracted_response\": -0.00011131796292995766,\n      \"actual_both_subtracted_response\": 3.658196728901665e-05,\n      \"classical_target\": -0.002711113245018937,\n      \"error\": 0.002599795282088979,\n      \"n\": 61,\n      \"nonnative_strength\": 0.00013\n    },\n    {\n      \"actual_bell_subtracted_response\": -0.00046576230746581126,\n      \"actual_both_subtracted_response\": -0.00020755114182797178,\n      \"classical_target\": -0.002711113245018937,\n      \"error\": 0.0022453509375531255,\n      \"n\": 101,\n      \"nonnative_strength\": 0.00013\n    },\n    {\n      \"actual_bell_subtracted_response\": -0.0010189038606184253,\n      \"actual_both_subtracted_response\": -0.0008203179269967358,\n      \"classical_target\": -0.002711113245018937,\n      \"error\": 0.0016922093844005115,\n      \"n\": 181,\n      \"nonnative_strength\": 0.00013\n    },\n    {\n      \"actual_bell_subtracted_response\": -0.0013730113686574175,\n      \"actual_both_subtracted_response\": -0.001225248550875639,\n      \"classical_target\": -0.002711113245018937,\n      \"error\": 0.0013381018763615193,\n      \"n\": 263,\n      \"nonnative_strength\": 0.00013\n    },\n    {\n      \"actual_bell_subtracted_response\": -0.0019192378842375346,\n      \"actual_both_subtracted_response\": -0.0018404127306826234,\n      \"classical_target\": -0.002711113245018937,\n      \"error\": 0.0007918753607814022,\n      \"n\": 521,\n      \"nonnative_strength\": 0.00013\n    },\n    {\n      \"actual_bell_subtracted_response\": -0.0022785269590249735,\n      \"actual_both_subtracted_response\": -0.0022381232310164766,\n      \"classical_target\": -0.002711113245018937,\n      \"error\": 0.0004325862859939633,\n      \"n\": 1031,\n      \"nonnative_strength\": 0.00013\n    },\n    {\n      \"actual_bell_subtracted_response\": -0.0024282708822652155,\n      \"actual_both_subtracted_response\": -0.002402490442618667,\n      \"classical_target\": -0.002711113245018937,\n      \"error\": 0.0002828423627537213,\n      \"n\": 1621,\n      \"nonnative_strength\": 0.00013\n    },\n    {\n      \"actual_bell_subtracted_response\": -0.002501317518141144,\n      \"actual_both_subtracted_response\": -0.0024824154091348223,\n      \"classical_target\": -0.002711113245018937,\n      \"error\": 0.0002097957268777928,\n      \"n\": 2213,\n      \"nonnative_strength\": 0.00013\n    }\n  ],\n  \"scope\": \"Actual periodized frame and original Fresnel comb; stress 0.00013 explicitly nonliteral, and separately 200-digit classical original literal flow with rigorous remainder in the theorem. No direct double resolution of quantum tau.\",\n  \"status\": \"PASS\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2521",
+    "path": "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/signed-1-verify_native_full_signed_planck_trace-original-verify_native_full_signed_planck_trace.py.txt",
+    "sha256": "a411375f3748de57aa8ec663b6e57e80fa7b48f93877e95eaa070460d9c9d574",
+    "mode": "original-normal-signed-1-verify_native_full_signed_planck_trace",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"counts\": {\n    \"calendars\": 40,\n    \"jacobian\": 240,\n    \"noncommuting\": 80,\n    \"raw_fft\": 285,\n    \"sine_remainders\": 112,\n    \"wrong_scalar\": 10\n  },\n  \"literal_centered_signed_response_over_tau\": \"-15.707963267948966192313216916397514420985\",\n  \"literal_fixed_root_linf\": \"0.0\",\n  \"literal_flat_trace_derivative\": \"31.4159265358979323846264338327950288419716\",\n  \"max_errors\": {\n    \"bare_calendar\": 5.773162943052169e-15,\n    \"cyclic\": 5.915491139837291e-13,\n    \"physical_fft\": 2.0655503916206297e-15\n  },\n  \"nonlinear_stress\": [\n    {\n      \"actual_bell_subtracted_response\": 9.517198465536225e-06,\n      \"actual_both_subtracted_response\": -0.00021822161515267483,\n      \"classical_target\": -0.002711113245018937,\n      \"error\": 0.002720630443484473,\n      \"n\": 31,\n      \"nonnative_strength\": 0.00013\n    },\n    {\n      \"actual_bell_subtracted_response\": -0.00011131796292995766,\n      \"actual_both_subtracted_response\": 3.658196728901665e-05,\n      \"classical_target\": -0.002711113245018937,\n      \"error\": 0.002599795282088979,\n      \"n\": 61,\n      \"nonnative_strength\": 0.00013\n    },\n    {\n      \"actual_bell_subtracted_response\": -0.00046576230746581126,\n      \"actual_both_subtracted_response\": -0.00020755114182797178,\n      \"classical_target\": -0.002711113245018937,\n      \"error\": 0.0022453509375531255,\n      \"n\": 101,\n      \"nonnative_strength\": 0.00013\n    },\n    {\n      \"actual_bell_subtracted_response\": -0.0010189038606184253,\n      \"actual_both_subtracted_response\": -0.0008203179269967358,\n      \"classical_target\": -0.002711113245018937,\n      \"error\": 0.0016922093844005115,\n      \"n\": 181,\n      \"nonnative_strength\": 0.00013\n    },\n    {\n      \"actual_bell_subtracted_response\": -0.0013730113686574175,\n      \"actual_both_subtracted_response\": -0.001225248550875639,\n      \"classical_target\": -0.002711113245018937,\n      \"error\": 0.0013381018763615193,\n      \"n\": 263,\n      \"nonnative_strength\": 0.00013\n    },\n    {\n      \"actual_bell_subtracted_response\": -0.0019192378842375346,\n      \"actual_both_subtracted_response\": -0.0018404127306826234,\n      \"classical_target\": -0.002711113245018937,\n      \"error\": 0.0007918753607814022,\n      \"n\": 521,\n      \"nonnative_strength\": 0.00013\n    },\n    {\n      \"actual_bell_subtracted_response\": -0.0022785269590249735,\n      \"actual_both_subtracted_response\": -0.0022381232310164766,\n      \"classical_target\": -0.002711113245018937,\n      \"error\": 0.0004325862859939633,\n      \"n\": 1031,\n      \"nonnative_strength\": 0.00013\n    },\n    {\n      \"actual_bell_subtracted_response\": -0.0024282708822652155,\n      \"actual_both_subtracted_response\": -0.002402490442618667,\n      \"classical_target\": -0.002711113245018937,\n      \"error\": 0.0002828423627537213,\n      \"n\": 1621,\n      \"nonnative_strength\": 0.00013\n    },\n    {\n      \"actual_bell_subtracted_response\": -0.002501317518141144,\n      \"actual_both_subtracted_response\": -0.0024824154091348223,\n      \"classical_target\": -0.002711113245018937,\n      \"error\": 0.0002097957268777928,\n      \"n\": 2213,\n      \"nonnative_strength\": 0.00013\n    }\n  ],\n  \"scope\": \"Actual periodized frame and original Fresnel comb; stress 0.00013 explicitly nonliteral, and separately 200-digit classical original literal flow with rigorous remainder in the theorem. No direct double resolution of quantum tau.\",\n  \"status\": \"PASS\"\n}\n",
+    "stderr": "",
+    "executed_original_sha256": "a411375f3748de57aa8ec663b6e57e80fa7b48f93877e95eaa070460d9c9d574"
+  },
+  {
+    "claim": "BGS-TRACE-2521",
+    "path": "computations/verification/verify_native_full_signed_planck_trace.py",
+    "sha256": "a411375f3748de57aa8ec663b6e57e80fa7b48f93877e95eaa070460d9c9d574",
+    "mode": "optimizer-refusal-signed-1-verify_native_full_signed_planck_trace-O",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_full_signed_planck_trace.py\", line 4, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2521",
+    "path": "computations/verification/verify_native_full_signed_planck_trace.py",
+    "sha256": "a411375f3748de57aa8ec663b6e57e80fa7b48f93877e95eaa070460d9c9d574",
+    "mode": "optimizer-refusal-signed-1-verify_native_full_signed_planck_trace-OO",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_full_signed_planck_trace.py\", line 4, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2521",
+    "path": "computations/verification/verify_native_full_signed_planck_trace.py",
+    "sha256": "a411375f3748de57aa8ec663b6e57e80fa7b48f93877e95eaa070460d9c9d574",
+    "mode": "optimizer-refusal-signed-1-verify_native_full_signed_planck_trace-env1",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_full_signed_planck_trace.py\", line 4, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2521",
+    "path": "computations/verification/verify_native_full_signed_planck_trace.py",
+    "sha256": "a411375f3748de57aa8ec663b6e57e80fa7b48f93877e95eaa070460d9c9d574",
+    "mode": "optimizer-refusal-signed-1-verify_native_full_signed_planck_trace-env2",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_full_signed_planck_trace.py\", line 4, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2521",
+    "path": "formalization/Bgs/NativeFullSignedPlanckTraceFinite.lean",
+    "sha256": "89f325a1978ebd25a73a78c355d97c3a81a726786e37386c17e1610881d06ef3",
+    "mode": "lean",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2521",
+    "path": "formalization/Bgs/NativeFullSignedPlanckTraceFinite.lean",
+    "sha256": "89f325a1978ebd25a73a78c355d97c3a81a726786e37386c17e1610881d06ef3",
+    "mode": "lean-axiom-probe",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'BGS.NativeFullSignedPlanckTraceFinite.bareUnimodularHalf' does not depend on any axioms\n'BGS.NativeFullSignedPlanckTraceFinite.bellSlope' does not depend on any axioms\n'BGS.NativeFullSignedPlanckTraceFinite.cubicPowerBudget' does not depend on any axioms\n'BGS.NativeFullSignedPlanckTraceFinite.detOfIminus' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BGS.NativeFullSignedPlanckTraceFinite.evenFourierHessian' does not depend on any axioms\n'BGS.NativeFullSignedPlanckTraceFinite.fixedOneClock' does not depend on any axioms\n'BGS.NativeFullSignedPlanckTraceFinite.floorVsBell' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BGS.NativeFullSignedPlanckTraceFinite.flowRemainder' does not depend on any axioms\n'BGS.NativeFullSignedPlanckTraceFinite.fourRoots' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BGS.NativeFullSignedPlanckTraceFinite.fourthOrderCount' does not depend on any axioms\n'BGS.NativeFullSignedPlanckTraceFinite.positiveSlope' does not depend on any axioms\n'BGS.NativeFullSignedPlanckTraceFinite.reciprocalShift' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BGS.NativeFullSignedPlanckTraceFinite.traceDerivative' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BGS.NativeFullSignedPlanckTraceFinite.weightedSignedProduct' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "stderr": "",
+    "exact_appended_probe": "#print axioms BGS.NativeFullSignedPlanckTraceFinite.bareUnimodularHalf\n#print axioms BGS.NativeFullSignedPlanckTraceFinite.bellSlope\n#print axioms BGS.NativeFullSignedPlanckTraceFinite.cubicPowerBudget\n#print axioms BGS.NativeFullSignedPlanckTraceFinite.detOfIminus\n#print axioms BGS.NativeFullSignedPlanckTraceFinite.evenFourierHessian\n#print axioms BGS.NativeFullSignedPlanckTraceFinite.fixedOneClock\n#print axioms BGS.NativeFullSignedPlanckTraceFinite.floorVsBell\n#print axioms BGS.NativeFullSignedPlanckTraceFinite.flowRemainder\n#print axioms BGS.NativeFullSignedPlanckTraceFinite.fourRoots\n#print axioms BGS.NativeFullSignedPlanckTraceFinite.fourthOrderCount\n#print axioms BGS.NativeFullSignedPlanckTraceFinite.positiveSlope\n#print axioms BGS.NativeFullSignedPlanckTraceFinite.reciprocalShift\n#print axioms BGS.NativeFullSignedPlanckTraceFinite.traceDerivative\n#print axioms BGS.NativeFullSignedPlanckTraceFinite.weightedSignedProduct\n",
+    "probe_sha256": "aae3f83aa24471bb85afee0946f7d7990d6d31f4f0a8526510dfed75b55419f3"
+  }
+]

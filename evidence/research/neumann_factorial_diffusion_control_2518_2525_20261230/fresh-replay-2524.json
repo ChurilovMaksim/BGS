@@ -1,0 +1,83 @@
+[
+  {
+    "claim": "BGS-TRACE-2524",
+    "path": "computations/verification/verify_planck_cluster_splitting.py",
+    "sha256": "24823593548d4ff96120755e71e5e64dac0ddd745666550ada74d9f3942fc300",
+    "mode": "positive-normal-cluster-1-verify_planck_cluster_splitting",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"checks\": {\n    \"critical_constant_exact\": 200,\n    \"critical_interpolation\": 51,\n    \"exact_relative_bracket_or_transition\": 15,\n    \"moving_seam_principal_log_of_unitaries\": 36,\n    \"ordinary_trace_bound_does_not_count_r_minus_one\": 200,\n    \"periodized_thermal_duality\": 5,\n    \"positive_all_fixed_temperatures\": 51,\n    \"positive_traceless_PSD_and_mass\": 51,\n    \"projection_weyl_selfduality\": 51,\n    \"proper_unknown_center_and_op\": 36,\n    \"r_minus_one_active_for_actual_Gabor\": 51,\n    \"radon_common_scalar_exact\": 28,\n    \"radon_disjoint_unit_mass\": 7,\n    \"sharp_separated_packet_dircount\": 8,\n    \"true_real_gaussian_vector_covariance\": 51\n  },\n  \"seed\": 625357,\n  \"status\": \"PASS\",\n  \"total\": 841\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2524",
+    "path": "computations/verification/verify_planck_cluster_splitting.py",
+    "sha256": "24823593548d4ff96120755e71e5e64dac0ddd745666550ada74d9f3942fc300",
+    "mode": "positive-repeat-cluster-1-verify_planck_cluster_splitting",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"checks\": {\n    \"critical_constant_exact\": 200,\n    \"critical_interpolation\": 51,\n    \"exact_relative_bracket_or_transition\": 15,\n    \"moving_seam_principal_log_of_unitaries\": 36,\n    \"ordinary_trace_bound_does_not_count_r_minus_one\": 200,\n    \"periodized_thermal_duality\": 5,\n    \"positive_all_fixed_temperatures\": 51,\n    \"positive_traceless_PSD_and_mass\": 51,\n    \"projection_weyl_selfduality\": 51,\n    \"proper_unknown_center_and_op\": 36,\n    \"r_minus_one_active_for_actual_Gabor\": 51,\n    \"radon_common_scalar_exact\": 28,\n    \"radon_disjoint_unit_mass\": 7,\n    \"sharp_separated_packet_dircount\": 8,\n    \"true_real_gaussian_vector_covariance\": 51\n  },\n  \"seed\": 625357,\n  \"status\": \"PASS\",\n  \"total\": 841\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2524",
+    "path": "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/cluster-1-verify_planck_cluster_splitting-original-verify_planck_cluster_splitting.py.txt",
+    "sha256": "badd85e18a2d3b33313ba66eb743c719121e8da8422ae931d85ff5a589c78da2",
+    "mode": "original-normal-cluster-1-verify_planck_cluster_splitting",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"checks\": {\n    \"critical_constant_exact\": 200,\n    \"critical_interpolation\": 51,\n    \"exact_relative_bracket_or_transition\": 15,\n    \"moving_seam_principal_log_of_unitaries\": 36,\n    \"ordinary_trace_bound_does_not_count_r_minus_one\": 200,\n    \"periodized_thermal_duality\": 5,\n    \"positive_all_fixed_temperatures\": 51,\n    \"positive_traceless_PSD_and_mass\": 51,\n    \"projection_weyl_selfduality\": 51,\n    \"proper_unknown_center_and_op\": 36,\n    \"r_minus_one_active_for_actual_Gabor\": 51,\n    \"radon_common_scalar_exact\": 28,\n    \"radon_disjoint_unit_mass\": 7,\n    \"sharp_separated_packet_dircount\": 8,\n    \"true_real_gaussian_vector_covariance\": 51\n  },\n  \"seed\": 625357,\n  \"status\": \"PASS\",\n  \"total\": 841\n}\n",
+    "stderr": "",
+    "executed_original_sha256": "badd85e18a2d3b33313ba66eb743c719121e8da8422ae931d85ff5a589c78da2"
+  },
+  {
+    "claim": "BGS-TRACE-2524",
+    "path": "computations/verification/verify_planck_cluster_splitting.py",
+    "sha256": "24823593548d4ff96120755e71e5e64dac0ddd745666550ada74d9f3942fc300",
+    "mode": "optimizer-refusal-cluster-1-verify_planck_cluster_splitting-O",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_planck_cluster_splitting.py\", line 2, in <module>\n    raise RuntimeError('normal verification required; optimized Python is rejected')\nRuntimeError: normal verification required; optimized Python is rejected\n"
+  },
+  {
+    "claim": "BGS-TRACE-2524",
+    "path": "computations/verification/verify_planck_cluster_splitting.py",
+    "sha256": "24823593548d4ff96120755e71e5e64dac0ddd745666550ada74d9f3942fc300",
+    "mode": "optimizer-refusal-cluster-1-verify_planck_cluster_splitting-OO",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_planck_cluster_splitting.py\", line 2, in <module>\n    raise RuntimeError('normal verification required; optimized Python is rejected')\nRuntimeError: normal verification required; optimized Python is rejected\n"
+  },
+  {
+    "claim": "BGS-TRACE-2524",
+    "path": "computations/verification/verify_planck_cluster_splitting.py",
+    "sha256": "24823593548d4ff96120755e71e5e64dac0ddd745666550ada74d9f3942fc300",
+    "mode": "optimizer-refusal-cluster-1-verify_planck_cluster_splitting-env1",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_planck_cluster_splitting.py\", line 2, in <module>\n    raise RuntimeError('normal verification required; optimized Python is rejected')\nRuntimeError: normal verification required; optimized Python is rejected\n"
+  },
+  {
+    "claim": "BGS-TRACE-2524",
+    "path": "computations/verification/verify_planck_cluster_splitting.py",
+    "sha256": "24823593548d4ff96120755e71e5e64dac0ddd745666550ada74d9f3942fc300",
+    "mode": "optimizer-refusal-cluster-1-verify_planck_cluster_splitting-env2",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_planck_cluster_splitting.py\", line 2, in <module>\n    raise RuntimeError('normal verification required; optimized Python is rejected')\nRuntimeError: normal verification required; optimized Python is rejected\n"
+  },
+  {
+    "claim": "BGS-TRACE-2524",
+    "path": "formalization/Bgs/NativeCriticalPlanckClusterFinite.lean",
+    "sha256": "aed2b0769452b3637361c2f8c97e02e7ca85ef06b4858546e562f16ad06380a5",
+    "mode": "lean",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'Bgs.NativeCriticalPlanckClusterFinite.criticalDifference' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeCriticalPlanckClusterFinite.endpointBound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeCriticalPlanckClusterFinite.criticalDoublet' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeCriticalPlanckClusterFinite.chordFraction' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeCriticalPlanckClusterFinite.threeDirectionRayleigh' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeCriticalPlanckClusterFinite.covarianceCount' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeCriticalPlanckClusterFinite.frameRadonMass' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeCriticalPlanckClusterFinite.tracelessOffset' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeCriticalPlanckClusterFinite.squareRootFallbackCount' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeCriticalPlanckClusterFinite.sharpLinearCount' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeCriticalPlanckClusterFinite.separatedBallPrice' depends on axioms: [propext, Quot.sound]\n",
+    "stderr": ""
+  }
+]

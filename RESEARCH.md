@@ -1,5 +1,7 @@
 # BGS research brief
 
+Eight independently reviewed physical and comparison results: quenched factorial transfer, centered diffusion, resonance depth, signed short clocks and heat, polynomial four-mode control, rank-linear critical splitting and finite-tower affine Planck bounds. Quantitative native operator and finite-level laws are separated from auxiliary heat and unmarked BGS, which remains open.
+
 Independently reviewed unequal-level native thermal spectrum, finite common-path heat transport, colored noise, and separate native damped and late-time responses. Source hypotheses are individual; none supplies the unmarked fixed-time Sine2 law.
 
 Five independently reviewed results on native damped resonances, genuine finite Brownian time, signed Dyson deletion, mixed resolvent stability and general Weyl apertures. Finite native, asymptotic native operator-level and deterministic comparison statements are kept distinct; literal BGS remains open.

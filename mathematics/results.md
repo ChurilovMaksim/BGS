@@ -1,5 +1,26 @@
 # Theorem families and their limits
 
+## 2026-12-30: Native factorial transfer, controlled diffusion, signed Planck response and affine bounds
+
+**BGS-TRACE-2518 (proved):** [True quenched all-order distinct-label factorial readouts and equal-order moment transfer](../mathematics/fixed-map/registration_trace_2518.md). Poisson-smoothed distinct-label readouts compare multiplicatively without a crowding condition, and unsmoothed common-origin readouts transfer when the same-order local count moment is bounded. The result transfers selection if established on either side, but does not establish a native or noisy Sine2 law.
+
+**BGS-TRACE-2519 (proved):** [Centered Planck diffusion on the native spectrum: level velocities, exact adjoint channel and finite-dimensional repulsion](../mathematics/fixed-map/registration_trace_2519.md). On the actual centered Planck-noise diffusion, each native phase has positive unfolded quadratic variation, the averaged adjoint channel is explicit, and the positive-time repulsion exponents are identified at every fixed dimension. The comparison constants may degenerate with dimension; no dimension-uniform nearest-neighbour repulsion, finite-time macroscopic displacement or unheated Sine2 law follows.
+
+**BGS-TRACE-2520 (proved):** [Exponential deep-resonance suppression and harmonic-strip angular transport for native Weyl contacts](../mathematics/fixed-map/registration_trace_2520.md). For the physical damped pair and the specified subcubic Weyl-aperture scaling, very deep resonances obey an exponential mass bound and the angular distribution has a quantitative strip transfer estimate, including the stated signed-centered version. This is not a spacing law for the closed native physical unitary.
+
+**BGS-TRACE-2521 (proved):** [Signed native Planck-contact trace, flat diagonal and full logarithmic clock law](../mathematics/fixed-map/registration_trace_2521.md). The full signed centered contact derivative is resolved through the stated short-logarithmic clocks, with the physical periodic-orbit diagonal and a separately certified finite fixed-strength classical slope. These clocks and signed observables do not identify the unmarked original Heisenberg-time limit.
+
+**BGS-TRACE-2522 (proved):** [Signed native W6 prefix compensation under heat, with reciprocal and common-origin scope](../mathematics/fixed-map/registration_trace_2522.md). At fixed adaptive inverse heat parameter the raw signed W6 prefix has the stated limsup compensation bound. The common-time counterpart is averaged in its stated angular or clock parameter. Neither identifies the original unheated signed coefficient or proves the unmarked fixed-time Sine2 selection.
+
+**BGS-TRACE-2523 (proved):** [Four-mode native Planck control, polynomial gap and global positive-noise-time mixing](../mathematics/fixed-map/registration_trace_2523.md). Four low quadrature controls give a polynomial all-representation gap and total-variation mixing on the determinant coset at the stated polynomially long auxiliary noise times. No bounded-noise-time or closed deterministic fixed-time spectral convergence follows.
+
+**BGS-TRACE-2524 (proved):** [Critical Planck cluster splitting: linearly many covariance directions and nonlinear crowding obstruction](../mathematics/fixed-map/registration_trace_2524.md). The rank-linear lower count uses Liu’s rank-two scalar-compression theorem at its exact threshold; a weaker self-contained estimate and the stated nonlinear finite-cluster obstruction remain separate. This does not identify native level spacings or establish a fixed-time repulsion rate uniform in dimension.
+
+**BGS-TRACE-2525 (proved):** [True finite native microscopic Planck-mass cap and all-level affine-Wiener transfer](../mathematics/fixed-map/registration_trace_2525.md). For every microscopic arc in the stated width range, the native undamped Planck mass obeys the numerical cap through 25 tower levels; the positive coset-Wiener transfer itself holds at every level. The bare benchmark does not give a fixed-strength asymptotic upper bound.
+
+Independent reviews: [evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230](../evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/README.md).
+
+
 ## 2026-12-30: Native thermal spectrum, finite path transport, colored noise and resonance laws
 
 **BGS-TRACE-2513 (proved):** [Entire native unequal-level thermal aperture spectrum and all-channel oscillator compression](../mathematics/fixed-map/registration_trace_2513.md). Across the physical unequal odd levels, at fixed relative positive thermal aperture, the entire singular spectrum of the unmeasured weighted return is approximated by a repeated compact oscillator spectrum with the explicit kick-dependent error. No uniformity at arbitrarily broad thermal marks, full same-level gap, or unmarked canonical statistic follows.
@@ -1873,7 +1894,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2454 registered claims: 2383 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2462 registered claims: 2391 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -2040,7 +2061,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (2344 claims)
+### TRACE family (2352 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -4388,5 +4409,13 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2515` | **PROVED** | Colored Planck-noise cluster splitting and failure of original marked-resonance invariance |
 | `BGS-TRACE-2516` | **PROVED** | Quantitative full damped resonance depth and angular discrepancy at logarithmic clocks |
 | `BGS-TRACE-2517` | **PROVED** | Joint late-time law of centered native Planck response and simultaneous small-ball exclusion |
+| `BGS-TRACE-2518` | **PROVED** | True quenched all-order distinct-label factorial readouts and equal-order moment transfer |
+| `BGS-TRACE-2519` | **PROVED** | Centered Planck diffusion on the native spectrum: level velocities, exact adjoint channel and finite-dimensional repulsion |
+| `BGS-TRACE-2520` | **PROVED** | Exponential deep-resonance suppression and harmonic-strip angular transport for native Weyl contacts |
+| `BGS-TRACE-2521` | **PROVED** | Signed native Planck-contact trace, flat diagonal and full logarithmic clock law |
+| `BGS-TRACE-2522` | **PROVED** | Signed native W6 prefix compensation under heat, with reciprocal and common-origin scope |
+| `BGS-TRACE-2523` | **PROVED** | Four-mode native Planck control, polynomial gap and global positive-noise-time mixing |
+| `BGS-TRACE-2524` | **PROVED** | Critical Planck cluster splitting: linearly many covariance directions and nonlinear crowding obstruction |
+| `BGS-TRACE-2525` | **PROVED** | True finite native microscopic Planck-mass cap and all-level affine-Wiener transfer |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

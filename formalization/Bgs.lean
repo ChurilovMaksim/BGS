@@ -1693,3 +1693,11 @@ import Bgs.NativeUniformHeatPathsFinite
 import Bgs.ColoredPlanckClusterFinite
 import Bgs.NativeQuantitativeResonanceDepthFinite
 import Bgs.NativeCenteredLateLawFinite
+import Bgs.TrueQuenchedFactorialHierarchyFinite
+import Bgs.NativePlanckPhaseDiffusionFinite
+import Bgs.NativeExponentialDissipationAngularFinite
+import Bgs.NativeFullSignedPlanckTraceFinite
+import Bgs.NativeExteriorW6PrefixFinite
+import Bgs.NativeFourLowModeControlFinite
+import Bgs.NativeCriticalPlanckClusterFinite
+import Bgs.PlanckAffineReturnFinite

@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "2da2de44b79bf26d40cc45dfd27f978cb9df112a",
+  "source_blob_sha": "7a8d5209376b371f3f4ccd53e730d472e00fb6d1",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -98801,6 +98801,398 @@
       ],
       "formalization": [
         "formalization/Bgs/NativeCenteredLateLawFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 15,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2518",
+      "title": "True quenched all-order distinct-label factorial readouts and equal-order moment transfer",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Poisson-smoothed distinct-label readouts compare multiplicatively without a crowding condition, and unsmoothed common-origin readouts transfer when the same-order local count moment is bounded. The result transfers selection if established on either side, but does not establish a native or noisy Sine2 law.",
+      "evidence": [
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/MANIFEST.json",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/finite_replay.json",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/canonical_render.json",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/README.md",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/verifier_adaptations.json",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/audits/factorial-audit_true_quenched_factorial_hierarchy.json",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/audits/factorial-audit_true_quenched_factorial_hierarchy.md",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/audits/factorial-audit_true_quenched_factorial_hierarchy.py.txt",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/audits/factorial-mixed_determinant_contact_check.json",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/audits/factorial-mixed_determinant_contact_check.py.txt",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/audits/factorial-native_factorial_noise_audit.md",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/factorial-1-attachment-TrueQuenchedFactorialHierarchyFinite.log",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/factorial-1-attachment-factorial-evidence.sha256",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/factorial-1-attachment-factorial_finite.json",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/factorial-1-manifest.json",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/factorial-1-verify_native_factorial_subspacing-original-verify_native_factorial_subspacing.py.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_factorial_subspacing.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/TrueQuenchedFactorialHierarchyFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 16,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2519",
+      "title": "Centered Planck diffusion on the native spectrum: level velocities, exact adjoint channel and finite-dimensional repulsion",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "On the actual centered Planck-noise diffusion, each native phase has positive unfolded quadratic variation, the averaged adjoint channel is explicit, and the positive-time repulsion exponents are identified at every fixed dimension. The comparison constants may degenerate with dimension; no dimension-uniform nearest-neighbour repulsion, finite-time macroscopic displacement or unheated Sine2 law follows.",
+      "evidence": [
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/MANIFEST.json",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/finite_replay.json",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/canonical_render.json",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/README.md",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/verifier_adaptations.json",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/audits/diffusion-independent_centered_diffusion.json",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/audits/diffusion-independent_centered_diffusion.py.txt",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/audits/diffusion-independent_centered_diffusion_audit.md",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/diffusion-1-attachment-guard-O.log",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/diffusion-1-attachment-guard-OO.log",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/diffusion-1-attachment-guard-env.log",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/diffusion-1-attachment-lean_receipt.txt",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/diffusion-1-attachment-numerical_receipt.json",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/diffusion-1-manifest.json",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/diffusion-1-verify_planck_phase_diffusion-original-verify_planck_phase_diffusion.py.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_planck_phase_diffusion.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePlanckPhaseDiffusionFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 15,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2520",
+      "title": "Exponential deep-resonance suppression and harmonic-strip angular transport for native Weyl contacts",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For the physical damped pair and the specified subcubic Weyl-aperture scaling, very deep resonances obey an exponential mass bound and the angular distribution has a quantitative strip transfer estimate, including the stated signed-centered version. This is not a spacing law for the closed native physical unitary.",
+      "evidence": [
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/MANIFEST.json",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/finite_replay.json",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/canonical_render.json",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/README.md",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/verifier_adaptations.json",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/audits/exponential-audit_exponential_rate.md",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/audits/exponential-native_exponential_resonance_audit.md",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/exponential-1-attachment-finite.json",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/exponential-1-attachment-guard-O.log",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/exponential-1-attachment-guard-OO.log",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/exponential-1-attachment-guard-env.log",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/exponential-1-attachment-independent--audit_exponential_rate.json",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/exponential-1-attachment-independent--audit_exponential_rate.md",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/exponential-1-attachment-independent--audit_exponential_rate.py.txt",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/exponential-1-attachment-lean.log",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/exponential-1-attachment-manifest.json",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/exponential-1-manifest.json",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/exponential-1-verify_native_exponential_deep_resonances-original-verify_native_exponential_deep_resonances.py.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_exponential_deep_resonances.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeExponentialDissipationAngularFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 18,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2521",
+      "title": "Signed native Planck-contact trace, flat diagonal and full logarithmic clock law",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "The full signed centered contact derivative is resolved through the stated short-logarithmic clocks, with the physical periodic-orbit diagonal and a separately certified finite fixed-strength classical slope. These clocks and signed observables do not identify the unmarked original Heisenberg-time limit.",
+      "evidence": [
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/MANIFEST.json",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/finite_replay.json",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/canonical_render.json",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/README.md",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/verifier_adaptations.json",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/audits/signed-audit_signed_flat.md",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/audits/signed-native_signed_planck_contact_log_audit.md",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/signed-1-attachment-finite.json",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/signed-1-attachment-guard-O.log",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/signed-1-attachment-guard-OO.log",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/signed-1-attachment-guard-env.log",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/signed-1-attachment-independent--audit_signed_flat.json",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/signed-1-attachment-independent--audit_signed_flat.md",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/signed-1-attachment-independent--audit_signed_flat.py.txt",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/signed-1-attachment-independent--native_signed_planck_contact_log_audit.md",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/signed-1-attachment-lean.log",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/signed-1-attachment-manifest.json",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/signed-1-manifest.json",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/signed-1-verify_native_full_signed_planck_trace-original-verify_native_full_signed_planck_trace.py.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_full_signed_planck_trace.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeFullSignedPlanckTraceFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 19,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2522",
+      "title": "Signed native W6 prefix compensation under heat, with reciprocal and common-origin scope",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "At fixed adaptive inverse heat parameter the raw signed W6 prefix has the stated limsup compensation bound. The common-time counterpart is averaged in its stated angular or clock parameter. Neither identifies the original unheated signed coefficient or proves the unmarked fixed-time Sine2 selection.",
+      "evidence": [
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/MANIFEST.json",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/finite_replay.json",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/canonical_render.json",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/README.md",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/verifier_adaptations.json",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/audits/exterior-audit_exterior_heat.json",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/audits/exterior-audit_exterior_heat.md",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/audits/exterior-audit_exterior_heat.py.txt",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/audits/exterior-native_exterior_w6_heat_compensation_audit.md",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/exterior-1-attachment-native_exterior_w6_heat_manifest.json",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/exterior-1-attachment-native_exterior_w6_lean_replay.txt",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/exterior-1-attachment-native_exterior_w6_replay.json",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/exterior-1-manifest.json",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/exterior-1-verify_native_exterior_w6_heated_prefix-original-verify_native_exterior_w6_heated_prefix.py.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_exterior_w6_heated_prefix.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeExteriorW6PrefixFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 14,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2523",
+      "title": "Four-mode native Planck control, polynomial gap and global positive-noise-time mixing",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Four low quadrature controls give a polynomial all-representation gap and total-variation mixing on the determinant coset at the stated polynomially long auxiliary noise times. No bounded-noise-time or closed deterministic fixed-time spectral convergence follows.",
+      "evidence": [
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/MANIFEST.json",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/finite_replay.json",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/canonical_render.json",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/README.md",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/verifier_adaptations.json",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/audits/control-independent_four_mode_control.json",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/audits/control-independent_four_mode_control.py.txt",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/audits/control-independent_four_mode_control_audit.md",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/audits/control-native_four_mode_control_audit.md",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/control-1-attachment-guard-O.log",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/control-1-attachment-guard-OO.log",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/control-1-attachment-guard-env.log",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/control-1-attachment-lean_receipt.txt",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/control-1-attachment-numerical_receipt.json",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/control-1-manifest.json",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/control-1-verify_four_mode_control-original-verify_four_mode_control.py.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_four_mode_control.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeFourLowModeControlFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 16,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2524",
+      "title": "Critical Planck cluster splitting: linearly many covariance directions and nonlinear crowding obstruction",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "The rank-linear lower count uses Liu’s rank-two scalar-compression theorem at its exact threshold; a weaker self-contained estimate and the stated nonlinear finite-cluster obstruction remain separate. This does not identify native level spacings or establish a fixed-time repulsion rate uniform in dimension.",
+      "evidence": [
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/MANIFEST.json",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/finite_replay.json",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/canonical_render.json",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/README.md",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/verifier_adaptations.json",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/audits/cluster-independent_critical_cluster.json",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/audits/cluster-independent_critical_cluster.py.txt",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/audits/cluster-independent_critical_cluster_audit.md",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/cluster-1-attachment-guard-O.log",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/cluster-1-attachment-guard-OO.log",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/cluster-1-attachment-guard-env.log",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/cluster-1-attachment-lean_receipt.txt",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/cluster-1-attachment-numerical_receipt.json",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/cluster-1-manifest.json",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/cluster-1-verify_planck_cluster_splitting-original-verify_planck_cluster_splitting.py.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_planck_cluster_splitting.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCriticalPlanckClusterFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 15,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2525",
+      "title": "True finite native microscopic Planck-mass cap and all-level affine-Wiener transfer",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For every microscopic arc in the stated width range, the native undamped Planck mass obeys the numerical cap through 25 tower levels; the positive coset-Wiener transfer itself holds at every level. The bare benchmark does not give a fixed-strength asymptotic upper bound.",
+      "evidence": [
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/MANIFEST.json",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/finite_replay.json",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/canonical_render.json",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/README.md",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/verifier_adaptations.json",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/audits/affine-independent_native_planck_affine_audit.md",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/affine-1-attachment-README.md",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/affine-1-attachment-finite.json",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/affine-1-attachment-independent_native_planck_affine.json",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/affine-1-attachment-independent_native_planck_affine.py.txt",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/affine-1-attachment-independent_native_planck_affine_audit.md",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/affine-1-attachment-lean_receipt.txt",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/affine-1-attachment-manifest.json",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/affine-1-manifest.json",
+        "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/affine-1-verify_planck_affine-original-verify_planck_affine.py.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_planck_affine.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/PlanckAffineReturnFinite.lean"
       ],
       "receipt_counts": {
         "evidence": 15,

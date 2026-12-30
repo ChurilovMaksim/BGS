@@ -1,0 +1,83 @@
+[
+  {
+    "claim": "BGS-TRACE-2523",
+    "path": "computations/verification/verify_four_mode_control.py",
+    "sha256": "76a9b7f0e2372673dd50c7fb93b3dcca134a7b048e54a523c29f2eed813fe10e",
+    "mode": "positive-normal-control-1-verify_four_mode_control",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"checks\": {\n    \"Fourier_inverse_row_l1\": 40,\n    \"Gram_lower_every_channel\": 40,\n    \"actual_edge_product_formula\": 4,\n    \"chart_quadratic_remainder\": 20,\n    \"clock_gap_modular\": 40,\n    \"clock_gap_quarter_oriented\": 40,\n    \"determinant_one_log_chart\": 20,\n    \"direct_waveform_inversion\": 3,\n    \"edge_coefficient_sum\": 15,\n    \"edge_real_imag_select\": 15,\n    \"exact_dual_HS_differential\": 20,\n    \"four_low_covariance_axes_trace_normalization\": 4,\n    \"full_frame_trace\": 4,\n    \"inverse_chart_iteration\": 20,\n    \"programmed_real_frame_nondegenerate\": 4,\n    \"wrong_sign_crosscheck\": 1\n  },\n  \"seed\": 625273,\n  \"status\": \"PASS\",\n  \"total\": 290\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2523",
+    "path": "computations/verification/verify_four_mode_control.py",
+    "sha256": "76a9b7f0e2372673dd50c7fb93b3dcca134a7b048e54a523c29f2eed813fe10e",
+    "mode": "positive-repeat-control-1-verify_four_mode_control",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"checks\": {\n    \"Fourier_inverse_row_l1\": 40,\n    \"Gram_lower_every_channel\": 40,\n    \"actual_edge_product_formula\": 4,\n    \"chart_quadratic_remainder\": 20,\n    \"clock_gap_modular\": 40,\n    \"clock_gap_quarter_oriented\": 40,\n    \"determinant_one_log_chart\": 20,\n    \"direct_waveform_inversion\": 3,\n    \"edge_coefficient_sum\": 15,\n    \"edge_real_imag_select\": 15,\n    \"exact_dual_HS_differential\": 20,\n    \"four_low_covariance_axes_trace_normalization\": 4,\n    \"full_frame_trace\": 4,\n    \"inverse_chart_iteration\": 20,\n    \"programmed_real_frame_nondegenerate\": 4,\n    \"wrong_sign_crosscheck\": 1\n  },\n  \"seed\": 625273,\n  \"status\": \"PASS\",\n  \"total\": 290\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2523",
+    "path": "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/control-1-verify_four_mode_control-original-verify_four_mode_control.py.txt",
+    "sha256": "8e264639a0a453888b6ede886cbffaa38d1cea589d33fe296d478c352cf923f1",
+    "mode": "original-normal-control-1-verify_four_mode_control",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"checks\": {\n    \"Fourier_inverse_row_l1\": 40,\n    \"Gram_lower_every_channel\": 40,\n    \"actual_edge_product_formula\": 4,\n    \"chart_quadratic_remainder\": 20,\n    \"clock_gap_modular\": 40,\n    \"clock_gap_quarter_oriented\": 40,\n    \"determinant_one_log_chart\": 20,\n    \"direct_waveform_inversion\": 3,\n    \"edge_coefficient_sum\": 15,\n    \"edge_real_imag_select\": 15,\n    \"exact_dual_HS_differential\": 20,\n    \"four_low_covariance_axes_trace_normalization\": 4,\n    \"full_frame_trace\": 4,\n    \"inverse_chart_iteration\": 20,\n    \"programmed_real_frame_nondegenerate\": 4,\n    \"wrong_sign_crosscheck\": 1\n  },\n  \"seed\": 625273,\n  \"status\": \"PASS\",\n  \"total\": 290\n}\n",
+    "stderr": "",
+    "executed_original_sha256": "8e264639a0a453888b6ede886cbffaa38d1cea589d33fe296d478c352cf923f1"
+  },
+  {
+    "claim": "BGS-TRACE-2523",
+    "path": "computations/verification/verify_four_mode_control.py",
+    "sha256": "76a9b7f0e2372673dd50c7fb93b3dcca134a7b048e54a523c29f2eed813fe10e",
+    "mode": "optimizer-refusal-control-1-verify_four_mode_control-O",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_four_mode_control.py\", line 2, in <module>\n    raise RuntimeError('normal verification required; optimized Python rejected')\nRuntimeError: normal verification required; optimized Python rejected\n"
+  },
+  {
+    "claim": "BGS-TRACE-2523",
+    "path": "computations/verification/verify_four_mode_control.py",
+    "sha256": "76a9b7f0e2372673dd50c7fb93b3dcca134a7b048e54a523c29f2eed813fe10e",
+    "mode": "optimizer-refusal-control-1-verify_four_mode_control-OO",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_four_mode_control.py\", line 2, in <module>\n    raise RuntimeError('normal verification required; optimized Python rejected')\nRuntimeError: normal verification required; optimized Python rejected\n"
+  },
+  {
+    "claim": "BGS-TRACE-2523",
+    "path": "computations/verification/verify_four_mode_control.py",
+    "sha256": "76a9b7f0e2372673dd50c7fb93b3dcca134a7b048e54a523c29f2eed813fe10e",
+    "mode": "optimizer-refusal-control-1-verify_four_mode_control-env1",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_four_mode_control.py\", line 2, in <module>\n    raise RuntimeError('normal verification required; optimized Python rejected')\nRuntimeError: normal verification required; optimized Python rejected\n"
+  },
+  {
+    "claim": "BGS-TRACE-2523",
+    "path": "computations/verification/verify_four_mode_control.py",
+    "sha256": "76a9b7f0e2372673dd50c7fb93b3dcca134a7b048e54a523c29f2eed813fe10e",
+    "mode": "optimizer-refusal-control-1-verify_four_mode_control-env2",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_four_mode_control.py\", line 2, in <module>\n    raise RuntimeError('normal verification required; optimized Python rejected')\nRuntimeError: normal verification required; optimized Python rejected\n"
+  },
+  {
+    "claim": "BGS-TRACE-2523",
+    "path": "formalization/Bgs/NativeFourLowModeControlFinite.lean",
+    "sha256": "88967fdea4d4a1913772255640fdd84a4a4c82b782a09ea5b729175ee3c68fe0",
+    "mode": "lean",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'Bgs.NativeFourLowModeControlFinite.chartDualError' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFourLowModeControlFinite.exactCoverExponent' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFourLowModeControlFinite.fourModeBudget' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFourLowModeControlFinite.frameWordBudget' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFourLowModeControlFinite.gapExponent' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFourLowModeControlFinite.smoothingPayoff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFourLowModeControlFinite.rowFilter' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFourLowModeControlFinite.perturbFrame' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFourLowModeControlFinite.telescopingUnitCost' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFourLowModeControlFinite.localInverse' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFourLowModeControlFinite.fiberDomination' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "stderr": ""
+  }
+]

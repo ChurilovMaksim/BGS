@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2454 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2517.**
-Доказано в заявленном объёме: 2383; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**2462 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2525.**
+Доказано в заявленном объёме: 2391; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,14 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-2525](mathematics/fixed-map/registration_trace_2525.md) | True finite native microscopic Planck-mass cap and all-level affine-Wiener transfer | proved |
+| [BGS-TRACE-2524](mathematics/fixed-map/registration_trace_2524.md) | Critical Planck cluster splitting: linearly many covariance directions and nonlinear crowding obstruction | proved |
+| [BGS-TRACE-2523](mathematics/fixed-map/registration_trace_2523.md) | Four-mode native Planck control, polynomial gap and global positive-noise-time mixing | proved |
+| [BGS-TRACE-2522](mathematics/fixed-map/registration_trace_2522.md) | Signed native W6 prefix compensation under heat, with reciprocal and common-origin scope | proved |
+| [BGS-TRACE-2521](mathematics/fixed-map/registration_trace_2521.md) | Signed native Planck-contact trace, flat diagonal and full logarithmic clock law | proved |
+| [BGS-TRACE-2520](mathematics/fixed-map/registration_trace_2520.md) | Exponential deep-resonance suppression and harmonic-strip angular transport for native Weyl contacts | proved |
+| [BGS-TRACE-2519](mathematics/fixed-map/registration_trace_2519.md) | Centered Planck diffusion on the native spectrum: level velocities, exact adjoint channel and finite-dimensional repulsion | proved |
+| [BGS-TRACE-2518](mathematics/fixed-map/registration_trace_2518.md) | True quenched all-order distinct-label factorial readouts and equal-order moment transfer | proved |
 | [BGS-TRACE-2517](mathematics/fixed-map/registration_trace_2517.md) | Joint late-time law of centered native Planck response and simultaneous small-ball exclusion | proved |
 | [BGS-TRACE-2516](mathematics/fixed-map/registration_trace_2516.md) | Quantitative full damped resonance depth and angular discrepancy at logarithmic clocks | proved |
 | [BGS-TRACE-2515](mathematics/fixed-map/registration_trace_2515.md) | Colored Planck-noise cluster splitting and failure of original marked-resonance invariance | proved |
@@ -136,14 +144,6 @@ $$
 | [BGS-TRACE-2512](mathematics/fixed-map/registration_trace_2512.md) | General subcubic Weyl-aperture normalized resonance law and natural absorption clock | proved |
 | [BGS-TRACE-2511](mathematics/fixed-map/registration_trace_2511.md) | Ungauged physical subspacing resolvent stability for static native real-unitary noise | proved |
 | [BGS-TRACE-2510](mathematics/fixed-map/registration_trace_2510.md) | Sparse signed Dyson deletion and stationary extended-Sine comparators carrying arbitrary initial diffraction excess | proved |
-| [BGS-TRACE-2509](mathematics/fixed-map/registration_trace_2509.md) | Certified finite tower canonical excess at genuine clock-independent microscopic Dyson time | proved |
-| [BGS-TRACE-2508](mathematics/fixed-map/registration_trace_2508.md) | Native Planck-contact resonance angular dissipation and radial delocalization | proved |
-| [BGS-TRACE-2507](mathematics/fixed-map/registration_trace_2507.md) | Native centered Planck contact: Weyl tangent energy, finite Heisenberg packing and recurring late bands | proved |
-| [BGS-TRACE-2506](mathematics/fixed-map/registration_trace_2506.md) | Conditional real-noise preservation of the unbounded native canonical statistic from source crowding | proved |
-| [BGS-TRACE-2505](mathematics/fixed-map/registration_trace_2505.md) | Deterministic diffraction defect cone with local uniform agreement at every positive Dyson time | proved |
-| [BGS-TRACE-2504](mathematics/fixed-map/registration_trace_2504.md) | Effective center transport and simultaneous native critical-code escape at a fixed clock | proved |
-| [BGS-TRACE-2503](mathematics/fixed-map/registration_trace_2503.md) | Subharmonic order and quantitative finite Blaschke crystallization from a bounded off-shell detector | proved |
-| [BGS-TRACE-2502](mathematics/fixed-map/registration_trace_2502.md) | Adaptive off-shell realization of fixed-height determinant data by the complete unitary heat second moment | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 
