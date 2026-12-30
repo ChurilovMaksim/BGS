@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**3385 maintained proof notes; 10 topic views; 2409 core claim IDs.**
+**3389 maintained proof notes; 10 topic views; 2411 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 2338 |
+| proved | 2340 |
 | refuted | 1 |
 | verification-pending | 4 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 3183 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 3187 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -1200,6 +1200,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Integer multiclock separation and absence of central reflection](../mathematics/fixed-map/native_integer_multiclock_profile_and_no_reflection.md) | `BGS-TRACE-1300` (proved) |
 | [Sharp zero atom and Sine₂ quadratic lower-degree edge of the positive integer Blaschke Fourier probabilities](../mathematics/fixed-map/native_integer_schur_zero_atom_and_sine_quadratic_degree_edge.md) | Consult proof and full ledger |
 | [Weak microscopic periodicity is equivalent to one vanishing integer self-translation transport](../mathematics/fixed-map/native_integer_self_translation_weak_periodicity_criterion.md) | Consult proof and full ledger |
+| [The canonical additive theta product is a near coisometry but not an intertwiner of the actual hyperbolic quantum dynamics](../mathematics/fixed-map/native_interlevel_cartan_product_nonintertwining.md) | Consult proof and full ledger |
 | [Polynomial saving in actual internal cross-bin compensation for every fixed insertion order](../mathematics/fixed-map/native_internal_cross_bin_compensation_polynomial_saving.md) | Consult proof and full ledger |
 | [Internally unique Weyl dictionaries and exact signed Gram structure of the original no-common-word complement](../mathematics/fixed-map/native_internal_unique_dictionary_complement_gram.md) | `BGS-TRACE-1034` (proved) |
 | [A sharp high-chaos erasure cutoff in the limiting native interval-memory spectrum](../mathematics/fixed-map/native_interval_memory_high_chaos_erasure_cutoff.md) | Consult proof and full ledger |
@@ -1235,6 +1236,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Layered one-dimensional transport controls hidden pairs: the full weak arithmetic corridor and a literal order-ten return through 41^31](../mathematics/fixed-map/native_layered_transport_uncensored_pair_and_31st_predictor.md) | Consult proof and full ledger |
 | [The complete clean *and liftable* force transfer: actual four-sheet monodromy and every physical pole](../mathematics/fixed-map/native_liftable_force_monodromy_peripheral_spectrum.md) | Consult proof and full ledger |
 | [Linear-memory local all-Bloch trace bounds and the full-word compression barrier](../mathematics/fixed-map/native_linear_memory_local_cylinder_trace_and_full_word_barrier.md) | `BGS-TRACE-1311` (proved) |
+| [Literal phase-image rigidity and complete near-equal-directed branch-mismatch aggregation](../mathematics/fixed-map/native_literal_branch_gauge_near_equal_directed_aggregate.md) | Consult proof and full ledger |
 | [Explicit literal entropy/dimension deficits for every ergodic admissible joining](../mathematics/fixed-map/native_literal_entropy_dimension_deficit.md) | Consult proof and full ledger |
 | [The literal physical force Poisson intensity is strictly ordered by circular distance](../mathematics/fixed-map/native_literal_force_poisson_intensity_strict_spatial_order.md) | Consult proof and full ledger |
 | [Heisenberg-time energy on every individual native deck fibre](../mathematics/fixed-map/native_literal_heisenberg_uniform_deck_conditional_energy.md) | `BGS-TRACE-1613` (proved) |
@@ -3123,6 +3125,8 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [BGS-TRACE-2470: Exact unmeasured finite-hole character cancellation of the full positive determinant-ratio hierarchy](../mathematics/fixed-map/registration_trace_2470.md) | `BGS-TRACE-2470` (proved) |
 | [BGS-TRACE-2471: Uniform actual signed Eulerian position-graph stationary bound and original zero-contrast Abel-pair support deletion](../mathematics/fixed-map/registration_trace_2471.md) | `BGS-TRACE-2471` (proved) |
 | [BGS-TRACE-2472: Actual linear-time synchronous tensor-position support signed deletion in canonical pair and higher common-clock moments](../mathematics/fixed-map/registration_trace_2472.md) | `BGS-TRACE-2472` (proved) |
+| [BGS-TRACE-2473: Literal actual four-image phase rigidity and global selected near-equal-directed branch-mismatch cancellation on linear canonical clocks](../mathematics/fixed-map/registration_trace_2473.md) | `BGS-TRACE-2473` (proved) |
+| [BGS-TRACE-2474: Canonical additive theta Cartan multiplication: exponential coisometry and actual nonzero-kick fixed-time operator-norm nonintertwining](../mathematics/fixed-map/registration_trace_2474.md) | `BGS-TRACE-2474` (proved) |
 | [Finite-jet interpolation at the literal map: all prescribed short trace data can survive](../mathematics/fixed-map/relative_primitive_actions_preserve_native_jets_20261211.md) | `BGS-TRACE-493` (proved) |
 | [Residual-125 packets and uniform second-order splitting](../mathematics/fixed-map/residual125_uniform_splitting.md) | Consult proof and full ledger |
 | [Residual-25 affine-return discriminator](../mathematics/fixed-map/residual25_affine_dictionary.md) | Consult proof and full ledger |

@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2409 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2472.**
-Доказано в заявленном объёме: 2338; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**2411 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2474.**
+Доказано в заявленном объёме: 2340; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,8 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-2474](mathematics/fixed-map/registration_trace_2474.md) | Canonical additive theta Cartan multiplication: exponential coisometry and actual nonzero-kick fixed-time operator-norm nonintertwining | proved |
+| [BGS-TRACE-2473](mathematics/fixed-map/registration_trace_2473.md) | Literal actual four-image phase rigidity and global selected near-equal-directed branch-mismatch cancellation on linear canonical clocks | proved |
 | [BGS-TRACE-2472](mathematics/fixed-map/registration_trace_2472.md) | Actual linear-time synchronous tensor-position support signed deletion in canonical pair and higher common-clock moments | proved |
 | [BGS-TRACE-2471](mathematics/fixed-map/registration_trace_2471.md) | Uniform actual signed Eulerian position-graph stationary bound and original zero-contrast Abel-pair support deletion | proved |
 | [BGS-TRACE-2470](mathematics/fixed-map/registration_trace_2470.md) | Exact unmeasured finite-hole character cancellation of the full positive determinant-ratio hierarchy | proved |
@@ -142,8 +144,6 @@ $$
 | [BGS-TRACE-2461](mathematics/fixed-map/registration_trace_2461.md) | All-odd extension of actual native Poisson ANOVA influence and radial-mask homogenization | proved |
 | [BGS-TRACE-2460](mathematics/fixed-map/registration_trace_2460.md) | Exact finite high-clock two-particle-hole Brownian heat compensation and cross-clock covariance | proved |
 | [BGS-TRACE-2459](mathematics/fixed-map/registration_trace_2459.md) | Exact actual shorter-only raw prefix two-mode compression and matched identity limit | proved |
-| [BGS-TRACE-2458](mathematics/fixed-map/registration_trace_2458.md) | Actual simultaneous temporal bond synthesis and all-shore signed coefficient cost | proved |
-| [BGS-TRACE-2457](mathematics/fixed-map/registration_trace_2457.md) | Actual temporal Bell cycle and sharp constrained coherent synthesis at every chronological cut | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

@@ -1,0 +1,280 @@
+% Actual branch-gauge signed selection and canonical theta Cartan nonintertwining; finite kernels only.
+\begingroup\sloppy\setlength{\emergencystretch}{5em}
+\newcommand{\GrothBranchCartanDisplay}[2]{\par\begingroup\smallskip\noindent\makebox[\linewidth][c]{\sbox0{\(\displaystyle #1\)}\ifdim\wd0>.91\linewidth\resizebox{.91\linewidth}{!}{\usebox0}\else\usebox0\fi\hspace{.5em}#2}\par\smallskip\endgroup}
+
+% exact source 1e7c13bb9c59c561de9fecda6cfd72e44aa26f37a9845e3a151e3f730e7dfcdf
+\noindent\textbf{BGS-TRACE-2473.} \BgsSource{mathematics/fixed-map/native_literal_branch_gauge_near_equal_directed_aggregate.md}{Proof source.}\par
+\subsection{Literal phase-image rigidity and complete near-equal-directed branch-mismatch aggregation}
+
+\textbf{Actual physical raw pair scope.} All sufficiently large odd N, fixed literal \ensuremath{\tau}=10\^{}-80, exact plane-kernel four-image expansion and ordinary midpoint symbol. Sections 1--3 give the phase-image rigidity and a selected signed-sector estimate for an imposed graph topology with exact distinct position labels. Section 4 is the complete combinatorial aggregation over all equal and sufficiently near-equal directed arrays with same occupation vectors, including giant supports, on the true m\textasciitilde N canonical clocks. No restriction on maximum degree away from selected mismatch endpoints. This is not deletion of arbitrary giant topologies or automatic transfer to the triangular W6 matched residual, and not the full unmarked pair value or J2.
+
+\subsubsection{1. Analytic four-image rigidity at literal time}
+
+Use \nolinkurl{fixed_power_plane_comb_flatness.md} and \nolinkurl{four_branch_parametrix.md}: the exact plane phase F=F0+G(\ensuremath{\tau}) has real Hamilton--Jacobi equation \(S_t=g(X,S_X)/(2\pi)\), \(S^0=-(3X^2-2XY+3Y^2)/8\). Set \(\theta=(Y-3X)/4\), and write \(g(X,\theta)=A(X)+B(X)\cos(2\pi\theta-\alpha)\), \(B=r(X+1/2)/100\). The largest positive X harmonic of B is n=8 with coefficient \ensuremath{\mathord{-}}1/400, hence \(g_{8,1}=c=-e^{-i\alpha}/800\ne0\). Here mode labels (n,b) mean e(nX+b\ensuremath{\theta}), with e(z)=exp(2\ensuremath{\pi}iz).
+
+The phase correction solves \(G_t=g(X,\theta+G_X)/(2\pi)\), G(0)=0, with \(G_X\) taken at fixed Y. Its Taylor coefficient of order d has Fourier support contained in d-fold sums of original modes. This follows by expanding the analytic exponential of each bG\_X in the equation and induction on t-order. To reach the extreme mode (8d,d), every factor must be (8,1). Its coefficient is therefore computed exactly by the one-monomial HJ problem with score \(c z\), \(z=e((29X+Y)/4)\). Writing \(G=H(tz)\) and u=tz gives \(H'(u)=a\exp(-K uH'(u))\), where a=c/(2\ensuremath{\pi}), K=29\ensuremath{\pi}\textsuperscript{2}. Formal inversion of \(w e^w=Ka u\) by Lagrange gives
+
+
+\GrothBranchCartanDisplay{[u^d]H=\frac{(-d)^{d-1}K^{d-1}a^d}{d\,d!}\ne0.
+ }{(1)}
+
+
+This applies to d=1,2,4. The endpoint Fourier frequency \(v_d=(29d/4,d/4)\) first occurs at order d; its reversed endpoint frequency has second harmonic label 29d, so is absent through order d.
+
+For explicit literal-time control: the finite symbol bound \ensuremath{\Sigma}\textbar c\_\{nb\}\textbar\ensuremath{\le}52, \textbar n\textbar+\textbar b\textbar\ensuremath{\le}10 (the slightly enlarged 10 bound also covers the extreme mode) on a complex strip of width .01 gives \textbar g\textbar\textless110, and the characteristic vector field (-g\_p,g\_x)/(2\ensuremath{\pi}) and its first derivative bounded by 10\^{}5 and 10\^{}7 respectively, by direct Fourier summation. Choose the endpoint strip \textbar Im X\textbar,\textbar Im Y\textbar\ensuremath{\le}.002; for initial a within radius 10\^{}-5 of X, \ensuremath{\theta}=(Y\ensuremath{\mathord{-}}3a)/4 has \textbar Im \ensuremath{\theta}\textbar\ensuremath{\le}.002+3\ensuremath{\cdot}10\^{}-5/4\textless.003, safely inside the input .01 strip even after the indicated flow displacement. On the fixed complex time disk \textbar t\textbar\ensuremath{\le}T=10\^{}-12, Picard contraction for the characteristic ODE on a ball of radius 10\^{}-4 gives displacement \ensuremath{\le}10\^{}-7, derivative error O(10\^{}-5); the first-coordinate implicit inverse is a contraction in that radius 10\^{}-5 about X. These bounds are uniform in real endpoints and preserve analyticity. Thus \textbar G\_t\textbar\ensuremath{\le}100 on this time disk by the HJ equation, \textbar G\textbar\ensuremath{\le}100T, and the phase correction is 4-periodic in each endpoint by the exact original gluing. Cauchy on the time disk yields remainder at t=\ensuremath{\tau} after order d bounded by \(100T(\tau/T)^{d+1}/(1-\tau/T)\). Divided by \ensuremath{\tau}\^{}d this is \textless10\^{}-29 for d\ensuremath{\le}4. Direct bounds 3\textless \ensuremath{\pi}\textless4 in (1) give each \textbar{[}u\^{}d{]}H\textbar\textgreater10\^{}-10 for d=1,2,4. Hence
+
+
+\GrothBranchCartanDisplay{|\widehat G(v_d)|>|\widehat G(v_d^{\rm swap})|\quad(d=1,2,4)
+ }{(2)}
+
+
+at literal \ensuremath{\tau}, indeed with strict lower margin a fixed multiple of \ensuremath{\tau}\^{}d.~This uses complex-time characteristic analyticity only on the stated tiny disk, not a time-asymptotic inference. The exact action is the same HJ phase by uniqueness, not an approximation to the exact kernel.
+
+Let signed image multiplicities on an unordered pair of distinct vertices be c\_\{ij,r\}, c\_\{ji,r\}\ensuremath{\in}Z, r=0,1,2,3 (positive occurrences minus conjugate occurrences). The phase images satisfy exactly G\_r(X,Y)=G\_0(X,Y+r). Thus for residue d mod 4 put C\_\{ij,d\}=\ensuremath{\Sigma}\_r c\_\{ij,r\}i\^{}\{dr\}, and similarly reverse. The two mixed Fourier coefficients of the net phase at v\_d and v\_d\^{}swap are obtained by multiplying (C\_\{ij,d\},C\_\{ji,d\}) by the 2\ensuremath{\times}2 matrix with diagonal \(\widehat G(v_d)\) and off-diagonal \(\widehat G(v_d^{swap})\), because 29d\ensuremath{\equiv}d mod 4. The matrix is invertible by (2). The bare quadratic has only constant mixed derivative, so cannot cancel a nonzero-frequency mixed coefficient of G. Residues 1 (and conjugate 3 for real integer counts), 2 and 0 (d=4) recover the entire finite Fourier transform on four images. Therefore \textbf{any} nonzero signed branch imbalance on this unordered pair makes its two-variable mixed derivative nonidentically zero. This statement remains true at arbitrary multiplicities, with no dominance of first-order terms times global count: the exact residue-wise spectral coefficients are used first. Edges to frozen vertices and loops on either variable are one-variable functions and cannot cancel this mixed witness.
+
+For loops alone, G\_r(X,X) has input harmonic b with diagonal frequency n\ensuremath{\mathord{-}}b/2. Parity separates b even and odd. At order one, frequency 9 is the p-independent n=9,b=0 score (nonzero from r sin term); frequency 17/2 is uniquely n=8,b=\ensuremath{\mathord{-}}1, nonzero. At order two, the b=\ensuremath{\mathord{-}}2 extreme n=16 gives frequency 17 with the same one-monomial calculation at b=\ensuremath{\mathord{-}}1,n=8: a=\ensuremath{\mathord{-}}e\^{}\{i\ensuremath{\alpha}\}/(800\ensuremath{\cdot}2\ensuremath{\pi}), K=\ensuremath{\mathord{-}}35\ensuremath{\pi}\textsuperscript{2}, so its order-two coefficient \ensuremath{\mathord{-}}Ka\textsuperscript{2}/2 is nonzero; b=0 terms at order two cannot reach 17 because g\_p in the second HJ derivative requires at least one p-mode and b=0 then requires both b=\ensuremath{\pm}1, n\ensuremath{\le}8 each. Thus in the even-residue real 2-vector (C\_0,C\_2), frequencies 9 and 17 give a triangular leading matrix with nonzero \ensuremath{\tau} and \ensuremath{\tau}\textsuperscript{2} diagonal witnesses; in the odd-residue complex vector (C\_1,bar C\_1), 17/2 gives an invertible real-linear leading map. Higher-order errors are dominated by the same uniform time Cauchy bounds (for even matrix rescale the first and second rows by \ensuremath{\tau} and \ensuremath{\tau}\textsuperscript{2}). Consequently no nonzero signed four-image loop count gives a loop G combination affine in X. This loop statement is \textbf{alone}; other one-variable factors can cancel it and there is no general loop-only deletion claim.
+
+\subsubsection{2. Uniform two-variable signed summation for bounded-degree mismatch pairs}
+
+Fix a positive edge-incidence bound B. For an unordered active pair with at most B incident occurrences per vertex, the possible signed integer branch vectors are a finite set. Every nonzero mismatch phase H(X,Y) on the pair has nonidentically-zero analytic mixed derivative by §1. On a fixed real endpoint box, compactness of this finite family and the local analytic sublevel bound give common constants C\_B,\ensuremath{\beta}\_B\textgreater0 for area\{\textbar H\_XY\textbar\ensuremath{\le}\ensuremath{\varepsilon}\}\ensuremath{\le}C\_B \ensuremath{\varepsilon}\^{}\ensuremath{\beta}\_B. For self-contained justification, at each point some derivative of H\_XY has finite nonzero order by analyticity; choose a coordinate direction with nonzero corresponding directional derivative, cover the compact box by finitely many neighborhoods retaining the margin, and apply the one-dimensional derivative sublevel inequality on parallel line slices. Degree bounds ensure uniform analytic derivatives of each H. This argument also applies if a nonzero constant bare term is present.
+
+Let the pair kernel be \(T(X,Y)=N^{-1}a_N(X,Y)e(NH(X,Y))\) on the true grid, with a\_N product of exact strip-bounded positive or conjugate plane amplitudes on internal edges. Its derivatives through fixed order are uniformly bounded for B fixed. Then \(\|T\|_{op}\le C_B N^{-\nu_B}\) for some \ensuremath{\nu}\_B\textgreater0. To check aliases: take \ensuremath{\varepsilon}=N\^{}-1/16 and partition the endpoint square into rectangles of side c\_B \ensuremath{\varepsilon}. The rectangles meeting \{\textbar H\_XY\textbar\ensuremath{\le}\ensuremath{\varepsilon}\} lie within \{\textbar H\_XY\textbar\ensuremath{\le}C\_B\ensuremath{\varepsilon}\}; their total grid area \ensuremath{\le}C\_B \ensuremath{\varepsilon}\^{}\ensuremath{\beta}\_B by Lipschitz comparison to area (N\^{}-1\ensuremath{\ll}\ensuremath{\varepsilon}). Their Hilbert--Schmidt norm contribution \ensuremath{\le}C\_B \ensuremath{\varepsilon}\^{}\{\ensuremath{\beta}\_B/2\}. On each other rectangle, H\_XY has fixed sign and \textbar H\_XY\textbar\ensuremath{\ge}\ensuremath{\varepsilon} up to a fixed constant. Short row-coordinate width bounds row phase differences' y-derivative \textless1/2 (no integer alias). The standard discrete TT* summation-by-parts bound of \nolinkurl{four_branch_parametrix.md} §6, with denominator reciprocal variation O(\ensuremath{\varepsilon}\^{}-2/\textbar X\ensuremath{\mathord{-}}X'\textbar), gives per-rectangle operator norm at most C\_B \ensuremath{\varepsilon}\^{}-1\ensuremath{\surd}(log N/N). Summing O(\ensuremath{\varepsilon}\^{}-2) rectangles gives C\_B \ensuremath{\varepsilon}\^{}-3\ensuremath{\surd}(log N/N). Thus the asserted positive power follows. Arbitrary one-variable external factors and diagonal label masks are admissible by multiplication on the left/right of this kernel; no derivatives of them are taken.
+
+\subsubsection{3. Exact whole selected sector for a specified topology, including global distinctness}
+
+Take a fixed signed physical graph topology with M edge occurrences on k incident vertices, each vertex assigned a distinct position label. Fix canonical sampled representatives X=x/N\ensuremath{\in}{[}0,1) on every vertex, then expand the exact 4\^{}M edge images. Selection refers to these image labels in that exact convention, not a separately gauge-independent classification. Retain all branch assignments having at least r disjoint mismatch pairs between bounded-degree vertices, forming an induced matching in the \textbf{full underlying edge graph} (not just the difference graph). The pairs may depend on the branch assignment, chosen by a deterministic tie rule. If the subgraph of mismatches whose endpoints have total incidence \ensuremath{\le}B has \ensuremath{\ge}\ensuremath{\eta}M edges, greedy induced matching gives r\ensuremath{\ge}c\_\{B,\ensuremath{\eta}\}M: deleting the endpoints and full neighbors of a chosen pair deletes only O(B\textsuperscript{2}) eligible mismatch edges. Loops do not contribute to eligible pairs.
+
+For one branch assignment freeze all k\ensuremath{\mathord{-}}2r other labels. The external incident edges are one-variable row/column factors with scaled modulus bounded by C\^{}M, and no edges connect separate active pairs. All scaled pair kernels thus form a tensor product from right endpoints to left endpoints. Exact distinctness from the frozen labels and within each side is enforced by diagonal projections. For the cross-side distinctness use an auxiliary iid binary coloring \ensuremath{\sigma} of the N physical labels: on individually distinct x=(x\_1,\ldots,x\_r), y=(y\_1,\ldots,y\_r),
+
+
+\GrothBranchCartanDisplay{1_{\{x\}\cap\{y\}=\varnothing}=4^r\mathbb E_\sigma\left[\prod_j1_{\sigma(x_j)=+}\prod_j1_{\sigma(y_j)=-}\right].}{}
+
+
+This is an exact auxiliary identity, not a randomization of the physical matrix. If disjoint the event has probability 2\^{}-2r; otherwise impossible. For each coloring the remaining masks are simply row/column diagonal projections and cannot increase the operator norm. The external amplitude vectors have norms \ensuremath{\le}C\^{}M N\^{}\{r/2\}; insert the tensor product of pair operators in §2 and restore its N\^{}r normalization. Summing frozen labels absolutely then yields C\^{}M N\^{}\{k-M/2-\ensuremath{\nu}\_B r\}, after including all edge prefactors N\^{}-M/2 and all 4\^{}M branches (each internal factor bounded uniformly; 4\^{}r included in C\^{}M). Thus for an actual specified topology with k\ensuremath{\le}M/2 and r\ensuremath{\ge}\ensuremath{\eta}' M, its complete selected branch-mismatch sum is at most
+
+
+\GrothBranchCartanDisplay{C_{B}^M N^{-\nu_B\eta' M},}{}
+
+
+superexponentially small. A union of topology families is admitted only if its actual logarithmic cardinality is below the available exponent, e.g.~\ensuremath{\le}exp(o(M log N)). This proves deletion for that specified signed sector, not just individual phase terms. The full graph partition entropy at m\textasciitilde N is much larger and balanced image histograms/loop-only mismatches and arbitrary graph topology unions remain uncovered. No total J2 conclusion is made.
+
+\subsubsection{4. Complete aggregation over equal and near-equal directed arrays on the actual canonical clocks}
+
+Let \(m/N\in[b_0,b_1]\), with fixed \(0<b_0<b_1<\infty\) (in particular the full original squared-tent band). In the actual raw expansion
+
+
+\GrothBranchCartanDisplay{|\operatorname{Tr}U^m|^2=\sum_{x,y\in(\mathbb Z/N)^m}\prod_{a=0}^{m-1}U_{x_a x_{a+1}}\overline{U_{y_a y_{a+1}}},\qquad x_m=x_0,\ y_m=y_0,}{}
+
+
+write M,L for the positive and negative directed edge count arrays. Restrict first to identical vertex occupations n\_i on both shores; in particular each array has the same positive row and column sums n\_i on its common support of k vertices, \ensuremath{\Sigma}n\_i=m, k\ensuremath{\le}min(m,N). Their edit distance is
+
+
+\GrothBranchCartanDisplay{d(M,L)=m-\sum_{ij}\min(M_{ij},L_{ij})=\tfrac12\sum_{ij}|M_{ij}-L_{ij}|.}{}
+
+
+Fix B\ensuremath{\ge}1 and \ensuremath{\eta}\textgreater0. Within the exact four-image expansion, retain all branch assignments having an induced matching of at least \ensuremath{\eta}m unordered distinct-vertex pairs in the \textbf{full underlying edge union} such that each pair has nonzero signed branch imbalance and both endpoints have total directed incidence at most B. The canonical sampled representatives are used as in §3. The condition is invariant under relabeling of abstract vertices and root rotations. No restriction on degrees away from these selected endpoints is made. For example, a linear number of mismatched unordered edges whose endpoints have degree bound B suffices with the matching loss depending only on B, as proved in §3.
+
+There is a \ensuremath{\nu}\_B\textgreater0 from §2. Choose any fixed \(\delta\ge0\) with \(\delta<\nu_B\eta\), and retain directed arrays with \(d(M,L)\le D_m=\lfloor\delta m\rfloor\) (\ensuremath{\delta}=0 is the equal-directed case). We prove that the \emph{entire} so-selected raw signed branch sector satisfies, uniformly on the stated m/N band,
+
+
+\GrothBranchCartanDisplay{|T_{N,m}^{\mathrm{sel}}|\le \operatorname{poly}(m,N) C_{B,b_1}^{m}N^{D_m-\nu_B\eta m}=O_A(N^{-A})\qquad\text{for every fixed }A>0.
+ }{(4)}
+
+
+No growing k cutoff occurs in (4). In particular the normalized canonical squared-tent contribution of this genuine physical branch sector is o(1), in fact arbitrary inverse polynomial. Here T\^{}\{sel\} is defined in the exact original finite entry-product expansion, not in the lifted periodic-root or triangular determinant representation.
+
+\paragraph{4.1 Rooted word count and degree-configuration identity}
+
+For an abstract labeled connected Eulerian count matrix M on {[}k{]} with degrees n=(n\_1,\ldots,n\_k), let c(M) be the number of rooted cyclic coordinate words giving this M, including periodic words. Give each vertex its ordered list of successive outgoing target labels in one traversal. A rooted word is uniquely recovered by this list system and its starting vertex: successively use the next unused list entry at the current vertex. This is an upper counting map even if some list systems fail to make a complete Euler tour. Consequently
+
+
+\GrothBranchCartanDisplay{c(M)\le k\prod_i\frac{n_i!}{\prod_j M_{ij}!}\le m\prod_i\frac{n_i!}{\prod_j M_{ij}!}.
+ }{(5)}
+
+
+No division by m rotations is made; repetitions are included. Equivalently this follows from the rooted BEST formula of TRACE088 via its last-exit arborescence upper bound. Disconnected matrices can be included with c=0. Both rooted factors are counted independently in the trace square.
+
+There is an exact positive configuration enumeration, with n fixed:
+
+
+\GrothBranchCartanDisplay{\begin{gathered}\sum_{\substack{M\ge0\text{ integral}\\ \operatorname{row}M=\operatorname{col}M=n}}
+          \frac1{\prod_{ij}M_{ij}!}=\frac{m!}{\prod_i(n_i!)^2}.
+ \end{gathered}}{(6)}
+
+
+For proof, give vertex i n\_i distinct outgoing and n\_i distinct incoming stubs. There are exactly m! bijections from all outgoing to all incoming stubs. The number realizing M is \(\prod_i(n_i!)^2/\prod_{ij}M_{ij}!\): first choose at each vertex which outgoing stubs are assigned to each destination (row multinomial), then order the assigned stubs against the distinct incoming stubs at each destination. This allows loops and all parallel edges. Divide by the common factorial numerator. From (5),(6), since every entry factorial is \ensuremath{\ge}1,
+
+
+\GrothBranchCartanDisplay{\sum_{\deg M=n} c(M)^2
+ \le m^2\prod_i(n_i!)^2\sum_{\deg M=n}\frac1{\prod_{ij}(M_{ij}!)^2}
+ \le m^2 m!.
+ }{(7)}
+
+
+This is the topology-entropy compensation that is lost if the positive and negative topology families are counted independently. In particular no asymptotic Stirling approximation and no bound on the maximum n\_i is required.
+
+\paragraph{4.2 Near-equal edit relation with the same occupations}
+
+Fix M with degrees n and an integer d\ensuremath{\ge}0. Any M' at edit distance exactly d is obtained by removing d directed edge occurrences from M, and adding d edge occurrences with precisely the removed outgoing/incoming degree deficits. The number of possible removal subarrays is at most \(\binom md\) (choose labeled occurrences, forget instance labels); for fixed deficits there are at most d! distinct addition arrays, by the same labeled-stub matching interpretation of (6), now with possibly unequal outgoing and incoming counts of total d.~These are upper counts, allowing even choices whose actual edit distance is less than d, which does not harm the bound. Therefore the exact-distance relation on the set of matrices with degrees n has maximum degree \ensuremath{\le}\(\binom md d!\le m^d\). It is symmetric. Apply 2ab\ensuremath{\le}a\textsuperscript{2}+b\textsuperscript{2} on that finite relation:
+
+
+\GrothBranchCartanDisplay{\begin{gathered}\sum_{\substack{\deg M=\deg L=n\\d(M,L)=d}}c(M)c(L)
+ \le m^d\sum_{\deg M=n}c(M)^2\le m^{d+2}m!.
+ \end{gathered}}{(8)}
+
+
+This includes d=0 (M=L) exactly, not a random partner model. Summing d=0..D\_m costs at most \((D_m+1)m^{D_m}\). The edit bound uses equality of both degrees; no unrestricted unequal-occupation enumeration is claimed.
+
+\paragraph{4.3 Return to the exact physical label sum before modulus}
+
+For each abstract pair of arrays on support size k, and each actual assignment of k distinct position labels, the two rooted word multiplicities are precisely c(M)c(L). The product of actual matrix entries is commutative in the edge occurrences on each shore. One can expand the branch images using a fixed indexing of the M\_\{ij\},L\_\{ij\} occurrences per edge; their multiplicities for each branch count are independent of the chosen rooted tour order. The selected mismatch condition depends only on these branch counts and graph topology. Thus the product of rooted multiplicities factors out of the signed label-and-image sum. Each original physical rooted pair with an image assignment is counted exactly k! times by all abstract labelings {[}k{]} of its common support, regardless of automorphisms or proper periodicity. Dividing by k! is valid also for the specified branch subset (its matching-existence criterion is relabel invariant). No additional m\textsuperscript{2} or m\^{}\{-1\} rotation factor is introduced.
+
+Apply §3 to the fixed abstract graph pair with M\_total=2m and r\ensuremath{\ge}\ensuremath{\eta}m. Its selected \textbf{whole} image-and-label sum has modulus \ensuremath{\le}C\_B\^{}m N\^{}\{k-m-\ensuremath{\nu}\_B\ensuremath{\eta}m\}, where the 4\^{}\{2m\} branches and all coloring/projection costs are absorbed into C\_B\^{}m; if no assignment qualifies the sum is zero. This applies before summing graph topologies, not after taking absolute values of individual label paths. Sum (8) over degrees (there are \(\binom{m-1}{k-1}\le2^m\) positive degree compositions), over d\ensuremath{\le}D\_m, and divide by k!:
+
+
+\GrothBranchCartanDisplay{|T_{N,m}^{\mathrm{sel}}|
+ \le \sum_{1\le k\le\min(m,N)}
+  \frac{C_B^m N^{k-m-\nu_B\eta m}}{k!}\;2^m\,(D_m+1)m^{D_m+2}m!.}{}
+
+
+Since \(m!/k!\le m^{m-k}\le (b_1 N)^{m-k}\), factorial topology entropy is canceled by the physical label normalization N\^{}\{k-m\}. Also \(m^{D_m}\le\max(1,b_1)^m N^{D_m}\), and \ensuremath{\le}N possible k. The displayed estimate gives (4), uniformly in m\textasciitilde N; the strict gap \(\nu_B\eta-\delta>0\) absorbs fixed exponential constants and the polynomial m\textsuperscript{2}(D\_m+1)N. Since the canonical band is only O(N) clocks and its weights bounded, its physical normalized signed sub-sum vanishes to arbitrary inverse power.
+
+This does not assert that the selected sector contains most of the raw signed mass. It says all its equal/near-equal directed topologies, every admissible global degree histogram and common physical label assignment, and many image mismatches can be summed together with no assumed randomization. Perfectly matched image counts and unmatched arrays with larger edit distance remain, as do unequal vertex occupations and mismatch families with few independent active pairs. Per TRACE088 the complete equal-directed raw graph sector is positive and can be exponentially large; the present theorem deletes a \textbf{signed image sub-sector} of it rather than contradicting that fact. Raw position graph images are not the triangular projected primitive W6 strata; a transfer of the deleted mask into that different representation is not assumed. No full BGS or J2 conclusion is made.
+
+
+% exact source 78055a36bb2b9c16c27331a2ee26a22cbb0d177455f99c864d07962a9c5f2fee
+\noindent\textbf{BGS-TRACE-2474.} \BgsSource{mathematics/fixed-map/native_interlevel_cartan_product_nonintertwining.md}{Proof source.}\par
+\subsection{The canonical additive theta product is a near coisometry but not an intertwiner of the actual hyperbolic quantum dynamics}
+
+\textbf{Scope.} This is an interlevel result for the literal fixed nonzero kick, not just for the bare cat. Let r\textgreater=2 be fixed. Take odd source dimensions N\_1,\ldots,N\_r with n\_*=min N\_j tending to infinity and max N\_j/n\_* bounded, and K=sum N\_j. The source propagators are their original U\_N at tau=10\^{}-80. The target is the canonical level-K theta Hilbert space, also defined when K is even; we make no assertion about an original physical even propagator. In particular for r=3, N\_1=N\_2=N\_3 odd, the target level 3N is itself an original odd dimension.
+
+The ordinary multiplication of theta sections of the same prequantum line bundle, normalized by sqrt(K/prod N\_j), is an exponentially accurate coisometry onto the target. But even its exact polar coisometry cannot intertwine the tensor product of the actual source propagators with \textbf{any} linear operator on the target, with an error tending to zero in operator norm. A uniform positive one-step kernel leakage persists, given by a relative squeezed oscillator. Thus exact addition of prequantum levels does not yield a renormalization of the physical unitary spectra by the canonical Cartan product. This does not exclude other spectral-dependent identifications, weak/tracial or low-dimensional observables, or a more elaborate renormalization involving relative degrees of freedom. No microscopic spectral limit is asserted.
+
+\subsubsection{1. Exact line levels and the normalized theta product}
+
+For every positive integer n set h\_n=(2pi n)\^{}(-1). Use physical Schrödinger Weyls
+\GrothBranchCartanDisplay{(\mathcal T^{(n)}_{(q,p)}f)(x)=e^{ip(x-q/2)/h_n}f(x-q),
+ \quad R_{a,n}=(-1)^{n a_q a_p}\mathcal T^{(n)}_a \quad(a\in\mathbb Z^2).}{}
+ These R form an honest integer representation at every n.~On Schwartz functions put
+\GrothBranchCartanDisplay{(\Theta_n f)_j=n^{-1/2}\sum_{a\in\mathbb Z}f(j/n-a)
+ \qquad(0\le j<n).}{}
+ The comb formulas of odd\_trace\_and\_algebraic\_rigidity.md §§3--6 (SHA \nolinkurl{ec642c6527ba0de1a6cc916172962f7a16345872b36a7f7188cab0d61949d73f}) give the identity of inner products with the sum of R\_\{a,n\}; they apply also at even n using the written parity (-1)\^{}\{n a\_q a\_p\}, as follows directly by Poisson summation in the integer p shift. No even dynamical quantization is needed.
+
+Let \(\psi_{n,z}=\mathcal T_z^{(n)}(\pi h_n)^{-1/4} e^{-x^2/(2h_n)}\) be the normalized standard coherent packet, \(\phi_{n,z}=\Theta_n\psi_{n,z}\). Write
+\GrothBranchCartanDisplay{(\mathcal B_n u)(z)=\sqrt n\,\langle \phi_{n,z},u\rangle .}{}
+ The exact frame n int\_\{T\textsuperscript{2}\}\textbar phi\textgreater\textless phi\textbar{} dz=I\_n holds by direct p integration and q tiling (the elementary §6 frame proof). Thus B\_n is an isometry to its image H\_n in L\textsuperscript{2} sections, torus area one. With sigma(a,z)=a\_q p-a\_p q, its line multiplier is
+\GrothBranchCartanDisplay{(\mathcal B_nu)(z+a)=(-1)^{n a_q a_p}e^{-i\pi n\sigma(a,z)}(\mathcal B_nu)(z).}{}
+ Indeed T\_a psi\_z=e\^{}\{-i pi n sigma(a,z)\}psi\_\{z+a\}, and Theta\_n T\_a=(-1)\^{}\{n a\_q a\_p\}Theta\_n.~This proves that products multiply line levels, including the exact parity at even K.
+
+The complex structure is the standard positive Bargmann polarization, with coordinate w\_0=q-ip (the conjugate relative to the convention for ket coherent labels). Direct Gaussian expansion shows B\_nu(z)=e\^{}\{-pi n \textbar w\_0\textbar\textsuperscript{2}/2\}F\_n(w\_0) with F\_n entire. In particular
+\GrothBranchCartanDisplay{F_n(w_0+1)=e^{\pi n(w_0+1/2)}F_n(w_0),\quad
+ F_n(w_0-i)=e^{\pi n(iw_0+1/2)}F_n(w_0).}{}
+ Conversely the holomorphic functions with these multipliers form a space of dimension at most n: e\^{}\{-pi n w\_0\textsuperscript{2}/2\}F\_n(w\_0)=H(w\_0) is entire period 1 and satisfies H(w\_0-i)=e\^{}\{pi n(2i w\_0+1)\}H(w\_0). In its Laurent/Fourier expansion sum a\_l e\^{}\{2pi i l w\_0\}, coefficients obey a\_l e\^{}\{2pi l\}=e\^{}\{pi n\} a\_\{l-n\}; thus n coefficients determine all. The isometric image of C\^{}n already has dimension n, so it is exactly this theta space. Therefore multiplication of any r such sections lies in the H\_K space, not just after projection.
+
+Define, on decomposable tensors and extend linearly,
+\GrothBranchCartanDisplay{M_{\mathbf N}(u_1\otimes\cdots\otimes u_r)
+ =\sqrt{K\over\prod_j N_j}\,\mathcal B_K^{-1}
+      \left(\prod_j\mathcal B_{N_j}u_j\right).
+}{(1)}
+ This is the canonical normalized Cartan product in physical comb coordinates.
+
+\subsubsection{2. Global exponential near-coisometry}
+
+In L\textsuperscript{2} section coordinates the projection kernel of H\_n is
+\GrothBranchCartanDisplay{K_n(z,z')=n\langle\phi_{n,z},\phi_{n,z'}\rangle
+ = n\sum_{a\in\mathbb Z^2} A_{a,n}(z,z'),\quad
+ A_{a,n}=\langle\psi_{n,z},R_{a,n}\psi_{n,z'}\rangle .}{}
+ The periodization pairing follows from Poisson summation. The exact Gaussian overlap gives
+\GrothBranchCartanDisplay{|A_{a,n}|=e^{-\pi n|z-z'-a|^2/2},\qquad
+ \prod_j A_{a,N_j}=A_{a,K}.
+}{(2)}
+ The second equality holds because both coherent displacement phase and Gaussian real exponent are linear in the level, and the R sign is exactly (-1)\^{}\{n a\_q a\_p\}. The common vacuum overlap is normalized, with prefactor one; no arbitrary levelwise phase changes are made in (2).
+
+The kernel of M M* in target section coordinates is (K/prod N\_j) prod\_j K\_\{N\_j\}, by summing a tensor product basis. Using (2), its terms having identical deck a at every source are exactly K\_K. For any term with two different deck indices a,b, the sum of the two squared distances to z\ensuremath{\mathord{-}}z' is at least \textbar a\ensuremath{\mathord{-}}b\textbar\textsuperscript{2}/2\textgreater=1/2. Extract half of those Gaussian exponents as a factor exp(-pi n\_*/8), and use uniform bounds on the remaining Gaussian lattice sums (n\_*\textgreater=1 and r fixed). Thus the absolute cross-deck kernel is at most C\_r K exp(-pi n\_*/8) uniformly in z,z' (in any common unit-norm local trivializations). The elementary integral Schur bound on the area-one torus and comparability K=O(n\_*) show
+\GrothBranchCartanDisplay{\|M_{\mathbf N}M_{\mathbf N}^*-I_K\|\le C e^{-c n_*}.
+}{(3)}
+ In particular M is onto for large n\_* and bounded in norm. Its polar normalization
+\GrothBranchCartanDisplay{\widehat M=(M M^*)^{-1/2} M
+}{(4)}
+ is an exact coisometry, has exactly the same kernel, and \textbar\textbar M\ensuremath{\mathord{-}}Mhat\textbar\textbar=O(e\^{}-c n\_*).
+
+\subsubsection{3. Local oscillator model of the Cartan product}
+
+For a fixed Schwartz function f on R put f\^{}\{(n)\}(x)=h\_n\^{}\{-1/4\} f(x/sqrt(h\_n)) and u\_\{n,f\}=Theta\_n f\^{}\{(n)\}. In the statements below f will be a fixed Hermite function, or a metaplectic image of one, or a finite sum of these. Their sampled norms and mutual inner products converge to the continuous ones, either by the periodization pairing or the Gaussian/Riemann sum.
+
+Let \(\mathcal F f(w)\) be the usual dimensionless Bargmann transform with Fock norm \(\int|\mathcal F f(w)|^2e^{-|w|^2}d^2w/\pi\); the normalized oscillator basis is w\^{}j/sqrt(j!). With w=(q-ip)/sqrt(2h\_n), the exact plane coherent overlap equals e\^{}\{-\textbar w\textbar\textsuperscript{2}/2\}F f(w). The term a=0 in the periodization pairing yields
+\GrothBranchCartanDisplay{(\mathcal B_n u_{n,f})(z)=\sqrt n e^{-|w|^2/2}\mathcal F f(w)+O(n^{-B})
+}{(5)}
+ for each fixed B, uniformly in the centered cell z\ensuremath{\in}{[}-1/2,1/2{]}\^{}2. For the other decks, the coherent overlap of a scaled Schwartz f is bounded by C\_L(1+\textbar z-a\textbar/sqrt(h\_n))\^{}-L for each L (the standard Schwartz short-time Fourier transform estimate, obtained by integration by parts in modulation and decay of the Gaussian translations). Here \textbar z-a\textbar\textgreater=1/2 for a\ensuremath{\ne}0; summing and choosing L proves the stated error. For squeezed polynomial Gaussians it is even Gaussian. All fixed finite linear combinations of the selected packets obey the same uniform bounds.
+
+Set b\_j=sqrt(N\_j/K), so sum b\_j\textsuperscript{2}=1. In the target variable w=z/sqrt(2h\_K) with the same conjugate convention, multiply (5), using (1) and bounded Gaussian-polynomial coherent overlaps after rescaling. The main term is sqrt(K)e\^{}\{-\textbar w\textbar\textsuperscript{2}/2\}prod\_j (F f\_j)(b\_j w). The other terms have o(1) L\textsuperscript{2} norm, since the finite exponents of N\_j from the prefactors are dominated by arbitrary B in (5). The product of Fock functions is in the single oscillator Fock space: the simultaneous linear coordinate evaluation on the unit vector b is an orthogonal center/relative change of r Fock variables followed by taking the relative vacuum coefficient. For our Gaussian-polynomial inputs it is again a squeezed polynomial Gaussian, hence has a Schwartz inverse transform. Applying (5) at level K to that output gives the local comparison
+\GrothBranchCartanDisplay{M_{\mathbf N}\left(\bigotimes_j u_{N_j,f_j}\right)
+ =u_{K,\mathcal F^{-1}\{\prod_j (\mathcal F f_j)(b_j w)\}}+o(1).
+}{(6)}
+ It also holds for fixed finite linear combinations, with bounded coefficients depending on b\_j. In particular, if O is any real orthogonal r\ensuremath{\times}r matrix with first row b, write the transformed variables as (w\_c,w\_\{rel,1\},\ldots,w\_\{rel,r-1\}). The oscillator limit of M evaluates a Fock polynomial at (w\_c=w,w\_rel=0), i.e.~projects onto all relative oscillator vacua. The result is independent of the orthogonal completion O.
+
+\subsubsection{4. Actual literal one-step propagation on the relevant packets}
+
+The origin is an actual fixed point of F=C\_tau L, since the correctly shifted ordinary symbol g has dg(0,0)=0 (r(0)=r(1/2)=r'(0)=r'(1/2)=0, and the cosine derivative at 0 vanishes). The literal corrected g, not the unshifted mixed term, is used throughout. Let S=DF(0)=DC\_tau(0)L.
+
+We recall the exact odd comb descent (same source §§4--5): the plane metaplectic mu\_L descends to M\_N up to a known unimodular scalar and Op\^{}W\_\{h\_N\}(g) descends to the actual A\_N, with the forced +1/2 q-shift as in its (5.1)--(5.5). In scaled coordinates y=q/sqrt(h\_N), the bare plane metaplectic becomes the common dimensionless metaplectic m\_L. Thus the exact bare action on a periodized packet is M\_N u\_\{N,f\}=zeta\_N u\_\{N,m\_L f\} with \textbar zeta\_N\textbar=1.
+
+Here is a direct finite-time proof for the nonzero kick, avoiding a long-time semiclassical propagation assumption. Write the finite Fourier symbol as g=sum g\_\{k,l\} e(kq+lp). In scaled coordinates a Fourier Weyl displacement acts as exp(epsilon D\_\{k,l\}), with epsilon=sqrt(2pi/N) and
+\GrothBranchCartanDisplay{D_{k,l}=i k y+l\partial_y=i(k\hat q+l\hat p),\qquad
+ \hat q=y,\quad \hat p=-i\partial_y .}{}
+ For instance exp(epsilon D) equals e\^{}\{i epsilon k y\} times translation by epsilon l times the central scalar exp(i epsilon\textsuperscript{2} kl/2), matching exactly the ordinary plane half-phase; descent of g retains the specified physical modular convention. The Fourier first jet sums to zero by dg(0)=0. Taylor on Schwartz packets (translation and modulation give uniformly bounded seminorms for u epsilon, 0\textless=u\textless=1) gives
+\GrothBranchCartanDisplay{A_N u_{N,f}=g(0)u_{N,f}+N^{-1}u_{N,Q f}+O_{\ell^2}(N^{-3/2}),
+ \quad Q=\pi\sum_{k,l}g_{k,l}D_{k,l}^2
+       ={1\over4\pi}\,\mathrm{Weyl}[\hat x^T D^2g(0)\hat x].
+}{(7)}
+ In the last formula Weyl indicates symmetric ordering of the q,p cross term (write the displayed quadratic with that convention). To justify that the Schwartz remainder estimate is retained after sampling, on the scaled comb the jth coefficient has prefactor C N\^{}-1/4 and arguments (j-N a) sqrt(2pi/N). With a centered residue j, for a=0 sum the squared decay (1+\textbar j\textbar/sqrt N)\^{}-4, whose sum is O(sqrt N); for a\ensuremath{\ne}0 use \textbar j-N a\textbar\textgreater=N\textbar a\textbar/2. This gives a uniform bound of the sampled norm by a fixed weighted sup seminorm. Thus the O(epsilon\textsuperscript{3}) uniform Schwartz remainder gives exactly (7).
+
+The quadratic self-adjoint Q generates a metaplectic flow e\^{}\{itQ\}, whose classical map is exp(-t J D\textsuperscript{2}g(0)/(2pi))=DC\_t(0) by the physical Hamiltonian sign convention. All its Schwartz seminorms on a fixed Hermite/metaplectic packet are uniformly bounded on the compact time interval {[}0,tau{]}. In (7) use these evolved packets and the actual finite differential equation u'=i N A\_Nu. The approximation exp(i N t g(0))u\_\{N,e\^{}\{itQ\} f\} has residual O(N\^{}-1/2) in that equation. Duhamel and finite unitarity over the fixed interval give
+\GrothBranchCartanDisplay{U_N u_{N,f}
+ =\gamma_N u_{N,m_S f}+O_{\ell^2}(N^{-1/2}),\quad |\gamma_N|=1,
+}{(8)}
+ with one common phase gamma\_N, independent of the chosen fixed Hermite degree. Here m\_S is the dimensionless metaplectic for S=DC\_tau(0)L, combining the two factors, with its sign absorbed in gamma\_N. Only fixed-time propagation at one true fixed point was used.
+
+\subsubsection{5. A relative oscillator forces constant leakage from the exact Cartan kernel}
+
+In the r-copy oscillator coordinates choose a real unit vector a perpendicular to b. It may depend on the dimension ratios; its coefficients and hence the following finite Hermite combination are uniformly bounded. Use the normalized Fock state
+\GrothBranchCartanDisplay{v_b(w_1,\ldots,w_r)=2^{-1/2}\left(\sum_j a_j w_j\right)^2 .}{}
+ It is the second excited state of one relative oscillator, with all other oscillators (including the center) in vacuum. Its norm is one by the orthogonal Fock coordinate change. Let \(v_{\mathbf N}\) be the corresponding finite linear combination of tensor products of sampled Hermite packets u\_\{N\_j,f\_j\}; its norm tends to one by finite inner product convergence. Equation (6) gives M v\_N=o(1), since sum\_j a\_j b\_j=0.
+
+For the identical linear symplectic transformation S acting on every copy, m\_S\^{}tensor r commutes with the orthogonal mixing of copies (same real O on their position and momentum coordinates). This can be seen by conjugating the sum of identical quadratic metaplectic generators along a path to S, or directly from covariance and uniqueness up to a phase. Thus after m\_S\^{}tensor r the center and each relative oscillator undergo the very same metaplectic transformation.
+
+In the chosen fixed polarization write the Bogoliubov coefficients of S as alpha,beta, with \textbar alpha\textbar\textsuperscript{2}\ensuremath{\mathord{-}}\textbar beta\textbar\textsuperscript{2}=1. The magnitudes of the vacuum and second-excited-state overlaps with the transformed vacuum are
+\GrothBranchCartanDisplay{|\langle0,m_S0\rangle|=|\alpha|^{-1/2},\qquad
+ |\langle0,m_S2\rangle|={|\beta|\over\sqrt2\,|\alpha|^{3/2}}.
+}{(9)}
+ For a direct proof, m\_S\^{}*\textbar0\textgreater{} obeys in Bargmann coordinates (alpha' partial\_w+beta' w)f=0 with \textbar alpha'\textbar=\textbar alpha\textbar, \textbar beta'\textbar=\textbar beta\textbar; its normalized solution is C exp(-beta' w\textsuperscript{2}/(2alpha')), \textbar C\textbar=\textbar alpha\textbar\^{}-1/2. Read its first and second normalized Hermite coefficients. No large-time or spectral-gap hypothesis is used.
+
+Beta is nonzero for the original fixed kick. Indeed \textbar\textbar D\textsuperscript{2}g\textbar\textbar\textless= (2pi)\textsuperscript{2} sum \textbar g\_d\textbar\textbar d\textbar\textsuperscript{2} \textless800pi\textsuperscript{2} from the finite literal Fourier support, and \textbar\textbar DC\_tau(0)\ensuremath{\mathord{-}}I\textbar\textbar\textless=exp(400pi tau)\ensuremath{\mathord{-}}1. Since L e\_q=(3,\ensuremath{\mathord{-}}2), \textbar\textbar L\textbar\textbar\textgreater=sqrt13 and \textbar\textbar L\textbar\textbar\textless=sqrt38, the largest Euclidean singular value of S lies in (3,7). For a real 2D symplectic S with singular value sigma\textgreater1, \textbar alpha\textbar=(sigma+sigma\^{}-1)/2 and \textbar beta\textbar=(sigma\ensuremath{\mathord{-}}sigma\^{}-1)/2 by its elementary rotation/squeeze/rotation decomposition. In particular beta\ensuremath{\ne}0, with a fixed lower margin independent of the dimensions.
+
+Apply (8) on all sources and (6) to their fixed finite output packet combinations. All source phases multiply to a common unit scalar; the bounded M norm preserves the o(1) errors. The center output m\_S\textbar0\textgreater{} has norm one. The relative vacuum projection picks (9) once for the second oscillator and r\ensuremath{\mathord{-}}2 times for the other relative vacua. We obtain the exact limiting leakage size
+\GrothBranchCartanDisplay{\lim_{n_*\to\infty}
+ \|M_{\mathbf N}(\bigotimes_j U_{N_j})v_{\mathbf N}\|
+ =\gamma_r:={|\beta|\over\sqrt2\,|\alpha|^{(r+1)/2}}>0.
+}{(10)}
+ This formula is independent of b, a and their limiting dimension ratios. For r=3 one may take gamma\_3\textgreater1/40 by the above loose singular value bounds.
+
+For the exact polar coisometry Mhat of (4), set w\_N=(I\ensuremath{\mathord{-}}Mhat* Mhat)v\_N. Then w\_N belongs to the \textbf{exact kernel} of Mhat and \textbar\textbar w\_N\ensuremath{\mathord{-}}v\_N\textbar\textbar=\textbar\textbar Mhat v\_N\textbar\textbar=o(1); its norm tends to one. By (3), (10) also holds for the norm of Mhat (tensor U) w\_N. Thus, for any linear map V\_K on the target H\_K, of any operator norm, testing on w\_N gives the uniform lower bound
+\GrothBranchCartanDisplay{\boxed{\
+ \liminf_{n_*\to\infty}\left\|
+ \widehat M_{\mathbf N}\bigotimes_j U_{N_j}
+   -V_K\widehat M_{\mathbf N}\right\|_{op}\ge\gamma_r>0.
+ \ }}{(11)}
+ It holds also with M instead of Mhat because the kernel is the same and their norms differ exponentially little. In particular a scalar normalization, even varying with N, multiplying the target physical propagator cannot fix the defect. For r=3 and all N\_j odd, K odd and one can choose V\_K=U\_K, the actual unmodified physical target.
+
+\subsubsection{6. Relation to the corrected prequantum outer band}
+
+Section B of physical\_native\_corrected\_prequantum\_bridge.md (TRACE765) uses the same line multiplier. Before the scalar/amplitude correction, a connection-preserving prequantum pullback has exact multiplication of \textbf{smooth sections}, because its principal phase is linear in the level. This is compatible with (1), not a physical Cartan intertwining: holomorphic projection to a fixed polarization is what causes (11). The TRACE765 outer band is a different, resonant anisotropic realization, not the fixed theta polarization. Its weights include the unstable half-density and the scalar feedback exp(B/N). From its displayed periodic factor, multiplying r orbit weights at the same orbit gives the stability denominator \textbar det(I\ensuremath{\mathord{-}}DF\^{}m)\textbar\^{}(r/2), not the single target power 1/2, and the subprincipal factor exp(B sum\_j 1/N\_j), not exp(B/K). The principal action does add. In particular at the fixed point, the real instability multiplier differs by a fixed factor bounded away from 1, so a phase gauge cannot yield a multiplicative full-weight orbit relation. This is not a claim that products of anisotropic resonant distributions are defined: a separate wavefront/half-density construction would be required. Similarly a finite Heisenberg translation on all source levels must lie in their common torsion grid 1/gcd(N\_j) times the integer lattice, smaller than the full target grid; exact addition of central charge at the level of smooth sections is not full physical finite Weyl covariance.
+
+The obstruction (11) has a specific mechanism and a positive uniform lower bound, stronger than exact algebraic nonresonance with no asymptotic size. It does not imply anything about all possible interlevel correspondences or trace ratios in weaker norms; the discarded relative oscillators could be retained in a larger dynamical system, but would then carry nontrivial quantum evolution rather than disappearing in a scalar product. The common-origin Sine2 and J2 question is still open.
+
+\subsubsection{Source and context boundary}
+
+Exact finite comb, physical ordinary symbol, real Weyl phase and scalar: odd\_trace\_and\_algebraic\_rigidity.md SHA \nolinkurl{ec642c6527ba0de1a6cc916172962f7a16345872b36a7f7188cab0d61949d73f}, §§2--6. Corrected prequantum amplitude input: physical\_native\_corrected\_prequantum\_bridge.md (TRACE765), §A--C. Classical theta addition is not new (Mumford, On the equations defining abelian varieties, Invent. Math. 1966--67; the pointwise product and theta group); the finite torus coherent periodization and metaplectic squeezing framework is classical and used in Faure--Nonnenmacher--De Bièvre, Scarred eigenstates for quantum cat maps of minimal periods, CMP 2003, DOI 10.1007/s00220-003-0888-3, arXiv:nlin/0207060. Here the exact coisometry and leakage proof is provided directly. The context of prequantum annular bands is Faure--Tsujii, arXiv:1206.0282, as already credited in TRACE765. No historical priority for the oscillator projection, squeezing identities, theta multiplication, or standard metaplectic covariance is claimed.
+
+
+\endgroup

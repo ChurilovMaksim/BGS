@@ -1640,3 +1640,5 @@ import Bgs.FermiRatioToeplitzFinite
 import Bgs.NativeGiantComponentPairFinite
 import Bgs.NativePlaneGraphStationarySignedFinite
 import Bgs.NativeSynchronousTensorSupportFinite
+import Bgs.NativeBranchNearEqualAggregateFinite
+import Bgs.NativeInterlevelCartanFinite

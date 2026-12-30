@@ -1,0 +1,306 @@
+{
+  "scope": "Fresh exact source invocations, normal and optimization modes; spectral two explicit finite-verifier negative mutants across five modes each, Cartan fail-closed guard and false predicate, 15 bounded Lean kernels only; no analytic theorem established by finite runs.",
+  "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "runs": [
+    {
+      "claim": "BGS-TRACE-2473",
+      "path": "computations/verification/verify_branch_gauge_finite.py",
+      "sha256": "ee5a37a13ab26bb9f68fffd1d8ddaa9a1dbf55ce251847585c8e45b994d8b935",
+      "mode": "positive-normal",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "PASS exact symbol/Fourier, d2 HJ and loop residues, extremal support d=1..4, Lambert HJ through order four, literal Cauchy margins d=1,2,4, 9 binary disjointness cases. Finite algebra only.\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2473",
+      "path": "computations/verification/verify_branch_gauge_finite.py",
+      "sha256": "ee5a37a13ab26bb9f68fffd1d8ddaa9a1dbf55ce251847585c8e45b994d8b935",
+      "mode": "positive-O",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "PASS exact symbol/Fourier, d2 HJ and loop residues, extremal support d=1..4, Lambert HJ through order four, literal Cauchy margins d=1,2,4, 9 binary disjointness cases. Finite algebra only.\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2473",
+      "path": "computations/verification/verify_branch_gauge_finite.py",
+      "sha256": "ee5a37a13ab26bb9f68fffd1d8ddaa9a1dbf55ce251847585c8e45b994d8b935",
+      "mode": "positive-OO",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "PASS exact symbol/Fourier, d2 HJ and loop residues, extremal support d=1..4, Lambert HJ through order four, literal Cauchy margins d=1,2,4, 9 binary disjointness cases. Finite algebra only.\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2473",
+      "path": "computations/verification/verify_branch_gauge_finite.py",
+      "sha256": "ee5a37a13ab26bb9f68fffd1d8ddaa9a1dbf55ce251847585c8e45b994d8b935",
+      "mode": "positive-env1",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "PASS exact symbol/Fourier, d2 HJ and loop residues, extremal support d=1..4, Lambert HJ through order four, literal Cauchy margins d=1,2,4, 9 binary disjointness cases. Finite algebra only.\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2473",
+      "path": "computations/verification/verify_branch_gauge_finite.py",
+      "sha256": "ee5a37a13ab26bb9f68fffd1d8ddaa9a1dbf55ce251847585c8e45b994d8b935",
+      "mode": "positive-env2",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "PASS exact symbol/Fourier, d2 HJ and loop residues, extremal support d=1..4, Lambert HJ through order four, literal Cauchy margins d=1,2,4, 9 binary disjointness cases. Finite algebra only.\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2473",
+      "path": "computations/verification/verify_branch_gauge_finite.py",
+      "sha256": "ee5a37a13ab26bb9f68fffd1d8ddaa9a1dbf55ce251847585c8e45b994d8b935",
+      "mode": "mutant-normal",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_branch_gauge_finite.py\", line 33, in <module>\n    require(g[(8,1)]==-s.conjugate(alpha)/801,'extreme p-mode')\n  File \"<isolated-test>/verify_branch_gauge_finite.py\", line 9, in require\n    if not c:raise RuntimeError(label)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: extreme p-mode\n"
+    },
+    {
+      "claim": "BGS-TRACE-2473",
+      "path": "computations/verification/verify_branch_gauge_finite.py",
+      "sha256": "ee5a37a13ab26bb9f68fffd1d8ddaa9a1dbf55ce251847585c8e45b994d8b935",
+      "mode": "mutant-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_branch_gauge_finite.py\", line 33, in <module>\n    require(g[(8,1)]==-s.conjugate(alpha)/801,'extreme p-mode')\n  File \"<isolated-test>/verify_branch_gauge_finite.py\", line 9, in require\n    if not c:raise RuntimeError(label)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: extreme p-mode\n"
+    },
+    {
+      "claim": "BGS-TRACE-2473",
+      "path": "computations/verification/verify_branch_gauge_finite.py",
+      "sha256": "ee5a37a13ab26bb9f68fffd1d8ddaa9a1dbf55ce251847585c8e45b994d8b935",
+      "mode": "mutant-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_branch_gauge_finite.py\", line 33, in <module>\n    require(g[(8,1)]==-s.conjugate(alpha)/801,'extreme p-mode')\n  File \"<isolated-test>/verify_branch_gauge_finite.py\", line 9, in require\n    if not c:raise RuntimeError(label)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: extreme p-mode\n"
+    },
+    {
+      "claim": "BGS-TRACE-2473",
+      "path": "computations/verification/verify_branch_gauge_finite.py",
+      "sha256": "ee5a37a13ab26bb9f68fffd1d8ddaa9a1dbf55ce251847585c8e45b994d8b935",
+      "mode": "mutant-env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_branch_gauge_finite.py\", line 33, in <module>\n    require(g[(8,1)]==-s.conjugate(alpha)/801,'extreme p-mode')\n  File \"<isolated-test>/verify_branch_gauge_finite.py\", line 9, in require\n    if not c:raise RuntimeError(label)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: extreme p-mode\n"
+    },
+    {
+      "claim": "BGS-TRACE-2473",
+      "path": "computations/verification/verify_branch_gauge_finite.py",
+      "sha256": "ee5a37a13ab26bb9f68fffd1d8ddaa9a1dbf55ce251847585c8e45b994d8b935",
+      "mode": "mutant-env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_branch_gauge_finite.py\", line 33, in <module>\n    require(g[(8,1)]==-s.conjugate(alpha)/801,'extreme p-mode')\n  File \"<isolated-test>/verify_branch_gauge_finite.py\", line 9, in require\n    if not c:raise RuntimeError(label)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: extreme p-mode\n"
+    },
+    {
+      "claim": "BGS-TRACE-2473",
+      "path": "computations/verification/verify_near_equal_aggregate_finite.py",
+      "sha256": "2485bdbd57026995f9d729ac14330823d6b861511bd004c2f0f3884dcf8086e9",
+      "mode": "positive-normal",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\"counts\": {\"abstract_label_counts\": 22, \"adverse\": 4, \"binary_color_counts\": 630, \"config_compositions\": 86, \"edit_neighborhoods\": 5693, \"rooted_arrays\": 570, \"weighted_relations\": 274}, \"scope\": \"Finite algebra only\", \"status\": \"PASS\"}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2473",
+      "path": "computations/verification/verify_near_equal_aggregate_finite.py",
+      "sha256": "2485bdbd57026995f9d729ac14330823d6b861511bd004c2f0f3884dcf8086e9",
+      "mode": "positive-O",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\"counts\": {\"abstract_label_counts\": 22, \"adverse\": 4, \"binary_color_counts\": 630, \"config_compositions\": 86, \"edit_neighborhoods\": 5693, \"rooted_arrays\": 570, \"weighted_relations\": 274}, \"scope\": \"Finite algebra only\", \"status\": \"PASS\"}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2473",
+      "path": "computations/verification/verify_near_equal_aggregate_finite.py",
+      "sha256": "2485bdbd57026995f9d729ac14330823d6b861511bd004c2f0f3884dcf8086e9",
+      "mode": "positive-OO",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\"counts\": {\"abstract_label_counts\": 22, \"adverse\": 4, \"binary_color_counts\": 630, \"config_compositions\": 86, \"edit_neighborhoods\": 5693, \"rooted_arrays\": 570, \"weighted_relations\": 274}, \"scope\": \"Finite algebra only\", \"status\": \"PASS\"}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2473",
+      "path": "computations/verification/verify_near_equal_aggregate_finite.py",
+      "sha256": "2485bdbd57026995f9d729ac14330823d6b861511bd004c2f0f3884dcf8086e9",
+      "mode": "positive-env1",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\"counts\": {\"abstract_label_counts\": 22, \"adverse\": 4, \"binary_color_counts\": 630, \"config_compositions\": 86, \"edit_neighborhoods\": 5693, \"rooted_arrays\": 570, \"weighted_relations\": 274}, \"scope\": \"Finite algebra only\", \"status\": \"PASS\"}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2473",
+      "path": "computations/verification/verify_near_equal_aggregate_finite.py",
+      "sha256": "2485bdbd57026995f9d729ac14330823d6b861511bd004c2f0f3884dcf8086e9",
+      "mode": "positive-env2",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\"counts\": {\"abstract_label_counts\": 22, \"adverse\": 4, \"binary_color_counts\": 630, \"config_compositions\": 86, \"edit_neighborhoods\": 5693, \"rooted_arrays\": 570, \"weighted_relations\": 274}, \"scope\": \"Finite algebra only\", \"status\": \"PASS\"}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2473",
+      "path": "computations/verification/verify_near_equal_aggregate_finite.py",
+      "sha256": "2485bdbd57026995f9d729ac14330823d6b861511bd004c2f0f3884dcf8086e9",
+      "mode": "mutant-normal",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_near_equal_aggregate_finite.py\", line 88, in <module>\n    require(cm==best(M,n,k,m)+1,'rooted BEST including periodic/loops')\n  File \"<isolated-test>/verify_near_equal_aggregate_finite.py\", line 15, in require\n    if not c:raise RuntimeError(label)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: rooted BEST including periodic/loops\n"
+    },
+    {
+      "claim": "BGS-TRACE-2473",
+      "path": "computations/verification/verify_near_equal_aggregate_finite.py",
+      "sha256": "2485bdbd57026995f9d729ac14330823d6b861511bd004c2f0f3884dcf8086e9",
+      "mode": "mutant-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_near_equal_aggregate_finite.py\", line 88, in <module>\n    require(cm==best(M,n,k,m)+1,'rooted BEST including periodic/loops')\n  File \"<isolated-test>/verify_near_equal_aggregate_finite.py\", line 15, in require\n    if not c:raise RuntimeError(label)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: rooted BEST including periodic/loops\n"
+    },
+    {
+      "claim": "BGS-TRACE-2473",
+      "path": "computations/verification/verify_near_equal_aggregate_finite.py",
+      "sha256": "2485bdbd57026995f9d729ac14330823d6b861511bd004c2f0f3884dcf8086e9",
+      "mode": "mutant-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_near_equal_aggregate_finite.py\", line 88, in <module>\n    require(cm==best(M,n,k,m)+1,'rooted BEST including periodic/loops')\n  File \"<isolated-test>/verify_near_equal_aggregate_finite.py\", line 15, in require\n    if not c:raise RuntimeError(label)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: rooted BEST including periodic/loops\n"
+    },
+    {
+      "claim": "BGS-TRACE-2473",
+      "path": "computations/verification/verify_near_equal_aggregate_finite.py",
+      "sha256": "2485bdbd57026995f9d729ac14330823d6b861511bd004c2f0f3884dcf8086e9",
+      "mode": "mutant-env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_near_equal_aggregate_finite.py\", line 88, in <module>\n    require(cm==best(M,n,k,m)+1,'rooted BEST including periodic/loops')\n  File \"<isolated-test>/verify_near_equal_aggregate_finite.py\", line 15, in require\n    if not c:raise RuntimeError(label)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: rooted BEST including periodic/loops\n"
+    },
+    {
+      "claim": "BGS-TRACE-2473",
+      "path": "computations/verification/verify_near_equal_aggregate_finite.py",
+      "sha256": "2485bdbd57026995f9d729ac14330823d6b861511bd004c2f0f3884dcf8086e9",
+      "mode": "mutant-env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_near_equal_aggregate_finite.py\", line 88, in <module>\n    require(cm==best(M,n,k,m)+1,'rooted BEST including periodic/loops')\n  File \"<isolated-test>/verify_near_equal_aggregate_finite.py\", line 15, in require\n    if not c:raise RuntimeError(label)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: rooted BEST including periodic/loops\n"
+    },
+    {
+      "claim": "BGS-TRACE-2473",
+      "path": "formalization/Bgs/NativeBranchNearEqualAggregateFinite.lean",
+      "sha256": "67359db4d6d33b9443f459d1a6a0cd3310c50455dc17ce4fd8f27c9c2904dc69",
+      "mode": "lean",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "'Bgs.NativeBranchNearEqualAggregateFinite.pairProduct' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeBranchNearEqualAggregateFinite.weightedSymmetricDegree' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeBranchNearEqualAggregateFinite.factorialTail' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeBranchNearEqualAggregateFinite.equalDegreesCount' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeBranchNearEqualAggregateFinite.normalizingExponents' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeBranchNearEqualAggregateFinite.fourDistinctColors' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeBranchNearEqualAggregateFinite.sharedColorImpossible' does not depend on any axioms\n'Bgs.NativeBranchNearEqualAggregateFinite.fourResidueZero' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2474",
+      "path": "computations/verification/verify_native_interlevel_cartan_product.py",
+      "sha256": "3bea28f904c2bc9ce72ed7f025f82e97646b3b3bc46407fc405d7bdef19cce3f",
+      "mode": "positive-normal",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\"NONLITERAL_kick_stress\": {\"N\": 81, \"after\": 0.2121242217143137, \"before\": 4.914353509850342e-16, \"tau\": 0.0001}, \"bare_gamma_prediction\": 0.21213203435596428, \"bare_leakage_numeric\": [{\"N\": 41, \"after\": 0.21213640153526792, \"before\": 3.382760124340336e-16, \"tau\": 0.0}, {\"N\": 81, \"after\": 0.2121320343569717, \"before\": 4.914353509850342e-16, \"tau\": 0.0}, {\"N\": 161, \"after\": 0.21213203435596423, \"before\": 4.998441501186965e-16, \"tau\": 0.0}, {\"N\": 321, \"after\": 0.21213203435596406, \"before\": 1.4462023543776335e-16, \"tau\": 0.0}], \"exact_exponent_deck_parity_cases\": 5000, \"literal_H_qq_over_pi_squared\": \"-19606/125\", \"theta_coisometry_numeric\": [{\"error\": 0.26835851701328545, \"levels\": [3, 3]}, {\"error\": 0.05572872640112494, \"levels\": [5, 5]}, {\"error\": 0.03626360880392578, \"levels\": [5, 7]}, {\"error\": 0.011584743334437304, \"levels\": [7, 7]}, {\"error\": 0.002408231305938943, \"levels\": [9, 9]}, {\"error\": 0.49709505173862933, \"levels\": [3, 3, 3]}, {\"error\": 0.04368035655318297, \"levels\": [5, 5, 5]}, {\"error\": 0.005372070779127774, \"levels\": [7, 7, 7]}, {\"error\": 0.009510212005341839, \"levels\": [5, 7, 9]}, {\"error\": 0.0009683160682041427, \"levels\": [9, 9, 9]}]}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2474",
+      "path": "computations/verification/verify_native_interlevel_cartan_product.py",
+      "sha256": "3bea28f904c2bc9ce72ed7f025f82e97646b3b3bc46407fc405d7bdef19cce3f",
+      "mode": "positive-repeat",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\"NONLITERAL_kick_stress\": {\"N\": 81, \"after\": 0.2121242217143137, \"before\": 4.914353509850342e-16, \"tau\": 0.0001}, \"bare_gamma_prediction\": 0.21213203435596428, \"bare_leakage_numeric\": [{\"N\": 41, \"after\": 0.21213640153526792, \"before\": 3.382760124340336e-16, \"tau\": 0.0}, {\"N\": 81, \"after\": 0.2121320343569717, \"before\": 4.914353509850342e-16, \"tau\": 0.0}, {\"N\": 161, \"after\": 0.21213203435596423, \"before\": 4.998441501186965e-16, \"tau\": 0.0}, {\"N\": 321, \"after\": 0.21213203435596406, \"before\": 1.4462023543776335e-16, \"tau\": 0.0}], \"exact_exponent_deck_parity_cases\": 5000, \"literal_H_qq_over_pi_squared\": \"-19606/125\", \"theta_coisometry_numeric\": [{\"error\": 0.26835851701328545, \"levels\": [3, 3]}, {\"error\": 0.05572872640112494, \"levels\": [5, 5]}, {\"error\": 0.03626360880392578, \"levels\": [5, 7]}, {\"error\": 0.011584743334437304, \"levels\": [7, 7]}, {\"error\": 0.002408231305938943, \"levels\": [9, 9]}, {\"error\": 0.49709505173862933, \"levels\": [3, 3, 3]}, {\"error\": 0.04368035655318297, \"levels\": [5, 5, 5]}, {\"error\": 0.005372070779127774, \"levels\": [7, 7, 7]}, {\"error\": 0.009510212005341839, \"levels\": [5, 7, 9]}, {\"error\": 0.0009683160682041427, \"levels\": [9, 9, 9]}]}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2474",
+      "path": "computations/verification/verify_native_interlevel_cartan_product.py",
+      "sha256": "3bea28f904c2bc9ce72ed7f025f82e97646b3b3bc46407fc405d7bdef19cce3f",
+      "mode": "guard-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_interlevel_cartan_product.py\", line 4, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2474",
+      "path": "computations/verification/verify_native_interlevel_cartan_product.py",
+      "sha256": "3bea28f904c2bc9ce72ed7f025f82e97646b3b3bc46407fc405d7bdef19cce3f",
+      "mode": "guard-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_interlevel_cartan_product.py\", line 4, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2474",
+      "path": "computations/verification/verify_native_interlevel_cartan_product.py",
+      "sha256": "3bea28f904c2bc9ce72ed7f025f82e97646b3b3bc46407fc405d7bdef19cce3f",
+      "mode": "guard-env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_interlevel_cartan_product.py\", line 4, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2474",
+      "path": "computations/verification/verify_native_interlevel_cartan_product.py",
+      "sha256": "3bea28f904c2bc9ce72ed7f025f82e97646b3b3bc46407fc405d7bdef19cce3f",
+      "mode": "guard-env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_interlevel_cartan_product.py\", line 4, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2474",
+      "path": "computations/verification/verify_native_interlevel_cartan_product.py",
+      "sha256": "3bea28f904c2bc9ce72ed7f025f82e97646b3b3bc46407fc405d7bdef19cce3f",
+      "mode": "guard-import-optimized",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"computations/verification/verify_native_interlevel_cartan_product.py\", line 4, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2474",
+      "path": "computations/verification/verify_native_interlevel_cartan_product.py",
+      "sha256": "3bea28f904c2bc9ce72ed7f025f82e97646b3b3bc46407fc405d7bdef19cce3f",
+      "mode": "mutant",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_native_interlevel_cartan_product.py\", line 15, in <module>\n    req(False,\"injected false predicate\")\n  File \"<isolated-test>/verify_native_interlevel_cartan_product.py\", line 14, in req\n    if not b:raise RuntimeError(str(tag))\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: injected false predicate\n"
+    },
+    {
+      "claim": "BGS-TRACE-2474",
+      "path": "formalization/Bgs/NativeInterlevelCartanFinite.lean",
+      "sha256": "18f91f80f5786d6fde96bcecaa1dbe1ab870cfd95ad94d26c8b7ca50d128d9de",
+      "mode": "lean",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "'theta_split_three' depends on axioms: [propext, Classical.choice, Quot.sound]\n'theta_deck_shift_three' depends on axioms: [propext, Classical.choice, Quot.sound]\n'theta_line_parity' depends on axioms: [propext]\n'relative_vanishing' depends on axioms: [propext, Classical.choice, Quot.sound]\n'bogoliubov_norm_relation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'fixed_squeeze_leak_floor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'kernel_exact_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    }
+  ]
+}
