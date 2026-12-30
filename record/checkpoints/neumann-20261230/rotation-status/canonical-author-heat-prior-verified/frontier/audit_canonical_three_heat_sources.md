@@ -1,0 +1,5 @@
+# Independent canonical-delimiter and semantic-boundary receipt
+
+PASS on the exact byte pairs 10159950→0a35533c, c6c12342→e12638aa, and c6e29205→18f74c46 (complete SHA-256 values in the receipt). I compared the fully ordered typed stream of mathematical opens/closes, verbatim math operands, display bodies, inline code and literal text in both originals and revisions. No ordinary currency/literal dollar, ambiguous double-dollar run, code-fence crossing, escaped dollar, empty/multiline inline operand, wrong close or altered contextual byte survived. The three pairs respectively preserve 302/92/124 inline operands and 5/4/5 display bodies. Independently introduced a swapped opener and a silent one-character formula mutation for every source: all six negatives were detected. This confirms formatting-only equivalence, not a new independent scientific proof of a separate third theorem.
+
+Independent executable audit_canonical_three_heat_sources.py cbadaca93eeaa279d3743b86cee735dad3c31670c2c4c9d36b34513362407f38 → audit_canonical_three_heat_sources.json 04e741fe7fcfa1e33ab89836a1ea96858c8368bf4c51c04bfb043f280c6acf91.
