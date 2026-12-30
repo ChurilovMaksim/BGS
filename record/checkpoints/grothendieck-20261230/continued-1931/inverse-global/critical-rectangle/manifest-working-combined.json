@@ -1,0 +1,48 @@
+{
+  "exact_prior_dependency_sha256": [
+    "ff4dcfdc7c8655ab6e7a71b1dc0fd1002903470a00ade957a8b2c767537bc73a",
+    "fcd09f39ff2a940509e89522c44faee4212ac285e9f2ddf8e7cea599b7824644",
+    "f1cff891090c7c940b6b898d8784211a9755c5afaf48642e29647883a2c07667"
+  ],
+  "files": {
+    "inverse-global/critical-rectangle/NativeCriticalRectangleFinite.lean": "6058430293cb0bd8a6931326648c8c31b6e1fe3908e96b6995dd7fd54e273de7",
+    "inverse-global/critical-rectangle/NativeFractionalVertexBridgeFinite.lean": "b356161869d9073e9e3717f10f1712dc4a6119a75d42391165a7709dc4ae40dc",
+    "inverse-global/critical-rectangle/finite-large-onset.json": "c0c710215259bc1819a8bfeddf3896f51e86e00f532d868ceed2fd546b81d089",
+    "inverse-global/critical-rectangle/finite.json": "e60164b5a22954cf7a39523abb78e4e2c4051d05d263cadb282de1837630e6e8",
+    "inverse-global/critical-rectangle/fractional-bridge-finite.json": "e4c2a972c629b32c37e6e0e41b77a177a5b2c9ec1936e0a363037cd8a322bc07",
+    "inverse-global/critical-rectangle/fractional-bridge-guards.json": "93cf731097b8fd700424a2cd6a1dbb087479a0b20b1ac64700d25262887817ef",
+    "inverse-global/critical-rectangle/fractional-bridge-lean.log": "b360f264d4ca904947ada2e64b1c828f90f6ac9c8c2e2edac72d561f78b5e64f",
+    "inverse-global/critical-rectangle/guards.json": "1ffa689c6f99240e8a7eef1a500eb477d0be0cae1e6699699dfc91c36842359f",
+    "inverse-global/critical-rectangle/lean.log": "56d26b81da83cf7971b3e46c80966083905c29c0da11324d1d5821fc56cd4c89",
+    "inverse-global/critical-rectangle/native_critical_fractional_center_rectangle_second_order_phase.md": "3cf06aea5f7548d4c585394ca63e1803512206caa964cdcb012a88c4b25c52ac",
+    "inverse-global/critical-rectangle/native_fractional_vertex_slide_critical_defect_bridge.md": "05cfaf1a01973ee3da3015ebb3418a49d67eaca6f440b23bada95fef3673aaa0",
+    "inverse-global/critical-rectangle/verify_critical_fractional_rectangle.py": "1af746970bf938dbaeb8ea687a0ae1f5945f8e7f065f68c25f165f6b93a6888e",
+    "inverse-global/critical-rectangle/verify_fractional_vertex_bridge.py": "0b191db8c63fe56b6d4236362bc23fc69be4dfa41bfbe8c3fc438027f0072fee"
+  },
+  "finite_scope": {
+    "adverse_exact_diagnostics": 7,
+    "calibrated_nonliteral_tau": 0.001,
+    "dimensions": [
+      41,
+      81,
+      161,
+      321
+    ],
+    "gaussian_overlap_checks_each_run": 12,
+    "large_dimensions": [
+      21,
+      41,
+      81,
+      161,
+      321
+    ],
+    "large_onset_nonliteral_tau": 0.002,
+    "lean_scoped_kernels": 8
+  },
+  "fractional_bridge": {
+    "source_sha256": "05cfaf1a01973ee3da3015ebb3418a49d67eaca6f440b23bada95fef3673aaa0",
+    "status": "Fresh finite nonliteral exact mismatch slide and arbitrary translated base convergence PASS, 4 dimensions \u00d7 two bases, 6 exact adverse/optimization diagnostics, five scoped Lean kernels PASS. Independent analytic review pending; no raw W6 equivalence."
+  },
+  "scope": "Actual local finite shifted kick critical Planck rectangle, ordinary insertion commutator and geometric mixed area. Compacts fixed, single-kick time, no linear-time WKB, no full graph or J\u2082 conclusion.",
+  "status": "Raw working source exact native critical shifted-kick rectangle, independent analytic audit pending. Fresh calibrated nonliteral finite convergence stress PASS, exact independent phase comparison and deck scalar controls PASS, all 7 exact adverse/optimization diagnostics PASS, Lean8 small arithmetic kernels PASS. Separate larger-shift pre-asymptotic diagnostic explicitly not convergence PASS. No registration or W6 matching claim. Added exact fractional-base mismatch bridge with finite/Lean pass, independent analytic review pending."
+}

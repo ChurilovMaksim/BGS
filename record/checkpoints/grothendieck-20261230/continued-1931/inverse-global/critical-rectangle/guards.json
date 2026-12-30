@@ -1,0 +1,49 @@
+[
+  {
+    "bad": "bracket",
+    "returncode": 1,
+    "diagnostic": "RuntimeError: wrong critical mixed area sign or transport equation"
+  },
+  {
+    "bad": "area",
+    "returncode": 1,
+    "diagnostic": "RuntimeError: wrong critical mixed area sign or transport equation"
+  },
+  {
+    "bad": "scalar",
+    "returncode": 1,
+    "diagnostic": "RuntimeError: wrong ordinary deck area scalar"
+  },
+  {
+    "flags": [
+      "-O"
+    ],
+    "env": {},
+    "returncode": 1,
+    "diagnostic": "RuntimeError: Run without -O/-OO/PYTHONOPTIMIZE."
+  },
+  {
+    "flags": [
+      "-OO"
+    ],
+    "env": {},
+    "returncode": 1,
+    "diagnostic": "RuntimeError: Run without -O/-OO/PYTHONOPTIMIZE."
+  },
+  {
+    "flags": [],
+    "env": {
+      "PYTHONOPTIMIZE": "1"
+    },
+    "returncode": 1,
+    "diagnostic": "RuntimeError: Run without -O/-OO/PYTHONOPTIMIZE."
+  },
+  {
+    "flags": [],
+    "env": {
+      "PYTHONOPTIMIZE": "2"
+    },
+    "returncode": 1,
+    "diagnostic": "RuntimeError: Run without -O/-OO/PYTHONOPTIMIZE."
+  }
+]

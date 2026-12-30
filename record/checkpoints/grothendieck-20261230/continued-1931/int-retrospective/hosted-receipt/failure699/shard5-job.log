@@ -1,0 +1,862 @@
+﻿2026-12-30T14:08:05.5012697Z Current runner version: '2.338.2'
+2026-12-30T14:08:05.5043673Z ##[group]Runner Image Provisioner
+2026-12-30T14:08:05.5044594Z Hosted Compute Agent
+2026-12-30T14:08:05.5045643Z Version: 20261207.648
+2026-12-30T14:08:05.5046706Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+2026-12-30T14:08:05.5047840Z Build Date: 2026-12-07T12:11:09Z
+2026-12-30T14:08:05.5048883Z Worker ID: {d7ca5bf8-4670-4250-8971-3ac2b6187475}
+2026-12-30T14:08:05.5050158Z Region: westus2
+2026-12-30T14:08:05.5050726Z Cloud: Azure
+2026-12-30T14:08:05.5051324Z ##[endgroup]
+2026-12-30T14:08:05.5052912Z ##[group]Operating System
+2026-12-30T14:08:05.5053760Z Ubuntu
+2026-12-30T14:08:05.5054731Z 26.04.1
+2026-12-30T14:08:05.5055738Z LTS
+2026-12-30T14:08:05.5056580Z ##[endgroup]
+2026-12-30T14:08:05.5057510Z ##[group]Runner Image
+2026-12-30T14:08:05.5058135Z Image: ubuntu-26.04
+2026-12-30T14:08:05.5059053Z Version: 20261214.36.1
+2026-12-30T14:08:05.5061046Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261214.36/images/ubuntu/Ubuntu2604-Readme.md
+2026-12-30T14:08:05.5063624Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261214.36
+2026-12-30T14:08:05.5065203Z ##[endgroup]
+2026-12-30T14:08:05.5067049Z ##[group]GITHUB_TOKEN Permissions
+2026-12-30T14:08:05.5069231Z Contents: read
+2026-12-30T14:08:05.5069933Z Metadata: read
+2026-12-30T14:08:05.5070489Z ##[endgroup]
+2026-12-30T14:08:05.5072700Z Secret source: Actions
+2026-12-30T14:08:05.5073640Z Cache mode: write
+2026-12-30T14:08:05.5074759Z Prepare workflow directory
+2026-12-30T14:08:05.5478676Z Prepare all required actions
+2026-12-30T14:08:05.5547109Z Getting action download info
+2026-12-30T14:08:05.9922165Z Download action repository 'actions/checkout@v5' (SHA:fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09)
+2026-12-30T14:08:06.1160571Z Download action repository 'actions/setup-python@v5' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
+2026-12-30T14:08:06.1792448Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+2026-12-30T14:08:06.3751094Z Complete job name: computation-workspace (5)
+2026-12-30T14:08:06.4674426Z ##[group]Run actions/checkout@v5
+2026-12-30T14:08:06.4675784Z with:
+2026-12-30T14:08:06.4676335Z   repository: ChurilovMaksim/BGS
+2026-12-30T14:08:06.4680593Z   token: ***
+2026-12-30T14:08:06.4681213Z   ssh-strict: true
+2026-12-30T14:08:06.4681725Z   ssh-user: git
+2026-12-30T14:08:06.4682277Z   persist-credentials: true
+2026-12-30T14:08:06.4682855Z   clean: true
+2026-12-30T14:08:06.4683373Z   sparse-checkout-cone-mode: true
+2026-12-30T14:08:06.4683972Z   fetch-depth: 1
+2026-12-30T14:08:06.4684475Z   fetch-tags: false
+2026-12-30T14:08:06.4685208Z   show-progress: true
+2026-12-30T14:08:06.4685734Z   lfs: false
+2026-12-30T14:08:06.4686209Z   submodules: false
+2026-12-30T14:08:06.4686747Z   set-safe-directory: true
+2026-12-30T14:08:06.4687328Z   allow-unsafe-pr-checkout: false
+2026-12-30T14:08:06.4688255Z env:
+2026-12-30T14:08:06.4688757Z   OPENBLAS_NUM_THREADS: 1
+2026-12-30T14:08:06.4689326Z   OMP_NUM_THREADS: 1
+2026-12-30T14:08:06.4689879Z ##[endgroup]
+2026-12-30T14:08:06.5804143Z Syncing repository: ChurilovMaksim/BGS
+2026-12-30T14:08:06.5807643Z ##[group]Getting Git version info
+2026-12-30T14:08:06.5809282Z Working directory is '/home/runner/work/BGS/BGS'
+2026-12-30T14:08:06.5811174Z [command]/usr/bin/git version
+2026-12-30T14:08:06.5846439Z git version 2.56.1
+2026-12-30T14:08:06.5874685Z ##[endgroup]
+2026-12-30T14:08:06.5900013Z Temporarily overriding HOME='/home/runner/work/_temp/b17b349e-e3b0-4e6c-a279-2cf61b5bf880' before making global git config changes
+2026-12-30T14:08:06.5903525Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-30T14:08:06.5906484Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/BGS/BGS
+2026-12-30T14:08:06.5996178Z Deleting the contents of '/home/runner/work/BGS/BGS'
+2026-12-30T14:08:06.6002687Z ##[group]Initializing the repository
+2026-12-30T14:08:06.6010354Z [command]/usr/bin/git init /home/runner/work/BGS/BGS
+2026-12-30T14:08:06.6195501Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-30T14:08:06.6198688Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-30T14:08:06.6202292Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-30T14:08:06.6204261Z hint: call:
+2026-12-30T14:08:06.6205975Z hint:
+2026-12-30T14:08:06.6209451Z hint: 	git config --global init.defaultBranch <name>
+2026-12-30T14:08:06.6210632Z hint:
+2026-12-30T14:08:06.6211809Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-30T14:08:06.6213743Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-30T14:08:06.6215549Z hint:
+2026-12-30T14:08:06.6216351Z hint: 	git branch -m <name>
+2026-12-30T14:08:06.6217301Z hint:
+2026-12-30T14:08:06.6218618Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-30T14:08:06.6220633Z Initialized empty Git repository in /home/runner/work/BGS/BGS/.git/
+2026-12-30T14:08:06.6250576Z [command]/usr/bin/git remote add origin https://github.com/ChurilovMaksim/BGS
+2026-12-30T14:08:06.6311211Z ##[endgroup]
+2026-12-30T14:08:06.6313015Z ##[group]Disabling automatic garbage collection
+2026-12-30T14:08:06.6315165Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-30T14:08:06.6364089Z ##[endgroup]
+2026-12-30T14:08:06.6365821Z ##[group]Setting up auth
+2026-12-30T14:08:06.6377013Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-30T14:08:06.6428475Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-30T14:08:06.7016624Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-30T14:08:06.7053063Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-30T14:08:06.7326719Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-30T14:08:06.7362445Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-30T14:08:06.7649398Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-30T14:08:06.7689474Z ##[endgroup]
+2026-12-30T14:08:06.7691277Z ##[group]Fetching the repository
+2026-12-30T14:08:06.7701383Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +905f1eb3ec25d2d74fcebb4f0e32793d10623b67:refs/remotes/pull/699/merge
+2026-12-30T14:08:23.9297914Z From https://github.com/ChurilovMaksim/BGS
+2026-12-30T14:08:23.9299028Z  * [new ref]           905f1eb3ec25d2d74fcebb4f0e32793d10623b67 -> pull/699/merge
+2026-12-30T14:08:23.9318490Z ##[endgroup]
+2026-12-30T14:08:23.9319049Z ##[group]Determining the checkout info
+2026-12-30T14:08:23.9319575Z ##[endgroup]
+2026-12-30T14:08:23.9322534Z [command]/usr/bin/git sparse-checkout disable
+2026-12-30T14:08:23.9381970Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-30T14:08:23.9409787Z ##[group]Checking out the ref
+2026-12-30T14:08:23.9415114Z [command]/usr/bin/git checkout --progress --force refs/remotes/pull/699/merge
+2026-12-30T14:08:24.9945449Z Updating files:  30% (13274/43431)
+2026-12-30T14:08:25.0206483Z Updating files:  31% (13464/43431)
+2026-12-30T14:08:25.0566711Z Updating files:  32% (13898/43431)
+2026-12-30T14:08:25.1177065Z Updating files:  33% (14333/43431)
+2026-12-30T14:08:25.1453465Z Updating files:  34% (14767/43431)
+2026-12-30T14:08:25.1670899Z Updating files:  35% (15201/43431)
+2026-12-30T14:08:25.1907116Z Updating files:  36% (15636/43431)
+2026-12-30T14:08:25.2123934Z Updating files:  37% (16070/43431)
+2026-12-30T14:08:25.2336054Z Updating files:  38% (16504/43431)
+2026-12-30T14:08:25.2495995Z Updating files:  39% (16939/43431)
+2026-12-30T14:08:25.2681655Z Updating files:  40% (17373/43431)
+2026-12-30T14:08:25.3035849Z Updating files:  41% (17807/43431)
+2026-12-30T14:08:25.3320987Z Updating files:  42% (18242/43431)
+2026-12-30T14:08:25.3540496Z Updating files:  43% (18676/43431)
+2026-12-30T14:08:25.3815993Z Updating files:  44% (19110/43431)
+2026-12-30T14:08:25.4103335Z Updating files:  45% (19544/43431)
+2026-12-30T14:08:25.4371688Z Updating files:  46% (19979/43431)
+2026-12-30T14:08:25.4611017Z Updating files:  47% (20413/43431)
+2026-12-30T14:08:25.4906621Z Updating files:  48% (20847/43431)
+2026-12-30T14:08:25.5182237Z Updating files:  49% (21282/43431)
+2026-12-30T14:08:25.5452133Z Updating files:  50% (21716/43431)
+2026-12-30T14:08:25.5764267Z Updating files:  51% (22150/43431)
+2026-12-30T14:08:25.6023693Z Updating files:  52% (22585/43431)
+2026-12-30T14:08:25.6283250Z Updating files:  53% (23019/43431)
+2026-12-30T14:08:25.6537019Z Updating files:  54% (23453/43431)
+2026-12-30T14:08:25.6772893Z Updating files:  55% (23888/43431)
+2026-12-30T14:08:25.7028911Z Updating files:  56% (24322/43431)
+2026-12-30T14:08:25.7269654Z Updating files:  57% (24756/43431)
+2026-12-30T14:08:25.7521708Z Updating files:  58% (25190/43431)
+2026-12-30T14:08:25.7764231Z Updating files:  59% (25625/43431)
+2026-12-30T14:08:25.8005227Z Updating files:  60% (26059/43431)
+2026-12-30T14:08:25.8415395Z Updating files:  61% (26493/43431)
+2026-12-30T14:08:25.8736681Z Updating files:  62% (26928/43431)
+2026-12-30T14:08:25.9028984Z Updating files:  63% (27362/43431)
+2026-12-30T14:08:25.9334430Z Updating files:  64% (27796/43431)
+2026-12-30T14:08:25.9807501Z Updating files:  65% (28231/43431)
+2026-12-30T14:08:26.0020718Z Updating files:  65% (28550/43431)
+2026-12-30T14:08:26.0855415Z Updating files:  66% (28665/43431)
+2026-12-30T14:08:26.2740805Z Updating files:  67% (29099/43431)
+2026-12-30T14:08:26.4317903Z Updating files:  68% (29534/43431)
+2026-12-30T14:08:26.4583290Z Updating files:  69% (29968/43431)
+2026-12-30T14:08:26.4789560Z Updating files:  70% (30402/43431)
+2026-12-30T14:08:26.5023466Z Updating files:  71% (30837/43431)
+2026-12-30T14:08:26.8139638Z Updating files:  72% (31271/43431)
+2026-12-30T14:08:26.8605683Z Updating files:  73% (31705/43431)
+2026-12-30T14:08:26.9084515Z Updating files:  74% (32139/43431)
+2026-12-30T14:08:26.9579616Z Updating files:  75% (32574/43431)
+2026-12-30T14:08:26.9806277Z Updating files:  76% (33008/43431)
+2026-12-30T14:08:27.0066000Z Updating files:  76% (33218/43431)
+2026-12-30T14:08:27.0511501Z Updating files:  77% (33442/43431)
+2026-12-30T14:08:27.0957691Z Updating files:  78% (33877/43431)
+2026-12-30T14:08:27.1174607Z Updating files:  79% (34311/43431)
+2026-12-30T14:08:27.1642574Z Updating files:  80% (34745/43431)
+2026-12-30T14:08:27.2312566Z Updating files:  81% (35180/43431)
+2026-12-30T14:08:27.2786730Z Updating files:  82% (35614/43431)
+2026-12-30T14:08:27.3087315Z Updating files:  83% (36048/43431)
+2026-12-30T14:08:27.3404698Z Updating files:  84% (36483/43431)
+2026-12-30T14:08:27.3647980Z Updating files:  85% (36917/43431)
+2026-12-30T14:08:27.3919895Z Updating files:  86% (37351/43431)
+2026-12-30T14:08:27.4248508Z Updating files:  87% (37785/43431)
+2026-12-30T14:08:27.4715356Z Updating files:  88% (38220/43431)
+2026-12-30T14:08:27.4903911Z Updating files:  89% (38654/43431)
+2026-12-30T14:08:27.5082681Z Updating files:  90% (39088/43431)
+2026-12-30T14:08:27.5270056Z Updating files:  91% (39523/43431)
+2026-12-30T14:08:27.5451018Z Updating files:  92% (39957/43431)
+2026-12-30T14:08:27.5627382Z Updating files:  93% (40391/43431)
+2026-12-30T14:08:27.5808020Z Updating files:  94% (40826/43431)
+2026-12-30T14:08:27.5996260Z Updating files:  95% (41260/43431)
+2026-12-30T14:08:27.6240133Z Updating files:  96% (41694/43431)
+2026-12-30T14:08:27.6648530Z Updating files:  97% (42129/43431)
+2026-12-30T14:08:27.6990382Z Updating files:  98% (42563/43431)
+2026-12-30T14:08:27.8022197Z Updating files:  99% (42997/43431)
+2026-12-30T14:08:27.8023151Z Updating files: 100% (43431/43431)
+2026-12-30T14:08:27.8023674Z Updating files: 100% (43431/43431), done.
+2026-12-30T14:08:27.8501040Z Note: switching to 'refs/remotes/pull/699/merge'.
+2026-12-30T14:08:27.8501518Z 
+2026-12-30T14:08:27.8501845Z You are in 'detached HEAD' state. You can look around, make experimental
+2026-12-30T14:08:27.8502619Z changes and commit them, and you can discard any commits you make in this
+2026-12-30T14:08:27.8503427Z state without impacting any branches by switching back to a branch.
+2026-12-30T14:08:27.8503893Z 
+2026-12-30T14:08:27.8504213Z If you want to create a new branch to retain commits you create, you may
+2026-12-30T14:08:27.8505156Z do so (now or later) by using -c with the switch command. Example:
+2026-12-30T14:08:27.8505602Z 
+2026-12-30T14:08:27.8505771Z   git switch -c <new-branch-name>
+2026-12-30T14:08:27.8506070Z 
+2026-12-30T14:08:27.8506228Z Or undo this operation with:
+2026-12-30T14:08:27.8506494Z 
+2026-12-30T14:08:27.8506635Z   git switch -
+2026-12-30T14:08:27.8506857Z 
+2026-12-30T14:08:27.8507226Z Turn off this advice by setting config variable advice.detachedHead to false
+2026-12-30T14:08:27.8507631Z 
+2026-12-30T14:08:27.8508301Z HEAD is now at 905f1eb3 Merge 033f7c6f24da7de014cacd69d5a8b2876c9d8e37 into add69c2cbd6f904b5b1f6b21b8335ef498c0d715
+2026-12-30T14:08:27.8665355Z ##[endgroup]
+2026-12-30T14:08:27.8720769Z [command]/usr/bin/git log -1 --format=%H
+2026-12-30T14:08:27.8748692Z 905f1eb3ec25d2d74fcebb4f0e32793d10623b67
+2026-12-30T14:08:27.9022376Z ##[group]Run actions/setup-python@v5
+2026-12-30T14:08:27.9022702Z with:
+2026-12-30T14:08:27.9022921Z   python-version: 3.13
+2026-12-30T14:08:27.9023179Z   check-latest: false
+2026-12-30T14:08:27.9026254Z   token: ***
+2026-12-30T14:08:27.9026497Z   update-environment: true
+2026-12-30T14:08:27.9026768Z   allow-prereleases: false
+2026-12-30T14:08:27.9027016Z   freethreaded: false
+2026-12-30T14:08:27.9027235Z env:
+2026-12-30T14:08:27.9027434Z   OPENBLAS_NUM_THREADS: 1
+2026-12-30T14:08:27.9027678Z   OMP_NUM_THREADS: 1
+2026-12-30T14:08:27.9027909Z ##[endgroup]
+2026-12-30T14:08:28.0336584Z ##[group]Installed versions
+2026-12-30T14:08:28.0456172Z (node:2824) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-30T14:08:28.0457761Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-30T14:08:28.0474329Z Successfully set up CPython (3.13.18)
+2026-12-30T14:08:28.0493883Z ##[endgroup]
+2026-12-30T14:08:28.0605503Z ##[group]Run python -m pip install -r requirements.txt
+2026-12-30T14:08:28.0606127Z [36;1mpython -m pip install -r requirements.txt[0m
+2026-12-30T14:08:28.0606574Z [36;1msudo apt-get update[0m
+2026-12-30T14:08:28.0606906Z [36;1msudo apt-get install -y libboost-dev[0m
+2026-12-30T14:08:28.0699292Z shell: /usr/bin/bash -e {0}
+2026-12-30T14:08:28.0699713Z env:
+2026-12-30T14:08:28.0700032Z   OPENBLAS_NUM_THREADS: 1
+2026-12-30T14:08:28.0700423Z   OMP_NUM_THREADS: 1
+2026-12-30T14:08:28.0700887Z   pythonLocation: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-30T14:08:28.0701652Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib/pkgconfig
+2026-12-30T14:08:28.0702406Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-30T14:08:28.0703056Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-30T14:08:28.0703702Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-30T14:08:28.0704399Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib
+2026-12-30T14:08:28.0705155Z ##[endgroup]
+2026-12-30T14:08:29.1877782Z Collecting numpy==2.3.5 (from -r requirements.txt (line 1))
+2026-12-30T14:08:29.2303313Z   Downloading numpy-2.3.5-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (62 kB)
+2026-12-30T14:08:29.2669862Z Collecting sympy==1.14.0 (from -r requirements.txt (line 2))
+2026-12-30T14:08:29.2740984Z   Downloading sympy-1.14.0-py3-none-any.whl.metadata (12 kB)
+2026-12-30T14:08:29.2942529Z Collecting mpmath==1.3.0 (from -r requirements.txt (line 3))
+2026-12-30T14:08:29.3021175Z   Downloading mpmath-1.3.0-py3-none-any.whl.metadata (8.6 kB)
+2026-12-30T14:08:29.4301859Z Collecting matplotlib==3.10.8 (from -r requirements.txt (line 4))
+2026-12-30T14:08:29.4376895Z   Downloading matplotlib-3.10.8-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (52 kB)
+2026-12-30T14:08:29.5647825Z Collecting scipy==1.17.0 (from -r requirements.txt (line 5))
+2026-12-30T14:08:29.5758325Z   Downloading scipy-1.17.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (62 kB)
+2026-12-30T14:08:29.6172981Z Collecting python-flint==0.8.0 (from -r requirements.txt (line 6))
+2026-12-30T14:08:29.6257312Z   Downloading python_flint-0.8.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (49 kB)
+2026-12-30T14:08:29.6936938Z Collecting contourpy>=1.0.1 (from matplotlib==3.10.8->-r requirements.txt (line 4))
+2026-12-30T14:08:29.7008337Z   Downloading contourpy-1.4.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (3.8 kB)
+2026-12-30T14:08:29.7152861Z Collecting cycler>=0.10 (from matplotlib==3.10.8->-r requirements.txt (line 4))
+2026-12-30T14:08:29.7222583Z   Downloading cycler-0.12.1-py3-none-any.whl.metadata (3.8 kB)
+2026-12-30T14:08:29.8570775Z Collecting fonttools>=4.22.0 (from matplotlib==3.10.8->-r requirements.txt (line 4))
+2026-12-30T14:08:29.8645699Z   Downloading fonttools-4.69.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (147 kB)
+2026-12-30T14:08:29.9396215Z Collecting kiwisolver>=1.3.1 (from matplotlib==3.10.8->-r requirements.txt (line 4))
+2026-12-30T14:08:29.9469724Z   Downloading kiwisolver-1.5.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (5.2 kB)
+2026-12-30T14:08:29.9738074Z Collecting packaging>=20.0 (from matplotlib==3.10.8->-r requirements.txt (line 4))
+2026-12-30T14:08:29.9808190Z   Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+2026-12-30T14:08:30.1426561Z Collecting pillow>=8 (from matplotlib==3.10.8->-r requirements.txt (line 4))
+2026-12-30T14:08:30.1501479Z   Downloading pillow-13.0.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.1 kB)
+2026-12-30T14:08:30.1772410Z Collecting pyparsing>=3 (from matplotlib==3.10.8->-r requirements.txt (line 4))
+2026-12-30T14:08:30.1842764Z   Downloading pyparsing-3.3.4-py3-none-any.whl.metadata (5.8 kB)
+2026-12-30T14:08:30.1998946Z Collecting python-dateutil>=2.7 (from matplotlib==3.10.8->-r requirements.txt (line 4))
+2026-12-30T14:08:30.2070395Z   Downloading python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+2026-12-30T14:08:30.2284768Z Collecting tzdata (from python-dateutil>=2.7->matplotlib==3.10.8->-r requirements.txt (line 4))
+2026-12-30T14:08:30.2356790Z   Downloading tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+2026-12-30T14:08:30.2470715Z Downloading numpy-2.3.5-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (16.6 MB)
+2026-12-30T14:08:30.3453712Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 16.6/16.6 MB 176.3 MB/s  0:00:00
+2026-12-30T14:08:30.3536768Z Downloading sympy-1.14.0-py3-none-any.whl (6.3 MB)
+2026-12-30T14:08:30.6395822Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.3/6.3 MB 21.4 MB/s  0:00:00
+2026-12-30T14:08:30.6471784Z Downloading mpmath-1.3.0-py3-none-any.whl (536 kB)
+2026-12-30T14:08:30.6519133Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 536.2/536.2 kB 108.1 MB/s  0:00:00
+2026-12-30T14:08:30.6596169Z Downloading matplotlib-3.10.8-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (8.7 MB)
+2026-12-30T14:08:30.7046456Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 8.7/8.7 MB 198.0 MB/s  0:00:00
+2026-12-30T14:08:30.7155774Z Downloading scipy-1.17.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (35.0 MB)
+2026-12-30T14:08:30.8850731Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 35.0/35.0 MB 207.8 MB/s  0:00:00
+2026-12-30T14:08:30.8934679Z Downloading python_flint-0.8.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (9.6 MB)
+2026-12-30T14:08:30.9680972Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.6/9.6 MB 129.4 MB/s  0:00:00
+2026-12-30T14:08:30.9753728Z Downloading contourpy-1.4.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (384 kB)
+2026-12-30T14:08:30.9848695Z Downloading cycler-0.12.1-py3-none-any.whl (8.3 kB)
+2026-12-30T14:08:30.9937541Z Downloading fonttools-4.69.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (6.7 MB)
+2026-12-30T14:08:31.0165944Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.7/6.7 MB 321.8 MB/s  0:00:00
+2026-12-30T14:08:31.0241606Z Downloading kiwisolver-1.5.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (1.5 MB)
+2026-12-30T14:08:31.0307349Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.5/1.5 MB 271.0 MB/s  0:00:00
+2026-12-30T14:08:31.0380422Z Downloading packaging-26.4-py3-none-any.whl (140 kB)
+2026-12-30T14:08:31.0483706Z Downloading pillow-13.0.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (7.1 MB)
+2026-12-30T14:08:31.0807929Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.1/7.1 MB 228.3 MB/s  0:00:00
+2026-12-30T14:08:31.0916832Z Downloading pyparsing-3.3.4-py3-none-any.whl (124 kB)
+2026-12-30T14:08:31.1020305Z Downloading python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+2026-12-30T14:08:31.1123347Z Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+2026-12-30T14:08:31.5168864Z Installing collected packages: mpmath, tzdata, sympy, python-flint, pyparsing, pillow, packaging, numpy, kiwisolver, fonttools, cycler, scipy, python-dateutil, contourpy, matplotlib
+2026-12-30T14:08:47.4853292Z 
+2026-12-30T14:08:47.4877911Z Successfully installed contourpy-1.4.0 cycler-0.12.1 fonttools-4.69.1 kiwisolver-1.5.1 matplotlib-3.10.8 mpmath-1.3.0 numpy-2.3.5 packaging-26.4 pillow-13.0.0 pyparsing-3.3.4 python-dateutil-4.0.0 python-flint-0.8.0 scipy-1.17.0 sympy-1.14.0 tzdata-2026.6
+2026-12-30T14:08:47.6457520Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+2026-12-30T14:08:47.6811829Z Hit:2 http://azure.archive.ubuntu.com/ubuntu resolute InRelease
+2026-12-30T14:08:47.6820814Z Get:6 https://packages.microsoft.com/ubuntu/26.04/prod resolute InRelease [3964 B]
+2026-12-30T14:08:47.6873290Z Get:3 http://azure.archive.ubuntu.com/ubuntu resolute-updates InRelease [137 kB]
+2026-12-30T14:08:47.6916842Z Get:4 http://azure.archive.ubuntu.com/ubuntu resolute-backports InRelease [137 kB]
+2026-12-30T14:08:47.6966555Z Get:5 http://azure.archive.ubuntu.com/ubuntu resolute-security InRelease [137 kB]
+2026-12-30T14:08:47.7149118Z Get:7 https://packages.microsoft.com/ubuntu/26.04/prod resolute/main amd64 Packages [247 kB]
+2026-12-30T14:08:47.7370641Z Get:8 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 Packages [1094 kB]
+2026-12-30T14:08:47.7390188Z Get:16 https://packages.microsoft.com/ubuntu/26.04/prod resolute/main arm64 Packages [234 kB]
+2026-12-30T14:08:47.7567952Z Get:9 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main Translation-en [239 kB]
+2026-12-30T14:08:47.7624061Z Get:10 http://azure.archive.ubuntu.com/ubuntu resolute-updates/universe amd64v3 Packages [822 kB]
+2026-12-30T14:08:47.7725545Z Get:11 http://azure.archive.ubuntu.com/ubuntu resolute-updates/universe Translation-en [187 kB]
+2026-12-30T14:08:47.7737811Z Get:12 http://azure.archive.ubuntu.com/ubuntu resolute-updates/restricted amd64v3 Packages [793 kB]
+2026-12-30T14:08:47.7790590Z Get:13 http://azure.archive.ubuntu.com/ubuntu resolute-updates/restricted Translation-en [167 kB]
+2026-12-30T14:08:47.7803300Z Get:14 http://azure.archive.ubuntu.com/ubuntu resolute-updates/multiverse amd64v3 Packages [34.5 kB]
+2026-12-30T14:08:47.7817762Z Get:15 http://azure.archive.ubuntu.com/ubuntu resolute-updates/multiverse Translation-en [6780 B]
+2026-12-30T14:08:47.7830773Z Get:17 http://azure.archive.ubuntu.com/ubuntu resolute-security/main amd64v3 Packages [874 kB]
+2026-12-30T14:08:47.7882042Z Get:18 http://azure.archive.ubuntu.com/ubuntu resolute-security/main Translation-en [192 kB]
+2026-12-30T14:08:47.8333355Z Get:19 http://azure.archive.ubuntu.com/ubuntu resolute-security/universe amd64v3 Packages [632 kB]
+2026-12-30T14:08:47.8388408Z Get:20 http://azure.archive.ubuntu.com/ubuntu resolute-security/universe Translation-en [129 kB]
+2026-12-30T14:08:47.8425917Z Get:21 http://azure.archive.ubuntu.com/ubuntu resolute-security/restricted amd64v3 Packages [692 kB]
+2026-12-30T14:08:47.8450154Z Get:22 http://azure.archive.ubuntu.com/ubuntu resolute-security/restricted Translation-en [148 kB]
+2026-12-30T14:08:47.8467753Z Get:23 http://azure.archive.ubuntu.com/ubuntu resolute-security/multiverse amd64v3 Packages [44.6 kB]
+2026-12-30T14:08:47.8480070Z Get:24 http://azure.archive.ubuntu.com/ubuntu resolute-security/multiverse Translation-en [8320 B]
+2026-12-30T14:08:50.8639843Z Fetched 6961 kB in 1s (12.9 MB/s)
+2026-12-30T14:08:51.5915911Z Reading package lists...
+2026-12-30T14:08:51.6256703Z Reading package lists...
+2026-12-30T14:08:51.7874449Z Building dependency tree...
+2026-12-30T14:08:51.7881735Z Reading state information...
+2026-12-30T14:08:51.8773357Z Solving dependencies...
+2026-12-30T14:08:51.9604316Z The following additional packages will be installed:
+2026-12-30T14:08:51.9611292Z   libboost1.90-dev
+2026-12-30T14:08:51.9617858Z Suggested packages:
+2026-12-30T14:08:51.9618472Z   libboost-doc libboost1.90-doc libboost-atomic1.90-dev
+2026-12-30T14:08:51.9619279Z   libboost-chrono1.90-dev libboost-container1.90-dev libboost-context1.90-dev
+2026-12-30T14:08:51.9620004Z   libboost-contract1.90-dev libboost-coroutine1.90-dev
+2026-12-30T14:08:51.9620863Z   libboost-date-time1.90-dev libboost-exception1.90-dev libboost-fiber1.90-dev
+2026-12-30T14:08:51.9622004Z   libboost-filesystem1.90-dev libboost-graph-parallel1.90-dev
+2026-12-30T14:08:51.9622584Z   libboost-graph1.90-dev libboost-iostreams1.90-dev libboost-json1.90-dev
+2026-12-30T14:08:51.9623181Z   libboost-locale1.90-dev libboost-log1.90-dev libboost-math1.90-dev
+2026-12-30T14:08:51.9623816Z   libboost-mpi-python1.90-dev libboost-mpi1.90-dev libboost-nowide1.90-dev
+2026-12-30T14:08:51.9624386Z   libboost-numpy1.90-dev libboost-program-options1.90-dev
+2026-12-30T14:08:51.9625158Z   libboost-python1.90-dev libboost-random1.90-dev libboost-regex1.90-dev
+2026-12-30T14:08:51.9625849Z   libboost-serialization1.90-dev libboost-stacktrace1.90-dev
+2026-12-30T14:08:51.9626396Z   libboost-test1.90-dev libboost-thread1.90-dev libboost-timer1.90-dev
+2026-12-30T14:08:51.9627014Z   libboost-type-erasure1.90-dev libboost-url1.90-dev libboost-wave1.90-dev
+2026-12-30T14:08:51.9627549Z   libboost1.90-tools-dev libmpfrc++-dev libntl-dev
+2026-12-30T14:08:51.9832658Z The following NEW packages will be installed:
+2026-12-30T14:08:51.9837415Z   libboost-dev libboost1.90-dev
+2026-12-30T14:08:52.0037178Z 0 upgraded, 2 newly installed, 0 to remove and 113 not upgraded.
+2026-12-30T14:08:52.0037824Z Need to get 11.5 MB of archives.
+2026-12-30T14:08:52.0038409Z After this operation, 162 MB of additional disk space will be used.
+2026-12-30T14:08:52.0039105Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+2026-12-30T14:08:52.0243163Z Get:2 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libboost1.90-dev amd64 1.90.0-6ubuntu1 [11.5 MB]
+2026-12-30T14:08:52.0869914Z Get:3 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libboost-dev amd64 1.90.0.1ubuntu3 [3560 B]
+2026-12-30T14:08:52.4246879Z Fetched 11.5 MB in 0s (120 MB/s)
+2026-12-30T14:08:52.4521216Z Selecting previously unselected package libboost1.90-dev:amd64.
+2026-12-30T14:08:52.4844018Z (Reading database ... 
+2026-12-30T14:08:52.4844783Z (Reading database ... 5%
+2026-12-30T14:08:52.4845767Z (Reading database ... 10%
+2026-12-30T14:08:52.4846248Z (Reading database ... 15%
+2026-12-30T14:08:52.4846651Z (Reading database ... 20%
+2026-12-30T14:08:52.4846962Z (Reading database ... 25%
+2026-12-30T14:08:52.4847291Z (Reading database ... 30%
+2026-12-30T14:08:52.4847601Z (Reading database ... 35%
+2026-12-30T14:08:52.4847919Z (Reading database ... 40%
+2026-12-30T14:08:52.4848155Z (Reading database ... 45%
+2026-12-30T14:08:52.4848391Z (Reading database ... 50%
+2026-12-30T14:08:52.5336263Z (Reading database ... 55%
+2026-12-30T14:08:52.6066393Z (Reading database ... 60%
+2026-12-30T14:08:52.6635397Z (Reading database ... 65%
+2026-12-30T14:08:52.7078473Z (Reading database ... 70%
+2026-12-30T14:08:52.7579223Z (Reading database ... 75%
+2026-12-30T14:08:52.8375911Z (Reading database ... 80%
+2026-12-30T14:08:52.9499471Z (Reading database ... 85%
+2026-12-30T14:08:53.0572074Z (Reading database ... 90%
+2026-12-30T14:08:53.2049899Z (Reading database ... 95%
+2026-12-30T14:08:53.2050395Z (Reading database ... 100%
+2026-12-30T14:08:53.2051026Z (Reading database ... 214874 files and directories currently installed.)
+2026-12-30T14:08:53.2091411Z Preparing to unpack .../libboost1.90-dev_1.90.0-6ubuntu1_amd64v3.deb ...
+2026-12-30T14:08:53.2113259Z Unpacking libboost1.90-dev:amd64 (1.90.0-6ubuntu1) ...
+2026-12-30T14:08:55.4668829Z Selecting previously unselected package libboost-dev:amd64.
+2026-12-30T14:08:55.4874152Z Preparing to unpack .../libboost-dev_1.90.0.1ubuntu3_amd64v3.deb ...
+2026-12-30T14:08:55.4882100Z Unpacking libboost-dev:amd64 (1.90.0.1ubuntu3) ...
+2026-12-30T14:08:55.5297948Z Setting up libboost1.90-dev:amd64 (1.90.0-6ubuntu1) ...
+2026-12-30T14:08:55.5316958Z Setting up libboost-dev:amd64 (1.90.0.1ubuntu3) ...
+2026-12-30T14:08:56.2052795Z 
+2026-12-30T14:08:56.2053515Z Running kernel seems to be up-to-date.
+2026-12-30T14:08:56.2053913Z 
+2026-12-30T14:08:56.2054081Z Restarting services...
+2026-12-30T14:08:56.2146600Z 
+2026-12-30T14:08:56.2147050Z Service restarts being deferred:
+2026-12-30T14:08:56.2151211Z  systemctl restart hosted-compute-agent.service
+2026-12-30T14:08:56.2151657Z 
+2026-12-30T14:08:56.2157355Z No containers need to be restarted.
+2026-12-30T14:08:56.2165526Z 
+2026-12-30T14:08:56.2165842Z No user sessions are running outdated binaries.
+2026-12-30T14:08:56.2166104Z 
+2026-12-30T14:08:56.2166327Z No VM guests are running outdated hypervisor (qemu) binaries on this host.
+2026-12-30T14:08:57.0842929Z ##[group]Run python computations/maintenance/verify_workspace.py --build "$RUNNER_TEMP/bgs-build" --logs "$RUNNER_TEMP/workspace-shard/checks" --output "$RUNNER_TEMP/workspace-shard/workspace.json" --shard-count 8 --shard-index 5
+2026-12-30T14:08:57.0844643Z [36;1mpython computations/maintenance/verify_workspace.py --build "$RUNNER_TEMP/bgs-build" --logs "$RUNNER_TEMP/workspace-shard/checks" --output "$RUNNER_TEMP/workspace-shard/workspace.json" --shard-count 8 --shard-index 5[0m
+2026-12-30T14:08:57.0882721Z shell: /usr/bin/bash -e {0}
+2026-12-30T14:08:57.0882989Z env:
+2026-12-30T14:08:57.0883204Z   OPENBLAS_NUM_THREADS: 1
+2026-12-30T14:08:57.0883455Z   OMP_NUM_THREADS: 1
+2026-12-30T14:08:57.0883767Z   pythonLocation: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-30T14:08:57.0884236Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib/pkgconfig
+2026-12-30T14:08:57.0884693Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-30T14:08:57.0885405Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-30T14:08:57.0885815Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-30T14:08:57.0886219Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib
+2026-12-30T14:08:57.0886569Z ##[endgroup]
+2026-12-30T14:09:07.2448537Z all_prime_void_replay 0
+2026-12-30T14:09:07.6098308Z audit_2036_resonances_independent 0
+2026-12-30T14:09:07.6273633Z actual_path_theorems 0
+2026-12-30T14:09:07.7746173Z audit_subheisenberg_inertia_independent 0
+2026-12-30T14:09:08.5409859Z cayley_curve_uniform 0
+2026-12-30T14:09:08.5936620Z bgs_20260921_regression 0
+2026-12-30T14:09:08.6584598Z cayley_product_rows 0
+2026-12-30T14:09:09.3746015Z cayley_ratio_orbit_factorization 0
+2026-12-30T14:09:11.5936344Z cayley_sylvester_fitting_support 0
+2026-12-30T14:09:12.1093160Z certify_7power_unit_cotangent_signs 0
+2026-12-30T14:09:12.3745472Z certify_boundary_harmonic_constants 0
+2026-12-30T14:09:12.8400240Z certify_offset_graded_singulars 0
+2026-12-30T14:09:14.6199814Z cayley_principal_subresultant_support 0
+2026-12-30T14:09:14.8580949Z check_actual_macroblock_pair_wire 0
+2026-12-30T14:09:15.7239141Z check_microscopic_permutation_independent 0
+2026-12-30T14:09:16.1392460Z check_native_critical_arithmetic_subgroup_unbalanced_echo 0
+2026-12-30T14:09:16.2352526Z check_balanced_probe 0
+2026-12-30T14:09:16.9554042Z check_native_mixed_actual_bare_gauge_gaussian 0
+2026-12-30T14:09:18.0219734Z check_native_weighted_stretched_log_filtered_echo 0
+2026-12-30T14:09:19.4404596Z check_signed_calendar_independent 0
+2026-12-30T14:09:21.9195985Z check_static_character_resolvent_localization 0
+2026-12-30T14:09:25.2397223Z check_transport_flux 0
+2026-12-30T14:09:34.3193659Z check_whole_geometric_cluster_pairs 0
+2026-12-30T14:09:34.8849867Z coboundary_flow 0
+2026-12-30T14:09:36.4085498Z coboundary_polynomial_limit 0
+2026-12-30T14:09:38.2269056Z correlation_extension 0
+2026-12-30T14:09:38.5421885Z even_crt_minor_replay 0
+2026-12-30T14:09:40.0603007Z expansion_wavepacket_audit 0
+2026-12-30T14:09:40.4256341Z fixed_model_period_three 0
+2026-12-30T14:09:43.6962555Z four_cut_rank_two_kernel 0
+2026-12-30T14:10:37.0561180Z check_native_w6_arithmetic_radical_cross 0
+2026-12-30T14:10:38.6248626Z frozen_antireversor 0
+2026-12-30T14:10:38.6899575Z frozen_full_lag_gap 0
+2026-12-30T14:10:39.7574057Z husimi_shell_tomography 0
+2026-12-30T14:10:40.2733451Z independent_bare_register_escape 0
+2026-12-30T14:10:42.4923874Z independent_fixed_kick_pressure_curvature 0
+2026-12-30T14:10:42.8077328Z integral_deck_cycles_replay 0
+2026-12-30T14:10:43.2232559Z invariant_character_replay 0
+2026-12-30T14:11:08.4938243Z local_moment_transport 0
+2026-12-30T14:11:11.3144257Z loop_test_reductions 0
+2026-12-30T14:11:12.0810742Z native_far_relative_area_exact 0
+2026-12-30T14:11:12.6972941Z native_maximal_rank_determinant_exact 0
+2026-12-30T14:11:22.7751195Z fractional_hamming_full_end_2_3 0
+2026-12-30T14:11:22.8399496Z native_offset_curvature_exact 0
+2026-12-30T14:11:23.2334392Z native_mixed_fold_cusp_interval_exact 0
+2026-12-30T14:11:24.3008796Z neutral_stokes_low 0
+2026-12-30T14:11:24.8088180Z native_short_track_arithmetic_exact 0
+2026-12-30T14:11:24.8743234Z nonlinear_pressure_variance 0
+2026-12-30T14:11:26.6431787Z offoff_elliptic_spike_regression 0
+2026-12-30T14:11:27.8107404Z original_channel_gap 0
+2026-12-30T14:11:35.7433510Z physical_deck_order_four_symbolic_replay 0
+2026-12-30T14:11:36.4095222Z physical_exponential_no_shadow_host_replay 0
+2026-12-30T14:11:36.7252686Z physical_extensive_flat_saddle_replay 0
+2026-12-30T14:11:36.7901446Z physical_kick_trace_checks 0
+2026-12-30T14:11:37.4471892Z noncommuting_tower 0
+2026-12-30T14:11:37.5565917Z physical_native_gabor_shadow_exact 0
+2026-12-30T14:11:37.9222168Z physical_sharp_half_lag_replay 0
+2026-12-30T14:11:40.6926054Z physical_weyl_dihedral_ramp_replay 0
+2026-12-30T14:11:40.7188241Z physical_robust_sqrt_switched_replay 0
+2026-12-30T14:11:40.9343577Z quadratic_noise_clock 0
+2026-12-30T14:11:40.9579537Z post_heisenberg_signed_minor_replay 0
+2026-12-30T14:11:41.4505744Z quadratic_noise_dynamics 0
+2026-12-30T14:11:42.4680703Z ramified_toral_return_replay 0
+2026-12-30T14:11:43.0843347Z rank_one_pin_control 0
+2026-12-30T14:11:43.1172882Z replay_7power_fixed_tau_grid_scales 0
+2026-12-30T14:11:43.1501623Z replay_7power_ordered_average_gap 0
+2026-12-30T14:11:43.7666694Z replay_7power_protected_fold_density 0
+2026-12-30T14:11:44.1827293Z replay_7power_protected_fold_grid 0
+2026-12-30T14:11:59.1351537Z replay_7power_protected_fold_saddles 0
+2026-12-30T14:11:59.2001132Z replay_bgs_native_constant_echo_guard_exact 0
+2026-12-30T14:11:59.2652558Z replay_bgs_native_exposed_strip_exact 0
+2026-12-30T14:11:59.8816496Z replay_bgs_native_frame_encounter_union_exact 0
+2026-12-30T14:12:00.0973272Z replay_bgs_native_growing_nearmatch_exact 0
+2026-12-30T14:12:02.1666177Z replay_bgs_native_large_wrap_diversity_exact 0
+2026-12-30T14:12:07.9931938Z replay_bgs_native_native_wrap_graph_tracking_exact 0
+2026-12-30T14:12:08.0579511Z replay_bgs_native_positive_contact_density_exact 0
+2026-12-30T14:12:08.8241665Z replay_bgs_native_relative_flat_transition_exact 0
+2026-12-30T14:12:08.8893280Z replay_bgs_native_stable_packing_exact 0
+2026-12-30T14:12:08.9221263Z replay_bgs_native_tracked_weyl_stationary_exact 0
+2026-12-30T14:12:09.3380087Z replay_bgs_native_upper_echo_endpoint_exact 0
+2026-12-30T14:12:09.5033957Z replay_bgs_native_ward_tagged_spectator_exact 0
+2026-12-30T14:12:09.6188125Z replay_bgs_native_weyl_local_center_phase_exact 0
+2026-12-30T14:12:09.6840942Z replay_bgs_native_zero_charge_deck_exact 0
+2026-12-30T14:12:10.2000831Z replay_bgs_smooth_planck_pairs 0
+2026-12-30T14:12:12.0192595Z replay_binary_minorant 0
+2026-12-30T14:12:13.6379615Z replay_complete_six_digit_winding_20261202 0
+2026-12-30T14:12:13.8531494Z replay_dense_winding_orientation_20261202 0
+2026-12-30T14:12:15.3716027Z replay_diagonal_quartic_sheet_split 0
+2026-12-30T14:12:15.4044863Z replay_edge_joint_periodic_witness 0
+2026-12-30T14:12:15.4695408Z replay_edge_scalar_quantile 0
+2026-12-30T14:12:15.6348446Z replay_fixed_nonlinear_odd_skew 0
+2026-12-30T14:12:23.7680990Z replay_general_dirichlet_sheet 0
+2026-12-30T14:12:32.8031858Z replay_h209_margins 0
+2026-12-30T14:12:33.0187349Z replay_highdim_poisson_order_arithmetic 0
+2026-12-30T14:12:33.6849251Z replay_histogram_independent 0
+2026-12-30T14:12:37.2598686Z replay_legacy_abel_cue 0
+2026-12-30T14:12:48.2988887Z replay_legacy_fm001 0
+2026-12-30T14:12:48.3316256Z replay_legacy_rare_clock_arithmetic 0
+2026-12-30T14:12:49.4989801Z replay_legacy_trace020021_closure 0
+2026-12-30T14:12:59.4894437Z replay_legacy_trace056060 0
+2026-12-30T14:13:09.9238956Z ramified_higher_commutant 0
+2026-12-30T14:13:19.0116467Z replay_legacy_trace099_136140 0
+2026-12-30T14:13:20.2795887Z replay_legacy_trace10541060_independent 0
+2026-12-30T14:13:20.6951169Z replay_legacy_trace10681074_replay 0
+2026-12-30T14:13:20.8100977Z replay_legacy_trace10751081_independent 0
+2026-12-30T14:13:22.6286943Z replay_legacy_trace11101116_independent 0
+2026-12-30T14:13:34.8861923Z replay_legacy_trace075080 0
+2026-12-30T14:13:36.2039902Z replay_legacy_trace11171123_replay 0
+2026-12-30T14:13:36.8701846Z replay_legacy_trace11311137_independent 0
+2026-12-30T14:13:37.4362438Z replay_legacy_trace12011207_independent 0
+2026-12-30T14:13:41.7948302Z replay_legacy_trace111116 0
+2026-12-30T14:13:43.4132748Z replay_legacy_trace12991305_replay 0
+2026-12-30T14:13:43.8289907Z replay_legacy_trace13481354_replay 0
+2026-12-30T14:13:44.2948727Z replay_legacy_trace14671473_check 0
+2026-12-30T14:13:44.6606411Z replay_legacy_trace14881494_check 0
+2026-12-30T14:13:47.4304569Z replay_legacy_trace163169 0
+2026-12-30T14:13:52.6070445Z replay_legacy_trace170176 0
+2026-12-30T14:13:52.8223048Z replay_legacy_trace241247_weights 0
+2026-12-30T14:13:54.8917913Z replay_legacy_trace262268_replay 0
+2026-12-30T14:13:56.6966371Z replay_legacy_trace12571263_replay 0
+2026-12-30T14:13:57.9135874Z replay_legacy_trace304310_cp_independent 0
+2026-12-30T14:13:58.8656418Z replay_legacy_trace304310_crossover 0
+2026-12-30T14:14:01.0860844Z replay_legacy_trace340346_prime_trial 0
+2026-12-30T14:14:01.1511434Z replay_legacy_trace354360_h5b_corrected 0
+2026-12-30T14:14:01.2661509Z replay_legacy_trace354360_symbol_bounds 0
+2026-12-30T14:14:01.5317597Z replay_legacy_trace359360_second 0
+2026-12-30T14:14:02.4989221Z replay_legacy_trace361367_replay 0
+2026-12-30T14:14:03.5663560Z replay_legacy_trace417423_replay 0
+2026-12-30T14:14:05.4858913Z replay_legacy_trace431437_replay 0
+2026-12-30T14:14:06.5027690Z replay_legacy_trace445451_replay 0
+2026-12-30T14:14:06.9687442Z replay_legacy_trace543549_independent_guards 0
+2026-12-30T14:14:07.0337829Z replay_legacy_trace557563_replay 0
+2026-12-30T14:14:07.8004175Z replay_legacy_trace627633_replay 0
+2026-12-30T14:14:07.8652621Z replay_legacy_trace648654_replay 0
+2026-12-30T14:14:08.4313703Z replay_legacy_trace690696_replay 0
+2026-12-30T14:14:08.6467338Z replay_legacy_trace732738_replay 0
+2026-12-30T14:14:08.8619858Z replay_legacy_trace774780_replay 0
+2026-12-30T14:14:09.7783739Z replay_legacy_trace788794_independent 0
+2026-12-30T14:14:09.8933457Z replay_legacy_trace809815_independent 0
+2026-12-30T14:14:10.5593106Z replay_legacy_trace858864_replay 0
+2026-12-30T14:14:11.1252958Z replay_legacy_trace872878_independent 0
+2026-12-30T14:14:12.9440319Z replay_legacy_trace907913_replay 0
+2026-12-30T14:14:13.0090558Z replay_legacy_trace914920_independent 0
+2026-12-30T14:14:14.1758473Z replay_legacy_trace956962_independent 0
+2026-12-30T14:14:14.5413019Z replay_mixed_trace_transport 0
+2026-12-30T14:14:15.1577099Z replay_modular_weyl_compatible_fourth 0
+2026-12-30T14:15:00.6151528Z replay_native_41_n33_T22_signed_depth_families 0
+2026-12-30T14:15:01.2308543Z replay_native_41_refined_dark_sector_census 0
+2026-12-30T14:15:15.4760527Z replay_native_adaptive_cutoff 0
+2026-12-30T14:15:15.5087522Z replay_native_auxiliary_k1_rational_rigidity 0
+2026-12-30T14:15:16.0745764Z replay_native_auxiliary_scope_comparison 0
+2026-12-30T14:15:16.2898947Z replay_native_bloch_adjacent_moments 0
+2026-12-30T14:15:20.7622305Z replay_native_bloch_conditional_boxes 0
+2026-12-30T14:15:21.1277279Z replay_native_canonical_comparable_relinking 0
+2026-12-30T14:15:24.7003877Z replay_native_causal_pressure 0
+2026-12-30T14:15:25.4167885Z replay_native_coordinate_rigidity 0
+2026-12-30T14:15:26.0326334Z replay_native_cyclic_marked_blocks 0
+2026-12-30T14:15:26.3478852Z replay_native_deck_rare_packet_guard 0
+2026-12-30T14:15:27.2704769Z replay_legacy_trace340346_crossover_rerun 0
+2026-12-30T14:15:29.2390361Z replay_native_diagonal_trace_injectivity 0
+2026-12-30T14:15:30.1556149Z replay_native_dihedral_matrix_controls 0
+2026-12-30T14:15:31.5232449Z replay_native_dense_phase_hidden_area_block 0
+2026-12-30T14:15:39.6543648Z replay_native_even_charge 0
+2026-12-30T14:15:39.9197591Z replay_native_fgr_phase_free 0
+2026-12-30T14:15:39.9524476Z replay_native_finite_angular_transport 0
+2026-12-30T14:15:40.3917849Z replay_native_drifting_bloch_decks 0
+2026-12-30T14:15:40.4244416Z replay_native_first_half_clock_seam 0
+2026-12-30T14:15:40.6896843Z replay_native_first_return_ward 0
+2026-12-30T14:15:50.0742304Z replay_native_gibbs_stopping_control 0
+2026-12-30T14:16:12.3263601Z replay_native_hard_pilot_and_bare_center_blocks 0
+2026-12-30T14:16:12.7917117Z replay_native_hard_transverse_response 0
+2026-12-30T14:16:44.8811878Z replay_native_finite_long_cut_certificates 0
+2026-12-30T14:16:45.9478139Z replay_native_literal_canonical_pair 0
+2026-12-30T14:16:46.7140796Z replay_native_literal_raw_clock_bands 0
+2026-12-30T14:17:03.6595966Z replay_native_literal_signed_carry_turns 0
+2026-12-30T14:17:08.0640005Z replay_native_killed_weyl_cone 0
+2026-12-30T14:17:08.1287143Z replay_native_mirror_pair_quartic_alias 0
+2026-12-30T14:17:08.1614010Z replay_native_natural_run_physical_unit_sign 0
+2026-12-30T14:17:17.9945880Z replay_native_natural_support_hall 0
+2026-12-30T14:17:18.6104436Z replay_native_nonlinear_chart_seam_identity 0
+2026-12-30T14:17:19.1263608Z replay_native_occupation_interaction_adaptive 0
+2026-12-30T14:17:19.4918590Z replay_native_ordered_arrival 0
+2026-12-30T14:17:24.1607243Z replay_native_maximal_disjoint_witness 0
+2026-12-30T14:17:27.4312480Z replay_native_physical_adjacent_tube_removal 0
+2026-12-30T14:17:27.5963280Z replay_native_physical_degree_zero_all_midpoint_masks 0
+2026-12-30T14:17:28.2118531Z replay_native_physical_degree_zero_crossover 0
+2026-12-30T14:17:29.2240868Z replay_native_partial_affine_pivots 0
+2026-12-30T14:17:30.6913092Z replay_native_physical_midpoint_path 0
+2026-12-30T14:17:31.3069212Z replay_native_physical_plateau_comoving_blocks 0
+2026-12-30T14:17:32.5740011Z replay_native_physical_plateau_open_matched 0
+2026-12-30T14:17:32.9849709Z replay_native_physical_kick_classical_multiplier 0
+2026-12-30T14:17:34.3917975Z replay_native_physical_plateau_unsigned_barrier 0
+2026-12-30T14:17:36.2552709Z replay_native_physical_shallow_shell 0
+2026-12-30T14:17:45.1857336Z replay_native_pinned_fermionic_profile 0
+2026-12-30T14:17:47.5300529Z replay_native_pinned_critical_sparsity 0
+2026-12-30T14:17:48.4462134Z replay_native_pinned_open_slab_escape 0
+2026-12-30T14:17:48.8113284Z replay_native_pinned_sharp_slab_dictionary 0
+2026-12-30T14:17:51.0796329Z replay_native_prime_power_gaussian_slab 0
+2026-12-30T14:17:51.3121697Z replay_native_pinned_fine_anchored 0
+2026-12-30T14:17:51.3447520Z replay_native_quartic_alias_rational 0
+2026-12-30T14:17:54.0492456Z replay_native_projective_phase_independence 0
+2026-12-30T14:17:54.3144011Z replay_native_raw_clock_short_block_rank_sharp 0
+2026-12-30T14:17:54.4792854Z replay_native_raw_position_bipartite 0
+2026-12-30T14:17:56.4471491Z replay_native_relative_plateau_excess 0
+2026-12-30T14:17:56.5119204Z replay_native_reversal_crossover_exact 0
+2026-12-30T14:17:58.0288605Z replay_native_signed_joint_assignment_certificate 0
+2026-12-30T14:17:58.6945331Z replay_native_sliding_contacts 0
+2026-12-30T14:17:59.1725881Z replay_native_raw_asynchronous 0
+2026-12-30T14:18:05.5709573Z replay_native_sparse_commutant_bound 0
+2026-12-30T14:18:05.6035045Z replay_native_transverse_pair_pressure_constants 0
+2026-12-30T14:18:06.2190794Z replay_native_transverse_permutation_cycles 0
+2026-12-30T14:18:07.8365944Z replay_native_unmarked_deck_planck_test_probe 0
+2026-12-30T14:18:09.4040375Z replay_native_zero_lift_contact_order_exact 0
+2026-12-30T14:18:09.4365740Z replay_noncommuting_parity_orbits 0
+2026-12-30T14:18:11.4554215Z replay_physical_affine_normalizer_partner_20261202 0
+2026-12-30T14:18:11.9214503Z replay_predictive_erased_sector 0
+2026-12-30T14:18:12.5876212Z replay_prime_unit_slices 0
+2026-12-30T14:18:32.9938895Z replay_two_end_unitaries 0
+2026-12-30T14:18:33.6100597Z replay_unique_intensity_readout 0
+2026-12-30T14:18:34.8276255Z replay_weyl_carrier_pair_precision 0
+2026-12-30T14:18:39.9118617Z replay_native_swapped_bracket_two_step_trace 0
+2026-12-30T14:18:40.8802478Z return_trace_obstruction 0
+2026-12-30T14:18:41.0451570Z run_curated_legacy_light 0
+2026-12-30T14:18:49.5232703Z run_four_cut_kernel 0
+2026-12-30T14:18:50.8905578Z shell_instability 0
+2026-12-30T14:18:51.0054283Z sixteen_phase_symmetry 0
+2026-12-30T14:18:51.9723755Z spectral_module_regression 0
+2026-12-30T14:19:02.1561362Z text_control_audit 0
+2026-12-30T14:19:05.6782268Z three_block_unmarking 0
+2026-12-30T14:19:06.2439807Z verify_2045_full_secular_independent 0
+2026-12-30T14:19:06.5592683Z verify_2059_independent 0
+2026-12-30T14:19:09.9318815Z verify_2069_fundamental_finite 0
+2026-12-30T14:20:17.0778375Z verify_2071_fundamental 0
+2026-12-30T14:20:19.6480230Z verify_2072_logratio_fundamental 0
+2026-12-30T14:20:19.7128538Z verify_actual_literal_twist_derivatives 0
+2026-12-30T14:20:20.2785821Z verify_actual_two_kick_forbidden_macro_chord 0
+2026-12-30T14:20:24.9540683Z verify_affine_squeezed_packets 0
+2026-12-30T14:20:25.3192595Z verify_aligned_logarithmic_arc 0
+2026-12-30T14:20:25.7349125Z verify_arbitrary_weighted_soft_marker_nuclear_deletion 0
+2026-12-30T14:20:26.1505866Z verify_augmented_constant_gap_mixed_density 0
+2026-12-30T14:20:41.8494684Z verify_balanced_centralizer_coarse_coset 0
+2026-12-30T14:20:43.7176982Z verify_bounded_cardinality_macro_pairing 0
+2026-12-30T14:20:44.0330557Z verify_bounded_rank_pair_excess 0
+2026-12-30T14:20:44.5492135Z verify_cayley_spectral_flow_transport_independent 0
+2026-12-30T14:20:45.0651224Z verify_clark_peak_independent 0
+2026-12-30T14:20:45.3807215Z verify_clark_transition_volume 0
+2026-12-30T14:20:45.8465820Z verify_coherent_charge_schmidt_budget 0
+2026-12-30T14:20:46.0117684Z verify_complete_calendar_independent 0
+2026-12-30T14:20:50.4860951Z verify_complete_heisenberg_profiles 0
+2026-12-30T14:20:51.3028361Z verify_correlated_tensor_entropy 0
+2026-12-30T14:20:51.7687660Z verify_critical_and_quartic_independent 0
+2026-12-30T14:20:59.3495955Z verify_critical_two_basis_clock_component_energy 0
+2026-12-30T14:21:00.3165792Z verify_curvature_nonmeasure_brownian 0
+2026-12-30T14:21:02.6362882Z verify_dimension_secular_rotation 0
+2026-12-30T14:21:03.2523135Z verify_direct_block_discount_independent 0
+2026-12-30T14:21:04.2695358Z verify_exact_charge_wandering_codes 0
+2026-12-30T14:21:05.4368844Z verify_exact_prefix_joint_field 0
+2026-12-30T14:21:06.1529542Z verify_fixed_shape_sharp_prefix 0
+2026-12-30T14:21:06.5688685Z verify_fixed_smooth_all_orders_heisenberg_no_go 0
+2026-12-30T14:21:07.0846870Z verify_force_description_period_tubes 0
+2026-12-30T14:21:25.4959250Z verify_full_w6_buffered_mutual_encounter 0
+2026-12-30T14:21:25.9615488Z verify_grothendieck_all_horizon_moment_resolution 0
+2026-12-30T14:21:27.3291964Z verify_grothendieck_hard_monitor_colored_edge 0
+2026-12-30T14:21:27.8951896Z verify_grothendieck_hard_monitor_robin_clock 0
+2026-12-30T14:21:28.9621914Z verify_grothendieck_hard_monitor_toeplitz_body_minimax 0
+2026-12-30T14:21:34.6389201Z verify_hard_horseshoe_w6_independent 0
+2026-12-30T14:21:36.4575431Z verify_heisenberg_pulse_concentration_peeling 0
+2026-12-30T14:21:37.1738268Z verify_independent_bare_register 0
+2026-12-30T14:21:37.9904343Z verify_independent_complex_spectral_transport 0
+2026-12-30T14:21:38.2559256Z verify_independent_exact_prefix_universality 0
+2026-12-30T14:21:38.7718687Z verify_independent_physical_canonical_current 0
+2026-12-30T14:21:39.9391740Z verify_independent_static_hidden_sideband 0
+2026-12-30T14:21:40.9061092Z verify_infinite_tower_full_marked_repeat_cap 0
+2026-12-30T14:21:41.3218954Z verify_joint_tower_power_laws 0
+2026-12-30T14:21:41.4870479Z verify_layered_transport_uncensored_pair 0
+2026-12-30T14:21:42.0530073Z verify_liftable_force_monodromy_independent 0
+2026-12-30T14:21:43.5710014Z verify_locked_determinant_origin_fields 0
+2026-12-30T14:21:44.0871131Z verify_log_energy_short_bridge_port_flow_finite 0
+2026-12-30T14:21:44.1520397Z verify_mark_transfer_polarization_normalization 0
+2026-12-30T14:21:44.3169526Z verify_monomial_native_polarization 0
+2026-12-30T14:21:47.0871966Z verify_multiclock_signed_laguerre 0
+2026-12-30T14:21:47.4026795Z verify_native_41_unprobed_chebyshev_identification 0
+2026-12-30T14:21:48.1188646Z verify_native_all_degree_translation_group_rigidity 0
+2026-12-30T14:21:55.3991179Z verify_native_all_higher_positive_poisson_moments_invisible 0
+2026-12-30T14:21:55.5139306Z verify_native_bessel_edgeworth 0
+2026-12-30T14:21:55.8798858Z verify_native_broad_difference_plateau_wiener_cost_barrier 0
+2026-12-30T14:21:56.8962507Z verify_native_canonical_logclock_obstruction 0
+2026-12-30T14:21:57.7629335Z verify_native_cayley_marked_resolvents 0
+2026-12-30T14:21:58.0283277Z verify_native_classical_total_character_gap 0
+2026-12-30T14:21:59.3461548Z verify_native_closed_gauge_parameter_field 0
+2026-12-30T14:22:00.3632857Z verify_native_closed_history_sparse_date 0
+2026-12-30T14:22:02.0315463Z verify_native_coherent_magnetic_deck 0
+2026-12-30T14:22:06.6065779Z verify_native_complex_spectral_transport 0
+2026-12-30T14:22:07.2727996Z verify_native_complex_waveform_and_positive_jump 0
+2026-12-30T14:22:08.6399995Z verify_native_convex_susceptibility 0
+2026-12-30T14:22:10.8596279Z verify_native_cyclic_low_entropy_language_union_signed_deletion 0
+2026-12-30T14:22:11.2252598Z verify_native_dark_escape_krylov 0
+2026-12-30T14:22:13.4455934Z verify_native_dense_temporal_repetition 0
+2026-12-30T14:22:13.6609033Z verify_native_diffuse_phase_rate_limit 0
+2026-12-30T14:22:16.6332273Z verify_native_direct_damped_fup_hard_shore 0
+2026-12-30T14:22:19.1033755Z verify_native_dyadic_gradient_finite 0
+2026-12-30T14:22:25.7463767Z verify_native_dyson_retrospective 0
+2026-12-30T14:22:26.0618855Z verify_native_endpoint_prefix 0
+2026-12-30T14:22:32.6968169Z research_checkpoint_replay 0
+2026-12-30T14:22:33.9142493Z verify_native_exact_period_vector_rotation 0
+2026-12-30T14:22:34.9812965Z verify_native_exact_total_character_gap 0
+2026-12-30T14:22:36.0980290Z verify_native_explicit_stretched_log_signed_row_raw_congruence_deletion 0
+2026-12-30T14:22:38.9686324Z verify_native_fixed41_w6_pulse_cost 0
+2026-12-30T14:22:39.3844503Z verify_native_fixed_gap_fourth_moment 0
+2026-12-30T14:22:40.5013952Z verify_native_force_bias_and_window_finite 0
+2026-12-30T14:22:40.8169346Z verify_native_forward_weyl_spreading 0
+2026-12-30T14:22:43.5878592Z verify_native_full_partition_near_hamming_far_abel_interference 0
+2026-12-30T14:22:43.9539376Z verify_native_full_spark_clock_uncertainty 0
+2026-12-30T14:22:45.5210434Z verify_native_generator_phase_brownian_dyson 0
+2026-12-30T14:22:56.1413829Z verify_native_equal_clock_approximate_piecewise_affine_partner_deletion 0
+2026-12-30T14:22:56.6613514Z verify_native_high_clock_two_particle_hole_heat 0
+2026-12-30T14:22:57.2272344Z verify_native_independent_generator_phase_optimal_linear_factorial_rate 0
+2026-12-30T14:22:58.1941406Z verify_native_isolated_periodic_orbit_trace_tomography 0
+2026-12-30T14:22:58.5095531Z verify_native_literal_force_anisotropy_finite 0
+2026-12-30T14:23:00.0775697Z verify_native_local_subspace_resolvent 0
+2026-12-30T14:23:00.3428985Z verify_native_lossless_actual_lifted_kraus_choi_frame_bound 0
+2026-12-30T14:23:01.2095588Z verify_native_multicarrier_bragg_convolution 0
+2026-12-30T14:23:01.2672849Z verify_native_homoclinic_activation 0
+2026-12-30T14:23:01.3246553Z verify_native_no_weyl_mark_deletion 0
+2026-12-30T14:23:02.3844298Z verify_native_one_axis_gap_and_closed_bridge 0
+2026-12-30T14:23:02.8423714Z verify_native_pinned_compatible_surgery 0
+2026-12-30T14:23:03.2509105Z verify_native_plane_graph_stationary_signed_sum 0
+2026-12-30T14:23:03.5089985Z verify_native_position_permutation_shadow 0
+2026-12-30T14:23:03.8168652Z verify_native_prime_power_unique_center_and_signed_static_difference_seam 0
+2026-12-30T14:23:04.0749890Z verify_native_prime_tower_canonical_harmonic 0
+2026-12-30T14:23:04.3903787Z verify_native_relative_K 0
+2026-12-30T14:23:18.0333815Z verify_native_self_translation_transport_void_diagnostic 0
+2026-12-30T14:23:18.4992341Z verify_native_sharp_exterior_coupling_pin 1
+2026-12-30T14:23:18.4993528Z Traceback (most recent call last):
+2026-12-30T14:23:18.5006429Z   File "/home/runner/work/BGS/BGS/computations/verification/verify_native_sharp_exterior_coupling_pin.py", line 59, in <module>
+2026-12-30T14:23:18.5007589Z     assert abs(vf(0)-V0)<2e-12
+2026-12-30T14:23:18.5008031Z            ^^^^^^^^^^^^^^^^^^^
+2026-12-30T14:23:18.5008450Z AssertionError
+2026-12-30T14:23:18.5008673Z 
+2026-12-30T14:23:19.1667048Z verify_native_sharp_nyquist_fold 0
+2026-12-30T14:23:19.4820726Z verify_native_signed_history_autocorrelation 0
+2026-12-30T14:23:19.6974002Z verify_native_simple_two_cycle_deletion 0
+2026-12-30T14:23:19.9625628Z verify_native_single_calendar_oracle 0
+2026-12-30T14:23:21.4300641Z verify_native_small_phase_all_order_bootstrap 0
+2026-12-30T14:23:22.4969667Z verify_native_static_hidden_sideband 0
+2026-12-30T14:23:22.5297140Z verify_native_strict_Shannon_collision 0
+2026-12-30T14:23:23.6747136Z verify_native_raw_box_ward_complete_self_feedback 0
+2026-12-30T14:23:24.5985186Z verify_native_subpower_lag_bound 0
+2026-12-30T14:23:24.8639929Z verify_native_super_planck_weighted_overlap_obstruction 0
+2026-12-30T14:23:25.9945398Z verify_native_subshift_transparent_split 0
+2026-12-30T14:23:26.2820294Z verify_native_synchronized_aligned_pair_automaton 0
+2026-12-30T14:23:26.9112121Z verify_native_temporal_bell_cycle_cut 0
+2026-12-30T14:23:27.2990506Z verify_native_trace_norm_effect_cayley_refinement 0
+2026-12-30T14:23:28.4166381Z verify_native_two_symbol_static_intertwiner 0
+2026-12-30T14:23:28.5319231Z verify_native_ultrashort_signed_even_poisson_cardinality 0
+2026-12-30T14:23:29.0479956Z verify_native_uniform_coherent_hyperbolic_dispersion 0
+2026-12-30T14:23:29.2314445Z verify_native_trace_norm_microscopic_projector_intertwining 0
+2026-12-30T14:23:30.2985694Z verify_native_unprobed_one_step_arcsine 0
+2026-12-30T14:23:31.3174217Z verify_native_uniform_gauge_cocycle_phase_and_exact_phase_conditioned_gaussian 0
+2026-12-30T14:23:31.7331983Z verify_neumann_adaptive_genus_independent 0
+2026-12-30T14:23:32.5186130Z verify_native_w6_fixed_trajectory_open_shore 0
+2026-12-30T14:23:32.6836052Z verify_neumann_dyadic_sublattice_intersection 0
+2026-12-30T14:23:33.9010577Z verify_neumann_fixed_physical_arithmetic_cover 0
+2026-12-30T14:23:34.1665998Z verify_neumann_growing_degree_gap_independent 0
+2026-12-30T14:23:34.1993388Z verify_neumann_haar_finite_42_44_independent 0
+2026-12-30T14:23:34.6650465Z verify_neumann_marginal_escape 0
+2026-12-30T14:23:38.2879619Z verify_neumann_native_broad_survivor_marginals_independent 0
+2026-12-30T14:23:42.4621503Z verify_neumann_native_gibbs_homoclinic_conditional_frostman 0
+2026-12-30T14:23:47.1356516Z verify_neumann_native_quadratic_shadowed_schmidt 0
+2026-12-30T14:23:50.6391343Z verify_neumann_arbitrary_calendar_tubes 0
+2026-12-30T14:23:50.6719523Z verify_neumann_native_second_clock_protected_parity 0
+2026-12-30T14:23:52.4404250Z verify_neumann_native_sum_graph_monitor_rank 0
+2026-12-30T14:23:53.3571477Z verify_neumann_prime_clock_projective 0
+2026-12-30T14:23:53.9732731Z verify_neumann_projective_clock_rank 0
+2026-12-30T14:23:54.8901360Z verify_neumann_triangular_haar 0
+2026-12-30T14:23:57.2212482Z verify_neumann_native_realized_nonpair_uniform_window_cost 0
+2026-12-30T14:23:58.2382824Z verify_nonnative_crystal_all_marked_coherent_dispersion 0
+2026-12-30T14:23:58.8637444Z verify_neumann_weighted_relative_gap_phase 0
+2026-12-30T14:23:59.0549430Z verify_optimal_four_packet_surgery 0
+2026-12-30T14:23:59.7314170Z verify_optimal_signed_channel 0
+2026-12-30T14:24:00.8737049Z verify_outcome_volume_dispersion 0
+2026-12-30T14:24:00.9062644Z verify_physical_gaf_independent 0
+2026-12-30T14:24:01.1213575Z verify_polylog_audit 0
+2026-12-30T14:24:02.7398363Z verify_polynomial_digit_time_sieve 0
+2026-12-30T14:24:03.3055211Z verify_prefix_abel_radial_extremizers 0
+2026-12-30T14:24:04.2722617Z verify_projected_positive_ratio 0
+2026-12-30T14:24:11.4024660Z verify_projected_w6_schur_reference_and_fock 0
+2026-12-30T14:24:13.3715391Z verify_ragged_independent 0
+2026-12-30T14:24:18.0454801Z verify_sign_distinct_collective_total_hamming_ball_deletion 0
+2026-12-30T14:24:23.7220501Z verify_signed_incidence_atom_overlap_monitor_gap 0
+2026-12-30T14:24:24.7392114Z verify_sine_color_fredholm_calibration 0
+2026-12-30T14:24:26.4566927Z verify_sine_count_profile 0
+2026-12-30T14:24:26.5716747Z verify_small_alphabets_independent_numeric 0
+2026-12-30T14:24:27.7389338Z verify_sparse_affine_conditioned_collective_design 0
+2026-12-30T14:24:28.6557083Z verify_sparse_secular_programming 0
+2026-12-30T14:24:29.4219491Z verify_stationary_dpp_magnetic_gauge 0
+2026-12-30T14:24:29.6871803Z verify_trace2041_independent 0
+2026-12-30T14:24:30.6655973Z verify_overlapping_subset_collective_monitor_atom_gap 0
+2026-12-30T14:24:31.5322384Z verify_true_w6_superlinear_angular 0
+2026-12-30T14:24:31.8478089Z verify_two_positive_projective_holonomy_gap_independent 0
+2026-12-30T14:24:34.1650531Z verify_triangular_scope 0
+2026-12-30T14:24:36.4228320Z verify_two_shore_histogram_wedge_independent 0
+2026-12-30T14:24:36.4346445Z verify_universal_far_pulse_dictionary 0
+2026-12-30T14:24:36.7000006Z verify_unmarked_two_band 0
+2026-12-30T14:24:37.2662168Z verify_unmeasured_adaptive_bare_register_escape 0
+2026-12-30T14:24:37.9825285Z verify_unweighted_peak_crystal_independent 0
+2026-12-30T14:24:39.1996664Z verify_whole_band_signed_field 0
+2026-12-30T14:24:40.4674255Z verify_winding_hamming_strong_converse 0
+2026-12-30T14:24:41.3480861Z verify_unmarked_effective_escape_floor 0
+2026-12-30T14:25:00.9357197Z wave3_checked_replay 0
+2026-12-30T14:25:03.5086760Z Verification failed; inspect saved logs.
+2026-12-30T14:25:03.5290580Z ##[error]Process completed with exit code 1.
+2026-12-30T14:25:03.5376303Z ##[group]Run actions/upload-artifact@v4
+2026-12-30T14:25:03.5376644Z with:
+2026-12-30T14:25:03.5376894Z   name: workspace-shard-52761001402-1-5
+2026-12-30T14:25:03.5377233Z   path: /home/runner/work/_temp/workspace-shard/
+2026-12-30T14:25:03.5377564Z   if-no-files-found: error
+2026-12-30T14:25:03.5377825Z   include-hidden-files: true
+2026-12-30T14:25:03.5378076Z   retention-days: 7
+2026-12-30T14:25:03.5378301Z   compression-level: 6
+2026-12-30T14:25:03.5378532Z   overwrite: false
+2026-12-30T14:25:03.5378750Z env:
+2026-12-30T14:25:03.5378951Z   OPENBLAS_NUM_THREADS: 1
+2026-12-30T14:25:03.5379187Z   OMP_NUM_THREADS: 1
+2026-12-30T14:25:03.5379485Z   pythonLocation: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-30T14:25:03.5379927Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib/pkgconfig
+2026-12-30T14:25:03.5380361Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-30T14:25:03.5380753Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-30T14:25:03.5381192Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-30T14:25:03.5381588Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib
+2026-12-30T14:25:03.5382212Z ##[endgroup]
+2026-12-30T14:25:03.7216552Z (node:3923) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-30T14:25:03.7217581Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-30T14:25:03.8294580Z With the provided path, there will be 501 files uploaded
+2026-12-30T14:25:03.8305817Z Artifact name is valid!
+2026-12-30T14:25:03.8314370Z Root directory input is valid!
+2026-12-30T14:25:04.2482160Z Beginning upload of artifact content to blob storage
+2026-12-30T14:25:04.7481431Z (node:3923) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-12-30T14:25:05.4795349Z Uploaded bytes 2382317
+2026-12-30T14:25:05.5556103Z Finished uploading artifact content to blob storage!
+2026-12-30T14:25:05.5557504Z SHA256 digest of uploaded artifact zip is 110c531491cbfe6c88b079d9b679ccbdd4a96233506db90cd323aff4785738c2
+2026-12-30T14:25:05.5559186Z Finalizing artifact upload
+2026-12-30T14:25:05.9516687Z Artifact workspace-shard-52761001402-1-5.zip successfully finalized. Artifact ID 18249186766
+2026-12-30T14:25:05.9518405Z Artifact workspace-shard-52761001402-1-5 has been successfully uploaded! Final size is 2382317 bytes. Artifact ID is 18249186766
+2026-12-30T14:25:05.9526974Z Artifact download URL: https://github.com/ChurilovMaksim/BGS/actions/runs/52761001402/artifacts/18249186766
+2026-12-30T14:25:05.9806908Z Post job cleanup.
+2026-12-30T14:25:06.0736160Z [command]/usr/bin/git version
+2026-12-30T14:25:06.0788773Z git version 2.56.1
+2026-12-30T14:25:06.0831589Z Temporarily overriding HOME='/home/runner/work/_temp/c2daafff-c152-4b25-aeb2-df86682bc620' before making global git config changes
+2026-12-30T14:25:06.0833040Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-30T14:25:06.0837795Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/BGS/BGS
+2026-12-30T14:25:06.0889678Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-30T14:25:06.0935699Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-30T14:25:06.1403146Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-30T14:25:06.1436117Z http.https://github.com/.extraheader
+2026-12-30T14:25:06.1449173Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-30T14:25:06.1496488Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-30T14:25:06.1904209Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-30T14:25:06.1949189Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-30T14:25:06.2531777Z Cleaning up orphan processes
+2026-12-30T14:25:06.2932888Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/setup-python@v5, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

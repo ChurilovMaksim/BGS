@@ -1,0 +1,44 @@
+[
+  {
+    "bad": "incoming",
+    "returncode": 1,
+    "diagnostic": "RuntimeError: false fractional incoming slide mismatch"
+  },
+  {
+    "bad": "base",
+    "returncode": 1,
+    "diagnostic": "RuntimeError: false uniformly translated rectangle phase"
+  },
+  {
+    "flags": [
+      "-O"
+    ],
+    "env": {},
+    "returncode": 1,
+    "diagnostic": "RuntimeError: Run without -O/-OO/PYTHONOPTIMIZE."
+  },
+  {
+    "flags": [
+      "-OO"
+    ],
+    "env": {},
+    "returncode": 1,
+    "diagnostic": "RuntimeError: Run without -O/-OO/PYTHONOPTIMIZE."
+  },
+  {
+    "flags": [],
+    "env": {
+      "PYTHONOPTIMIZE": "1"
+    },
+    "returncode": 1,
+    "diagnostic": "RuntimeError: Run without -O/-OO/PYTHONOPTIMIZE."
+  },
+  {
+    "flags": [],
+    "env": {
+      "PYTHONOPTIMIZE": "2"
+    },
+    "returncode": 1,
+    "diagnostic": "RuntimeError: Run without -O/-OO/PYTHONOPTIMIZE."
+  }
+]
