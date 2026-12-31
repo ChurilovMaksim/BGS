@@ -1,0 +1,90 @@
+{
+  "schema": "bgs-exact-source-scope-packet-v2",
+  "base_commit": "6aca669f87ae18768b347bf3029326de4ae4c1c5",
+  "base_tree": "615d7d55087574fed49b63ec2a6118daadfa94fa",
+  "assets": {
+    "BGS-TRACE-2634": {
+      "mathematics/fixed-map/registration_trace_2634.md": "81dc365171cf04ecf26ae8d8807592eaf1b0b87061bb853b489c879f4e7aed68",
+      "mathematics/fixed-map/general_cue_transport_small_balls_and_code_entropy.md": "c68a305aa257b877a0a8d033352a61b0f5f27cf9a70aef56f9be89c7ac3a5388",
+      "mathematics/fixed-map/cue_rate_distortion_constructive_converse.md": "5db08a1dbd8c0fac6efd6c557c26ea2c9b9023c4b4845110edd2c231832575a5"
+    },
+    "BGS-TRACE-2635": {
+      "mathematics/fixed-map/registration_trace_2635.md": "25f2470cd738e03a0f40154dc827ea726af02bd885d7b588df09ba041dbba7f6",
+      "mathematics/fixed-map/replica_transport_excludes_fixed_age_fisher_saturation.md": "bcf8cb6b2813122b59ce81f2ad15630f951795fc141283f4662d92019d31fdfd"
+    },
+    "BGS-TRACE-2636": {
+      "mathematics/fixed-map/registration_trace_2636.md": "6e79fc3802b887ce16ecf748f9347dabc908a540bcc085c4ff58223a6ad568fc",
+      "mathematics/fixed-map/schmidt_cap.md": "a8ebe245a24bf81e65964d02bac57673a464f0b5b3121ae09bde456a024c3111",
+      "mathematics/fixed-map/all_base_design.md": "8218c52235811d45a98bdce12dd9e6c33b7fd6f2803f9511824b055b3fd4afd1",
+      "mathematics/fixed-map/sharpness.md": "4603d4e1d1865cc0a38a466d835a541608aa8fd458e4c2e2dc6fdec707f9feaf"
+    },
+    "BGS-TRACE-2637": {
+      "mathematics/fixed-map/registration_trace_2637.md": "81a119be9a8f427646b70e3097a238e1a619b5ab1b42ca6aa3a311eb556632c6",
+      "mathematics/fixed-map/native_canonical_half_signed_microscopic_box_and_pinned_clock.md": "fdc5ac73bf3cda64d43b8e43171d02d3caca8bb6b447980673008ed256c7b37e"
+    },
+    "BGS-TRACE-2638": {
+      "mathematics/fixed-map/registration_trace_2638.md": "5fe2e014f730cf22168b0cfd8bcea46d1f362d2293f8cf47d53c68762e79d610",
+      "mathematics/fixed-map/whole_bin_replica_free_backward_moment_transport.md": "8f4d69566c9b31f6d3a4cbba7e6985165655f4190a8c2a269c722d1b0eb7bdc1"
+    },
+    "BGS-TRACE-2639": {
+      "mathematics/fixed-map/registration_trace_2639.md": "013fce6e42e3d1400885037f6ba139f5843afc95b3ab6e16b7fffda4304f4a81",
+      "mathematics/fixed-map/neumann_janossy_specific_fisher_universality.md": "1df2523079e560ce7f0b14598cabc5252ddbf9f18700ab6d3f33057e515a862c"
+    }
+  },
+  "shared_assets": {
+    "computations/verification/verify_hilbert_cue_transport_small_balls.py": "bc52e6e3a7ad447f546d67650c3f173c465fdeef95a0e72ace57a3743a46f043",
+    "computations/verification/verify_hilbert_replica_janossy_transport.py": "063f2f72d3c779a5275e1b337dbe69e4f441c824fcb4b8cc61ba8d09d3151a08",
+    "computations/verification/verify_hilbert_schmidt_cap.py": "2503342d918e208f657236a100fc82dccfef95a0cea47ec10aef4425ff60dcf3",
+    "computations/verification/verify_hilbert_signed_box.py": "f31459838795414c503e80d565f1534d50a3ed0d45d022cb0d40c6cda8d2b15c",
+    "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/README.md": "58938503c93ece0d80c4bd7829701b41cec5763d0efb27f0e2e1a0042e826a59",
+    "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/audit/independent_constructive_encoder_controls.py": "c9260227855ed7be79ef482737307c029520002979067f454d795b578ace3b80",
+    "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/audit/independent_constructive_encoder_replay.json": "f7aeb2596e5563982c36a56cc009fb6bd6e22d4b16bd5be2002480ef929ba9af",
+    "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/audit/independent_cue_transport_audit.py": "5f73fee9330c7fbd19c008c3dd661085b492b04f0bc6509c83bec619ac0c1b50",
+    "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/audit/independent_cue_transport_replay.json": "5552fe95cd1ea52d0259e89153c2a70f47b1e72a8e4403c0d7cd98e22a2b1ca7",
+    "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/audit/independent_cue_transport_review.md": "e918e04f503aefb723bd00fbccb36ac55928c842d884b324680e5d6a1feb5d0d",
+    "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/audit/independent_schmidt_cap_audit.py": "ac5d69ca7ec84cf8768dc5fa742645fcde75248f37f87b62caeeabe5fa194a24",
+    "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/audit/independent_schmidt_cap_replay.json": "06cb2384f2c9628a08a1f945a266ae868058f91912c6e9095c29d78a702f28e3",
+    "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/audit/independent_schmidt_cap_review.md": "cdb0f7521678605174a2dc69bb4a191f1268c16602ddc0e0b2ad466d3e70395e",
+    "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/fundamental/replica_janossy_lean.log": "619f5c28391bb2ed9eeabd0349aac7bb9bb848f8ac8ca6a99ce47c6e9a20884e",
+    "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/fundamental/replica_janossy_replay.json": "1345068c0ecb97a0886b6fcaedd2a423d74f827f0d804cfebbdef07102c4d6ab",
+    "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/root/cue_transport_replay.json": "876e98c0715633cd33e70104845b49a897c0780ddd02f39f51d0e59e5a7aa24b",
+    "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/root/independent_signed_box_replay.json": "ec20e3096a44513a47bebb0b80e0e2a5a1f35e8ee82b15246dd74b68c4898406",
+    "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/root/independent_signed_box_review.md": "05d090eaaba98861aa735d5bcc26e255b986f049f46096b4112dfe016448219e",
+    "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/root/lean.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/signed/audits/independent_janossy_backward.json": "e3e9b53aae1c36ea3587dc1142f814d3e6ea937e3a0ed1eb1fa95081aa5ad0bd",
+    "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/signed/audits/independent_janossy_backward.md": "248e0095dfcbc64c8d412f14e3fd82a9c7cde4c9ba87719528c1a1f3d009a0b7",
+    "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/signed/audits/independent_janossy_backward.py": "3e7e4bb2bde179ccab78e3be48bb6c0aaaecc503a2c042ed6fedebf576e24836",
+    "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/signed/audits/independent_replica_fisher.json": "b67aafe059a790cd21670edd19d5c4f1cb332581241e1867eef05ba8bad600bb",
+    "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/signed/audits/independent_replica_fisher.md": "33ca4f2bbe9b3213d6e90d536d8071ac09d6101524447f370789386b2e17f918",
+    "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/signed/audits/independent_replica_fisher.py": "da750698a59308ae50271bc15f6f94ee55ec974ae57130e9f89701bafd36575b",
+    "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/signed/lean_replay.txt": "6120ac8d90592101ce3011d12d2b68d6637287597c4ea7b23e558e6f40001ad4",
+    "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/spectral/schmidt_cap_finite.json": "9760e90549f7539cd108760b1234bd575b38fc46f92664db0e134ab35da6c939",
+    "formalization/Bgs/CanonicalHalfSignedBoxFinite.lean": "4d19288c46470c67ebf8f4e0761c0ae97da3baa8498948cc5b8137caedf7f650",
+    "formalization/Bgs/CueTransportSmallBallFinite.lean": "bb1f14aed596b77dcf09fa9998fb293e33b94cb766bbbfabec924fe68ae31e58",
+    "formalization/Bgs/ReplicaJanossyTransportFinite.lean": "be8f3babfb2e03f64d6dc7d9436d45491b0620144ba3d3c52945054a691a1a40",
+    "formalization/Bgs/SchmidtFrameCapFinite.lean": "035fe6a776cf371454a59c6d1a2d8cd410e0e077a84e152b84ae9e48d44cf6d2",
+    "manuscript/unified_sections/hilbert_rate_distortion_erasure_2634_2639.tex": "4856ceacddbba57a722ed5dc252e032028cb1c530e52e4b5999f0f02dfeaad8f",
+    "mathematics/fixed-map/all_base_design.md": "8218c52235811d45a98bdce12dd9e6c33b7fd6f2803f9511824b055b3fd4afd1",
+    "mathematics/fixed-map/cue_rate_distortion_constructive_converse.md": "5db08a1dbd8c0fac6efd6c557c26ea2c9b9023c4b4845110edd2c231832575a5",
+    "mathematics/fixed-map/general_cue_transport_small_balls_and_code_entropy.md": "c68a305aa257b877a0a8d033352a61b0f5f27cf9a70aef56f9be89c7ac3a5388",
+    "mathematics/fixed-map/native_canonical_half_signed_microscopic_box_and_pinned_clock.md": "fdc5ac73bf3cda64d43b8e43171d02d3caca8bb6b447980673008ed256c7b37e",
+    "mathematics/fixed-map/neumann_janossy_specific_fisher_universality.md": "1df2523079e560ce7f0b14598cabc5252ddbf9f18700ab6d3f33057e515a862c",
+    "mathematics/fixed-map/registration_trace_2634.md": "81dc365171cf04ecf26ae8d8807592eaf1b0b87061bb853b489c879f4e7aed68",
+    "mathematics/fixed-map/registration_trace_2635.md": "25f2470cd738e03a0f40154dc827ea726af02bd885d7b588df09ba041dbba7f6",
+    "mathematics/fixed-map/registration_trace_2636.md": "6e79fc3802b887ce16ecf748f9347dabc908a540bcc085c4ff58223a6ad568fc",
+    "mathematics/fixed-map/registration_trace_2637.md": "81a119be9a8f427646b70e3097a238e1a619b5ab1b42ca6aa3a311eb556632c6",
+    "mathematics/fixed-map/registration_trace_2638.md": "5fe2e014f730cf22168b0cfd8bcea46d1f362d2293f8cf47d53c68762e79d610",
+    "mathematics/fixed-map/registration_trace_2639.md": "013fce6e42e3d1400885037f6ba139f5843afc95b3ab6e16b7fffda4304f4a81",
+    "mathematics/fixed-map/replica_transport_excludes_fixed_age_fisher_saturation.md": "bcf8cb6b2813122b59ce81f2ad15630f951795fc141283f4662d92019d31fdfd",
+    "mathematics/fixed-map/schmidt_cap.md": "a8ebe245a24bf81e65964d02bac57673a464f0b5b3121ae09bde456a024c3111",
+    "mathematics/fixed-map/sharpness.md": "4603d4e1d1865cc0a38a466d835a541608aa8fd458e4c2e2dc6fdec707f9feaf",
+    "mathematics/fixed-map/whole_bin_replica_free_backward_moment_transport.md": "8f4d69566c9b31f6d3a4cbba7e6985165655f4190a8c2a269c722d1b0eb7bdc1",
+    "formalization/Bgs/CueConstructiveEncoderFinite.lean": "37ff77881e662909fb4ad33eb221a9754f2e3430a3c4605064dc4761e0ba66e1",
+    "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/metadata_reconciliation.md": "b95c5e502009d3fcb833553a1a554c7f28788a77ff9e5a5974a314d86920b2a9",
+    "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/strict-pdf.json": "3d0248f6a11d8754cb4e36d6fdb5a7ad4920223c44679bd81f29063ce22df655",
+    "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/registry-preflight.json": "eceba26d1d2c3a8472b01a30e37c0d5ce5407854fe0adc4bbe99d57732051f16",
+    "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/local-verification.json": "1c11dbd261621e1105c65ca6b3e709b537d95e8b9bd1a526f3a1239e1a8de941"
+  },
+  "normalizations": {},
+  "boundary": "Provisional candidate, reserved predecessor claims, exact main reconciliation and complete CI required. Native Sine2/Half/J2 OPEN."
+}

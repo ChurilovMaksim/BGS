@@ -1812,3 +1812,9 @@ import Bgs.PauliTVKineticFinite
 import Bgs.EntropyPVMPoleFinite
 import Bgs.MetricNeutralHeatFinite
 import Bgs.KrausParityFinite
+
+import Bgs.CueTransportSmallBallFinite
+import Bgs.ReplicaJanossyTransportFinite
+import Bgs.SchmidtFrameCapFinite
+import Bgs.CanonicalHalfSignedBoxFinite
+import Bgs.CueConstructiveEncoderFinite

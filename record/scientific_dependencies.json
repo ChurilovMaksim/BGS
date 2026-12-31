@@ -1,6 +1,6 @@
 {
   "schema": "bgs-scientific-dependencies-v1",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "nodes": [
     "BGS-BGS-001",
     "BGS-CAYLEY-001",
@@ -1853,6 +1853,12 @@
     "BGS-TRACE-2628",
     "BGS-TRACE-2629",
     "BGS-TRACE-263",
+    "BGS-TRACE-2634",
+    "BGS-TRACE-2635",
+    "BGS-TRACE-2636",
+    "BGS-TRACE-2637",
+    "BGS-TRACE-2638",
+    "BGS-TRACE-2639",
     "BGS-TRACE-264",
     "BGS-TRACE-265",
     "BGS-TRACE-266",
@@ -28206,6 +28212,11 @@
       "type": "scientific-prerequisite"
     },
     {
+      "from": "BGS-TRACE-1972",
+      "to": "BGS-TRACE-2637",
+      "type": "scientific-prerequisite"
+    },
+    {
       "from": "BGS-TRACE-1973",
       "to": "BGS-TRACE-1977",
       "type": "scientific-prerequisite"
@@ -28303,6 +28314,11 @@
     {
       "from": "BGS-TRACE-1974",
       "to": "BGS-TRACE-2629",
+      "type": "scientific-prerequisite"
+    },
+    {
+      "from": "BGS-TRACE-1974",
+      "to": "BGS-TRACE-2637",
       "type": "scientific-prerequisite"
     },
     {
@@ -36286,6 +36302,16 @@
       "type": "scientific-prerequisite"
     },
     {
+      "from": "BGS-TRACE-2490",
+      "to": "BGS-TRACE-2638",
+      "type": "scientific-prerequisite"
+    },
+    {
+      "from": "BGS-TRACE-2490",
+      "to": "BGS-TRACE-2639",
+      "type": "scientific-prerequisite"
+    },
+    {
       "from": "BGS-TRACE-2491",
       "to": "BGS-TRACE-2529",
       "type": "scientific-prerequisite"
@@ -37716,6 +37742,26 @@
       "type": "scientific-prerequisite"
     },
     {
+      "from": "BGS-TRACE-2621",
+      "to": "BGS-TRACE-2635",
+      "type": "scientific-prerequisite"
+    },
+    {
+      "from": "BGS-TRACE-2621",
+      "to": "BGS-TRACE-2639",
+      "type": "scientific-prerequisite"
+    },
+    {
+      "from": "BGS-TRACE-2623",
+      "to": "BGS-TRACE-2636",
+      "type": "scientific-prerequisite"
+    },
+    {
+      "from": "BGS-TRACE-2625",
+      "to": "BGS-TRACE-2636",
+      "type": "scientific-prerequisite"
+    },
+    {
       "from": "BGS-TRACE-2626",
       "to": "BGS-TRACE-2628",
       "type": "scientific-prerequisite"
@@ -37748,6 +37794,21 @@
     {
       "from": "BGS-TRACE-263",
       "to": "BGS-TRACE-265",
+      "type": "scientific-prerequisite"
+    },
+    {
+      "from": "BGS-TRACE-2634",
+      "to": "BGS-TRACE-2635",
+      "type": "scientific-prerequisite"
+    },
+    {
+      "from": "BGS-TRACE-2635",
+      "to": "BGS-TRACE-2639",
+      "type": "scientific-prerequisite"
+    },
+    {
+      "from": "BGS-TRACE-2638",
+      "to": "BGS-TRACE-2639",
       "type": "scientific-prerequisite"
     },
     {

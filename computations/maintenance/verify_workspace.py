@@ -255,6 +255,10 @@ HILBERT_STANDALONE_CHECKS = frozenset({
 # generators and must not enter default CI solely from lexical heuristics.
 REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
     'verify_groth_native_kraus_parity',
+    'verify_hilbert_cue_transport_small_balls',
+    'verify_hilbert_replica_janossy_transport',
+    'verify_hilbert_schmidt_cap',
+    'verify_hilbert_signed_box',
     'verify_groth_true_metric_neutral_heat',
     'verify_groth_stationary_pole_entropy_pvm',
     'verify_groth_fermionic_pauli_saturation',

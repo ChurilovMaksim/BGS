@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "6e17afb6f0996d1b9ff562f65539b0cf6fcb0499dd465384f1f29224b0a221c5",
+  "registry_sha256": "2fb4bfbe1674036d285039298152d1910d0b4f23dd6817824834a961e4d6b123",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -155,6 +155,7 @@
     "manuscript/unified_sections/grothendieck_stationary_pole_entropy_2622_2623.tex",
     "manuscript/unified_sections/grothendieck_anisotropic_heat_true_metric_2624_2625.tex",
     "manuscript/unified_sections/grothendieck_native_kraus_parity_2626_2629.tex",
+    "manuscript/unified_sections/hilbert_rate_distortion_erasure_2634_2639.tex",
     "manuscript/unified_sections/november_fixed_map_continuation.tex",
     "manuscript/unified_sections/fixed_map_symmetry_crossover_coercivity.tex",
     "manuscript/unified_sections/actual_path_theorems.tex",
@@ -222,15 +223,15 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 2566,
-    "claim_sources": 2325,
-    "claims_with_prose_locator": 2427,
+    "claims": 2572,
+    "claim_sources": 2331,
+    "claims_with_prose_locator": 2433,
     "claims_with_primary_source_breadcrumb": 747,
     "claims_with_editorial_locator": 56,
-    "claims_with_either_locator": 2566,
+    "claims_with_either_locator": 2572,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 3744,
-    "topic_paths_without_direct_registered_claim": 1430
+    "maintained_topic_paths": 3759,
+    "topic_paths_without_direct_registered_claim": 1439
   },
   "claims": [
     {
@@ -120052,6 +120053,264 @@
       ],
       "registered_boundary": "Exact sharp original aperture retained: selected L_P=E_P+F_P−Z_P signed trace tends1; arbitrary ≥C logN marked dates, all others original K, also tend1; interpolation epsilon N/logN→infinity. Full unmarked original K, signed cross and J2/Sine2 OPEN.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2634",
+      "state": "proved",
+      "title": "Orbital CUE transport small balls and two-sided fixed-code and Shannon rate-distortion",
+      "source": "mathematics/fixed-map/registration_trace_2634.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/hilbert_rate_distortion_erasure_2634_2639.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/hilbert_rate_distortion_erasure_2634_2639.tex",
+          "line": 23
+        },
+        {
+          "tex": "unified_sections/hilbert_rate_distortion_erasure_2634_2639.tex",
+          "line": 102
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [],
+      "external_dependencies": [
+        "EXT-LYONS-2014-DPP-NA",
+        "EXT-CEPA-LEPINGLE-2001-CIRCULAR-STRONG"
+      ],
+      "evidence": [
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/MANIFEST.json",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/README.md",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/root/cue_transport_replay.json",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/root/lean.log",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/audit/independent_cue_transport_review.md",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/audit/independent_cue_transport_audit.py",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/audit/independent_cue_transport_replay.json",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/audit/independent_constructive_encoder_controls.py",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/audit/independent_constructive_encoder_replay.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_hilbert_cue_transport_small_balls.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/CueTransportSmallBallFinite.lean",
+        "formalization/Bgs/CueConstructiveEncoderFinite.lean"
+      ],
+      "registered_boundary": "General density-one CUE orbital W1 small balls and sharp-order exp(-Theta(D²)) coding and mutual-information rate; specific entropy obstruction at fixed microscopic transport budgets. No weak Sine2 obstruction.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2635",
+      "state": "proved",
+      "title": "Replica transport rules out full fixed-age microscopic Fisher saturation from deterministic spectra",
+      "source": "mathematics/fixed-map/registration_trace_2635.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/hilbert_rate_distortion_erasure_2634_2639.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/hilbert_rate_distortion_erasure_2634_2639.tex",
+          "line": 143
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2621",
+        "BGS-TRACE-2634"
+      ],
+      "external_dependencies": [
+        "EXT-CEPA-LEPINGLE-2001-CIRCULAR-STRONG",
+        "EXT-LEVY-MAIDA-2011-NORMALIZED-UNITARY-BROWNIAN"
+      ],
+      "evidence": [
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/MANIFEST.json",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/README.md",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/fundamental/replica_janossy_lean.log",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/fundamental/replica_janossy_replay.json",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/signed/audits/independent_replica_fisher.md",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/signed/audits/independent_replica_fisher.json",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/signed/audits/independent_replica_fisher.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_hilbert_replica_janossy_transport.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/ReplicaJanossyTransportFinite.lean"
+      ],
+      "registered_boundary": "Finite true Dyson law from arbitrary deterministic source, common rotation and low-information mixtures cannot have vanishing global Fisher per particle at fixed microscopic age. Native weak universality not excluded.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2636",
+      "state": "proved",
+      "title": "One-leg erasure cap and arbitrary near-horizontal frame covariance rank bound",
+      "source": "mathematics/fixed-map/registration_trace_2636.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/hilbert_rate_distortion_erasure_2634_2639.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/hilbert_rate_distortion_erasure_2634_2639.tex",
+          "line": 266
+        },
+        {
+          "tex": "unified_sections/hilbert_rate_distortion_erasure_2634_2639.tex",
+          "line": 303
+        },
+        {
+          "tex": "unified_sections/hilbert_rate_distortion_erasure_2634_2639.tex",
+          "line": 325
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2623",
+        "BGS-TRACE-2625"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/MANIFEST.json",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/README.md",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/spectral/schmidt_cap_finite.json",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/audit/independent_schmidt_cap_review.md",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/audit/independent_schmidt_cap_audit.py",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/audit/independent_schmidt_cap_replay.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_hilbert_schmidt_cap.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/SchmidtFrameCapFinite.lean"
+      ],
+      "registered_boundary": "General actual one-copy design and average frame Ward yield r <= (9+o(1))N²/d_eff without matrix units, lambda_max or multiplicity assumptions; all-base design companion and sharp model. Observed native d_eff>N remains open.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2637",
+      "state": "proved",
+      "title": "Literal canonical signed Half Tauberian box and common pinned-clock obstruction",
+      "source": "mathematics/fixed-map/registration_trace_2637.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/hilbert_rate_distortion_erasure_2634_2639.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/hilbert_rate_distortion_erasure_2634_2639.tex",
+          "line": 342
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1972",
+        "BGS-TRACE-1974"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/MANIFEST.json",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/README.md",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/signed/lean_replay.txt",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/root/independent_signed_box_review.md",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/root/independent_signed_box_replay.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_hilbert_signed_box.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/CanonicalHalfSignedBoxFinite.lean"
+      ],
+      "registered_boundary": "Actual nonnegative full subgroup pedestal makes literal kinked Half failure force signed order-N discrepancy in a logN/N polar rectangle at +1 and extensive true +1 quasimodes. Neither discrepancy absence nor Half or full J2 is established.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2638",
+      "state": "proved",
+      "title": "Whole-bin labelled backward moment transport with loss 2p-1",
+      "source": "mathematics/fixed-map/registration_trace_2638.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/hilbert_rate_distortion_erasure_2634_2639.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/hilbert_rate_distortion_erasure_2634_2639.tex",
+          "line": 423
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2490"
+      ],
+      "external_dependencies": [
+        "EXT-CEPA-LEPINGLE-2001-CIRCULAR-STRONG"
+      ],
+      "evidence": [
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/MANIFEST.json",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/README.md",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/fundamental/replica_janossy_lean.log",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/fundamental/replica_janossy_replay.json",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/signed/audits/independent_replica_fisher.md",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/signed/audits/independent_replica_fisher.json",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/signed/audits/independent_replica_fisher.py",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/signed/audits/independent_janossy_backward.md",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/signed/audits/independent_janossy_backward.py",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/signed/audits/independent_janossy_backward.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_hilbert_replica_janossy_transport.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/ReplicaJanossyTransportFinite.lean"
+      ],
+      "registered_boundary": "General actual finite circular Dyson backward high-count tail transfer, disjoint label provenance, heated (2p-1) UI implies raw p UI. No heated moment bound inferred.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2639",
+      "state": "proved",
+      "title": "Stationary Janossy Neumann kinetic minimum characterizes Sine2 and one marginal heat criterion",
+      "source": "mathematics/fixed-map/registration_trace_2639.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/hilbert_rate_distortion_erasure_2634_2639.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/hilbert_rate_distortion_erasure_2634_2639.tex",
+          "line": 452
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2490",
+        "BGS-TRACE-2621",
+        "BGS-TRACE-2635",
+        "BGS-TRACE-2638"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/MANIFEST.json",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/README.md",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/fundamental/replica_janossy_lean.log",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/fundamental/replica_janossy_replay.json",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/signed/audits/independent_replica_fisher.md",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/signed/audits/independent_replica_fisher.json",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/signed/audits/independent_replica_fisher.py",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/signed/audits/independent_janossy_backward.md",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/signed/audits/independent_janossy_backward.py",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/signed/audits/independent_janossy_backward.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_hilbert_replica_janossy_transport.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/ReplicaJanossyTransportFinite.lean"
+      ],
+      "registered_boundary": "General local box kinetic sharp density and equality characterization; a true marginal saturation estimate would imply weak native Sine2 plus heated cubic and raw quadratic UI, canonical 8/3 and signed -4/3. Native marginal estimate remains open.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -120539,6 +120798,13 @@
     },
     {
       "source": "mathematics/fixed-map/aligned_logarithmic_arc_cancellation.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/all_base_design.md",
       "topics": [
         "fixed-map"
       ],
@@ -121505,6 +121771,13 @@
     },
     {
       "source": "mathematics/fixed-map/cue_plateau_fourth_cumulant_and_tail.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/cue_rate_distortion_constructive_converse.md",
       "topics": [
         "fixed-map"
       ],
@@ -122895,6 +123168,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-476"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/general_cue_transport_small_balls_and_code_entropy.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/general_full_noisy_fredholm_determinant_quantitative_trace_and_poisson_relaxation.md",
@@ -126413,6 +126693,13 @@
     },
     {
       "source": "mathematics/fixed-map/native_brownian_log_resolution_projective_curvature.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_canonical_half_signed_microscopic_box_and_pinned_clock.md",
       "topics": [
         "fixed-map"
       ],
@@ -136246,6 +136533,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1887"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/neumann_janossy_specific_fisher_universality.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/nonbandlimited_halo_counterexample.md",
@@ -148851,6 +149145,60 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/registration_trace_2634.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2634"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2635.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2635"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2636.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2636"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2637.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2637"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2638.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2638"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2639.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2639"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/relative_primitive_actions_preserve_native_jets_20261211.md",
       "topics": [
         "fixed-map"
@@ -148858,6 +149206,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-493"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/replica_transport_excludes_fixed_age_fisher_saturation.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/residual125_uniform_splitting.md",
@@ -149049,6 +149404,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/schmidt_cap.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/screened_dipole_ward_full_dlr_and_weak_sine.md",
       "topics": [
         "fixed-map"
@@ -149149,6 +149511,13 @@
     },
     {
       "source": "mathematics/fixed-map/sharp_two_generator_egorov_at_the_planck_threshold_and_free_propagation.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/sharpness.md",
       "topics": [
         "fixed-map"
       ],
@@ -149762,6 +150131,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-679"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/whole_bin_replica_free_backward_moment_transport.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/winding_defect_locality.md",

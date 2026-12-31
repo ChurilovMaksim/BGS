@@ -1,5 +1,19 @@
 # Claim ledger
 
+## 2027-01-01: Orbital rate-distortion, local fermion kinetic rigidity and true signed frame tests
+
+**BGS-TRACE-2634 (proved):** [Orbital CUE transport small balls and two-sided fixed-code and Shannon rate-distortion](../mathematics/fixed-map/registration_trace_2634.md). General density-one CUE orbital W1 small balls and sharp-order exp(-Theta(D²)) coding and mutual-information rate; specific entropy obstruction at fixed microscopic transport budgets. No weak Sine2 obstruction.
+
+**BGS-TRACE-2635 (proved):** [Replica transport rules out full fixed-age microscopic Fisher saturation from deterministic spectra](../mathematics/fixed-map/registration_trace_2635.md). Finite true Dyson law from arbitrary deterministic source, common rotation and low-information mixtures cannot have vanishing global Fisher per particle at fixed microscopic age. Native weak universality not excluded.
+
+**BGS-TRACE-2636 (proved):** [One-leg erasure cap and arbitrary near-horizontal frame covariance rank bound](../mathematics/fixed-map/registration_trace_2636.md). General actual one-copy design and average frame Ward yield r <= (9+o(1))N²/d_eff without matrix units, lambda_max or multiplicity assumptions; all-base design companion and sharp model. Observed native d_eff>N remains open.
+
+**BGS-TRACE-2637 (proved):** [Literal canonical signed Half Tauberian box and common pinned-clock obstruction](../mathematics/fixed-map/registration_trace_2637.md). Actual nonnegative full subgroup pedestal makes literal kinked Half failure force signed order-N discrepancy in a logN/N polar rectangle at +1 and extensive true +1 quasimodes. Neither discrepancy absence nor Half or full J2 is established.
+
+**BGS-TRACE-2638 (proved):** [Whole-bin labelled backward moment transport with loss 2p-1](../mathematics/fixed-map/registration_trace_2638.md). General actual finite circular Dyson backward high-count tail transfer, disjoint label provenance, heated (2p-1) UI implies raw p UI. No heated moment bound inferred.
+
+**BGS-TRACE-2639 (proved):** [Stationary Janossy Neumann kinetic minimum characterizes Sine2 and one marginal heat criterion](../mathematics/fixed-map/registration_trace_2639.md). General local box kinetic sharp density and equality characterization; a true marginal saturation estimate would imply weak native Sine2 plus heated cubic and raw quadratic UI, canonical 8/3 and signed -4/3. Native marginal estimate remains open.
+
 ## 2026-12-31: Native adjoint Weyl fourth moment and true parity sector
 
 **BGS-TRACE-2626 (proved at stated scope):** [Actual global adjoint Weyl IPR power and center Kraus purity](../mathematics/fixed-map/registration_trace_2626.md). Literal analytic small-time WKB, invariant rails, true joint Hessian projection density and discrete fourth-moment shear give global adjoint Weyl entry fourth sum O(N^(1-d)) and actual center Kraus Gamma=O(N^(-1-d)); not individual coefficient IPR alone. No complete signed Half.
