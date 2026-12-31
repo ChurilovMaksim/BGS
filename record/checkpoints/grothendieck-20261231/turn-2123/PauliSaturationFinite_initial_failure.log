@@ -1,0 +1,30 @@
+groth-next/relay-pauli-saturation/PauliSaturationFinite.lean:36:11: error: Tactic `decide` failed for proposition
+  0 ≤ noHit [] ∧ 0 ≤ oneHit [] ∧ noHit [] + oneHit [] ≤ 1
+because its `Decidable` instance
+  instDecidableAnd
+did not reduce to `isTrue` or `isFalse`.
+
+After unfolding the instances `decEq`, `instDecidableAnd`, `instDecidableEqBool`, `instDecidableEqNat`, `Bool.decEq`, `Int.decEq`, `Int.decLe`, `Int.decLt`, `Int.decNonneg`, `Int.instDecidableEq`, `Nat.decEq`, and `Rat.instDecidableLe`, reduction got stuck at the `Decidable` instance
+  match Rat.blt 1 (noHit [] + oneHit []), false with
+  | false, false => isTrue ⋯
+  | false, true => isFalse ⋯
+  | true, false => isFalse ⋯
+  | true, true => isTrue ⋯
+groth-next/relay-pauli-saturation/PauliSaturationFinite.lean:52:11: error: Tactic `decide` failed for proposition
+  1 - noHit [] ≤ hitSum []
+because its `Decidable` instance
+  (1 - noHit []).instDecidableLe (hitSum [])
+did not reduce to `isTrue` or `isFalse`.
+
+After unfolding the instances `decEq`, `instDecidableEqBool`, `instDecidableEqNat`, `Bool.decEq`, `Int.decEq`, `Int.decLt`, `Int.decNonneg`, `Int.instDecidableEq`, `Nat.decEq`, and `Rat.instDecidableLe`, reduction got stuck at the `Decidable` instance
+  match (hitSum []).blt (1 - noHit []), false with
+  | false, false => isTrue ⋯
+  | false, true => isFalse ⋯
+  | true, false => isFalse ⋯
+  | true, true => isTrue ⋯
+'Bgs.PauliSaturationFinite.stepDefect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bgs.PauliSaturationFinite.oneHitStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bgs.PauliSaturationFinite.lossIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bgs.PauliSaturationFinite.unionStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bgs.PauliSaturationFinite.hitBounds' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Bgs.PauliSaturationFinite.lossBound' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

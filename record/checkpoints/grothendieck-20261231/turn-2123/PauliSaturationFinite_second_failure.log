@@ -1,0 +1,14 @@
+groth-next/relay-pauli-saturation/PauliSaturationFinite.lean:36:8: error: unsolved goals
+case nil
+h : ∀ (p : Rat), p ∈ [] → 0 ≤ p ∧ p ≤ 1
+⊢ 0 ≤ 1 ∧ 1 + 0 ≤ 1
+groth-next/relay-pauli-saturation/PauliSaturationFinite.lean:52:8: error: unsolved goals
+case nil
+h : ∀ (p : Rat), p ∈ [] → 0 ≤ p ∧ p ≤ 1
+⊢ 1 - 1 ≤ 0
+'Bgs.PauliSaturationFinite.stepDefect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bgs.PauliSaturationFinite.oneHitStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bgs.PauliSaturationFinite.lossIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bgs.PauliSaturationFinite.unionStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bgs.PauliSaturationFinite.hitBounds' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Bgs.PauliSaturationFinite.lossBound' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
