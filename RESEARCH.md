@@ -1,5 +1,8 @@
 # BGS research brief
 
+Actual native geometric signed apertures, pin capacity, inverse heat, and quantitative positive budget. Full original signed J2 and weak Sine remain open.
+
+
 Actual native signed mixed-order and fixed-coindex aperture, deterministic mean-secular flow and inverse heat. Full original signed J2 and weak Sine remain open.
 
 
