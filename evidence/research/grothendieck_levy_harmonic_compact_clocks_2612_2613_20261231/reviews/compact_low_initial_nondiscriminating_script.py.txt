@@ -1,0 +1,17 @@
+import os,sys,subprocess,pathlib,tempfile,hashlib,json
+R=pathlib.Path('repo').resolve();q=json.load(open('next_meta_2612.json')); E=R/q['E'];D=R/'computations/verification';env={**os.environ,'OPENBLAS_NUM_THREADS':'1','OMP_NUM_THREADS':'1','PYTHONOPTIMIZE':'0','PYTHONDONTWRITEBYTECODE':'1'}
+mutants=[
+('wrong-Hilbert-gauge-translation','verify_groth_gaugefree_levy_verify_gauge_free_cot_generator.py','actual - multi(level + Y)','actual - multi(level - Y)','original finite predicate failed at line 54'),
+('wrong-complementary-harmonic-denominator','verify_groth_gaugefree_levy_verify_gauge_free_two_hole_harmonic_mean.py','expect = F(2 * M * n, N * (M + n))','expect = F(2 * M * n, N * (M + n + 1))','original finite predicate failed at line 27'),
+('wrong-radial-wave-coefficient','verify_groth_gaugefree_levy_verify_gauge_free_wave_stationarity.py','B = A - 2 * C','B = A - C','original finite predicate failed at line 11'),
+('wrong-broad-conditioning-PV-sign','verify_groth_gaugefree_levy_verify_gaugefree_broad_conditioning_independent.py','p0 = np.pi * const / b','p0 = -np.pi * const / b','original finite predicate failed at line 20'),
+('wrong-compact-Fourier-shift-sign','verify_groth_levy_clock_localization_verify_gauge_free_compact_low_clock.py','s = L - 1j * ts * L / 2','s = L + 1j * ts * L / 2','original finite predicate failed at line 58'),
+('unswapped-complex-contrast-numerator-poles','verify_groth_levy_clock_localization_verify_gauge_free_two_clock_localization.py','dp = -1j * (w @ hq) - zp','dp = 1j * (w @ hp) - zp','original finite predicate failed at line 24')]
+
+rec=[]
+for tag,filename,before,after,diag in mutants:
+ p=D/filename;b=p.read_bytes();s=b.decode();assert s.count(before)==1,(filename,before);mut=s.replace(before,after);compile(mut,'<mutation>','exec')
+ with tempfile.TemporaryDirectory() as d:
+  pp=pathlib.Path(d)/filename;pp.write_text(mut); r=subprocess.run([sys.executable,str(pp)],cwd=R,env=env,capture_output=True,timeout=600)
+ txt=(r.stdout+r.stderr).decode(errors='replace');assert r.returncode!=0 and diag in txt and 'SyntaxError' not in txt and 'ModuleNotFoundError' not in txt and 'Verification requires assertions' not in txt, (tag,r.returncode,txt[-1500:]); rec.append(dict(tag=tag,path=p.relative_to(R).as_posix(),original_sha256=hashlib.sha256(b).hexdigest(),mutant_sha256=hashlib.sha256(mut.encode()).hexdigest(),old=before,new=after,expected_failure=diag,returncode=r.returncode,output_tail=txt[-400:],status='PASS'));print(tag,'counterexample detected',flush=True)
+(E/'adverse_replay.json').write_text(json.dumps(dict(scope='Fresh independently selected false scientific mutations rejected at substantive finite checks; these are finite guards only.',results=rec),ensure_ascii=False,indent=2)+'\n')

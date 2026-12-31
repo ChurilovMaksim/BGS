@@ -1789,3 +1789,8 @@ import Bgs.ComponentIntensityLaplaceFinite
 import Bgs.RootedRankOneFinite
 import Bgs.SmallReflectionFinite
 import Bgs.CommutingPhaseMixtureFinite
+import Bgs.GaugeFreeHarmonicMeanFinite
+import Bgs.GaugeFreeScalarWaveFinite
+import Bgs.GaugeFreeBroadConditioningFinite
+import Bgs.GaugeFreeCompactLowFinite
+import Bgs.GaugeFreeTwoClockLocalizationFinite

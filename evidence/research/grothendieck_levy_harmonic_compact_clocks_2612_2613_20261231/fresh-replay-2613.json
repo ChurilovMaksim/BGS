@@ -1,0 +1,232 @@
+[
+  {
+    "claim": "BGS-TRACE-2613",
+    "path": "computations/verification/verify_groth_levy_clock_localization_verify_gauge_free_compact_low_clock.py",
+    "sha256": "4ee4bf9e59601c12fe0e10988e0667da6f7bfdca62e2254358d43fd85c46bd3a",
+    "mode": "positive-normal-verify_groth_levy_clock_localization_verify_gauge_free_compact_low_clock",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"broad_complex\": 960,\n  \"pv_cases\": 24,\n  \"max_pv_error\": 6.5503158452884236e-15,\n  \"fourier_cutoff\": 238,\n  \"pass_all\": true\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2613",
+    "path": "computations/verification/verify_groth_levy_clock_localization_verify_gauge_free_compact_low_clock.py",
+    "sha256": "4ee4bf9e59601c12fe0e10988e0667da6f7bfdca62e2254358d43fd85c46bd3a",
+    "mode": "positive-repeat-verify_groth_levy_clock_localization_verify_gauge_free_compact_low_clock",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"broad_complex\": 960,\n  \"pv_cases\": 24,\n  \"max_pv_error\": 6.5503158452884236e-15,\n  \"fourier_cutoff\": 238,\n  \"pass_all\": true\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2613",
+    "path": "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/levy-clock-localization-1-verify_gauge_free_compact_low_clock.py.txt",
+    "sha256": "955e7e90e2d417a05f4478754ba67f51029425fa494e3b8e688dce9807f2f7a4",
+    "mode": "original-normal-verify_groth_levy_clock_localization_verify_gauge_free_compact_low_clock",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"broad_complex\": 960,\n  \"pv_cases\": 24,\n  \"max_pv_error\": 6.5503158452884236e-15,\n  \"fourier_cutoff\": 238,\n  \"pass_all\": true\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2613",
+    "path": "computations/verification/verify_groth_levy_clock_localization_verify_gauge_free_compact_low_clock.py",
+    "sha256": "4ee4bf9e59601c12fe0e10988e0667da6f7bfdca62e2254358d43fd85c46bd3a",
+    "mode": "optimizer-refusal-verify_groth_levy_clock_localization_verify_gauge_free_compact_low_clock-O",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_levy_clock_localization_verify_gauge_free_compact_low_clock.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2613",
+    "path": "computations/verification/verify_groth_levy_clock_localization_verify_gauge_free_compact_low_clock.py",
+    "sha256": "4ee4bf9e59601c12fe0e10988e0667da6f7bfdca62e2254358d43fd85c46bd3a",
+    "mode": "optimizer-refusal-verify_groth_levy_clock_localization_verify_gauge_free_compact_low_clock-OO",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_levy_clock_localization_verify_gauge_free_compact_low_clock.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2613",
+    "path": "computations/verification/verify_groth_levy_clock_localization_verify_gauge_free_compact_low_clock.py",
+    "sha256": "4ee4bf9e59601c12fe0e10988e0667da6f7bfdca62e2254358d43fd85c46bd3a",
+    "mode": "optimizer-refusal-verify_groth_levy_clock_localization_verify_gauge_free_compact_low_clock-env1",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_levy_clock_localization_verify_gauge_free_compact_low_clock.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2613",
+    "path": "computations/verification/verify_groth_levy_clock_localization_verify_gauge_free_compact_low_clock.py",
+    "sha256": "4ee4bf9e59601c12fe0e10988e0667da6f7bfdca62e2254358d43fd85c46bd3a",
+    "mode": "optimizer-refusal-verify_groth_levy_clock_localization_verify_gauge_free_compact_low_clock-env2",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_levy_clock_localization_verify_gauge_free_compact_low_clock.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2613",
+    "path": "computations/verification/verify_groth_levy_clock_localization_verify_gauge_free_two_clock_localization.py",
+    "sha256": "c106b8fb94f28616a7f0b307bed1e9c451f8e69ba2d059ca9f6aa50597638006",
+    "mode": "positive-normal-verify_groth_levy_clock_localization_verify_gauge_free_two_clock_localization",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"complex_contrast\": 960,\n  \"wrong_unswapped_pole_rejected\": 112,\n  \"pv_cases\": 24,\n  \"max_pv_error\": 1.0480505352461478e-13,\n  \"high_fourier\": 534,\n  \"disjoint_combined\": 36000,\n  \"pass_all\": true\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2613",
+    "path": "computations/verification/verify_groth_levy_clock_localization_verify_gauge_free_two_clock_localization.py",
+    "sha256": "c106b8fb94f28616a7f0b307bed1e9c451f8e69ba2d059ca9f6aa50597638006",
+    "mode": "positive-repeat-verify_groth_levy_clock_localization_verify_gauge_free_two_clock_localization",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"complex_contrast\": 960,\n  \"wrong_unswapped_pole_rejected\": 112,\n  \"pv_cases\": 24,\n  \"max_pv_error\": 1.0480505352461478e-13,\n  \"high_fourier\": 534,\n  \"disjoint_combined\": 36000,\n  \"pass_all\": true\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2613",
+    "path": "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/levy-clock-localization-1-verify_gauge_free_two_clock_localization.py.txt",
+    "sha256": "5b662512d33ef93143394e3f09afd0fc48f330e0a0fcc1d0348c7fe9c7ba975c",
+    "mode": "original-normal-verify_groth_levy_clock_localization_verify_gauge_free_two_clock_localization",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"complex_contrast\": 960,\n  \"wrong_unswapped_pole_rejected\": 112,\n  \"pv_cases\": 24,\n  \"max_pv_error\": 1.0480505352461478e-13,\n  \"high_fourier\": 534,\n  \"disjoint_combined\": 36000,\n  \"pass_all\": true\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2613",
+    "path": "computations/verification/verify_groth_levy_clock_localization_verify_gauge_free_two_clock_localization.py",
+    "sha256": "c106b8fb94f28616a7f0b307bed1e9c451f8e69ba2d059ca9f6aa50597638006",
+    "mode": "optimizer-refusal-verify_groth_levy_clock_localization_verify_gauge_free_two_clock_localization-O",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_levy_clock_localization_verify_gauge_free_two_clock_localization.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2613",
+    "path": "computations/verification/verify_groth_levy_clock_localization_verify_gauge_free_two_clock_localization.py",
+    "sha256": "c106b8fb94f28616a7f0b307bed1e9c451f8e69ba2d059ca9f6aa50597638006",
+    "mode": "optimizer-refusal-verify_groth_levy_clock_localization_verify_gauge_free_two_clock_localization-OO",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_levy_clock_localization_verify_gauge_free_two_clock_localization.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2613",
+    "path": "computations/verification/verify_groth_levy_clock_localization_verify_gauge_free_two_clock_localization.py",
+    "sha256": "c106b8fb94f28616a7f0b307bed1e9c451f8e69ba2d059ca9f6aa50597638006",
+    "mode": "optimizer-refusal-verify_groth_levy_clock_localization_verify_gauge_free_two_clock_localization-env1",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_levy_clock_localization_verify_gauge_free_two_clock_localization.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2613",
+    "path": "computations/verification/verify_groth_levy_clock_localization_verify_gauge_free_two_clock_localization.py",
+    "sha256": "c106b8fb94f28616a7f0b307bed1e9c451f8e69ba2d059ca9f6aa50597638006",
+    "mode": "optimizer-refusal-verify_groth_levy_clock_localization_verify_gauge_free_two_clock_localization-env2",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_levy_clock_localization_verify_gauge_free_two_clock_localization.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2613",
+    "path": "formalization/Bgs/GaugeFreeCompactLowFinite.lean",
+    "sha256": "8bb31ac706263fc341949db7dff3af1090107cb0cc8e87a75104891eccd1d202",
+    "mode": "lean-warning-error",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'Bgs.GaugeFreeCompactLowFinite.poleExpansion' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.GaugeFreeCompactLowFinite.twoPoles' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.GaugeFreeCompactLowFinite.exteriorClockSum' depends on axioms: [propext, Quot.sound]\n'Bgs.GaugeFreeCompactLowFinite.largestClock' depends on axioms: [propext, Quot.sound]\n'Bgs.GaugeFreeCompactLowFinite.symmetricShift' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2613",
+    "path": "formalization/Bgs/GaugeFreeTwoClockLocalizationFinite.lean",
+    "sha256": "81a7a217625db53c2f49414eef0342cba503eee2f8fd2cc35c09cb62346e3f32",
+    "mode": "lean-warning-error",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'Bgs.GaugeFreeTwoClockLocalizationFinite.swappedPoles' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.GaugeFreeTwoClockLocalizationFinite.prefactorReciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.GaugeFreeTwoClockLocalizationFinite.radialModulusFloor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.GaugeFreeTwoClockLocalizationFinite.disjointCombined' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.GaugeFreeTwoClockLocalizationFinite.compactHighSupport' depends on axioms: [propext, Quot.sound]\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2613",
+    "path": "computations/verification/verify_groth_levy_clock_localization_verify_low_clock_nonzero_exterior_independent.py",
+    "sha256": "3293858e22ea0beade5ba3d3a453777cb2998cb65dd41088c95ef6afcaff0d1a",
+    "mode": "positive-normal-verify_groth_levy_clock_localization_verify_low_clock_nonzero_exterior_independent",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"cases\": 90,\n  \"nonzero_exterior_weights\": 75,\n  \"wrong_fourier_sign_rejected\": 75,\n  \"max_correct_error\": 2.635597131094941e-08,\n  \"max_wrong_error\": 0.21789513932546967,\n  \"max_nonzero_reference\": 0.38974634580666495\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2613",
+    "path": "computations/verification/verify_groth_levy_clock_localization_verify_low_clock_nonzero_exterior_independent.py",
+    "sha256": "3293858e22ea0beade5ba3d3a453777cb2998cb65dd41088c95ef6afcaff0d1a",
+    "mode": "positive-repeat-verify_groth_levy_clock_localization_verify_low_clock_nonzero_exterior_independent",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"cases\": 90,\n  \"nonzero_exterior_weights\": 75,\n  \"wrong_fourier_sign_rejected\": 75,\n  \"max_correct_error\": 2.635597131094941e-08,\n  \"max_wrong_error\": 0.21789513932546967,\n  \"max_nonzero_reference\": 0.38974634580666495\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2613",
+    "path": "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/levy-clock-localization-1-verify_low_clock_nonzero_exterior_independent.py.txt",
+    "sha256": "f604b22429de39e3c4a77753beb41af2dad6912557ab287e3e8d22680fabaa1d",
+    "mode": "original-normal-verify_groth_levy_clock_localization_verify_low_clock_nonzero_exterior_independent",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"cases\": 90,\n  \"nonzero_exterior_weights\": 75,\n  \"wrong_fourier_sign_rejected\": 75,\n  \"max_correct_error\": 2.635597131094941e-08,\n  \"max_wrong_error\": 0.21789513932546967,\n  \"max_nonzero_reference\": 0.38974634580666495\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2613",
+    "path": "computations/verification/verify_groth_levy_clock_localization_verify_low_clock_nonzero_exterior_independent.py",
+    "sha256": "3293858e22ea0beade5ba3d3a453777cb2998cb65dd41088c95ef6afcaff0d1a",
+    "mode": "optimizer-refusal-verify_groth_levy_clock_localization_verify_low_clock_nonzero_exterior_independent-O",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_levy_clock_localization_verify_low_clock_nonzero_exterior_independent.py\", line 3, in <module>\n    raise RuntimeError('Assertions required')\nRuntimeError: Assertions required\n"
+  },
+  {
+    "claim": "BGS-TRACE-2613",
+    "path": "computations/verification/verify_groth_levy_clock_localization_verify_low_clock_nonzero_exterior_independent.py",
+    "sha256": "3293858e22ea0beade5ba3d3a453777cb2998cb65dd41088c95ef6afcaff0d1a",
+    "mode": "optimizer-refusal-verify_groth_levy_clock_localization_verify_low_clock_nonzero_exterior_independent-OO",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_levy_clock_localization_verify_low_clock_nonzero_exterior_independent.py\", line 3, in <module>\n    raise RuntimeError('Assertions required')\nRuntimeError: Assertions required\n"
+  },
+  {
+    "claim": "BGS-TRACE-2613",
+    "path": "computations/verification/verify_groth_levy_clock_localization_verify_low_clock_nonzero_exterior_independent.py",
+    "sha256": "3293858e22ea0beade5ba3d3a453777cb2998cb65dd41088c95ef6afcaff0d1a",
+    "mode": "optimizer-refusal-verify_groth_levy_clock_localization_verify_low_clock_nonzero_exterior_independent-env1",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_levy_clock_localization_verify_low_clock_nonzero_exterior_independent.py\", line 3, in <module>\n    raise RuntimeError('Assertions required')\nRuntimeError: Assertions required\n"
+  },
+  {
+    "claim": "BGS-TRACE-2613",
+    "path": "computations/verification/verify_groth_levy_clock_localization_verify_low_clock_nonzero_exterior_independent.py",
+    "sha256": "3293858e22ea0beade5ba3d3a453777cb2998cb65dd41088c95ef6afcaff0d1a",
+    "mode": "optimizer-refusal-verify_groth_levy_clock_localization_verify_low_clock_nonzero_exterior_independent-env2",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_levy_clock_localization_verify_low_clock_nonzero_exterior_independent.py\", line 3, in <module>\n    raise RuntimeError('Assertions required')\nRuntimeError: Assertions required\n"
+  }
+]

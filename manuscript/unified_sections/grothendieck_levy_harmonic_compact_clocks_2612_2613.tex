@@ -1,0 +1,442 @@
+% Exact gauge-free Levy harmonic scalar stationarity and compact localization proof; finite kernels only.
+\begingroup\sloppy\setlength{\emergencystretch}{5em}
+\newcommand{\GrothLevyHarmonicCompactDisplay}[2]{\par\begingroup\smallskip\noindent\makebox[\linewidth][c]{\sbox0{\(\displaystyle #1\)}\ifdim\wd0>.91\linewidth\resizebox{.91\linewidth}{!}{\usebox0}\else\usebox0\fi\hspace{.5em}#2}\par\smallskip\endgroup}
+
+% exact source 0a9649e236d4f80b1ea80e8faf4cc3b8c27888fe8aa2d2ea4da36d1f3992256e
+\noindent\textbf{BGS-TRACE-2612.} \BgsSource{mathematics/fixed-map/gauge_free_cot_level_rank_one_levy_generator.md}{Proof source.}\par
+\subsection{Gauge-free cot-level averaged rank-one Lévy generator on arbitrary rooted weak spectral laws}
+
+\textbf{31 December 2026. General exact and limiting statement.} The one uniform common origin is kept. Fixed-level rank-one reflection has a genuine escaped Hilbert-field obstruction for non-unit-density weak laws (the separate rank-one companion). Here a symmetric principal-value integral over the entire real cot-level removes that obstruction *exactly*, even for weak limits losing intensity. The resulting bounded positive-ratio generator is defined solely by the initial weak law, is continuous under finite-spectrum realization, and admits explicit scalar and character formulas. On the literal native odd tower the Haar vector can be replaced by the actual short closed design pulse (same fixed-degree moment hypothesis). This neither proves stationarity under the new generator for the native pin nor a uniqueness theorem for its stationary laws. The construction is not an ensemble substitution for the original spectrum.
+
+\subsubsection{1. Finite level and positive observables}
+
+Let U be any N-dimensional unitary, let X be one uniform turn origin, and v an independent Haar complex unit vector. Set V\_z=(I+(e\^{}\{i phi(z)\}-1)vv*)U, where z=cot(phi(z)/2) ranges over R, 0\textless phi\textless2pi. For a finite fixed set of strictly interior radial probes use the ordinary common-origin normalization
+
+F\_N(U,X)=prod\_l e\^{}\{-d\_l\}\textbar D\_U(w\_\{C,l\})/D\_U(w\_\{A,l\})\textbar\^{}2=exp{[}-sum\_i g\_N(x\_i){]},
+
+where D\_U(w)=det(I-wU), w\_A=e\^{}\{-H/N\} e\^{}\{i shift/N\}e\^{}\{-2pi i X\}, w\_C=e\^{}\{-h/N\} e\^{}\{i shift/N\}e\^{}\{-2pi i X\}, 0\textless h\textless H fixed per pair, d\_l=H-h. (Changing all angular signs consistently is harmless.) Let R\_N be the unweighted positive Poisson density at one fixed reference height/shift in the compact probe set, i.e.~(1/N)Re Tr{[}(I+w\_0U)(I-w\_0U)\^{}-1{]}. The finite radial integral identity gives 0\textless F\_N\textless=exp(-c R\_N)\textless=1, with c\textgreater0 fixed. Indeed each g\_N is the integral of a positive Poisson density per point on its fixed radial interval, and fixed heights/centers' periodized positive kernels are uniformly comparable. The periodized profiles have uniform summed/continuous derivative L1 norms and inverse-square tails in unfolded distance. These claims are elementary from the sinh/(cosh-cos) formula and are also the already used positive ratio definitions in the rooted heat companion. The empty product is trivial (generator zero), so take at least one pair.
+
+Under every rank-one unitary reflection the distinct angles weakly interlace, with multiplicities. This follows from the determinant lemma and strictly decreasing real cot field with positive residues, followed by continuity for zero weights. For each arc, its count changes by the difference of two cumulative functions of oscillation at most one (intervals joining old point to successor reflection point are disjoint cyclically). Integrating g\_N' against this periodic signed difference gives for every origin and every level z, every vector v,
+
+e\^{}\{-C\} F\_N(U,X) \textless= F\_N(V\_z,X) \textless= e\^{}C F\_N(U,X). (1)
+
+C is the uniform total variation of g\_N. This is a relative bound, not just 0\textless=F\_N(V\_z)\textless=1, and is crucial when local counts are arbitrarily large.
+
+For each probe w define marked Herglotz H\_v(w)=v*(I+wU)(I-wU)\^{}-1v, with Re H\_v\textgreater0. The exact determinant lemma gives
+
+D\_\{V\_z\}(w)/D\_U(w)= e\^{}\{i phi/2\}(cos(phi/2)-i sin(phi/2)H\_v(w)), \textbar D\_\{V\_z\}(w)/D\_U(w)\textbar\^{}2=\textbar z-iH\_v(w)\textbar\^{}2/(1+z\^{}2). (2)
+
+These statements allow repeated eigenvalues. Put Y\_v=Im H\_v(w\_0) at the reference probe. Translate the level coordinate u=z+Y\_v and write
+
+Z(w) = -{[}Im H\_v(w)-Y\_v{]} + i Re H\_v(w), Im Z(w)\textgreater0, F\_N(V\_z,X)=F\_N(U,X) P\_Z(u), P\_Z(u)=prod\_l \textbar u-Z(w\_\{C,l\})\textbar\textsuperscript{2}/\textbar u-Z(w\_\{A,l\})\textbar\textsuperscript{2}. (3)
+
+The global scalar (1+z\textsuperscript{2}) factors cancel pairwise. In particular P\_Z tends to one as u\ensuremath{\to}\ensuremath{\pm}\ensuremath{\infty} and has expansion 1+A\_Z/u+O\_Z(u\^{}-2) for each finite source and vector. Equation (1) shows 0\textless P\_Z(u)\textless=e\^{}C for all real u.
+
+\subsubsection{2. Symmetric principal value and exact gauge cancellation}
+
+Define the actual averaged finite generator on the bounded observable F\_N by
+
+J\_N(F;U)=PV integral\_R E\_\{X,v\}{[}F\_N(V\_z,X)-F\_N(U,X){]} dz =integral\_0\^{}infty E\_\{X,v\}{[}F\_N(V\_z,X)+F\_N(V\_\{-z\},X)-2F\_N(U,X){]} dz. (4)
+
+For each fixed N all H\_v fields are uniformly bounded in U,X,v (by a constant depending on N and the strictly inside radii). Therefore the symmetric integrand in (4) has integrable O\_N(z\^{}-2) tails. One may interchange the finite expectation with PV via this bound. For each fixed realization of U,X,v the translation u=z+Y\_v preserves the symmetric PV integral of F\_N(P\_Z-1): the endpoints of the translated and centered {[}-T,T{]} intervals differ by \textbar Y\_v\textbar{} fixed, and the difference integrals are O\_\{U,X,v\}(\textbar Y\_v\textbar/T) by the large-u expansion. Nothing in that identity requires Y\_v be small or have a stable weak limit. It follows exactly that
+
+J\_N(F;U)=integral\_0\^{}infty E\_\{X,v\} F\_N{[}P\_Z(u)+P\_Z(-u)-2{]}du. (5)
+
+Unlike (4), (5) depends on no absolute marked conjugate field. The finite level average is the physical fixed-level operation averaged with the Lebesgue measure dz, not a change to the actual input or a phase chosen using origin data. The origin-dependent shift is used only as a change of integration variable in the generator. Equivalently dz is the symmetric Lévy measure dphi/(2 sin\textsuperscript{2}(phi/2)) on the reflection angle; (4) is the corresponding finite central jump generator on this class of smooth bounded rooted tests. No path-valued limit semigroup is asserted here.
+
+\subsubsection{3. Uniform integrable tail after gauge removal}
+
+Write H\_v(w)=sum\_i N w\_i c\_\{w,i\}, where w\_i=\textbar v\_i\textbar\textsuperscript{2} in any eigenbasis and c\_\{w,i\}=N\^{}-1(1+w lambda\_i)/(1-w lambda\_i). Re c\_\{w,i\} is the positive unfolded Poisson summand. Uniformly in the fixed set of probes,
+
+Re c\_\{w,i\} + \textbar Im(c\_\{w,i\}-c\_\{w\_0,i\})\textbar{} \textless= C Re c\_\{w\_0,i\}. (6)
+
+The positive-kernel comparability is direct. For the difference integrate the angular/height derivative of c along the fixed off-real unfolding probe path; the derivative is bounded by the positive Poisson kernel at comparable height, with same inverse-square tail. This is exactly the difference estimate used to screen the finite Burgers field. Thus max\_w \textbar Z(w)\textbar\textless=C R\_v with R\_v=sum\_i N w\_i Re c\_\{w\_0,i\}. For Haar, E\_v(Nw\_i)\^{}p\textless=p! for each integer p\textgreater=1 by the Dirichlet(1) formula. Fixed-degree balanced design accuracy superpolynomial in N gives the same uniform bounds (with a harmless constant) for the actual native short closed bridge state Y v\_0 for deterministic v\_0. Jensen with weights Re c\_\{w\_0,i\}/R\_N proves conditional E\_v R\_v\^{}p\textless= C\_p R\_N\^{}p, independently of any microscopic count moments. In particular
+
+E\_v max\_w\textbar Z(w)\textbar\textsuperscript{2} \textless= C R\_N\textsuperscript{2}. (7)
+
+Let W=max\_w\textbar Z(w)\textbar. On W\textless=\textbar u\textbar/2, write P\_Z(u) as a smooth rational function of t=1/u, each numerator \textbar1-tZ\textbar\textsuperscript{2} and denominator \textgreater=1/4 at all t in {[}-1/\textbar u\textbar,1/\textbar u\textbar{]}. Its second derivative there is bounded by C W\textsuperscript{2} (product derivative formula), hence \textbar P\_Z(u)+P\_Z(-u)-2\textbar\textless= C W\textsuperscript{2}/u\textsuperscript{2}. On the complementary event use (1) and Markov with (7). Multiplying by F\_N\textless=exp(-c R\_N), whose R\_N\textsuperscript{2}-weighted value is uniformly bounded, gives
+
+\textbar E\_\{X,v\} F\_N{[}P\_Z(u)+P\_Z(-u)-2{]}\textbar{} \textless= C/(1+u\textsuperscript{2}), (8)
+
+for all real u, all N, all starting spectra. The bounded-u bound again uses (1). The same domination holds for expectation of the absolute symmetric difference. This estimate uses no hypothesis about convergence, ergodic density, second counts, or tightness of the unsubtracted Hilbert field. In particular the unshifted large-level estimate need not be uniform: it is (5) after exact gauge translation that carries the uniform tail.
+
+\subsubsection{4. Weak-limit continuity without component density or intensity retention}
+
+Suppose the finite common-origin spectra converge weakly vaguely to a stationary law mu (mean intensity \textless=1). For random input spectra independent of marks, the same arguments apply after expectation. Attach independent mean-one exponential marks to every label of a mu configuration, including multiplicities. Fixed local marked joint convergence follows from the Haar Dirichlet finite moments, or the native design's identical uniform fixed-monomial limit: restrict to at most L labels in a fixed bounded window, apply uniform finite-label moment convergence, then send L-\textgreater infty by exact unit prelimit first-count tightness. Moment determinacy is that of independent exponentials. No first-count UI is needed for this bounded local-law argument. Integrable tails are controlled using the exact first root intensity and bounded auxiliary mean marks. For fixed probe list the unmarked positive-profile statistic F\_N and the finite vector Z converge jointly in law to F and Z given by the corresponding line formulas: Re H's are positive integrable Cauchy sums over marked labels, and Im(H-H\_0) sums have integrable inverse-square tails by (6); compact kernel convergence is the usual cot-to-line limit. None of these variables uses the omitted Y\_v. If the limiting realization is nonempty, its positive marked Cauchy fields are strictly positive. If empty, they and all centered differences are zero. At every fixed u\textgreater0, the rational expression F(P\_Z(u)+P\_Z(-u)-2) is continuous at the resulting vector almost surely: nonempty configurations have strictly positive imaginary denominators, and in the empty case all Z=0, for which u!=0 suffices. The finite bound from (1), or bounded clipping that fixes its actual range and hence its limit, permits expectation convergence at each u. Integrate with (8) to obtain the exact weak-limit generator formula
+
+J\_N(F;U\_N) -\textgreater{} J(F;mu):=integral\_0\^{}infty E\_\{mu,marks\} F{[}P\_Z(u)+P\_Z(-u)-2{]}du. (9)
+
+This functional depends only on the rooted weak law, even under escaped Hilbert gauge or lost first intensity. The same holds with the actual native bridge state replacing Haar. If a sequence of stationary laws mu\_j-\textgreater mu is realizable by suitable finite arrays, the right side is continuous for the same bounded-test/truncated-tail argument (the first intensities \textless=1, marks preserve these means, interlacing bound passes to each limit); alternatively diagonal realization and uniform finite estimates give the result. The vacuum contribution is exactly zero.
+
+\subsubsection{5. Exact one-ratio integral, and finite character eigenvalues}
+
+For a single ratio pair put Z\_C=a\_C+i b\_C, Z\_A=a\_A+i b\_A, b\_A\textgreater0. Translating u by a\_A and taking the symmetric PV, the difference rational function has odd part -2(a\_C-a\_A)u/(u\textsuperscript{2}+b\_A\textsuperscript{2}) and even part {[}(a\_C-a\_A)\^{}2+b\_C\textsuperscript{2}-b\_A\textsuperscript{2}{]}/(u\textsuperscript{2}+b\_A\textsuperscript{2}). Thus
+
+J(F;mu)=pi E F {[}(a\_C-a\_A)\^{}2+b\_C\textsuperscript{2}-b\_A\textsuperscript{2}{]}/b\_A =pi E F {[}2(b\_C-b\_A)+\textbar Z\_C-Z\_A\textbar\textsuperscript{2}/b\_A{]}. (10)
+
+In the vacuum set the expression is defined as zero. Comparability (6) makes its absolute value \textless=C F R\_v and integrable; this also follows from (8). This is a signed algebraic positive/linear balance: the second term is nonnegative, the first is signed. It is not pure nonnegative dissipation or an actual stationarity identity for the native map. For several ratios, one obtains the rational upper-half-plane residue sum after subtracting the 1/u odd term, or ordinary symmetric real integration; repeated probe denominators cause only higher order poles. No exact multi-ratio evaluation is presupposed.
+
+There is also a simple finite group diagonalization of the new jump generator. For any irreducible unitary representation rho of U(N), of dimension d, let W be the integer multiplicity-weighted character weights under diag(e\^{}\{i phi\},1,\ldots,1). Haar v conjugation of the reflector is central. Schur's lemma therefore gives eigenvalue (character ratio minus one) E{[}e\^{}\{i phi W\}-1{]} for the averaged update minus identity on each matrix coefficient. Symmetric cot-level integration, dz=dphi/(2 sin\textsuperscript{2}(phi/2)) with orientation reversed, yields
+
+generator eigenvalue = -2pi E\textbar W\textbar. (11)
+
+Indeed the imaginary term cancels under phi-\textgreater2pi-phi, and integral\_0\^{}\{2pi\}(1-cos(n phi))/(2sin\textsuperscript{2}(phi/2)) dphi=2pi \textbar n\textbar{} by the elementary finite Fejer identity (geometric-series squared magnitude). The fixed finite representation has finitely many integer weights, so linearity and PV are legitimate. Haar invariance for each reflector implies J(F;Sine\_2)=0 by finite Haar calibration, (9), and unchanged finite CUE eigenangle law; for a scaled sine process of intensity lambda\textgreater0 the line H fields scale by lambda (with probe heights and centers multiplied by lambda on scaling to the unit-density process), and a change of integration variable u/lambda multiplies the generator by lambda, so it vanishes there as well. This last assertion is about the line formula, including components whose intensity exceeds one, not a unit-root finite realization of that individual component. Formula (11) identifies positive decay rates in finite dimension for nontrivial charged weights; it is not the quadratic Casimir heat generator, nor a uniform microscopic contraction estimate.
+
+\subsubsection{6. Exact broad-Poisson jump entropy identity}
+
+For the unweighted positive density R=X\_h at one fixed height h\textgreater0 and bounded convex C\textsuperscript{2} Phi (in particular Phi(x)=exp(-D x)), the same gauge-free weak continuity proof applies to Phi(R): rank-one interlacing gives bounded density change, the marked Herglotz derivatives are controlled by the local marked density, and for Laplace Phi the same exponential damping covers large R. At finite N this gives the following exact identity, with h dimensionless as in §1. Since partial\_h log \textbar D\_U\textbar\textsuperscript{2} = R-1, equation (2) gives the density increment \ensuremath{\Delta}R=2 Re{[}-i partial\_h H\_v/(u-Z){]}, keeping the original unshifted z fixed during differentiation, then translating to u. If Z=a+i b, H\_v=b+i Y, this is
+
+\ensuremath{\Delta}R(u)=2{[}(partial\_h Y)(u-a)+b partial\_h b{]}/{[}(u-a)\^{}2+b\textsuperscript{2}{]}.
+
+Direct PV and ordinary square integration give
+
+PV integral \ensuremath{\Delta}R du=2pi partial\_h b, integral (\ensuremath{\Delta}R)\^{}2 du=2pi \textbar partial\_h H\_v\textbar\textsuperscript{2}/b.
+
+The last follows by the identical integrals of y\textsuperscript{2}/(y\textsuperscript{2}+b\textsuperscript{2})\textsuperscript{2} and b\textsuperscript{2}/(y\textsuperscript{2}+b\textsuperscript{2})\textsuperscript{2}, each pi/(2b); the mixed odd term vanishes. The signed derivative expectation of b over marks is partial\_h R for Haar (exact mean Nw=1). Decompose Phi(R+\ensuremath{\Delta}R)-Phi(R) into its linear term and nonnegative convex Taylor remainder. Consequently for Haar marks the exact finite relation is
+
+J\_N(Phi(X\_h);U)=2pi partial\_h E\_X Phi(X\_h) + E\_\{X,v\} integral\_R {[}Phi(R+\ensuremath{\Delta}R)-Phi(R)-Phi'(R)\ensuremath{\Delta}R{]}du. (12)
+
+The right remainder is nonnegative. It is absolutely integrable: \textbar partial\_h H\_v\textbar\textless=C b/h by each positive Poisson summand, so integral \ensuremath{\Delta}R\textsuperscript{2} du\textless=C b/h\textsuperscript{2}; average b is one, and Phi'\,' is bounded. The finite identity includes Phi(x)=x\textsuperscript{2} with the exact quadratic remainder; for unbounded Phi no weak passage is asserted absent moment control. In particular for bounded Laplace tests, stationarity of the new generator imposes the actual radial convex-entropy balance (12) with a nonnegative jump-production term. It need not be the same as the prior Dyson diffusion chain rule. Comparing the finite central charge-zero character rates, rank-one second-moment covariance gives E W\textsuperscript{2}=C\_2/{[}N(N+1){]} in the unnormalized Hilbert--Schmidt metric, whereas the microscopic Dyson rate is 2pi\textsuperscript{2} C\_2/N\textsuperscript{2}. Since integer \textbar W\textbar\textless=W\textsuperscript{2}, the new central decay rate 2pi E\textbar W\textbar{} is at most N/{[}pi(N+1){]} times that Dyson rate. No reverse comparison uniform over irreps is claimed.
+
+\textbf{Frontier and attribution.} The rank-one weighted interlacing, reflection equation and invariant sine law are prior: Najnudel--Virag, *The bead process for beta ensembles*, arXiv:1904.00848, equation (1) printed p.1 / PDF index 1 and Theorem 9 printed p.16 / PDF index 16 (locators already independently checked in the rank-one companion). Their far-field constant is prior. The new statement here is exact cot-level Lebesgue PV translation, positive damping uniform tail, gauge-free generator weak continuity (including nonunit density/lost mass), native fixed-design implementation, and explicit generator identities. If actual stationary weak-law constraints J(F;mu)=0 for the complete positive ratio hierarchy could be proved for the native pin and then identified, they would bypass the *fixed-level* far-gauge problem. Neither native stationarity nor a uniqueness law for this new generator is proved here; do not identify its vanishing with Dyson heat stationarity without an additional argument.
+
+
+% exact source 0cb663e4b58955f2ea6f9e5f054c858071b8eaf68f78098cae3e0109e62cb822
+\noindent\textbf{Exact audited companion proof.} \BgsSource{mathematics/fixed-map/gauge_free_cot_generator_scope_clarification.md}{Proof source.}\par
+\subsection{Scope clarification for cot-level generator §6}
+
+The exact source SHA \nolinkurl{0a9649e236d4f80b1ea80e8faf4cc3b8c27888fe8aa2d2ea4da36d1f3992256e} has a broad-Poisson jump-entropy paragraph (§6). Its stated global quadratic remainder domination invokes bounded Phi'`; thus the class of bounded convex C\textsuperscript{2} functions there is to be read with the additional hypothesis of bounded Phi'' for uniform/global domination. In passing to weak laws without intensity retention the claimed continuity is used for the bounded Laplace tests Phi(x)=exp(\ensuremath{\mathord{-}}Dx), D\textgreater0, which have bounded second derivative and the explicit exponential damping in the proof. At a fixed finite N the field lies in a compact interval and any C\textsuperscript{2} function on that interval has bounded Taylor remainder, so the exact finite identity itself is unaffected. No load-bearing ratio generator result in §§1--5, component conditioning, harmonic two-hole formula or scalar stationary uniqueness uses a broader Phi claim.
+
+
+% exact source 281fc13e566872cf452077689b1110ee031f5b488d2dbe802d4192273d4c9107
+\noindent\textbf{Exact audited companion proof.} \BgsSource{mathematics/fixed-map/gauge_free_levy_conditioning_on_component_density.md}{Proof source.}\par
+\subsection{Gauge-free rank-one generator stationarity disintegrates by ergodic-component intensity}
+
+Assume a realizable stationary rooted law mu (possibly nonergodic or losing intensity) obeys J(F;mu)=0 for all finite positive determinant-ratio product probes of the gauge-free cot generator. Let Lambda be its random ergodic-component intensity. Then for Law(Lambda)-almost every lambda, the conditional point law mu\_lambda satisfies the same generator stationarity for a countable determining probe family (and hence all strictly admissible fixed probes by local continuity). This conditions only on the scalar invariant density, not on the full ergodic component tag. It does not assert individual component stationarity among components sharing the same lambda, nor native stationarity. Coupled with the ergodic implication it separates the obstruction at the correct invariant-density level.
+
+\subsubsection{1. Broad positive ratio and its negligible integrated jump}
+
+In the line notation fix a\textgreater0, take F\_H=exp{[}- integral\_\{H-a\}\^{}\{H+a\} X\_h dh{]} for H\textgreater=2a+1, the normalized positive one-ratio at fixed center and contrast a. The broad Cauchy component averaging theorem gives X\_h-\textgreater Lambda in L1 as h-\textgreater infty for the stationary finite-intensity law; thus F\_H-\textgreater exp(-2a Lambda) in probability and Lp for every finite p, by positivity and boundedness. This is valid for lost input intensity and arbitrary lambda distribution with finite mean.
+
+For the same iid exponential marks used for the reflection, use b\_h=Re H\_v(h), and centered field Z\_h. The difference between the two probe fields satisfies \textbar Z\_\{H-a\}-Z\_\{H+a\}\textbar\textless=C(a/H)b\_\{H+a\}: for each positive Cauchy summand its analytic height derivative has magnitude \textless= its real part divided by height, and positive kernels are uniformly comparable over {[}H-a,H+a{]}. Gauge subtraction cancels in the difference. This estimate concerns line probes; finite circular heights at fixed H have the same usual derivative comparison. Put \ensuremath{\delta}=Z\_C-Z\_A, b=b\_A\textgreater0, write u\ensuremath{\mathord{-}}Re Z\_A=y after translating the level. Then
+
+P\_Z(u)-1 = {[}-2 Re(\ensuremath{\delta})y + \textbar \ensuremath{\delta}\textbar\textsuperscript{2} + 2b Im(\ensuremath{\delta}){]}/(y\textsuperscript{2}+b\textsuperscript{2}).
+
+The exact scalar PV integral gives B\_\{F\_H\}=pi F\_H{[}2 Im(\ensuremath{\delta})+\textbar \ensuremath{\delta}\textbar\textsuperscript{2}/b{]}, where B\_f=PV integral \ensuremath{\Delta}f dz as before. Thus
+
+\textbar B\_\{F\_H\}\textbar{} \textless= C(a/H) F\_H b. (1)
+
+Squared ordinary integration of the same numerator yields
+
+Q\_\{F\_H\}:=integral \textbar \ensuremath{\Delta}F\_H\textbar\textsuperscript{2} dz \textless= C (a/H)\textsuperscript{2} F\_H\textsuperscript{2} b. (2)
+
+Indeed the first numerator coefficient has magnitude \textless=C(a/H)b and the constant coefficient \textless=C(a/H)b\textsuperscript{2}. The cross odd integral vanishes, and integral y\textsuperscript{2}/(y\textsuperscript{2}+b\textsuperscript{2})\textsuperscript{2} = pi/(2b), integral 1/(y\textsuperscript{2}+b\textsuperscript{2})\textsuperscript{2} = pi/(2b\textsuperscript{3}). The shift from actual or canonical gauge is immaterial for PV or absolute square. In the vacuum component all variables and jumps vanish (continuous extension). The conditional marked b satisfies E b\textbar xi = X\_\{H+a\}, and its second moment \textless=2 X\_\{H+a\}\textsuperscript{2} by weighted Jensen and exponential moments. Moreover F\_H\textless=exp(-c a X\_\{H+a\}) by the same uniform kernel comparability. Hence (1)-(2) imply
+
+E\textbar B\_\{F\_H\}\textbar\textsuperscript{2}=O\_a(H\^{}-2), E Q\_\{F\_H\}=O\_a(H\^{}-2). (3)
+
+No local count second moment or absolute Hilbert field control is assumed.
+
+\subsubsection{2. Condition stationarity on Lambda via the generator product rule}
+
+No intrinsic absolute Hilbert field is needed here. Use the same marked input and one common reference gauge for the union of probes of f and F\_H. Their rational positive ratio update factors then multiply exactly; hence the product increment identity holds algebraically as a function of one common real level coordinate. Integrating the two linear terms can translate to each factor's own gauge by exact PV translation invariance, and the ordinary squared jump/cross integrals are translation invariant with the common shift. In the vacuum all increments are zero. The ordinary cross integral is absolutely integrable by Cauchy-Schwarz, with each Q finite in mean by the prior relative damping estimate. This proves the product identity directly for the limiting gauge-free formula, without assigning a physical fixed-level transition to an input that loses density.
+
+Assumption gives J(F\_H f;mu)=0 for each fixed H. Expand the pointwise product increment \ensuremath{\Delta}(F\_H f)=F\_H \ensuremath{\Delta}f+f \ensuremath{\Delta}F\_H+\ensuremath{\Delta}F\_H \ensuremath{\Delta}f, integrate in z, and average:
+
+0=E F\_H B\_f + E f B\_\{F\_H\} + E integral \ensuremath{\Delta}F\_H \ensuremath{\Delta}f dz.
+
+The last two terms tend to zero by (3), bounded f, and Cauchy-Schwarz on the squared jump integrals (E Q\_f\textless infty). The first tends to E exp(-2a Lambda) B\_f, because \textbar B\_f\textbar\textsuperscript{2} has bounded expectation by the earlier gauge-free L\textsuperscript{2} estimate, and F\_H converges boundedly in L\textsuperscript{2}. Thus for every a\textgreater0,
+
+E exp(-2a Lambda) B\_f=0. (4)
+
+The finite signed measure on lambda induced by B\_f and the density tag has zero Laplace transforms and hence vanishes. Conditional expectation therefore gives E{[}B\_f\textbar Lambda{]}=0 a.s. Since the conditional configuration law is stationary and finite-intensity for a.e. lambda, the gauge-free generator formula identifies this conditional quantity with J(f;mu\_lambda). Any possible lambda\textgreater1 conditional law need not be directly realizable at unit finite density: use the same exact line formula and its spatial scaling to the unit-density conditional law. For a countable determining family of f, intersect all full-probability sets. The generator is continuous in the probe parameters within compact strictly interior positive configurations by the rational field continuity, damping, and uniform integrable tail from the original J proof; hence the identity extends to the fixed admissible positive-product parameters. This proves the claimed conditioning.
+
+Important scope: this only deconvolves the component-intensity distribution. It does not prove that mu\_lambda is ergodic, nor that all different stationary ergodic components of the same lambda are individually invariant. The long spatial square implication of the separate source applies when an ergodic law is given. Native failure/success of J-stationarity remains unknown.
+
+
+% exact source 2eb463121ae9d135ac9688a04c92afa980c83c5bf8b128de6c5f815e8426572a
+\noindent\textbf{Exact audited companion proof.} \BgsSource{mathematics/fixed-map/gauge_free_levy_two_hole_harmonic_mean.md}{Proof source.}\par
+\subsection{Exact finite harmonic mean generator on the complete unmeasured two-hole residual}
+
+Let N\textgreater=2, S=\{0,\ldots,N\ensuremath{\mathord{-}}1\}. The cot-level gauge-free rank-one central generator J, with Haar complex unit vector and angular measure d\ensuremath{\varphi}/(2 sin\textsuperscript{2}(\ensuremath{\varphi}/2)), acts on a neutral irreducible character \ensuremath{\chi}\_A by \ensuremath{\mathord{-}}2\ensuremath{\pi} E\textbar W\textbar{} \ensuremath{\chi}\_A, where W is the first-coordinate integer weight under the dimension-normalized character distribution. This follows by central averaging and Fejér's identity; the odd principal-value part vanishes by neutrality. Here no ensemble is used for U itself. The angular normalization follows dz=\ensuremath{\mathord{-}}d\ensuremath{\varphi}/(2 sin\textsuperscript{2}(\ensuremath{\varphi}/2)) for z=cot(\ensuremath{\varphi}/2).
+
+\textbf{Exact theorem.} Every complete two-hole signed block E\_\{M,n\} of the original full positive ratio (M\textgreater n\textgreater=1, M\ensuremath{\mathord{-}}n\textless N) satisfies
+
+J E\_\{M,n\} = \ensuremath{\mathord{-}}4\ensuremath{\pi} Mn/{[}N(M+n){]} E\_\{M,n\}. (1)
+
+The formula is exact even in the low-clock seam and at arbitrary large total clock, not a termwise asymptotic.
+
+\subsubsection{1. Elementary branching calculation}
+
+For any strictly increasing integer N-set A the normalized character on diag(z,1,\ldots,1) equals
+
+f(z)=(N\ensuremath{\mathord{-}}1)!/(z\ensuremath{\mathord{-}}1)\^{}(N\ensuremath{\mathord{-}}1) sum\_\{a\ensuremath{\in}A\} z\^{}a / prod\_\{b\ensuremath{\in}A,b\ensuremath{\ne}a\}(a\ensuremath{\mathord{-}}b).
+
+Indeed expand the Weyl alternant in the first variable, conflate the other N\ensuremath{\mathord{-}}1 variables to 1, and divide by the dimension \ensuremath{\Delta}(A)/\ensuremath{\Delta}(S). The cofactor ratio is the signed reciprocal product displayed above; the ground-set sum equals (z\ensuremath{\mathord{-}}1)\^{}(N\ensuremath{\mathord{-}}1)/(N\ensuremath{\mathord{-}}1)! by the binomial theorem, fixing sign and normalization. This argument includes negative exponents (Laurent polynomials), and is valid by continuity at confluent roots. The coefficients f(z)=sum\_w P(W=w)z\^{}w are nonnegative and total one because the character is the trace of the unitary representation restricted to this coordinate subgroup. Neutrality of A gives E W=0, since the total weight is zero and permutation symmetry makes every coordinate's mean equal.
+
+Consequently g(z)=(f(z)\ensuremath{\mathord{-}}1)/(z\ensuremath{\mathord{-}}1)\^{}2 is a Laurent polynomial and E\textbar W\textbar=2{[}z\^{}\ensuremath{\mathord{-}}1{]}g(z). In fact expand (z\ensuremath{\mathord{-}}1)\^{}\ensuremath{\mathord{-}}2 at zero: the coefficient of z\^{}\ensuremath{\mathord{-}}1 contributed by z\^{}w for w\textless0 is \ensuremath{\mathord{-}}w; nonnegative powers contribute zero. Since E W=0 this proves the formula without singular integrals.
+
+Now let A=(S minus \{i,i+d\}) union \{i+M,i\ensuremath{\mathord{-}}n\}, with d=M\ensuremath{\mathord{-}}n in {[}1,N\ensuremath{\mathord{-}}1{]}, i+M\textgreater=N, i\ensuremath{\mathord{-}}n\textless0. There is exactly one negative exponent v=i\ensuremath{\mathord{-}}n=\ensuremath{\mathord{-}}D, D\textgreater=1. Therefore the only term relevant to {[}z\^{}\ensuremath{\mathord{-}}1{]}g is that exponent in the preceding alternant. The coefficient from z\^{}\ensuremath{\mathord{-}}D (z\ensuremath{\mathord{-}}1)\^{}\ensuremath{\mathord{-}}(N+1) is (\ensuremath{\mathord{-}}1)\^{}(N+1) binom(N+D\ensuremath{\mathord{-}}1,D\ensuremath{\mathord{-}}1). The denominator at v has sign (\ensuremath{\mathord{-}}1)\^{}(N\ensuremath{\mathord{-}}1), and its absolute value is
+
+(M+n) prod\_\{s=0\}\^{}\{N\ensuremath{\mathord{-}}1\}(D+s)/(nM),
+
+because the deleted two factors D+i and D+i+d are n and M, and the added upper exponent differs from v by M+n.~Thus cancellation of the rising factorial gives
+
+(N\ensuremath{\mathord{-}}1)! binom(N+D\ensuremath{\mathord{-}}1,D\ensuremath{\mathord{-}}1) nM /\\
+{[}(M+n) prod\_\{s=0\}\^{}\{N\ensuremath{\mathord{-}}1\}(D+s){]} = nM/{[}N(M+n){]}.
+
+Multiply by two and by \ensuremath{\mathord{-}}2\ensuremath{\pi} to obtain (1). The expression is independent of the two holes' translation i, so it survives the entire signed block without any absolute bound on the individual character amplitudes.
+
+\subsubsection{2. Exact joint spectral radial operator; anti-reciprocal grouping stays exact}
+
+Use the repository's complete positive-ratio expansion (\nolinkurl{native_full_positive_ratio_finite_hole_character_cancellation.md}, equation 4). Let a,b be positive with a\textless b, x=exp(\ensuremath{\mathord{-}}2b/N), y=exp(\ensuremath{\mathord{-}}2a/N), and write
+
+W\_N(a,b)=(Z\ensuremath{\mathord{-}}Z\_CUE,N)/(N\textsuperscript{2} k\_N)\\
+= N\^{}\ensuremath{\mathord{-}}2 sum\_\{M\textgreater n\textgreater=1,M\ensuremath{\mathord{-}}n\textless N\} E\_\{M,n\}(x\^{}M y\^{}n\ensuremath{\mathord{-}}y\^{}M x\^{}n).
+
+Every sum and radial derivative is absolutely convergent at fixed N: there are finitely many i and d, and Weyl dimensions grow polynomially in M+n for fixed N. Thus (1) gives the EXACT operator identity
+
+J W\_N(a,b) = \ensuremath{\mathord{-}}2\ensuremath{\pi} integral\_0\^{}\ensuremath{\infty} \ensuremath{\partial}a\ensuremath{\partial}b W\_N(a+t,b+t) dt,\\
+(\ensuremath{\partial}a+\ensuremath{\partial}b) J W\_N = 2\ensuremath{\pi} \ensuremath{\partial}a\ensuremath{\partial}b W\_N. (2)
+
+The mixed derivative factor is 4Mn/N\textsuperscript{2}, and integrating the translation gives N/{[}2(M+n){]}, hence there is no correction term. Equivalently, on each signed block the Dyson microscopic heat multiplier is exp(\ensuremath{\mathord{-}}c s Mn/N\textsuperscript{2}) in the corresponding conventional clock s and J is proportional to the diagonal resolvent of its generator. These two generators commute. Crucially, every exact signed cancellation obtained by complementing M and n is preserved: their multipliers are identical before and after the complement. No uncontrolled compact termwise error occurs.
+
+This also gives a finite exact cross-check on the line wave generator: since N\textsuperscript{2} k\_N tends to 4 a\textsuperscript{2}b\textsuperscript{2}/(b\textsuperscript{2}\ensuremath{\mathord{-}}a\textsuperscript{2}), the radial variables h=b\ensuremath{\mathord{-}}a, H=b+a have W\_N proportional in the limit to {[}(H\textsuperscript{2}\ensuremath{\mathord{-}}h\textsuperscript{2})\^{}(\ensuremath{\mathord{-}}2) (Z\ensuremath{\mathord{-}}Z\_CUE){]} times hH. This explains why a diagonal radial integration followed by a first derivative produces the radial wave operator in the line formula, but (2) alone is a finite identity and does not assume any convergence of differentiated native sums.
+
+\subsubsection{3. Native W6 implications and precise open seam}
+
+For the minimal clock p=n, maximal complementary clock q=M, the exact generator weight is 4\ensuremath{\pi} pq/{[}N(p+q){]}, bounded by 4\ensuremath{\pi} p/N. Thus the low-clock seam is linearly suppressed even when q is of order N; contrast with a plain bounded nonzero weight at p/N=0. In particular this exact multiplier preserves every W6 reflection grouping at the two-hole block level, and the full signed residual (not only a pointwise truncated character) transforms exactly by (2). The native projected primitive match converges to the finite Haar positive-ratio reference by TRACE2464; that reference is identically killed by a central generator acting on the Haar law. One must not differentiate its pointwise convergence without locally uniform analytic bounds, or assert term-by-term matching of its individual E blocks based only on the ratio theorem. The remaining unmatched signed expression still has all its original character coefficients, now with the explicit harmonic mean weight.
+
+The low-clock factor alone is not a native B bound: an arbitrary U can have \textbar p\_m/N\textbar{} of order one for many m, so a linearly vanishing weight is inadequate without a sum estimate. Likewise reflection symmetry only preserves the exact old cancellations; it does not force any additional cancellation between distinct blocks. The actual literal weighted sum, or a native bound on its zero-band defect, remains open. Formula (2) is an exact smooth signed transfer suitable for applying radial positivity or uniform analytic estimates; it does not itself solve J2.
+
+Classical context: Weyl alternants and one-coordinate branching are standard representation theory; the result here is the explicit finite harmonic mean specialisation and its use for all signed two-hole ratio coefficients. The proof does not rely on an external branching asymptotic or on a phase ensemble.
+
+
+% exact source dc2cc3be42f359d226dc7533d88b85926975e9f6cfeeb5ffe39b411748474d92
+\noindent\textbf{Exact audited companion proof.} \BgsSource{mathematics/fixed-map/gauge_free_levy_scalar_stationarity_by_exact_harmonic_mean.md}{Proof source.}\par
+\subsection{Scalar stationarity directly from the finite complementary-clock harmonic mean}
+
+This proof independently replaces the line marked Volterra calculation by an exact finite identity and distributional passage. It uses no differentiation of uncontrolled signed native sums.
+
+Let P be a stationary point-process law of finite mean intensity at most one, realized by finite N-label circular spectra under uniform microscopic rooting. Intensity losses are allowed. Let Lambda be its random ergodic-component intensity. On 0\textless a\textless b set h=b\ensuremath{\mathord{-}}a, H=b+a. Write Z\_N(a,b) for the normalized finite positive one-ratio expectation and Z for its line limit. Let Z\_\{0,N\} be the finite Haar analogue and Z\_0 its Sine2 line limit. For any fixed N\textgreater=2 the exact harmonic-mean identity from gauge\_free\_levy\_two\_hole\_harmonic\_mean.md gives
+
+(\ensuremath{\partial}a+\ensuremath{\partial}b) {[} J\_N Z\_N/(N\textsuperscript{2} k\_N) {]}\\
+= 2\ensuremath{\pi} \ensuremath{\partial}a\ensuremath{\partial}b {[}(Z\_N\ensuremath{\mathord{-}}Z\_\{0,N\})/(N\textsuperscript{2} k\_N){]},
+
+where J\_N is the symmetric cot-level rank-one generator and k\_N is the positive deterministic coefficient in the full ratio expansion. This identity is exact in all signed coefficients and uses J\_N Z\_\{0,N\}=0 since it is constant in U. Furthermore N\textsuperscript{2}k\_N\ensuremath{\to}k=4a\textsuperscript{2}b\textsuperscript{2}/(b\textsuperscript{2}\ensuremath{\mathord{-}}a\textsuperscript{2}) locally uniformly in the open wedge.
+
+The previously established forward weak ratio convergence and gauge-free generator continuity give pointwise Z\_N\ensuremath{\to}Z, J\_N Z\_N\ensuremath{\to}J Z, including when P loses intensity. For passing to distributions no holomorphic derivative estimate is needed. The ratio is bounded by one; the generator's fixed separated-height bounds on compact parameter sets follow from its uniform cot-level tail O(R\^{}\ensuremath{\mathord{-}}1) and bounded integrated center estimates, with constants controlled by strictly positive lower endpoint heights and bounded upper endpoints. These bounds are in gauge\_free\_cot\_level\_rank\_one\_levy\_generator.md. Therefore dominated convergence on the support of each compact smooth test function gives exactly
+
+(\ensuremath{\partial}a+\ensuremath{\partial}b) {[} J Z/k {]} = 2\ensuremath{\pi} \ensuremath{\partial}a\ensuremath{\partial}b W,\\
+W=(Z\ensuremath{\mathord{-}}Z\_0)/k. (1)
+
+Suppose J Z=0 for all a,b. Then \ensuremath{\partial}a\ensuremath{\partial}b W=0, distributionally. The ratio Z is classically smooth on separated positive heights by direct Poisson differentiation: locally, derivatives are bounded by polynomials in the positive Cauchy field, times a fixed exponential damping F\ensuremath{\le}exp(\ensuremath{\mathord{-}}c X\_h), and bounded geometric comparison among all nearby positive heights. Thus W is C\textsuperscript{2}; alternatively smooth locally with compact convolution and use the continuous function version of the mixed derivative identity. On the connected open wedge, \ensuremath{\partial}a W independent of b on b\textgreater a gives W=A(a)+B(b). As b\ensuremath{\downarrow}a at fixed a\textgreater0, 0\ensuremath{\le}Z,Z\_0\ensuremath{\le}1 and k\ensuremath{\to}\ensuremath{\infty} imply W\ensuremath{\to}0. Therefore B=\ensuremath{\mathord{-}}A and W=A(a)\ensuremath{\mathord{-}}A(b).
+
+The broad fixed-contrast boundary determines A uniquely: for fixed a\textgreater0 and b\ensuremath{\to}\ensuremath{\infty}, the stationary ergodic theorem for the positive normalized Cauchy field yields Z\ensuremath{\to}L(2a), where L(d)=E exp(\ensuremath{\mathord{-}}d Lambda). Similarly Z\_0\ensuremath{\to}exp(\ensuremath{\mathord{-}}2a). Since k\ensuremath{\to}4a\textsuperscript{2}, we have
+
+lim\_\{b\ensuremath{\to}\ensuremath{\infty}\} A(b) = A(a)\ensuremath{\mathord{-}}{[}L(2a)\ensuremath{\mathord{-}}exp(\ensuremath{\mathord{-}}2a){]}/(4a\textsuperscript{2}).
+
+This is a full real limit, so its value is independent of a. Subtracting these equations gives
+
+Z(a,b) = Z\_0(a,b)\\
++ {[}b\textsuperscript{2} (L(2a)\ensuremath{\mathord{-}}exp(\ensuremath{\mathord{-}}2a))\ensuremath{\mathord{-}}a\textsuperscript{2} (L(2b)\ensuremath{\mathord{-}}exp(\ensuremath{\mathord{-}}2b)){]}/(b\textsuperscript{2}\ensuremath{\mathord{-}}a\textsuperscript{2}).
+
+Finally the finite Haar benchmark is
+
+Z\_\{0,N\}=e\^{}(\ensuremath{\mathord{-}}2a){[}1+(A\ensuremath{\mathord{-}}C)\textsuperscript{2}(1\ensuremath{\mathord{-}}C\^{}(2N))/((1\ensuremath{\mathord{-}}A\textsuperscript{2})(1\ensuremath{\mathord{-}}C\textsuperscript{2})){]},\\
+A=e\^{}(\ensuremath{\mathord{-}}(b+a)/N), C=e\^{}(\ensuremath{\mathord{-}}(b\ensuremath{\mathord{-}}a)/N).
+
+Its limit simplifies to Z\_0=(b\textsuperscript{2}e\^{}(\ensuremath{\mathord{-}}2a)\ensuremath{\mathord{-}}a\textsuperscript{2}e\^{}(\ensuremath{\mathord{-}}2b))/(b\textsuperscript{2}\ensuremath{\mathord{-}}a\textsuperscript{2}), so the claimed exact uniqueness conclusion is
+
+Z(a,b) = {[}b\textsuperscript{2} L(2a)\ensuremath{\mathord{-}}a\textsuperscript{2} L(2b){]}/(b\textsuperscript{2}\ensuremath{\mathord{-}}a\textsuperscript{2}). (2)
+
+In h,H coordinates this is {[}(H+h)\textsuperscript{2}L(H\ensuremath{\mathord{-}}h)\ensuremath{\mathord{-}}(H\ensuremath{\mathord{-}}h)\textsuperscript{2}L(H+h){]}/(4hH). It equals the sine-intensity-mixture ratio by evaluating the finite Haar limit at scaled a,b and mixing over Lambda, including vacuum. No realization of each individual intensity\textgreater1 component is needed in this argument.
+
+For the factorial pair conclusion when E Lambda\textsuperscript{2}\textless infty, set the positive contrast integral S\_d=\ensuremath{\int}\_h\^{}\{h+d\} X\_r dr for fixed h. Exact E S\_d=d E Lambda, and 2(e\^{}(\ensuremath{\mathord{-}}S\_d)\ensuremath{\mathord{-}}1+S\_d)/d\textsuperscript{2}\ensuremath{\to}X\_h\textsuperscript{2}. Equality of ratio laws with a sine mixture gives the finite reference second moment; Fatou first proves finite E\_P X\_h\textsuperscript{2}, then dominated convergence using S\_d/d\ensuremath{\le}C X\_h proves equality. Positive Cauchy convolution identifies E X\_h\textsuperscript{2} with the Stieltjes transforms (on x\textsuperscript{2}) of the symmetric ordinary second-difference measure; uniqueness of these transforms by polynomial moments after weighting (1+x\textsuperscript{2})\^{}\ensuremath{\mathord{-}}1 gives equality of the pair measures after subtraction of the identical-label intensity atom. If stationarity is given for all positive ratio products, the separate component-density conditioning theorem yields scalar stationarity conditioned on Lambda, and the same argument applies conditionally even when E Lambda\textsuperscript{2}=infty.
+
+Equation (1) is also a direct exact validation of the radial wave operator in gauge\_free\_levy\_one\_ratio\_wave\_stationarity.md. Since k=(H\textsuperscript{2}\ensuremath{\mathord{-}}h\textsuperscript{2})\textsuperscript{2}/(4hH), W=4hH \ensuremath{\Delta}Z/(H\textsuperscript{2}\ensuremath{\mathord{-}}h\textsuperscript{2})\textsuperscript{2}, \ensuremath{\partial}a\ensuremath{\partial}b=\ensuremath{\partial}H\textsuperscript{2}\ensuremath{\mathord{-}}\ensuremath{\partial}h\textsuperscript{2}, and \ensuremath{\partial}a+\ensuremath{\partial}b=2\ensuremath{\partial}H. Differentiate that source's radial-wave formula with respect to H, using K\_H=\ensuremath{\mathord{-}}H Z/(H\textsuperscript{2}\ensuremath{\mathord{-}}h\textsuperscript{2})\textsuperscript{2}, and the two identities agree (subtract the Haar benchmark). The new proof does not require the marked Volterra tail or its integration boundary. It is an exact characterization of stationary scalar means, not a proof of native J stationarity or of higher-order laws.
+
+The conclusion is for realizable stationary laws of mean intensity at most one, as required for every native subsequential rooted weak law. No native pair uniform integrability or J2 evaluation follows merely from (2).
+
+
+% exact source 14b58bba8aa49f2ed1c499a840ad9f174c00be5be19988d252930481150b5cd5
+\noindent\textbf{BGS-TRACE-2613.} \BgsSource{mathematics/fixed-map/gauge_free_levy_compact_low_clock_cutoff.md}{Proof source.}\par
+\subsection{Complete smooth compact low-clock deletion by the exact complex broad-ratio generator bound}
+
+This strengthens the preceding real-shift smooth exponential union deletion to a genuinely compact smooth lower-clock cutoff of the actual signed two-hole W6 residual. It relies on exact analytic continuation with real contrast and complex broad midpoint, not on termwise absolute bounds or a signed Tauberian inference. It applies to every original deterministic unitary, including the native pin.
+
+\subsubsection{1. Uniform complex broad bound}
+
+Fix real a\textgreater0, complex b with Re b\ensuremath{\ge}3a. Put h=b\ensuremath{\mathord{-}}a,H=b+a, A=e\^{}\ensuremath{\mathord{-}}H/N,C=e\^{}\ensuremath{\mathord{-}}h/N, so \textbar A\textbar\textless\textbar C\textbar\textless1. The finite one-ratio F\_N is the analytic extension of the real positive ratio, including its prefactor e\^{}\ensuremath{\mathord{-}}2a. In the two opposite eigenangle factors let
+
+H\_v\^{}\ensuremath{\pm}(t)=\ensuremath{\sum}\_i w\_i (1+e\^{}\ensuremath{\mathord{-}}t/N \ensuremath{\lambda}\_i\^{}\ensuremath{\pm})/(1\ensuremath{\mathord{-}}e\^{}\ensuremath{\mathord{-}}t/N \ensuremath{\lambda}\_i\^{}\ensuremath{\pm}),
+
+where \ensuremath{\lambda}\_i\^{}+=eigenvalue times the common origin, \ensuremath{\lambda}\_i\^{}\ensuremath{\mathord{-}}=conj(\ensuremath{\lambda}\_i\^{}+), and w\_i=\textbar v\_i\textbar\textsuperscript{2}. The same definition with flat weights 1/N is H\_flat\^{}\ensuremath{\pm}. Both are positive-real Herglotz functions whenever Re t\textgreater0, also for complex t. The normalized ratio has the exact exponential formula
+
+F\_N=exp{[}\ensuremath{\mathord{-}}(1/2) \ensuremath{\int}\_h\^{}H (H\_flat\^{}+(t)+H\_flat\^{}\ensuremath{\mathord{-}}(t)) dt{]},
+
+where the path is the horizontal real length 2a segment at fixed Im b. Indeed differentiation of the logarithm of each determinant gives (H\_flat\^{}\ensuremath{\pm}\ensuremath{\mathord{-}}1)/2, the two constant terms cancel its normalization, and the logarithm is analytic with its branch fixed by the convergent disk series. Hence \textbf{\textbar F\_N\textbar\ensuremath{\le}1 for arbitrary Im b}. This uniform bound would not follow for a complex contrast a.
+
+Let \ensuremath{\zeta}=e\^{}\{i\ensuremath{\varphi}\} be the rank-one reflection angle, z=cot(\ensuremath{\varphi}/2). The determinant lemma gives the plus determinant multiplier (1\ensuremath{\mathord{-}}\ensuremath{\zeta})(H\_v\^{}+(t)+iz)/2, and the minus multiplier (1\ensuremath{\mathord{-}}\ensuremath{\zeta}\^{}\ensuremath{\mathord{-}}1)(H\_v\^{}\ensuremath{\mathord{-}}(t)\ensuremath{\mathord{-}}iz)/2; constants cancel in the ratio. Define pole positions z\_t\^{}+=iH\_v\^{}+(t), z\_t\^{}\ensuremath{\mathord{-}}=\ensuremath{\mathord{-}}iH\_v\^{}\ensuremath{\mathord{-}}(t), with their respective strictly positive/negative imaginary parts. Put \ensuremath{\delta}\_\ensuremath{\pm}=z\_h\^{}\ensuremath{\pm}\ensuremath{\mathord{-}}z\_H\^{}\ensuremath{\pm}. The exact complex ratio update factor is
+
+P(z)= {[}(z\ensuremath{\mathord{-}}z\_h\^{}+)(z\ensuremath{\mathord{-}}z\_h\^{}\ensuremath{\mathord{-}}){]}/{[}(z\ensuremath{\mathord{-}}z\_H\^{}+)(z\ensuremath{\mathord{-}}z\_H\^{}\ensuremath{\mathord{-}}){]}.
+
+Thus
+
+P(z)\ensuremath{\mathord{-}}1=\ensuremath{\mathord{-}}\ensuremath{\delta}\_+/(z\ensuremath{\mathord{-}}z\_H\^{}+)\ensuremath{\mathord{-}}\ensuremath{\delta}\_-/(z\ensuremath{\mathord{-}}z\_H\^{}\ensuremath{\mathord{-}})\\
++\ensuremath{\delta}\_+\ensuremath{\delta}\_-/{[}(z\ensuremath{\mathord{-}}z\_H\^{}+)(z\ensuremath{\mathord{-}}z\_H\^{}\ensuremath{\mathord{-}}){]}.
+
+The symmetric PV integral of (z\ensuremath{\mathord{-}}w)\^{}\ensuremath{\mathord{-}}1 is i\ensuremath{\pi} sign(Im w) by integrating its real and imaginary parts; the absolutely integrable cross denominator has integral 2\ensuremath{\pi} i/(z\_H\^{}+\ensuremath{\mathord{-}}z\_H\^{}\ensuremath{\mathord{-}}) by partial fractions. If b\_\ensuremath{\pm}=Re H\_v\^{}\ensuremath{\pm}(H), the pole distance is at least b\_++b\_-\textgreater0. For finite N all fields are uniformly bounded in the eigenangles, marks and origin at the fixed complex heights, with a strictly positive lower bound on each b\_\ensuremath{\pm}; symmetric integration and expectations interchange by finite O\_N(z\^{}\ensuremath{\mathord{-}}2) symmetric tails. Consequently
+
+\textbar J Z\_N(a,b)\textbar{} \ensuremath{\le} \ensuremath{\pi} E \textbar F\_N\textbar{}\\
+{[} \textbar \ensuremath{\delta}\_+\textbar+\textbar \ensuremath{\delta}\_-\textbar{} + 2\textbar \ensuremath{\delta}\_+\ensuremath{\delta}\_-\textbar/(b\_++b\_-) {]}. (1)
+
+The exact derivative bound at complex t is \textbar\ensuremath{\partial}\_t H\_v\^{}\ensuremath{\pm}(t)\textbar\ensuremath{\le}Re H\_v\^{}\ensuremath{\pm}(t)/(Re t), because the ratio for each summand is 1/{[}N sinh(Re t/N){]}. Along the horizontal segment, integrating its real logarithmic derivative and then its complex derivative gives
+
+\textbar \ensuremath{\delta}\_\ensuremath{\pm}\textbar\ensuremath{\le}(2a/(Re b\ensuremath{\mathord{-}}a)) b\_\ensuremath{\pm}.
+
+Moreover E\_origin b\_\ensuremath{\pm}=1 for every mark v, even at complex H: the imaginary part of H merely translates the relevant angle. Inserting in (1), and bounding b\_+b\_-/(b\_++b\_-)\ensuremath{\le}min(b\_+,b\_-), gives \textbar J Z\_N(a,b)\textbar\ensuremath{\le}C a/Re b with an absolute C. No lower bound on eigenvalue spacings, count moments, or absolute Hilbert gauge is used.
+
+The exact finite two-hole identity analytically continues to this half-plane in b by both sides' holomorphy (absolute finite-N character series and no disk determinant denominator zeros); Haar term independent of U is killed by J. In the prefactor put x=e\^{}\ensuremath{\mathord{-}}2b/N. Then
+
+k\_N=4 sinh\textsuperscript{2}(a/N) (1\ensuremath{\mathord{-}}x)\textsuperscript{2}/{[}(1\ensuremath{\mathord{-}}xe\^{}\ensuremath{\mathord{-}}2a/N)(1\ensuremath{\mathord{-}}xe\^{}2a/N){]}.
+
+For t=2a/N\textgreater0 and Re b\ensuremath{\ge}3a, \textbar x\textbar\ensuremath{\le}e\^{}\ensuremath{\mathord{-}}3t, so
+
+\textbar x\textbar(e\^{}t\ensuremath{\mathord{-}}1)/\textbar1\ensuremath{\mathord{-}}x\textbar{} \ensuremath{\le} (e\^{}t\ensuremath{\mathord{-}}1)/(e\^{}(3t)\ensuremath{\mathord{-}}1) \ensuremath{\le}1/3.
+
+The numerator for e\^{}\ensuremath{\mathord{-}}t is no larger. Each denominator factor has absolute value \ensuremath{\le}(4/3)\textbar1\ensuremath{\mathord{-}}x\textbar. Therefore \textbar N\textsuperscript{2} k\_N\textbar\ensuremath{\ge}(9/4)a\textsuperscript{2}, all N and all Im b. We have proved the uniform \textbf{complex broad bound}
+
+\textbar J W\_N(a,b)\textbar{} \ensuremath{\le} C/(a Re b), a\textgreater0 real, Re b\ensuremath{\ge}3a, Im b arbitrary. (2)
+
+The complete normalized signed wedge W\_N extends by its convergent series to Re a,Re b\textgreater0 and stays antisymmetric, so (2) also applies with the two arguments exchanged.
+
+\subsubsection{2. Exact compact lower-clock extraction}
+
+Take a fixed smooth real cutoff \ensuremath{\psi} on R, compactly supported, with \ensuremath{\psi}=1 near zero and \ensuremath{\psi}=0 on {[}R,infty) for a fixed R\textgreater0 (the negative-side extension is arbitrary). Let g(y)=e\^{}(2y) \ensuremath{\psi}(y), also smooth compact support, and use g(y)=(2\ensuremath{\pi})\^{}\ensuremath{\mathord{-}}1\ensuremath{\int} g\_hat(t)e\^{}(ity)dt with integrable g\_hat.
+
+For L\textgreater0 set s(t)=L\ensuremath{\mathord{-}}itL/2. Then for each positive integer j,
+
+\ensuremath{\psi}(Lj/N)=(2\ensuremath{\pi})\^{}\ensuremath{\mathord{-}}1 \ensuremath{\int} g\_hat(t) exp(\ensuremath{\mathord{-}}2 s(t) j/N) dt.
+
+The exact wedge-shift identity from the real low-union theorem also holds for complex shifts. Thus the complete signed J-weighted series with symmetric multiplier \ensuremath{\psi}(Ln/N)+\ensuremath{\psi}(LM/N) equals exactly
+
+(2\ensuremath{\pi})\^{}\ensuremath{\mathord{-}}1 \ensuremath{\int} g\_hat(t)\\
+{[}J W\_N(a+s(t),b)+J W\_N(a,b+s(t)){]} dt. (3)
+
+For each fixed N, exchanging sums and integral is justified by absolute character convergence with strictly positive real radial shifts L and integrable g\_hat (the imaginary parts contribute unit modulus). For fixed original real 0\textless a\textless b and sufficiently large L, swap the first term's arguments and apply (2) to each; all estimates are uniform t. Therefore the absolute value of (3) is bounded by
+
+C \textbar\textbar g\_hat\textbar\textbar\_1 (1/a+1/b) / L.
+
+Most importantly every \textbf{nonempty actual exterior block} E\_\{M,n\} has M+n\ensuremath{\ge}N+1: its hole index obeys i+M\ensuremath{\ge}N and i\ensuremath{\le}n\ensuremath{\mathord{-}}1. Since M\textgreater n, necessarily M\textgreater N/2. Thus for L\textgreater2R, \ensuremath{\psi}(LM/N)=0 identically on every contributing character, not just approximately. We obtain the genuine compact lower-clock bound
+
+\textbar{} N\^{}\ensuremath{\mathord{-}}2 \ensuremath{\sum}\_\{M\textgreater n\textgreater=1,M\ensuremath{\mathord{-}}n\textless N\}\\
+{[}\ensuremath{\mathord{-}}4\ensuremath{\pi} Mn/(N(M+n)){]} E\_\{M,n\}\\
+{[}exp(\ensuremath{\mathord{-}}2(bM+an)/N)\ensuremath{\mathord{-}}exp(\ensuremath{\mathord{-}}2(aM+bn)/N){]} \ensuremath{\psi}(Ln/N) \textbar{}\\
+\ensuremath{\le} C\_\ensuremath{\psi} (1/a+1/b)/L. (4)
+
+Here \ensuremath{\psi}(Ln/N) vanishes exactly for n\ensuremath{\ge}RN/L and equals one for n sufficiently below N/L. The compact smooth low-clock contribution can therefore be deleted uniformly in the \textbf{entire signed} central generator equation. Unlike the prior exponential filter no terms from higher n are retained in the deleted subtotal. This leaves a genuine positive lower bound n/N\ensuremath{\ge}c/L in the retained smooth sum, while M/N\ensuremath{\ge}1/2 was exact already.
+
+\subsubsection{3. Scope}
+
+This is a uniform theorem for every original finite deterministic spectrum and consequently a real signed low-seam estimate for the actual unmarked physical W6/positive-ratio residual, not an absolute variation estimate or an ensemble replacement. A discontinuous hard-cut indicator has not been justified, and raw unheated B is not controlled by this signed cancellation. The remaining both-positive microscopic complementary-clock native generator sum still needs a physical cancellation mechanism. The proof uses the exact finite J residue and harmonic mean, retaining all original signed character coefficients.
+
+
+% exact source c8d8df16b51aa4ab9153040ace1ec654978eb5105a9d69c6d63fe1a8aa7ddb4e
+\noindent\textbf{Exact audited companion proof.} \BgsSource{mathematics/fixed-map/gauge_free_levy_compact_two_clock_localization.md}{Proof source.}\par
+\subsection{Exact signed compact two-clock localization of the complete microscopic Lévy equation}
+
+For every original finite deterministic spectrum (all N\ensuremath{\ge}2) the complete signed one-ratio gauge-free central generator residual can be localized, with arbitrarily small dimension-uniform error, to a genuinely compact subset of positive complementary clocks n/N,M/N. This combines the preceding exact compact low-clock bound with a new exponential high-clock deletion. The proof uses uniform complex bounds on each radial variable separately, an exact Fourier inversion of smooth cutoffs, and no absolute amplitude estimate. In particular it applies unchanged to the original literal BGS operator. The remaining compact central signed amplitudes are not evaluated.
+
+\subsubsection{1. Both complex one-variable bounds}
+
+For fixed real 0\textless a\textless b let W\_N be the complete normalized signed wedge with generator multiplier \ensuremath{\mathord{-}}4\ensuremath{\pi}Mn/{[}N(M+n){]}, from the exact finite two-hole identity. It is holomorphic for Re a,Re b\textgreater0 by its absolute finite-N character series, antisymmetric on exchange, and zero on the diagonal. Its ratio representation W\_N=(Z\_N\ensuremath{\mathord{-}}Z\_Haar,N)/(N\textsuperscript{2}k\_N) holds on 0\textless Re a\textless Re b by analytic continuation in either single variable with the other real.
+
+There is a useful exact hyperbolic identity for the complex normalization:
+
+k\_N = 4 sinh\textsuperscript{2}(a/N) sinh\textsuperscript{2}(b/N) /\\
+{[}sinh\textsuperscript{2}(b/N)\ensuremath{\mathord{-}}sinh\textsuperscript{2}(a/N){]},
+
+obtained from the original A=e\^{}\ensuremath{\mathord{-}}(b+a)/N,C=e\^{}\ensuremath{\mathord{-}}(b\ensuremath{\mathord{-}}a)/N and sinh(b+a)sinh(b\ensuremath{\mathord{-}}a)=sinh\textsuperscript{2}b\ensuremath{\mathord{-}}sinh\textsuperscript{2}a. Consequently
+
+1/(N\textsuperscript{2}k\_N) = {[}csch\textsuperscript{2}(a/N)\ensuremath{\mathord{-}}csch\textsuperscript{2}(b/N){]}/(4N\textsuperscript{2}),
+
+and using \textbar sinh(x+iy)\textbar\textsuperscript{2}=sinh\textsuperscript{2}x+sin\textsuperscript{2}y,
+
+\textbar1/(N\textsuperscript{2}k\_N)\textbar{} \ensuremath{\le} {[}(Re a)\^{}\ensuremath{\mathord{-}}2+(Re b)\^{}\ensuremath{\mathord{-}}2{]}/4. (1)
+
+The reciprocal extends holomorphically when sinh\textsuperscript{2}(a/N)=sinh\textsuperscript{2}(b/N), with a zero there. On the actual wedge 0\textless Re a\textless Re b, A,C are strictly inside the disk and the ratio identity has no pole. The signed series supplies its own antisymmetric continuation if the arguments cross; no division by a diagonal singularity is used below.
+
+The compact-low theorem already proved \textbar JZ\_N(a,b)\textbar{} uniformly bounded in Im b for a real\textgreater0 and fixed Re b\textgreater a, indeed O(a/Re b) when Re b\ensuremath{\ge}3a. Its direct Herglotz pole proof works at any strictly separated positive real margins, with constants depending on those margins (the differences are bounded by 2a/(Re b\ensuremath{\mathord{-}}a) times the denominator positive fields). In conjunction with (1), this gives the first one-complex-variable bound.
+
+We now prove the second bound, for \textbf{complex a and real b}, with r=Re a\ensuremath{\in}(0,b), t=Im a, h=b\ensuremath{\mathord{-}}a,H=b+a. The two radial phases of A,C are opposite: A=A\_0 e\^{}\ensuremath{\mathord{-}}it/N, C=C\_0 e\^{}it/N with A\_0=e\^{}\ensuremath{\mathord{-}}(b+r)/N, C\_0=e\^{}\ensuremath{\mathord{-}}(b\ensuremath{\mathord{-}}r)/N, 0\textless A\_0\textless C\_0\textless1. In the ratio's absolute value pair the numerator plus factor with the denominator minus factor, and vice versa, since \ensuremath{\lambda}\_i\^{}- is the conjugate of \ensuremath{\lambda}\_i\^{}+. Each modulus square ratio becomes a usual real-radius comparison at the same shifted angle:
+
+\textbar1\ensuremath{\mathord{-}}C\_0 e\^{}i\ensuremath{\theta}\textbar\textsuperscript{2} / \textbar1\ensuremath{\mathord{-}}A\_0 e\^{}i\ensuremath{\theta}\textbar\textsuperscript{2} \ensuremath{\le} C\_0/A\_0.
+
+This is elementary since (C\_0/A\_0)\textbar1\ensuremath{\mathord{-}}A\_0 e\^{}i\ensuremath{\theta}\textbar\textsuperscript{2}\ensuremath{\mathord{-}}\textbar1\ensuremath{\mathord{-}}C\_0 e\^{}i\ensuremath{\theta}\textbar\textsuperscript{2}=(C\_0\ensuremath{\mathord{-}}A\_0)(1/A\_0\ensuremath{\mathord{-}}C\_0)\textgreater0. The product of the two unsquared ratios for one label is therefore \ensuremath{\le}C\_0/A\_0=e\^{}(2r/N). The normalized factor e\^{}\ensuremath{\mathord{-}}2a gives the exact \textbar F\_N\textbar\ensuremath{\le}1 for arbitrary t.
+
+Use the same finite marked Herglotz fields and upper/lower poles z\_t\^{}\ensuremath{\pm}=\ensuremath{\pm}i H\_v\^{}\ensuremath{\pm}(t) as in the compact-low source (here the subscript t in a field denotes the complex height, not Im a). The ratio update P(z) is the same rational product with numerator poles z\_h\^{}+,z\_h\^{}- and denominator poles z\_H\^{}+,z\_H\^{}-. Crucially \textbf{swap the two numerator assignments}, which does not change P: put
+
+\ensuremath{\delta}\_+\textquotesingle=z\_h\^{}\ensuremath{\mathord{-}}\ensuremath{\mathord{-}}z\_H\^{}+, \ensuremath{\delta}\_-\textquotesingle=z\_h\^{}+\ensuremath{\mathord{-}}z\_H\^{}-.
+
+The opposite angular phases imply z\_h\^{}\ensuremath{\mathord{-}} differs from conjugate(z\_H\^{}+) only by the real radial change from b+r to b\ensuremath{\mathord{-}}r at exactly the same angle and positive weights; likewise z\_h\^{}+ differs from conjugate(z\_H\^{}\ensuremath{\mathord{-}}) by that real radial change. The derivative estimate \textbar\ensuremath{\partial}\_u H\_v\^{}\ensuremath{\pm}(u)\textbar\ensuremath{\le}Re H\_v\^{}\ensuremath{\pm}(u)/Re u, integrated along the real radial segment, gives
+
+\textbar z\_h\^{}\ensuremath{\mathord{-}}\ensuremath{\mathord{-}}conj(z\_H\^{}+)\textbar\ensuremath{\le}{[}2r/(b\ensuremath{\mathord{-}}r){]} b\_+,\\
+\textbar z\_h\^{}+\ensuremath{\mathord{-}}conj(z\_H\^{}-)\textbar\ensuremath{\le}{[}2r/(b\ensuremath{\mathord{-}}r){]} b\_-,
+
+where b\_\ensuremath{\pm}=Re H\_v\^{}\ensuremath{\pm}(H)\textgreater0. Subtracting the unswapped denominator adds the pure imaginary conjugation difference of modulus 2b\_\ensuremath{\pm}. Hence
+
+\textbar \ensuremath{\delta}\_\ensuremath{\pm}\textquotesingle\textbar\ensuremath{\le}{[}2+2r/(b\ensuremath{\mathord{-}}r){]} b\_\ensuremath{\pm}.
+
+The two-pole PV formula applies to any assignment of numerator poles; their assigned \ensuremath{\delta}'\_\ensuremath{\pm} now obey the favorable bound even when Im a is arbitrarily large. In detail the PV integral of P\ensuremath{\mathord{-}}1 is \ensuremath{\mathord{-}}i\ensuremath{\pi}\ensuremath{\delta}'\_+ + i\ensuremath{\pi}\ensuremath{\delta}'\_- + 2\ensuremath{\pi} i \ensuremath{\delta}'\_+\ensuremath{\delta}'\_\ensuremath{\mathord{-}}/(z\_H\^{}+\ensuremath{\mathord{-}}z\_H\^{}-), whose modulus is at most \ensuremath{\pi}{[}\textbar \ensuremath{\delta}'\_+\textbar+\textbar \ensuremath{\delta}'\_-\textbar+2\textbar \ensuremath{\delta}'\_+\ensuremath{\delta}'\_-\textbar/(b\_++b\_-){]}. Multiply by \textbar F\_N\textbar\ensuremath{\le}1 and average (each E\_origin b\_\ensuremath{\pm}=1), bounding the cross ratio by min(b\_+,b\_-). This proves \textbar J Z\_N(a,b)\textbar\ensuremath{\le}C\_\{r,b\} independent of N, all eigenvalues, and Im a. Again (1) gives the desired bound for J W\_N.
+
+Together we have established:
+
+sup\_\{N,U,\ensuremath{\tau}\ensuremath{\in}R\} ( \textbar J W\_N(a+i\ensuremath{\tau},b)\textbar{} + \textbar J W\_N(a,b+i\ensuremath{\tau})\textbar{} )\\
+\ensuremath{\le} C\_\{a,b\} for every fixed real 0\textless a\textless b. (2)
+
+The same proof is uniform on compact strictly interior positive real margins. No positivity assertion for both variables simultaneously complex is made or needed.
+
+\subsubsection{2. Smooth exponential-error high-clock deletion}
+
+Choose a fixed smooth cutoff \ensuremath{\psi}\_H with 0\ensuremath{\le}\ensuremath{\psi}\_H\ensuremath{\le}1 on {[}0,infty), \ensuremath{\psi}\_H=1 on {[}0,1{]}, \ensuremath{\psi}\_H=0 on {[}2,infty). For R\ensuremath{\ge}1 define \ensuremath{\chi}\_R(x)=1\ensuremath{\mathord{-}}\ensuremath{\psi}\_H(x/R) for x\ensuremath{\ge}0 and \ensuremath{\chi}\_R=0 for x\textless0 (smooth since it vanishes on a neighborhood of zero). Fix c\textgreater0 so small that c\textless a and c\textless b\ensuremath{\mathord{-}}a. Define g\_R(x)=e\^{}\ensuremath{\mathord{-}}2cx \ensuremath{\chi}\_R(x) on the real axis. It is smooth, supported in {[}R,infty), and rapidly decaying. With Fourier convention g\_R(x)=(2\ensuremath{\pi})\^{}\ensuremath{\mathord{-}}1\ensuremath{\int} g\_hat\_R(t)e\^{}itx dt, direct differentiation and integration give
+
+\textbar\textbar g\_R\textbar\textbar\_1 + \textbar\textbar g\_R\textquotesingle\textquotesingle\textbar\textbar\_1 \ensuremath{\le} C\_c e\^{}\ensuremath{\mathord{-}}2cR,\\
+\textbar\textbar g\_hat\_R\textbar\textbar\_1 \ensuremath{\le} 2\textbar\textbar g\_R\textbar\textbar\_1+2\textbar\textbar g\_R\textquotesingle\textquotesingle\textbar\textbar\_1\\
+\ensuremath{\le} C\_c e\^{}\ensuremath{\mathord{-}}2cR. (3)
+
+Indeed \textbar g\_hat\_R(t)\textbar\ensuremath{\le}\textbar\textbar g\_R\textbar\textbar\_1, and integrating by parts twice gives \ensuremath{\le}\textbar\textbar g\_R'\,'\textbar\textbar\_1/t\textsuperscript{2}. For the derivatives of \ensuremath{\chi}\_R, each factor R\^{}\ensuremath{\mathord{-}}1 or R\^{}\ensuremath{\mathord{-}}2 is bounded by one and the support is still x\ensuremath{\ge}R.
+
+For the complex shift s(t)=\ensuremath{\mathord{-}}c\ensuremath{\mathord{-}}it/2,
+
+\ensuremath{\chi}\_R(j/N)=(2\ensuremath{\pi})\^{}\ensuremath{\mathord{-}}1\ensuremath{\int} g\_hat\_R(t) exp(\ensuremath{\mathord{-}}2 s(t) j/N) dt.
+
+The exact symmetric wedge shift identity then inserts \ensuremath{\chi}\_R(M/N)+\ensuremath{\chi}\_R(n/N) into the complete J series by
+
+(2\ensuremath{\pi})\^{}\ensuremath{\mathord{-}}1 \ensuremath{\int} g\_hat\_R(t)\\
+{[}J W\_N(a+s(t),b)+J W\_N(a,b+s(t)){]}dt. (4)
+
+Both real shifted margins a\ensuremath{\mathord{-}}c,b\ensuremath{\mathord{-}}c are positive and still strictly ordered against the unshifted other argument by the choice of c.~Thus each integrand is uniformly bounded in t,N,U by (2), and absolute fixed-N character convergence justifies exchanging Fourier integration and sum. Equations (3),(4) prove that the *entire signed high-clock subtotal with symmetric multiplier (\ensuremath{\chi}\_R(M/N)+\ensuremath{\chi}\_R(n/N))/2 is O\_\{a,b,\ensuremath{\psi}\_H\}(e\^{}\ensuremath{\mathord{-}}2cR)*, including all arbitrarily large clock sectors. This is not a bound on total absolute character variation.
+
+Its complementary retained weight
+
+P\_R(M,n)={[}\ensuremath{\psi}\_H(M/(RN))+\ensuremath{\psi}\_H(n/(RN)){]}/2
+
+equals one when both clocks divided by N are at most R, and vanishes when both are at least 2R. Since 0\textless M\ensuremath{\mathord{-}}n\textless N, it vanishes whenever M/N\ensuremath{\ge}2R+1. Therefore this is a genuinely compact smooth high-clock cutoff.
+
+\subsubsection{3. Combined genuinely compact complementary-clock localization}
+
+Take another fixed smooth bump \ensuremath{\psi}\_L with 0\ensuremath{\le}\ensuremath{\psi}\_L\ensuremath{\le}1 on nonnegative arguments, \ensuremath{\psi}\_L=1 near zero, and \ensuremath{\psi}\_L=0 for x\ensuremath{\ge}d\_0 (some fixed d\_0\textgreater0). The preceding compact-low theorem proves that inserting \ensuremath{\psi}\_L(L n/N) into the complete J series costs O\_\{a,b,\ensuremath{\psi}\_L\}(1/L), uniformly arbitrary finite spectra, for L sufficiently large. Choose L\textgreater d\_0 and R\textgreater2. Whenever \ensuremath{\psi}\_L(L n/N) is nonzero, n/N\textless d\_0/L\textless1 and M/N\textless n/N+1\textless2\textless R, hence P\_R(M,n)=1 exactly. Thus the product localization
+
+P\_\{L,R\}(M,n)={[}1\ensuremath{\mathord{-}}\ensuremath{\psi}\_L(L n/N){]} P\_R(M,n)
+
+equals 1\ensuremath{\mathord{-}}\ensuremath{\psi}\_L(L n/N)\ensuremath{\mathord{-}}{[}\ensuremath{\chi}\_R(M/N)+\ensuremath{\chi}\_R(n/N){]}/2 on all actually contributing edges. The two deletion weights have disjoint support and there is no cross-error. The entire signed J series consequently obeys the uniform estimate
+
+\textbar{} J W\_N(a,b) \ensuremath{\mathord{-}} (J W\_N(a,b) with weight P\_\{L,R\}) \textbar{}\\
+\ensuremath{\le} C\_\{a,b,\ensuremath{\psi}\_L\}/L + C\_\{a,b,\ensuremath{\psi}\_H\} e\^{}\ensuremath{\mathord{-}}2cR. (5)
+
+The retained weight is zero for n/N sufficiently small (less than a fixed positive multiple of 1/L), zero for M/N\ensuremath{\ge}2R+1, and lies in {[}0,1{]}. It is a true compact localization away from zero in the complementary clocks, with fixed L,R before any dimension limit.
+
+For the literal U\_N, to prove one-ratio J stationarity it is therefore sufficient to control only these compact positive-clock signed residuals (with arbitrarily large L,R chosen dimension-first), with no separate unbounded-clock tail or low-clock J estimate. Actual native cancellation in that compact region is still missing, and the unweighted raw zero-band slope B or the original canonical J\textsubscript{2} are not bounded by (5) alone. All conclusions preserve the exact unmeasured original W6 coefficients and require no ensemble replacement or absolute-amplitude dominance.
+
+
+\endgroup

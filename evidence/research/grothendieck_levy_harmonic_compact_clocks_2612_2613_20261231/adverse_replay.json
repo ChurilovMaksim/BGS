@@ -1,0 +1,77 @@
+{
+  "scope": "Fresh independently selected false scientific mutations rejected at substantive finite checks; these are finite guards only.",
+  "results": [
+    {
+      "tag": "wrong-Hilbert-gauge-translation",
+      "path": "computations/verification/verify_groth_gaugefree_levy_verify_gauge_free_cot_generator.py",
+      "original_sha256": "c05684be25b55f5ef965a8838dc976e3320652122423884b0da4bf6907e11703",
+      "mutant_sha256": "b4a77bb3422fb2461c788dd46ea05b8b74218f7f1c56e637d417ed20bf9ebcc0",
+      "old": "actual - multi(level + Y)",
+      "new": "actual - multi(level - Y)",
+      "expected_failure": "original finite predicate failed at line 54",
+      "returncode": 1,
+      "output_tail": "Traceback (most recent call last):\n  File \"/tmp/tmp3y66qj5v/verify_groth_gaugefree_levy_verify_gauge_free_cot_generator.py\", line 72, in <module>\n    raise RuntimeError('original finite predicate failed at line 54')\nRuntimeError: original finite predicate failed at line 54\n",
+      "status": "PASS"
+    },
+    {
+      "tag": "wrong-complementary-harmonic-denominator",
+      "path": "computations/verification/verify_groth_gaugefree_levy_verify_gauge_free_two_hole_harmonic_mean.py",
+      "original_sha256": "f764786186d77f4c562cd0c0dd5087052e73249713cdfe2bee438ea47c0ecf1b",
+      "mutant_sha256": "fe4a1b6539b2be25d3ecc8dddc9dbbfabeb2ad0f41c204c135e40aa9cdb2bf36",
+      "old": "expect = F(2 * M * n, N * (M + n))",
+      "new": "expect = F(2 * M * n, N * (M + n + 1))",
+      "expected_failure": "original finite predicate failed at line 27",
+      "returncode": 1,
+      "output_tail": "Traceback (most recent call last):\n  File \"/tmp/tmp7hiycbmn/verify_groth_gaugefree_levy_verify_gauge_free_two_hole_harmonic_mean.py\", line 37, in <module>\n    raise RuntimeError('original finite predicate failed at line 27')\nRuntimeError: original finite predicate failed at line 27\n",
+      "status": "PASS"
+    },
+    {
+      "tag": "wrong-radial-wave-coefficient",
+      "path": "computations/verification/verify_groth_gaugefree_levy_verify_gauge_free_wave_stationarity.py",
+      "original_sha256": "5656d4d2c8d58698cb214eaa04ecb864c97ce5a8adbdf9d70b6221f427d3ce1b",
+      "mutant_sha256": "e9e72ee1b450a90842eeec780a6b4a9a3fe40dc8bb5d3556ff49a5dfa0bc0a61",
+      "old": "B = A - 2 * C",
+      "new": "B = A - C",
+      "expected_failure": "original finite predicate failed at line 11",
+      "returncode": 1,
+      "output_tail": "Traceback (most recent call last):\n  File \"/tmp/tmpwfhyvxoa/verify_groth_gaugefree_levy_verify_gauge_free_wave_stationarity.py\", line 25, in <module>\n    raise RuntimeError('original finite predicate failed at line 11')\nRuntimeError: original finite predicate failed at line 11\n",
+      "status": "PASS"
+    },
+    {
+      "tag": "wrong-broad-conditioning-PV-sign",
+      "path": "computations/verification/verify_groth_gaugefree_levy_verify_gaugefree_broad_conditioning_independent.py",
+      "original_sha256": "5648ad66ae7eb7270025ca09a428c2078cba68cf3107814d8ffb0fe58ee60035",
+      "mutant_sha256": "73ead69755a647636505dfaa579c1e928eca6aa28cf4a55409d2f87ab693af5b",
+      "old": "p0 = np.pi * const / b",
+      "new": "p0 = -np.pi * const / b",
+      "expected_failure": "original finite predicate failed at line 20",
+      "returncode": 1,
+      "output_tail": "Traceback (most recent call last):\n  File \"/tmp/tmptppbq4st/verify_groth_gaugefree_levy_verify_gaugefree_broad_conditioning_independent.py\", line 45, in <module>\n    raise RuntimeError('original finite predicate failed at line 20')\nRuntimeError: original finite predicate failed at line 20\n",
+      "status": "PASS"
+    },
+    {
+      "tag": "wrong-compact-Fourier-shift-sign",
+      "path": "computations/verification/verify_groth_levy_clock_localization_verify_low_clock_nonzero_exterior_independent.py",
+      "original_sha256": "3293858e22ea0beade5ba3d3a453777cb2998cb65dd41088c95ef6afcaff0d1a",
+      "mutant_sha256": "3981e4b5935203a51afe669fe822afe1926a17c5f9de5274db8fd4605644c24e",
+      "old": "s = L - 1j * ts * L / 2",
+      "new": "s = L + 1j * ts * L / 2",
+      "expected_failure": "original finite predicate failed at line 22",
+      "returncode": 1,
+      "output_tail": "Traceback (most recent call last):\n  File \"/tmp/tmplse2vuc0/verify_groth_levy_clock_localization_verify_low_clock_nonzero_exterior_independent.py\", line 48, in <module>\n    raise RuntimeError('original finite predicate failed at line 22')\nRuntimeError: original finite predicate failed at line 22\n",
+      "status": "PASS"
+    },
+    {
+      "tag": "unswapped-complex-contrast-numerator-poles",
+      "path": "computations/verification/verify_groth_levy_clock_localization_verify_gauge_free_two_clock_localization.py",
+      "original_sha256": "c106b8fb94f28616a7f0b307bed1e9c451f8e69ba2d059ca9f6aa50597638006",
+      "mutant_sha256": "425e1f3f1961f7645878230e030f05ae819b2bf333d03956e8711b0e05bd4c70",
+      "old": "dp = -1j * (w @ hq) - zp",
+      "new": "dp = 1j * (w @ hp) - zp",
+      "expected_failure": "original finite predicate failed at line 24",
+      "returncode": 1,
+      "output_tail": "Traceback (most recent call last):\n  File \"/tmp/tmpl68_puzr/verify_groth_levy_clock_localization_verify_gauge_free_two_clock_localization.py\", line 41, in <module>\n    raise RuntimeError('original finite predicate failed at line 24')\nRuntimeError: original finite predicate failed at line 24\n",
+      "status": "PASS"
+    }
+  ]
+}

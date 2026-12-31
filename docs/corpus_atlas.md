@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**3690 maintained proof notes; 10 topic views; 2548 core claim IDs.**
+**3699 maintained proof notes; 10 topic views; 2550 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 2477 |
+| proved | 2479 |
 | refuted | 1 |
 | verification-pending | 4 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 3488 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 3497 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -348,6 +348,13 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Complete finite multi-ratio heat contraction by a one-shore Cauchy frame; uniform gauged Hardy control](../mathematics/fixed-map/full_ratio_one_shore_cauchy_frame_and_gauged_heat_control.md) | Consult proof and full ledger |
 | [What finite-time signed Weyl data can, and cannot, decide about a microscopic spectrum](../mathematics/fixed-map/full_weyl_word_rounding_and_resolution.md) | `BGS-TRACE-411` (proved) |
 | [Ad-unitary scattering obstruction with exact identical delay metrics and distinct charge phases](../mathematics/fixed-map/gap_operator_exact_identical_scattering_delay_metric_nonidentical_canonical_laws.md) | `BGS-TRACE-1326` (proved) |
+| [Scope clarification for cot-level generator §6](../mathematics/fixed-map/gauge_free_cot_generator_scope_clarification.md) | Consult proof and full ledger |
+| [Gauge-free cot-level averaged rank-one Lévy generator on arbitrary rooted weak spectral laws](../mathematics/fixed-map/gauge_free_cot_level_rank_one_levy_generator.md) | Consult proof and full ledger |
+| [Complete smooth compact low-clock deletion by the exact complex broad-ratio generator bound](../mathematics/fixed-map/gauge_free_levy_compact_low_clock_cutoff.md) | Consult proof and full ledger |
+| [Exact signed compact two-clock localization of the complete microscopic Lévy equation](../mathematics/fixed-map/gauge_free_levy_compact_two_clock_localization.md) | Consult proof and full ledger |
+| [Gauge-free rank-one generator stationarity disintegrates by ergodic-component intensity](../mathematics/fixed-map/gauge_free_levy_conditioning_on_component_density.md) | Consult proof and full ledger |
+| [Scalar stationarity directly from the finite complementary-clock harmonic mean](../mathematics/fixed-map/gauge_free_levy_scalar_stationarity_by_exact_harmonic_mean.md) | Consult proof and full ledger |
+| [Exact finite harmonic mean generator on the complete unmeasured two-hole residual](../mathematics/fixed-map/gauge_free_levy_two_hole_harmonic_mean.md) | Consult proof and full ledger |
 | [The Gaussian Pell crossover excludes weak Sine₂ and delays void onset](../mathematics/fixed-map/gaussian_pell_bounded_onset_20261129.md) | Consult proof and full ledger |
 | [Analytic hyperbolic torus hard quantum compression: full Fredholm and resonance limit](../mathematics/fixed-map/general_analytic_hyperbolic_torus_hard_monitored_fredholm_resonance_limit.md) | `BGS-TRACE-1324` (proved) |
 | [Simultaneous almost-Planck Gaussian-noise spectral convergence and sharp arithmetic threshold](../mathematics/fixed-map/general_analytic_hyperbolic_torus_simultaneous_gaussian_noise_and_sharp_threshold.md) | `BGS-TRACE-1325` (proved) |
@@ -3418,6 +3425,8 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [BGS-TRACE-2609: Rooted rank-one reflection continuity at unit component density, native fixed-design implementation, and sharp escaped-Hilbert obstruction](../mathematics/fixed-map/registration_trace_2609.md) | `BGS-TRACE-2609` (proved) |
 | [BGS-TRACE-2610: Uniform compact-gauge rank-one Trotter comparison and a new conditional full Sine2 characterization, with exact stationary pair and thinning consequences](../mathematics/fixed-map/registration_trace_2610.md) | `BGS-TRACE-2610` (proved) |
 | [BGS-TRACE-2611: Stationarity under a single commuting finite phase probability mixture accumulating at identity forces the full unit-density weak Sine2 law](../mathematics/fixed-map/registration_trace_2611.md) | `BGS-TRACE-2611` (proved) |
+| [BGS-TRACE-2612: Gauge-free cot-level generator on arbitrary realizable rooted laws and exact complete two-hole harmonic mean stationary scalar and pair characterization](../mathematics/fixed-map/registration_trace_2612.md) | `BGS-TRACE-2612` (proved) |
+| [BGS-TRACE-2613: Exact signed compact complementary-clock localization of the complete microscopic Lévy equation for every original finite spectrum](../mathematics/fixed-map/registration_trace_2613.md) | `BGS-TRACE-2613` (proved) |
 | [Finite-jet interpolation at the literal map: all prescribed short trace data can survive](../mathematics/fixed-map/relative_primitive_actions_preserve_native_jets_20261211.md) | `BGS-TRACE-493` (proved) |
 | [Residual-125 packets and uniform second-order splitting](../mathematics/fixed-map/residual125_uniform_splitting.md) | Consult proof and full ledger |
 | [Residual-25 affine-return discriminator](../mathematics/fixed-map/residual25_affine_dictionary.md) | Consult proof and full ledger |
