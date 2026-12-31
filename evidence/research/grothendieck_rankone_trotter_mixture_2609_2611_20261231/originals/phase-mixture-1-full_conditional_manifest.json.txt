@@ -1,0 +1,28 @@
+{
+  "scope": "general conditional full weak Sine₂ from unit component density + symmetrized reflected stationarity at sequence of phases to zero; separately exact pair theorem and thinning consequences; no literal native BGS, no actual density/invariance proof, no prelimit pair UI",
+  "files": {
+    "small_reflection_stationarity_forces_dyson_positive_generator_and_sine_pair.md": "b066abe7d167eb88fe018185fb24530c83ddc21f072cb47f9568540c6ee81f48",
+    "compact_gauge_reflection_trotter_full_heat_stationarity.md": "f5d3079762a3c50b61e8a2716c81fa031d0a0eacfc4f24dc1fe2fc840db1a620",
+    "positive_ratio_thinning_exponential_corollary.md": "d6433cb68f7c4ef1d6151501f13b9dd02978382263d179388edf26b048d858da",
+    "verify_small_reflection_generator.py": "809b5b52e202bab721b0ae1733b95c1e271c5b2a9f8372159fd052cb5113fbd2",
+    "verify_small_reflection_generator.log": "e65b86182c5112ff747bf562bcaf5ec5c84ead7d2080702d36d6429fa6ad3a6b",
+    "verify_trotter_probe_closure.py": "a9aeb0127817219b5173f28dd684c2704a6eb642d71befccf518e8b8edd6f44c",
+    "verify_trotter_probe_closure.log": "48d3bf73d723ecb14efca840af01147222a5f6cc3833c4f53de270f6c7ce5f59",
+    "verify_thinning.py": "57ebedcc65feb5765d3ea17c6bc2332290aa536dc306c2cf002899de4df1ee94",
+    "verify_thinning.log": "af3d2d8323e1a30255806b6307a4b95575c9f6f3205dbe81c37e1595d58c6d4c",
+    "SmallReflectionFinite.lean": "35548caaec05f246d85ee2960cc2fac31395aeb9af3b7c9bdd25cc1c96eb9848",
+    "SmallReflectionFinite_final.log": "57ed0e7c9bf88a6687325ebdfc63989b598aa342192c3cc3b6f4b82fb585d552",
+    "manifest.json": "44c60a0d78165e3791b69d18922e3e3ca887f9cb8d08c051950e4e08add41752"
+  },
+  "exact_root_relaxation_dependency": {
+    "source": "groth-next/heat-relaxation-31/full_large_fixed_microscopic_heat_relaxation_unit_component_density.md",
+    "sha256": "06d4035ca2ca8160c7ddafbe61bfaf1f9bb5e2b658c84903efb0508fb3d1592c",
+    "arbitrary_density_companion_sha256": "a4de9e7d9c00602a9dd30eeb9a7f2dba13c79d39c4970a360aa2c7d7e746c823"
+  },
+  "finite_generator": "PASS 200 Burgers cases max 3.43e-11;720 rank-one jump cases max bound fraction .304;19728 finite 2-design eigen-solves with exact second design error1.89e-15, symmetric derivative errors 1.035e-3@φ.04→6.58e-5@φ.01;36 high-precision scalar expansions",
+  "finite_closure": "PASS 120 digits: 54 Burgers jets, 18 coincident A,18 coincident Γ,36 cot divided differences,324 mixed Γ jets incl separation1e-12,27 product Γ,9 product dual; max cot relative error8.99e-109;2 wrong sign/constant controls rejected",
+  "finite_thinning": "PASS exact rationals80 ratio factors,1280 finite Bernoulli configurations incl repeated labels,36 tail envelopes",
+  "guards": "all three optimized Python executions rejected; finite tests not asymptotic formalization",
+  "lean": "Lean4.33.1 mathlib baseline,5 bounded kernels PASS standard axioms only, no warnings. Initial parse of two lets without separator failed (retained intermediate error log); final exact source uses parenthesized inline lets.",
+  "proof_review": "root independent analytic PASS on b066abe7 pair before formal finite, and c70478c compact Trotter before citation-only final f5d30797; latter links audited root large-time theorem with unchanged algebra and strengthens conclusion."
+}

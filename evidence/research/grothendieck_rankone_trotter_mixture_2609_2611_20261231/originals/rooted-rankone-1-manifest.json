@@ -1,0 +1,16 @@
+{
+  "scope": "candidate analytic general theorem A/B/C; nonnative explicit regular countermodel; conditional actual native fixed-design implementation; no BGS, J2 or pin invariance proof",
+  "source_sha256": "0f62518ef678ee1a409099f3fd6e6d3061fe5970b62507444614fc5808676530",
+  "files": {
+    "rooted_rank_one_interlacing_continuity_and_escaped_hilbert_barrier.md": "0f62518ef678ee1a409099f3fd6e6d3061fe5970b62507444614fc5808676530",
+    "verify_rooted_rank_one.py": "9465e6e582b9535c994479ba0eb2b3b6af034ffdfc52021b0c62cb4954982572",
+    "verify_rooted_rank_one.log": "790762dd3788abacd014b2e73d9730724a2b29672e588d9404d5c54d5e0d2bf3",
+    "RootedRankOneFinite.lean": "60032ef487c5fb364f9d3681c6da7c1abf451c00e3a50971ca23af281a99eccc",
+    "RootedRankOneFinite.log": "8b9eb32d24e281c8032acf175188fa131006a489a41c78ab108deee507cb5cd8",
+    "verify_rooted_rank_one_pre_asymptotic.py": "b610604494efb6909de58d071b32c3178b6ddca53705bab13c4e27b788efba2e"
+  },
+  "finite": "PASS Python 3.12.16; 11016 exact gap labels, 2016 rank-one eigenlabels, 48 periodization, 224 near-far, 12 derivative integrals, 18 high precision slopes, 30000 empirical finite marked roots; 1368 wrong level signs and 75 omissions rejected; python -O guard rejected",
+  "pre_asymptotic": "Initial D=10,20,40 endpoint log-slope finite check failed tolerance 4e-6 at a=1/2 B; actual max 5.2417706856e-6. Retained old source separately; new larger asymptotic scales D=16,32,64 with unchanged tolerance gave max 8.12152452e-9; no proof assumption changed.",
+  "lean": "Lean 4.33.1 mathlib local baseline, six finite algebraic kernels standard axioms only, successful compile; not asymptotic formalization",
+  "attribution": "Najnudel–Virág arXiv:1904.00848v1 eq1 p1, Theorem9 p16, Theorem16 p24 ff, Hermite escaped constant pp43–44, intro p0 Gibbs uniqueness open."
+}

@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "8184860d268e9a5c3d93b83533fc83b3e46e6b80bc81d312425bd38ad715ff39",
+  "registry_sha256": "4d7d811f253672d297bd18c8f0e1b18450bf807820347f0cff7d8293b36e8362",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -147,6 +147,7 @@
     "manuscript/unified_sections/grothendieck_pointwise_heat_and_memory_cut_2600_2603.tex",
     "manuscript/unified_sections/grothendieck_affine_proper_zero_intensity_2604_2606.tex",
     "manuscript/unified_sections/grothendieck_full_heat_relaxation_2607_2608.tex",
+    "manuscript/unified_sections/grothendieck_rankone_trotter_mixture_2609_2611.tex",
     "manuscript/unified_sections/november_fixed_map_continuation.tex",
     "manuscript/unified_sections/fixed_map_symmetry_crossover_coercivity.tex",
     "manuscript/unified_sections/actual_path_theorems.tex",
@@ -214,15 +215,15 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 2545,
-    "claim_sources": 2304,
-    "claims_with_prose_locator": 2406,
+    "claims": 2548,
+    "claim_sources": 2307,
+    "claims_with_prose_locator": 2409,
     "claims_with_primary_source_breadcrumb": 747,
     "claims_with_editorial_locator": 56,
-    "claims_with_either_locator": 2545,
+    "claims_with_either_locator": 2548,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 3682,
-    "topic_paths_without_direct_registered_claim": 1389
+    "maintained_topic_paths": 3690,
+    "topic_paths_without_direct_registered_claim": 1394
   },
   "claims": [
     {
@@ -87900,6 +87901,10 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 120071
+        },
+        {
+          "tex": "unified_sections/grothendieck_rankone_trotter_mixture_2609_2611.tex",
+          "line": 19
         }
       ],
       "primary_source_locators": [],
@@ -88090,6 +88095,10 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 120071
+        },
+        {
+          "tex": "unified_sections/grothendieck_rankone_trotter_mixture_2609_2611.tex",
+          "line": 19
         }
       ],
       "primary_source_locators": [],
@@ -93769,6 +93778,10 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 132577
+        },
+        {
+          "tex": "unified_sections/grothendieck_rankone_trotter_mixture_2609_2611.tex",
+          "line": 332
         }
       ],
       "primary_source_locators": [],
@@ -118895,6 +118908,162 @@
       ],
       "registered_boundary": "Every realizable stationary rooted law of finite mean intensity ≤1 including lost input density: all fixed microscopic times preserve the whole distribution of conditional component intensity Λ via a bounded generator Laplace comparison with C_D b/H, and the dimension-first large-fixed-time full weak law tends to the mixture of Sine_λ with mixing law Λ, including vacuum. Exact component Gaussian scaling and bounded disintegration, no uniform rate in λ needed. Invariant realizable laws exactly these sine mixtures, even invariance at one positive time suffices. No complete ergodic decomposition preservation, arbitrary joint-age rate, native density or stationarity, or J2.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2609",
+      "state": "proved",
+      "title": "Rooted rank-one reflection continuity at unit component density, native fixed-design implementation, and sharp escaped-Hilbert obstruction",
+      "source": "mathematics/fixed-map/registration_trace_2609.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_rankone_trotter_mixture_2609_2611.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_rankone_trotter_mixture_2609_2611.tex",
+          "line": 6
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2003",
+        "BGS-TRACE-2006",
+        "BGS-TRACE-2490",
+        "BGS-TRACE-2605",
+        "BGS-TRACE-2607"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/MANIFEST.json",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/finite_replay.json",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/canonical_render.json",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/README.md",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/verifier_adaptations.json",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/adverse_replay.json",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/originals/rooted-rankone-1-RootedRankOneFinite.lean.txt",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/originals/rooted-rankone-1-RootedRankOneFinite.log.txt",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/originals/rooted-rankone-1-manifest.json",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/originals/rooted-rankone-1-rooted_rank_one_interlacing_continuity_and_escaped_hilbert_barrier.md.txt",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/originals/rooted-rankone-1-verify_rooted_rank_one.log.txt",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/originals/rooted-rankone-1-verify_rooted_rank_one.py.txt",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/originals/rooted-rankone-1-verify_rooted_rank_one_pre_asymptotic.py.txt",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/reviews/rooted-rankone-root_trotter_and_mixture_analytic_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_groth_rooted_rankone_verify_rooted_rank_one.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/RootedRankOneFinite.lean"
+      ],
+      "registered_boundary": "Exact common-root joint weak convergence of standard Haar rank-one reflection for any realizable unit-component-density stationary law, multiplicities and random spectra included, no second count moment/pathwise counting rate. Compensated marked cot field fixed by weak input; complete native fixed-design short bridge implementation on literal 41-power tower under same density assumption. Sharp nonnative regular simple clocks with bounded gaps and exact long vanishing trace prefixes show failure without unit component density by escaped Hilbert level, output-only distinguishing statistic. No actual native unit density, original pin rank-one invariance, full BGS or J2.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2610",
+      "state": "proved",
+      "title": "Uniform compact-gauge rank-one Trotter comparison and a new conditional full Sine2 characterization, with exact stationary pair and thinning consequences",
+      "source": "mathematics/fixed-map/registration_trace_2610.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_rankone_trotter_mixture_2609_2611.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_rankone_trotter_mixture_2609_2611.tex",
+          "line": 120
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2477",
+        "BGS-TRACE-2482",
+        "BGS-TRACE-2490",
+        "BGS-TRACE-2607",
+        "BGS-TRACE-2608",
+        "BGS-TRACE-2609"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/MANIFEST.json",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/finite_replay.json",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/canonical_render.json",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/README.md",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/verifier_adaptations.json",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/adverse_replay.json",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/originals/reflection-trotter-1-SmallReflectionFinite.lean.txt",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/originals/reflection-trotter-1-SmallReflectionFinite_final.log.txt",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/originals/reflection-trotter-1-compact_gauge_reflection_trotter_full_heat_stationarity.md.txt",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/originals/reflection-trotter-1-manifest.json",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/originals/reflection-trotter-1-manifest.json.txt",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/originals/reflection-trotter-1-positive_ratio_thinning_exponential_corollary.md.txt",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/originals/reflection-trotter-1-small_reflection_stationarity_forces_dyson_positive_generator_and_sine_pair.md.txt",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/originals/reflection-trotter-1-verify_small_reflection_generator.log.txt",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/originals/reflection-trotter-1-verify_small_reflection_generator.py.txt",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/originals/reflection-trotter-1-verify_thinning.log.txt",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/originals/reflection-trotter-1-verify_thinning.py.txt",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/originals/reflection-trotter-1-verify_trotter_probe_closure.log.txt",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/originals/reflection-trotter-1-verify_trotter_probe_closure.py.txt",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/reviews/reflection-trotter-SmallReflectionFinite.log",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/reviews/reflection-trotter-root_trotter_and_mixture_analytic_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_groth_reflection_trotter_verify_small_reflection_generator.py",
+        "computations/verification/verify_groth_reflection_trotter_verify_trotter_probe_closure.py",
+        "computations/verification/verify_groth_reflection_trotter_verify_thinning.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/SmallReflectionFinite.lean"
+      ],
+      "registered_boundary": "For every realizable unit-component-density stationary weak law, sign-symmetrized rank-one invariance at an arbitrary sequence of phases tending to zero forces exact full Dyson weak-law semigroup invariance and hence Sine2. New uniform finite compact-gauge positive-probe Trotter estimate O_F,M((1+s)|φ|+(1+s)/N) uses exact closed cot field covariance algebra and central convolution commutation, no evolved-probe derivative control or count moments. Prior small-phase Taylor gives exact Sine pair law and one-ratio matching, plus finite Bernoulli thinning and exponential local-count consequences. Actual physical native symmetrized reflection invariance and unit density remain unproved; original finite-array pair UI/J2 separate.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2611",
+      "state": "proved",
+      "title": "Stationarity under a single commuting finite phase probability mixture accumulating at identity forces the full unit-density weak Sine2 law",
+      "source": "mathematics/fixed-map/registration_trace_2611.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_rankone_trotter_mixture_2609_2611.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_rankone_trotter_mixture_2609_2611.tex",
+          "line": 319
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2067",
+        "BGS-TRACE-2068",
+        "BGS-TRACE-2607",
+        "BGS-TRACE-2609",
+        "BGS-TRACE-2610"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/MANIFEST.json",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/finite_replay.json",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/canonical_render.json",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/README.md",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/verifier_adaptations.json",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/adverse_replay.json",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/originals/phase-mixture-1-commuting_phase_mixture_stationarity_suffices.md.txt",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/originals/phase-mixture-1-full_conditional_manifest.json.txt",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/originals/phase-mixture-1-manifest.json",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/originals/phase-mixture-1-verify_one_sided_mixture.log.txt",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/originals/phase-mixture-1-verify_one_sided_mixture.py.txt",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/reviews/phase-mixture-root_trotter_and_mixture_analytic_audit.md",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/reviews/commuting-phase-mixture-independent-Lean.log"
+      ],
+      "verifiers": [
+        "computations/verification/verify_groth_phase_mixture_verify_one_sided_mixture.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/CommutingPhaseMixtureFinite.lean"
+      ],
+      "registered_boundary": "For unit-component-density realizable stationary rooted law, central finite reflection kernels induce commuting weak transitions. Bounded iid symmetric harmonic martingale and Hewitt-Savage imply invariance under every supported interior phase from a single probability mixture; one-sided Taylor exact global-root first derivative cancellation gives full Dyson semigroup stationarity when support accumulates at identity from either side. Full Sine2 follows, no native stationarity, actual unit density or J2. The mixture may have infinite support but is a probability, not an infinite-activity principal-value Lévy generator; finite proof checks are not asymptotic formalization.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -120086,6 +120255,20 @@
     },
     {
       "source": "mathematics/fixed-map/common_origin_secular_lift_and_cauchy_escape.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/commuting_phase_mixture_stationarity_suffices.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/compact_gauge_reflection_trotter_full_heat_stationarity.md",
       "topics": [
         "fixed-map"
       ],
@@ -141992,6 +142175,13 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/positive_ratio_thinning_exponential_corollary.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/positive_time_spike.md",
       "topics": [
         "fixed-map"
@@ -147253,6 +147443,33 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/registration_trace_2609.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2609"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2610.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2610"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2611.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2611"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/relative_primitive_actions_preserve_native_jets_20261211.md",
       "topics": [
         "fixed-map"
@@ -147387,6 +147604,13 @@
     },
     {
       "source": "mathematics/fixed-map/root_truncated_static_kernel_tail_control.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/rooted_rank_one_interlacing_continuity_and_escaped_hilbert_barrier.md",
       "topics": [
         "fixed-map"
       ],
@@ -147618,6 +147842,13 @@
     },
     {
       "source": "mathematics/fixed-map/slow_diffeomorphism_dyson_stability_and_native_prefix_bragg_memory.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/small_reflection_stationarity_forces_dyson_positive_generator_and_sine_pair.md",
       "topics": [
         "fixed-map"
       ],

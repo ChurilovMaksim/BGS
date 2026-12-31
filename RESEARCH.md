@@ -1,5 +1,7 @@
 # BGS research brief
 
+Three independently reviewed general rooted rank-one results: unit-component-density continuity and sharp escaped-level countermodels, uniform compact-gauge Trotter and full conditional Sine2, and one probability phase-mixture criterion. Literal all-odd common-origin microscopic Sine2 and J2 remain open.
+
 Two independently reviewed general microscopic Dyson heat relaxation results: full weak relaxation at any realizable component intensity, preservation of the complete component density law, and exact invariant-law classification. Literal all-odd common-origin microscopic Sine2 and J2 remain open.
 
 Three recovered exact independently reviewed previous-shift results: entire affine proper-period signed selection at all coindices >=3, sharp zero-frequency budget and hidden diffraction, and forward intensity preservation with same-order count UI. Literal all-odd common-origin microscopic Sine2 and J2 remain open.

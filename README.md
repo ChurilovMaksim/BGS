@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2545 registered claims; latest TRACE: BGS-TRACE-2608.**
-Proved at stated scope: 2474; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**2548 registered claims; latest TRACE: BGS-TRACE-2611.**
+Proved at stated scope: 2477; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,9 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-2611](mathematics/fixed-map/registration_trace_2611.md) | Stationarity under a single commuting finite phase probability mixture accumulating at identity forces the full unit-density weak Sine2 law | proved |
+| [BGS-TRACE-2610](mathematics/fixed-map/registration_trace_2610.md) | Uniform compact-gauge rank-one Trotter comparison and a new conditional full Sine2 characterization, with exact stationary pair and thinning consequences | proved |
+| [BGS-TRACE-2609](mathematics/fixed-map/registration_trace_2609.md) | Rooted rank-one reflection continuity at unit component density, native fixed-design implementation, and sharp escaped-Hilbert obstruction | proved |
 | [BGS-TRACE-2608](mathematics/fixed-map/registration_trace_2608.md) | Exact preservation of the complete ergodic-intensity distribution and full large-fixed microscopic Dyson relaxation to the corresponding sine mixture | proved |
 | [BGS-TRACE-2607](mathematics/fixed-map/registration_trace_2607.md) | Full large fixed microscopic circular Dyson heat relaxation to Sine2 at unit component density | proved |
 | [BGS-TRACE-2606](mathematics/fixed-map/registration_trace_2606.md) | Rooted fixed microscopic Dyson heat preserves every initial intensity and propagates same-order count uniform integrability | proved |
@@ -141,9 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-2598](mathematics/fixed-map/registration_trace_2598.md) | Effective all-tower inverse secular tropical radial distribution | proved |
 | [BGS-TRACE-2597](mathematics/fixed-map/registration_trace_2597.md) | Actual inverse heat eightfold Sturm escape on literal tower level 32 | proved |
 | [BGS-TRACE-2596](mathematics/fixed-map/registration_trace_2596.md) | Physical synchronized inverse gain infinite Cesaro mean with coercive gradient frame | proved |
-| [BGS-TRACE-2595](mathematics/fixed-map/registration_trace_2595.md) | Physical kick torus algebraic unseparated intensity tomography | proved |
-| [BGS-TRACE-2594](mathematics/fixed-map/registration_trace_2594.md) | Unheated pin sharp increasing-concave order and adaptive origin quantile threshold | proved |
-| [BGS-TRACE-2593](mathematics/fixed-map/registration_trace_2593.md) | Actual full previously proved short trace horizon excludes earlier pressure-cell extremality and pins population | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

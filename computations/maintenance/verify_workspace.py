@@ -254,6 +254,11 @@ HILBERT_STANDALONE_CHECKS = frozenset({
 # Keep this explicit: other top-level programs may be library fragments or heavy
 # generators and must not enter default CI solely from lexical heuristics.
 REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
+    'verify_groth_phase_mixture_verify_one_sided_mixture',
+    'verify_groth_reflection_trotter_verify_small_reflection_generator',
+    'verify_groth_reflection_trotter_verify_thinning',
+    'verify_groth_reflection_trotter_verify_trotter_probe_closure',
+    'verify_groth_rooted_rankone_verify_rooted_rank_one',
     'verify_groth_arbitrary_heat_relaxation_verify_arbitrary_density_heat_scaling',
     'verify_groth_arbitrary_heat_relaxation_verify_component_density_laplace_independent',
     'verify_groth_unit_heat_relaxation_verify_two_height_free_density_pin',

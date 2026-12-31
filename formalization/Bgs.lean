@@ -1786,3 +1786,6 @@ import Bgs.ForwardPoissonIntensityFinite
 import Bgs.TwoHeightDensityFinite
 import Bgs.ArbitraryDensityHeatFinite
 import Bgs.ComponentIntensityLaplaceFinite
+import Bgs.RootedRankOneFinite
+import Bgs.SmallReflectionFinite
+import Bgs.CommutingPhaseMixtureFinite

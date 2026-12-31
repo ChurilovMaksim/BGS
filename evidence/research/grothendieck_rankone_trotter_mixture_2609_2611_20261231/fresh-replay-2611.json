@@ -1,0 +1,82 @@
+[
+  {
+    "claim": "BGS-TRACE-2611",
+    "path": "computations/verification/verify_groth_phase_mixture_verify_one_sided_mixture.py",
+    "sha256": "e368a260de3d868e42b82bbcc7cddea42ea8a15fac035f7b856212594f013989",
+    "mode": "positive-normal-verify_groth_phase_mixture_verify_one_sided_mixture",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"centered_first_derivative\": 0.0,\n  \"finite_harmonic_error\": 7.347880794884119e-16,\n  \"finite_harmonic_modes\": 112,\n  \"one_sided_quotient_errors\": {\n    \"0.01\": 3.1121435879830767e-06,\n    \"0.02\": 6.849446138748952e-06,\n    \"0.04\": 1.6195490112206126e-05\n  },\n  \"scope\": \"finite exact second-design quadrature root-integrated one-sided Taylor, finite commuting circulant harmonic toy only\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2611",
+    "path": "computations/verification/verify_groth_phase_mixture_verify_one_sided_mixture.py",
+    "sha256": "e368a260de3d868e42b82bbcc7cddea42ea8a15fac035f7b856212594f013989",
+    "mode": "positive-repeat-verify_groth_phase_mixture_verify_one_sided_mixture",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"centered_first_derivative\": 0.0,\n  \"finite_harmonic_error\": 7.347880794884119e-16,\n  \"finite_harmonic_modes\": 112,\n  \"one_sided_quotient_errors\": {\n    \"0.01\": 3.1121435879830767e-06,\n    \"0.02\": 6.849446138748952e-06,\n    \"0.04\": 1.6195490112206126e-05\n  },\n  \"scope\": \"finite exact second-design quadrature root-integrated one-sided Taylor, finite commuting circulant harmonic toy only\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2611",
+    "path": "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/originals/phase-mixture-1-verify_one_sided_mixture.py.txt",
+    "sha256": "81645defb03619525c58416a15b0fc9b073e5e667a6328b625bf1bc5b75b6e24",
+    "mode": "original-normal-verify_groth_phase_mixture_verify_one_sided_mixture",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"centered_first_derivative\": 0.0,\n  \"finite_harmonic_error\": 7.347880794884119e-16,\n  \"finite_harmonic_modes\": 112,\n  \"one_sided_quotient_errors\": {\n    \"0.01\": 3.1121435879830767e-06,\n    \"0.02\": 6.849446138748952e-06,\n    \"0.04\": 1.6195490112206126e-05\n  },\n  \"scope\": \"finite exact second-design quadrature root-integrated one-sided Taylor, finite commuting circulant harmonic toy only\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2611",
+    "path": "computations/verification/verify_groth_phase_mixture_verify_one_sided_mixture.py",
+    "sha256": "e368a260de3d868e42b82bbcc7cddea42ea8a15fac035f7b856212594f013989",
+    "mode": "optimizer-refusal-verify_groth_phase_mixture_verify_one_sided_mixture-O",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_phase_mixture_verify_one_sided_mixture.py\", line 2, in <module>\n    raise RuntimeError('Assertions required')\nRuntimeError: Assertions required\n"
+  },
+  {
+    "claim": "BGS-TRACE-2611",
+    "path": "computations/verification/verify_groth_phase_mixture_verify_one_sided_mixture.py",
+    "sha256": "e368a260de3d868e42b82bbcc7cddea42ea8a15fac035f7b856212594f013989",
+    "mode": "optimizer-refusal-verify_groth_phase_mixture_verify_one_sided_mixture-OO",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_phase_mixture_verify_one_sided_mixture.py\", line 2, in <module>\n    raise RuntimeError('Assertions required')\nRuntimeError: Assertions required\n"
+  },
+  {
+    "claim": "BGS-TRACE-2611",
+    "path": "computations/verification/verify_groth_phase_mixture_verify_one_sided_mixture.py",
+    "sha256": "e368a260de3d868e42b82bbcc7cddea42ea8a15fac035f7b856212594f013989",
+    "mode": "optimizer-refusal-verify_groth_phase_mixture_verify_one_sided_mixture-env1",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_phase_mixture_verify_one_sided_mixture.py\", line 2, in <module>\n    raise RuntimeError('Assertions required')\nRuntimeError: Assertions required\n"
+  },
+  {
+    "claim": "BGS-TRACE-2611",
+    "path": "computations/verification/verify_groth_phase_mixture_verify_one_sided_mixture.py",
+    "sha256": "e368a260de3d868e42b82bbcc7cddea42ea8a15fac035f7b856212594f013989",
+    "mode": "optimizer-refusal-verify_groth_phase_mixture_verify_one_sided_mixture-env2",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_phase_mixture_verify_one_sided_mixture.py\", line 2, in <module>\n    raise RuntimeError('Assertions required')\nRuntimeError: Assertions required\n"
+  },
+  {
+    "claim": "BGS-TRACE-2611",
+    "path": "formalization/Bgs/CommutingPhaseMixtureFinite.lean",
+    "sha256": "aec7f6a235dcf7dd62346e2da3bb59cb2e6e83e7e301e019852bc6c5b5d0501e",
+    "mode": "lean-warning-error",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'Bgs.CommutingPhaseMixtureFinite.centered_first_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.CommutingPhaseMixtureFinite.weighted_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.CommutingPhaseMixtureFinite.bounded_support_equality' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.CommutingPhaseMixtureFinite.commute_telescope' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "stderr": ""
+  }
+]

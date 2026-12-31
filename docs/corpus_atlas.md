@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**3682 maintained proof notes; 10 topic views; 2545 core claim IDs.**
+**3690 maintained proof notes; 10 topic views; 2548 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 2474 |
+| proved | 2477 |
 | refuted | 1 |
 | verification-pending | 4 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 3480 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 3488 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -158,6 +158,8 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Even the full bounded local extended-Sine Dyson dynamics leave the entire unheated diffraction cone undetermined](../mathematics/fixed-map/common_origin_extended_sine_with_arbitrary_unheated_spectrum.md) | Consult proof and full ledger |
 | [The hard principal value, minimal entire type, and its Cauchy escape under one origin](../mathematics/fixed-map/common_origin_principal_value_minimal_type_and_escape.md) | Consult proof and full ledger |
 | [The microscopic secular lift of a deterministic spectrum and its exact Cauchy loss of intensity](../mathematics/fixed-map/common_origin_secular_lift_and_cauchy_escape.md) | Consult proof and full ledger |
+| [Commuting phase-mixture stationarity suffices for all supported reflection phases](../mathematics/fixed-map/commuting_phase_mixture_stationarity_suffices.md) | Consult proof and full ledger |
+| [Compact-gauge rank-one Trotter comparison uniformly at microscopic scale: full Dyson semigroup stationarity](../mathematics/fixed-map/compact_gauge_reflection_trotter_full_heat_stationarity.md) | Consult proof and full ledger |
 | [A complete conditional Jensen realization theorem for one-origin circular spectra](../mathematics/fixed-map/complete_conditional_jensen_secular_realization.md) | Consult proof and full ledger |
 | [Complete critical-clock signed profile of the literal fixed-map trace](../mathematics/fixed-map/complete_critical_clock_profile.md) | `BGS-TRACE-1158` (proved) |
 | [Complete joint realization of macroscopic origin, microscopic point process and secular field](../mathematics/fixed-map/complete_macro_joint_point_field_realization.md) | Consult proof and full ledger |
@@ -2822,6 +2824,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Complete heated trace deficit as a moving Blaschke probability balance, uniform microscopic time-average cap, and radial projection flux](../mathematics/fixed-map/positive_blaschke_moving_diagonal_time_average_and_radial_flux.md) | Consult proof and full ledger |
 | [Positive exterior upper ceiling suffices for the actual canonical pin, without count UI](../mathematics/fixed-map/positive_canonical_pin.md) | Consult proof and full ledger |
 | [Positive cohomology representative of every normalized mixing Hölder potential](../mathematics/fixed-map/positive_cohomology_and_shadow_weights.md) | Consult proof and full ledger |
+| [Exact one-ratio Sine comparison identifies a Bernoulli thinning and forces uniform exponential count/void control](../mathematics/fixed-map/positive_ratio_thinning_exponential_corollary.md) | Consult proof and full ledger |
 | [Positive-time trace expansion at the Pell dimension \(u_{205}\)](../mathematics/fixed-map/positive_time_spike.md) | `BGS-TRACE-119` (proved) |
 | [Signed post-Heisenberg minors and macroscopic transition weights](../mathematics/fixed-map/post_heisenberg_signed_minor_reduction.md) | Consult proof and full ledger |
 | [A finite lift preserves unstable pressure but obstructs the full quantum local law](../mathematics/fixed-map/pressure_only_universality_obstruction_20261129.md) | Consult proof and full ledger |
@@ -3412,6 +3415,9 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [BGS-TRACE-2606: Rooted fixed microscopic Dyson heat preserves every initial intensity and propagates same-order count uniform integrability](../mathematics/fixed-map/registration_trace_2606.md) | `BGS-TRACE-2606` (proved) |
 | [BGS-TRACE-2607: Full large fixed microscopic circular Dyson heat relaxation to Sine2 at unit component density](../mathematics/fixed-map/registration_trace_2607.md) | `BGS-TRACE-2607` (proved) |
 | [BGS-TRACE-2608: Exact preservation of the complete ergodic-intensity distribution and full large-fixed microscopic Dyson relaxation to the corresponding sine mixture](../mathematics/fixed-map/registration_trace_2608.md) | `BGS-TRACE-2608` (proved) |
+| [BGS-TRACE-2609: Rooted rank-one reflection continuity at unit component density, native fixed-design implementation, and sharp escaped-Hilbert obstruction](../mathematics/fixed-map/registration_trace_2609.md) | `BGS-TRACE-2609` (proved) |
+| [BGS-TRACE-2610: Uniform compact-gauge rank-one Trotter comparison and a new conditional full Sine2 characterization, with exact stationary pair and thinning consequences](../mathematics/fixed-map/registration_trace_2610.md) | `BGS-TRACE-2610` (proved) |
+| [BGS-TRACE-2611: Stationarity under a single commuting finite phase probability mixture accumulating at identity forces the full unit-density weak Sine2 law](../mathematics/fixed-map/registration_trace_2611.md) | `BGS-TRACE-2611` (proved) |
 | [Finite-jet interpolation at the literal map: all prescribed short trace data can survive](../mathematics/fixed-map/relative_primitive_actions_preserve_native_jets_20261211.md) | `BGS-TRACE-493` (proved) |
 | [Residual-125 packets and uniform second-order splitting](../mathematics/fixed-map/residual125_uniform_splitting.md) | Consult proof and full ledger |
 | [Residual-25 affine-return discriminator](../mathematics/fixed-map/residual25_affine_dictionary.md) | Consult proof and full ledger |
@@ -3427,6 +3433,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Single fixed-width logarithmic Abel quota plus canonical DLR forces finite process energy](../mathematics/fixed-map/robust_single_width_abel_dlr_universality.md) | `BGS-TRACE-1569` (proved); `BGS-TRACE-1570` (proved) |
 | [Forward weak continuity of fixed-microscopic circular Dyson heat by eliminating the escaped Hilbert gauge](../mathematics/fixed-map/root_gauge_forward_weak_continuity.md) | Consult proof and full ledger |
 | [Root-truncated global contour domination for bounded fixed-microscopic heat laws](../mathematics/fixed-map/root_truncated_static_kernel_tail_control.md) | Consult proof and full ledger |
+| [Rooted rank-one reflection: unit-component-density continuity, native short-bridge implementation, and escaped Hilbert obstruction](../mathematics/fixed-map/rooted_rank_one_interlacing_continuity_and_escaped_hilbert_barrier.md) | Consult proof and full ledger |
 | [An actual high-dimensional LOCAL first-loop resummation](../mathematics/fixed-map/rotated_local_first_loop.md) | Consult proof and full ledger |
 | [The new charge gap survives microscopic spectral rounding](../mathematics/fixed-map/rounding_gap_obstruction.md) | Consult proof and full ledger |
 | [Rounded and simple-spectrum endpoint barriers](../mathematics/fixed-map/rounding_simple_spectrum_endpoint_barriers.md) | `BGS-TRACE-025` (proved) |
@@ -3456,6 +3463,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [The exact missing uniform-integrability condition is one exterior field at one frequency window](../mathematics/fixed-map/single_exterior_field.md) | Consult proof and full ledger |
 | [Local antiunitary for a position-diagonal kick](../mathematics/fixed-map/sixteen_phase_symmetry.md) | `BGS-TRACE-130` (proved) |
 | [Fixed microscopic Dyson time: slow spectral diffeomorphism stability and exact-native-prefix Bragg memory](../mathematics/fixed-map/slow_diffeomorphism_dyson_stability_and_native_prefix_bragg_memory.md) | Consult proof and full ledger |
+| [Small rank-one reflection stationarity forces the complete positive Dyson generator and the Sine₂ pair law](../mathematics/fixed-map/small_reflection_stationarity_forces_dyson_positive_generator_and_sine_pair.md) | Consult proof and full ledger |
 | [What UI adds beyond a bounded collision cap: a sparse-amplitude minimax equivalence](../mathematics/fixed-map/sparse-eigenweights-ui-minimax.md) | `BGS-TRACE-1843` (proved) |
 | [Sharp explicit square cost for an arbitrary sparse charge family, and a high-chaos moment-only obstruction](../mathematics/fixed-map/sparse_dictionary_wick_cost_and_moment_barrier.md) | Consult proof and full ledger |
 | [Signed deletion of sparse edits with rearranged common coordinate blocks](../mathematics/fixed-map/sparse_edits_partial_matching_theorem.md) | Consult proof and full ledger |

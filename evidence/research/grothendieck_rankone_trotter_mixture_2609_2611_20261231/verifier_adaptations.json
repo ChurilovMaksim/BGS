@@ -1,0 +1,85 @@
+{
+  "scope": "Exact original evidence bytes retained. AST-equivalent assert to explicit RuntimeError, optimizer refusal, no change in mathematical predicates; no changed mathematical predicate or numerical computation.",
+  "adaptations": [
+    {
+      "original": "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/originals/rooted-rankone-1-verify_rooted_rank_one.py.txt",
+      "original_sha256": "9465e6e582b9535c994479ba0eb2b3b6af034ffdfc52021b0c62cb4954982572",
+      "maintained": "computations/verification/verify_groth_rooted_rankone_verify_rooted_rank_one.py",
+      "maintained_sha256": "d4e2cc0d17cd3ca47b20112c67934a0093946e9024bd93154939d8334842f361",
+      "changes": [
+        {
+          "kind": "assert_AST_to_explicit_runtime_error",
+          "count": 12
+        },
+        {
+          "kind": "optimizer_refusal_preserved"
+        }
+      ],
+      "source_path": "int-resume31/rank-raw/verify_rooted_rank_one.py"
+    },
+    {
+      "original": "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/originals/reflection-trotter-1-verify_small_reflection_generator.py.txt",
+      "original_sha256": "809b5b52e202bab721b0ae1733b95c1e271c5b2a9f8372159fd052cb5113fbd2",
+      "maintained": "computations/verification/verify_groth_reflection_trotter_verify_small_reflection_generator.py",
+      "maintained_sha256": "6e820767d6e44c7ad73a004747d445f83ce079dde76bcbc0ee8cbb4999017d4d",
+      "changes": [
+        {
+          "kind": "assert_AST_to_explicit_runtime_error",
+          "count": 9
+        },
+        {
+          "kind": "optimizer_refusal_preserved"
+        }
+      ],
+      "source_path": "int-resume31/rank-raw/verify_small_reflection_generator.py"
+    },
+    {
+      "original": "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/originals/reflection-trotter-1-verify_trotter_probe_closure.py.txt",
+      "original_sha256": "a9aeb0127817219b5173f28dd684c2704a6eb642d71befccf518e8b8edd6f44c",
+      "maintained": "computations/verification/verify_groth_reflection_trotter_verify_trotter_probe_closure.py",
+      "maintained_sha256": "8abd30c4a7b0b7ed9596514347f6af732fae6c5c233d78fb012cdaafe456c692",
+      "changes": [
+        {
+          "kind": "assert_AST_to_explicit_runtime_error",
+          "count": 3
+        },
+        {
+          "kind": "optimizer_refusal_preserved"
+        }
+      ],
+      "source_path": "int-resume31/rank-raw/verify_trotter_probe_closure.py"
+    },
+    {
+      "original": "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/originals/reflection-trotter-1-verify_thinning.py.txt",
+      "original_sha256": "57ebedcc65feb5765d3ea17c6bc2332290aa536dc306c2cf002899de4df1ee94",
+      "maintained": "computations/verification/verify_groth_reflection_trotter_verify_thinning.py",
+      "maintained_sha256": "1e8ce2a3460a089fb14afc34f91060ffbcb11323d0b1c754f94c9c3d607b85f7",
+      "changes": [
+        {
+          "kind": "assert_AST_to_explicit_runtime_error",
+          "count": 3
+        },
+        {
+          "kind": "optimizer_refusal_preserved"
+        }
+      ],
+      "source_path": "int-resume31/rank-raw/verify_thinning.py"
+    },
+    {
+      "original": "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/originals/phase-mixture-1-verify_one_sided_mixture.py.txt",
+      "original_sha256": "81645defb03619525c58416a15b0fc9b073e5e667a6328b625bf1bc5b75b6e24",
+      "maintained": "computations/verification/verify_groth_phase_mixture_verify_one_sided_mixture.py",
+      "maintained_sha256": "e368a260de3d868e42b82bbcc7cddea42ea8a15fac035f7b856212594f013989",
+      "changes": [
+        {
+          "kind": "assert_AST_to_explicit_runtime_error",
+          "count": 3
+        },
+        {
+          "kind": "optimizer_refusal_preserved"
+        }
+      ],
+      "source_path": "int-resume31/rank-raw/verify_one_sided_mixture.py"
+    }
+  ]
+}

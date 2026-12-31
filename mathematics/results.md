@@ -1,5 +1,16 @@
 # Theorem families and their limits
 
+## 2026-12-31: Rooted rank-one continuity, constant-gauge Trotter and phase-mixture stationarity
+
+**BGS-TRACE-2609 (proved):** [Rooted rank-one reflection continuity at unit component density, native fixed-design implementation, and sharp escaped-Hilbert obstruction](../mathematics/fixed-map/registration_trace_2609.md). Exact common-root joint weak convergence of standard Haar rank-one reflection for any realizable unit-component-density stationary law, multiplicities and random spectra included, no second count moment/pathwise counting rate. Compensated marked cot field fixed by weak input; complete native fixed-design short bridge implementation on literal 41-power tower under same density assumption. Sharp nonnative regular simple clocks with bounded gaps and exact long vanishing trace prefixes show failure without unit component density by escaped Hilbert level, output-only distinguishing statistic. No actual native unit density, original pin rank-one invariance, full BGS or J2.
+
+**BGS-TRACE-2610 (proved):** [Uniform compact-gauge rank-one Trotter comparison and a new conditional full Sine2 characterization, with exact stationary pair and thinning consequences](../mathematics/fixed-map/registration_trace_2610.md). For every realizable unit-component-density stationary weak law, sign-symmetrized rank-one invariance at an arbitrary sequence of phases tending to zero forces exact full Dyson weak-law semigroup invariance and hence Sine2. New uniform finite compact-gauge positive-probe Trotter estimate O_F,M((1+s)|φ|+(1+s)/N) uses exact closed cot field covariance algebra and central convolution commutation, no evolved-probe derivative control or count moments. Prior small-phase Taylor gives exact Sine pair law and one-ratio matching, plus finite Bernoulli thinning and exponential local-count consequences. Actual physical native symmetrized reflection invariance and unit density remain unproved; original finite-array pair UI/J2 separate.
+
+**BGS-TRACE-2611 (proved):** [Stationarity under a single commuting finite phase probability mixture accumulating at identity forces the full unit-density weak Sine2 law](../mathematics/fixed-map/registration_trace_2611.md). For unit-component-density realizable stationary rooted law, central finite reflection kernels induce commuting weak transitions. Bounded iid symmetric harmonic martingale and Hewitt-Savage imply invariance under every supported interior phase from a single probability mixture; one-sided Taylor exact global-root first derivative cancellation gives full Dyson semigroup stationarity when support accumulates at identity from either side. Full Sine2 follows, no native stationarity, actual unit density or J2. The mixture may have infinite support but is a probability, not an infinite-activity principal-value Lévy generator; finite proof checks are not asymptotic formalization.
+
+Independent reviews: [evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231](../evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/README.md).
+
+
 ## 2026-12-31: General weak Dyson heat relaxation and complete component-density conservation
 
 **BGS-TRACE-2607 (proved):** [Full large fixed microscopic circular Dyson heat relaxation to Sine2 at unit component density](../mathematics/fixed-map/registration_trace_2607.md). For every realizable stationary rooted weak point-process law with unit component intensity, full T_s weak convergence to Sine2 as s→∞ in iterated dimension-first large fixed microscopic age. Exact positive broad Cauchy L1 and two-height pin of the endogenous free density via Lipschitz target map, then dimension diagonalization and genuine joint-age mixture theorem. No initial second-count, spectral-ramp or mesoscopic-regularity hypotheses. Unique invariant within realizable unit-density class. No arbitrary joint rate, actual native component density, native stationarity or original J2.
@@ -2093,7 +2104,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2545 registered claims: 2474 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2548 registered claims: 2477 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -2260,7 +2271,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (2435 claims)
+### TRACE family (2438 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -4699,5 +4710,8 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2606` | **PROVED** | Rooted fixed microscopic Dyson heat preserves every initial intensity and propagates same-order count uniform integrability |
 | `BGS-TRACE-2607` | **PROVED** | Full large fixed microscopic circular Dyson heat relaxation to Sine2 at unit component density |
 | `BGS-TRACE-2608` | **PROVED** | Exact preservation of the complete ergodic-intensity distribution and full large-fixed microscopic Dyson relaxation to the corresponding sine mixture |
+| `BGS-TRACE-2609` | **PROVED** | Rooted rank-one reflection continuity at unit component density, native fixed-design implementation, and sharp escaped-Hilbert obstruction |
+| `BGS-TRACE-2610` | **PROVED** | Uniform compact-gauge rank-one Trotter comparison and a new conditional full Sine2 characterization, with exact stationary pair and thinning consequences |
+| `BGS-TRACE-2611` | **PROVED** | Stationarity under a single commuting finite phase probability mixture accumulating at identity forces the full unit-density weak Sine2 law |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
