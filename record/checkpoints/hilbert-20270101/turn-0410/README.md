@@ -1,0 +1,2 @@
+# Raw continuation at 04:10 EKB
+Exact predecessor 2f75b7c365d3c2fd36a2d8a795d09d2444f25262; main 93a887efd5f107cd0821a77f5b110bd7ad9651b8; other agent #719 draft 6aca669f, both fresh hosted runs passed but not ours to merge. This is a raw evidence checkpoint: candidate proofs and controls, independent science reviews pending; no registry promotion or main merge. Native full weak Sine2, Half and J2 remain open.
