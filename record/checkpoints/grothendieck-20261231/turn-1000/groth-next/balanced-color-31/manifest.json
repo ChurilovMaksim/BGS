@@ -1,0 +1,31 @@
+{
+  "analytic": "independent peer PASS exact source",
+  "files": {
+    "BalancedColorFinite.lean": "7fd05f3ae1b94f6ded755d6996f42690df4bd77d31a5441cf0181c83f5a0437d",
+    "BalancedColorFinite.log": "0b032a54d6c8953b1c22b5c401e7959ef44619715fa075c73d70aafe66cec5b3",
+    "independent_analytic_audit.md": "43775f0f815291e47fcdf1e4fa6bc822a7402bc5457ed5885314d344d576252c",
+    "native_all_odd_balanced_color_singleton_signed_transform.md": "06fd1aac19b306b71ccb4146aa4824ea027036c192178f94f36405aa30c41312",
+    "replay_balanced_color.json": "a5273af2079c1f1cfa542d0ac1030cbbfa52a948cfb4373aa573d49a4b934e78",
+    "replay_balanced_color.py": "ced37298aa9f5cc8659c083a9a303bd4a09282a02c580d6652f4778327dc6527"
+  },
+  "finite": {
+    "counts": {
+      "adverse": 370,
+      "coefficients": 9,
+      "complex_jacobi": 360,
+      "geometry": 103,
+      "positive": 1080,
+      "scalar": 9
+    },
+    "worst": {
+      "coefficients": 1.5446794515695955e-15,
+      "complex_jacobi": 1.0814248601538756e-10,
+      "geometry": 5.293403639932551e-14,
+      "positive": 1.5989072442388984e-15,
+      "scalar": 7.473417450352271e-17
+    }
+  },
+  "lean": "6 bounded declarations, Lean 4.33.1 warningAsError, standard axioms only; not full analytic formalization",
+  "scope": "all-odd balanced coherent color transport and complete singleton-sensitive signed occupancy; no native W6/J2/Sine2",
+  "source": "native_all_odd_balanced_color_singleton_signed_transform.md"
+}
