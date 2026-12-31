@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2558 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2621.**
-Доказано в заявленном объёме: 2487; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**2562 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2625.**
+Доказано в заявленном объёме: 2491; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,10 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-2625](mathematics/fixed-map/registration_trace_2625.md) | Exact true signed similarity metric and every-date bilateral native holonomy/curvature deflation | proved |
+| [BGS-TRACE-2624](mathematics/fixed-map/registration_trace_2624.md) | Uniform microscopic heat comparison under relative anisotropic Hermitian covariance by root-averaged Laplace tests and central Casimir | proved |
+| [BGS-TRACE-2623](mathematics/fixed-map/registration_trace_2623.md) | Entropy-shifted orthogonal quantum Koopman normal form, exact effective frame rank and sparse structural transitions | proved |
+| [BGS-TRACE-2622](mathematics/fixed-map/registration_trace_2622.md) | Stationary-pole sign recovery for projected unitary contact renewal with dimension-free microscopic gap rounding | proved |
 | [BGS-TRACE-2621](mathematics/fixed-map/registration_trace_2621.md) | Dimension-free fermionic particle-hole comparison, local total-variation universality and sharp kinetic Fisher saturation | proved |
 | [BGS-TRACE-2620](mathematics/fixed-map/registration_trace_2620.md) | Actual deep soft core in sharp native aperture, opposite-sign flux, exact chiral index boundary and genuine growing short signed soft-block replacement | proved |
 | [BGS-TRACE-2619](mathematics/fixed-map/registration_trace_2619.md) | Actual static half-clock spectral near-mode count, true Frobenius survival and no-cost signed insertion of the genuine mixed holonomy walk | proved |
@@ -140,10 +144,6 @@ $$
 | [BGS-TRACE-2612](mathematics/fixed-map/registration_trace_2612.md) | Gauge-free cot-level generator on arbitrary realizable rooted laws and exact complete two-hole harmonic mean stationary scalar and pair characterization | proved |
 | [BGS-TRACE-2611](mathematics/fixed-map/registration_trace_2611.md) | Stationarity under a single commuting finite phase probability mixture accumulating at identity forces the full unit-density weak Sine2 law | proved |
 | [BGS-TRACE-2610](mathematics/fixed-map/registration_trace_2610.md) | Uniform compact-gauge rank-one Trotter comparison and a new conditional full Sine2 characterization, with exact stationary pair and thinning consequences | proved |
-| [BGS-TRACE-2609](mathematics/fixed-map/registration_trace_2609.md) | Rooted rank-one reflection continuity at unit component density, native fixed-design implementation, and sharp escaped-Hilbert obstruction | proved |
-| [BGS-TRACE-2608](mathematics/fixed-map/registration_trace_2608.md) | Exact preservation of the complete ergodic-intensity distribution and full large-fixed microscopic Dyson relaxation to the corresponding sine mixture | proved |
-| [BGS-TRACE-2607](mathematics/fixed-map/registration_trace_2607.md) | Full large fixed microscopic circular Dyson heat relaxation to Sine2 at unit component density | proved |
-| [BGS-TRACE-2606](mathematics/fixed-map/registration_trace_2606.md) | Rooted fixed microscopic Dyson heat preserves every initial intensity and propagates same-order count uniform integrability | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

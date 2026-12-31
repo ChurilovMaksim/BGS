@@ -1,0 +1,38 @@
+groth-next/relay-pauli-saturation/MetricNeutralHeatFinite.lean:14:18: warning: Variable name `he` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _he
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+groth-next/relay-pauli-saturation/MetricNeutralHeatFinite.lean:20:61: error: Tactic `decide` failed for proposition
+  1 / 2000 / 3 - 196 * (1 / 2000) ^ 2 ≥ 1 / 2000 / 6
+because its `Decidable` instance
+  (1 / 2000 / 6).instDecidableLe (1 / 2000 / 3 - 196 * (1 / 2000) ^ 2)
+did not reduce to `isTrue` or `isFalse`.
+
+After unfolding the instances `instDecidableEqBool`, `Bool.decEq`, `Int.decLt`, `Int.decNonneg`, and `Rat.instDecidableLe`, reduction got stuck at the `Decidable` instance
+  match (1 / 2000 / 3 - 196 * (1 / 2000) ^ 2).blt (1 / 2000 / 6), false with
+  | false, false => isTrue ⋯
+  | false, true => isFalse ⋯
+  | true, false => isFalse ⋯
+  | true, true => isTrue ⋯
+groth-next/relay-pauli-saturation/MetricNeutralHeatFinite.lean:22:68: error: Tactic `decide` failed for proposition
+  1 / 2 - 1 / 2000 ≥ 1 / 3
+because its `Decidable` instance
+  (1 / 3).instDecidableLe (1 / 2 - 1 / 2000)
+did not reduce to `isTrue` or `isFalse`.
+
+After unfolding the instances `instDecidableEqBool`, `Bool.decEq`, `Int.decLt`, `Int.decNonneg`, and `Rat.instDecidableLe`, reduction got stuck at the `Decidable` instance
+  match (1 / 2 - 1 / 2000).blt (1 / 3), false with
+  | false, false => isTrue ⋯
+  | false, true => isFalse ⋯
+  | true, false => isFalse ⋯
+  | true, true => isTrue ⋯
+'Bgs.MetricNeutralHeatFinite.steinScaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bgs.MetricNeutralHeatFinite.bilateralLinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bgs.MetricNeutralHeatFinite.localMetricConstant' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Bgs.MetricNeutralHeatFinite.projectionConstant' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Bgs.MetricNeutralHeatFinite.neutralQuotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bgs.MetricNeutralHeatFinite.quadraticPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bgs.MetricNeutralHeatFinite.squareCompleteScaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bgs.MetricNeutralHeatFinite.braidCross' depends on axioms: [propext, Classical.choice, Quot.sound]

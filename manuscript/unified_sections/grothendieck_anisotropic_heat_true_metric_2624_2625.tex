@@ -1,0 +1,219 @@
+% Exact anisotropic microscopic heat and native true similarity metric; finite kernels only.
+\begingroup\sloppy\setlength{\emergencystretch}{5em}
+\newcommand{\GrothHeatMetricDisplay}[2]{\par\begingroup\smallskip\noindent\makebox[\linewidth][c]{\sbox0{\(\displaystyle #1\)}\ifdim\wd0>.91\linewidth\resizebox{.91\linewidth}{!}{\usebox0}\else\usebox0\fi\hspace{.5em}#2}\par\smallskip\endgroup}
+
+% exact source e9d42de6a01f91a359063963c17d041c500d4a8cf72b1207de05dd2f6b95e245
+\noindent\textbf{BGS-TRACE-2624.} \BgsSource{mathematics/fixed-map/microscopic_anisotropic_heat_root_ratio_stability.md}{Proof source.}\par
+\subsection{Dimension-free microscopic heat comparison by root-averaged positive ratios and the Casimir}
+
+\textbf{Theorem.} Let two left-multiplication Brownian diffusions on U(N) have constant Hermitian noise covariances, one isotropic I/N in the unnormalized real HS orthonormal Hermitian basis, the other positive covariance \ensuremath{\sum}\_N with \textbar\textbar \ensuremath{\sum}\_N\ensuremath{\mathord{-}}I/N\textbar\textbar op\ensuremath{\le}\ensuremath{\delta}\_N/N. Use microscopic generator normalization 1/(2N) times the expectation of the square of the constant left-action differential field. For any fixed finite product of bounded positive local determinantal ratios (same common uniform origin, fixed test offsets and width parameters), the expectation under the two diffusions differs uniformly in the initial deterministic U and fixed microscopic time s\ensuremath{\ge}0 by
+
+C(s,probes) \ensuremath{\delta}\_N {[}1+log N{]}.
+
+Thus \ensuremath{\delta}\_N=o(1/log N) suffices for equality of all these limiting root-averaged fixed-s ratio tests, without count UI, eigenvalue separation or Frobenius coupling dimension loss. Completeness of this positive ratio family is the prior general root-law theorem. This is a new general *comparison* statement, not actual native heat stationarity or a proof of Sine\textsubscript{2}.
+
+\subsubsection{1. Fixed tests on the unfolded circle}
+
+For angle \ensuremath{\theta}\_j use x\_j=N\ensuremath{\theta}\_j/(2\ensuremath{\pi}) mod N. In the exact periodized ratio test write
+
+F\_X(U)=exp(\ensuremath{\mathord{-}}\ensuremath{\sum}\_j f\_N(x\_j\ensuremath{\mathord{-}}X)), F\_N(U)=N\^{}-1 \ensuremath{\int}\_\{circle length N\} F\_X(U) dX.
+
+Here f\_N is a fixed finite sum of positive log ratios with fixed offsets, each of the form
+
+log{[}(cosh(2\ensuremath{\pi}b/N)\ensuremath{\mathord{-}}cos(2\ensuremath{\pi}(x\ensuremath{\mathord{-}}t)/N))/(cosh(2\ensuremath{\pi}a/N)\ensuremath{\mathord{-}}cos(2\ensuremath{\pi}(x\ensuremath{\mathord{-}}t)/N)){]},\\
+0\textless a\textless b, t fixed.
+
+Fixed powers give sums of the same kind. The common constant normalization in determinant form gives this exact real class function. If all summands absent F=1 trivially. Otherwise uniformly for N large, in terms of torus distance d\_0(x) to zero,
+
+c (1+d\_0(x))\^{}-2 \ensuremath{\le} f\_N(x) \ensuremath{\le} C (1+d\_0(x))\^{}-2,\\
+\textbar f\textquotesingle\_N(x)\textbar\ensuremath{\le}C (1+d\_0(x))\^{}-3, \textbar f\textquotesingle\textquotesingle\_N(x)\textbar\ensuremath{\le}C (1+d\_0(x))\^{}-4.
+
+Indeed cosh(2\ensuremath{\pi}a/N)\ensuremath{\mathord{-}}cos(2\ensuremath{\pi}(x\ensuremath{\mathord{-}}t)/N) comparable to (1+d\_t\textsuperscript{2})/N\textsuperscript{2} on the full circle; the cosh numerator difference is fixed-order N\^{}-2, and differentiated difference of logs gives the stated decay by denominator bounds and \textbar sin(2\ensuremath{\pi}(x\ensuremath{\mathord{-}}t)/N)\textbar\ensuremath{\le}C d\_t/N. Fixed t changes d\_0 by a bounded amount. The exact determinant form is a smooth bounded class function of U, even at repeated eigenvalues.
+
+\subsubsection{2. Uniform instantaneous generator discrepancy}
+
+Let X\_B F(U)=d/dt F(e\^{}\{itB\}U)\textbar\_0 for Hermitian B. At simple eigenangles, write B in the current eigenbasis. The first and second unfolded eigenangle derivatives are
+
+x\textquotesingle\_j=N B\_jj/(2\ensuremath{\pi}),\\
+x\textquotesingle\textquotesingle\_j=N/(2\ensuremath{\pi}) \ensuremath{\sum}\_\{k\ensuremath{\ne}j\}\textbar B\_jk\textbar\textsuperscript{2} cot(\ensuremath{\pi}(x\_j\ensuremath{\mathord{-}}x\_k)/N).
+
+They follow by second-order perturbation of a unitary along e\^{}\{itB\}U; all final bounds extend by continuity of the smooth class function at collisions. Let L=(1/(2N)) E\_0 X\_B\textsuperscript{2}, \ensuremath{\widetilde L}=(1/(2N)) E\_\ensuremath{\sum} X\_B\textsuperscript{2}. Relative covariance difference \ensuremath{\delta}/N in real Hermitian HS coordinates is unchanged by conjugating into this eigenbasis. In particular the real diagonal covariance submatrix op difference \ensuremath{\le}\ensuremath{\delta}/N, and the difference of each E\textbar B\_jk\textbar\textsuperscript{2} \ensuremath{\le}C \ensuremath{\delta}/N (real and imaginary orthonormal offdiagonal coordinates).
+
+Since \ensuremath{\partial}\_j F\_X=\ensuremath{\mathord{-}}f'\_j F\_X and \ensuremath{\partial}\_j\ensuremath{\partial}\_k F\_X=F\_X(f'\_j f'\_k\ensuremath{\mathord{-}}\ensuremath{\delta}\_jk f'\,'\_j), the diffusion part discrepancy is bounded by
+
+C \ensuremath{\delta} F\_X \ensuremath{\sum}\_j{[}(f\textquotesingle\_j)\textsuperscript{2}+\textbar f\textquotesingle\textquotesingle\_j\textbar{]}.
+
+The root average of this expression is O(\ensuremath{\delta}): use F\_X\ensuremath{\le}1, each particle's integral equals the same integral on length N, and N particles cancel the uniform origin normalization. For the eigenvalue drift term, symmetrize the pair coefficients E\textbar B\_jk\textbar\textsuperscript{2}=E\textbar B\_kj\textbar\textsuperscript{2}. The bound \textbar cot(\ensuremath{\pi}d/N)\textbar\ensuremath{\le}CN/d for circular distance d\ensuremath{\in}(0,N/2{]} and the normalizations above give
+
+C \ensuremath{\delta} F\_X \ensuremath{\sum}\_\{j\ensuremath{\ne}k\} \textbar f\textquotesingle\_j\ensuremath{\mathord{-}}f\textquotesingle\_k\textbar/dist\_circ(x\_j,x\_k).
+
+No inverse spacing alone occurs; the divided difference includes the derivative cancellation.
+
+To bound its origin average, use dyadic radius shells R=1,2,4,\ldots, with initial ball radius O(1), around X, truncated at N/2. Let Z\_R(X) count points in shell R. Always E\_X Z\_R\ensuremath{\le}CR exactly by uniform origin and total N points. If two shells comparable (R,S within factor 4), their divided difference \ensuremath{\le}CR\^{}-4: for separation \textless cR the circular arc stays away from zero at radius \ensuremath{\gtrsim}R and use f'`; otherwise use f' bounds divided by cR. Combine the finite comparable neighboring shells into a count Z with F\_X\ensuremath{\le}exp(\ensuremath{\mathord{-}}c Z/R\textsuperscript{2}). Then F\_X Z\textsuperscript{2}/R\^{}4\ensuremath{\le}C Z/R\textsuperscript{2}, and origin average \ensuremath{\le}C/R, summable over dyadic R. For separated shells S\ensuremath{\ge}4R (enlarge the precise comparison constant harmlessly), circular separation \ensuremath{\ge}cS by the triangle inequality for distances to root, so divided difference \ensuremath{\le}CR\^{}-3/S. Bound F\_X Z\_R\ensuremath{\le}CR\textsuperscript{2} uniformly, E\_X Z\_S\ensuremath{\le}CS, giving \ensuremath{\le}C/R for each shell pair. Sum over S (O(1+log N) choices), then over R gives O(1+log N). The same estimates cover wrapping and point collisions by continuity; arbitrary point multiplicities are allowed.
+
+Therefore
+
+sup\_\{U\ensuremath{\in}U(N)\} \textbar(\ensuremath{\widetilde L}\ensuremath{\mathord{-}}L) F\_N(U)\textbar\ensuremath{\le}C \ensuremath{\delta}(1+log N).
+
+This root-averaged estimate is stronger for these bounded tests than a pathwise coupled Frobenius perturbation. No second-moment UI has been used.
+
+\subsubsection{3. Exact semigroup commutation removes the heated-test derivative issue}
+
+L is the isotropic Laplace/Casimir operator on the compact group U(N), bi-invariant. In algebraic terms the sum X\_\{E\_a\}\textsuperscript{2} for an HS orthonormal full Hermitian basis is unchanged by the adjoint representation and commutes with every X\_B: the matrix of {[}X\_B,X\_Ea{]} in the orthonormal basis is skew, and its contraction against the symmetric two-word sum cancels. Hence {[}L,\ensuremath{\widetilde L}{]}=0 for every fixed constant left-action covariance \ensuremath{\sum}; also \ensuremath{\widetilde L}\ensuremath{\mathord{-}}L commutes with the isotropic heat semigroup on smooth functions. Both semigroups P\_s, \ensuremath{\widetilde P}\_s are Markov sup-norm contractions. Duhamel thus yields the exact commuted integral
+
+\ensuremath{\widetilde P}\_s F\_N\ensuremath{\mathord{-}}P\_s F\_N\\
+=\ensuremath{\int}\_0\^{}s \ensuremath{\widetilde P}\_\{s\ensuremath{\mathord{-}}t\}(\ensuremath{\widetilde L}\ensuremath{\mathord{-}}L)P\_t F\_N dt\\
+=\ensuremath{\int}\_0\^{}s \ensuremath{\widetilde P}\_\{s\ensuremath{\mathord{-}}t\}P\_t(\ensuremath{\widetilde L}\ensuremath{\mathord{-}}L) F\_N dt.
+
+Take the sup norm and use §2. This avoids any derivative estimates on P\_tF\_N. The arguments work for fixed s and products of positive ratios because f\_N remains a sum with the stated envelopes. In particular even subpolynomial covariance error \ensuremath{\delta}=e\^{}\{-c sqrt(log N)\} suffices. If the physical broad-mark construction yields a constant-covariance Brownian noise close to isotropic at this rate, its fixed-time positive ratio laws agree with isotropic heat. A state-dependent covariance or arbitrary noninvariant drift does not satisfy this commutation argument. No assertion of local law at time zero is made without the separate native fixed-positive-time input or retrospective theorem.
+
+The general worker supplied the generator shell argument and exact central Casimir commutation. Independent analytic review requested. This proof depends on the specified covariance and positive ratio normalization, not on the native entropy-PVM approximation. No mathematical claim of complete BGS from this comparison.
+
+\subsubsection{4. General bounded Laplace local tests and exact complex-to-Hermitian covariance transfer}
+
+The comparison extends to any fixed nonnegative smooth compactly supported test \ensuremath{\varphi} on the unfolded real line, periodized on the circle. Add \ensuremath{\varepsilon} times one reference positive contrast of §1 to \ensuremath{\varphi} for fixed \ensuremath{\varepsilon}\textgreater0. The regularized f\_N=\ensuremath{\varphi}\_N+\ensuremath{\varepsilon} f\_ref,N satisfies all envelopes of §1 with constants possibly depending on \ensuremath{\varepsilon}. The same generator proof applies. Removing the regularization costs uniformly at most
+
+\ensuremath{\varepsilon} E\_X \ensuremath{\sum}\_j f\_ref,N(x\_j\ensuremath{\mathord{-}}X)=\ensuremath{\varepsilon} \ensuremath{\int}\_\{length N circle\} f\_ref,N \ensuremath{\le} C \ensuremath{\varepsilon}
+
+by \textbar e\^{}-a\ensuremath{\mathord{-}}e\^{}-(a+b)\textbar\ensuremath{\le}b and exact unit root-averaged intensity. Thus first N\ensuremath{\to}\ensuremath{\infty} and then \ensuremath{\varepsilon}\ensuremath{\downarrow}0 gives equality of the limiting Laplace functional for any fixed smooth compact nonnegative probe. Uniform approximation extends to nonnegative continuous compact probes with the same unit-intensity estimate. Consequently for fixed positive microscopic time, the weak point-process laws have the same limits whenever either converges; no second-count UI or existing ratio completeness is needed for this extension. Tightness follows from unit intensity on bounded windows (Markov and standard vague topology compactness). This still does not determine the limit law.
+
+For a complex unitary holonomy frame C=E\textbar G\textgreater\textless G\textbar{} on normalized HS, C0=I/N\textsuperscript{2}, independent uniform unit phase \ensuremath{\zeta} and Hermitian noise B=(\ensuremath{\zeta}G+bar\ensuremath{\zeta} G*)/sqrt(2), one has for every Hermitian A (unnormalized HS coordinates)
+
+E(Tr A B)\^{}2=E\textbar Tr A G\textbar\textsuperscript{2}=N\textsuperscript{2}\ensuremath{\langle}A,C A\ensuremath{\rangle}\_\{2,N\}.
+
+Thus \textbar\textbar C\ensuremath{\mathord{-}}C0\textbar\textbar op\ensuremath{\le}\ensuremath{\delta}/N\textsuperscript{2} implies the actual real Hermitian covariance op bound \textbar\textbar \ensuremath{\sum}\ensuremath{\mathord{-}}I/N\textbar\textbar\ensuremath{\le}\ensuremath{\delta}/N, without dimension amplification. Also E\_\ensuremath{\zeta} B\textsuperscript{2}=I exactly for unitary G, giving the usual physical Itô correction under microscopic scaling. The left-action Brownian construction with constant label sampling satisfies the invariance required by §3; a changing state-dependent label law would not.
+
+Independent reconciliation analytic PASS on scaling, covariance real/complex conversion, radial Hessian, shell summation, collision and wrap continuity, Casimir semigroup commutation and compact probe regularization. This yields a general heat-comparison theorem from relative covariance convergence at rate o(1/log N), far weaker than rates needed by global pathwise HS coupling. In particular it can be used to audit broad-mark physical diffusion comparisons, not to infer that a given deterministic initial spectrum is stationary.
+
+\subsubsection{5. Projective covariance and deterministic schedules}
+
+Only the traceless real Hermitian block of the covariance need be relatively close: the central field X\_I annihilates every common-origin averaged class function and commutes all invariant fields, so scalar variance and mixed scalar-traceless terms vanish on this subspace and its evolution. For deterministic time-dependent left-invariant covariance schedules satisfying the same pointwise relative error \ensuremath{\delta}(t) on traceless directions, the central isotropic Casimir commutes each instantaneous generator and its time-ordered propagator. The variation-of-constants argument gives instead
+
+sup \textbar \ensuremath{\widetilde P}\_\{0,s\}F\_N\ensuremath{\mathord{-}}P\_s F\_N\textbar\ensuremath{\le}C (1+log N)\ensuremath{\int}\_0\^{}s \ensuremath{\delta}(t)dt.
+
+This conclusion requires no random adapted/state-dependent covariance. The fixed-covariance theorem and its proof remain the core; the deterministic schedule extension uses the usual time-dependent Markov propagators.
+
+Independent reconciliation finite tests: 200 Hermitian-path second derivatives at N=3,5,7,9,13 with two shifted positive probes (one squared), radial vs direct finite differences scaled Richardson residual \ensuremath{\le}9.09e\ensuremath{\mathord{-}}11; 30 rigid/all-coincident/near-collision/antipodal-wrap/random cluster configurations through N=251 (analytic collision limit), root shell drift divided by log(2+N) \ensuremath{\le}.36392. These are finite checks of the kernel formulas and not a numerical asymptotic proof.
+
+
+% exact source d6c96742b0a68750cfe01f84e1dcff5e8a7c6e275bf3e21377bb2915abdb25a0
+\noindent\textbf{BGS-TRACE-2625.} \BgsSource{mathematics/fixed-map/native_true_metric_every_date_signed_holonomy_deflation.md}{Proof source.}\par
+\subsection{Exact signed-similarity Lyapunov metric and every-date native holonomy deflation}
+
+\textbf{Scope.} This is a true positive multiplicative filter inside a similarity of the ACTUAL monitored transfer, not a perturbative insertion or replacement of its signed path weights. It follows from the actual all-horizon holonomy observability and local logarithmic recurrence. It can amplify the observability penalty at Heisenberg clocks to strength N/polylog N in an equivalent Hilbert norm. No o(N) signed trace estimate is claimed: the remaining low-penalty correlated modes, or an appropriate parity mechanism, must still be controlled.
+
+Use exact U\textsubscript{2}=Q\ensuremath{\otimes}Q, K=P U\textsubscript{2} P on ran P, tape swap S commuting P and U\textsubscript{2}. Existing native sources \nolinkurl{native_exact_noncommutative_log_hyperbolic_survival.md}, \nolinkurl{native_true_soft_core_signed_flux_and_chiral_index_boundary.md}, TRACE2617--2620 supply the stated signed conventions and holonomy word estimates. All norms below are on the literal finite matrices.
+
+\subsubsection{1. Strong local log metric on the complete aperture}
+
+Let M\_i be the two actual mixed holonomy axis gates, SM\_iS=M\_i\^{}-1. Their real odd smooth logarithmic cutoffs \ensuremath{\ell}(M\_i), combined along the fixed eigen-directions of the linear clock, give Hermitian A\_u,A\_s. Rescale both by the same fixed factor so \textbar\textbar A\_i\textbar\textbar\ensuremath{\le}1. Then S A\_i S=\ensuremath{\mathord{-}}A\_i exactly, and log recurrence orientation
+
+\textbar\textbar(U\textsubscript{2}* A\_u U\textsubscript{2}\ensuremath{\mathord{-}}\ensuremath{\lambda} A\_u)P\textbar\textbar+\textbar\textbar(U\textsubscript{2}* A\_s U\textsubscript{2}\ensuremath{\mathord{-}}\ensuremath{\lambda}\^{}-1 A\_s)P\textbar\textbar{} \ensuremath{\le} \ensuremath{\eta}\_N,
+
+where \ensuremath{\lambda}\ensuremath{\in}(5,6), \ensuremath{\eta}\_N=C \ensuremath{\tau} N\^{}-b0 log\textsuperscript{2} N, b0\textgreater.99 (or the certified common exponent from the actual fixed-mark and separator bounds), N\ensuremath{\eta}\_N\textsuperscript{2}=o(1).
+
+For clarity why the recurrence holds on the FULL ran P and not only its soft core: actual aperture radius 4096\ensuremath{\tau} and the ordinary axis phases are inside the 10\^{}-6 chord, with H\ensuremath{\mathord{-}}G\ensuremath{\le}400\ensuremath{\tau} and fixed commutators controlled by the prior near-inverse-dimension estimates. The spectral separation cutoff with radii 10\^{}-6,2\ensuremath{\cdot}10\^{}-6,3\ensuremath{\cdot}10\^{}-6 gives bad tails for the original M\_i on P bounded by the fixed inverse-power error. For auxiliary q(M\_i) real logarithm divided by 2\ensuremath{\pi} on chord\ensuremath{\le}3\ensuremath{\cdot}10\^{}-6, supported through 4\ensuremath{\cdot}10\^{}-6, norm\ensuremath{\le}10\^{}-6, transformed M\_i'=U\textsubscript{2}* M\_i U\textsubscript{2} is actual-op close to M\_1\^{}a M\_2\^{}c, \textbar a\textbar+\textbar c\textbar\ensuremath{\le}7. Signed-power telescope and BCH yield \textbar\textbar(M\_i'\ensuremath{\mathord{-}}G')P\textbar\textbar\ensuremath{\le}C\ensuremath{\eta} and \textbar\textbar{[}M\_i',G'{]}\textbar\textbar\ensuremath{\le}C\ensuremath{\eta} for G'=exp(2\ensuremath{\pi}i(aq(M1)+c q(M2))), whose entire chord \ensuremath{\le}2\ensuremath{\pi}\ensuremath{\cdot}7\ensuremath{\cdot}10\^{}-6\textless.001. Smooth cutoff zero on chord\ensuremath{\le}.001 and one on chord\ensuremath{\ge}.005, expanded in fixed Fourier powers, has \textbar\textbar \ensuremath{\chi}(M\_i')P\textbar\textbar\ensuremath{\le}C\ensuremath{\eta} by commuting G'\^{}j through the difference and using each power telescope. Apply the maintained noncommutative log recurrence to P with these original and transformed tails. This establishes the uniform claimed recurrence. Constants concern the literal fixed tiny coupling, not a limit \ensuremath{\tau}\ensuremath{\to}0.
+
+Let F=A\_s\textsuperscript{2}\ensuremath{\mathord{-}}A\_u\textsuperscript{2}, \textbar\textbar F\textbar\textbar\ensuremath{\le}1, \ensuremath{\theta}=1/2000 and G\_P=P(I+\ensuremath{\theta}F)P as operator on ran P. Then (1\ensuremath{\mathord{-}}\ensuremath{\theta})I\ensuremath{\le}G\_P\ensuremath{\le}(1+\ensuremath{\theta})I and exact {[}S,G\_P{]}=0. For v\ensuremath{\in}ran P put w=U\textsubscript{2}v, y=Kv=P w, g=(I\ensuremath{\mathord{-}}P)w, E=\textbar\textbar A\_u v\textbar\textbar\textsuperscript{2}+\textbar\textbar A\_s v\textbar\textbar\textsuperscript{2}. The op recurrence, square expansion and Young give
+
+\textless Fv,v\textgreater\ensuremath{\mathord{-}}\textless Fw,w\textgreater{} \ensuremath{\ge} E/3\ensuremath{\mathord{-}}6\ensuremath{\eta}\_N\textsuperscript{2}\textbar\textbar v\textbar\textbar\textsuperscript{2},\\
+\textbar\textbar Fw\textbar\textbar{} \ensuremath{\le}7 sqrt(E)+2\ensuremath{\eta}\_N\textbar\textbar v\textbar\textbar.
+
+The projection energy difference for ambient I+\ensuremath{\theta}F is
+
+\textbar\textbar g\textbar\textbar\textsuperscript{2}+\ensuremath{\theta}{[}2 Re\textless Fw,g\textgreater\ensuremath{\mathord{-}}\textless Fg,g\textgreater{]}\\
+\ensuremath{\ge} (1/2\ensuremath{\mathord{-}}\ensuremath{\theta})\textbar\textbar g\textbar\textbar\textsuperscript{2}\ensuremath{\mathord{-}}196\ensuremath{\theta}\textsuperscript{2} E\ensuremath{\mathord{-}}16\ensuremath{\theta}\textsuperscript{2}\ensuremath{\eta}\_N\textsuperscript{2}\textbar\textbar v\textbar\textbar\textsuperscript{2},
+
+by two separate Young bounds with \textbar\textbar g\textbar\textbar\textsuperscript{2}/4 each. Consequently the exact one-step inequality on P is
+
+G\_P\ensuremath{\mathord{-}}K* G\_P K \ensuremath{\ge} (\ensuremath{\theta}/6) C\_log +(1/3)D\ensuremath{\mathord{-}}7\ensuremath{\theta} \ensuremath{\eta}\_N\textsuperscript{2} I,\\
+C\_log=P(A\_u\textsuperscript{2}+A\_s\textsuperscript{2})P, D=P U\textsubscript{2}*(I\ensuremath{\mathord{-}}P)U\textsubscript{2} P.
+
+Take T=G\_P\^{}\{1/2\}, \ensuremath{\widetilde K}=TKT\^{}-1, C'=T\^{}-1 C\_log T\^{}-1. With \ensuremath{\varepsilon}=7\ensuremath{\theta}\ensuremath{\eta}\_N\textsuperscript{2}/(1\ensuremath{\mathord{-}}\ensuremath{\theta}), drop D to get \ensuremath{\widetilde K}*\ensuremath{\widetilde K}\ensuremath{\le}(1+\ensuremath{\varepsilon})I\ensuremath{\mathord{-}}\ensuremath{\theta} C'/6. In particular W=(I\ensuremath{\mathord{-}}\ensuremath{\theta} C'/(6(1+\ensuremath{\varepsilon})))\^{}\{1/2\} is invertible, V=(1+\ensuremath{\varepsilon})\^{}-1/2 \ensuremath{\widetilde K}W\^{}-1 an actual contraction. Since T commutes S,
+
+Tr(S K\^{}h) = Tr(S \ensuremath{\widetilde K}\^{}h) = (1+\ensuremath{\varepsilon})\^{}\{h/2\} Tr(S(VW)\^{}h).
+
+The factor is exact, tends to 1 at h\ensuremath{\sim}N. Do not convert this multiplicatively tiny scalar into an additive o(N) error without a prior O(N) signed trace bound. This is every-date strong local log filtering of the actual transfer.
+
+\subsubsection{2. General discounted observability-to-metric lemma}
+
+Let K be any finite contraction and S a commuting symmetry. Let 0\ensuremath{\le}C\ensuremath{\le}I commute with S and assume for EVERY integer H\ensuremath{\ge}1 the observability estimate
+
+\ensuremath{\sum}\_\{0\ensuremath{\le}t\textless H\} (K*)\^{}t C K\^{}t \ensuremath{\le} L(1+H \ensuremath{\delta}) I,
+
+L\ensuremath{\ge}1, 0\textless \ensuremath{\delta}\textless1. Set r=1\ensuremath{\mathord{-}}\ensuremath{\delta}, B\_r=\ensuremath{\sum}\_\{t\ensuremath{\ge}0\} r\^{}t (K*)\^{}t C K\^{}t. Absolute operator convergence follows by contraction. Abel summation and the all-H bound give
+
+B\_r=(1\ensuremath{\mathord{-}}r)\ensuremath{\sum}\_\{H\ensuremath{\ge}1\} r\^{}\{H\ensuremath{\mathord{-}}1\}\ensuremath{\sum}\_\{t\textless H\} K*\^{}t C K\^{}t \ensuremath{\le}2L I.
+
+Exact r K* B\_r K=B\_r\ensuremath{\mathord{-}}C. Thus G=I+B\_r/(2L), I\ensuremath{\le}G\ensuremath{\le}2I, {[}S,G{]}=0 and
+
+G\ensuremath{\mathord{-}}K* G K \ensuremath{\ge} I\ensuremath{\mathord{-}}K*K+C/(2rL)\ensuremath{\mathord{-}}\ensuremath{\delta}/r I.
+
+Equivalently, with T=G\^{}\{1/2\}, C'=T\^{}-1 C T\^{}-1, \ensuremath{\widetilde K}=TKT\^{}-1,
+
+\ensuremath{\widetilde K}*\ensuremath{\widetilde K}\ensuremath{\le}r\^{}-1 (I\ensuremath{\mathord{-}}C\textquotesingle/(2L)).
+
+Set R=(I\ensuremath{\mathord{-}}C'/(2L))\^{}\{1/2\}, V=\ensuremath{\surd}r \ensuremath{\widetilde K} R\^{}-1 contraction. Then exact Tr(S K\^{}h)=r\^{}-h/2 Tr(S(VR)\^{}h). If L=polylog N, N\ensuremath{\delta}=o(1), the scalar is 1+o1 and every true date has positive penality factor of strength 1/polylog N. This is an elementary finite discounted Gramian identity; not claimed to be a new abstract control-theory discovery by itself. Its useful new application is the actual native broad holonomy penalty with an all-H estimate, not the invention of a Gramian.
+
+\subsubsection{3. Actual all-H broad penalty input}
+
+Use C=P C\_B P for the genuine positive broad mixed holonomy defect walk (0\ensuremath{\le}C\ensuremath{\le}I, S-commuting), as controlled by the exact prior trajectory estimate and bounded-digit boost. The earlier finite-horizon proof extends to ALL H: the noncommutative two-sided log Green bound (source (2)) holds for arbitrary H\ensuremath{\ge}2J, J=C log N fixed to make \ensuremath{\lambda}\^{}-2J\ensuremath{\le}N\^{}-2b0; normalize arbitrary initial x and choose static central gauge. Fixed-digit defect costs C(D+H\ensuremath{\delta})\textbar\textbar x\textbar\textbar\textsuperscript{2} by finite word products and fixed mark multiplicativity. The boosted-word squared telescoping (source (11)) uses J\_boost,M=O(log N) fixed by the polynomial label box, not by H. Sum each loss at most its lag times, with the Cauchy length factor. Undo the boost by comparing U\textsubscript{2}\^{}J X\_t to X\_\{t+J\}; extra norm \ensuremath{\le}2\ensuremath{\surd}(J \ensuremath{\sum}\_\{s=t\}\^{}\{t+J\ensuremath{\mathord{-}}1\}\textbar\textbar g\_s\textbar\textbar\textsuperscript{2}), sum squared \ensuremath{\le}4J\textsuperscript{2} D. Include common margins J+M+J\_boost+2 on both ends; excluded O(log N) dates cost at most O(log N)\textbar\textbar x\textbar\textbar\textsuperscript{2} because C\ensuremath{\le}I and K contraction. Shorter H are trivially bounded by that same margin. Thus
+
+\ensuremath{\sum}\_\{t\textless H\}\textless C K\^{}t x,K\^{}t x\textgreater\ensuremath{\le}L\_N(1+H \ensuremath{\delta}\_N)\textbar\textbar x\textbar\textbar\textsuperscript{2}\\
+\ensuremath{\delta}\_N=\ensuremath{\lambda}\^{}-2J+\ensuremath{\eta}\_N\textsuperscript{2}+N\^{}-2b, L\_N=polylog(N), N\ensuremath{\delta}\_N=o(1),
+
+with the fixed already certified exponents. The independent all-H audit checked the margins and boost loss; no estimates at H\ensuremath{\sim}N alone are substituted into an infinite sum. The exact metric from §2 therefore gives a broad positive filter on every actual date with diverging integrated strength N/polylog(N). This does not reassign the actual relative phases or replace K by U\textsubscript{2} with a sharp mask.
+
+\subsubsection{4. Bilateral exact factor and heat trace majorization}
+
+For a penalty satisfying §2, replace C with C+K*C K and adjust constants L (or divide by two first to retain \ensuremath{\le}I). Its all-H sum is bounded by the original bounds for H and H+1. The Gramian gives for some a\ensuremath{\ge}c/L, \ensuremath{\varepsilon}=O(\ensuremath{\delta}), after the corresponding similarity,
+
+\ensuremath{\widetilde K}*(I+a C\textquotesingle)\ensuremath{\widetilde K} \ensuremath{\le} (1+\ensuremath{\varepsilon})I\ensuremath{\mathord{-}}a C\textquotesingle.
+
+Both sides yield the exact bilateral representation
+
+\ensuremath{\widetilde K}=(1+\ensuremath{\varepsilon})\^{}\{1/2\}(I+a C\textquotesingle)\^{}-1/2 V (I\ensuremath{\mathord{-}}a C\textquotesingle/(1+\ensuremath{\varepsilon}))\^{}\{1/2\},
+
+V a contraction, all factors commute with S where the original inputs do. This adds a simultaneous output penalty, no reverse clock assumption. One may analogously choose finitely many shifted penalties. The local G\_log and broad Gramian can be averaged into a single uniformly equivalent S-commuting metric with both penalties and true aperture loss.
+
+By exterior powers, for every k the product of the leading k singular values of \ensuremath{\widetilde K}\^{}h is bounded by (1+\ensuremath{\varepsilon})\^{}\{hk/2\} times the product over increasing eigenvalues c'\_j of C' of {[}(1\ensuremath{\mathord{-}}a c'\_j/(1+\ensuremath{\varepsilon}))/(1+a c'\_j){]}\^{}\{h/2\}. Log weak majorization then yields for fixed p\textgreater0
+
+\textbar\textbar \ensuremath{\widetilde K}\^{}h\textbar\textbar\_p\^{}p \ensuremath{\le} (1+\ensuremath{\varepsilon})\^{}\{hp/2\} Tr exp(\ensuremath{\mathord{-}}c p a h C\textquotesingle).
+
+The uniform equivalence G\ensuremath{\le}2I (or fixed factor for the combined metric) gives c'\_j\ensuremath{\ge}c\_j(C)/2 by min-max. In particular \textbar Tr(S K\^{}h)\textbar\ensuremath{\le}\textbar\textbar \ensuremath{\widetilde K}\^{}h\textbar\textbar\_1 satisfies a true normalized-metric heat-trace upper at h\ensuremath{\sim}N, rate a\ensuremath{\ge}c/polylog N. This is materially stronger filtering time than a small external insertion, but an unsigned heat trace cannot itself evaluate the tape-swap sign. In particular replacing this upper bound by heat *supertrace* is invalid for arbitrary contractions V (e.g.~V=S, odd h converts canceled \ensuremath{\pm} signs to positive). Remaining task: actual o(N) heat trace or a sign-sensitive pairing/transport using additional native structure.
+
+Independent reconciliation analytic PASS on full-aperture log operator recurrence with cutoff constants, projection Young and exact parity, all-H boosted broad defect estimate, Abel Gramian and exact factorization. No native Half, J\textsubscript{2}, Sine\textsubscript{2} closure.
+
+\subsubsection{5. Removal of the normalized curvature insertion obstruction}
+
+This is a particularly useful consequence for the actual mixed commutator marker. Let B\_b,B\_c be genuine mixed four-leg holonomies and take a scale \ensuremath{\delta}=N\^{}-\ensuremath{\alpha}, \ensuremath{\eta}\textless \ensuremath{\alpha}\textless1/2, in the established principal-log near-identity commutator range with marker norm O(N\^{}\ensuremath{\eta}). Define
+
+W=(2\ensuremath{\pi} i \ensuremath{\delta})\^{}-1 log{[}B\_b,B\_c{]},
+
+Hermitian (the scalar convention is the actual curvature source). Exact word telescoping on any fixed vector gives
+
+\textbar\textbar({[}B\_b,B\_c{]}\ensuremath{\mathord{-}}I)x\textbar\textbar\ensuremath{\le}2(\textbar\textbar(B\_b\ensuremath{\mathord{-}}I)x\textbar\textbar+\textbar\textbar(B\_c\ensuremath{\mathord{-}}I)x\textbar\textbar).
+
+The principal logarithm is bounded pointwise by C times chord on the controlled arc, so \textbar\textbar W x\textbar\textbar\textsuperscript{2}\ensuremath{\le}C\ensuremath{\delta}\^{}-2(sum of squared defects). The actual all-H uniform polynomial label bound from §3 then gives
+
+\ensuremath{\sum}\_\{t\textless H\}\textbar\textbar W K\^{}t x\textbar\textbar\textsuperscript{2}\ensuremath{\le}L\_curv(1+H \ensuremath{\delta}\_err)\textbar\textbar x\textbar\textbar\textsuperscript{2},\\
+L\_curv=C \ensuremath{\delta}\^{}-2 L\_N, N \ensuremath{\delta}\_err=o(1).
+
+The lemma §2 applies also to positive C=W\textsuperscript{2} not initially \ensuremath{\le}I: H=1 bounds its operator norm by (1+\ensuremath{\delta}\_err)L\_curv; the Abel bound remains B\_r\ensuremath{\le}2L\_curv, and increase L\_curv by a fixed factor if needed for strict positive inverse. If C does not commute S exactly use C\_sym=(C+S C S)/2, whose all-H bound is unchanged because K commutes S; C\ensuremath{\le}2 C\_sym. Thus actual every-date W\textsuperscript{2} penalty has coefficient c\ensuremath{\delta}\textsuperscript{2}/L\_N, with cumulative Heisenberg strength N\ensuremath{\delta}\textsuperscript{2}/L\_N\ensuremath{\to}\ensuremath{\infty} whenever \ensuremath{\alpha}\textless1/2. This removes the earlier requirement \ensuremath{\alpha}\textless c*/2 (where c* was the very tiny mixed Frobenius defect exponent) imposed by an externally inserted weak filter. No assumption of the curvature marker being positive is needed; its square is positive.
+
+Moreover for true broad mixed gates E\_l and any x,
+
+\textbar\textbar W E\_l x\textbar\textbar\textsuperscript{2}\ensuremath{\le}2\textbar\textbar W x\textbar\textbar\textsuperscript{2}+2\textbar\textbar W\textbar\textbar\textsuperscript{2}\textbar\textbar(E\_l\ensuremath{\mathord{-}}I)x\textbar\textbar\textsuperscript{2}.
+
+Hence the positive average C\_W=E\_l {[}E\_l* W\textsuperscript{2} E\_l{]}, symmetrized by S if needed, obeys the same all-H estimate at cost L\_N(\ensuremath{\delta}\^{}-2+N\^{}\{2\ensuremath{\eta}\})=O(\ensuremath{\delta}\^{}-2 L\_N) since \ensuremath{\alpha}\textgreater \ensuremath{\eta}. The exact metric-bilateral factor therefore enforces the entire broad mixed conjugate curvature family at this diverging cumulative strength. A fixed finite list is handled by adding penalties and costs. Word conjugates can be treated by telescoping their defects (length-squared cost for deterministic words), within the stated budget; no uncontrolled number of constraints is inferred.
+
+In particular the prior amplification bottleneck is genuinely removed by a true equivalent metric on K, rather than a heuristic filter or discarded signed term. The remaining problem is actual low-spectrum multiplicity of these collective curvature penalties, or their parity-sensitive transport. A finite singular marker alone can fail, and the complete broad orbit need not expand from one-copy design alone; actual native collective gap must enter. The abstract product/tensor adverse families discussed in the previous checkpoint do not satisfy the literal native geometry. Independent reconciliation analytic PASS on log normalization, unnormalized Gramian, symmetrization and broad conjugate estimate.
+
+Independent finite controls for §1--4 reported by reconciliation: 194 parity-preserving hyperbolic/perturbed chains with true masks (all PSD defects and factor, signed trace error\ensuremath{\le}2.8e\ensuremath{\mathord{-}}17), 200 nonnormal parity block Gramian cases (Stein solves, max signed trace error\ensuremath{\le}4.83e\ensuremath{\mathord{-}}15). Exact scalar prefactor is retained.
+
+\subsubsection{6. Near-identity metric variant}
+
+Scale the normalized Gramian coefficient by \ensuremath{\xi}\_N \ensuremath{\in}(0,1{]}, e.g.~G=I+\ensuremath{\xi}\_N B\_r/(2L\_c) instead of I+B\_r/(2L\_c). The same exact computation gives G\ensuremath{\mathord{-}}K*GK\ensuremath{\ge}D+c \ensuremath{\xi}\_N C/L\_c\ensuremath{\mathord{-}}O(\ensuremath{\xi}\_N \ensuremath{\delta}\_err)I. All bilateral and exterior bounds scale a by \ensuremath{\xi}\_N and scalar loss by \ensuremath{\xi}\_N; moreover \textbar\textbar T\ensuremath{\mathord{-}}I\textbar\textbar op=O(\ensuremath{\xi}\_N), and using the explicit factor formulas the normalized contraction V differs from K in op by O(\ensuremath{\xi}\_N) (because a\textbar\textbar C'\textbar\textbar=O(\ensuremath{\xi}\_N)). For curvature take \ensuremath{\eta}\textless \ensuremath{\alpha}\textless1/4 and 1/2\textless \ensuremath{\rho}\textless1\ensuremath{\mathord{-}}2\ensuremath{\alpha}, \ensuremath{\xi}\_N=N\^{}-\ensuremath{\rho}. Then the metric and its normalized factors are o(N\^{}-1/2)-close to the original at one step, while cumulative h a\ensuremath{\sim}N\^{}\{1\ensuremath{\mathord{-}}\ensuremath{\rho}\ensuremath{\mathord{-}}2\ensuremath{\alpha}\}/polylog\ensuremath{\to}\ensuremath{\infty}. This variant can preserve suitably robust short-window geometric estimates; it does not license spectral comparison of long powers by triangle inequality. Fundamental worker finite independent 500 local chain and 500 nonnormal unnormalized PSD Gramian controls passed; reconciliation additional 200 random parity-symmetric commutator/curvature-averaged bilateral/heat cases and exact signed trace checks passed. The half-clock target remains open.
+
+
+\endgroup

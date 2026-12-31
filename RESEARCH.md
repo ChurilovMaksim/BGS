@@ -1,5 +1,19 @@
 # BGS research brief
 
+## 2026-12-31: Anisotropic microscopic heat and true signed metric
+
+**BGS-TRACE-2624 (proved at stated scope):** [Uniform microscopic heat comparison under relative anisotropic Hermitian covariance by root-averaged Laplace tests and central Casimir](../mathematics/fixed-map/registration_trace_2624.md). General finite unitary microscopic heat comparison: fixed relative constant covariance delta=o(1/log N), or integrated deterministic schedule analogue, gives same limiting weak common-origin Laplace/positive ratio laws, no count UI or eigenangle simplicity. No actual stationary or heated Sine2 premise inferred; traceless quotient suffices.
+
+**BGS-TRACE-2625 (proved at stated scope):** [Exact true signed similarity metric and every-date bilateral native holonomy/curvature deflation](../mathematics/fixed-map/registration_trace_2625.md). General discounted all-horizon observability-to-Lyapunov algebra applied to the literal compressive native K; true local-log metric and all-H broad penalty, exact signed similarity, bilateral factors and Schatten heat bound. Normalized curvature and conjugate penalty at alpha in (eta,1/2) has diverging true cumulative strength N^(1−2alpha)/polylog, removing previous insertion exponent restriction. No o(N) collective heat trace, signed parity gain, J2/Half/Sine2.
+
+
+## 2026-12-31: Stationary pole sign and entropy-shifted orthogonal normal form
+
+**BGS-TRACE-2622 (proved at stated scope):** [Stationary-pole sign recovery for projected unitary contact renewal with dimension-free microscopic gap rounding](../mathematics/fixed-map/registration_trace_2622.md). General projected unitary adjoint determinant: exact frozen stationary coefficients nonnegative even nonnormal; weak exterior nonstationary Abel effective-rank condition after arbitrary ultra-close gap rounding implies one-sided canonical contact tail sign. No actual exterior tightness, two-sided UI, damped or zero-contact value, full J2/Half/Sine2. Generator overlap invertibility is prior TRACE1112.
+
+**BGS-TRACE-2623 (proved at stated scope):** [Entropy-shifted orthogonal quantum Koopman normal form, exact effective frame rank and sparse structural transitions](../mathematics/fixed-map/registration_trace_2623.md). Literal native hyperbolic map under prior fixed entropy gap, Gibbs, coherent/Weyl and exact digit routing premises: for every fixed beta<H/(2chi), actual holonomy frame fixed-mass rank N^{2 beta chi/H+o(1)}, true common orthogonal PVM, sparse block U and positive one-step structural joint law. Critical trace Bott collapse and intermediate-design obstruction. Normalized HS/trace errors do not transfer microscopic eigenangles; tensor sum count is ambient, not arbitrary survivor. Full J2/Half/Sine2 remains open.
+
+
 General arbitrary correlated mixed fermionic states: noncommuting local Laplace and total-variation comparison from only one-body outside-particle and internal-hole costs, near-filled plane-wave sea gives common-origin local Sine2 in total variation. Hard band gives all local moments. Sharp kinetic excitation cost and relative Fisher saturation imply weak/local-TV and compact pair and third moments; higher moments can fail by rare external packets. Globally shrinking matching of a deterministic spectrum cannot realize such a near-ground state. No construction for the frozen BGS spectral law or proof of J2/Half.
 
 Four independently reviewed coherent native half-clock prerequisite and insertion results: exact relative holonomy/fast winding access, broad nonlinear first-exit and true log survival, true static HS signed insertion, and actual soft core/chiral index/short-block replacement. Literal original signed central residual and all-odd microscopic Sine2 and J2 remain open.

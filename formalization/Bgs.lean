@@ -1809,3 +1809,5 @@ import Bgs.HsSignedInsertionFinite
 import Bgs.AntiSwapFluxFinite
 import Bgs.PauliSaturationFinite
 import Bgs.PauliTVKineticFinite
+import Bgs.EntropyPVMPoleFinite
+import Bgs.MetricNeutralHeatFinite

@@ -405,6 +405,8 @@ def audit_recent_frontier(claims: dict[str, dict]) -> None:
     groth_full_levy_2616_numbers = None
     groth_native_hs_2620_numbers = None
     groth_pauli_2621_numbers = None
+    groth_pole_entropy_2622_numbers = None
+    groth_heat_metric_2624_numbers = None
     neumann_aperture_2565_numbers = None
     groth_fixed_echo_heat_numbers = None
     groth_retrospective_numbers = None
@@ -986,6 +988,18 @@ def audit_recent_frontier(claims: dict[str, dict]) -> None:
                 groth_pauli_2621_numbers=winding_w6_anchors(ROOT,'manuscript/unified_sections/grothendieck_native_holonomy_hs_chiral_2617_2620.tex','manuscript/unified_sections/grothendieck_fermionic_pauli_saturation_2621.tex')
             if 'manuscript/unified_sections/grothendieck_fermionic_pauli_saturation_2621.tex' not in row['manuscript'] or i not in groth_pauli_2621_numbers:
                 fail(f'{cid}: fermionic Pauli saturation chapter lacks its own inline anchor')
+            continue
+        if i in (2622, 2623):
+            if groth_pole_entropy_2622_numbers is None:
+                groth_pole_entropy_2622_numbers=winding_w6_anchors(ROOT,'manuscript/unified_sections/grothendieck_fermionic_pauli_saturation_2621.tex','manuscript/unified_sections/grothendieck_stationary_pole_entropy_2622_2623.tex')
+            if 'manuscript/unified_sections/grothendieck_stationary_pole_entropy_2622_2623.tex' not in row['manuscript'] or i not in groth_pole_entropy_2622_numbers:
+                fail(f'{cid}: stationary pole / entropy PVM chapter lacks its own inline anchor')
+            continue
+        if i in (2624, 2625):
+            if groth_heat_metric_2624_numbers is None:
+                groth_heat_metric_2624_numbers=winding_w6_anchors(ROOT,'manuscript/unified_sections/grothendieck_stationary_pole_entropy_2622_2623.tex','manuscript/unified_sections/grothendieck_anisotropic_heat_true_metric_2624_2625.tex')
+            if 'manuscript/unified_sections/grothendieck_anisotropic_heat_true_metric_2624_2625.tex' not in row['manuscript'] or i not in groth_heat_metric_2624_numbers:
+                fail(f'{cid}: anisotropic heat / true metric chapter lacks its own inline anchor')
             continue
         if i >= FRONTIER_START and (FRONTIER_TEX not in row["manuscript"] or i not in numbers):
             fail(f"{cid}: proved recent frontier claim lacks an inline manuscript anchor")
