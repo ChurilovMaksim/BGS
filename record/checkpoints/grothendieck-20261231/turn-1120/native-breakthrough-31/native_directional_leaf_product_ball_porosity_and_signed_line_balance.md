@@ -1,0 +1,62 @@
+# Actual directional leaf-product ball porosity and a signed cumulative line-flatness obstruction
+
+**Actual geometric scope.** Use the exact physical nonstationary affine leaf charts and uniform relative doubling/nonpolynomiality of SHA7e4fc1f49f2e23b00b513dfafb4375cf3d37bc1baedc61600f3f82dc22ec9aac, and the directional structural apertures of SHA f32095aa33d6540b841974707eb10395da01805781cc8b10352d51f197ae203b. We prove physical leaf-product ball porosity at below-Planck scales without assuming the structural coordinates are canonical. One side of Cohen's multidimensional Fourier FUP uses ball porosity; its other side requires actual porosity along every line. For that other side we obtain an exact signed cumulative-multiplier imbalance criterion giving line holes even for arbitrary correlated branches. No compulsory imbalance for all directions/scales, global quantum chart transfer, or native BGS conclusion is asserted.
+
+## 1. Uniform relative interval estimates on signed branches
+
+Let G=F for unstable leaves or F^-1 for stable leaves, with structural expansion lambda. As in the previous source, along any literal physical expanding leaf take the exact nonstationary affine parameter theta_x, with local structural increment b_x(t), strictly increasing, continuous, b_x(0)=0. Its transition parameter on a common leaf is affine with uniformly bounded local derivative and inverse on a fixed small common chart. Its Stieltjes measure nu_x=db_x has full support, no atoms, is singular, and satisfies exact scaling under G.
+
+There is a fixed uniformly positive ratio c_* between the structural lengths of adjacent equal-length physical affine intervals, whenever their union lies in a fixed local chart. This is the relative doubling estimate of the previous source. For clarity it implies a uniform power decay of structural length for a subinterval relative to a larger physical interval, without any smooth density: if I is split into equal halves, each half has nu_x mass at most q nu_x(I) with q=(1+c_*)^-1<1, and each has mass at least (1-q)nu_x(I). Iteration of dyadic subdivision gives, for any J subset I with |J|<=eta |I|, 0<eta<=1,
+
+    nu_x(J) <= C eta^kappa nu_x(I),       kappa=-log_2 q>0.    (1)
+
+Indeed choose k with 2^-k comparable to eta; J intersects at most two dyadic intervals at that level, each with mass <=q^k nu_x(I). Fixed-fraction subintervals also have lower mass >=c nu_x(I), since they contain a dyadic descendant of bounded depth. Every constant is uniform over actual leaf/base/scale by exact rescaling and compactness of the fixed expanded chart intervals. Recentring in the same leaf is an affine change and preserves the stated relative estimates. Do not interpret (1) as an absolute Euclidean slope comparison of h.
+
+## 2. Physical ball porosity of each directional signed aperture
+
+Take four arbitrary actual expanding leaf charts (possibly repeated or different), with physical affine parameter offsets t_i, and signs m_i in {±1} including the appropriate reflected representation orientations. In a common small product box of real parameters t=(t_1,...,t_4), define the scalar directional structural sum
+
+    Q(t)=q_0+sum_{i=1}^4 m_i b_i(t_i).
+
+The structural sum is lifted consistently in the local charts. The band set is A_epsilon={|Q(t)|<=epsilon}, or its corresponding nearest-integer bands if required in a larger chart. For sufficiently small uniform chart boxes and local intervals this choice is harmless; for nearest-integer bands choose the initially nearest integer and take an interval so that total variation is much smaller than one, as follows from uniform continuity. The dimension-four coordinates here are *physical affine leaf coordinates*, not four structural Fourier coordinates. The result is local in such charts, and applies to either of the actual forward/backward directional readouts.
+
+Consider any Euclidean ball with center t^0 and radius delta small enough for its fixed enlargement to remain in the common product chart. In each coordinate take I_i=[t_i^0-delta,t_i^0+delta], let M_i=nu_i(I_i), M=max_i M_i, select j attaining M. Both positive and negative half-sized shifts in that coordinate have structural increments of absolute size at least c_1 M by (1)'s fixed-fraction lower mass. In particular choose t^1=t^0+s(delta/2)e_j, s=±1 so that m_j(b_j(t_j^1)-b_j(t_j^0)) has the same sign as Q(t^0) (either sign when it is zero). Then |Q(t^1)|>=c_1 M, with respect to the chosen local target integer. If t lies in a Euclidean ball of radius eta delta about t^1 with eta<=1/4, all its coordinate intervals between t_i and t_i^1 lie within I_i and have length <=eta delta. Hence by (1)
+
+    |Q(t)-Q(t^1)| <= C sum_i eta^kappa M_i <=4C eta^kappa M.
+
+Choose a fixed eta>0 sufficiently small that 4C eta^kappa<=c_1/2. Then this entire smaller ball lies in the original ball and satisfies |Q(t)|>=c_1 M/2. It misses A_epsilon whenever M>2epsilon/c_1. No independence of endpoint centers or of their measures is used.
+
+The actual structural conjugacy and its inverse are uniformly b-Hölder for fixed b>.99 in the native estimates. The physical affine leaf parameter is uniformly bi-Lipschitz in the corresponding small local physical chart. Thus each M_i>=c_2 delta^{1/b}: the two leaf points at separation 2delta have physical distance comparable to delta, and the inverse structural Hölder bound implies their (lifted directional) structural separation is at least c delta^{1/b}. Shrink the common chart radius to ensure the structure lift remains short. Consequently there are fixed constants eta,C,delta0>0 such that **every** ball of radius delta with
+
+    C epsilon^b <= delta <= delta0                                  (2)
+
+(in the stated local leaf-product chart) contains a ball of radius eta delta disjoint from A_epsilon. This proves true uniform ball porosity on those scales. If the original band is thickened in physical parameter coordinates by a radius o(epsilon^b), the same proof with a smaller eta and increased C retains the holes. At the actual directional squeezed width epsilon=C_0 N^-11/20, the lower porosity scale is C' N^{-(11/20)b}, strictly below N^-1/2. This is a geometric result on the actual physical leaf-product charts. It does not identify their Euclidean Fourier conjugate coordinates across the two directions (those require the symplectic/FIO analysis).
+
+## 3. Exact signed cumulative imbalance gives a line hole, and necessary balance for an exact affine line contained in the additive relation
+
+Take a line in the physical affine parameter product chart, recenter at its midpoint, and write its actual four expanding leaf displacements gamma_{x_i}(v_i t). The affine transitions of the previous source absorb the original offsets into x_i and rescale each corresponding velocity v_i by a positive constant, so the sign of each physical velocity is unchanged. Assume at least one v_i is nonzero. Its effective sign is epsilon_i=m_i sign(v_i); omit zero velocities. Let A_i(n) be the actual cumulative expanding multiplier along G from x_i for n steps. Define the two nonnegative maxima (absent group maximum is zero)
+
+    P_n=max_{epsilon_i=+1}|v_i| A_i(n),
+    M_n=max_{epsilon_i=-1}|v_i| A_i(n),
+    D_n=max(P_n,M_n)>0.
+
+Choose a small fixed r>0 such that the exact moved leaf charts on |u|<=r remain common short real charts. Put delta_n=r/D_n; this is the physical line parameter scale at which its largest displacement grows to r. For all |t|<=delta_n, both the original and intermediate iterated displacements on each leaf lie in the appropriate compatible charts: their absolute parameters are monotone in clock since a(x)>=a_min>1. Exact structural expansion and nonstationary leaf covariance give
+
+    lambda^n sum_i m_i b_{x_i}(v_i t)
+      = sum_i m_i b_{G^n x_i}(A_i(n) v_i t).                 (3)
+
+Let B_0 be the uniform lower bound on |b_x(u)| for all x and |u| in [r/2,r], which is positive by compactness, strict monotonicity and continuity. Choose eta0>0 so that 4 sup_{x,|u|<=eta0 r}|b_x(u)|<B_0/2, by uniform continuity. If P_n>=D_n and M_n<=eta0 D_n, then for every t in [delta_n/2,delta_n] at least one positive effective-sign term on the right of (3) has magnitude >=B_0, all other positive terms have nonnegative contribution, and the absolute sum of negative terms is <B_0/2. Thus the right side is ≥B_0/2 on the whole half-shell. On the reflected negative half-shell it is <=-B_0/2, with no oddness assumption on b (use monotonicity and the same absolute shell estimates). If the negative group dominates and the positive group is small, reverse the signs. Therefore whichever sign the centered baseline Q(0) has, one entire half-shell of the line segment [-delta_n,delta_n] is disjoint from the band |Q|<=epsilon whenever
+
+    min(P_n,M_n) <= eta0 D_n  and  epsilon < (B_0/2)lambda^-n.   (4)
+
+This is an exact actual directional *line hole* on any scale whose cumulative signed groups have the stated imbalance and which meets the aperture-resolution inequality. The line direction and actual correlated branch centers may be arbitrary; no probabilistic independence of their Lyapunov histories was used. To turn the line interval into a ball around one point on that line (the line-porosity definition of Cohen), one can use §2's relative subinterval estimate with the individual structural oscillations at physical scale delta_n times each coordinate velocity. If in addition the oscillations when perturbing coordinates perpendicular to the line by eta delta_n are bounded by C lambda^-n uniformly (a comparable physical-coordinate branch scale condition), then a fixed small eta via (1) retains a full physical ball of radius proportional to delta_n around that point. Without this comparability, one of the perpendicular directions with much larger cumulative expansion could erase the line margin, so we keep this as an explicit additional requirement for full line porosity in the ambient physical product coordinates.
+
+A useful unconditional necessary condition follows. If the signed structural sum is exactly constant on any nonempty open line interval, recenter at an interior point so Q(t)-Q(0)=0. Since D_n>=c a_min^n, for all large n the entire interval parameter range [-delta_n,delta_n] lies inside the original interval. Equation (3) and the half-shell argument show
+
+    min(P_n,M_n) > eta0 D_n     for every sufficiently large n.    (5)
+
+Thus any exact flat line must maintain forward cumulative comparability between the two opposite effective-sign groups at all large scales. In particular a line with only one nonzero velocity, or with all effective signs equal, cannot be flat. Nor can a line involving exactly two opposite-sign moving endpoints whose actual expanding multiplier ratio tends to zero or infinity along a subsequence. The statement also applies in reversed physical time to the other directional aperture. This is a branch obstruction for deterministic correlated endpoints, not an assumed CLT or product joining. Exact pairing of matching leaf functions remains a legitimate way to balance the maxima, as does the possibility of nontrivial affinely related singular leaf measures.
+
+## 4. FUP boundary
+
+The unconditional ball-porosity result (2) is useful on one side of the known multidimensional uncertainty principle of A. Cohen, *Fractal uncertainty in higher dimensions*, Annals of Mathematics 202(1), 265–307 (2025), arXiv:2305.05022. That theorem requires quantitative porosity along all lines on the other side, in the coordinates paired by the Fourier phase, not individual fibers or some selected lines. Equation (4) supplies one concrete dynamical route to actual line holes, and (5) restricts the possible flat-line branches. It does not prove that the two signed velocity groups become sufficiently imbalanced at all relevant scales/directions; velocities can compensate cumulative multipliers and correlated endpoints may stay balanced. Nor does it prove the needed ambient-coordinate comparability for all line holes, that the physical leaf charts yield the requisite nondegenerate Fourier phase for the two squeezed frame apertures, or the absence of paired/coisotropic branch supports. No abstract FUP inequality is applied to the full mixed four-endpoint operator on the basis of these partial geometric properties. The signed swap near-unit mass, fixed literal coupling BGS law, and J2 remain open.
