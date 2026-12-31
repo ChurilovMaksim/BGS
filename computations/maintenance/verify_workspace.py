@@ -254,6 +254,12 @@ HILBERT_STANDALONE_CHECKS = frozenset({
 # Keep this explicit: other top-level programs may be library fragments or heavy
 # generators and must not enter default CI solely from lexical heuristics.
 REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
+    'verify_groth_levy_full_dynamics_verify_escaped_tag_semigroup',
+    'verify_groth_levy_full_dynamics_verify_uniform_levy_weak_tail_and_gradient',
+    'verify_groth_levy_scalar_dynamics_verify_gauge_free_gaussian_pointwise',
+    'verify_groth_levy_scalar_dynamics_verify_gauge_free_low_band_conservation',
+    'verify_groth_levy_scalar_dynamics_verify_one_ratio_levy_resolvent',
+    'verify_groth_levy_scalar_retrospection_verify_scalar_retrospection',
     'verify_groth_levy_clock_localization_verify_low_clock_nonzero_exterior_independent',
     'verify_groth_gaugefree_levy_verify_gauge_free_cot_generator',
     'verify_groth_gaugefree_levy_verify_gauge_free_two_hole_harmonic_mean',

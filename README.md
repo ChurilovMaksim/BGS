@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2550 registered claims; latest TRACE: BGS-TRACE-2613.**
-Proved at stated scope: 2479; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**2553 registered claims; latest TRACE: BGS-TRACE-2616.**
+Proved at stated scope: 2482; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,9 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-2616](mathematics/fixed-map/registration_trace_2616.md) | Uniform time analyticity and one-ratio-only exact positive-time retrospective injectivity for the microscopic central Lévy flow | proved |
+| [BGS-TRACE-2615](mathematics/fixed-map/registration_trace_2615.md) | Full strongly weak-continuous fixed-microscopic Lévy semigroup on all stationary finite-mean laws and full late/joint sine-mixture relaxation via invariant escaped tags | proved |
+| [BGS-TRACE-2614](mathematics/fixed-map/registration_trace_2614.md) | Exact central cot-level microscopic Lévy flow, real-shift resolvent and pointwise scalar sine-mixture relaxation with extended raw low-band slope conservation | proved |
 | [BGS-TRACE-2613](mathematics/fixed-map/registration_trace_2613.md) | Exact signed compact complementary-clock localization of the complete microscopic Lévy equation for every original finite spectrum | proved |
 | [BGS-TRACE-2612](mathematics/fixed-map/registration_trace_2612.md) | Gauge-free cot-level generator on arbitrary realizable rooted laws and exact complete two-hole harmonic mean stationary scalar and pair characterization | proved |
 | [BGS-TRACE-2611](mathematics/fixed-map/registration_trace_2611.md) | Stationarity under a single commuting finite phase probability mixture accumulating at identity forces the full unit-density weak Sine2 law | proved |
@@ -141,9 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-2603](mathematics/fixed-map/registration_trace_2603.md) | Coherent signed Euler-core memory contraction and exact support-dependent full ratio deletion across a common memory cut | proved |
 | [BGS-TRACE-2602](mathematics/fixed-map/registration_trace_2602.md) | Weighted native Gabor complete Eulerian graph deletion of small branches and spatially spread giant high-excess components | proved |
 | [BGS-TRACE-2601](mathematics/fixed-map/registration_trace_2601.md) | Uniform actual primitive-zeta analytic multiplier stability transfers the complete fixed-positive microscopic heat compact-band pair energy | proved |
-| [BGS-TRACE-2600](mathematics/fixed-map/registration_trace_2600.md) | Intensity-preserving weak initial spectra determine every pointwise positive microscopic heat pair energy with the critical low-clock weight | proved |
-| [BGS-TRACE-2599](mathematics/fixed-map/registration_trace_2599.md) | Sharp quantitative complete half-Heisenberg positive-budget stability with hidden diffraction defect | proved |
-| [BGS-TRACE-2598](mathematics/fixed-map/registration_trace_2598.md) | Effective all-tower inverse secular tropical radial distribution | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

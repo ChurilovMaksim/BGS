@@ -1,0 +1,17 @@
+'LevyResolventFinite.fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LevyResolventFinite.rate_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LevyResolventFinite.seam_telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LevyResolventFinite.characteristic_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LevyResolventFinite.gamma_tail_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+q ≠ 0
+hden : 1 - c / (c + p) * (c / (c + q)) ≠ 0
+⊢ c * q * p * (c * q + c * p + q * p)⁻¹ * 2 + c * q ^ 2 * (c * q + c * p + q * p)⁻¹ +
+          c * p ^ 2 * (c * q + c * p + q * p)⁻¹ +
+        q * p ^ 2 * (c * q + c * p + q * p)⁻¹ +
+      q ^ 2 * p * (c * q + c * p + q * p)⁻¹ =
+    q + p
+'LevyResolventFinite.fraction' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'LevyResolventFinite.rate_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LevyResolventFinite.seam_telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LevyResolventFinite.characteristic_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LevyResolventFinite.gamma_tail_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]

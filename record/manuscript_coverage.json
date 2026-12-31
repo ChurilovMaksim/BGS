@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "6962902a7bc8c11c25efb0e177f8df98f52479e0f463c3242a5ff5d2ea931e6a",
+  "registry_sha256": "f96d0bccd829956ae70e650d23f0c03c57c78a15c99316ee1a6f3f6d4ef4973a",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -149,6 +149,7 @@
     "manuscript/unified_sections/grothendieck_full_heat_relaxation_2607_2608.tex",
     "manuscript/unified_sections/grothendieck_rankone_trotter_mixture_2609_2611.tex",
     "manuscript/unified_sections/grothendieck_levy_harmonic_compact_clocks_2612_2613.tex",
+    "manuscript/unified_sections/grothendieck_full_levy_dynamics_2614_2616.tex",
     "manuscript/unified_sections/november_fixed_map_continuation.tex",
     "manuscript/unified_sections/fixed_map_symmetry_crossover_coercivity.tex",
     "manuscript/unified_sections/actual_path_theorems.tex",
@@ -216,15 +217,15 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 2550,
-    "claim_sources": 2309,
-    "claims_with_prose_locator": 2411,
+    "claims": 2553,
+    "claim_sources": 2312,
+    "claims_with_prose_locator": 2414,
     "claims_with_primary_source_breadcrumb": 747,
     "claims_with_editorial_locator": 56,
-    "claims_with_either_locator": 2550,
+    "claims_with_either_locator": 2553,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 3699,
-    "topic_paths_without_direct_registered_claim": 1401
+    "maintained_topic_paths": 3709,
+    "topic_paths_without_direct_registered_claim": 1408
   },
   "claims": [
     {
@@ -119206,6 +119207,191 @@
       ],
       "registered_boundary": "Exact smooth lower cutoff deletion of full signed two-hole J residual with O(1/L) and upper cutoff O(exp(-2cR)), simultaneously compact away from zero in n/N,M/N, for every original finite spectrum and fixed positive separated real probes. Key separate complex radial bounds, swapped numerator pole assignments, exact full wedge Fourier shift, exterior M>N/2 and disjoint deletion supports. No absolute amplitude or hard-cut suppression, no simultaneous complex-variable bound, no native central compact cancellation; raw unheated zero-frequency B and canonical J2 remain open.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2614",
+      "state": "proved",
+      "title": "Exact central cot-level microscopic Lévy flow, real-shift resolvent and pointwise scalar sine-mixture relaxation with extended raw low-band slope conservation",
+      "source": "mathematics/fixed-map/registration_trace_2614.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_full_levy_dynamics_2614_2616.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_full_levy_dynamics_2614_2616.tex",
+          "line": 6
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2477",
+        "BGS-TRACE-2490",
+        "BGS-TRACE-2605",
+        "BGS-TRACE-2608",
+        "BGS-TRACE-2612",
+        "BGS-TRACE-2613"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/MANIFEST.json",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/finite_replay.json",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/canonical_render.json",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/README.md",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/verifier_adaptations.json",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/adverse_replay.json",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-scalar-dynamics-1-GaugeFreeGaussianPointwiseFinite.lean.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-scalar-dynamics-1-GaugeFreeGaussianPointwiseFinite.log.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-scalar-dynamics-1-GaugeFreeLowBandConservationFinite.lean.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-scalar-dynamics-1-GaugeFreeLowBandConservationFinite.log.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-scalar-dynamics-1-LevyResolventFinite.lean.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-scalar-dynamics-1-LevyResolventFinite.log.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-scalar-dynamics-1-LevyResolventFinite_final.log.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-scalar-dynamics-1-gauge_free_levy_gaussian_real_shift_pointwise_relaxation.md.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-scalar-dynamics-1-gauge_free_levy_raw_low_band_slope_conservation.md.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-scalar-dynamics-1-independent_gaussian_pointwise_and_raw_slope_audit.md.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-scalar-dynamics-1-independent_levy_resolvent_cesaro_audit.md.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-scalar-dynamics-1-manifest.json",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-scalar-dynamics-1-replay_gauge_free_gaussian_pointwise.json.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-scalar-dynamics-1-replay_gauge_free_low_band_conservation.json.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-scalar-dynamics-1-replay_one_ratio_levy_resolvent.json.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-scalar-dynamics-1-universal_one_ratio_levy_resolvent_and_cesaro_relaxation.md.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-scalar-dynamics-1-verify_gauge_free_gaussian_pointwise.py.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-scalar-dynamics-1-verify_gauge_free_low_band_conservation.py.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-scalar-dynamics-1-verify_one_ratio_levy_resolvent.py.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/reviews/levy-scalar-dynamics-independent_gaussian_pointwise_and_raw_slope_audit.md",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/reviews/levy-scalar-dynamics-independent_levy_resolvent_cesaro_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_groth_levy_scalar_dynamics_verify_one_ratio_levy_resolvent.py",
+        "computations/verification/verify_groth_levy_scalar_dynamics_verify_gauge_free_gaussian_pointwise.py",
+        "computations/verification/verify_groth_levy_scalar_dynamics_verify_gauge_free_low_band_conservation.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/LevyResolventFinite.lean",
+        "formalization/Bgs/GaugeFreeGaussianPointwiseFinite.lean",
+        "formalization/Bgs/GaugeFreeLowBandConservationFinite.lean"
+      ],
+      "registered_boundary": "Actual auxiliary finite central cot-level Lévy Markov flow constructed by symmetric truncation and compact-group characters. Unique dimension-first scalar one-ratio fixed-age evolution under exact real-shift resolvent, Abel/Cesaro large-age means and dimension-uniform broad entropy transport. Independent positive Gaussian real-shift with radial half derivative strengthens scalar relaxation to pointwise original component-density Sine-mixture including lost intensity and vacuum. Exact finite quadratic production yields extended raw low-band slope B(t)=B(0) for every fixed microscopic Lévy time (also dimension-first ηt(η)→0; bounded ηt preserves finiteness), even infinite B. No full weak law inferred from scalar ratios, no native initial B/density/stationarity, no pair UI or J2.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2615",
+      "state": "proved",
+      "title": "Full strongly weak-continuous fixed-microscopic Lévy semigroup on all stationary finite-mean laws and full late/joint sine-mixture relaxation via invariant escaped tags",
+      "source": "mathematics/fixed-map/registration_trace_2615.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_full_levy_dynamics_2614_2616.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_full_levy_dynamics_2614_2616.tex",
+          "line": 273
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2490",
+        "BGS-TRACE-2607",
+        "BGS-TRACE-2608",
+        "BGS-TRACE-2609",
+        "BGS-TRACE-2610",
+        "BGS-TRACE-2611",
+        "BGS-TRACE-2612",
+        "BGS-TRACE-2614"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/MANIFEST.json",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/finite_replay.json",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/canonical_render.json",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/README.md",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/verifier_adaptations.json",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/adverse_replay.json",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-full-dynamics-1-EscapedTagFinite.lean.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-full-dynamics-1-EscapedTagFinite.log.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-full-dynamics-1-EscapedTagFinite_final.log.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-full-dynamics-1-UniformLevyGradientFinite.lean.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-full-dynamics-1-UniformLevyGradientFinite.log.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-full-dynamics-1-escaped_tag_semigroup_manifest.json.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-full-dynamics-1-full_fixed_time_levy_weak_semigroup_with_density_tag.md.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-full-dynamics-1-independent_escaped_tag_full_levy_semigroup_audit.md.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-full-dynamics-1-independent_uniform_levy_gradient_and_joint_time_audit.md.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-full-dynamics-1-independent_uniform_levy_gradient_joint_late_sine_audit.md.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-full-dynamics-1-late_levy_escaped_gauge_tag_full_sine_mixture_relaxation.md.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-full-dynamics-1-manifest.json",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-full-dynamics-1-replay_uniform_levy_weak_tail_and_gradient.json.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-full-dynamics-1-root_independent_escaped_tag_semigroup_audit_receipt.md.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-full-dynamics-1-uniform_levy_gradient_decay_and_joint_time_full_sine_relaxation.md.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-full-dynamics-1-verify_escaped_tag_semigroup.log.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-full-dynamics-1-verify_escaped_tag_semigroup.py.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-full-dynamics-1-verify_escaped_tag_semigroup_pre_precision.py.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-full-dynamics-1-verify_uniform_levy_weak_tail_and_gradient.py.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/reviews/levy-full-dynamics-independent_escaped_tag_full_levy_semigroup_audit.md",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/reviews/levy-full-dynamics-independent_uniform_levy_gradient_and_joint_time_audit.md",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/reviews/levy-full-dynamics-independent_uniform_levy_gradient_joint_late_sine_audit.md",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/reviews/levy-full-dynamics-root_independent_escaped_tag_semigroup_audit_receipt.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_groth_levy_full_dynamics_verify_uniform_levy_weak_tail_and_gradient.py",
+        "computations/verification/verify_groth_levy_full_dynamics_verify_escaped_tag_semigroup.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/UniformLevyGradientFinite.lean",
+        "formalization/Bgs/EscapedTagFinite.lean"
+      ],
+      "registered_boundary": "Genuine finite cot-level Lévy dynamics gives a unique full dimension-first strongly weak-continuous Markov semigroup L_t on all stationary point laws of mean intensity ≤1 (realizability by iid periodic blocks and negligible label edits, fixed-time continuity in initial law). Exact invariant escaped-gauge disintegration over density Λ with L_t P = integral D_λ^-1 S_{λt}(D_λP_λ) dLaw(Λ), including vacuum and lost intensity. Every fixed time preserves original component-density distribution; full dimension-first pointwise large-time relaxation to same-density Sine mixture, hence one full positive-time fixed point forces this mixture. Unit initial component density yields full Sine2 at arbitrary simultaneous N,t_N→∞ without rate or moment UI. More general joint late law is Sine mixture at its own density with exact initial-density Laplace sandwich, NOT unconditional preservation of original varying density under arbitrary joint schedule. J-stationarity on probe algebra alone is not full semigroup invariance, no native density/stationarity or J2.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2616",
+      "state": "proved",
+      "title": "Uniform time analyticity and one-ratio-only exact positive-time retrospective injectivity for the microscopic central Lévy flow",
+      "source": "mathematics/fixed-map/registration_trace_2616.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_full_levy_dynamics_2614_2616.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_full_levy_dynamics_2614_2616.tex",
+          "line": 484
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2612",
+        "BGS-TRACE-2613",
+        "BGS-TRACE-2614",
+        "BGS-TRACE-2615"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/MANIFEST.json",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/finite_replay.json",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/canonical_render.json",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/README.md",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/verifier_adaptations.json",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/adverse_replay.json",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-scalar-retrospection-1-ScalarRetrospectionFinite.lean.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-scalar-retrospection-1-author-manifest.json.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-scalar-retrospection-1-finite.json.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-scalar-retrospection-1-independent_analytic_audit.md.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-scalar-retrospection-1-lean.log.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-scalar-retrospection-1-manifest.json",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-scalar-retrospection-1-uniform_time_analyticity_and_scalar_levy_retrospection.md.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-scalar-retrospection-1-verify_scalar_retrospection.py.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/reviews/levy-scalar-retrospection-independent_analytic_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_groth_levy_scalar_retrospection_verify_scalar_retrospection.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/ScalarRetrospectionFinite.lean"
+      ],
+      "registered_boundary": "Uniform finite real-time analyticity of complete one-ratio scalar signed wedge at fixed separated positive radial margins, and exact dimension-first scalar flow injectivity: equality of all one-ratio data at one positive time implies equality of initial one-ratio data. Uses separate one-complex-variable margins and exact PDE/time analytic derivative bounds, not uniform total signed variation. Hence same-density Sine-mixture scalar statistics at a fixed positive time force them already at the original weak limit, conditional on that scalar premise. No full weak-law retrospective injectivity, higher correlations, pair UI or J2; no inference actual native positive-time statistics.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -121908,6 +122094,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/full_fixed_time_levy_weak_semigroup_with_density_tag.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/full_index_two_cover_and_companion_20261129.md",
       "topics": [
         "fixed-map"
@@ -121976,6 +122169,20 @@
     },
     {
       "source": "mathematics/fixed-map/gauge_free_levy_conditioning_on_component_density.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/gauge_free_levy_gaussian_real_shift_pointwise_relaxation.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/gauge_free_levy_raw_low_band_slope_conservation.md",
       "topics": [
         "fixed-map"
       ],
@@ -122737,6 +122944,13 @@
     },
     {
       "source": "mathematics/fixed-map/laguerre-gauss-radau-moment-sharpness.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/late_levy_escaped_gauge_tag_full_sine_mixture_relaxation.md",
       "topics": [
         "fixed-map"
       ],
@@ -147679,6 +147893,33 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/registration_trace_2614.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2614"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2615.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2615"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2616.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2616"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/relative_primitive_actions_preserve_native_jets_20261211.md",
       "topics": [
         "fixed-map"
@@ -148437,6 +148678,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/uniform_levy_gradient_decay_and_joint_time_full_sine_relaxation.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/uniform_orbit_overlap.md",
       "topics": [
         "fixed-map"
@@ -148447,6 +148695,13 @@
     },
     {
       "source": "mathematics/fixed-map/uniform_quadratic_gaussian_replacement_for_all_unitary_diagonal_entries.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/uniform_time_analyticity_and_scalar_levy_retrospection.md",
       "topics": [
         "fixed-map"
       ],
@@ -148475,6 +148730,13 @@
     },
     {
       "source": "mathematics/fixed-map/universal_joint_mesoscopic_dyson_free_density_sine.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/universal_one_ratio_levy_resolvent_and_cesaro_relaxation.md",
       "topics": [
         "fixed-map"
       ],

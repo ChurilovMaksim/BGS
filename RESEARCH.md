@@ -1,5 +1,7 @@
 # BGS research brief
 
+Three independently reviewed universal auxiliary Lévy dynamics results: exact scalar real-shift resolvent/pointwise relaxation and raw slope invariance, full weak arbitrary-density semigroup and late/joint sine-mixture characterization, and exact scalar-only retrospective injectivity. Actual literal all-odd unperturbed microscopic Sine2 and J2 remain open.
+
 Two independently reviewed gauge-free cot-level Lévy results: exact harmonic-mean scalar stationarity and density-tag pair characterization, plus complete signed compact complementary-clock localization. Actual native compact J cancellation, literal all-odd microscopic Sine2 and J2 remain open.
 
 Three independently reviewed general rooted rank-one results: unit-component-density continuity and sharp escaped-level countermodels, uniform compact-gauge Trotter and full conditional Sine2, and one probability phase-mixture criterion. Literal all-odd common-origin microscopic Sine2 and J2 remain open.

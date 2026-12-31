@@ -1,0 +1,545 @@
+% Exact full weak Levy dynamics and scalar retrospective proof; finite kernels only.
+\begingroup\sloppy\setlength{\emergencystretch}{5em}
+\newcommand{\GrothFullLevyDynamicsDisplay}[2]{\par\begingroup\smallskip\noindent\makebox[\linewidth][c]{\sbox0{\(\displaystyle #1\)}\ifdim\wd0>.91\linewidth\resizebox{.91\linewidth}{!}{\usebox0}\else\usebox0\fi\hspace{.5em}#2}\par\smallskip\endgroup}
+
+% exact source aad7cbbff407d98ff2f082062cca307fab7ffc4dcc29d7fda76f80b0b125ab60
+\noindent\textbf{BGS-TRACE-2614.} \BgsSource{mathematics/fixed-map/universal_one_ratio_levy_resolvent_and_cesaro_relaxation.md}{Proof source.}\par
+\subsection{Universal one-ratio dynamics under the microscopic cot-level Lévy flow: exact real-shift resolvent and large-time mean relaxation}
+
+\textbf{Scope.} For any finite circle spectra with a realizable stationary rooted weak limit P (including lost first intensity, nonergodic laws and vacuum), the one-ratio expectation under the finite central cot-level rank-one Lévy flow has a unique dimension-first limit at each fixed microscopic time. Its Abel and Cesàro large-time means equal the one-ratio expectation for the mixture of sine processes whose intensities have the same ergodic-component density distribution as P. There is also a dimension-uniform broad-Poisson entropy estimate along the finite flow at arbitrary times. This is an exact real radial-variable resolvent, avoiding absolute character variation or simultaneously complex probes. It is not a full point-process limiting Lévy semigroup, a pointwise large-time relaxation theorem, or the native BGS pin.
+
+\subsubsection{1. Finite central flow and scalar wedge}
+
+For finite U(N), let J\_N be the central gauge-free cot-level reflection generator of 0a9649e2. We use its actual compact-group Lévy flow P\^{}N\_t. It can be constructed without an unproved infinitesimal-domain assertion: truncate the symmetric cot variable to {[}-Z,Z{]}, obtaining the bounded generator of a compound Poisson Markov process multiplying by independent central Haar-conjugated reflectors. On every irreducible matrix coefficient its scalar decay rate tends, as Z grows, to 2\ensuremath{\pi} E\textbar W\textbar{} by the elementary finite Fejér calculation. Thus the truncated semigroups converge on finite linear combinations of matrix coefficients at each t, uniformly on the compact group. The algebra of such coefficients is uniformly dense in continuous functions (the coordinate entries and their conjugates separate points, are closed under products via tensor representations, and decompose into finite irreducibles). Contractivity extends the convergence, positivity, preservation of constants and composition law to all continuous functions. Continuity at t=0 follows by the same uniform approximation. This constructs a central Markov semigroup with the stated rates.
+
+For fixed real 0\textless a\textless b let W\_N(U;a,b) be the complete exact two-hole signed wedge normalized by N\textsuperscript{2}k\_N, as in 2eb46312 and c8d8df16. Define it for all positive real a,b by antisymmetry and zero on the diagonal, as also given by its absolutely convergent character series; write W\_N(t;a,b)=P\^{}N\_t W\_N(U\_N;a,b). In that series a wedge term has the form E\_\{M,n\}/N\textsuperscript{2} times the difference of two exponentials. With the two real complementary frequencies p=2n/N, q=2M/N, each exponential is a product e\^{}\{-pa-qb\} or e\^{}\{-qa-pb\}. Both have exact flow rate
+
+\ensuremath{\lambda}(p,q) = 2\ensuremath{\pi} pq/(p+q),
+
+by the finite harmonic mean. For fixed N the character series and its termwise generator converge absolutely at all strictly positive a,b (respectively after multiplication by the displayed at-most-linear rate), so all subsequent fixed-N integrations against decaying radial factors or exponentially weighted time are justified. By positivity of the original normalized ratio, the Haar term, the exact hyperbolic reciprocal prefactor and Markov positivity, for all t\ensuremath{\ge}0 and all N,
+
+\textbar W\_N(t;a,b)\textbar{} \ensuremath{\le} C(a\^{}\{-2\}+b\^{}\{-2\}) (1)
+
+with an absolute constant; either order of the variables and diagonal included. For fixed a,b with a\ensuremath{\ne}b, the all-spectrum uniform finite J residue estimate of 856bffd2 (or c8d8df16, real margins) gives
+
+\textbar\ensuremath{\partial}\_t W\_N(t;a,b)\textbar{} \ensuremath{\le} C\_\{a,b\} (2)
+
+by the semigroup and termwise finite character generator. No assertion of uniform derivative near a=0, b=0 is required.
+
+\subsubsection{2. Exact resolvent as only ordinary radial shifts}
+
+Fix \ensuremath{\omega}\textgreater0, c=\ensuremath{\omega}/(2\ensuremath{\pi}). Define commuting positive contractions on real radial functions by
+
+K\_a f(a,b) = c \ensuremath{\int}\_0\^{}\ensuremath{\infty} e\^{}\{-cs\} f(a+s,b) ds,\\
+K\_b f(a,b) = c \ensuremath{\int}\_0\^{}\ensuremath{\infty} e\^{}\{-cs\} f(a,b+s) ds.
+
+For the product exponential e\^{}\{-pa-qb\}, K\_a and K\_b multiply respectively by \ensuremath{\alpha}=c/(c+p), \ensuremath{\beta}=c/(c+q). A direct fraction computation gives
+
+(\ensuremath{\alpha}+\ensuremath{\beta}\ensuremath{\mathord{-}}2\ensuremath{\alpha}\ensuremath{\beta})/(1\ensuremath{\mathord{-}}\ensuremath{\alpha}\ensuremath{\beta})\\
+= c(p+q)/(c(p+q)+pq) = \ensuremath{\omega}/(\ensuremath{\omega}+\ensuremath{\lambda}(p,q)). (3)
+
+Hence the exact normalized time resolvent, for every fixed N, is
+
+\ensuremath{\omega}\ensuremath{\int}\_0\^{}\ensuremath{\infty} e\^{}\{-\ensuremath{\omega} t\} W\_N(t) dt\\
+= \ensuremath{\sum}\_\{j=0\}\^{}\ensuremath{\infty} (K\_a K\_b)\^{}j (K\_a+K\_b\ensuremath{\mathord{-}}2K\_a K\_b) W\_N(0). (4)
+
+One way to verify (4) is to multiply the fixed-N series on each exponential by (3), summing the geometric series; the absolute character series at the starting positive real margins and multipliers in {[}0,1{]} justify this (the individual geometric summands before the wedge have nonnegative scalar multiplier). There is also a uniform, signed convergence proof directly on the real functions: (K\_aK\_b)\^{}j is a shift by two independent Gamma(j,c) variables S\_j,T\_j, and for j\ensuremath{\ge}3 the exact negative moment E S\_j\^{}\{-2\}=c\textsuperscript{2}/((j\ensuremath{\mathord{-}}1)(j\ensuremath{\mathord{-}}2)). By (1), including the extra K\_a,K\_b which only increase the positive coordinates, the absolute value of the j-th real summand is bounded by
+
+C\textquotesingle{} c\textsuperscript{2}/((j\ensuremath{\mathord{-}}1)(j\ensuremath{\mathord{-}}2)), j\ensuremath{\ge}3, (5)
+
+uniform N and spectra. The first three summands are bounded by (1). Thus no total variation of the signed amplitudes or joint complex shift bound is needed. In particular (4) is a stable real formula for arbitrary realizable weak P.
+
+\subsubsection{3. Existence and uniqueness of the dimension-first scalar flow}
+
+For any U\_N whose uniform-origin rooted spectra converge weakly to a stationary law P of finite mean intensity \ensuremath{\le}1, the positive one-ratio weak-continuity result gives W\_N(0;a,b)\ensuremath{\to}W\_P(a,b) at all positive real a,b. Here W\_P is the real line positive ratio difference from unit Sine, normalized by the limiting reciprocal (a\^{}\{-2\}\ensuremath{\mathord{-}}b\^{}\{-2\})/4, with antisymmetry and diagonal 0. This includes lost first intensity. The uniform bound (1) passes to W\_P. For each fixed finite j, dominated integration under the positive shifts gives convergence of that summand in (4), and (5) allows j\ensuremath{\to}\ensuremath{\infty} uniformly. Thus the normalized Laplace transform of W\_N(t;a,b) converges to the right of (4) with W\_P as initial input.
+
+Fix a,b. By (1),(2) the real functions of t on any fixed compact interval are uniformly bounded and Lipschitz; diagonal compactness gives time-locally-uniform subsequential limits. Every such limit has the same transform for all \ensuremath{\omega}\textgreater0 by dominated time integration and (4). Uniqueness of the Laplace transform for bounded continuous functions follows, for example, by the substitution y=e\^{}\{-t\}: the integer positive \ensuremath{\omega} tests give all polynomial moments of the finite signed measure with density f(-log y)dy on {[}0,1{]}; polynomial density in continuous functions forces its vanishing. Therefore the full sequence converges locally uniformly in t, at each fixed a,b, to a unique scalar flow W\_P(t;a,b), determined by W\_P alone. Its real-shift resolvent is (4), and (1),(2) survive. This does not claim that all positive multiproduct expectations or the complete law at fixed t are determined by one-ratio data.
+
+\subsubsection{4. Exact density seam and Abel relaxation}
+
+Let \ensuremath{\Lambda} be the random ergodic-component density of P. Define, for a\textgreater0,
+
+D\_P(a) = {[}E exp(-2a\ensuremath{\Lambda})\ensuremath{\mathord{-}}exp(-2a){]}/(4a\textsuperscript{2}).
+
+The broad one-ratio theorem, or the unweighted density seam source 49e800cb, gives
+
+W\_P(a,b) \ensuremath{\to} D\_P(a) as b\ensuremath{\to}\ensuremath{\infty} at fixed a;\\
+W\_P(a,b) \ensuremath{\to} \ensuremath{\mathord{-}}D\_P(b) as a\ensuremath{\to}\ensuremath{\infty} at fixed b. (6)
+
+Indeed for a real fixed contrast the broad normalized ratio converges boundedly to exp(-2a\ensuremath{\Lambda}), by the stationary ergodic Cauchy-density averaging; the unit sine comparison tends to exp(-2a) and the limiting radial reciprocal tends to 1/(4a\textsuperscript{2}). Thus R\_P(a,b)=W\_P(a,b)-D\_P(a)+D\_P(b) tends to zero if either coordinate tends to infinity with the other fixed. It is bounded by C(a\^{}\{-2\}+b\^{}\{-2\}).
+
+The seam D\_P(a)\ensuremath{\mathord{-}}D\_P(b) is fixed exactly by the normalized real-shift resolvent (4): on D(a), K\_b is identity, so the sum is \ensuremath{\sum}\_\{j\ensuremath{\ge}0\} K\_a\^{}j(I\ensuremath{\mathord{-}}K\_a)D = D, telescoping since K\_a\^{}j D\ensuremath{\to}0 as the Gamma shifts drift to infinity. The same applies to \ensuremath{\mathord{-}}D(b). Thus the Abel time mean of the centered flow is the series (4) on R\_P alone. As \ensuremath{\omega}\ensuremath{\to}0 (c\ensuremath{\to}0), its j=0 terms K\_a R\_P and K\_b R\_P tend to zero by the one-sided vanishing (6), the exponential shift tending to infinity and bounded convergence. K\_aK\_b R\_P\ensuremath{\to}0 by the joint bound and the same principle. For j=1,2 every term has at least one shift on both coordinates, and both shifts tend in probability to infinity, so its expectation tends to zero using the joint bound and domination at the fixed initial margins. For j\ensuremath{\ge}3 the total absolute tail is O(c\textsuperscript{2}) by (5), now on R\_P. We conclude
+
+lim\_\{\ensuremath{\omega}\ensuremath{\downarrow}0\} \ensuremath{\omega}\ensuremath{\int}\_0\^{}\ensuremath{\infty} e\^{}\{-\ensuremath{\omega}t\} W\_P(t;a,b) dt\\
+= D\_P(a)\ensuremath{\mathord{-}}D\_P(b). (7)
+
+This seam is exactly the one-ratio wedge for the same-density Sine mixture, by the prior exact scalar harmonic-mean stationarity identity and broad boundary comparison, or by applying that identity at each intensity and integrating. In particular the assertion concerns the complete scalar wedge, not individual character coefficients.
+
+The Cesàro conclusion follows directly, without a positivity Tauberian assumption. For bounded continuous f(t)=W\_P(t;a,b)\ensuremath{\mathord{-}}D\_P(a)+D\_P(b), (7) for \ensuremath{\omega}=k/T gives \ensuremath{\int}\_0\^{}\ensuremath{\infty} e\^{}\{-kx\} f(Tx)dx\ensuremath{\to}0 for every integer k\ensuremath{\ge}1. Finite linear combinations of e\^{}\{-kx\} approximate 1\_\{{[}0,1{]}\} in L\textsuperscript{1}(dx) on the positive half-line: substitute y=e\^{}\{-x\}, approximate the bounded integrable function 1\_\{{[}e\^{}\{-1\},1{]}\}(y)/y by a polynomial in L\textsuperscript{1}(dy) on {[}0,1{]} (first smooth the jump, then uniform polynomial approximation), and multiply by y. Uniform boundedness of f gives
+
+lim\_\{T\ensuremath{\to}\ensuremath{\infty}\} (1/T)\ensuremath{\int}\_0\^{}T W\_P(t;a,b) dt = D\_P(a)\ensuremath{\mathord{-}}D\_P(b). (8)
+
+At diagonal it is immediate. No pointwise t\ensuremath{\to}\ensuremath{\infty} conclusion follows merely from (7),(8).
+
+\subsubsection{5. Dimension-uniform broad entropy transport at arbitrary Lévy times}
+
+The exact finite positive Poisson density X\_h at microscopic height h has mean one in the common origin, including repeated labels. Write f\_N(t,h)=P\^{}N\_t E\_X \ensuremath{\Phi}(X\_h), for \ensuremath{\Phi}(x)=e\^{}\{-D x\}, D\textgreater0 (or a bounded smooth convex test on x\ensuremath{\ge}0 with bounded second derivative). By the finite jump entropy identity in the gauge-free generator source, for every N,t,h\textgreater0,
+
+\ensuremath{\partial}\_t f\_N(t,h)=2\ensuremath{\pi} \ensuremath{\partial}\_h f\_N(t,h)+r\_N(t,h),\\
+0 \ensuremath{\le} r\_N(t,h) \ensuremath{\le} \ensuremath{\pi} \textbar\textbar \ensuremath{\Phi}\textquotesingle\textquotesingle\textbar\textbar\_\ensuremath{\infty}/h\textsuperscript{2}. (9)
+
+For precision, in a reflection of cot level z the density change is \ensuremath{\Delta}R=2{[}(\ensuremath{\partial}\_h Y)(z-a)+b\ensuremath{\partial}\_h b{]}/{[}(z-a)\textsuperscript{2}+b\textsuperscript{2}{]} after its real gauge translation. The exact PV and square integrals are 2\ensuremath{\pi}\ensuremath{\partial}\_h b and 2\ensuremath{\pi} \textbar\ensuremath{\partial}\_h H\_v\textbar\textsuperscript{2}/b respectively. Integrating the signed linear term against the mean Haar marks gives 2\ensuremath{\pi} \ensuremath{\partial}\_h f\_N; the convex remainder is nonnegative, bounded by \textbar\textbar \ensuremath{\Phi}'\,'\textbar\textbar\ensuremath{\infty} times half the square integral. The per-label exact derivative bound \textbar\ensuremath{\partial}\_h H\_v\textbar\ensuremath{\le}b/h and E\_X b=1 gives (9). At each finite dimension all functions at h\textgreater0 are smooth and bounded on the compact group; to justify differentiation in t directly, the symmetric level generator on these smooth functions converges uniformly under the cot truncation with the O\_N(z\^{}-2) symmetric tail. The compound Poisson semigroup identity P\^{}N\_t f\ensuremath{\mathord{-}}f=\ensuremath{\int}\_0\^{}t P\^{}N\_s J\_N f ds follows by uniform approximation and gives the stated derivative. Radial differentiation commutes with the bounded semigroup at fixed h by compact-group smoothness. Thus this step needs no spectral derivative of the positive Laplace test.
+
+Integrate (9) exactly along h(s)=h+2\ensuremath{\pi}(t\ensuremath{\mathord{-}}s):
+
+f\_N(0,h+2\ensuremath{\pi}t) \ensuremath{\le} f\_N(t,h)\\
+\ensuremath{\le} f\_N(0,h+2\ensuremath{\pi}t)+\textbar\textbar \ensuremath{\Phi}\textquotesingle\textquotesingle\textbar\textbar\ensuremath{\infty}/(2h). (10)
+
+The sharper constant subtracts \textbar\textbar \ensuremath{\Phi}'`\textbar\textbar\ensuremath{\infty}/{[}2(h+2\ensuremath{\pi}t){]}. In particular the error does not grow with t. For fixed h,t then dimension\ensuremath{\to}\ensuremath{\infty}, any rooted weak limit of the finite random spectra has the same bounds with initial P (all the Laplace probes are bounded and first-intensity tails integrable). For P, stationary Poisson convolution is a positive normalized averaging kernel, so its convex expectation is nonincreasing with h by the semigroup of line Cauchy kernels and Jensen. It converges as h\ensuremath{\to}\ensuremath{\infty} to E \ensuremath{\Phi}(\ensuremath{\Lambda}) by the ergodic dilation theorem. Hence for all scalar limiting times, or all weak time-averaged law limits, the broad Laplace values are trapped between E \ensuremath{\Phi}(\ensuremath{\Lambda}) and E\_P \ensuremath{\Phi}(X\_h)+\textbar\textbar \ensuremath{\Phi}''\textbar\textbar\ensuremath{\infty}/(2h). Sending h\ensuremath{\to}\ensuremath{\infty} proves preservation of the component-density distribution even under further large-time weak or time-averaged subsequences (the bounds are uniform after dimension-first passage). This is an independent broad conservation principle; the scalar mean relaxation in §§3--4 did not assume any count uniform integrability or this additional entropy argument.
+
+\textbf{Boundary.} The exact semigroup on the finite matrices has been used solely as an auxiliary flow, never as a replacement for the literal fixed BGS spectrum. The above gives unique weakly continuous scalar time evolution and exact mean relaxation for all realizable input laws; full weak-law uniqueness at fixed Lévy time and pointwise large-time convergence are not asserted. In particular it does not prove that the original physical U\_N is stationary under J, that its \ensuremath{\Lambda}=1, that the actual compact signed residue vanishes, or J\textsubscript{2}=-4/3.
+
+
+% exact source 0ec45b2a228b71c34d78ed5889ef0c65de0608a2472b3cdf18491a2f2fa4a02a
+\noindent\textbf{Exact audited companion proof.} \BgsSource{mathematics/fixed-map/gauge_free_levy_gaussian_real_shift_pointwise_relaxation.md}{Proof source.}\par
+\subsection{Explicit positive-real-shift Gaussian representation and pointwise scalar Lévy relaxation}
+
+For every finite circular spectrum with a realizable stationary rooted weak limit P (including lost first intensity, nonergodic laws and vacuum), the one-ratio expectation under the finite central cot-level rank-one Lévy flow has a unique dimension-first scalar limit at each fixed microscopic time and \textbf{converges pointwise as that time tends to infinity} to the one-ratio expectation of the mixture of Sine intensities with P's original ergodic-component density distribution. The proof uses an exact Gaussian real-shift representation involving a half derivative, not any bound on absolute signed character variation or simultaneous complex probes. It strengthens the preceding Abel/Cesàro scalar theorem. No full point-process limiting Lévy semigroup or full weak-law relaxation is asserted.
+
+\subsubsection{1. Uniform finite diagonal radial derivative}
+
+For all positive real a,b define the normalized signed two-clock wedge W\_N(U;a,b) by the exact character expansion, antisymmetric on exchange and zero on the diagonal. For 0\textless a\textless b,
+
+W\_N(a,b)=K\_N(a,b) {[}Z\_N(a,b)\ensuremath{\mathord{-}}Z\_Haar,N(a,b){]},\\
+K\_N=1/(N\textsuperscript{2}k\_N)\\
+={[}csch\textsuperscript{2}(a/N)\ensuremath{\mathord{-}}csch\textsuperscript{2}(b/N){]}/(4N\textsuperscript{2}).
+
+The original normalized one-ratio and its Haar value lie in {[}0,1{]}. Consequently \textbar W\_N\textbar\ensuremath{\le}C(a\^{}\ensuremath{\mathord{-}}2+b\^{}\ensuremath{\mathord{-}}2), uniformly N,U. We also claim, with D=\ensuremath{\partial}a+\ensuremath{\partial}b,
+
+\textbar D W\_N(a,b)\textbar{} \ensuremath{\le} C(a\^{}\ensuremath{\mathord{-}}3+b\^{}\ensuremath{\mathord{-}}3). (1)
+
+To see this for a\textless b, write h=b\ensuremath{\mathord{-}}a,H=b+a, and at the common origin F\_N=exp{[}\ensuremath{\mathord{-}}\ensuremath{\int}\_h\^{}H X\_z dz{]}, the exact normalized one-ratio with positive finite Poisson field X\_z. The diagonal derivative leaves h fixed and increases H at rate two, so D Z\_N=\ensuremath{\mathord{-}}2 E\_origin F\_N X\_H. The elementary finite Herglotz derivative bound \textbar\ensuremath{\partial}\_z X\_z\textbar\ensuremath{\le}X\_z/z on real positive heights gives, by log integration, X\_z\ensuremath{\ge}(z/H) X\_H for z\ensuremath{\le}H. The last interval {[}H\ensuremath{\mathord{-}}a,H{]} lies in {[}h,H{]} and H\ensuremath{\mathord{-}}a=b\ensuremath{\ge}H/2. Hence F\_N\ensuremath{\le}exp(\ensuremath{\mathord{-}}a X\_H/2) and \textbar D Z\_N\textbar\ensuremath{\le}2 sup\_\{x\ensuremath{\ge}0\} x e\^{}\ensuremath{\mathord{-}}ax/2\ensuremath{\le}C/a. The same applies to the Haar value. Meanwhile \textbar K\_N\textbar\ensuremath{\le}C/a\textsuperscript{2} and \textbar D K\_N\textbar\ensuremath{\le}C/a\textsuperscript{3}: differentiate csch\textsuperscript{2}(z/N)/N\textsuperscript{2} and use boundedness of x\textsuperscript{3}cosh x/sinh\textsuperscript{3}x for positive real x (limit one at zero, exponential decay at infinity). This proves (1); use antisymmetry when a\textgreater b and the exactly zero diagonal otherwise. No count moment bound enters (1).
+
+Define the forward radial half derivative
+
+G\_N(a,b)= (1/(2\ensuremath{\surd}\ensuremath{\pi})) \ensuremath{\int}\_0\^{}\ensuremath{\infty}\\
+{[}W\_N(a,b)\ensuremath{\mathord{-}}W\_N(a+u,b+u){]} u\^{}\ensuremath{\mathord{-}}3/2 du. (2)
+
+The difference between the two terms is bounded by the minimum of C(a\^{}\ensuremath{\mathord{-}}2+b\^{}\ensuremath{\mathord{-}}2) and C u(a\^{}\ensuremath{\mathord{-}}3+b\^{}\ensuremath{\mathord{-}}3) by (1). Split at min(a,b), obtaining uniform absolute convergence and
+
+\textbar G\_N(a,b)\textbar{} \ensuremath{\le} C(a\^{}\ensuremath{\mathord{-}}5/2+b\^{}\ensuremath{\mathord{-}}5/2). (3)
+
+For any fixed finite N, the exact signed character series is absolutely convergent at positive radial margins, even multiplied by the half power of the total complementary frequency. Indeed the scalar factor corresponding to (2) on e\^{}\ensuremath{\mathord{-}}pa\ensuremath{\mathord{-}}qb is \ensuremath{\surd}(p+q), since \ensuremath{\int}\_0\^{}\ensuremath{\infty}(1\ensuremath{\mathord{-}}e\^{}\ensuremath{\mathord{-}}su)u\^{}\ensuremath{\mathord{-}}3/2 du=2\ensuremath{\surd}\ensuremath{\pi}\ensuremath{\surd}s for s\textgreater0 (integration by parts, then the Gaussian integral). Thus the signed character representation may be integrated termwise in (2), and no uniform total variation is needed for (3).
+
+\subsubsection{2. Exact finite flow as a Gaussian integral of nonnegative real shifts}
+
+For complementary frequencies p=2n/N,q=2M/N (or the exchanged pair), the exact finite central Lévy rate is \ensuremath{\lambda}(p,q)=2\ensuremath{\pi} pq/(p+q). Write s=p+q,d=p\ensuremath{\mathord{-}}q. Then \ensuremath{\lambda}=(\ensuremath{\pi}/2)(s\ensuremath{\mathord{-}}d\textsuperscript{2}/s). Completing the square in the ordinary Gaussian integral gives, for t\textgreater0 and p,q\textgreater0,
+
+e\^{}(\ensuremath{\mathord{-}}t \ensuremath{\lambda}(p,q))\\
+= \ensuremath{\surd}{[}s/(2\ensuremath{\pi}\textsuperscript{2}t){]} \ensuremath{\int}\_R\\
+exp{[}\ensuremath{\mathord{-}}p (x\ensuremath{\mathord{-}}\ensuremath{\pi}t)\textsuperscript{2}/(2\ensuremath{\pi}t)\ensuremath{\mathord{-}}q(x+\ensuremath{\pi}t)\textsuperscript{2}/(2\ensuremath{\pi}t){]} dx. (4)
+
+In fact the integral equals exp(\ensuremath{\mathord{-}}\ensuremath{\pi}ts/2) times \ensuremath{\int} exp(\ensuremath{\mathord{-}}s x\textsuperscript{2}/(2\ensuremath{\pi}t)+dx)dx, giving precisely the claimed expression. Both radial shifts are nonnegative for every real x.
+
+Let P\_t\^{}N be the actual finite central cot-level Markov semigroup constructed by truncating the Lévy measure, as in universal\_one\_ratio\_levy\_resolvent\_and\_cesaro\_relaxation.md. Its action on each character block is exactly e\^{}\ensuremath{\mathord{-}}t\ensuremath{\lambda}. Inserting (4) and the multiplier \ensuremath{\surd}s of (2) gives the finite identity
+
+P\_t\^{}N W\_N(U;a,b) =\\
+1/\ensuremath{\surd}(2\ensuremath{\pi}\textsuperscript{2}t) \ensuremath{\int}\_R\\
+G\_N(a+(x\ensuremath{\mathord{-}}\ensuremath{\pi}t)\textsuperscript{2}/(2\ensuremath{\pi}t),\\
+b+(x+\ensuremath{\pi}t)\textsuperscript{2}/(2\ensuremath{\pi}t)) dx. (5)
+
+For fixed N the exchange of the signed character sum with the Gaussian integral is justified by absolute convergence: the factor \ensuremath{\surd}s times the integral gives \ensuremath{\surd}(2\ensuremath{\pi}\textsuperscript{2}t)e\^{}\ensuremath{\mathord{-}}t\ensuremath{\lambda}\ensuremath{\le}\ensuremath{\surd}(2\ensuremath{\pi}\textsuperscript{2}t). Alternatively (3) directly bounds the integral. The formula is exact in all original signed coefficients, not a smoothed spectral approximation.
+
+\subsubsection{3. Dimension-first passage and unique scalar flow}
+
+For any finite arrays whose common-origin spectra converge weakly vaguely to P, the real positive ratios converge at every a,b\textgreater0 by the bounded Cauchy-tail argument, with or without first-intensity retention. Denote the resulting normalized wedge W\_P(a,b), with its Haar comparison by unit Sine and prefactor reciprocal (a\^{}\ensuremath{\mathord{-}}2\ensuremath{\mathord{-}}b\^{}\ensuremath{\mathord{-}}2)/4. Pointwise W\_N\ensuremath{\to}W\_P, and bounds (1) in integrated difference form and (3) pass to this limit by dominated convergence in (2). In particular G\_N\ensuremath{\to}G\_P, where G\_P is defined by the absolutely convergent difference integral (2) on W\_P; no differentiability of W\_P is assumed.
+
+For every fixed t\textgreater0,a,b\textgreater0, the right side of (5) converges by dominated convergence in x: the bound (3) after the two quadratic shifts is integrable independently of N. Thus (5) defines the unique dimension-first scalar flow W\_P(t;a,b) directly, consistent with the previously proved Laplace-transform uniqueness. No limit of the complete point-process law at fixed t is needed for this scalar assertion. At t=0 the scalar input is W\_P. For example continuity at zero follows from the uniform finite generator bound of the previous flow theorem; it also follows by diagonal half-integral inversion below applied to W\_P along each real diagonal ray.
+
+\subsubsection{4. The density seam is exactly fixed by the Gaussian formula}
+
+Write Lambda for the random finite ergodic-component intensity of P, L(u)=E exp(\ensuremath{\mathord{-}}u Lambda), and define
+
+D\_P(a)={[}L(2a)\ensuremath{\mathord{-}}e\^{}\ensuremath{\mathord{-}}2a{]}/(4a\textsuperscript{2}),\\
+R\_P(a,b)=W\_P(a,b)\ensuremath{\mathord{-}}D\_P(a)+D\_P(b).
+
+The established broad density theorem gives R\_P(a,b)\ensuremath{\to}0 as either coordinate tends to infinity with the other fixed. Both W\_P and R\_P satisfy the uniform decay bound C(a\^{}\ensuremath{\mathord{-}}2+b\^{}\ensuremath{\mathord{-}}2) and diagonal difference bound from (1): for D\_P this follows by differentiating its bounded exponential Laplace numerator, using sup\_lambda lambda e\^{}\ensuremath{\mathord{-}}2a lambda \ensuremath{\le}C/a, which gives \textbar D\_P'\textbar\ensuremath{\le}C/a\textsuperscript{3}. This applies also at Lambda=0 and does not use a density second moment.
+
+For a real one-variable C\textsuperscript{1} function D\_*(a) with \textbar D\_*\textbar\ensuremath{\le}C/a\textsuperscript{2}, \textbar D\_*'\textbar\ensuremath{\le}C/a\textsuperscript{3}, its radial half derivative based on (2) equals
+
+G\_D(a)=\ensuremath{\mathord{-}}1/\ensuremath{\surd}\ensuremath{\pi} \ensuremath{\int}\_0\^{}\ensuremath{\infty} D\_*\textquotesingle(a+u) u\^{}\ensuremath{\mathord{-}}1/2 du
+
+by integration by parts; the endpoint contributions vanish. The standard fractional half-integral inversion in this case is elementary:
+
+(1/\ensuremath{\surd}\ensuremath{\pi}) \ensuremath{\int}\_R G\_D(a+y\textsuperscript{2})dy = D\_*(a). (6)
+
+Indeed substitute v=y\textsuperscript{2} and use the preceding derivative formula. Absolute integration is justified by the derivative bound, and at fixed r=u+v the convolution integral \ensuremath{\int}\_0\^{}r {[}u(r\ensuremath{\mathord{-}}u){]}\^{}\ensuremath{\mathord{-}}1/2 du=\ensuremath{\pi}. Thus the double integral equals \ensuremath{\mathord{-}}\ensuremath{\int}\_0\^{}\ensuremath{\infty} D\_*'(a+r)dr=D\_*(a). In (5) evaluated on D\_P(a) alone, substitute y=(x\ensuremath{\mathord{-}}\ensuremath{\pi}t)/\ensuremath{\surd}(2\ensuremath{\pi}t), obtaining precisely (6); D\_P(b) similarly uses y=(x+\ensuremath{\pi}t)/\ensuremath{\surd}(2\ensuremath{\pi}t). Hence the entire density seam D\_P(a)\ensuremath{\mathord{-}}D\_P(b) is fixed exactly by the limiting scalar Gaussian formula for every t\textgreater0.
+
+\subsubsection{5. Pointwise large-time relaxation of the compact interior scalar defect}
+
+Let G\_R be (2) applied to R\_P. It obeys (3) by the aforementioned bounds. For each fixed a, as b\ensuremath{\to}infty, R\_P(a,b) and R\_P(a+u,b+u) tend to zero for every fixed u\textgreater0. The defining integral has the same integrable envelope uniformly for b\ensuremath{\ge}a; hence G\_R(a,b)\ensuremath{\to}0. Likewise G\_R(a,b)\ensuremath{\to}0 as a\ensuremath{\to}infty at fixed b. No uniformity in the fixed other coordinate is claimed.
+
+Subtract the fixed density seam in (5), and consider the x\ensuremath{\ge}0 half of the resulting integral. Set y=(x\ensuremath{\mathord{-}}\ensuremath{\pi}t)/\ensuremath{\surd}(2\ensuremath{\pi}t). Then the two arguments become
+
+A=a+y\textsuperscript{2}, B=b+(y+\ensuremath{\surd}(2\ensuremath{\pi}t))\textsuperscript{2}.
+
+The integration domain is y\ensuremath{\ge}\ensuremath{\mathord{-}}\ensuremath{\surd}(\ensuremath{\pi} t/2). For each fixed y, A is fixed, B\ensuremath{\to}infty, and G\_R(A,B)\ensuremath{\to}0. On this half-line x\ensuremath{\ge}0 ensures the second quadratic shift is at least the first. Thus by (3), the integrand is bounded by C(min(a,b)+y\textsuperscript{2})\^{}\ensuremath{\mathord{-}}5/2, extended by zero off its domain. The measure prefactor is exactly 1/\ensuremath{\surd}\ensuremath{\pi} dy, independent of t. Dominated convergence proves this half integral vanishes. For x\ensuremath{\le}0 substitute instead y=(x+\ensuremath{\pi}t)/\ensuremath{\surd}(2\ensuremath{\pi}t), hold B fixed and let A\ensuremath{\to}infty, with the same integrable bound. Therefore
+
+lim\_(t\ensuremath{\to}infty) W\_P(t;a,b) = D\_P(a)\ensuremath{\mathord{-}}D\_P(b). (7)
+
+This is the true pointwise large-time limit, not merely an Abel or Cesàro value.
+
+Undo the limiting ratio coefficient k=4a\textsuperscript{2}b\textsuperscript{2}/(b\textsuperscript{2}\ensuremath{\mathord{-}}a\textsuperscript{2}). For 0\textless a\textless b the ratio expectation tends to
+
+{[}b\textsuperscript{2} L(2a)\ensuremath{\mathord{-}}a\textsuperscript{2} L(2b){]}/(b\textsuperscript{2}\ensuremath{\mathord{-}}a\textsuperscript{2}),
+
+the exact Sine-intensity-mixture value (including the vacuum at Lambda=0). This follows from the unit Sine finite Haar formula and scaling each intensity, then bounded mixing over Lambda. Consequently the entire one-ratio scalar family of the original finite Lévy flow relaxes dimension-first and then large-time to the same-density sine mixture, irrespective of lost first intensity or higher-order count moments.
+
+No statement that the full weak point law converges under this Lévy flow is made: the one-ratio family alone may not determine higher correlations. The finite central flow is auxiliary; no proof of native rank-one stationarity, native Lambda=1, or actual signed J2 follows.
+
+
+% exact source 5aa4a53887756f27c962c3ceeb01ed0f7bdc6227e2923ee69b70d537788c687e
+\noindent\textbf{Exact audited companion proof.} \BgsSource{mathematics/fixed-map/gauge_free_levy_raw_low_band_slope_conservation.md}{Proof source.}\par
+\subsection{Exact raw low-frequency form-factor slope conservation under finite microscopic cot-level Lévy flow}
+
+For any finite deterministic unitary, including the original native U\_N, define normalized traces q\_m=N\^{}\ensuremath{\mathord{-}}1 Tr U\^{}m. Let P\_t\^{}N be the auxiliary actual central rank-one cot-level Lévy semigroup. Write
+
+A\_m(t)=P\_t\^{}N \textbar q\_m\textbar\textsuperscript{2}(U\_N), S\_N(t,\ensuremath{\eta})=\ensuremath{\sum}\_\{1\ensuremath{\le}m\ensuremath{\le}\ensuremath{\eta}N\} A\_m(t).
+
+For all N\ensuremath{\ge}2, all \ensuremath{\eta},t\textgreater0 and every starting spectrum we prove
+
+exp(\ensuremath{\mathord{-}}4\ensuremath{\pi}t\ensuremath{\eta}) S\_N(0,\ensuremath{\eta}) \ensuremath{\le} S\_N(t,\ensuremath{\eta})\\
+\ensuremath{\le} S\_N(0,\ensuremath{\eta})+\ensuremath{\pi} e\textsuperscript{2} t \ensuremath{\eta}\textsuperscript{2}. (1)
+
+Consequently the extended raw low-band slope B(t)=limsup\_\{\ensuremath{\eta}\ensuremath{\downarrow}0\} \ensuremath{\eta}\^{}\ensuremath{\mathord{-}}1 limsup\_N S\_N(t,\ensuremath{\eta}) is \textbf{exactly invariant for each fixed microscopic Lévy time}, even when infinite or with escaped pair/intensity defects. The result also applies along any chosen dimension subsequence and to time t=t(\ensuremath{\eta}) after the dimension-first limit if \ensuremath{\eta}t(\ensuremath{\eta})\ensuremath{\to}0. If only \ensuremath{\eta}t(\ensuremath{\eta}) is bounded it gives equivalence of finiteness of the two slopes. This is an exact quadratic-entropy consequence, not a proof of finite native B or a replacement of the physical spectrum.
+
+\subsubsection{1. Holomorphic trace decay and nonnegative jump production}
+
+For \ensuremath{\zeta}=e\^{}\{i\ensuremath{\varphi}\}, write R\_\{v,\ensuremath{\zeta}\}=I+(\ensuremath{\zeta}\ensuremath{\mathord{-}}1) vv* for a normalized Haar probe v and angular reflection. For fixed U,v, p\_m(R\_\{v,\ensuremath{\zeta}\}U)=Tr(R\_\{v,\ensuremath{\zeta}\}U)\^{}m is a polynomial \ensuremath{\sum}\_\{k=0\}\^{}m a\_k \ensuremath{\zeta}\^{}k. Under the symmetric cot measure d\ensuremath{\varphi}/(2sin\textsuperscript{2}(\ensuremath{\varphi}/2)), the PV integral of \ensuremath{\zeta}\^{}k\ensuremath{\mathord{-}}1 is \ensuremath{\mathord{-}}2\ensuremath{\pi} k for k\ensuremath{\ge}0: the imaginary part is odd and the real integral is the elementary Fejér geometric-series identity. The derivative at \ensuremath{\zeta}=1 gives
+
+\ensuremath{\sum} k a\_k = m Tr(vv* U\^{}m),
+
+by differentiating the product and using cyclic trace. Averaging v, E vv*=I/N, gives the exact
+
+J\_N p\_m = \ensuremath{\mathord{-}}2\ensuremath{\pi} (m/N) p\_m.
+
+No representation-theoretic decomposition is needed, and all powers are positive integer. The generator product rule therefore yields
+
+J\_N \textbar q\_m\textbar\textsuperscript{2} = \ensuremath{\mathord{-}}4\ensuremath{\pi} (m/N)\textbar q\_m\textbar\textsuperscript{2}\\
++ E\_v \ensuremath{\int}\_R \textbar q\_m(R\_\{v,z\}U)\ensuremath{\mathord{-}}q\_m(U)\textbar\textsuperscript{2} dz.
+
+The nonnegative integral is ordinary and finite: at fixed N,m the smooth finite trace variation is O(1/\textbar z\textbar) as reflected phase approaches zero. The two linear terms use the symmetric PV. Averaging at time t and applying the finite semigroup differentiation justified by the symmetric truncation construction, we get
+
+A\_m\textquotesingle(t)=\ensuremath{\mathord{-}}4\ensuremath{\pi} (m/N) A\_m(t)+P\_m(t), (2)
+
+where P\_m(t)\ensuremath{\ge}0 is the flow average of the displayed jump square. Thus Duhamel gives the exact A\_m(t)=exp(\ensuremath{\mathord{-}}4\ensuremath{\pi}mt/N) A\_m(0)+\ensuremath{\int}\_0\^{}t exp(\ensuremath{\mathord{-}}4\ensuremath{\pi}m(t\ensuremath{\mathord{-}}s)/N)P\_m(s)ds.
+
+\subsubsection{2. Positive production at small clocks from the quadratic Poisson jump identity}
+
+For h\textgreater0 the finite normalized positive Cauchy density at uniform origin X has the exact Fourier expansion
+
+X\_h(U;X)=1+2 Re \ensuremath{\sum}\_\{m\ensuremath{\ge}1\} e\^{}\ensuremath{\mathord{-}}hm/N q\_m(U)e\^{}(2\ensuremath{\pi} i m X),
+
+up to the harmless common sign convention. Fix a rank-one reflection (same v,z for every origin before averaging). Both spectra have unit first intensity, so \ensuremath{\Delta}X\_h has no constant mode. Fourier Parseval yields exactly
+
+E\_X \textbar \ensuremath{\Delta} X\_h\textbar\textsuperscript{2}=2 \ensuremath{\sum}\_\{m\ensuremath{\ge}1\} e\^{}\ensuremath{\mathord{-}}2hm/N \textbar \ensuremath{\Delta} q\_m\textbar\textsuperscript{2}.
+
+All nonnegative terms can be integrated and flow-averaged by Tonelli; the rank-one update commutes with the common origin rotation, and no origin-dependent probe is introduced. On the other hand the exact quadratic cot-level residue identity of the generator source gives at each origin and Haar mark, after its harmless real gauge translation,
+
+\ensuremath{\int}\_R \textbar \ensuremath{\Delta} X\_h\textbar\textsuperscript{2} dz= 2\ensuremath{\pi} \textbar\ensuremath{\partial}\_h H\_v\textbar\textsuperscript{2}/b,
+
+where b=Re H\_v(h)\textgreater0. It follows directly by integrating the squared rational density increment (odd cross term vanishes). The exact finite per-label derivative bound \textbar\ensuremath{\partial}\_h H\_v\textbar\ensuremath{\le}b/h and E\_X b=1 imply
+
+2 \ensuremath{\sum}\_\{m\ensuremath{\ge}1\} e\^{}\ensuremath{\mathord{-}}2hm/N P\_m(t)\\
+= E\_\{flow,X,v\} \ensuremath{\int} \textbar \ensuremath{\Delta} X\_h\textbar\textsuperscript{2} dz\\
+\ensuremath{\le} 2\ensuremath{\pi}/h\textsuperscript{2} (3)
+
+for every N,t,h, with no second count moment assumption (all identities here are finite). This is the quadratic entropy production underlying the broad Laplace theorem, now kept as its complete positive Fourier sum. Choosing h=1/\ensuremath{\eta} gives
+
+\ensuremath{\sum}\_\{1\ensuremath{\le}m\ensuremath{\le}\ensuremath{\eta}N\} P\_m(t) \ensuremath{\le} \ensuremath{\pi} e\textsuperscript{2} \ensuremath{\eta}\textsuperscript{2}. (4)
+
+Indeed the positive exponential weights on this low band are at least e\^{}\ensuremath{\mathord{-}}2. Repetitions, empty low bands and any starting unitary are admitted.
+
+\subsubsection{3. Exact conservation law}
+
+Sum the Duhamel identity from (2) over m\ensuremath{\le}\ensuremath{\eta}N. Lower bound the decay factor by exp(\ensuremath{\mathord{-}}4\ensuremath{\pi}t\ensuremath{\eta}) and discard the nonnegative production. Upper bound the factor by one and apply (4) inside the time integral. This is exactly (1).
+
+Divide by \ensuremath{\eta}, take dimension limsup and then \ensuremath{\eta}\ensuremath{\to}0 in the required order. At each fixed t the lower multiplicative factor tends to one and the upper additional error is \ensuremath{\pi}e\textsuperscript{2} t\ensuremath{\eta}\ensuremath{\to}0, proving equality of B(t),B(0) as extended nonnegative quantities. The same proof works with times depending on \ensuremath{\eta} as stated. In particular a finite nonzero microscopic rank-one Lévy age cannot eliminate an initially infinite raw zero-frequency slope; the large-time pointwise bounded scalar ratio relaxation is therefore compatible with hidden pair moment defects not controlled by weak laws.
+
+This provides a precise connection between the broad entropy transport, the raw positive form-factor slope, and the same-density scalar relaxation mechanism. It does not show that the actual native initial B is finite (or zero), solve the signed compact interior residual, evaluate J2, or infer unbounded pair uniform integrability from bounded scalar convergence.
+
+
+% exact source f926f59d19139faef172a30e0a80ef40c2c6d1beceef74d72b84bd2d28793776
+\noindent\textbf{BGS-TRACE-2615.} \BgsSource{mathematics/fixed-map/uniform_levy_gradient_decay_and_joint_time_full_sine_relaxation.md}{Proof source.}\par
+\subsection{Dimension-uniform central rank-one Lévy relaxation to full Sine\textsubscript{2} at arbitrary diverging time under unit component density}
+
+\textbf{General theorem.} Let U\_N be any deterministic or random finite unitary spectra, with a single uniform common origin and limiting stationary point law P having unit ergodic-component density almost surely. Run the finite central cot-level rank-one Lévy flow P\^{}N\_t in the preceding source, independently of the origin. Then for \textbf{every} sequence t\_N\ensuremath{\to}\ensuremath{\infty} jointly with N\ensuremath{\to}\ensuremath{\infty}, the entire resulting common-origin point-process law converges weakly to Sine\textsubscript{2}. No second-moment UI, initial ergodicity, fixed positive macroscopic noise duration, or time-versus-dimension rate is assumed. The Lévy flow is auxiliary; we do not assert the original native fixed spectrum has unit density or is invariant under it.
+
+For arbitrary realizable initial weak P including lost intensity, every dimension-first late-time subsequential weak law is gauge-free J-stationary on all finite positive-ratio product probes and has the same component-density law as P. Consequently its one-ratio expectation agrees with the same-density Sine mixture; the dimension-first scalar flow of aad7cbbf converges \textbf{pointwise} to that mixture as t\ensuremath{\to}\ensuremath{\infty}. This second statement is not a full mixed-density law classification. Its scalar part is independently obtainable by the real Gaussian shift identity in the companion source.
+
+\subsubsection{1. Uniform physical-level truncation of the generator, without a Hilbert-gauge hypothesis}
+
+For a fixed finite positive product ratio probe write f\_N(U)=E\_X F\_N(U,X), with F\_N\ensuremath{\in}{[}0,1{]} and root X uniform. Let J\_N\^{}L truncate the physical cot variable z to {[}-L,L{]} in the finite generator; this is a genuine central bounded Markov generator and not the origin-dependently translated truncation. Then
+
+\textbar\textbar J\_N f\_N\ensuremath{\mathord{-}}J\_N\^{}L f\_N\textbar\textbar\_\ensuremath{\infty} \ensuremath{\le} C\_f log(2+L)/\ensuremath{\surd}L, L\ensuremath{\ge}2, (1)
+
+uniform over all dimensions and spectra (including repeats). Constants can depend on the fixed probes. We give the proof because the pointwise absolute Hilbert field need not converge, and a centered truncation is not a central group operation.
+
+Use the actual marked field H\_v(w0) at a reference interior probe. Set Y=Im H\_v(w0); let W be the maximum modulus of the centered complex marked pole vector Z at all probe heights, using the notation of 0a9649e2. For every fixed mark v in the spectral basis and radius, considered as a function of the common angular origin, H\_v is a holomorphic positive-real function in the origin disk with H\_v(0)=1. With any L\textgreater0,
+
+E\_X Re{[}H\_v/(H\_v+L){]} = 1/(1+L).
+
+For b=Re H\_v\ensuremath{\ge}0, the real part on the left integrand is (\textbar H\_v\textbar\textsuperscript{2}+Lb)/(\textbar H\_v\textbar\textsuperscript{2}+2Lb+L\textsuperscript{2}), nonnegative and \ensuremath{\ge}1/2 if \textbar H\_v\textbar\ensuremath{\ge}L. Therefore the exact weak tail
+
+Pr\_X(\textbar Y\textbar\ensuremath{\ge}L) \ensuremath{\le} 2/(1+L) (2)
+
+holds for every mark and input, uniform also in the reference probe radius. In particular E{[}Y\textsuperscript{2} 1\_\{\textbar Y\textbar\ensuremath{\le}L\}{]}\ensuremath{\le}C L for L\ensuremath{\ge}2 by integration of the tail. This is simply the analytic mean-value property; no external Hilbert-transform theorem is needed.
+
+After shifting z by Y, put \ensuremath{\Delta}\_c(u)=F\_N{[}P\_Z(u)\ensuremath{\mathord{-}}1{]}. The existing relative interlacing bound and centered rational Taylor estimates give
+
+\textbar \ensuremath{\Delta}\_c(u)\textbar{} \ensuremath{\le} C F\_N min(1,W/\textbar u\textbar),\\
+\ensuremath{\Delta}\_c(u)=F\_N{[}A/u+O(W\textsuperscript{2}/u\textsuperscript{2}){]} on \textbar u\textbar\textgreater2W, \textbar A\textbar\ensuremath{\le}C W, (3)
+
+with harmless definitions at u=0, W=0, and a symmetric principal-value integral B of modulus at most C F\_N W. These statements follow directly from the product of fixed bounded-degree ratios and the denominator floor away from the pole ball as in 0a9649e2: inside \textbar u\textbar\ensuremath{\le}2W use the uniform relative ratio bound; outside use the first two Taylor orders at 1/u=0. Also W\ensuremath{\le}C b\_0 from the positive kernel/difference bound, where b\_0=Re H\_v(w0); hence E W\ensuremath{\le}C. The prior damping and mark Jensen bound give E{[}F\_N\textsuperscript{2}(1+W)\textsuperscript{2}{]}\ensuremath{\le}C. All expectations here include the common origin and independent Haar mark v.
+
+The physical truncated integral is \ensuremath{\int}\_\{Y-L\}\^{}\{Y+L\} \ensuremath{\Delta}\_c(u)du. On \textbar Y\textbar\ensuremath{\le}L/2, W\ensuremath{\le}L/4, the endpoints lie outside 2W (endpoint equalities do not matter), and (3) gives its difference from the full symmetric PV bounded by
+
+C F\_N {[} W \textbar Y\textbar/L + W\textsuperscript{2}/L {]}.
+
+Indeed the integrated odd term is bounded by the coefficient times \textbar log((L+Y)/(L\ensuremath{\mathord{-}}Y))\textbar\ensuremath{\le}C\textbar Y\textbar/L; the absolutely decaying remainder integrates outside radii \ensuremath{\ge}L/2 with O(W\textsuperscript{2}/L). Its mean is O(L\^{}\{-1/2\}) by Cauchy with (2) and the uniform damped second moment. On the complementary event, its probability is O(1/L) by (2), Markov on E W\ensuremath{\le}C, and the thresholds. For any interval I of length 2L the nonnegative decreasing-in-\textbar u\textbar{} envelope in (3) has
+
+\ensuremath{\int}\_I \textbar \ensuremath{\Delta}\_c(u)\textbar du \ensuremath{\le} C F\_N (1+W) log(2+L).
+
+For example integrate the envelope on the centered interval; the split at W gives C F\_N W{[}1+log\_+(L/W){]}, bounded by the displayed expression using W log(1/W)\ensuremath{\le}1 for 0\textless W\textless1. The full PV B obeys the earlier bound. Cauchy against the bad-event probability gives O(log(2+L)/\ensuremath{\surd}L). The average difference of the integrals is precisely J\_N f\_N\ensuremath{\mathord{-}}J\_N\^{}L f\_N; fixed finite N permits the initial PV exchange as in the defining source. This proves (1).
+
+\subsubsection{2. Reverse Poincaré inequality from the actual central reflection law}
+
+Write T\_z\^{}N f(U)=E\_v f(R\_z(v)U). For any bounded real continuous f on the compact group and fixed L define the partial jump energy
+
+\ensuremath{\Gamma}\_L\^{}N(f)(U)=\ensuremath{\int}\_\{-L\}\^{}L E\_v \textbar f(R\_z(v)U)\ensuremath{\mathord{-}}f(U)\textbar\textsuperscript{2} dz.
+
+For every t\textgreater0 the finite central flow satisfies
+
+t \ensuremath{\Gamma}\_L\^{}N(P\_t\^{}N f)(U)\\
+\ensuremath{\le} P\_t\^{}N(f\textsuperscript{2})(U)\ensuremath{\mathord{-}}(P\_t\^{}N f(U))\textsuperscript{2} \ensuremath{\le} \textbar\textbar f\textbar\textbar\_\ensuremath{\infty}\textsuperscript{2}. (4)
+
+Here the last bound suffices for f\ensuremath{\in}{[}0,1{]}. For completeness prove first for the finite truncation Z\ensuremath{\ge}L, with bounded generator J\_N\^{}Z and semigroup P\_t\^{}\{N,Z\}. Every such convolution is central, and Jensen gives \ensuremath{\Gamma}\_L(P\_s\^{}\{N,Z\}g)\ensuremath{\le}P\_s\^{}\{N,Z\} \ensuremath{\Gamma}\_L(g): in the difference P\_sg(R\_z(v)U)\ensuremath{\mathord{-}}P\_sg(U), write the random left multiplier V as V R\_z(v)=R\_z(Vv)V; conditional on V, the vector Vv has the same Haar law. Jensen inside the expectation over V and then integrate z,v. Thus
+
+\ensuremath{\Gamma}\_L(P\_t\^{}\{N,Z\}f) \ensuremath{\le} P\_s\^{}\{N,Z\} \ensuremath{\Gamma}\_L(P\_\{t-s\}\^{}\{N,Z\}f)\\
+\ensuremath{\le} P\_s\^{}\{N,Z\} \ensuremath{\Gamma}\_Z(P\_\{t-s\}\^{}\{N,Z\}f).
+
+The bounded-generator product rule J\_N\^{}Z(g\textsuperscript{2})\ensuremath{\mathord{-}}2gJ\_N\^{}Zg=\ensuremath{\Gamma}\_Z(g) and differentiating the bounded semigroup interpolation P\_s\^{}\{N,Z\}{[}(P\_\{t-s\}\^{}\{N,Z\}f)\textsuperscript{2}{]} give the variance identity as the integral of the right-hand side from 0 to t. Integrate the displayed comparison to obtain (4) for Z. The compact-group construction in aad7cbbf gives uniform convergence P\_t\^{}\{N,Z\}f\ensuremath{\to}P\_t\^{}Nf for fixed N,t,f, and similarly f\textsuperscript{2}. Since \ensuremath{\Gamma}\_L integrates over a finite level interval, the inequality passes to the limit. No limiting infinite-particle generator domain is assumed.
+
+In particular Cauchy and Jensen give
+
+\ensuremath{\int}\_\{-L\}\^{}L \textbar P\_t\^{}N(T\_z\^{}N f\ensuremath{\mathord{-}}f)(U)\textbar\textsuperscript{2} dz \ensuremath{\le} \textbar\textbar f\textbar\textbar\ensuremath{\infty}\textsuperscript{2}/t,\\
+\textbar J\_N\^{}L P\_t\^{}N f(U)\textbar{} \ensuremath{\le} \textbar\textbar f\textbar\textbar\ensuremath{\infty} \ensuremath{\surd}(2L/t), (5)
+
+since the fixed-level central update commutes with the central flow. The first inequality holds for all L; by monotone convergence its left extends to R.
+
+For the root positive product f\_N above the exact finite generator identity \ensuremath{\partial}\_t P\_t\^{}N f\_N=P\_t\^{}N J\_N f\_N follows either from its smooth compact-group symmetric tail (at fixed N) and approximation by finite truncations, or the uniform tail (1) itself and the bounded-generator semigroup identity. The bounded J\_N\^{}L commutes with the flow. Combining (1),(5) and contractivity, with L=\ensuremath{\surd}t for t\ensuremath{\ge}4, gives the dimension-uniform rate
+
+\textbar\ensuremath{\partial}\_t P\_t\^{}N f\_N(U)\textbar{} \ensuremath{\le} C\_f t\^{}\{-1/4\} log(2+t). (6)
+
+It tends to zero; pointwise time relaxation below uses the stronger inequality (5) or stationary subsequences, not a false inference from a small derivative and a Cesàro limit.
+
+\subsubsection{3. Unit-density preservation even at arbitrary simultaneous diverging times}
+
+Let t\_N\ensuremath{\to}\ensuremath{\infty} with no restriction relative to N. The broad finite entropy transport bound (10) of aad7cbbf is
+
+f\_N(0,h+2\ensuremath{\pi}t\_N) \ensuremath{\le} f\_N(t\_N,h)\\
+\ensuremath{\le} f\_N(0,h+2\ensuremath{\pi}t\_N)+D\textsuperscript{2}/(2h), (7)
+
+for f\_N(s,h)=P\_s\^{}N E\_X exp(-D X\_h), D\textgreater0. The finite Poisson kernels form a circular convolution semigroup in h; conditional Jensen in the origin implies f\_N(0,h')\ensuremath{\le}f\_N(0,h) for h'\ensuremath{\ge}h. Their exact first mean is one, so ordinary Jensen gives f\_N(0,h')\ensuremath{\ge}e\^{}\{-D\}. Consequently for every h,N,t\_N,
+
+e\^{}\{-D\} \ensuremath{\le} f\_N(t\_N,h) \ensuremath{\le} f\_N(0,h)+D\textsuperscript{2}/(2h). (8)
+
+At each N the flow yields a random unitary independent of the retained origin; its rooted processes are tight (first intensity exactly one). Any weak subsequential law P\_* is stationary of finite intensity \ensuremath{\le}1. For fixed h,D the bounded Laplace Poisson expectation passes to these weak laws by compact kernel convergence and the uniform first-intensity bound on integrable tails. By the initial weak convergence to P, (8) therefore gives the same inequality with P\_* and P on the middle and upper probe. As h\ensuremath{\to}\ensuremath{\infty} both broad Poisson means converge boundedly to the Laplace transforms of their component densities. The assumed \ensuremath{\Lambda}(P)=1 gives
+
+E\_\{P\_*\} exp(-D \ensuremath{\Lambda}(P\_*)) = exp(-D), all D\textgreater0.
+
+Uniqueness of the Laplace transform (or equality in strict Jensen with mean \ensuremath{\le}1) gives component density one a.s. for every late-time limit. This argument is uniform in t\_N and also applies at any bounded or varying finite microscopic time. There is no assumption of counting moment UI; lost first intensity of a candidate late law has been ruled out by the broad estimate.
+
+\subsubsection{4. Every joint late-time law is invariant at every reflection level}
+
+Fix any subsequential weak law P\_* from §3, and one fixed positive product ratio probe. The expectation of its finite reflected version under the finite late-time flow equals P\^{}N\_\{t\_N\}T\_z\^{}N f\_N(U\_N) (also after averaging initial random spectra). By the unit-component-density rooted rank-one continuity theorem 0f62518e, for each fixed real z this has limit E\_\{\ensuremath{\mathscr{R}}\_\{\ensuremath{\phi}(z)\}P\_*\}F: the late random input spectra realize P\_* and their independent Haar mark is admissible. The unreflected expectation tends to E\_\{P\_*\}F. Fatou in (5), and Jensen when the initial spectra are random, give for every finite L
+
+\ensuremath{\int}\_\{-L\}\^{}L \textbar E\_\{\textbackslash mathscr R\_\{\textbackslash phi(z)\}P\_*\} F\ensuremath{\mathord{-}}E\_\{P\_*\}F\textbar\textsuperscript{2} dz=0.
+
+For each such probe the expectation is continuous in the finite cot level z: at fixed marked configuration the unique interlacer in each noncollapsed gap is continuous in its level; residual multiplicities are fixed, and first-intensity/interlacing controls the integrable probe tails. This is also the fixed-level continuity established in the rooted rank-one and ergodic generator companion. Thus equality holds for all real z. A countable determining positive product ratio algebra (and continuity of its parameters) now implies \ensuremath{\mathscr{R}}\_\{\ensuremath{\phi}\}P\_*=P\_* at every phase 0\textless \ensuremath{\varphi}\textless2\ensuremath{\pi}. Both positive and negative sequences tending to the identity are available. Apply the exact compact-gauge central Trotter theorem f5d30797 and the audited unit-density large-time Dyson weak relaxation 06d4035c: this full fixed-level invariant law must be Sine\textsubscript{2}. Since every subsequential weak limit is that law and tightness was established, the entire sequence converges. This proves the claimed \textbf{full weak law for arbitrary simultaneous diverging Lévy times under only initial unit component density}.
+
+\subsubsection{5. Arbitrary initial density: pointwise scalar dimension-first relaxation and stationary weak subsequences}
+
+For general initial P with component density \ensuremath{\Lambda}, the same reverse Poincaré derivative estimate (6) is valid. For the dimension-first scalar flow W\_P(t) of aad7cbbf, take any sequence t\_j\ensuremath{\to}\ensuremath{\infty} and choose a diagonal N\_j sufficiently large to approximate W\_P(t\_j) at each desired positive probe (local uniform time convergence at fixed t\_j) and to pass the initial broad expectations f\_\{N\_j\}(0,h+2\ensuremath{\pi}t\_j) to those of P at that finite height, to error o(1) on an increasing countable set of h,D. This uses only dimension-first order and can be done without a uniform convergence rate. Under initial P, the convex broad expectation at height h+2\ensuremath{\pi}t\_j lies between E e\^{}\{-D\ensuremath{\Lambda}\} and the value at h by the line positive Cauchy semigroup and ergodic density theorem. Passing (7) to any weak subsequential law of these late random spectra yields, on this countable set and hence by continuity,
+
+E e\^{}\{-D\ensuremath{\Lambda}\} \ensuremath{\le} E\_\{P\_*\} e\^{}\{-D X\_h\}\\
+\ensuremath{\le} E\_P e\^{}\{-D X\_h\} + D\textsuperscript{2}/(2h).
+
+Thus sending h\ensuremath{\to}\ensuremath{\infty} identifies the entire component-density law of P\_* with that of P (including possible \ensuremath{\Lambda}=0 and \ensuremath{\Lambda}\textgreater1). From (6), the expectation of the \textbf{finite} J\_N f\_N at these late random spectra tends to zero for every positive product probe, because it equals \ensuremath{\partial}\_t P\_t\^{}N f\_N at t\_j averaged over the initial spectra. The gauge-free generator weak continuity 0a9649e2, which does not require intensity retention, therefore yields J(F;P\_*)=0 for all such probes. In particular the exact two-hole scalar harmonic mean and stationary scalar uniqueness dc2cc3be identify its one-ratio expectation as that of the same-density Sine mixture. Hence every subsequential scalar late-time limit W\_P(t\_j;a,b) is this density seam, proving pointwise scalar relaxation. (The direct real Gaussian shift proof gives the same scalar conclusion without this compactness argument.) For arbitrary density we do not use fixed-level convergence; the escaped-gauge counterexamples make that unjustified. Nor do we identify every full J-stationary mixture across arbitrary component densities with a sine mixture without an additional disintegration argument.
+
+\textbf{Boundary and dependencies.} The flow is an actual finite unitary Markov operation averaged by central laws: its finite cot-level truncations, product rule and variance identity were proved here. The argument imports only the audited positive ratio weak-continuity and gauge-free generator sources, the exact finite broad entropy identity/transport from aad7cbbf, and the prior density-one fixed-level/Trotter/full Dyson uniqueness. No arbitrary signed character estimate, no nonnative replacement of the user's fixed input, no native stationarity or actual BGS/J\textsubscript{2} conclusion is claimed.
+
+
+% exact source 03faaf0ff4a03957d4ab4a0ef075dd55b8004caa83a55fc255b93d6a84401806
+\noindent\textbf{Exact audited companion proof.} \BgsSource{mathematics/fixed-map/late_levy_escaped_gauge_tag_full_sine_mixture_relaxation.md}{Proof source.}\par
+\subsection{The escaped Hilbert gauge as an invariant tag forces full large microscopic Lévy-time Sine-mixture relaxation}
+
+\textbf{General theorem (dimension-first large time).} Let finite circular spectra under one uniform common root converge weakly vaguely to a realizable stationary point law P of finite mean intensity \ensuremath{\le}1. Apply the genuine finite central cot-level rank-one Lévy Markov flow at microscopic time t. In the dimension-first large-time sense, \textbf{every rooted weak law limit is the mixture of Sine\textsubscript{2} processes of intensities distributed as the ergodic-component intensity \ensuremath{\Lambda} of P}, including vacuum and lost intensity. More precisely for any sequence t\_k\ensuremath{\to}\ensuremath{\infty}, choose any dimension-first weak subsequential law at each t\_k; those laws converge to this unique mixture. Equivalently, any diagonal realization with N\_k sufficiently large for each prescribed t\_k and the fixed-height comparisons below has that limit. No simultaneous-in-N,t claim with unrestricted rate is asserted; fixed-time full law uniqueness for varying component densities is not needed. This is an auxiliary dynamics theorem, not native stationarity or BGS.
+
+Inputs: finite Markov construction, broad Poisson entropy transport and sibling reverse-Poincaré argument of the root Lévy dynamics source; exact rank-one rooted continuity at unit component density SHA0f62518e and full conditional phase-mixture Sine\textsubscript{2} criterion SHA4e9616d4. The new ingredient is to keep the escaped broad conjugate field as a slowly varying, reflection-invariant scalar tag and condition on it, rather than trying to discard it or identify a generator core.
+
+\subsubsection{1. Late-time asymptotic invariance of all bounded root tests under compact level mixtures}
+
+Write T\_z\^{}N for Haar-vector reflection at cot level z, a central Markov convolution on U(N), and P\_t\^{}N for the cot-level Lévy flow. For any bounded continuous real f\_N on U(N), \textbar\textbar f\_N\textbar\textbar\ensuremath{\infty}\ensuremath{\le}1 (allowed to vary arbitrarily with N), define \ensuremath{\Gamma}\_L(f\_N)(U)=\ensuremath{\int}\_(\ensuremath{\mathord{-}}L)\^{}L E\_v \textbar f\_N(V\_z)-f\_N(U)\textbar\textsuperscript{2} dz. Conjugacy-invariant convolution commutes with every fixed left multiplication, so Jensen gives \ensuremath{\Gamma}\_L(P\_t f\_N)\ensuremath{\le}P\_t \ensuremath{\Gamma}\_L(f\_N). For a finite compound-Poisson truncation at Z\ensuremath{\ge}L, the exact variance identity P\_t f\_N\textsuperscript{2}\ensuremath{\mathord{-}}(P\_t f\_N)\textsuperscript{2}=\ensuremath{\int}\_0\^{}t P\_s \ensuremath{\Gamma}\_Z(P\_(t\ensuremath{\mathord{-}}s) f\_N) ds and Jensen give t \ensuremath{\Gamma}\_L(P\_t f\_N)\ensuremath{\le}1. At fixed N,t pass Z\ensuremath{\to}\ensuremath{\infty} using the uniform continuous-function Markov approximation and the finite integration range of \ensuremath{\Gamma}\_L. Hence the inequality holds for the full P\_t\^{}N. In particular for every compactly supported L\textsuperscript{2} density \ensuremath{\nu}(z) (not necessarily nonnegative), \textbar{} P\_t \ensuremath{\int} \ensuremath{\nu}(z)(T\_z\^{}N\ensuremath{\mathord{-}}I) f\_N dz \textbar{} \ensuremath{\le} \textbar\textbar \ensuremath{\nu}\textbar\textbar\_2/\ensuremath{\surd}t. (1) This uses commuting central operators and Cauchy--Schwarz; the finite Haar average in T\_z is included by Jensen. No uniform generator-domain or PV-tail estimate for the changing f\_N is needed.
+
+\subsubsection{2. Canonical field on every stationary component}
+
+For a stationary law \ensuremath{\xi} of finite mean intensity, its invariant density \ensuremath{\lambda} exists almost surely by the stationary count ergodic theorem. Conditional on \ensuremath{\lambda}=0 the process is empty, by the conditional first intensity zero. For \ensuremath{\lambda}\textgreater0 scale spatial coordinates x\ensuremath{\to}\ensuremath{\lambda} x so the resulting component-conditional law has unit component density. It is realizable by random finite circular arrays: sample its restriction to an interval of length N, periodize, and add/delete exactly the count discrepancy to obtain N labels. Its mean discrepancy divided by N tends to zero by the L\textsuperscript{1} count ergodic theorem. For a uniform root the probability that a fixed bounded window meets an edited point is at most its length times that mean discrepancy divided by N; the window crossing the original interval boundary has probability O(1/N). Stationarity gives the original weak local law on the unaffected windows. Thus the unit-density rank-one theorem applies to each such conditional scaled law, without an extra realizability assumption.
+
+Attach iid mean-one exponential marks. Define F\_R(u)=\ensuremath{\pi}\^{}-1\ensuremath{\sum}\_j E\_j {[}1/(u\ensuremath{\mathord{-}}x\_j)\ensuremath{\mathord{-}}(u\ensuremath{\mathord{-}}x\_j)/(R\textsuperscript{2}+(u\ensuremath{\mathord{-}}x\_j)\textsuperscript{2}){]}. The unit-density theorem gives convergence in probability of F\_R, after subtracting the common polar part, locally uniformly on the line. Scaling has the exact factor F\_R(\ensuremath{\xi};u)=\ensuremath{\lambda} F\_(\ensuremath{\lambda}R)(\ensuremath{\lambda}\ensuremath{\xi};\ensuremath{\lambda}u). Hence conditional on almost every \ensuremath{\lambda}\textgreater0 the same convergence holds, and therefore for the entire law by dominated probability integration (vacuum field zero). Denote its canonical limit by F(\ensuremath{\xi},E;u). On every nonempty component there are infinitely many atoms both ways and positive residues; every finite real level gives a unique root in each noncollapsed gap, leaving multiplicity minus one at a pole. The transform is continuous in the real level in the vague topology by monotonicity and root stability, preserves component density by interlacing, and is translation-covariant. These statements follow also from the exact scaled unit-density theorem.
+
+\subsubsection{3. Joint late-law gauge-tag construction}
+
+Let a sequence of late finite spectra (random, independent of the next reflection mark and the uniform root) have rooted law \ensuremath{\xi}\_N\ensuremath{\Rightarrow}\ensuremath{\xi}. This subsection is independent of lateness. For R\textgreater0 define r\_(N,R)=exp(\ensuremath{\mathord{-}}2\ensuremath{\pi}R/N) and let G\_(N,R)(X) be the unmarked conjugate Poisson field Q\_(r\_(N,R))*\ensuremath{\mu}\_N(X), \ensuremath{\mu}\_N the normalized angular spectral measure. Let F\_(N,R) be the finite marked cot field with the marked conjugate Poisson part subtracted at height R, as in exact periodization (8) of SHA0f62518e.
+
+For every fixed R the marked local convergence and inverse-cube compensated kernel give joint convergence of F\_(N,R) to F\_R, away from common poles, as well as uniform-on-compacts convergence of smooth differences F\_(N,R)\ensuremath{\mathord{-}}F\_(N,1). This passage needs only exact prelimit first intensity one, not intensity matching; Markov gives local label tightness and integrable expected tails, and finite-label Haar weight moments converge uniformly even conditional on all unmarked information (including any tag).
+
+Choose R\_N\ensuremath{\to}\ensuremath{\infty} arbitrarily slowly with R\_N=o(N) along this subsequence, by a diagonal argument: for integer m take R\_m\ensuremath{\to}\ensuremath{\infty} and N\_m sufficiently large that the joint law of local marked \ensuremath{\xi}\_N and the smooth differences with R\_m and the first m fixed reference radii is within 1/m in a bounded weak metric of the corresponding limiting objects, and R\_m/N\ensuremath{\to}0 at this stage. Set R\_N=R\_m on successive stages. Conditional convergence in §2 shows before taking the diagonal that F\_(R\_m)\ensuremath{\mathord{-}}F\_q tends in probability to F\ensuremath{\mathord{-}}F\_q and then tends to zero as q\ensuremath{\to}\ensuremath{\infty} (in the local uniform smooth-difference metric). Therefore every joint subsequential limit of the diagonal F\_(N,R\_N) must be the canonical F of its limiting marked \ensuremath{\xi}: compare to F\_(N,q) for each fixed q, use the just-controlled differences and let q\ensuremath{\to}\ensuremath{\infty}. This also proves identification in joint laws with any additional tight unmarked tag.
+
+Take G\_N=G\_(N,R\_N)(X). It is tight uniformly in N,R\_N: the positive-real analytic Herglotz field H on the circle has center value 1, so Re{[}H/(H+L){]}\ensuremath{\ge}1/2 on \textbar H\textbar\ensuremath{\ge}L and average Re{[}H/(H+L){]}=1/(1+L). Consequently P(\textbar G\_N\textbar\textgreater L)\ensuremath{\le}2/(1+L). This argument conditions on the entire finite spectrum. Extract a joint limit (\ensuremath{\xi}\_N,G\_N)\ensuremath{\Rightarrow}(\ensuremath{\xi},G). The finite marked law limit is iid exponential marks conditional on (\ensuremath{\xi},G), by the uniform finite-label moment convergence. The preceding diagonal argument identifies the canonical field jointly with G.
+
+For bounded real u, the marked broad conjugate Poisson contribution at X+u/N differs from G\_N by o\_P(1), uniformly on bounded u sets. The unmarked movement bound is E sup\_\textbar u\textbar\ensuremath{\le}B \textbar G\_(N,R\_N)(X+u/N)\ensuremath{\mathord{-}}G\_N\textbar\ensuremath{\le}CB/R\_N, since \textbar\textbar Q'\_r\textbar\textbar\_1\ensuremath{\le}CN/R\_N. The centered mark field variance at zero is O(1/R\_N) and derivative variance O(1/R\_N\textsuperscript{3}) by the exact Dirichlet covariance and periodized kernel L\textsuperscript{2} bounds; integrate the derivative for local-uniform control. Thus the full finite marked cot field converges jointly, away from poles, to F(\ensuremath{\xi},E;u)+G. For the entire shifted point process this implies the joint law of (\ensuremath{\xi}\_N,G\_N) is stationary in the limit with action (shift\_u \ensuremath{\xi},G), since the tag change under any fixed microscopic root shift tends to zero in probability. Hence each conditional law given G is stationary.
+
+A rank-one reflection changes the tag G\_N uniformly by at most C/R\_N. Indeed its empirical circular difference has a periodic count-difference primitive of oscillation \ensuremath{\le}2/N by interlacing; integration by parts against Q\_r gives (2/N)\textbar\textbar Q'\_r\textbar\textbar\_1\ensuremath{\le}C/R\_N. This holds for every level and vector, including collisions, irrespective of how large the outgoing microscopic local count is.
+
+For any fixed finite real z, the reflected joint local limit, on nonvacuum components, is exactly the canonical marked transform at level z\ensuremath{\mathord{-}}G, with G unchanged. This follows by the strictly monotone gap root argument and the preceding joint field convergence. On vacuum components any stationary joint subsequential output limit must be empty: finite interval count differences are bounded by two, hence conditioned on empty initial \ensuremath{\xi} the entire output has at most two points, impossible for a nonempty stationary finite point process. The conditional event is translation invariant because the joint limit is stationary. Tightness of the output follows from interlacing or exact first intensity; this also identifies the joint limit on vacuum without a field root at infinity. Thus no hidden level variable other than the invariant tag enters.
+
+\subsubsection{4. Invariant tag disintegration at late time}
+
+Apply §1 to a late finite sequence U\_\{N\_k,t\_k\}, t\_k\ensuremath{\to}\ensuremath{\infty}. Let \ensuremath{\xi}\_\{N\_k\} be rooted late spectra and choose an arbitrary weak subsequential limit \ensuremath{\xi} (tight by first intensity). Construct R\_\{N\_k\}, G\_\{N\_k\} as in §3 along that sequence. For each bounded continuous compact-local test f on configurations and bounded continuous real tag test \ensuremath{\psi} with \textbar f\textbar,\textbar \ensuremath{\psi}\textbar\ensuremath{\le}1, use the finite continuous observable f\_\{N\_k\}(U)=E\_X{[}f(\ensuremath{\Xi}\_\{N\_k\}(U,X)) \ensuremath{\psi}(G\_\{N\_k\}(U,X)){]}. Continuity follows from finite circular eigenvalue multiset continuity, the smooth conjugate field at positive height, and bounded root integration. For every compactly supported level density \ensuremath{\nu} in L\textsuperscript{2}, (1) at t\_k says the expected updated joint test minus its original expectation, integrated against \ensuremath{\nu}, tends to zero. Here the tag is evaluated both before and after the actual reflection at the same origin; the uniform interlacing change and \ensuremath{\psi} continuity on tight tag sets ensure it is unchanged in the limit. The limit for each fixed level z was identified in §3; dominated integration on compact z supports is legitimate. Therefore the function z\ensuremath{\mapsto} E{[}f(T\^{}can\_(z\ensuremath{\mathord{-}}G) \ensuremath{\xi})\ensuremath{\psi}(G)\ensuremath{\mathord{-}}f(\ensuremath{\xi})\ensuremath{\psi}(G){]} vanishes against all compact L\textsuperscript{2} densities. It is continuous in z by the canonical gap-level continuity on nonvacuum and identity on vacuum, hence vanishes for every z. Use countable determining compact-local tests and tag tests, and first rational z, to conclude that for almost every g the stationary law \ensuremath{\mu}\_g=Law(\ensuremath{\xi}\textbar G=g) is invariant under every canonical level z\ensuremath{\mathord{-}}g: extend rational levels by the same level continuity. The conditional law \ensuremath{\mu}\_g has finite mean intensity almost surely, since the total first intensity is \ensuremath{\le}1.
+
+The density \ensuremath{\lambda} of each stationary configuration is its measurable count-density limit; it is unchanged by the canonical interlacing transform. Thus invariance under the kernels disintegrates further on \ensuremath{\lambda} (test also bounded functions of \ensuremath{\lambda}). For almost every (g,\ensuremath{\lambda}) with \ensuremath{\lambda}\textgreater0, the conditional law \ensuremath{\mu}\_(g,\ensuremath{\lambda}) is stationary and invariant under every real canonical cot level. Scale \ensuremath{\lambda} to one; levels scale by 1/\ensuremath{\lambda}, still giving every real level. The scaled conditional law is realizable as in §2. By the previously proved density-one finite phase-mixture characterization (indeed all levels are invariant here, including a sequence approaching the identity), it is Sine\textsubscript{2}. The \ensuremath{\lambda}=0 conditional law is empty. Therefore the untagged late limit \ensuremath{\xi} is exactly a mixture of Sine processes at its own invariant density distribution. The escaped tag may remain nontrivially distributed but cannot change the conditional sine law once late-time invariance is imposed.
+
+\subsubsection{5. Identify density distribution and dimension-first quantifiers}
+
+Use the finite broad entropy estimate (root source): E \ensuremath{\Phi}(X\_h(U\_0 at broad height h+2\ensuremath{\pi}t))\ensuremath{\le}E \ensuremath{\Phi}(X\_h(U\_t)) \ensuremath{\le} E \ensuremath{\Phi}(X\_(h+2\ensuremath{\pi}t)(U\_0))+\textbar\textbar \ensuremath{\Phi}'\,'\textbar\textbar\ensuremath{\infty}/(2h) for bounded Laplace convex tests \ensuremath{\Phi}(x)=e\^{}(\ensuremath{\mathord{-}}Dx); the notation on the first term means precisely X\_(h+2\ensuremath{\pi}t) of the initial spectrum. For any prescribed increasing t\_k, choose N\_k sufficiently large along the realization of P that the initial fixed-height probe at h+2\ensuremath{\pi}t\_k is within 1/k of its P value for the first k members of a countable dense set of h,D, and the rooted late law approximates any selected dimension-first subsequential law at t\_k in the weak metric. Such a choice uses only weak convergence at each fixed height and the selected late law realization, not a simultaneous limit. Then pass along a late tight subsequence at fixed h,D. The initial P expectation decreases in h and converges as h\ensuremath{\to}\ensuremath{\infty} to E e\^{}(\ensuremath{\mathord{-}}D\ensuremath{\Lambda}) by stationary ergodic Cauchy dilation. The uniform error O(1/h) and the corresponding broad dilation in the late limit imply equality of Laplace transforms of its density with \ensuremath{\Lambda}. Uniqueness of Laplace transforms (and parameter continuity) identifies its full density distribution.
+
+Every such late subsequence has now been identified as the same Sine\textsubscript{2} intensity mixture, by §4 and this density conservation. Tightness follows from unit prelimit first intensity (and intensity \ensuremath{\le}1 for all selected weak laws). This proves full dimension-first pointwise large-time relaxation. Finite-time full weak-law uniqueness for arbitrary densities is not asserted or needed. For unit component density the tag step can be omitted: fixed-level continuity and (1) directly imply full-support mixture invariance of the late law.
+
+\textbf{Boundary:} this does not establish actual native phase-mixture/J stationarity of the fixed literal BGS spectrum or the unit-density premise; it is a universal auxiliary late-time relaxation theorem with arbitrary initial component distribution. It does not evaluate unbounded pair observables, pair UI or J2. The rank-one root, cot gauge and phase-mixture ingredients are attributed in their source documents. The escaped invariant tag conditioning and use of reverse-Poincaré on varying bounded joint tests are the new bridge.
+
+\subsubsection{6. Arbitrary joint diverging times: local equilibration without arbitrary density conservation}
+
+The proof of §§1--4 uses only t\_N\ensuremath{\to}\ensuremath{\infty} and weak tightness of the late finite rooted laws; it does not use a fixed-time or initial-density limit. Consequently for \textbf{any} joint sequence t\_N\ensuremath{\to}\ensuremath{\infty} with N\ensuremath{\to}\ensuremath{\infty} and arbitrary initial finite spectra, every late rooted weak subsequential law is a mixture of Sine\textsubscript{2} processes at its own invariant component-density distribution. If the initial rooted laws converge to P with density distribution \ensuremath{\Lambda}, the finite Jensen/circular Poisson monotonicity bound (8) of f926f59d additionally gives for each fixed h,D e\^{}(\ensuremath{\mathord{-}}D) \ensuremath{\le} E\_\{late\} e\^{}(\ensuremath{\mathord{-}}D X\_h) \ensuremath{\le} E\_\{initial\} e\^{}(\ensuremath{\mathord{-}}D X\_h)+D\textsuperscript{2}/(2h). Pass to the initial and late weak laws at this fixed h using bounded Laplace probes and first-intensity expected tails, then send h\ensuremath{\to}\ensuremath{\infty} by stationary ergodic Cauchy averaging. Thus every joint late component-density distribution \ensuremath{\Lambda}\_* satisfies the exact Laplace sandwich e\^{}(\ensuremath{\mathord{-}}D) \ensuremath{\le} E e\^{}(\ensuremath{\mathord{-}}D \ensuremath{\Lambda}\_*) \ensuremath{\le} E e\^{}(\ensuremath{\mathord{-}}D \ensuremath{\Lambda}), D\textgreater0. In particular unit-density initial P forces \ensuremath{\Lambda}\_*=1 and the full joint limit is Sine\textsubscript{2}, as in f926f59d. For varying initial density the sandwich and local mixture statement do \textbf{not} assert preservation of the initial \ensuremath{\Lambda} at arbitrary joint times; the stronger density identification uses the dimension-first comparison of §5. This distinction allows times comparable to or much greater than N without an unjustified simultaneous initial broad-field approximation.
+
+
+% exact source 099475534f580cc4bc38dc8f2bd7b0ed458406ac981ba5f6c32c2cc7bc2c81f6
+\noindent\textbf{Exact audited companion proof.} \BgsSource{mathematics/fixed-map/full_fixed_time_levy_weak_semigroup_with_density_tag.md}{Proof source.}\par
+\subsection{Full fixed-microscopic-time weak Lévy semigroup by invariant escaped-gauge disintegration}
+
+\textbf{General theorem.} Every stationary realizable rooted weak law P of finite mean intensity \ensuremath{\le}1, with component density \ensuremath{\Lambda} (possibly random, with vacuum and lost intensity), admits a unique dimension-first full point-law evolution L\_t P under the finite central cot-level rank-one Lévy flow. For each fixed t\ensuremath{\ge}0 it is given by the exact density disintegration L\_t P = \ensuremath{\int} D\_\ensuremath{\lambda}\^{}-1 S\_(\ensuremath{\lambda}t)(D\_\ensuremath{\lambda} P\_\ensuremath{\lambda}) dLaw(\ensuremath{\Lambda})(\ensuremath{\lambda}), (1) with \ensuremath{\lambda}=0 interpreted as the empty law. Here P\_\ensuremath{\lambda} is the conditional stationary law given invariant component density \ensuremath{\lambda}, D\_\ensuremath{\lambda} scales x\ensuremath{\to}\ensuremath{\lambda}x for \ensuremath{\lambda}\textgreater0, and S\_t is the unit-component-density weak Lévy semigroup. The family L\_t is a strongly weak-continuous semigroup and preserves the component-density distribution. Consequently its full dimension-first pointwise large-time law is the same-density Sine\textsubscript{2} mixture, by the already established simultaneous late-time unit-density relaxation. There is no assertion of actual native fixed-pin invariance or unbounded pair statistics. In particular J-stationarity on the positive probe algebra alone is not being identified with semigroup invariance without a core argument.
+
+Inputs: finite Markov flow construction and real-shift resolvent aad7cbbf; uniform physical-level PV truncation and unit-density simultaneous diverging-time full relaxation f926f59d; fixed-level unit-density weak continuity SHA0f62518e and commuting phase-family criterion SHA4e9616d4; invariant escaped tag construction e1585b29 (§§2--3). Conditional density-one laws are realizable by stationary sample periodic cut with o(N) label correction, as proved in e1585b29 §2.
+
+\subsubsection{1. Uniform finite truncation comparison and unit-density full law}
+
+Let P\_t\^{}\{N,L\} be the finite compound-Poisson central flow with levels in {[}-L,L{]} and rate 2L. For any positive product-ratio root observable f\_N, the uniform physical-level truncation bound (1) of f926f59d is \textbar\textbar(J\_N\ensuremath{\mathord{-}}J\_N\^{}L)f\_N\textbar\textbar\ensuremath{\infty}\ensuremath{\le}C\_f log(2+L)/\ensuremath{\surd}L. (2) For finite Z\ensuremath{\ge}L, bounded commuting central generators give exact Duhamel (P\_t\^{}\{N,Z\}\ensuremath{\mathord{-}}P\_t\^{}\{N,L\})f\_N = \ensuremath{\int}\_0\^{}t P\_(t\ensuremath{\mathord{-}}s)\^{}\{N,Z\} P\_s\^{}\{N,L\}(J\_N\^{}Z\ensuremath{\mathord{-}}J\_N\^{}L)f\_N ds. They commute since central convolution kernels commute; contractivity bounds the difference by t times the sup norm of the last generator difference. Let Z\ensuremath{\to}\ensuremath{\infty} at fixed N,t; uniform compact-group convergence of the semigroups and the defining PV generator (or (2) also at Z) yield \textbar\textbar(P\_t\^{}N\ensuremath{\mathord{-}}P\_t\^{}\{N,L\})f\_N\textbar\textbar\ensuremath{\infty}\ensuremath{\le}t C\_f log(2+L)/\ensuremath{\surd}L. (3) This requires no extra generator-domain approximation of the positive probe.
+
+For a realizing sequence of unit-component-density P, every fixed finite jump count at fixed L has unique rooted weak law by iteration of the known fixed-level continuity (random intermediate arrays allowed). At each step the limiting density remains one by interlacing; integrate independent uniform levels on {[}-L,L{]} by dominated convergence. The Poisson distribution of the number of jumps has fixed mean 2Lt, and its tail is uniformly small. This constructs a truncated limiting law S\_t\^{}L P, depending only on P. It is linear in mixtures and preserves component density.
+
+For full P\_t\^{}N output, tightness follows from exact finite first intensity one. By (3), any two weak subsequential output laws agree on every positive product ratio probe after letting L\ensuremath{\to}\ensuremath{\infty}. The probes determine the point law, so there is a unique S\_t P, independent of realization. Equivalently S\_t\^{}L P\ensuremath{\Rightarrow}S\_t P as L\ensuremath{\to}\ensuremath{\infty} (same probe estimate and tightness). Its component density is one by the Jensen lower and monotonic finite Poisson upper argument (8) of f926f59d, applicable at every t. One could also obtain this from broad entropy transport. The exact finite semigroup identity P\_(s+t)\^{}N=P\_s\^{}N P\_t\^{}N and unit-density realization-independence therefore give S\_(s+t)P=S\_s(S\_tP), using the actual finite intermediate random arrays. For t\ensuremath{\to}0 the fixed-L probability of any jump is \ensuremath{\le}2Lt, and (3) also tends to zero; hence S\_tP\ensuremath{\Rightarrow}P. Continuity at any t follows by comparing finite or truncated flows: for fixed L, \textbar S\_t\^{}L P(f)\ensuremath{\mathord{-}}S\_s\^{}L P(f)\textbar\ensuremath{\le}2\textbar\textbar f\textbar\textbar\ensuremath{\infty}(1\ensuremath{\mathord{-}}e\^{}(\ensuremath{\mathord{-}}2L\textbar t\ensuremath{\mathord{-}}s\textbar)) by Poisson increments; on compact t,s intervals the truncation error (3) is uniformly small as L\ensuremath{\to}\ensuremath{\infty}. The same proof gives weak continuity in the initial law on the stationary unit-density class by diagonal realization and fixed-level continuity (or directly truncated iteration plus (3)). Mixture linearity follows by dominated probe expectations in the truncated limit. No infinite-process path representation or generator-core assumption is used.
+
+\subsubsection{2. Arbitrary component density: simultaneous finite-layer diagonal for the hidden tag}
+
+Start with any realizing finite sequence whose rooted laws converge to P, and fix t. For every integer L\ensuremath{\ge}2 define its finite truncated flow as independent successive Haar vector reflections with levels uniform {[}-L,L{]}. Consider the initial array and the sequence after exactly k such steps for each L and each integer k\ensuremath{\ge}1, all with the same retained origin (different L branches may use independent marks). Their joint rooted unmarked laws are tight on each finite family by exact first intensity; extract a subsequence giving joint weak limits for the countable family, by diagonal compactness. Also include, if desired, the full finite output at time t on this subsequence. For each of these layers, mark the next reflection independently and uniformly in the eigenbasis. The fixed-radius compensated field convergence and conditional intrinsic limit F\_R from the tag source apply to every respective layer law. Choose a SINGLE slowly growing R\_N=o(N) on this subsequence so that the canonical-field diagonal in e1585b29 §3 holds simultaneously at the first m layers/branches and first m reference radii on stage m. This is possible because only finitely many fixed-radius weak approximations are required at each stage. Do not select R\_N before these layer limits or assume uniform fixed-level continuity at arbitrary densities.
+
+Define the initial unmarked broad conjugate field tag G\_N at radius R\_N. It is tight, and root displacement by a bounded unfolded shift changes it in probability by o(1); after any single reflection its change is uniformly O(1/R\_N) by interlacing. Thus for each fixed L,k it persists through the entire branch, and after a joint subsequence its limit G is the same for all finite layers. The canonical-field argument identifies each layer's full marked cot field as its own intrinsic canonical field plus this invariant G; conditional on its unmarked configuration and G the next limiting local marks are iid exponentials, by the uniform conditional finite-label moment convergence. Independent next finite level is independent of these variables (it is sampled after the layer). On nonvacuum the next layer is therefore the canonical reflection at level z\ensuremath{\mathord{-}}G, z uniform {[}-L,L{]}. This conclusion follows jointly from root continuity, including coalescing poles and the diagonal field identification, not from continuity of the uncentered fixed phase at arbitrary weak laws. On vacuum it remains vacuum by stationary joint interlacing. The invariant density \ensuremath{\lambda} remains that of the initial configuration at each layer since interval counts change by at most two per step. The tag and \ensuremath{\lambda} are translation-invariant jointly, so conditional laws on them are stationary.
+
+Hence conditional on G=g,\ensuremath{\Lambda}=\ensuremath{\lambda}\textgreater0, and after spatial scaling D\_\ensuremath{\lambda}, this limiting branch is the finite compound-Poisson flow of rate 2L on the unit-density law D\_\ensuremath{\lambda} P\_(g,\ensuremath{\lambda}), but its cot levels are uniform on the shifted interval I\_(L,g,\ensuremath{\lambda})={[}(-L\ensuremath{\mathord{-}}g)/\ensuremath{\lambda},(L\ensuremath{\mathord{-}}g)/\ensuremath{\lambda}{]}. This follows from the exact root level scaling F(\ensuremath{\xi};u)=\ensuremath{\lambda} F(\ensuremath{\lambda}\ensuremath{\xi};\ensuremath{\lambda}u). In generator notation its rate measure is \ensuremath{\lambda} 1\_I(y)dy. No independence of G and the initial configuration is assumed. The finite Poisson jump counts with mean 2Lt are independent, and their fixed tails allow passage from all finite layers to the truncated time law, on this same diagonal. All conditional mixtures are regular distributions on point configurations and real tags; the canonical field is a measurable limit in probability of explicit cutoff fields, so the level transitions are measurable kernels (and continuous in the level). This supplies the needed parameter measurability.
+
+\subsubsection{3. Remove the shift of the interval, without a gauge moment}
+
+A second elementary bound from the gauge-free rational update is useful. For every positive product-ratio f at fixed admissible probe heights and unit-density realizable stationary law \ensuremath{\mu}, \textbar T\_y f(\ensuremath{\mu})\ensuremath{\mathord{-}}f(\ensuremath{\mu})\textbar\ensuremath{\le}C\_f/(1+\textbar y\textbar), (4) where T\_y is the canonical real cot-level update. To prove first for finite arrays at physical level y, write the update as F{[}P\_Z(y+Y)\ensuremath{\mathord{-}}1{]}. For \textbar Y\textbar\ensuremath{\le}\textbar y\textbar/2, W=max\textbar Z\textbar\ensuremath{\le}\textbar y\textbar/4, the relative Taylor first-order bound gives \ensuremath{\le}CF W/\textbar y\textbar{} (boundary equality harmless). Otherwise the probability is O(1/\textbar y\textbar) by the analytic Herglotz weak tail and E W\ensuremath{\le}C; relative interlacing bounds the integrand by CF\ensuremath{\le}C. For bounded y the trivial bound suffices. Pass to unit-density laws via fixed-level weak continuity, obtaining (4) uniformly on that entire class. The same estimate for unscaled original f after D\_\ensuremath{\lambda} has constants allowed to depend on \ensuremath{\lambda}\textgreater0, since the finite set of rescaled positive probe parameters remains strictly interior.
+
+All canonical fixed-level kernels commute ON unit-density realizable laws (prior theorem), so their independent finite-jump mixtures also commute. Compare the rate measures \ensuremath{\lambda}1\_I dy and \ensuremath{\lambda}1\_{[}-L/\ensuremath{\lambda},L/\ensuremath{\lambda}{]} dy. If L\textgreater\textbar g\textbar, the symmetric difference consists of two intervals of total length at most 2\textbar g\textbar/\ensuremath{\lambda} and with \textbar y\textbar\ensuremath{\ge}(L\ensuremath{\mathord{-}}\textbar g\textbar)/\ensuremath{\lambda}. For the unscaled target probe f let the scaled target be f\ensuremath{\circ}D\_\ensuremath{\lambda}\^{}-1. By (4), the difference in the two finite-time expectations is bounded by C\_(f,\ensuremath{\lambda}) t \ensuremath{\lambda} \ensuremath{\int}\_(symmetric difference) (1+\textbar y\textbar)\^{}-1 dy \ensuremath{\le} 2 C\_(f,\ensuremath{\lambda}) t \textbar g\textbar{} \ensuremath{\lambda}/(L\ensuremath{\mathord{-}}\textbar g\textbar+\ensuremath{\lambda}). (5) For clarity this comparison does not require generator domains on the point-law space: couple common Poisson jumps on the overlapping interval, and take independent additional jumps on the two nonoverlapping pieces. Commutation of the level maps on stationary unit-density laws lets the common factors be ordered first and all extra factors compared one by one using (4) on the current law. Expected sum of per-extra-jump defects gives (5). All intermediate laws stay density one and realizable; the commuting kernel identity extends from finite jumps to the Poisson mixture by dominated probability sums. This also establishes the same conclusion by bounded-rate Duhamel if desired. When L\ensuremath{\le}\textbar g\textbar{} use the trivial bounded test difference.
+
+For every fixed finite g and \ensuremath{\lambda}\textgreater0, (5) tends to zero as integer L\ensuremath{\to}\ensuremath{\infty}. The symmetric interval flow is exactly S\_(\ensuremath{\lambda}t)\^{}(L/\ensuremath{\lambda}) on the scaled law, which tends to S\_(\ensuremath{\lambda}t) by §1. No moment of g, \ensuremath{\lambda}, or C\_(f,\ensuremath{\lambda}) is needed: all expectations being compared are bounded by one, so dominated convergence over the joint law of G,\ensuremath{\Lambda} applies to their differences and symmetric flow limits. The vacuum contribution is unchanged. Therefore the truncated time law on our selected subsequence has, in the subsequent L\ensuremath{\to}\ensuremath{\infty} limit, positive probe means of \ensuremath{\int} D\_\ensuremath{\lambda}\^{}-1 S\_(\ensuremath{\lambda}t)(D\_\ensuremath{\lambda} P\_(g,\ensuremath{\lambda})) dLaw(G,\ensuremath{\Lambda})(g,\ensuremath{\lambda}). By mixture linearity of the unit-density semigroup this expression is exactly (1): at each fixed \ensuremath{\lambda}\textgreater0 integrate the conditional initial unit-density laws over g, whose mixture is D\_\ensuremath{\lambda} P\_\ensuremath{\lambda}. Measurability of these expectations follows from the truncated Markov kernels and the pointwise limits; weak continuity in the unit-density initial law and time as in §1 is another justification. Formula (1) is independent of the escaped tag's distribution and its possible correlations.
+
+Finally (3) on the actual finite arrays compares every full time weak limit to the chosen truncated limits with a uniform error tending to zero. Since the latter have just been identified after L\ensuremath{\to}\ensuremath{\infty}, all full time weak subsequential laws give (1) on the determining positive ratio algebra. This gives existence, uniqueness and realization-independence for arbitrary P. The extraction of all branches and the slow radius was only a proof device for each candidate output subsequence, never a choice of phase depending on the spectrum. In particular it cannot change the actual auxiliary finite process.
+
+\subsubsection{4. Semigroup law, strong continuity and pointwise large time}
+
+Each conditional output D\_\ensuremath{\lambda}\^{}-1 S\_(\ensuremath{\lambda}t)(D\_\ensuremath{\lambda} P\_\ensuremath{\lambda}) is stationary with invariant component density \ensuremath{\lambda}. Thus the output density tag has exactly the \ensuremath{\Lambda} distribution of P, and disintegration by it is the displayed conditional flow itself. Applying (1) twice and the unit-density semigroup law gives L\_(s+t)P=L\_s L\_t P. Weak time continuity follows by the unit-density continuity for each fixed \ensuremath{\lambda}\textgreater0, scaling and dominated bounded local tests, with vacuum fixed. For \ensuremath{\lambda}\textgreater0, S\_(\ensuremath{\lambda}t) at t\ensuremath{\to}\ensuremath{\infty} tends to Sine\textsubscript{2} by the unit-density joint-time relaxation f926f59d (choose any dimension-first realizing diagonal or apply its consequence to S\_tP). Hence (1) and bounded dominated integration give full weak pointwise large-time convergence to the same-density Sine mixture. This conclusion agrees with the independent late-time invariant gauge-tag proof e1585b29 and strengthens the scalar Abel/Cesàro dynamics aad7cbbf. No arbitrary simultaneous-t\_N claim for varying density is made; unit-density simultaneous convergence is the separate stronger f926f59d theorem.
+
+\textbf{Boundary:} no inference that the actual fixed physical initial matrix is invariant under the auxiliary flow, no J-core theorem, no unbounded pair uniform integrability or original BGS/J2 closure. The novelty is the tag-independent full fixed-time weak-flow identification by shifted-interval comparison and density disintegration, retaining the actual common-origin finite process throughout.
+
+\subsubsection{5. Realizability of every finite-mean stationary law, and continuity in the initial law}
+
+The realization qualifier in the theorem causes no restriction on stationary point laws of mean intensity m\ensuremath{\le}1 when finite random arrays are allowed. For each integer L choose K independent samples of P restricted to {[}0,L), put their translations in successive disjoint blocks of the circle of unfolded length N=KL, and retain every point with multiplicity. For fixed L the block counts are iid integrable with expectation mL. As K\ensuremath{\to}\ensuremath{\infty} their normalized sum C\_N/N tends to m in L\textsuperscript{1} by the ordinary finite-mean iid LLN. Choose odd L\ensuremath{\to}\ensuremath{\infty} and odd K sufficiently large for each L to ensure E\textbar C\_N/N\ensuremath{\mathord{-}}m\textbar\ensuremath{\to}0 and N\ensuremath{\to}\ensuremath{\infty}. Under a uniform root a fixed observation window {[}-B,B{]} meets a block boundary with probability O(B/L); otherwise its law before count adjustment is exactly P by stationarity of the sample within that block. If C\_N\textgreater N, delete any exactly C\_N\ensuremath{\mathord{-}}N labels, which changes a fixed-window test only when the root lies within B of some deleted point. That probability is at most 2B E{[}(C\_N\ensuremath{\mathord{-}}N)\_+{]}/N\ensuremath{\to}0 because m\ensuremath{\le}1 (no distributional assumptions on the deleted labels). If C\_N\textless N, add the entire deficit as one repeated cluster at a prescribed circle location; the root meets it in the window with probability at most 2B/N regardless of the deficit size. Thus the adjusted N-label random circles realize P vaguely under the uniform root, with no second moment or pair UI requirement. Map these angles to diagonal unitary spectra if matrices are desired. In particular every conditional density-one law and every finite-mean Sine mixture used above lies in the realization class after the stated scaling.
+
+The full weak evolution L\_t is continuous in the initial stationary law for every fixed t, not just its density-one restriction. If P\_j\ensuremath{\Rightarrow}P, use the just-proved realization (or any given realization of each P\_j) and choose increasing finite dimensions N\_j so the initial rooted array approximates P\_j and its full finite output at time t approximates L\_t P\_j within 1/j in a metric for weak local laws. This choice is possible by the fixed-time theorem, separately for each j. The diagonal initial arrays converge to P, so their outputs converge to L\_t P by realization-independence. Hence L\_t P\_j\ensuremath{\Rightarrow}L\_t P. The same argument applies to S\_t within unit-component-density laws; if a sequence of such laws has a varying-density weak limit, continuity applies to L\_t on the larger class. This is a fixed-time initial-law continuity, not an unrestricted simultaneous-time density-conservation statement.
+
+
+% exact source 35426b8709b5fc6fc240b580fa7219361846599278508698721fae7ce810e663
+\noindent\textbf{BGS-TRACE-2616.} \BgsSource{mathematics/fixed-map/uniform_time_analyticity_and_scalar_levy_retrospection.md}{Proof source.}\par
+\subsection{Uniform real-time analyticity and exact scalar injectivity of the microscopic Lévy flow}
+
+\textbf{General theorem.} On the complete one-ratio signed wedge, the finite cot-level Lévy flows have dimension-uniform time-analyticity at every fixed strictly positive pair of real radial margins. The unique dimension-first scalar flow of aad7cbbf is real analytic on t\textgreater0 and at t=0 from the right, and is injective on its scalar initial data: equality of all one-ratio expectations at \textbf{any one} fixed positive time for two realizable stationary input laws implies equality of their initial one-ratio expectations. In particular same-density Sine-mixture one-ratio statistics at a fixed positive time force them already at the original spectrum's weak limit. This is a scalar retrospective theorem, not full weak-law injectivity, pair UI, or the actual BGS pin.
+
+\subsubsection{1. Uniform complex-real radial bounds, even crossing the diagonal}
+
+Write W\_N(t;a,b)=P\_t\^{}N W\_N(U\_N;a,b) from aad7cbbf and exact two-hole formula. At each N it is holomorphic on Re a,Re b\textgreater0 by its absolutely convergent signed series on compact interior margins and is antisymmetric on exchange. At most one complex variable at a time will be used to obtain a joint LOCAL bound.
+
+The unweighted ratio bounds in c8d8df16 and 49e800cb show, when a is real, b arbitrary complex with Re b\textgreater a\textgreater0, \textbar F\_N\textbar\ensuremath{\le}1 by the real horizontal radial comparison in the two opposite factors. When b is real, a complex with 0\textless Re a\textless b, the same bound follows by pairing each numerator plus factor with the denominator minus factor and conversely (their phases are opposite; the real-radius modulus inequality). In either case the exact prefactor reciprocal is {[}csch\textsuperscript{2}(a/N)\ensuremath{\mathord{-}}csch\textsuperscript{2}(b/N){]}/(4N\textsuperscript{2}), bounded by {[}(Re a)\^{}\ensuremath{\mathord{-}}2+(Re b)\^{}\ensuremath{\mathord{-}}2{]}/4. Both initial spectrum ratio and Haar ratio obey the same bound. At equal real parts the same one-complex-variable bound follows by holomorphic continuity from either strict side; the signed series supplies this analytic continuation without a determinant denominator at the outer boundary. For opposite ordering exchange a,b by exact antisymmetry. Thus for every t\ensuremath{\ge}0 (also after finite Markov averaging),
+
+\textbar W\_N(t;a,b)\textbar{} \ensuremath{\le} C{[}(Re a)\^{}\ensuremath{\mathord{-}}2+(Re b)\^{}\ensuremath{\mathord{-}}2{]} (1)
+
+whenever one coordinate is real positive and the other has positive real part, regardless of their ordering or imaginary magnitude. No joint global complex bound is being claimed.
+
+\subsubsection{2. A joint local bound via separate Chebyshev coefficients}
+
+Fix any a\_0,b\_0\textgreater0, put m=min(a\_0,b\_0), r=m/4. Use the real rectangle a=a\_0+r x, b=b\_0+r y with x,y\ensuremath{\in}{[}-1,1{]}. For either x or y separately continue to the fixed Bernstein ellipse parameter \ensuremath{\rho}=2 (the image of \textbar z\textbar=2 under (z+z\^{}-1)/2). Its real part enlarged in the physical coordinate is at most 5r/4 in absolute value, so (1) gives a uniform C/m\textsuperscript{2} bound on each such ellipse with the other argument real in its interval.
+
+Expand the restriction to the real rectangle in its double Chebyshev coefficients c\_\{ij\}: equivalently take the ordinary cosine Fourier coefficients of W\_N(t;a\_0+r cos \ensuremath{\theta},b\_0+r cos \ensuremath{\varphi}). For fixed real y and all i, one-variable analyticity on the ellipse gives the coefficient bound C m\^{}-2 \ensuremath{\rho}\^{}-i, by the Cauchy contour of the analytic Laurent series in z of the cosine argument. Integrate against the real cos j\ensuremath{\varphi} to obtain the same upper bound for c\_\{ij\}. Interchange the two variables for C m\^{}-2 \ensuremath{\rho}\^{}-j. Therefore
+
+\textbar c\_\{ij\}\textbar{} \ensuremath{\le} C m\^{}-2 \ensuremath{\rho}\^{}{[}-(i+j)/2{]}.
+
+The normalizations at zero indices only change the fixed prefactor C. On the product of any strictly smaller ellipses with parameter 1\textless \ensuremath{\rho}'\textless\ensuremath{\surd}\ensuremath{\rho}, the double series is absolutely uniformly bounded by C'/m\textsuperscript{2}, since T\_i((z+z\^{}-1)/2)=(z\^{}i+z\^{}-i)/2. It agrees with the original restriction on the real rectangle by uniqueness of the absolutely summable double Fourier series, hence with the holomorphic W\_N on the product by consecutive one-variable identity theorems. In particular there is an absolute \ensuremath{\kappa}\textgreater0 such that on the product bidisc of radius \ensuremath{\kappa} m around (a\_0,b\_0) the bound C'/m\textsuperscript{2} holds, uniformly N,t,U\_N. Cauchy's formula yields, for every integer k\ensuremath{\ge}1,
+
+\textbar\ensuremath{\partial}\_a\^{}k\ensuremath{\partial}\_b\^{}k W\_N(t;a\_0,b\_0)\textbar{} \ensuremath{\le} C (k!)\textsuperscript{2} \ensuremath{\kappa}\^{}(-2k) m\^{}(-2k-2). (2)
+
+The use of separate complex estimates only is essential: independent arbitrarily large imaginary shifts are not asserted.
+
+\subsubsection{3. Uniform analytic radius in microscopic time}
+
+The harmonic-mean rate on each exponential is \ensuremath{\lambda}(p,q)=2\ensuremath{\pi} pq/(p+q), p,q\textgreater0. Its k-th time derivative therefore has the exact real diagonal integral expression
+
+\ensuremath{\partial}\_t\^{}k W\_N(t;a,b)\\
+= (-2\ensuremath{\pi})\^{}k/(k\ensuremath{\mathord{-}}1)! \ensuremath{\int}\_0\^{}\ensuremath{\infty} u\^{}(k\ensuremath{\mathord{-}}1)\\
+\ensuremath{\partial}\_a\^{}k \ensuremath{\partial}\_b\^{}k W\_N(t;a+u,b+u) du. (3)
+
+Indeed mixed derivatives contribute (pq)\^{}k and the elementary Laplace integral for (p+q)\^{}\ensuremath{\mathord{-}}k proves literal equality coefficient by coefficient. For each fixed N,k and positive margins, absolute character convergence with polynomially increased clock weights justifies this integration, also at t=0. Now apply (2) with minimum real margin m+u. By the exact beta integral,
+
+\ensuremath{\int}\_0\^{}\ensuremath{\infty} u\^{}(k\ensuremath{\mathord{-}}1)(m+u)\^{}(-2k\ensuremath{\mathord{-}}2)du\\
+= m\^{}(-k\ensuremath{\mathord{-}}2)(k\ensuremath{\mathord{-}}1)!(k+1)!/(2k+1)!.
+
+Substitution into (3) gives
+
+\textbar\ensuremath{\partial}\_t\^{}k W\_N(t;a,b)\textbar{}\\
+\ensuremath{\le} C m\^{}-2 {[}2\ensuremath{\pi}/(\ensuremath{\kappa}\textsuperscript{2} m){]}\^{}k (k!)\textsuperscript{2} (k+1)!/(2k+1)!\\
+\ensuremath{\le} C m\^{}-2 {[}C\_0/m{]}\^{}k k!, (4)
+
+since k!(k+1)!/(2k+1)!\ensuremath{\le}1. This bound holds uniformly for all real t\ensuremath{\ge}0, every N and every spectrum; k=0 from (1). In particular Taylor's ordinary real remainder tends to zero geometrically on real intervals with \textbar \ensuremath{\Delta}t\textbar\textless m/(2C\_0), provided the segment stays at nonnegative t, and all finite scalar flows have a holomorphic time Taylor extension to fixed-radius neighborhoods of these real times. For the dimension-first scalar limit of aad7cbbf, the Taylor coefficient bounds and compact subsequence extraction give a locally analytic limit (on real points it is the already unique locally-uniform scalar limit; equivalently use the uniform Taylor remainder). Thus W\_P(t;a,b) is real analytic at every t\textgreater0 and has the same one-sided analytic series at 0. No signed coefficient variation or uniform analytic continuation of the full point law is assumed.
+
+\subsubsection{4. Scalar positive-time retrospection}
+
+The scalar dynamics depends only on the initial one-ratio wedge as proved in aad7cbbf. The finite semigroup identity yields the corresponding composition property on this scalar data: at any fixed t\_0, any rooted weak limit of the actual finite flow realizes its scalar data W\_P(t\_0); applying the unique dimension-first scalar dynamics to these intermediate random arrays gives W\_P(t\_0+s) at every s\ensuremath{\ge}0. This needs only tightness by the first-intensity bound and scalar realization independence, not full finite-time law uniqueness. Equivalently use the full law semigroup in 3b14b10c.
+
+Suppose two realizable stationary inputs P,Q give equal scalar data at fixed t\_0\textgreater0, i.e.~W\_P(t\_0;a,b)=W\_Q(t\_0;a,b) for every positive a,b. At the intermediate time their scalar data agree; by the just-established composition and uniqueness, W\_P(t;a,b)=W\_Q(t;a,b) for every t\ensuremath{\ge}t\_0. For each fixed pair a,b the difference is real analytic on the connected interval (0,\ensuremath{\infty}) by §3. Vanishing on a nonempty open subinterval forces it to vanish everywhere there (successive Taylor overlaps), and right continuity yields equality at t=0. For a\ensuremath{\ne}b the exact positive normalization factor is nonzero, giving equality of the original ratio expectations; the diagonal wedge is identically zero by definition. Thus positive-time scalar information is not destroyed by the Lévy flow.
+
+Choose Q to be the same-density Sine mixture (which is a realizable stationary law when mean intensity\ensuremath{\le}1, by the periodic construction with compensating rare missing/excess labels, or the existing arbitrary-intensity realization theorem). Its scalar one-ratio data are the broad seam D(a)\ensuremath{\mathord{-}}D(b), stationary by the previously exact scalar stationarity theorem. Accordingly if W\_P(t\_0) equals that seam on all positive real margins, W\_P(0) equals it. No statement that one-ratio equality determines the complete original law is made. As in the separate full weak relaxation theorem, the actual native fixed spectrum has not been shown to satisfy any such heated or unheated scalar premise, and the original pair statistic or B remains separate.
+
+\textbf{Scope:} the Chebyshev coefficient argument establishes only local joint holomorphic bounds in a bidisc proportional to the positive real margins. The time bound uses the exact two-hole harmonic mean and is not asserted for all-hole generator rates or the full point process. All spectra and all finite auxiliary flow times are covered; the original common-origin native sequence is never replaced by the flow.
+
+
+\endgroup

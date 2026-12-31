@@ -1794,3 +1794,9 @@ import Bgs.GaugeFreeScalarWaveFinite
 import Bgs.GaugeFreeBroadConditioningFinite
 import Bgs.GaugeFreeCompactLowFinite
 import Bgs.GaugeFreeTwoClockLocalizationFinite
+import Bgs.LevyResolventFinite
+import Bgs.GaugeFreeGaussianPointwiseFinite
+import Bgs.GaugeFreeLowBandConservationFinite
+import Bgs.UniformLevyGradientFinite
+import Bgs.EscapedTagFinite
+import Bgs.ScalarRetrospectionFinite
