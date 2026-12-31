@@ -1,0 +1,23 @@
+# BGS-TRACE-2576: Actual signed cancellation in translated mixed-order winding apertures at doubly logarithmic coindex
+
+All odd N, actual full root-summed signed l1 on every translate of exponential-in-m/loglog N mixed additive orders; exact proper-period readout and true unsigned obstruction. Dense unmatched, J2 and Sine2 open.
+
+## Exact direct proof and inherited sources
+
+- [native_doubly_logarithmic_mixed_order_signed_readout.md](native_doubly_logarithmic_mixed_order_signed_readout.md): SHA256 `90c5efb9739d057c97357bbfc3477a1b68a032b245abf018e430a33d3ac140d7`.
+- [physical_arithmetic_radical_suppression_20261204.md](physical_arithmetic_radical_suppression_20261204.md): SHA256 `b08ba877c0bc1fb1e6d3c64b006e2f1358e06b768225006bd2fa71059cee6c19`.
+- [physical_logarithmic_blank_winding_suppression_2026-12-04.md](physical_logarithmic_blank_winding_suppression_2026-12-04.md): SHA256 `f3f4870985fe703c802cb058916b4874cf2f3f578e3d1296a8d862df623b98b4`.
+- [physical_uniform_signed_winding_entropy_20261204.md](physical_uniform_signed_winding_entropy_20261204.md): SHA256 `588536e0ba51f8955d9c4e99de49720256aeade24bfebaefd18cd2b3bf2da1e6`.
+- [native-arbitrary-mask-twist-gauge.md](native-arbitrary-mask-twist-gauge.md): SHA256 `c3bc6bec6e79d771c50ef27eaf8b562e96843412d083b9cba069f0a0a013c8ce`.
+- [native_auxiliary_algebraic_frequency_and_cyclotomic_conductor.md](native_auxiliary_algebraic_frequency_and_cyclotomic_conductor.md): SHA256 `2d4345e13e68d0d9cdf8e3a72a1aaa786164367b3bbec22faeb792d1473b3241`.
+- [native_broad_green_nonpair_period4_micro_avoiding_pseudospectrum.md](native_broad_green_nonpair_period4_micro_avoiding_pseudospectrum.md): SHA256 `c5f33d5d15231e91383c458d668253c55094cc8eb1374fbc52702763ba018eb2`.
+- [native_conditional_gcd_energy_and_four_slot_clock_cancellation.md](native_conditional_gcd_energy_and_four_slot_clock_cancellation.md): SHA256 `fe11f705ffe7708cbdcebed69b394d967099f0ddf14a9826dfe8815076f2cf93`.
+- [native_exact_quantum_modulus_pressure_zero_bloch_transfer.md](native_exact_quantum_modulus_pressure_zero_bloch_transfer.md): SHA256 `c39fd18d33c8f76f8a95fe570a56a329e1ada907193feaace8a1323a2b3633b4`.
+- [native_literal_heisenberg_uniform_deck_conditional_energy.md](native_literal_heisenberg_uniform_deck_conditional_energy.md): SHA256 `b9ecc0f81b7c027da68cc682d8b462efb9d989d64104d81a42081f8f5ac03713`.
+- [native_signed_incidence_atom_overlap_and_staggered_monitor_gap.md](native_signed_incidence_atom_overlap_and_staggered_monitor_gap.md): SHA256 `f8b338c06b9b1877713bd45d1f2bf69c5641ce0cd3f251601066d7e08ce6fb6b`.
+- [native_uniform_mixed_sign_affine_collective_calendar_gap.md](native_uniform_mixed_sign_affine_collective_calendar_gap.md): SHA256 `d2d9db47998736c67629ece79cba8c8b26252b2f7954035c17696a597b637e36`.
+- [native_w6_arithmetic_radical_and_retained_signed_cross_nonvanishing.md](native_w6_arithmetic_radical_and_retained_signed_cross_nonvanishing.md): SHA256 `3a090d1c930bae3eaa59b3803cb51b5e05eb9190aca82176c19d2477967c9aaa`.
+- [physical_native_bloch_higher_moment_floor.md](physical_native_bloch_higher_moment_floor.md): SHA256 `2b3ae67ba33a1c535529d2f0264a5de776aa1df2abbb42d39282c10312256c29`.
+- [physical_native_bloch_near_grid_energy.md](physical_native_bloch_near_grid_energy.md): SHA256 `1e382f618d53c5cd3f6558dfa3b65e9315e44885c4bc7d12736830bd0355c058`.
+
+[Scoped independent review and finite evidence](../../evidence/research/dirac_signed_and_integrated_mean_secular_2576_2584_20261231/README.md).

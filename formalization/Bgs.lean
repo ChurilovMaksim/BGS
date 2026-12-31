@@ -1755,3 +1755,11 @@ import Bgs.UnheatedSpectralPinchingAndPalmFinite
 import Bgs.PhaseResolvedCoherentNativeFinite
 import Bgs.UniversalJointDysonFreeSineFinite
 import Bgs.RawSixModeQuarticGaugeFinite
+import Bgs.NativeAnchoredCoarseSeamFinite
+import Bgs.NativeFixedCoindexSparseFinite
+import Bgs.NativeInverseHermiteEightEscapeFinite
+import Bgs.NativeMeanRootDysonConvexTransportFinite
+import Bgs.NativeMeanRootSineExclusionFinite
+import Bgs.NativeMeanSecularHeatClockFinite
+import Bgs.NativeTranslatedMixedOrderSignedFinite
+import Bgs.SineBetaAttractiveHeatClusterFinite

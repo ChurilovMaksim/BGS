@@ -1,5 +1,8 @@
 # BGS research brief
 
+Actual native signed mixed-order and fixed-coindex aperture, deterministic mean-secular flow and inverse heat. Full original signed J2 and weak Sine remain open.
+
+
 The source-checked native W6 charge and strong-pressure results, as well as positive-time circular Dyson laws, do not settle the unheated microscopic law. See ERR-146/147 for the signed finite fixtures.
 
 Seventeen independently reviewed results distinguish original finite primitive sectors, conditional positive-time Sine mixtures, closed-map operator escape and marked Planck free propagation. The original fixed-strength unmarked microscopic limit remains open.
