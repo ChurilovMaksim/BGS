@@ -5,7 +5,7 @@
  \boxed{\left|\sum_{v\in u+G_h,\ v\ne0} C_m(v)\right|
      \le C\exp\!\left[-c m/(\log^3(2N)\log\log(3N))\right].}        \tag{1}
 \]
-The same bound holds after keeping only distinct primitive endpoint orbits. This is a signed sum **over the whole coset**; no assertion of a bound on the sum of absolute values over individual displacements at small $k$ is made. For a fixed $k\ge3$ the $\log\log$ loss can be omitted. This settles neither the distinguished untwisted full form factor nor the coindex-two test. Inputs: full three-leg broad norm `f91f8c4b8faa75759c7640c552f89431ac6c9282e1785e9481148da73318bd63`, older large-coindex translated total variation `90c5efb9739d057c97357bbfc3477a1b68a032b245abf018e430a33d3ac140d7`, exact original W6/Bloch fold TRACE1972 and pressure/primitive excision as in TRACE1974. The uniform small-coindex affine step is proved below rather than assumed from the centered norm.
+The same bound holds after keeping only distinct primitive endpoint orbits. This is a signed sum **over the whole coset**; no assertion of a bound on the sum of absolute values over individual displacements at small $k$ is made. For a fixed $k\ge3$ the $\log\log$ loss can be omitted. This settles neither the distinguished untwisted full form factor nor the coindex-two test. Inputs: full three-leg broad norm `59b6df5bc3fd6209d4a793ccbd9e26dd73eb571675c623dfaf8f9401d043cb7e`, older large-coindex translated total variation `90c5efb9739d057c97357bbfc3477a1b68a032b245abf018e430a33d3ac140d7`, exact original W6/Bloch fold TRACE1972 and pressure/primitive excision as in TRACE1974. The uniform small-coindex affine step is proved below rather than assumed from the centered norm.
 
 ## Exact bounded integer reference carries in every translated Fourier readout
 
