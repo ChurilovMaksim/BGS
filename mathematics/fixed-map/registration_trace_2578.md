@@ -1,0 +1,21 @@
+# BGS-TRACE-2578: Native entropy-free two-anchor coarse signed proper-period seam for three or more Weyl tapes
+
+Fixed k>=3 on the actual 41 tower, rectangular contained subfamilies with two disjoint anchor calendars, arbitrary word-dependent narrow spectators and uniform Taylor transfer. Not all crossings, no k=2 or full J2.
+
+## Exact direct proof and inherited sources
+
+- [native_three_tape_entropy_free_coarse_signed_period_seam.md](native_three_tape_entropy_free_coarse_signed_period_seam.md): SHA256 `61980317bf140443932dd4e0d70441667e0e846dfebfcf4e96d47a865997460e`.
+- [native_arbitrary_moving_weyl_tube_traceless_escape.md](native_arbitrary_moving_weyl_tube_traceless_escape.md): SHA256 `47523f7ac8859fb7dda51878d57e155d8d55cf346c8e8643470f367c34859350`.
+- [native-arbitrary-mask-twist-gauge.md](native-arbitrary-mask-twist-gauge.md): SHA256 `c3bc6bec6e79d771c50ef27eaf8b562e96843412d083b9cba069f0a0a013c8ce`.
+- [native_auxiliary_algebraic_frequency_and_cyclotomic_conductor.md](native_auxiliary_algebraic_frequency_and_cyclotomic_conductor.md): SHA256 `2d4345e13e68d0d9cdf8e3a72a1aaa786164367b3bbec22faeb792d1473b3241`.
+- [native_broad_green_nonpair_period4_micro_avoiding_pseudospectrum.md](native_broad_green_nonpair_period4_micro_avoiding_pseudospectrum.md): SHA256 `c5f33d5d15231e91383c458d668253c55094cc8eb1374fbc52702763ba018eb2`.
+- [native_conditional_gcd_energy_and_four_slot_clock_cancellation.md](native_conditional_gcd_energy_and_four_slot_clock_cancellation.md): SHA256 `fe11f705ffe7708cbdcebed69b394d967099f0ddf14a9826dfe8815076f2cf93`.
+- [native_exact_quantum_modulus_pressure_zero_bloch_transfer.md](native_exact_quantum_modulus_pressure_zero_bloch_transfer.md): SHA256 `c39fd18d33c8f76f8a95fe570a56a329e1ada907193feaace8a1323a2b3633b4`.
+- [native_literal_heisenberg_uniform_deck_conditional_energy.md](native_literal_heisenberg_uniform_deck_conditional_energy.md): SHA256 `b9ecc0f81b7c027da68cc682d8b462efb9d989d64104d81a42081f8f5ac03713`.
+- [native_signed_incidence_atom_overlap_and_staggered_monitor_gap.md](native_signed_incidence_atom_overlap_and_staggered_monitor_gap.md): SHA256 `f8b338c06b9b1877713bd45d1f2bf69c5641ce0cd3f251601066d7e08ce6fb6b`.
+- [native_uniform_mixed_sign_affine_collective_calendar_gap.md](native_uniform_mixed_sign_affine_collective_calendar_gap.md): SHA256 `d2d9db47998736c67629ece79cba8c8b26252b2f7954035c17696a597b637e36`.
+- [native_w6_arithmetic_radical_and_retained_signed_cross_nonvanishing.md](native_w6_arithmetic_radical_and_retained_signed_cross_nonvanishing.md): SHA256 `3a090d1c930bae3eaa59b3803cb51b5e05eb9190aca82176c19d2477967c9aaa`.
+- [physical_native_bloch_higher_moment_floor.md](physical_native_bloch_higher_moment_floor.md): SHA256 `2b3ae67ba33a1c535529d2f0264a5de776aa1df2abbb42d39282c10312256c29`.
+- [physical_native_bloch_near_grid_energy.md](physical_native_bloch_near_grid_energy.md): SHA256 `1e382f618d53c5cd3f6558dfa3b65e9315e44885c4bc7d12736830bd0355c058`.
+
+[Scoped independent review and finite evidence](../../evidence/research/dirac_signed_and_integrated_mean_secular_2576_2584_20261231/README.md).

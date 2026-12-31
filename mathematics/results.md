@@ -1,5 +1,26 @@
 # Theorem families and their limits
 
+## 2026-12-31: Signed mixed-order apertures and deterministic mean-secular flow
+
+**BGS-TRACE-2576 (proved):** [Actual signed cancellation in translated mixed-order winding apertures at doubly logarithmic coindex](../mathematics/fixed-map/registration_trace_2576.md). All odd N, actual full root-summed signed l1 on every translate of exponential-in-m/loglog N mixed additive orders; exact proper-period readout and true unsigned obstruction. Dense unmatched, J2 and Sine2 open.
+
+**BGS-TRACE-2577 (proved):** [Actual all-coset fixed-coindex sparse carry residue and positive obstruction](../mathematics/fixed-map/registration_trace_2577.md). All odd N, fixed sufficiently large coindex, refined affine endpoint list size four and exponential deletion outside carry strip; exceptional coset entropy and true positive lower within strip do not control its signed mass.
+
+**BGS-TRACE-2578 (proved):** [Native entropy-free two-anchor coarse signed proper-period seam for three or more Weyl tapes](../mathematics/fixed-map/registration_trace_2578.md). Fixed k>=3 on the actual 41 tower, rectangular contained subfamilies with two disjoint anchor calendars, arbitrary word-dependent narrow spectators and uniform Taylor transfer. Not all crossings, no k=2 or full J2.
+
+**BGS-TRACE-2579 (proved):** [Reversible mean-secular microscopic flow on stationary laws and actual native pressure-scale clock](../mathematics/fixed-map/registration_trace_2579.md). All finite-intensity stationary laws, exact bounded-age homeomorphism onto image; the original unitary conditional mean roots are clock at the stated diverging pressure age after endogenous unfolding while genuine Dyson sample is Sine2 there. No unheated limit.
+
+**BGS-TRACE-2580 (proved):** [Dimension-free Gaussian convex order and log-weighted two-sided mean-root Dyson count transport](../mathematics/fixed-map/registration_trace_2580.md). Finite arbitrary spectra including multiplicities; actual common heat vs deterministic conditional mean roots. Equal-power tail transfer with logarithmic padding, not the identity of the two laws, no unheated BGS.
+
+**BGS-TRACE-2581 (proved):** [Sine exclusion from every positive mean-root age and necessary inverse-secular Mahler escape](../mathematics/fixed-map/registration_trace_2581.md). Stationary compact-diffeomorphism quasi-invariant laws have zero attractive real-root boundary on nonempty components. Uniform exclusion of Sine2 from positive-age mean zeros, fixed-age annulus and Mahler necessary conditions for original weak Sine; no actual native upper evaluation.
+
+**BGS-TRACE-2582 (proved):** [Sharp deterministic complex-root flux of the inverse secular polynomial](../mathematics/fixed-map/registration_trace_2582.md). All finite dimensions, monotone inside root count, sharp squared Mahler growth from conjugate-pair coercivity. Diverging-age native lower growth is conditional on original weak Sine2; no computed asymptotic native upper.
+
+**BGS-TRACE-2583 (proved):** [Quantitative Sine-beta attractive secular heat cluster escape hierarchy](../mathematics/fixed-map/registration_trace_2583.md). All fixed positive beta and cluster cardinalities, quantitative Gibbs/Hermite lower escape exponents; same for actual deterministic unheated sequences only IF weak Sine-beta. Fixed small s then N limit, not shrinking-age or native BGS.
+
+**BGS-TRACE-2584 (proved):** [Actual inverse-secular Hermite eight-cluster and Mahler escape through literal tower level 31](../mathematics/fixed-map/registration_trace_2584.md). True finite N=41^n, 1<=n<=31, at one common fixed microscopic age s*=1/40000; actual rail guards, deterministic root counts and Mahler lower bound, no infinite tower or Sine claim.
+
+
 ## 2026-12-31: Native charge, strong-pressure and positive-time Dyson results
 
 **BGS-TRACE-2566 (proved):** [Complete conductor erasure and flat coherent interference on every nonradical displacement coset](../mathematics/fixed-map/registration_trace_2566.md). The finite literal radical erasure is at levels 34 through 45. On the full fixed tower the nonradical bound applies to each chosen coset, not their complete coherent sum.
@@ -2006,7 +2027,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2512 registered claims: 2441 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2521 registered claims: 2450 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -2173,7 +2194,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (2402 claims)
+### TRACE family (2411 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -4579,5 +4600,14 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2573` | **PROVED** | Unheated spectral pinching and total-variation Palm demarking of the frozen field |
 | `BGS-TRACE-2574` | **PROVED** | Phase-calibrated coherent approximation of the full W6 winding vector in every measurement basis |
 | `BGS-TRACE-2575` | **PROVED** | Universal common-origin circular Dyson bulk at every joint diverging microscopic age |
+| `BGS-TRACE-2576` | **PROVED** | Actual signed cancellation in translated mixed-order winding apertures at doubly logarithmic coindex |
+| `BGS-TRACE-2577` | **PROVED** | Actual all-coset fixed-coindex sparse carry residue and positive obstruction |
+| `BGS-TRACE-2578` | **PROVED** | Native entropy-free two-anchor coarse signed proper-period seam for three or more Weyl tapes |
+| `BGS-TRACE-2579` | **PROVED** | Reversible mean-secular microscopic flow on stationary laws and actual native pressure-scale clock |
+| `BGS-TRACE-2580` | **PROVED** | Dimension-free Gaussian convex order and log-weighted two-sided mean-root Dyson count transport |
+| `BGS-TRACE-2581` | **PROVED** | Sine exclusion from every positive mean-root age and necessary inverse-secular Mahler escape |
+| `BGS-TRACE-2582` | **PROVED** | Sharp deterministic complex-root flux of the inverse secular polynomial |
+| `BGS-TRACE-2583` | **PROVED** | Quantitative Sine-beta attractive secular heat cluster escape hierarchy |
+| `BGS-TRACE-2584` | **PROVED** | Actual inverse-secular Hermite eight-cluster and Mahler escape through literal tower level 31 |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

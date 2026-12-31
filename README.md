@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2512 registered claims; latest TRACE: BGS-TRACE-2575.**
-Proved at stated scope: 2441; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**2521 registered claims; latest TRACE: BGS-TRACE-2584.**
+Proved at stated scope: 2450; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,15 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-2584](mathematics/fixed-map/registration_trace_2584.md) | Actual inverse-secular Hermite eight-cluster and Mahler escape through literal tower level 31 | proved |
+| [BGS-TRACE-2583](mathematics/fixed-map/registration_trace_2583.md) | Quantitative Sine-beta attractive secular heat cluster escape hierarchy | proved |
+| [BGS-TRACE-2582](mathematics/fixed-map/registration_trace_2582.md) | Sharp deterministic complex-root flux of the inverse secular polynomial | proved |
+| [BGS-TRACE-2581](mathematics/fixed-map/registration_trace_2581.md) | Sine exclusion from every positive mean-root age and necessary inverse-secular Mahler escape | proved |
+| [BGS-TRACE-2580](mathematics/fixed-map/registration_trace_2580.md) | Dimension-free Gaussian convex order and log-weighted two-sided mean-root Dyson count transport | proved |
+| [BGS-TRACE-2579](mathematics/fixed-map/registration_trace_2579.md) | Reversible mean-secular microscopic flow on stationary laws and actual native pressure-scale clock | proved |
+| [BGS-TRACE-2578](mathematics/fixed-map/registration_trace_2578.md) | Native entropy-free two-anchor coarse signed proper-period seam for three or more Weyl tapes | proved |
+| [BGS-TRACE-2577](mathematics/fixed-map/registration_trace_2577.md) | Actual all-coset fixed-coindex sparse carry residue and positive obstruction | proved |
+| [BGS-TRACE-2576](mathematics/fixed-map/registration_trace_2576.md) | Actual signed cancellation in translated mixed-order winding apertures at doubly logarithmic coindex | proved |
 | [BGS-TRACE-2575](mathematics/fixed-map/registration_trace_2575.md) | Universal common-origin circular Dyson bulk at every joint diverging microscopic age | proved |
 | [BGS-TRACE-2574](mathematics/fixed-map/registration_trace_2574.md) | Phase-calibrated coherent approximation of the full W6 winding vector in every measurement basis | proved |
 | [BGS-TRACE-2573](mathematics/fixed-map/registration_trace_2573.md) | Unheated spectral pinching and total-variation Palm demarking of the frozen field | proved |
@@ -135,15 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-2571](mathematics/fixed-map/registration_trace_2571.md) | Cubic-compensated Poisson approximation for the true W6 net charge and its dated list | proved |
 | [BGS-TRACE-2570](mathematics/fixed-map/registration_trace_2570.md) | Authentic unmarked far-frequency minus-four sector through literal level 48 | proved |
 | [BGS-TRACE-2569](mathematics/fixed-map/registration_trace_2569.md) | Pathwise density conservation and separated-calendar conditional mixing for circular Dyson flow | proved |
-| [BGS-TRACE-2568](mathematics/fixed-map/registration_trace_2568.md) | Strong-pressure sampling frame, cluster rigidity and occupancy exclusion on the unheated map | proved |
-| [BGS-TRACE-2567](mathematics/fixed-map/registration_trace_2567.md) | Total variation law of the complete chirp-removed W6 net-charge history | proved |
-| [BGS-TRACE-2566](mathematics/fixed-map/registration_trace_2566.md) | Complete conductor erasure and flat coherent interference on every nonradical displacement coset | proved |
-| [BGS-TRACE-2565](mathematics/fixed-map/registration_trace_2565.md) | Sharp two-generator Egorov accuracy at the Planck threshold and free propagation | proved |
-| [BGS-TRACE-2564](mathematics/fixed-map/registration_trace_2564.md) | The positive aperture criterion for arbitrary fixed symplectic dimension | proved |
-| [BGS-TRACE-2563](mathematics/fixed-map/registration_trace_2563.md) | Coherent all-permutation Planck pairing spans and sparse edge cylinders escape the closed balanced map | proved |
-| [BGS-TRACE-2562](mathematics/fixed-map/registration_trace_2562.md) | Exact weighted unmarked Floquet cocycle and arithmetic-sector collapse on literal levels 33 through 45 | proved |
-| [BGS-TRACE-2561](mathematics/fixed-map/registration_trace_2561.md) | The measurable tangent-metric obstruction to Planck free propagation and nonlinear twist classification | proved |
-| [BGS-TRACE-2560](mathematics/fixed-map/registration_trace_2560.md) | Original pressure-void crystallization and two-scale microscopic hitting | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 
