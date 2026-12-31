@@ -1,0 +1,148 @@
+{
+  "schema": "bgs-dirac-signed-positive-budget-adverse-v1",
+  "scope": "Independent exact Python3.13 scientific faults representative of 5 materially distinct families. Seven modifications at designated substantive assertions, not syntactic/import/optimization errors. Bounded finite constituents only; the fixed-map asymptotics are not numerically certified.",
+  "positive_independent_runs": [
+    {
+      "program": "verify_native_fejer_pin_rigidity.py",
+      "source_sha256": "e83dc46e590b9d3c730396c959dea606447c8b8eb5dc77afc521451e4465155d",
+      "exit": 0,
+      "stdout_sha256": "e05994d4c2b8ce3cdd61a7e415ea4508cf8baaa26b49fac7f3af51daf870f56d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "program": "verify_native_inverse_heat_sturm_eight_level32.py",
+      "source_sha256": "ffb16c17ccb60dd6431c4694baed3727e7c2ca6f92a8101d1b87a85cd8a1854d",
+      "exit": 0,
+      "stdout_sha256": "d0b8bc35b696691f29871c6303d0cee7f3a099add401e294037863c2307a7bc0",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "program": "verify_native_positive_budget_stability.py",
+      "source_sha256": "153f24db44aecf76207290e902bbdec4011f3be149e780e0df86c54f08ab2d4f",
+      "exit": 0,
+      "stdout_sha256": "7735dcf953d42822bf71dcd9f4b0937a15b331409e2d7f403802c5f6b15a77b7",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "program": "verify_native_sharp_doubleton_constituents.py",
+      "source_sha256": "d0b2cd5b835f71b1f9290d94ac6534996575fc2bc6ea65efbc228e4a9292096f",
+      "exit": 0,
+      "stdout_sha256": "e02dcecdc7e299fef27d15527381d9e32acec6112afa9be7776f76854cb928a4",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "program": "verify_native_tropical_inverse_secular.py",
+      "source_sha256": "d32f93a3e85be15621d894eb40fdca3bbdf338ccda6f3c68077e62998ac60816",
+      "exit": 0,
+      "stdout_sha256": "2203487317f119740d1dbf1d510ff3edd2abed728c33187a985b487b23c0727a",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "program": "verify_physical_kick_tomography.py",
+      "source_sha256": "53cc91e6baab675036648470aff1666fc7cdd6dcfac5beb096b1b49a92d37afe",
+      "exit": 0,
+      "stdout_sha256": "ac8a6e143909ca630196508f004eaedcb62080948999533e393e89091146ae12",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "cases": [
+    {
+      "case": 1,
+      "family": "doubleton",
+      "id": 2587,
+      "program": "verify_native_sharp_doubleton_constituents.py",
+      "source_sha256": "d0b2cd5b835f71b1f9290d94ac6534996575fc2bc6ea65efbc228e4a9292096f",
+      "mutant_sha256": "b5c4a1b64a98ab6e0ed3ca5b566c59e453811fd21810685372dcf0ac86fdb845",
+      "fault": "false monotonicity of nested sharp/envelope products without the impulse-stack loss",
+      "before": "assert delta<=0 or delta*delta<=4*L*true*true",
+      "after": "assert true>=base",
+      "expected_assertion_line": 57,
+      "expected_assertion_source": "assert true>=base",
+      "expected_exception": "AssertionError"
+    },
+    {
+      "case": 2,
+      "family": "doubleton",
+      "id": 2587,
+      "program": "verify_native_sharp_doubleton_constituents.py",
+      "source_sha256": "d0b2cd5b835f71b1f9290d94ac6534996575fc2bc6ea65efbc228e4a9292096f",
+      "mutant_sha256": "fb8c068b343720845834cdaab2e1c92132e5bf2f363eab25f854ab53f9d329a5",
+      "fault": "illegally replace true spatial neighbours by exact coordinate equality",
+      "before": "A_t=same and b in env1[cell(a)] and d in env2[other(c)]",
+      "after": "A_t=same and a==b and c==d",
+      "expected_assertion_line": 102,
+      "expected_assertion_source": "assert not F_t or A_t",
+      "expected_exception": "AssertionError"
+    },
+    {
+      "case": 3,
+      "family": "capacity-Fejer",
+      "id": 2592,
+      "program": "verify_native_fejer_pin_rigidity.py",
+      "source_sha256": "e83dc46e590b9d3c730396c959dea606447c8b8eb5dc77afc521451e4465155d",
+      "mutant_sha256": "53ae2280b8db63a84e6808621af0b498a7a60f8c1fbb961b34d55d91ed58845b",
+      "fault": "discard all diagonal/coincident labels from true positive Jensen variance identity",
+      "before": "energy=sum(corr[(y-w)%n] for y in Y for w in Y)",
+      "after": "energy=sum(corr[(y-w)%n] for y in Y for w in Y if y!=w)",
+      "expected_assertion_line": 36,
+      "expected_assertion_source": "assert full-baseline>=var==exact>=0",
+      "expected_exception": "AssertionError"
+    },
+    {
+      "case": 4,
+      "family": "tomography",
+      "id": 2595,
+      "program": "verify_physical_kick_tomography.py",
+      "source_sha256": "53cc91e6baab675036648470aff1666fc7cdd6dcfac5beb096b1b49a92d37afe",
+      "mutant_sha256": "666209657d58d8ebc813ac0d97e569ca30faed8d0b4d453e940492b9b00358d9",
+      "fault": "remove opposite orientation sign in actual character derivative bank",
+      "before": "a[v]=a.get(v,0)+sign*h*c*G[j]*q[d]",
+      "after": "a[v]=a.get(v,0)+h*c*G[j]*q[d]",
+      "expected_assertion_line": 125,
+      "expected_assertion_source": "for a,b in product(range(D),repeat=2):assert -mul(x[a],x[b]).get(z,0)==gram[a][b]",
+      "expected_exception": "AssertionError"
+    },
+    {
+      "case": 5,
+      "family": "Hermite32/tropical",
+      "id": 2597,
+      "program": "verify_native_inverse_heat_sturm_eight_level32.py",
+      "source_sha256": "ffb16c17ccb60dd6431c4694baed3727e7c2ca6f92a8101d1b87a85cd8a1854d",
+      "mutant_sha256": "c46ebf8b7c8132969c4635b94dd3dd722edf3777183c40f0cb1c79953aadcb45",
+      "fault": "substitute an excessive physical level-32 certified surviving-rail fraction",
+      "before": "assert m>Q('.215') and (2*piL*Q('.215'))**2",
+      "after": "assert m>Q('.300') and (2*piL*Q('.215'))**2",
+      "expected_assertion_line": 59,
+      "expected_assertion_source": "assert m>Q('.300') and (2*piL*Q('.215'))**2*(1-sigma**2)>Q('1.34')**2",
+      "expected_exception": "AssertionError"
+    },
+    {
+      "case": 6,
+      "family": "Hermite32/tropical",
+      "id": 2598,
+      "program": "verify_native_tropical_inverse_secular.py",
+      "source_sha256": "d32f93a3e85be15621d894eb40fdca3bbdf338ccda6f3c68077e62998ac60816",
+      "mutant_sha256": "939ae413b7c2bb564bb30da5011b2133f7618efe262418686d553390c1ef3fad",
+      "fault": "reverse suppressing tropical coefficient gap sign in off-binomial term",
+      "before": "ai**l*Q(V)**(-l*(l-1))",
+      "after": "ai**l*Q(V)**(l*(l-1))",
+      "expected_assertion_line": 47,
+      "expected_assertion_source": "assert ratiosum<rho; ratios.append(float(ratiosum/rho));nroot+=1",
+      "expected_exception": "AssertionError"
+    },
+    {
+      "case": 7,
+      "family": "quantitative-defect",
+      "id": 2599,
+      "program": "verify_native_positive_budget_stability.py",
+      "source_sha256": "153f24db44aecf76207290e902bbdec4011f3be149e780e0df86c54f08ab2d4f",
+      "mutant_sha256": "33185f4f724d4c23f3fb229820698d7562856a0fde7b1a8eaf891efec0f1268e",
+      "fault": "claim triangular covariance half-support covering bound on its entire support",
+      "before": "if 2*abs(k-h)<=r)",
+      "after": "if abs(k-h)<=r)",
+      "expected_assertion_line": 34,
+      "expected_assertion_source": "assert r*mass<=2*v;covering+=1",
+      "expected_exception": "AssertionError"
+    }
+  ]
+}

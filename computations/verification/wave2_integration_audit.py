@@ -177,6 +177,7 @@ def check_external_epoch(root, epoch):
     allowed.add('EXT-CEPA-LEPINGLE-2001-CIRCULAR-STRONG')
     allowed.add('EXT-FAURE-TSUJII-2013-FIXED-MODE')
     allowed.add('EXT-LIU-2026-COMMON-RANK-TWO-SCALAR-COMPRESSION')
+    allowed.add('EXT-DHLM-2021-SINE-BETA-CANONICAL-DLR')
     allowed.add('EXT-KATORI-TANEMURA-2009-EXTENDED-SINE-KERNEL')
     allowed.add('EXT-BORODIN-2009-EYNARD-MEHTA-MEASURE')
     allowed.add('EXT-BORODIN-RAINS-2005-EYNARD-MEHTA-FINITE')
@@ -308,6 +309,8 @@ def check_external_epoch(root, epoch):
     require(hashlib.sha256(json.dumps(new_contract,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()).hexdigest()=='525040bff2f5fb2814dd74c933180310d00a1f5d862508c71d401830c9c24436','newly admitted exact narrow contract differs: EXT-BORODIN-2009-EYNARD-MEHTA-MEASURE')
     new_contract={name:value for name,value in active['EXT-KATORI-TANEMURA-2009-EXTENDED-SINE-KERNEL'].items() if name!='metadata_audit'}
     require(hashlib.sha256(json.dumps(new_contract,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()).hexdigest()=='76416963b823d3e38f25db48737119dbc03c5bcf08a674aed37aa5c2a427488e','newly admitted exact narrow contract differs: EXT-KATORI-TANEMURA-2009-EXTENDED-SINE-KERNEL')
+    new_contract={name:value for name,value in active['EXT-DHLM-2021-SINE-BETA-CANONICAL-DLR'].items() if name!='metadata_audit'}
+    require(hashlib.sha256(json.dumps(new_contract,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()).hexdigest()=='0d9d8ed284484440a89515674bfb87950d2153b679c992b62fd4217c38964e6a','newly admitted exact narrow contract differs: EXT-DHLM-2021-SINE-BETA-CANONICAL-DLR')
     new_contract={name:value for name,value in active['EXT-LIU-2026-COMMON-RANK-TWO-SCALAR-COMPRESSION'].items() if name!='metadata_audit'}
     require(hashlib.sha256(json.dumps(new_contract,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()).hexdigest()=='3fe1f4502d9789df1c3efee2e1efccdec29d8c1effa8cfa97b78b0d7ce210b29','newly admitted exact narrow contract differs: EXT-LIU-2026-COMMON-RANK-TWO-SCALAR-COMPRESSION')
     amended={}

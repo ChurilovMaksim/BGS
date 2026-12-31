@@ -1,6 +1,6 @@
 {
   "schema": "bgs-external-dependencies-v1",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "dependencies": [
     {
       "id": "EXT-BAB-2013",
@@ -3977,6 +3977,29 @@
         "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/metadata_reconciliation.md"
       ],
       "metadata_audit": "evidence/source_metadata/registry_metadata_20261230_neumann_factorial_diffusion_control_2518_2525.json#EXT-LIU-2026-COMMON-RANK-TWO-SCALAR-COMPRESSION"
+    },
+    {
+      "id": "EXT-DHLM-2021-SINE-BETA-CANONICAL-DLR",
+      "authors": [
+        "David Dereudre",
+        "Adrien Hardy",
+        "Thomas Leblé",
+        "Mylène Maïda"
+      ],
+      "title": "DLR equations and rigidity for the Sine-beta process",
+      "identifier": "arXiv:1809.03989v2; DOI:10.1002/cpa.21963",
+      "pinned_version": "arXiv v2, revised 15 November 2019, 46-page primary PDF; CPAM 74 (2021), 172–222.",
+      "locator": "Theorem 1.1(A)–(C), Eqs. (1.5)–(1.7), printed pp.4–5 (PDF indices 3–4), Corollary 1.3 printed p.6 (PDF index 5).",
+      "mapping": "Use solely the Sine-beta exterior-count rigidity, positive exterior potential and conditional Vandermonde density on a bounded interval, and positive fixed-count probabilities. Quasi-invariance under compact diffeomorphisms follows by finite change of variables, and local heat splitting is proved internally. No DLR property of the native map or proof of its convergence is imported.",
+      "dependency_role": "Exact conditional Gibbs density and count positivity for the Sine-beta reference only.",
+      "source_url": "https://arxiv.org/pdf/1809.03989v2",
+      "checked_on": "2026-12-31",
+      "project_sources": [
+        "mathematics/fixed-map/native_fixed_age_mean_root_sine_exclusion_and_inverse_mahler.md",
+        "mathematics/fixed-map/sine_beta_attractive_heat_cluster_escape_scaling.md",
+        "record/audits/external_dhlm_sine_beta_canonical_dlr_20261231.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261231_dirac_signed_mean_2576_2584.json#EXT-DHLM-2021-SINE-BETA-CANONICAL-DLR"
     }
   ]
 }

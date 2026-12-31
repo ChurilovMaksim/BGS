@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2502 registered claims; latest TRACE: BGS-TRACE-2565.**
-Proved at stated scope: 2431; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**2536 registered claims; latest TRACE: BGS-TRACE-2599.**
+Proved at stated scope: 2465; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,22 +128,22 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
-| [BGS-TRACE-2565](mathematics/fixed-map/registration_trace_2565.md) | Sharp two-generator Egorov accuracy at the Planck threshold and free propagation | proved |
-| [BGS-TRACE-2564](mathematics/fixed-map/registration_trace_2564.md) | The positive aperture criterion for arbitrary fixed symplectic dimension | proved |
-| [BGS-TRACE-2563](mathematics/fixed-map/registration_trace_2563.md) | Coherent all-permutation Planck pairing spans and sparse edge cylinders escape the closed balanced map | proved |
-| [BGS-TRACE-2562](mathematics/fixed-map/registration_trace_2562.md) | Exact weighted unmarked Floquet cocycle and arithmetic-sector collapse on literal levels 33 through 45 | proved |
-| [BGS-TRACE-2561](mathematics/fixed-map/registration_trace_2561.md) | The measurable tangent-metric obstruction to Planck free propagation and nonlinear twist classification | proved |
-| [BGS-TRACE-2560](mathematics/fixed-map/registration_trace_2560.md) | Original pressure-void crystallization and two-scale microscopic hitting | proved |
-| [BGS-TRACE-2559](mathematics/fixed-map/registration_trace_2559.md) | All-rank escape from a dense moving Weyl core and an arbitrary polynomial sparse dictionary | proved |
-| [BGS-TRACE-2558](mathematics/fixed-map/registration_trace_2558.md) | Zero-atom and normalized Hilbert–Schmidt stability of the full affine marked free law | proved |
-| [BGS-TRACE-2557](mathematics/fixed-map/registration_trace_2557.md) | Exact unmarked arithmetic-sector crossover under varying native coupling | proved |
-| [BGS-TRACE-2556](mathematics/fixed-map/registration_trace_2556.md) | Optimal short-time positive Planck certificates and the native signed periodic-root correction | proved |
-| [BGS-TRACE-2555](mathematics/fixed-map/registration_trace_2555.md) | Opposite signs of the genuine radical and nonradical full-primitive sectors through level 32 | proved |
-| [BGS-TRACE-2554](mathematics/fixed-map/registration_trace_2554.md) | Infinite-order toral metaplectics have affine free scrambling; an integrable shear has arithmetic microscopic spectrum | proved |
-| [BGS-TRACE-2553](mathematics/fixed-map/registration_trace_2553.md) | One positive two-ended aperture return characterizes joint free Haar propagation of the frozen Planck mark | proved |
-| [BGS-TRACE-2552](mathematics/fixed-map/registration_trace_2552.md) | True unmarked distinct full-primitive signed interference through the first thirty-two literal tower levels | proved |
-| [BGS-TRACE-2551](mathematics/fixed-map/registration_trace_2551.md) | Complete once-counted same-primitive Gabor occupation at every Gaussian order | proved |
-| [BGS-TRACE-2550](mathematics/fixed-map/registration_trace_2550.md) | Full conditional Sine density mixture for long microscopic Dyson times after the thermodynamic limit | proved |
+| [BGS-TRACE-2599](mathematics/fixed-map/registration_trace_2599.md) | Sharp quantitative complete half-Heisenberg positive-budget stability with hidden diffraction defect | proved |
+| [BGS-TRACE-2598](mathematics/fixed-map/registration_trace_2598.md) | Effective all-tower inverse secular tropical radial distribution | proved |
+| [BGS-TRACE-2597](mathematics/fixed-map/registration_trace_2597.md) | Actual inverse heat eightfold Sturm escape on literal tower level 32 | proved |
+| [BGS-TRACE-2596](mathematics/fixed-map/registration_trace_2596.md) | Physical synchronized inverse gain infinite Cesaro mean with coercive gradient frame | proved |
+| [BGS-TRACE-2595](mathematics/fixed-map/registration_trace_2595.md) | Physical kick torus algebraic unseparated intensity tomography | proved |
+| [BGS-TRACE-2594](mathematics/fixed-map/registration_trace_2594.md) | Unheated pin sharp increasing-concave order and adaptive origin quantile threshold | proved |
+| [BGS-TRACE-2593](mathematics/fixed-map/registration_trace_2593.md) | Actual full previously proved short trace horizon excludes earlier pressure-cell extremality and pins population | proved |
+| [BGS-TRACE-2592](mathematics/fixed-map/registration_trace_2592.md) | Short trace Fejer pin rigidity and mesoscopic Bragg concentration | proved |
+| [BGS-TRACE-2591](mathematics/fixed-map/registration_trace_2591.md) | Sharp geometrical cluster capacity for the unheated positive pin | proved |
+| [BGS-TRACE-2590](mathematics/fixed-map/registration_trace_2590.md) | Native sorted spectral cycle block approximation and canonical winding restrictions | proved |
+| [BGS-TRACE-2589](mathematics/fixed-map/registration_trace_2589.md) | Actual continuous moving-band signed seam deletion without a common code partition | proved |
+| [BGS-TRACE-2588](mathematics/fixed-map/registration_trace_2588.md) | Causal adaptive switching of actual signed anchor readouts without alphabet entropy | proved |
+| [BGS-TRACE-2587](mathematics/fixed-map/registration_trace_2587.md) | Actual uncoloured and interlaced doubleton deletion with full sharp adjacency | proved |
+| [BGS-TRACE-2586](mathematics/fixed-map/registration_trace_2586.md) | Actual half-clock full sharp adjacency deletion for temporally repeated anchor records | proved |
+| [BGS-TRACE-2585](mathematics/fixed-map/registration_trace_2585.md) | Deterministic mean-root interval-count convex order and sharp nonlinear reverse moment threshold | proved |
+| [BGS-TRACE-2584](mathematics/fixed-map/registration_trace_2584.md) | Actual inverse-secular Hermite eight-cluster and Mahler escape through literal tower level 31 | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 
