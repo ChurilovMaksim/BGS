@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "scope": "actual fresh hosted formalization job log; 9 bounded new exports only; no claimed full asymptotic formalization",
+  "run_id": 53031075824,
+  "job_id": 164208088840,
+  "checkout_commit": "14aa603acc7700adc11273dbdd8c880c0cad4eea",
+  "expected_head": "6aca669f87ae18768b347bf3029326de4ae4c1c5",
+  "expected_base": "93a887efd5f107cd0821a77f5b110bd7ad9651b8",
+  "checkout_assertion": [
+    "2026-12-31T20:13:09.5226314Z HEAD is now at 14aa603a Merge 6aca669f87ae18768b347bf3029326de4ae4c1c5 into 93a887efd5f107cd0821a77f5b110bd7ad9651b8"
+  ],
+  "build_summary": [
+    "2026-12-31T20:37:55.8168800Z Build completed successfully (10374 jobs)."
+  ],
+  "log_bytes": 1953577,
+  "log_sha256": "28bd571737841d7f6c4c69bd23564e61cf7b45a2d07fe1d22e7cffe712400a12",
+  "bounded_exports": [
+    "2026-12-31T20:28:05.9009525Z info: Bgs/KrausParityFinite.lean:37:0: 'Bgs.KrausParityFinite.doubledWeylCrossPhase' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "2026-12-31T20:28:05.9021066Z info: Bgs/KrausParityFinite.lean:38:0: 'Bgs.KrausParityFinite.scalarSingleton' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "2026-12-31T20:28:05.9022199Z info: Bgs/KrausParityFinite.lean:39:0: 'Bgs.KrausParityFinite.cosetCollision' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "2026-12-31T20:28:05.9023243Z info: Bgs/KrausParityFinite.lean:40:0: 'Bgs.KrausParityFinite.gramSquare' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "2026-12-31T20:28:05.9024333Z info: Bgs/KrausParityFinite.lean:41:0: 'Bgs.KrausParityFinite.normalizedCross' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "2026-12-31T20:28:05.9025476Z info: Bgs/KrausParityFinite.lean:42:0: 'Bgs.KrausParityFinite.exactDisplacementRectangle' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "2026-12-31T20:28:05.9026606Z info: Bgs/KrausParityFinite.lean:43:0: 'Bgs.KrausParityFinite.switchFilterPointwise' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "2026-12-31T20:28:05.9027966Z info: Bgs/KrausParityFinite.lean:44:0: 'Bgs.KrausParityFinite.recurrenceQuadraticInvariant' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "2026-12-31T20:28:05.9029121Z info: Bgs/KrausParityFinite.lean:45:0: 'Bgs.KrausParityFinite.antisymmetricTwoRoot' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "toolchain_lines": [
+    "2026-12-31T20:13:10.8267439Z info: downloading https://releases.lean-lang.org/lean4/v4.33.1/lean-4.33.1-linux.tar.zst",
+    "2026-12-31T20:13:18.2803694Z info: installing /home/runner/.elan/toolchains/leanprover--lean4---v4.33.1"
+  ]
+}
