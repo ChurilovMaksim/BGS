@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**3699 maintained proof notes; 10 topic views; 2550 core claim IDs.**
+**3709 maintained proof notes; 10 topic views; 2553 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 2479 |
+| proved | 2482 |
 | refuted | 1 |
 | verification-pending | 4 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 3497 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 3507 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -343,6 +343,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Spectral flow and exact controls for fixed-map shortcuts](../mathematics/fixed-map/frozen_spectral_flow_controls.md) | Consult proof and full ledger |
 | [Exact arithmetic rank transfer and its growth in every coprime odd dimension](../mathematics/fixed-map/frozen_transcendence_rank_transfer.md) | `BGS-TRACE-382` (proved) |
 | [Unique exact readout of the certified spectrum from intensities alone](../mathematics/fixed-map/frozen_unique_intensity_readout.md) | `BGS-TRACE-386` (proved) |
+| [Full fixed-microscopic-time weak Lévy semigroup by invariant escaped-gauge disintegration](../mathematics/fixed-map/full_fixed_time_levy_weak_semigroup_with_density_tag.md) | Consult proof and full ledger |
 | [Full spectrum of the index-two integral Weyl cover](../mathematics/fixed-map/full_index_two_cover_and_companion_20261129.md) | Consult proof and full ledger |
 | [Large fixed microscopic Dyson heat relaxes every realizable unit-component-density rooted law to Sine2](../mathematics/fixed-map/full_large_fixed_microscopic_heat_relaxation_unit_component_density.md) | Consult proof and full ledger |
 | [Complete finite multi-ratio heat contraction by a one-shore Cauchy frame; uniform gauged Hardy control](../mathematics/fixed-map/full_ratio_one_shore_cauchy_frame_and_gauged_heat_control.md) | Consult proof and full ledger |
@@ -353,6 +354,8 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Complete smooth compact low-clock deletion by the exact complex broad-ratio generator bound](../mathematics/fixed-map/gauge_free_levy_compact_low_clock_cutoff.md) | Consult proof and full ledger |
 | [Exact signed compact two-clock localization of the complete microscopic Lévy equation](../mathematics/fixed-map/gauge_free_levy_compact_two_clock_localization.md) | Consult proof and full ledger |
 | [Gauge-free rank-one generator stationarity disintegrates by ergodic-component intensity](../mathematics/fixed-map/gauge_free_levy_conditioning_on_component_density.md) | Consult proof and full ledger |
+| [Explicit positive-real-shift Gaussian representation and pointwise scalar Lévy relaxation](../mathematics/fixed-map/gauge_free_levy_gaussian_real_shift_pointwise_relaxation.md) | Consult proof and full ledger |
+| [Exact raw low-frequency form-factor slope conservation under finite microscopic cot-level Lévy flow](../mathematics/fixed-map/gauge_free_levy_raw_low_band_slope_conservation.md) | Consult proof and full ledger |
 | [Scalar stationarity directly from the finite complementary-clock harmonic mean](../mathematics/fixed-map/gauge_free_levy_scalar_stationarity_by_exact_harmonic_mean.md) | Consult proof and full ledger |
 | [Exact finite harmonic mean generator on the complete unmeasured two-hole residual](../mathematics/fixed-map/gauge_free_levy_two_hole_harmonic_mean.md) | Consult proof and full ledger |
 | [The Gaussian Pell crossover excludes weak Sine₂ and delays void onset](../mathematics/fixed-map/gaussian_pell_bounded_onset_20261129.md) | Consult proof and full ledger |
@@ -444,6 +447,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Universal conditional Jacobi law and expanding empty halo for overcrowded bandlimited determinantal processes](../mathematics/fixed-map/jacobi_overcrowding_halo.md) | `BGS-TRACE-1885` (proved) |
 | [Kick-blind arithmetic spikes of the fixed map](../mathematics/fixed-map/kick_blind_arithmetic_spike.md) | `BGS-TRACE-117` (proved) |
 | [Exact Gauss–Radau obstruction to a better moment-only microscopic CDF or atom bound](../mathematics/fixed-map/laguerre-gauss-radau-moment-sharpness.md) | Consult proof and full ledger |
+| [The escaped Hilbert gauge as an invariant tag forces full large microscopic Lévy-time Sine-mixture relaxation](../mathematics/fixed-map/late_levy_escaped_gauge_tag_full_sine_mixture_relaxation.md) | Consult proof and full ledger |
 | [Line F: full-alphabet resonance transfer operators on lifted Hardy spaces, and an all-m failure of the k1-kick analogue of Conjecture R](../mathematics/fixed-map/lifted_transfer_lineF.md) | `BGS-TRACE-197` (proved); `BGS-TRACE-198` (proved); `BGS-TRACE-199` (proved); `BGS-TRACE-200` (proved); `BGS-TRACE-201` (proved); `BGS-TRACE-202` (open) |
 | [Line H: certified 49-state resonance operator for the Line B kick f_B at η = 2, and the failure of Conjecture R](../mathematics/fixed-map/lineH_49state_certificate.md) | `BGS-TRACE-207` (proved); `BGS-TRACE-208` (proved); `BGS-TRACE-209` (proved) |
 | [Line I: averaging across residues for Conjecture R′ — exact dilation laws, a reduction, and certified twisted spectra](../mathematics/fixed-map/lineI_rprime_reduction.md) | `BGS-TRACE-211` (proved); `BGS-TRACE-212` (proved); `BGS-TRACE-213` (proved); `BGS-TRACE-214` (proved); `BGS-TRACE-215` (proved); `BGS-TRACE-216` (proved); `BGS-TRACE-217` (proved); `BGS-TRACE-218` (proved); `BGS-TRACE-219` (proved); `BGS-TRACE-220` (open) |
@@ -3427,6 +3431,9 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [BGS-TRACE-2611: Stationarity under a single commuting finite phase probability mixture accumulating at identity forces the full unit-density weak Sine2 law](../mathematics/fixed-map/registration_trace_2611.md) | `BGS-TRACE-2611` (proved) |
 | [BGS-TRACE-2612: Gauge-free cot-level generator on arbitrary realizable rooted laws and exact complete two-hole harmonic mean stationary scalar and pair characterization](../mathematics/fixed-map/registration_trace_2612.md) | `BGS-TRACE-2612` (proved) |
 | [BGS-TRACE-2613: Exact signed compact complementary-clock localization of the complete microscopic Lévy equation for every original finite spectrum](../mathematics/fixed-map/registration_trace_2613.md) | `BGS-TRACE-2613` (proved) |
+| [BGS-TRACE-2614: Exact central cot-level microscopic Lévy flow, real-shift resolvent and pointwise scalar sine-mixture relaxation with extended raw low-band slope conservation](../mathematics/fixed-map/registration_trace_2614.md) | `BGS-TRACE-2614` (proved) |
+| [BGS-TRACE-2615: Full strongly weak-continuous fixed-microscopic Lévy semigroup on all stationary finite-mean laws and full late/joint sine-mixture relaxation via invariant escaped tags](../mathematics/fixed-map/registration_trace_2615.md) | `BGS-TRACE-2615` (proved) |
+| [BGS-TRACE-2616: Uniform time analyticity and one-ratio-only exact positive-time retrospective injectivity for the microscopic central Lévy flow](../mathematics/fixed-map/registration_trace_2616.md) | `BGS-TRACE-2616` (proved) |
 | [Finite-jet interpolation at the literal map: all prescribed short trace data can survive](../mathematics/fixed-map/relative_primitive_actions_preserve_native_jets_20261211.md) | `BGS-TRACE-493` (proved) |
 | [Residual-125 packets and uniform second-order splitting](../mathematics/fixed-map/residual125_uniform_splitting.md) | Consult proof and full ledger |
 | [Residual-25 affine-return discriminator](../mathematics/fixed-map/residual25_affine_dictionary.md) | Consult proof and full ledger |
@@ -3519,12 +3526,15 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Uniform massive covariance and formal connected coefficients](../mathematics/fixed-map/uniform_cluster_lemma.md) | Consult proof and full ledger |
 | [Actual kick simplicity for N=7*5^e](../mathematics/fixed-map/uniform_five_cluster_simplicity.md) | `BGS-FM-025` (proved) |
 | [Uniform fixed-Hamming-count native defect dephasing](../mathematics/fixed-map/uniform_hamming_sphere_native_defect_dephasing.md) | `BGS-TRACE-1081` (proved) |
+| [Dimension-uniform central rank-one Lévy relaxation to full Sine₂ at arbitrary diverging time under unit component density](../mathematics/fixed-map/uniform_levy_gradient_decay_and_joint_time_full_sine_relaxation.md) | Consult proof and full ledger |
 | [Uniform Pell-orbit overlap of the fixed symbol](../mathematics/fixed-map/uniform_orbit_overlap.md) | `BGS-TRACE-125` (proved) |
 | [Gaussian replacement for arbitrary quadratic forms of the entire Haar/native unitary diagonal](../mathematics/fixed-map/uniform_quadratic_gaussian_replacement_for_all_unitary_diagonal_entries.md) | Consult proof and full ledger |
+| [Uniform real-time analyticity and exact scalar injectivity of the microscopic Lévy flow](../mathematics/fixed-map/uniform_time_analyticity_and_scalar_levy_retrospection.md) | Consult proof and full ledger |
 | [One-step squared-trace transcendence in every odd dimension except seven](../mathematics/fixed-map/uniform_trace_square_transcendence.md) | Consult proof and full ledger |
 | [Actual exact endpoint-conditioned prefix sampling without rejection](../mathematics/fixed-map/universal_dictionary_exact_closed_sampling.md) | Consult proof and full ledger |
 | [A Heisenberg-lived balanced mode despite quantitative escape from every proper projective subgroup](../mathematics/fixed-map/universal_group_escape_heisenberg_four_leg_countermodel.md) | Consult proof and full ledger |
 | [Genuine circular Dyson bulk at every joint diverging microscopic age: the exact free-density mixture, for arbitrary starting spectra](../mathematics/fixed-map/universal_joint_mesoscopic_dyson_free_density_sine.md) | Consult proof and full ledger |
+| [Universal one-ratio dynamics under the microscopic cot-level Lévy flow: exact real-shift resolvent and large-time mean relaxation](../mathematics/fixed-map/universal_one_ratio_levy_resolvent_and_cesaro_relaxation.md) | Consult proof and full ledger |
 | [Varying linear relations and sparse exact observations in native multishore histories](../mathematics/fixed-map/varying_weight_sparse_observation_calendar_companion.md) | Consult proof and full ledger |
 | [Sharp extremal obstruction after the exact W6 factorial and saturation theorems](../mathematics/fixed-map/w6_saturation_extremal_information_barrier.md) | `BGS-TRACE-1883` (proved) |
 | [Weak Sine₂ and the second moment: acceptance map](../mathematics/fixed-map/weak_law_pair_acceptance.md) | Consult proof and full ledger |

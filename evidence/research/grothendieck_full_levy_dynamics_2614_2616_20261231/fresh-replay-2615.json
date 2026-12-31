@@ -1,0 +1,162 @@
+[
+  {
+    "claim": "BGS-TRACE-2615",
+    "path": "computations/verification/verify_groth_levy_full_dynamics_verify_uniform_levy_weak_tail_and_gradient.py",
+    "sha256": "e6b73a3552701ebb85237267f554d0415eeff310ed173c09268d2d59b6207086",
+    "mode": "positive-normal-verify_groth_levy_full_dynamics_verify_uniform_levy_weak_tail_and_gradient",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\"counts\": {\"analytic_mean\": 375, \"central_commutation\": 100, \"good_pv_tail\": 326, \"half_threshold_exact\": 1200, \"origin_average_pv_tail\": 375, \"positive_ratio\": 75, \"positive_real_tail\": 1003, \"reverse_poincare\": 100, \"reverse_poincare_full\": 100, \"shifted_interval_envelope\": 375, \"signed_mixture_level_l2\": 100, \"variance_identity\": 100, \"weak_tail_probability\": 375}, \"status\": \"PASS\", \"worst_excess_or_error\": {\"analytic_mean\": 1.1102230246251565e-16, \"central_commutation\": 1.7936202689679925e-15, \"good_pv_tail\": 0.0, \"half_threshold_exact\": 0.0, \"origin_average_pv_tail\": 0.0, \"positive_ratio\": 0.0, \"positive_real_tail\": 0.0, \"reverse_poincare\": 0.0, \"reverse_poincare_full\": 0.0, \"shifted_interval_envelope\": 0.0, \"signed_mixture_level_l2\": 0.0, \"variance_identity\": 8.375244942016025e-15, \"weak_tail_probability\": 0.0}, \"wrong_threshold_controls_rejected\": 329}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2615",
+    "path": "computations/verification/verify_groth_levy_full_dynamics_verify_uniform_levy_weak_tail_and_gradient.py",
+    "sha256": "e6b73a3552701ebb85237267f554d0415eeff310ed173c09268d2d59b6207086",
+    "mode": "positive-repeat-verify_groth_levy_full_dynamics_verify_uniform_levy_weak_tail_and_gradient",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\"counts\": {\"analytic_mean\": 375, \"central_commutation\": 100, \"good_pv_tail\": 326, \"half_threshold_exact\": 1200, \"origin_average_pv_tail\": 375, \"positive_ratio\": 75, \"positive_real_tail\": 1003, \"reverse_poincare\": 100, \"reverse_poincare_full\": 100, \"shifted_interval_envelope\": 375, \"signed_mixture_level_l2\": 100, \"variance_identity\": 100, \"weak_tail_probability\": 375}, \"status\": \"PASS\", \"worst_excess_or_error\": {\"analytic_mean\": 1.1102230246251565e-16, \"central_commutation\": 1.7936202689679925e-15, \"good_pv_tail\": 0.0, \"half_threshold_exact\": 0.0, \"origin_average_pv_tail\": 0.0, \"positive_ratio\": 0.0, \"positive_real_tail\": 0.0, \"reverse_poincare\": 0.0, \"reverse_poincare_full\": 0.0, \"shifted_interval_envelope\": 0.0, \"signed_mixture_level_l2\": 0.0, \"variance_identity\": 8.375244942016025e-15, \"weak_tail_probability\": 0.0}, \"wrong_threshold_controls_rejected\": 329}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2615",
+    "path": "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-full-dynamics-1-verify_uniform_levy_weak_tail_and_gradient.py.txt",
+    "sha256": "83dafb560627deeb4a229b7ccb6ac359f3ab939ac90c9fb6538bdf0ae35b9c10",
+    "mode": "original-normal-verify_groth_levy_full_dynamics_verify_uniform_levy_weak_tail_and_gradient",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\"counts\": {\"analytic_mean\": 375, \"central_commutation\": 100, \"good_pv_tail\": 326, \"half_threshold_exact\": 1200, \"origin_average_pv_tail\": 375, \"positive_ratio\": 75, \"positive_real_tail\": 1003, \"reverse_poincare\": 100, \"reverse_poincare_full\": 100, \"shifted_interval_envelope\": 375, \"signed_mixture_level_l2\": 100, \"variance_identity\": 100, \"weak_tail_probability\": 375}, \"status\": \"PASS\", \"worst_excess_or_error\": {\"analytic_mean\": 1.1102230246251565e-16, \"central_commutation\": 1.7936202689679925e-15, \"good_pv_tail\": 0.0, \"half_threshold_exact\": 0.0, \"origin_average_pv_tail\": 0.0, \"positive_ratio\": 0.0, \"positive_real_tail\": 0.0, \"reverse_poincare\": 0.0, \"reverse_poincare_full\": 0.0, \"shifted_interval_envelope\": 0.0, \"signed_mixture_level_l2\": 0.0, \"variance_identity\": 8.375244942016025e-15, \"weak_tail_probability\": 0.0}, \"wrong_threshold_controls_rejected\": 329}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2615",
+    "path": "computations/verification/verify_groth_levy_full_dynamics_verify_uniform_levy_weak_tail_and_gradient.py",
+    "sha256": "e6b73a3552701ebb85237267f554d0415eeff310ed173c09268d2d59b6207086",
+    "mode": "optimizer-refusal-verify_groth_levy_full_dynamics_verify_uniform_levy_weak_tail_and_gradient-O",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_levy_full_dynamics_verify_uniform_levy_weak_tail_and_gradient.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2615",
+    "path": "computations/verification/verify_groth_levy_full_dynamics_verify_uniform_levy_weak_tail_and_gradient.py",
+    "sha256": "e6b73a3552701ebb85237267f554d0415eeff310ed173c09268d2d59b6207086",
+    "mode": "optimizer-refusal-verify_groth_levy_full_dynamics_verify_uniform_levy_weak_tail_and_gradient-OO",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_levy_full_dynamics_verify_uniform_levy_weak_tail_and_gradient.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2615",
+    "path": "computations/verification/verify_groth_levy_full_dynamics_verify_uniform_levy_weak_tail_and_gradient.py",
+    "sha256": "e6b73a3552701ebb85237267f554d0415eeff310ed173c09268d2d59b6207086",
+    "mode": "optimizer-refusal-verify_groth_levy_full_dynamics_verify_uniform_levy_weak_tail_and_gradient-env1",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_levy_full_dynamics_verify_uniform_levy_weak_tail_and_gradient.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2615",
+    "path": "computations/verification/verify_groth_levy_full_dynamics_verify_uniform_levy_weak_tail_and_gradient.py",
+    "sha256": "e6b73a3552701ebb85237267f554d0415eeff310ed173c09268d2d59b6207086",
+    "mode": "optimizer-refusal-verify_groth_levy_full_dynamics_verify_uniform_levy_weak_tail_and_gradient-env2",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_levy_full_dynamics_verify_uniform_levy_weak_tail_and_gradient.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2615",
+    "path": "computations/verification/verify_groth_levy_full_dynamics_verify_escaped_tag_semigroup.py",
+    "sha256": "d1778639c5ea0c37bd6f7445bab7028eb33e7769fcbbce34af54842d8ac99107",
+    "mode": "positive-normal-verify_groth_levy_full_dynamics_verify_escaped_tag_semigroup",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "rank-one roots / tag interlacing / compensator PASS 90 max scaled tag 0.20965124401799695 root residual 8.046379917914237e-08 identity 1.4210854715202004e-14\npositive Herglotz mean / shifted interval semigroup PASS 180\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2615",
+    "path": "computations/verification/verify_groth_levy_full_dynamics_verify_escaped_tag_semigroup.py",
+    "sha256": "d1778639c5ea0c37bd6f7445bab7028eb33e7769fcbbce34af54842d8ac99107",
+    "mode": "positive-repeat-verify_groth_levy_full_dynamics_verify_escaped_tag_semigroup",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "rank-one roots / tag interlacing / compensator PASS 90 max scaled tag 0.20965124401799695 root residual 8.046379917914237e-08 identity 1.4210854715202004e-14\npositive Herglotz mean / shifted interval semigroup PASS 180\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2615",
+    "path": "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-full-dynamics-1-verify_escaped_tag_semigroup.py.txt",
+    "sha256": "562ab9a72ef399fb5c42b8c2aa91888a70abe00f52bc0d5e2fd2103089bc74b0",
+    "mode": "original-normal-verify_groth_levy_full_dynamics_verify_escaped_tag_semigroup",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "rank-one roots / tag interlacing / compensator PASS 90 max scaled tag 0.20965124401799695 root residual 8.046379917914237e-08 identity 1.4210854715202004e-14\npositive Herglotz mean / shifted interval semigroup PASS 180\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2615",
+    "path": "computations/verification/verify_groth_levy_full_dynamics_verify_escaped_tag_semigroup.py",
+    "sha256": "d1778639c5ea0c37bd6f7445bab7028eb33e7769fcbbce34af54842d8ac99107",
+    "mode": "optimizer-refusal-verify_groth_levy_full_dynamics_verify_escaped_tag_semigroup-O",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_levy_full_dynamics_verify_escaped_tag_semigroup.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2615",
+    "path": "computations/verification/verify_groth_levy_full_dynamics_verify_escaped_tag_semigroup.py",
+    "sha256": "d1778639c5ea0c37bd6f7445bab7028eb33e7769fcbbce34af54842d8ac99107",
+    "mode": "optimizer-refusal-verify_groth_levy_full_dynamics_verify_escaped_tag_semigroup-OO",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_levy_full_dynamics_verify_escaped_tag_semigroup.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2615",
+    "path": "computations/verification/verify_groth_levy_full_dynamics_verify_escaped_tag_semigroup.py",
+    "sha256": "d1778639c5ea0c37bd6f7445bab7028eb33e7769fcbbce34af54842d8ac99107",
+    "mode": "optimizer-refusal-verify_groth_levy_full_dynamics_verify_escaped_tag_semigroup-env1",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_levy_full_dynamics_verify_escaped_tag_semigroup.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2615",
+    "path": "computations/verification/verify_groth_levy_full_dynamics_verify_escaped_tag_semigroup.py",
+    "sha256": "d1778639c5ea0c37bd6f7445bab7028eb33e7769fcbbce34af54842d8ac99107",
+    "mode": "optimizer-refusal-verify_groth_levy_full_dynamics_verify_escaped_tag_semigroup-env2",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_levy_full_dynamics_verify_escaped_tag_semigroup.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2615",
+    "path": "formalization/Bgs/UniformLevyGradientFinite.lean",
+    "sha256": "f2a5dbed8b057607add22f43cc969d95af5ff602baf210668693b9e1e56d3d6b",
+    "mode": "lean-warning-error",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'Bgs.UniformLevyGradientFinite.halfThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.UniformLevyGradientFinite.twoPointVariance' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.UniformLevyGradientFinite.nestedVariance' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.UniformLevyGradientFinite.entropyCharacteristic' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2615",
+    "path": "formalization/Bgs/EscapedTagFinite.lean",
+    "sha256": "2506e499f19176783fc0805fcc11e99568b52968236a35d1962cb3f0c6ed0580",
+    "mode": "lean-warning-error",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'EscapedTagFinite.compensated_scale' depends on axioms: [propext, Classical.choice, Quot.sound]\n'EscapedTagFinite.shifted_interval' depends on axioms: [propext, Classical.choice, Quot.sound]\n'EscapedTagFinite.herglotz_tail_half' depends on axioms: [propext, Classical.choice, Quot.sound]\n'EscapedTagFinite.shift_telescope' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "stderr": ""
+  }
+]

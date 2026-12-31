@@ -1,0 +1,242 @@
+[
+  {
+    "claim": "BGS-TRACE-2614",
+    "path": "computations/verification/verify_groth_levy_scalar_dynamics_verify_one_ratio_levy_resolvent.py",
+    "sha256": "520ababaccd67f6416d894b3a75938246a6059376a2df38bab02e2bae0e1f058",
+    "mode": "positive-normal-verify_groth_levy_scalar_dynamics_verify_one_ratio_levy_resolvent",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\"counts\": {\"convex_jump_lower\": 96, \"convex_jump_upper\": 96, \"entropy_characteristic\": 96, \"exact_fraction\": 170, \"finite_density_square\": 96, \"gamma_negative_moment\": 35, \"per_label_derivative\": 96, \"seam_multiplier\": 20, \"seam_partial_telescope\": 80, \"whole_signed_shift_resolvent\": 90, \"whole_signed_time_quadrature\": 90}, \"status\": \"PASS\", \"worst_error\": {\"convex_jump_lower\": 0, \"convex_jump_upper\": 0, \"entropy_characteristic\": 9.14823772291129e-13, \"exact_fraction\": 0, \"finite_density_square\": 2.842170943040401e-14, \"gamma_negative_moment\": 1.1368683772161603e-13, \"per_label_derivative\": 0, \"seam_multiplier\": 0, \"seam_partial_telescope\": 0, \"whole_signed_shift_resolvent\": 1.1013412404281553e-13, \"whole_signed_time_quadrature\": 1.3651302310790925e-12}, \"wrong_fraction_controls_rejected\": 170}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2614",
+    "path": "computations/verification/verify_groth_levy_scalar_dynamics_verify_one_ratio_levy_resolvent.py",
+    "sha256": "520ababaccd67f6416d894b3a75938246a6059376a2df38bab02e2bae0e1f058",
+    "mode": "positive-repeat-verify_groth_levy_scalar_dynamics_verify_one_ratio_levy_resolvent",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\"counts\": {\"convex_jump_lower\": 96, \"convex_jump_upper\": 96, \"entropy_characteristic\": 96, \"exact_fraction\": 170, \"finite_density_square\": 96, \"gamma_negative_moment\": 35, \"per_label_derivative\": 96, \"seam_multiplier\": 20, \"seam_partial_telescope\": 80, \"whole_signed_shift_resolvent\": 90, \"whole_signed_time_quadrature\": 90}, \"status\": \"PASS\", \"worst_error\": {\"convex_jump_lower\": 0, \"convex_jump_upper\": 0, \"entropy_characteristic\": 9.14823772291129e-13, \"exact_fraction\": 0, \"finite_density_square\": 2.842170943040401e-14, \"gamma_negative_moment\": 1.1368683772161603e-13, \"per_label_derivative\": 0, \"seam_multiplier\": 0, \"seam_partial_telescope\": 0, \"whole_signed_shift_resolvent\": 1.1013412404281553e-13, \"whole_signed_time_quadrature\": 1.3651302310790925e-12}, \"wrong_fraction_controls_rejected\": 170}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2614",
+    "path": "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-scalar-dynamics-1-verify_one_ratio_levy_resolvent.py.txt",
+    "sha256": "fc1181bc083e85dce089a4b1c29f3cccc07da559a5a5e2039552dfe9e37972ff",
+    "mode": "original-normal-verify_groth_levy_scalar_dynamics_verify_one_ratio_levy_resolvent",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\"counts\": {\"convex_jump_lower\": 96, \"convex_jump_upper\": 96, \"entropy_characteristic\": 96, \"exact_fraction\": 170, \"finite_density_square\": 96, \"gamma_negative_moment\": 35, \"per_label_derivative\": 96, \"seam_multiplier\": 20, \"seam_partial_telescope\": 80, \"whole_signed_shift_resolvent\": 90, \"whole_signed_time_quadrature\": 90}, \"status\": \"PASS\", \"worst_error\": {\"convex_jump_lower\": 0, \"convex_jump_upper\": 0, \"entropy_characteristic\": 9.14823772291129e-13, \"exact_fraction\": 0, \"finite_density_square\": 2.842170943040401e-14, \"gamma_negative_moment\": 1.1368683772161603e-13, \"per_label_derivative\": 0, \"seam_multiplier\": 0, \"seam_partial_telescope\": 0, \"whole_signed_shift_resolvent\": 1.1013412404281553e-13, \"whole_signed_time_quadrature\": 1.3651302310790925e-12}, \"wrong_fraction_controls_rejected\": 170}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2614",
+    "path": "computations/verification/verify_groth_levy_scalar_dynamics_verify_one_ratio_levy_resolvent.py",
+    "sha256": "520ababaccd67f6416d894b3a75938246a6059376a2df38bab02e2bae0e1f058",
+    "mode": "optimizer-refusal-verify_groth_levy_scalar_dynamics_verify_one_ratio_levy_resolvent-O",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_levy_scalar_dynamics_verify_one_ratio_levy_resolvent.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2614",
+    "path": "computations/verification/verify_groth_levy_scalar_dynamics_verify_one_ratio_levy_resolvent.py",
+    "sha256": "520ababaccd67f6416d894b3a75938246a6059376a2df38bab02e2bae0e1f058",
+    "mode": "optimizer-refusal-verify_groth_levy_scalar_dynamics_verify_one_ratio_levy_resolvent-OO",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_levy_scalar_dynamics_verify_one_ratio_levy_resolvent.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2614",
+    "path": "computations/verification/verify_groth_levy_scalar_dynamics_verify_one_ratio_levy_resolvent.py",
+    "sha256": "520ababaccd67f6416d894b3a75938246a6059376a2df38bab02e2bae0e1f058",
+    "mode": "optimizer-refusal-verify_groth_levy_scalar_dynamics_verify_one_ratio_levy_resolvent-env1",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_levy_scalar_dynamics_verify_one_ratio_levy_resolvent.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2614",
+    "path": "computations/verification/verify_groth_levy_scalar_dynamics_verify_one_ratio_levy_resolvent.py",
+    "sha256": "520ababaccd67f6416d894b3a75938246a6059376a2df38bab02e2bae0e1f058",
+    "mode": "optimizer-refusal-verify_groth_levy_scalar_dynamics_verify_one_ratio_levy_resolvent-env2",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_levy_scalar_dynamics_verify_one_ratio_levy_resolvent.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2614",
+    "path": "computations/verification/verify_groth_levy_scalar_dynamics_verify_gauge_free_gaussian_pointwise.py",
+    "sha256": "0539c31cfe3d269c51f2c544b7ceca98c8a06a60041a93702822cdb24912c105",
+    "mode": "positive-normal-verify_groth_levy_scalar_dynamics_verify_gauge_free_gaussian_pointwise",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"gaussian\": 220,\n  \"gaussian_error\": 4.440892098500626e-16,\n  \"wrong_same_shift_rejected\": 220,\n  \"half_multiplier\": 220,\n  \"half_error\": 2.3594459719333827e-12,\n  \"density_seam_inversion\": 120,\n  \"seam_error\": 1.5619450177695171e-12,\n  \"signed_wedges\": 60,\n  \"signed_error\": 8.090750291955828e-15,\n  \"pass_all\": true\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2614",
+    "path": "computations/verification/verify_groth_levy_scalar_dynamics_verify_gauge_free_gaussian_pointwise.py",
+    "sha256": "0539c31cfe3d269c51f2c544b7ceca98c8a06a60041a93702822cdb24912c105",
+    "mode": "positive-repeat-verify_groth_levy_scalar_dynamics_verify_gauge_free_gaussian_pointwise",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"gaussian\": 220,\n  \"gaussian_error\": 4.440892098500626e-16,\n  \"wrong_same_shift_rejected\": 220,\n  \"half_multiplier\": 220,\n  \"half_error\": 2.3594459719333827e-12,\n  \"density_seam_inversion\": 120,\n  \"seam_error\": 1.5619450177695171e-12,\n  \"signed_wedges\": 60,\n  \"signed_error\": 8.090750291955828e-15,\n  \"pass_all\": true\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2614",
+    "path": "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-scalar-dynamics-1-verify_gauge_free_gaussian_pointwise.py.txt",
+    "sha256": "83f6526340a17f040d4b50c17c0e92cf617e8234fa85f74638cda757b23e20fb",
+    "mode": "original-normal-verify_groth_levy_scalar_dynamics_verify_gauge_free_gaussian_pointwise",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"gaussian\": 220,\n  \"gaussian_error\": 4.440892098500626e-16,\n  \"wrong_same_shift_rejected\": 220,\n  \"half_multiplier\": 220,\n  \"half_error\": 2.3594459719333827e-12,\n  \"density_seam_inversion\": 120,\n  \"seam_error\": 1.5619450177695171e-12,\n  \"signed_wedges\": 60,\n  \"signed_error\": 8.090750291955828e-15,\n  \"pass_all\": true\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2614",
+    "path": "computations/verification/verify_groth_levy_scalar_dynamics_verify_gauge_free_gaussian_pointwise.py",
+    "sha256": "0539c31cfe3d269c51f2c544b7ceca98c8a06a60041a93702822cdb24912c105",
+    "mode": "optimizer-refusal-verify_groth_levy_scalar_dynamics_verify_gauge_free_gaussian_pointwise-O",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_levy_scalar_dynamics_verify_gauge_free_gaussian_pointwise.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2614",
+    "path": "computations/verification/verify_groth_levy_scalar_dynamics_verify_gauge_free_gaussian_pointwise.py",
+    "sha256": "0539c31cfe3d269c51f2c544b7ceca98c8a06a60041a93702822cdb24912c105",
+    "mode": "optimizer-refusal-verify_groth_levy_scalar_dynamics_verify_gauge_free_gaussian_pointwise-OO",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_levy_scalar_dynamics_verify_gauge_free_gaussian_pointwise.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2614",
+    "path": "computations/verification/verify_groth_levy_scalar_dynamics_verify_gauge_free_gaussian_pointwise.py",
+    "sha256": "0539c31cfe3d269c51f2c544b7ceca98c8a06a60041a93702822cdb24912c105",
+    "mode": "optimizer-refusal-verify_groth_levy_scalar_dynamics_verify_gauge_free_gaussian_pointwise-env1",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_levy_scalar_dynamics_verify_gauge_free_gaussian_pointwise.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2614",
+    "path": "computations/verification/verify_groth_levy_scalar_dynamics_verify_gauge_free_gaussian_pointwise.py",
+    "sha256": "0539c31cfe3d269c51f2c544b7ceca98c8a06a60041a93702822cdb24912c105",
+    "mode": "optimizer-refusal-verify_groth_levy_scalar_dynamics_verify_gauge_free_gaussian_pointwise-env2",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_levy_scalar_dynamics_verify_gauge_free_gaussian_pointwise.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2614",
+    "path": "computations/verification/verify_groth_levy_scalar_dynamics_verify_gauge_free_low_band_conservation.py",
+    "sha256": "3454a309c73093bf7a469fcc21e3efa9b791d1410a7167e23b843a46fdc85e06",
+    "mode": "positive-normal-verify_groth_levy_scalar_dynamics_verify_gauge_free_low_band_conservation",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"quadratic_parseval\": 120,\n  \"positive_lowband\": 84,\n  \"max_error\": 1.7763568394002505e-14,\n  \"wrong_one_sided_rejected\": 120,\n  \"pass_all\": true\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2614",
+    "path": "computations/verification/verify_groth_levy_scalar_dynamics_verify_gauge_free_low_band_conservation.py",
+    "sha256": "3454a309c73093bf7a469fcc21e3efa9b791d1410a7167e23b843a46fdc85e06",
+    "mode": "positive-repeat-verify_groth_levy_scalar_dynamics_verify_gauge_free_low_band_conservation",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"quadratic_parseval\": 120,\n  \"positive_lowband\": 84,\n  \"max_error\": 1.7763568394002505e-14,\n  \"wrong_one_sided_rejected\": 120,\n  \"pass_all\": true\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2614",
+    "path": "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-scalar-dynamics-1-verify_gauge_free_low_band_conservation.py.txt",
+    "sha256": "51515c20e80b22389bc12f4d41c0044d3c69162f76fa860a952bd7d1171bb400",
+    "mode": "original-normal-verify_groth_levy_scalar_dynamics_verify_gauge_free_low_band_conservation",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"quadratic_parseval\": 120,\n  \"positive_lowband\": 84,\n  \"max_error\": 1.7763568394002505e-14,\n  \"wrong_one_sided_rejected\": 120,\n  \"pass_all\": true\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2614",
+    "path": "computations/verification/verify_groth_levy_scalar_dynamics_verify_gauge_free_low_band_conservation.py",
+    "sha256": "3454a309c73093bf7a469fcc21e3efa9b791d1410a7167e23b843a46fdc85e06",
+    "mode": "optimizer-refusal-verify_groth_levy_scalar_dynamics_verify_gauge_free_low_band_conservation-O",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_levy_scalar_dynamics_verify_gauge_free_low_band_conservation.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2614",
+    "path": "computations/verification/verify_groth_levy_scalar_dynamics_verify_gauge_free_low_band_conservation.py",
+    "sha256": "3454a309c73093bf7a469fcc21e3efa9b791d1410a7167e23b843a46fdc85e06",
+    "mode": "optimizer-refusal-verify_groth_levy_scalar_dynamics_verify_gauge_free_low_band_conservation-OO",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_levy_scalar_dynamics_verify_gauge_free_low_band_conservation.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2614",
+    "path": "computations/verification/verify_groth_levy_scalar_dynamics_verify_gauge_free_low_band_conservation.py",
+    "sha256": "3454a309c73093bf7a469fcc21e3efa9b791d1410a7167e23b843a46fdc85e06",
+    "mode": "optimizer-refusal-verify_groth_levy_scalar_dynamics_verify_gauge_free_low_band_conservation-env1",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_levy_scalar_dynamics_verify_gauge_free_low_band_conservation.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2614",
+    "path": "computations/verification/verify_groth_levy_scalar_dynamics_verify_gauge_free_low_band_conservation.py",
+    "sha256": "3454a309c73093bf7a469fcc21e3efa9b791d1410a7167e23b843a46fdc85e06",
+    "mode": "optimizer-refusal-verify_groth_levy_scalar_dynamics_verify_gauge_free_low_band_conservation-env2",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_levy_scalar_dynamics_verify_gauge_free_low_band_conservation.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2614",
+    "path": "formalization/Bgs/LevyResolventFinite.lean",
+    "sha256": "0665d89cebc7aa2899adbd1e05501ba4d00acd70ee640efe2ce9231d04446d59",
+    "mode": "lean-warning-error",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'LevyResolventFinite.fraction' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LevyResolventFinite.rate_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LevyResolventFinite.seam_telescope' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LevyResolventFinite.characteristic_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LevyResolventFinite.gamma_tail_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2614",
+    "path": "formalization/Bgs/GaugeFreeGaussianPointwiseFinite.lean",
+    "sha256": "3c9c5acfe021ae0805592990831efe14d37f3bbbd1e383afa4cadf36561ceea1",
+    "mode": "lean-warning-error",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'Bgs.GaugeFreeGaussianPointwiseFinite.harmonicDifference' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.GaugeFreeGaussianPointwiseFinite.shiftedSquares' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.GaugeFreeGaussianPointwiseFinite.completedSquare' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.GaugeFreeGaussianPointwiseFinite.shiftDifference' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2614",
+    "path": "formalization/Bgs/GaugeFreeLowBandConservationFinite.lean",
+    "sha256": "158415b7d2784bccc8b522f92fd6e846e4e2f83d405ab0ac17a3b4cde47132e5",
+    "mode": "lean-warning-error",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'Bgs.GaugeFreeLowBandConservationFinite.squareIncrement' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.GaugeFreeLowBandConservationFinite.minGram' depends on axioms: [propext, Quot.sound]\n'Bgs.GaugeFreeLowBandConservationFinite.divideBandError' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "stderr": ""
+  }
+]

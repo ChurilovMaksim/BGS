@@ -1,0 +1,8 @@
+{
+  "source_sha256": "164a89c79ade65b92967d8e492be10ca154bf91170933babbe5bbffb3171664e",
+  "raw_log_sha256": "b89449e4833b51d5ecc27dd7ffe2d5dbf0142b46c6fd314c129a791ac34c3214",
+  "path_normalization": "Only checkout prefix replaced by <scratch>",
+  "exit": 1,
+  "stderr": "Traceback (most recent call last):\n  File \"<scratch>/int-resume31/levy-dynamics-raw/full/verify_escaped_tag_semigroup_pre_precision.py\", line 38, in <module>\n    req(max_eq<1e-5,'finite rank-one roots')\n  File \"<scratch>/int-resume31/levy-dynamics-raw/full/verify_escaped_tag_semigroup_pre_precision.py\", line 6, in req\n    if not v: raise RuntimeError(msg)\n              ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: finite rank-one roots\n",
+  "scope": "Original preprecision finite solver misses unchanged root tolerance; final exact solver precision improvement passes. Failed check retained and not counted as success."
+}

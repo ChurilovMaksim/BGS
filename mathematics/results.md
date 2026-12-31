@@ -1,5 +1,16 @@
 # Theorem families and their limits
 
+## 2026-12-31: Full arbitrary-density weak Lévy semigroup and joint relaxation, scalar dynamics and retrospective
+
+**BGS-TRACE-2614 (proved):** [Exact central cot-level microscopic Lévy flow, real-shift resolvent and pointwise scalar sine-mixture relaxation with extended raw low-band slope conservation](../mathematics/fixed-map/registration_trace_2614.md). Actual auxiliary finite central cot-level Lévy Markov flow constructed by symmetric truncation and compact-group characters. Unique dimension-first scalar one-ratio fixed-age evolution under exact real-shift resolvent, Abel/Cesaro large-age means and dimension-uniform broad entropy transport. Independent positive Gaussian real-shift with radial half derivative strengthens scalar relaxation to pointwise original component-density Sine-mixture including lost intensity and vacuum. Exact finite quadratic production yields extended raw low-band slope B(t)=B(0) for every fixed microscopic Lévy time (also dimension-first ηt(η)→0; bounded ηt preserves finiteness), even infinite B. No full weak law inferred from scalar ratios, no native initial B/density/stationarity, no pair UI or J2.
+
+**BGS-TRACE-2615 (proved):** [Full strongly weak-continuous fixed-microscopic Lévy semigroup on all stationary finite-mean laws and full late/joint sine-mixture relaxation via invariant escaped tags](../mathematics/fixed-map/registration_trace_2615.md). Genuine finite cot-level Lévy dynamics gives a unique full dimension-first strongly weak-continuous Markov semigroup L_t on all stationary point laws of mean intensity ≤1 (realizability by iid periodic blocks and negligible label edits, fixed-time continuity in initial law). Exact invariant escaped-gauge disintegration over density Λ with L_t P = integral D_λ^-1 S_{λt}(D_λP_λ) dLaw(Λ), including vacuum and lost intensity. Every fixed time preserves original component-density distribution; full dimension-first pointwise large-time relaxation to same-density Sine mixture, hence one full positive-time fixed point forces this mixture. Unit initial component density yields full Sine2 at arbitrary simultaneous N,t_N→∞ without rate or moment UI. More general joint late law is Sine mixture at its own density with exact initial-density Laplace sandwich, NOT unconditional preservation of original varying density under arbitrary joint schedule. J-stationarity on probe algebra alone is not full semigroup invariance, no native density/stationarity or J2.
+
+**BGS-TRACE-2616 (proved):** [Uniform time analyticity and one-ratio-only exact positive-time retrospective injectivity for the microscopic central Lévy flow](../mathematics/fixed-map/registration_trace_2616.md). Uniform finite real-time analyticity of complete one-ratio scalar signed wedge at fixed separated positive radial margins, and exact dimension-first scalar flow injectivity: equality of all one-ratio data at one positive time implies equality of initial one-ratio data. Uses separate one-complex-variable margins and exact PDE/time analytic derivative bounds, not uniform total signed variation. Hence same-density Sine-mixture scalar statistics at a fixed positive time force them already at the original weak limit, conditional on that scalar premise. No full weak-law retrospective injectivity, higher correlations, pair UI or J2; no inference actual native positive-time statistics.
+
+Independent reviews: [evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231](../evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/README.md).
+
+
 ## 2026-12-31: Gauge-free cot-level harmonic scalar stationarity and signed compact clock localization
 
 **BGS-TRACE-2612 (proved):** [Gauge-free cot-level generator on arbitrary realizable rooted laws and exact complete two-hole harmonic mean stationary scalar and pair characterization](../mathematics/fixed-map/registration_trace_2612.md). Exact symmetric cot-level PV gauge removal for positive ratio generator on arbitrary realizable rooted weak laws incl nonunit component density, intensity loss and vacuum; native fixed-design implementation under moment accuracy; no limiting Lévy semigroup implied. Exact finite central rate -2π E|W| and harmonic-mean rate -4π M n/[N(M+n)] for each complete signed two-hole block, with full actual W6 coefficients retained. One-ratio J stationarity forces exact scalar means Z=(b² L(2a)-a² L(2b))/(b²-a²) corresponding to Sine-density mixture. Pair measure identification when EΛ² finite; all product J stationarity conditions on component-intensity tag, not full ergodic decomposition, and permits conditional pair conclusion without global second moment. Optional convex density bound requires bounded curvature as explicitly clarified (Laplace sufficient). No actual native J-stationarity, no higher-order weak Sine conclusion and no prelimit pair UI/J2.
@@ -2113,7 +2124,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2550 registered claims: 2479 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2553 registered claims: 2482 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -2280,7 +2291,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (2440 claims)
+### TRACE family (2443 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -4724,5 +4735,8 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2611` | **PROVED** | Stationarity under a single commuting finite phase probability mixture accumulating at identity forces the full unit-density weak Sine2 law |
 | `BGS-TRACE-2612` | **PROVED** | Gauge-free cot-level generator on arbitrary realizable rooted laws and exact complete two-hole harmonic mean stationary scalar and pair characterization |
 | `BGS-TRACE-2613` | **PROVED** | Exact signed compact complementary-clock localization of the complete microscopic Lévy equation for every original finite spectrum |
+| `BGS-TRACE-2614` | **PROVED** | Exact central cot-level microscopic Lévy flow, real-shift resolvent and pointwise scalar sine-mixture relaxation with extended raw low-band slope conservation |
+| `BGS-TRACE-2615` | **PROVED** | Full strongly weak-continuous fixed-microscopic Lévy semigroup on all stationary finite-mean laws and full late/joint sine-mixture relaxation via invariant escaped tags |
+| `BGS-TRACE-2616` | **PROVED** | Uniform time analyticity and one-ratio-only exact positive-time retrospective injectivity for the microscopic central Lévy flow |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
