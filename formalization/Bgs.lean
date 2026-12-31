@@ -1783,3 +1783,6 @@ import Bgs.CommonMemoryCutFinite
 import Bgs.NativeBroadAffineProperPeriodFinite
 import Bgs.PhysicalZeroFrequencyDefectFinite
 import Bgs.ForwardPoissonIntensityFinite
+import Bgs.TwoHeightDensityFinite
+import Bgs.ArbitraryDensityHeatFinite
+import Bgs.ComponentIntensityLaplaceFinite

@@ -1,0 +1,53 @@
+{
+  "scope": "Exact original evidence bytes retained. AST-equivalent assert to explicit RuntimeError, optimizer refusal, no change in mathematical predicates; no changed mathematical predicate or numerical computation.",
+  "adaptations": [
+    {
+      "original": "evidence/research/grothendieck_full_heat_relaxation_2607_2608_20261231/originals/unit-heat-relaxation-1-verify_two_height_free_density_pin.py.txt",
+      "original_sha256": "a80361a52dce704c9a8e8b28c955e319427c196d6dc2f84967d2fc20f6ab4fb8",
+      "maintained": "computations/verification/verify_groth_unit_heat_relaxation_verify_two_height_free_density_pin.py",
+      "maintained_sha256": "0b180a7ab6155046e2d96c8d29436043539da6ab18debdf3de6d13b5160e3d51",
+      "changes": [
+        {
+          "kind": "assert_AST_to_explicit_runtime_error",
+          "count": 6
+        },
+        {
+          "kind": "optimizer_refusal_preserved"
+        }
+      ],
+      "source_path": "int-resume31/relax-raw/verify_two_height_free_density_pin.py"
+    },
+    {
+      "original": "evidence/research/grothendieck_full_heat_relaxation_2607_2608_20261231/originals/arbitrary-heat-relaxation-1-verify_arbitrary_density_heat_scaling.py.txt",
+      "original_sha256": "c0a29dfe49a8fb0561fd8dbc23adbcf2d2defd836fd45631ff40e8c45dad8cea",
+      "maintained": "computations/verification/verify_groth_arbitrary_heat_relaxation_verify_arbitrary_density_heat_scaling.py",
+      "maintained_sha256": "aadc6ca24ff9b424fddf58b1e345d93eefd4154b4664db4055273972ff3ca94e",
+      "changes": [
+        {
+          "kind": "assert_AST_to_explicit_runtime_error",
+          "count": 3
+        },
+        {
+          "kind": "optimizer_refusal"
+        }
+      ],
+      "source_path": "int-resume31/relax-raw/verify_arbitrary_density_heat_scaling.py"
+    },
+    {
+      "original": "evidence/research/grothendieck_full_heat_relaxation_2607_2608_20261231/originals/arbitrary-heat-relaxation-1-verify_component_density_laplace_independent.py.txt",
+      "original_sha256": "1917cfbc36bc69f7f953f2c381bb03b112c678603c2b83333d80bb578872e99a",
+      "maintained": "computations/verification/verify_groth_arbitrary_heat_relaxation_verify_component_density_laplace_independent.py",
+      "maintained_sha256": "4c16c54ef598cfa2e8597457643407d19f903d093fbb547f7a9fe4ae31168047",
+      "changes": [
+        {
+          "kind": "assert_AST_to_explicit_runtime_error",
+          "count": 3
+        },
+        {
+          "kind": "optimizer_refusal"
+        }
+      ],
+      "source_path": "int-resume31/relax-raw/verify_component_density_laplace_independent.py"
+    }
+  ]
+}

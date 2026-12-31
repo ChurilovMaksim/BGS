@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "9f99c01832fc3f6236b1066027073732b1fef948",
+  "source_blob_sha": "c2dd7ba9c3faf55d671fae74ef107159ec548f8e",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -102953,6 +102953,108 @@
         "evidence": 19,
         "verifiers": 1,
         "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261231"
+    },
+    {
+      "id": "BGS-TRACE-2607",
+      "title": "Full large fixed microscopic circular Dyson heat relaxation to Sine2 at unit component density",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For every realizable stationary rooted weak point-process law with unit component intensity, full T_s weak convergence to Sine2 as s→∞ in iterated dimension-first large fixed microscopic age. Exact positive broad Cauchy L1 and two-height pin of the endogenous free density via Lipschitz target map, then dimension diagonalization and genuine joint-age mixture theorem. No initial second-count, spectral-ramp or mesoscopic-regularity hypotheses. Unique invariant within realizable unit-density class. No arbitrary joint rate, actual native component density, native stationarity or original J2.",
+      "evidence": [
+        "evidence/research/grothendieck_full_heat_relaxation_2607_2608_20261231/MANIFEST.json",
+        "evidence/research/grothendieck_full_heat_relaxation_2607_2608_20261231/finite_replay.json",
+        "evidence/research/grothendieck_full_heat_relaxation_2607_2608_20261231/canonical_render.json",
+        "evidence/research/grothendieck_full_heat_relaxation_2607_2608_20261231/README.md",
+        "evidence/research/grothendieck_full_heat_relaxation_2607_2608_20261231/verifier_adaptations.json",
+        "evidence/research/grothendieck_full_heat_relaxation_2607_2608_20261231/adverse_replay.json",
+        "evidence/research/grothendieck_full_heat_relaxation_2607_2608_20261231/originals/unit-heat-relaxation-1-TwoHeightDensityFinite.lean.txt",
+        "evidence/research/grothendieck_full_heat_relaxation_2607_2608_20261231/originals/unit-heat-relaxation-1-TwoHeightDensityFinite.log.txt",
+        "evidence/research/grothendieck_full_heat_relaxation_2607_2608_20261231/originals/unit-heat-relaxation-1-full_large_fixed_microscopic_heat_relaxation_unit_component_density.md.txt",
+        "evidence/research/grothendieck_full_heat_relaxation_2607_2608_20261231/originals/unit-heat-relaxation-1-independent_analytic_audit.md.txt",
+        "evidence/research/grothendieck_full_heat_relaxation_2607_2608_20261231/originals/unit-heat-relaxation-1-manifest.json",
+        "evidence/research/grothendieck_full_heat_relaxation_2607_2608_20261231/originals/unit-heat-relaxation-1-replay_two_height_free_density_pin.json.txt",
+        "evidence/research/grothendieck_full_heat_relaxation_2607_2608_20261231/originals/unit-heat-relaxation-1-verify_two_height_free_density_pin.py.txt",
+        "evidence/research/grothendieck_full_heat_relaxation_2607_2608_20261231/reviews/unit-heat-relaxation-independent_analytic_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_groth_unit_heat_relaxation_verify_two_height_free_density_pin.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/TwoHeightDensityFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 14,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261231"
+    },
+    {
+      "id": "BGS-TRACE-2608",
+      "title": "Exact preservation of the complete ergodic-intensity distribution and full large-fixed microscopic Dyson relaxation to the corresponding sine mixture",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Every realizable stationary rooted law of finite mean intensity ≤1 including lost input density: all fixed microscopic times preserve the whole distribution of conditional component intensity Λ via a bounded generator Laplace comparison with C_D b/H, and the dimension-first large-fixed-time full weak law tends to the mixture of Sine_λ with mixing law Λ, including vacuum. Exact component Gaussian scaling and bounded disintegration, no uniform rate in λ needed. Invariant realizable laws exactly these sine mixtures, even invariance at one positive time suffices. No complete ergodic decomposition preservation, arbitrary joint-age rate, native density or stationarity, or J2.",
+      "evidence": [
+        "evidence/research/grothendieck_full_heat_relaxation_2607_2608_20261231/MANIFEST.json",
+        "evidence/research/grothendieck_full_heat_relaxation_2607_2608_20261231/finite_replay.json",
+        "evidence/research/grothendieck_full_heat_relaxation_2607_2608_20261231/canonical_render.json",
+        "evidence/research/grothendieck_full_heat_relaxation_2607_2608_20261231/README.md",
+        "evidence/research/grothendieck_full_heat_relaxation_2607_2608_20261231/verifier_adaptations.json",
+        "evidence/research/grothendieck_full_heat_relaxation_2607_2608_20261231/adverse_replay.json",
+        "evidence/research/grothendieck_full_heat_relaxation_2607_2608_20261231/originals/arbitrary-heat-relaxation-1-ArbitraryDensityHeatFinite.lean.txt",
+        "evidence/research/grothendieck_full_heat_relaxation_2607_2608_20261231/originals/arbitrary-heat-relaxation-1-ArbitraryDensityHeatFinite.log.txt",
+        "evidence/research/grothendieck_full_heat_relaxation_2607_2608_20261231/originals/arbitrary-heat-relaxation-1-ComponentIntensityLaplaceFinite.initial-linter.log.txt",
+        "evidence/research/grothendieck_full_heat_relaxation_2607_2608_20261231/originals/arbitrary-heat-relaxation-1-ComponentIntensityLaplaceFinite.lean.txt",
+        "evidence/research/grothendieck_full_heat_relaxation_2607_2608_20261231/originals/arbitrary-heat-relaxation-1-ComponentIntensityLaplaceFinite.log.txt",
+        "evidence/research/grothendieck_full_heat_relaxation_2607_2608_20261231/originals/arbitrary-heat-relaxation-1-arbitrary_component_density_full_heat_relaxation.md.txt",
+        "evidence/research/grothendieck_full_heat_relaxation_2607_2608_20261231/originals/arbitrary-heat-relaxation-1-forward_component_intensity_distribution_preservation.md.txt",
+        "evidence/research/grothendieck_full_heat_relaxation_2607_2608_20261231/originals/arbitrary-heat-relaxation-1-independent_component_intensity_distribution_audit.md.txt",
+        "evidence/research/grothendieck_full_heat_relaxation_2607_2608_20261231/originals/arbitrary-heat-relaxation-1-manifest.json",
+        "evidence/research/grothendieck_full_heat_relaxation_2607_2608_20261231/originals/arbitrary-heat-relaxation-1-replay_arbitrary_density_heat_scaling.json.txt",
+        "evidence/research/grothendieck_full_heat_relaxation_2607_2608_20261231/originals/arbitrary-heat-relaxation-1-replay_component_density_laplace_independent.json.txt",
+        "evidence/research/grothendieck_full_heat_relaxation_2607_2608_20261231/originals/arbitrary-heat-relaxation-1-verify_arbitrary_density_heat_scaling.py.txt",
+        "evidence/research/grothendieck_full_heat_relaxation_2607_2608_20261231/originals/arbitrary-heat-relaxation-1-verify_component_density_laplace_independent.py.txt",
+        "evidence/research/grothendieck_full_heat_relaxation_2607_2608_20261231/reviews/arbitrary-heat-relaxation-independent_component_intensity_distribution_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_groth_arbitrary_heat_relaxation_verify_arbitrary_density_heat_scaling.py",
+        "computations/verification/verify_groth_arbitrary_heat_relaxation_verify_component_density_laplace_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/ArbitraryDensityHeatFinite.lean",
+        "formalization/Bgs/ComponentIntensityLaplaceFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 20,
+        "verifiers": 2,
+        "formalization": 2
       },
       "methods": [
         "analytic_proof",

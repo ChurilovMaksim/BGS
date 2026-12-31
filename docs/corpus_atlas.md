@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**3677 maintained proof notes; 10 topic views; 2543 core claim IDs.**
+**3682 maintained proof notes; 10 topic views; 2545 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 2472 |
+| proved | 2474 |
 | refuted | 1 |
 | verification-pending | 4 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 3475 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 3480 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -90,6 +90,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Analytic de-averaging from a separated scalar coupling ensemble to every pin](../mathematics/fixed-map/analytic_physical_ergodic_mixture_pin.md) | Consult proof and full ledger |
 | [One remote positive experiment pins both an ergodic weak law and its unbounded energy](../mathematics/fixed-map/analytic_single_exterior_positive_energy_pin.md) | Consult proof and full ledger |
 | [Cross-result: one annealed count-information test transfers the actual canonical pin](../mathematics/fixed-map/annealed_pair_bridge.md) | Consult proof and full ledger |
+| [Full large-fixed microscopic Dyson relaxation to the sine mixture at the original conditional intensity](../mathematics/fixed-map/arbitrary_component_density_full_heat_relaxation.md) | Consult proof and full ledger |
 | [BGS-F continuation: scoped integration of the November packet](../mathematics/fixed-map/archive_continuation/README.md) | Consult proof and full ledger |
 | [Once-counted path pairs above half alignment](../mathematics/fixed-map/archive_continuation/alignment/README.md) | `BGS-TRACE-356` (proved) |
 | [Fixed-time contact inputs for the alignment proof](../mathematics/fixed-map/archive_continuation/contacts/README.md) | Consult proof and full ledger |
@@ -312,6 +313,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A return-phase rearrangement for finite spectral voids](../mathematics/fixed-map/folded_return_void_20261129.md) | Consult proof and full ledger |
 | [Folded support–rank entropy for centered hyperbolic toral carries](../mathematics/fixed-map/folded_support_rank_entropy.md) | `BGS-TRACE-1876` (proved) |
 | [An exact good-place norm readout from a block of Laurent form factors](../mathematics/fixed-map/form_factor_valuation_norm.md) | Consult proof and full ledger |
+| [The rooted microscopic Dyson weak semigroup preserves the complete ergodic-intensity distribution](../mathematics/fixed-map/forward_component_intensity_distribution_preservation.md) | Consult proof and full ledger |
 | [Forward count-moment UI under microscopic circular Dyson heat by convex Poisson entropy](../mathematics/fixed-map/forward_poisson_convex_ui.md) | Consult proof and full ledger |
 | [Exact generator binding for the forward Poisson convex UI companion](../mathematics/fixed-map/forward_poisson_ui_generator_binding.md) | Consult proof and full ledger |
 | [Intensity is preserved by the rooted fixed-microscopic weak semigroup](../mathematics/fixed-map/forward_semigroup_intensity_preservation.md) | Consult proof and full ledger |
@@ -340,6 +342,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Exact arithmetic rank transfer and its growth in every coprime odd dimension](../mathematics/fixed-map/frozen_transcendence_rank_transfer.md) | `BGS-TRACE-382` (proved) |
 | [Unique exact readout of the certified spectrum from intensities alone](../mathematics/fixed-map/frozen_unique_intensity_readout.md) | `BGS-TRACE-386` (proved) |
 | [Full spectrum of the index-two integral Weyl cover](../mathematics/fixed-map/full_index_two_cover_and_companion_20261129.md) | Consult proof and full ledger |
+| [Large fixed microscopic Dyson heat relaxes every realizable unit-component-density rooted law to Sine2](../mathematics/fixed-map/full_large_fixed_microscopic_heat_relaxation_unit_component_density.md) | Consult proof and full ledger |
 | [Complete finite multi-ratio heat contraction by a one-shore Cauchy frame; uniform gauged Hardy control](../mathematics/fixed-map/full_ratio_one_shore_cauchy_frame_and_gauged_heat_control.md) | Consult proof and full ledger |
 | [What finite-time signed Weyl data can, and cannot, decide about a microscopic spectrum](../mathematics/fixed-map/full_weyl_word_rounding_and_resolution.md) | `BGS-TRACE-411` (proved) |
 | [Ad-unitary scattering obstruction with exact identical delay metrics and distinct charge phases](../mathematics/fixed-map/gap_operator_exact_identical_scattering_delay_metric_nonidentical_canonical_laws.md) | `BGS-TRACE-1326` (proved) |
@@ -3407,6 +3410,8 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [BGS-TRACE-2604: Full native sharp broad difference escape with three genuine legs and every affine proper-period signed stratum of coindex at least three](../mathematics/fixed-map/registration_trace_2604.md) | `BGS-TRACE-2604` (proved) |
 | [BGS-TRACE-2605: Sharp zero-frequency compressibility separates ergodic density mixing from every hidden local-pair diffraction defect](../mathematics/fixed-map/registration_trace_2605.md) | `BGS-TRACE-2605` (proved) |
 | [BGS-TRACE-2606: Rooted fixed microscopic Dyson heat preserves every initial intensity and propagates same-order count uniform integrability](../mathematics/fixed-map/registration_trace_2606.md) | `BGS-TRACE-2606` (proved) |
+| [BGS-TRACE-2607: Full large fixed microscopic circular Dyson heat relaxation to Sine2 at unit component density](../mathematics/fixed-map/registration_trace_2607.md) | `BGS-TRACE-2607` (proved) |
+| [BGS-TRACE-2608: Exact preservation of the complete ergodic-intensity distribution and full large-fixed microscopic Dyson relaxation to the corresponding sine mixture](../mathematics/fixed-map/registration_trace_2608.md) | `BGS-TRACE-2608` (proved) |
 | [Finite-jet interpolation at the literal map: all prescribed short trace data can survive](../mathematics/fixed-map/relative_primitive_actions_preserve_native_jets_20261211.md) | `BGS-TRACE-493` (proved) |
 | [Residual-125 packets and uniform second-order splitting](../mathematics/fixed-map/residual125_uniform_splitting.md) | Consult proof and full ledger |
 | [Residual-25 affine-return discriminator](../mathematics/fixed-map/residual25_affine_dictionary.md) | Consult proof and full ledger |

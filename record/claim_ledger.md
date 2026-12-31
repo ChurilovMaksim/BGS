@@ -1,5 +1,14 @@
 # Claim ledger
 
+## 2026-12-31: General weak Dyson heat relaxation and complete component-density conservation
+
+**BGS-TRACE-2607 (proved):** [Full large fixed microscopic circular Dyson heat relaxation to Sine2 at unit component density](../mathematics/fixed-map/registration_trace_2607.md). For every realizable stationary rooted weak point-process law with unit component intensity, full T_s weak convergence to Sine2 as s→∞ in iterated dimension-first large fixed microscopic age. Exact positive broad Cauchy L1 and two-height pin of the endogenous free density via Lipschitz target map, then dimension diagonalization and genuine joint-age mixture theorem. No initial second-count, spectral-ramp or mesoscopic-regularity hypotheses. Unique invariant within realizable unit-density class. No arbitrary joint rate, actual native component density, native stationarity or original J2.
+
+**BGS-TRACE-2608 (proved):** [Exact preservation of the complete ergodic-intensity distribution and full large-fixed microscopic Dyson relaxation to the corresponding sine mixture](../mathematics/fixed-map/registration_trace_2608.md). Every realizable stationary rooted law of finite mean intensity ≤1 including lost input density: all fixed microscopic times preserve the whole distribution of conditional component intensity Λ via a bounded generator Laplace comparison with C_D b/H, and the dimension-first large-fixed-time full weak law tends to the mixture of Sine_λ with mixing law Λ, including vacuum. Exact component Gaussian scaling and bounded disintegration, no uniform rate in λ needed. Invariant realizable laws exactly these sine mixtures, even invariance at one positive time suffices. No complete ergodic decomposition preservation, arbitrary joint-age rate, native density or stationarity, or J2.
+
+Independent reviews: [evidence/research/grothendieck_full_heat_relaxation_2607_2608_20261231](../evidence/research/grothendieck_full_heat_relaxation_2607_2608_20261231/README.md).
+
+
 ## 2026-12-31: Recovered affine proper-period selection, zero-frequency compressibility, forward intensity
 
 **BGS-TRACE-2604 (proved):** [Full native sharp broad difference escape with three genuine legs and every affine proper-period signed stratum of coindex at least three](../mathematics/fixed-map/registration_trace_2604.md). Literal N=41^n, original sharp fixed-width difference projector, three or more Weyl tapes and at least one traceless leg, exact comparison first-edge orbit. Complete native signed affine displacement cosets of every coindex k>=3 negligible with uniform exp(-c m/(log^3 N log log N)); proper dynamical period exact strata and distinct-primitive excision included. At odd m every nonzero proper-period displacement is deleted as a signed sum; at even m genuine half-period and full-period remain. Not absolute per-displacement suppression at bounded coindex, no unrestricted full-period estimate or canonical J2.
