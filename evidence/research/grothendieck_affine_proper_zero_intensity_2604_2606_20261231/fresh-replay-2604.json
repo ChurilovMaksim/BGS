@@ -1,0 +1,82 @@
+[
+  {
+    "claim": "BGS-TRACE-2604",
+    "path": "computations/verification/verify_groth_affine_proper_verify_native_broad_affine_proper_period_independent.py",
+    "sha256": "13674a76a02ddfd7bfb913186e155ac1261eccf0ae3423fba209c4221062dfb6",
+    "mode": "positive-normal-verify_groth_affine_proper_verify_native_broad_affine_proper_period_independent",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\"status\": \"PASS\", \"affine_cases\": 480, \"selected\": 240, \"unselected\": 240, \"wrong_missing_reference_carry_detected\": 240, \"max_each_step_reference_carry\": 3, \"row_column_cases\": 48, \"max_word_expansion_error\": 9.06026125685469e-17, \"impulse_stack_cases\": 72, \"max_impulse_bound_ratio\": 0.7273073117784162, \"scope\": \"Independent exact rational affine winding and real periodic fold tests; generic finite tensor loss-control arithmetic, not a physical asymptotic simulation.\"}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2604",
+    "path": "computations/verification/verify_groth_affine_proper_verify_native_broad_affine_proper_period_independent.py",
+    "sha256": "13674a76a02ddfd7bfb913186e155ac1261eccf0ae3423fba209c4221062dfb6",
+    "mode": "positive-repeat-verify_groth_affine_proper_verify_native_broad_affine_proper_period_independent",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\"status\": \"PASS\", \"affine_cases\": 480, \"selected\": 240, \"unselected\": 240, \"wrong_missing_reference_carry_detected\": 240, \"max_each_step_reference_carry\": 3, \"row_column_cases\": 48, \"max_word_expansion_error\": 9.06026125685469e-17, \"impulse_stack_cases\": 72, \"max_impulse_bound_ratio\": 0.7273073117784162, \"scope\": \"Independent exact rational affine winding and real periodic fold tests; generic finite tensor loss-control arithmetic, not a physical asymptotic simulation.\"}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2604",
+    "path": "evidence/research/grothendieck_affine_proper_zero_intensity_2604_2606_20261231/originals/affine-proper-1-verify_native_broad_affine_proper_period_independent.py.txt",
+    "sha256": "a2ecd33fb5c611cba9f888f0c07d0712c6647c39cd5635d73be48f3b1281ff6a",
+    "mode": "original-normal-verify_groth_affine_proper_verify_native_broad_affine_proper_period_independent",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\"status\": \"PASS\", \"affine_cases\": 480, \"selected\": 240, \"unselected\": 240, \"wrong_missing_reference_carry_detected\": 240, \"max_each_step_reference_carry\": 3, \"row_column_cases\": 48, \"max_word_expansion_error\": 9.06026125685469e-17, \"impulse_stack_cases\": 72, \"max_impulse_bound_ratio\": 0.7273073117784162, \"scope\": \"Independent exact rational affine winding and real periodic fold tests; generic finite tensor loss-control arithmetic, not a physical asymptotic simulation.\"}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2604",
+    "path": "computations/verification/verify_groth_affine_proper_verify_native_broad_affine_proper_period_independent.py",
+    "sha256": "13674a76a02ddfd7bfb913186e155ac1261eccf0ae3423fba209c4221062dfb6",
+    "mode": "optimizer-refusal-verify_groth_affine_proper_verify_native_broad_affine_proper_period_independent-O",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_affine_proper_verify_native_broad_affine_proper_period_independent.py\", line 5, in <module>\n    raise RuntimeError('run without optimization')\nRuntimeError: run without optimization\n"
+  },
+  {
+    "claim": "BGS-TRACE-2604",
+    "path": "computations/verification/verify_groth_affine_proper_verify_native_broad_affine_proper_period_independent.py",
+    "sha256": "13674a76a02ddfd7bfb913186e155ac1261eccf0ae3423fba209c4221062dfb6",
+    "mode": "optimizer-refusal-verify_groth_affine_proper_verify_native_broad_affine_proper_period_independent-OO",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_affine_proper_verify_native_broad_affine_proper_period_independent.py\", line 5, in <module>\n    raise RuntimeError('run without optimization')\nRuntimeError: run without optimization\n"
+  },
+  {
+    "claim": "BGS-TRACE-2604",
+    "path": "computations/verification/verify_groth_affine_proper_verify_native_broad_affine_proper_period_independent.py",
+    "sha256": "13674a76a02ddfd7bfb913186e155ac1261eccf0ae3423fba209c4221062dfb6",
+    "mode": "optimizer-refusal-verify_groth_affine_proper_verify_native_broad_affine_proper_period_independent-env1",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_affine_proper_verify_native_broad_affine_proper_period_independent.py\", line 5, in <module>\n    raise RuntimeError('run without optimization')\nRuntimeError: run without optimization\n"
+  },
+  {
+    "claim": "BGS-TRACE-2604",
+    "path": "computations/verification/verify_groth_affine_proper_verify_native_broad_affine_proper_period_independent.py",
+    "sha256": "13674a76a02ddfd7bfb913186e155ac1261eccf0ae3423fba209c4221062dfb6",
+    "mode": "optimizer-refusal-verify_groth_affine_proper_verify_native_broad_affine_proper_period_independent-env2",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_affine_proper_verify_native_broad_affine_proper_period_independent.py\", line 5, in <module>\n    raise RuntimeError('run without optimization')\nRuntimeError: run without optimization\n"
+  },
+  {
+    "claim": "BGS-TRACE-2604",
+    "path": "formalization/Bgs/NativeBroadAffineProperPeriodFinite.lean",
+    "sha256": "f0efea6dae052b7de878de8856f4e38b747551948b4a69ef2d5fe086dbde0cb1",
+    "mode": "lean-warning-error",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'Bgs.NativeBroadAffineProperPeriodFinite.affineCenterCorrection' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeBroadAffineProperPeriodFinite.differenceRecurrence' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeBroadAffineProperPeriodFinite.commonSeamShift' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeBroadAffineProperPeriodFinite.tensorTelescopingCount' does not depend on any axioms\n'Bgs.NativeBroadAffineProperPeriodFinite.apertureSlack' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeBroadAffineProperPeriodFinite.halfPeriodOnly' depends on axioms: [propext, Quot.sound]\n",
+    "stderr": ""
+  }
+]

@@ -1,0 +1,15 @@
+import os,sys,subprocess,pathlib,tempfile,hashlib,json
+R=pathlib.Path('repo').resolve();q=json.load(open('next_meta_2604.json')); E=R/q['E'];D=R/'computations/verification';env={**os.environ,'OPENBLAS_NUM_THREADS':'1','OMP_NUM_THREADS':'1','PYTHONOPTIMIZE':'0','PYTHONDONTWRITEBYTECODE':'1'}
+mutants=[
+('omit-translated-reference-carries','verify_groth_affine_proper_verify_native_broad_affine_proper_period_independent.py','bar = [sub(n, b) for n, b in zip(ns, bs)]','bar = ns','affine congruence iff all integer differences'),
+('erase-temporal-word-normalization','verify_groth_affine_proper_verify_native_broad_affine_proper_period_independent.py','total += np.kron(np.kron(x, y), z)','total += 2*np.kron(np.kron(x, y), z)','exact row-column spectator-factor bound'),
+('zero-mode-missing-conjugate','verify_groth_zero_budget_verify_physical_zero_frequency_defect.py','four = 1 + 2 * sum','four = 1 + sum','original finite predicate failed'),
+('entropy-missing-convex-subtraction','verify_groth_forward_intensity_verify_forward_heat_intensity_ui_independent.py','psip = (p - 1) * X ** p','psip = p * X ** p','convex Poisson entropy drift sign'),
+('wrong-Gaussian-time-rescaling','verify_groth_forward_intensity_verify_forward_heat_intensity_ui_independent.py','b = np.linalg.eigvalsh(np.diag(lam * x) + lam * G)','b = np.linalg.eigvalsh(np.diag(lam * x) + lam**2 * G)','exact static Gaussian intensity scaling')]
+rec=[]
+for tag,filename,before,after,diag in mutants:
+ p=D/filename;b=p.read_bytes();s=b.decode();assert s.count(before)==1,(filename,before);mut=s.replace(before,after);compile(mut,'<mutation>','exec')
+ with tempfile.TemporaryDirectory() as d:
+  pp=pathlib.Path(d)/filename;pp.write_text(mut); r=subprocess.run([sys.executable,str(pp)],cwd=R,env=env,capture_output=True,timeout=600)
+ txt=(r.stdout+r.stderr).decode(errors='replace');assert r.returncode!=0 and diag in txt and 'SyntaxError' not in txt and 'ModuleNotFoundError' not in txt and 'Verification requires assertions' not in txt, (tag,r.returncode,txt[-1500:]); rec.append(dict(tag=tag,path=p.relative_to(R).as_posix(),original_sha256=hashlib.sha256(b).hexdigest(),mutant_sha256=hashlib.sha256(mut.encode()).hexdigest(),old=before,new=after,expected_failure=diag,returncode=r.returncode,output_tail=txt[-400:],status='PASS'));print(tag,'counterexample detected',flush=True)
+(E/'adverse_replay.json').write_text(json.dumps(dict(scope='Fresh independently selected false scientific mutations rejected at substantive finite checks; these are finite guards only.',results=rec),ensure_ascii=False,indent=2)+'\n')

@@ -1,0 +1,65 @@
+{
+  "scope": "Fresh independently selected false scientific mutations rejected at substantive finite checks; these are finite guards only.",
+  "results": [
+    {
+      "tag": "omit-translated-reference-carries",
+      "path": "computations/verification/verify_groth_affine_proper_verify_native_broad_affine_proper_period_independent.py",
+      "original_sha256": "13674a76a02ddfd7bfb913186e155ac1261eccf0ae3423fba209c4221062dfb6",
+      "mutant_sha256": "0f583d8054cece7e5ecf1b37f8229bd6a41df9595edfc4f37dd420c3fae3777b",
+      "old": "bar = [sub(n, b) for n, b in zip(ns, bs)]",
+      "new": "bar = ns",
+      "expected_failure": "affine congruence iff all integer differences",
+      "returncode": 1,
+      "output_tail": "r_verify_native_broad_affine_proper_period_independent.py\", line 104, in <module>\n    require(all((integ(v) for v in r)) == expected, 'affine congruence iff all integer differences')\n  File \"/tmp/tmpljop6v_z/verify_groth_affine_proper_verify_native_broad_affine_proper_period_independent.py\", line 9, in require\n    raise RuntimeError(msg)\nRuntimeError: affine congruence iff all integer differences\n",
+      "status": "PASS"
+    },
+    {
+      "tag": "erase-temporal-word-normalization",
+      "path": "computations/verification/verify_groth_affine_proper_verify_native_broad_affine_proper_period_independent.py",
+      "original_sha256": "13674a76a02ddfd7bfb913186e155ac1261eccf0ae3423fba209c4221062dfb6",
+      "mutant_sha256": "9ec1038e6653770884bc83fe4264776cc1713eb1878df7eda6f6aebec5f1a087",
+      "old": "total += np.kron(np.kron(x, y), z)",
+      "new": "total += 2*np.kron(np.kron(x, y), z)",
+      "expected_failure": "exact row-column spectator-factor bound",
+      "returncode": 1,
+      "output_tail": "ine 170, in <module>\n    require(op(total - direct) < 3e-12 and op(col) <= 1 + 3e-12 and (op(row) <= 1 + 3e-12) and (op(direct) <= maxC + 3e-12), 'exact row-column spectator-factor bound')\n  File \"/tmp/tmpljjrg6g0/verify_groth_affine_proper_verify_native_broad_affine_proper_period_independent.py\", line 9, in require\n    raise RuntimeError(msg)\nRuntimeError: exact row-column spectator-factor bound\n",
+      "status": "PASS"
+    },
+    {
+      "tag": "zero-mode-missing-conjugate",
+      "path": "computations/verification/verify_groth_zero_budget_verify_physical_zero_frequency_defect.py",
+      "original_sha256": "384509d4d9ad81a8187291e8781620cc5a3dbaf303c13cc5c209743c02dd9c90",
+      "mutant_sha256": "90810df952c25abf574b72168ffbecd6b16d9f215f057ae171fbfa0d104da058",
+      "old": "four = 1 + 2 * sum",
+      "new": "four = 1 + sum",
+      "expected_failure": "original finite predicate failed",
+      "returncode": 1,
+      "output_tail": "8/verify_groth_zero_budget_verify_physical_zero_frequency_defect.py\", line 62, in <module>\n    print(json.dumps(run(), sort_keys=True))\n                     ^^^^^\n  File \"/tmp/tmp12rdolr8/verify_groth_zero_budget_verify_physical_zero_frequency_defect.py\", line 23, in run\n    raise RuntimeError('original finite predicate failed at line 24')\nRuntimeError: original finite predicate failed at line 24\n",
+      "status": "PASS"
+    },
+    {
+      "tag": "entropy-missing-convex-subtraction",
+      "path": "computations/verification/verify_groth_forward_intensity_verify_forward_heat_intensity_ui_independent.py",
+      "original_sha256": "676d72b0bcb4ec511e4a4d1ef69223f378d9019f937edac4be7ed32ebfac121e",
+      "mutant_sha256": "c654da1215c36b572bd644aef393c7accffdc0ade6244a53d87c523f8bb4c557",
+      "old": "psip = (p - 1) * X ** p",
+      "new": "psip = p * X ** p",
+      "expected_failure": "convex Poisson entropy drift sign",
+      "returncode": 1,
+      "output_tail": " < 2e-12 and R <= 1e-10, ('convex Poisson entropy drift sign', n, h, p, e, L, R))\n  File \"/tmp/tmpv8nxhj7_/verify_groth_forward_intensity_verify_forward_heat_intensity_ui_independent.py\", line 8, in require\n    raise RuntimeError(msg)\nRuntimeError: ('convex Poisson entropy drift sign', 3, 1.5, 1.3, np.float64(0.27473114375865965), np.float64(-0.14706442932869812), np.float64(-0.6372791937576932))\n",
+      "status": "PASS"
+    },
+    {
+      "tag": "wrong-Gaussian-time-rescaling",
+      "path": "computations/verification/verify_groth_forward_intensity_verify_forward_heat_intensity_ui_independent.py",
+      "original_sha256": "676d72b0bcb4ec511e4a4d1ef69223f378d9019f937edac4be7ed32ebfac121e",
+      "mutant_sha256": "1aae5dc0c1046cd736fc4486e907300e6b982271a890c85d6ffdd733cb149ceb",
+      "old": "b = np.linalg.eigvalsh(np.diag(lam * x) + lam * G)",
+      "new": "b = np.linalg.eigvalsh(np.diag(lam * x) + lam**2 * G)",
+      "expected_failure": "exact static Gaussian intensity scaling",
+      "returncode": 1,
+      "output_tail": "_heat_intensity_ui_independent.py\", line 55, in <module>\n    require(err < 1e-10 and abs(np.var((lam * G).real) - lam ** 2 * np.var(G.real)) < 1e-09, 'exact static Gaussian intensity scaling')\n  File \"/tmp/tmpfgs7cxbi/verify_groth_forward_intensity_verify_forward_heat_intensity_ui_independent.py\", line 8, in require\n    raise RuntimeError(msg)\nRuntimeError: exact static Gaussian intensity scaling\n",
+      "status": "PASS"
+    }
+  ]
+}

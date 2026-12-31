@@ -1,0 +1,82 @@
+[
+  {
+    "claim": "BGS-TRACE-2606",
+    "path": "computations/verification/verify_groth_forward_intensity_verify_forward_heat_intensity_ui_independent.py",
+    "sha256": "676d72b0bcb4ec511e4a4d1ef69223f378d9019f937edac4be7ed32ebfac121e",
+    "mode": "positive-normal-verify_groth_forward_intensity_verify_forward_heat_intensity_ui_independent",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\"status\": \"PASS\", \"convex_entropy_cases\": 144, \"maximum_normalized_entropy_error\": 9.569953386212685e-15, \"wrong_entropy_factor_detected\": 8253518.00995186, \"radial_Jensen_cases\": 144, \"finite_gaussian_scaling_cases\": 100, \"maximum_scaling_error\": 1.0658141036401503e-14, \"cyclic_motif_edit_cases\": 162, \"scope\": \"Finite entropy drift and scaling controls, not full stochastic convergence or native input UI.\"}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2606",
+    "path": "computations/verification/verify_groth_forward_intensity_verify_forward_heat_intensity_ui_independent.py",
+    "sha256": "676d72b0bcb4ec511e4a4d1ef69223f378d9019f937edac4be7ed32ebfac121e",
+    "mode": "positive-repeat-verify_groth_forward_intensity_verify_forward_heat_intensity_ui_independent",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\"status\": \"PASS\", \"convex_entropy_cases\": 144, \"maximum_normalized_entropy_error\": 9.569953386212685e-15, \"wrong_entropy_factor_detected\": 8253518.00995186, \"radial_Jensen_cases\": 144, \"finite_gaussian_scaling_cases\": 100, \"maximum_scaling_error\": 1.0658141036401503e-14, \"cyclic_motif_edit_cases\": 162, \"scope\": \"Finite entropy drift and scaling controls, not full stochastic convergence or native input UI.\"}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2606",
+    "path": "evidence/research/grothendieck_affine_proper_zero_intensity_2604_2606_20261231/originals/forward-intensity-1-verify_forward_heat_intensity_ui_independent.py.txt",
+    "sha256": "870139ca67f2e8ecd54dcdc4f93b736ed6583085d5207afe627501d34ac0ae9b",
+    "mode": "original-normal-verify_groth_forward_intensity_verify_forward_heat_intensity_ui_independent",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\"status\": \"PASS\", \"convex_entropy_cases\": 144, \"maximum_normalized_entropy_error\": 9.569953386212685e-15, \"wrong_entropy_factor_detected\": 8253518.00995186, \"radial_Jensen_cases\": 144, \"finite_gaussian_scaling_cases\": 100, \"maximum_scaling_error\": 1.0658141036401503e-14, \"cyclic_motif_edit_cases\": 162, \"scope\": \"Finite entropy drift and scaling controls, not full stochastic convergence or native input UI.\"}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2606",
+    "path": "computations/verification/verify_groth_forward_intensity_verify_forward_heat_intensity_ui_independent.py",
+    "sha256": "676d72b0bcb4ec511e4a4d1ef69223f378d9019f937edac4be7ed32ebfac121e",
+    "mode": "optimizer-refusal-verify_groth_forward_intensity_verify_forward_heat_intensity_ui_independent-O",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_forward_intensity_verify_forward_heat_intensity_ui_independent.py\", line 4, in <module>\n    raise RuntimeError('run without optimization')\nRuntimeError: run without optimization\n"
+  },
+  {
+    "claim": "BGS-TRACE-2606",
+    "path": "computations/verification/verify_groth_forward_intensity_verify_forward_heat_intensity_ui_independent.py",
+    "sha256": "676d72b0bcb4ec511e4a4d1ef69223f378d9019f937edac4be7ed32ebfac121e",
+    "mode": "optimizer-refusal-verify_groth_forward_intensity_verify_forward_heat_intensity_ui_independent-OO",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_forward_intensity_verify_forward_heat_intensity_ui_independent.py\", line 4, in <module>\n    raise RuntimeError('run without optimization')\nRuntimeError: run without optimization\n"
+  },
+  {
+    "claim": "BGS-TRACE-2606",
+    "path": "computations/verification/verify_groth_forward_intensity_verify_forward_heat_intensity_ui_independent.py",
+    "sha256": "676d72b0bcb4ec511e4a4d1ef69223f378d9019f937edac4be7ed32ebfac121e",
+    "mode": "optimizer-refusal-verify_groth_forward_intensity_verify_forward_heat_intensity_ui_independent-env1",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_forward_intensity_verify_forward_heat_intensity_ui_independent.py\", line 4, in <module>\n    raise RuntimeError('run without optimization')\nRuntimeError: run without optimization\n"
+  },
+  {
+    "claim": "BGS-TRACE-2606",
+    "path": "computations/verification/verify_groth_forward_intensity_verify_forward_heat_intensity_ui_independent.py",
+    "sha256": "676d72b0bcb4ec511e4a4d1ef69223f378d9019f937edac4be7ed32ebfac121e",
+    "mode": "optimizer-refusal-verify_groth_forward_intensity_verify_forward_heat_intensity_ui_independent-env2",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_forward_intensity_verify_forward_heat_intensity_ui_independent.py\", line 4, in <module>\n    raise RuntimeError('run without optimization')\nRuntimeError: run without optimization\n"
+  },
+  {
+    "claim": "BGS-TRACE-2606",
+    "path": "formalization/Bgs/ForwardPoissonIntensityFinite.lean",
+    "sha256": "6594ae07e890bddae37d519efbe8edfd1587385aa51b985075ad57b06b7b0dc4",
+    "mode": "lean-warning-error",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'Bgs.ForwardPoissonIntensityFinite.entropySquareDerivative' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.ForwardPoissonIntensityFinite.entropyCubicDerivative' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.ForwardPoissonIntensityFinite.tailCutoffSquareBound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.ForwardPoissonIntensityFinite.intensityWeightScaling' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.ForwardPoissonIntensityFinite.intensityMixtureTwo' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.ForwardPoissonIntensityFinite.changedLabelsUnionBound' does not depend on any axioms\n",
+    "stderr": ""
+  }
+]

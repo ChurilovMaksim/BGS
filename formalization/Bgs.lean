@@ -1775,3 +1775,17 @@ import Bgs.NativeTropicalInverseSecularFinite
 import Bgs.PhysicalConcaveOrderTranslationFinite
 import Bgs.PhysicalKickTorusIntensityTomographyFinite
 import Bgs.PhysicalPostPressureGroundStateFinite
+import Bgs.SubordinationContinuityFinite
+import Bgs.PrimitiveSubordinationMultiplierFinite
+import Bgs.GaborGraphMergeFinite
+import Bgs.EulerCoreMemoryFinite
+import Bgs.CommonMemoryCutFinite
+import Bgs.NativeBroadAffineProperPeriodFinite
+import Bgs.PhysicalZeroFrequencyDefectFinite
+import Bgs.ForwardPoissonIntensityFinite
+import Bgs.TwoHeightDensityFinite
+import Bgs.ArbitraryDensityHeatFinite
+import Bgs.ComponentIntensityLaplaceFinite
+import Bgs.RootedRankOneFinite
+import Bgs.SmallReflectionFinite
+import Bgs.CommutingPhaseMixtureFinite

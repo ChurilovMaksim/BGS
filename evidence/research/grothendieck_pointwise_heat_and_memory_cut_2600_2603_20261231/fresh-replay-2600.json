@@ -1,0 +1,214 @@
+[
+  {
+    "claim": "BGS-TRACE-2600",
+    "path": "computations/verification/verify_groth_pointwise_heat_replay.py",
+    "sha256": "4a76239b61e763e43dd713bc7e74a15ddcf040f8ffa5b21fe53ad25d8acdfc73",
+    "mode": "positive-normal-verify_groth_pointwise_heat_replay",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "PASS 54 radial Jacobian/Laplace/derivative controls, 18 weighted mass and bad-area controls; max error 7.771561172376096e-15\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2600",
+    "path": "computations/verification/verify_groth_pointwise_heat_replay.py",
+    "sha256": "4a76239b61e763e43dd713bc7e74a15ddcf040f8ffa5b21fe53ad25d8acdfc73",
+    "mode": "positive-repeat-verify_groth_pointwise_heat_replay",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "PASS 54 radial Jacobian/Laplace/derivative controls, 18 weighted mass and bad-area controls; max error 7.771561172376096e-15\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2600",
+    "path": "evidence/research/grothendieck_pointwise_heat_and_memory_cut_2600_2603_20261231/originals/pointwise-heat-1-replay.py.txt",
+    "sha256": "bd1a3732318fb271f0831c4969d8ec7dc7bac5bceef03f4e486bde66e9e1f316",
+    "mode": "original-normal-verify_groth_pointwise_heat_replay",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "PASS 54 radial Jacobian/Laplace/derivative controls, 18 weighted mass and bad-area controls; max error 7.771561172376096e-15\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2600",
+    "path": "computations/verification/verify_groth_pointwise_heat_replay.py",
+    "sha256": "4a76239b61e763e43dd713bc7e74a15ddcf040f8ffa5b21fe53ad25d8acdfc73",
+    "mode": "optimizer-refusal-verify_groth_pointwise_heat_replay-O",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_pointwise_heat_replay.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2600",
+    "path": "computations/verification/verify_groth_pointwise_heat_replay.py",
+    "sha256": "4a76239b61e763e43dd713bc7e74a15ddcf040f8ffa5b21fe53ad25d8acdfc73",
+    "mode": "optimizer-refusal-verify_groth_pointwise_heat_replay-OO",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_pointwise_heat_replay.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2600",
+    "path": "computations/verification/verify_groth_pointwise_heat_replay.py",
+    "sha256": "4a76239b61e763e43dd713bc7e74a15ddcf040f8ffa5b21fe53ad25d8acdfc73",
+    "mode": "optimizer-refusal-verify_groth_pointwise_heat_replay-env1",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_pointwise_heat_replay.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2600",
+    "path": "computations/verification/verify_groth_pointwise_heat_replay.py",
+    "sha256": "4a76239b61e763e43dd713bc7e74a15ddcf040f8ffa5b21fe53ad25d8acdfc73",
+    "mode": "optimizer-refusal-verify_groth_pointwise_heat_replay-env2",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_pointwise_heat_replay.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2600",
+    "path": "computations/verification/verify_groth_pointwise_heat_replay_low_criterion.py",
+    "sha256": "d1c041568b6b52bdc38d4a4dc88dc3625a39fc14e73b15f4211c32fb2a165c75",
+    "mode": "positive-normal-verify_groth_pointwise_heat_replay_low_criterion",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "PASS 54 low-frequency spectral and Littlewood variance controls, max error 2.220446049250313e-16\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2600",
+    "path": "computations/verification/verify_groth_pointwise_heat_replay_low_criterion.py",
+    "sha256": "d1c041568b6b52bdc38d4a4dc88dc3625a39fc14e73b15f4211c32fb2a165c75",
+    "mode": "positive-repeat-verify_groth_pointwise_heat_replay_low_criterion",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "PASS 54 low-frequency spectral and Littlewood variance controls, max error 2.220446049250313e-16\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2600",
+    "path": "evidence/research/grothendieck_pointwise_heat_and_memory_cut_2600_2603_20261231/originals/pointwise-heat-1-replay_low_criterion.py.txt",
+    "sha256": "86fdd31442fe7c224fe8bf784b5766ca00d0c50069af57badc17b325ae70d0d8",
+    "mode": "original-normal-verify_groth_pointwise_heat_replay_low_criterion",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "PASS 54 low-frequency spectral and Littlewood variance controls, max error 2.220446049250313e-16\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2600",
+    "path": "computations/verification/verify_groth_pointwise_heat_replay_low_criterion.py",
+    "sha256": "d1c041568b6b52bdc38d4a4dc88dc3625a39fc14e73b15f4211c32fb2a165c75",
+    "mode": "optimizer-refusal-verify_groth_pointwise_heat_replay_low_criterion-O",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_pointwise_heat_replay_low_criterion.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2600",
+    "path": "computations/verification/verify_groth_pointwise_heat_replay_low_criterion.py",
+    "sha256": "d1c041568b6b52bdc38d4a4dc88dc3625a39fc14e73b15f4211c32fb2a165c75",
+    "mode": "optimizer-refusal-verify_groth_pointwise_heat_replay_low_criterion-OO",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_pointwise_heat_replay_low_criterion.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2600",
+    "path": "computations/verification/verify_groth_pointwise_heat_replay_low_criterion.py",
+    "sha256": "d1c041568b6b52bdc38d4a4dc88dc3625a39fc14e73b15f4211c32fb2a165c75",
+    "mode": "optimizer-refusal-verify_groth_pointwise_heat_replay_low_criterion-env1",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_pointwise_heat_replay_low_criterion.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2600",
+    "path": "computations/verification/verify_groth_pointwise_heat_replay_low_criterion.py",
+    "sha256": "d1c041568b6b52bdc38d4a4dc88dc3625a39fc14e73b15f4211c32fb2a165c75",
+    "mode": "optimizer-refusal-verify_groth_pointwise_heat_replay_low_criterion-env2",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_pointwise_heat_replay_low_criterion.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2600",
+    "path": "formalization/Bgs/SubordinationContinuityFinite.lean",
+    "sha256": "a946b27714f23591c801443a1d20a163dc64780cff4f76bccaa5a3d4b54c0e95",
+    "mode": "lean-warning-error",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2600",
+    "path": "formalization/Bgs/SubordinationContinuityFinite.lean",
+    "sha256": "a946b27714f23591c801443a1d20a163dc64780cff4f76bccaa5a3d4b54c0e95",
+    "mode": "lean-axiom-probe",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'angular_jacobian_rewrite' depends on axioms: [propext, Classical.choice, Quot.sound]\n'denominator_lower' depends on axioms: [propext, Classical.choice, Quot.sound]\n'energy_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'bad_root_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]\n'weighted_total_identity' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "stderr": "",
+    "exact_appended_probe": "#print axioms angular_jacobian_rewrite\n#print axioms denominator_lower\n#print axioms energy_bound\n#print axioms bad_root_comparison\n#print axioms weighted_total_identity\n",
+    "probe_sha256": "e616a85a09751c7091123708c8b3422012c54f458747cedb7a2ac588c7a30a44"
+  },
+  {
+    "claim": "BGS-TRACE-2600",
+    "path": "computations/verification/verify_groth_pointwise_independent_jacobian.py",
+    "sha256": "b6fa5845f3fce30975a4acbf8e6d1a70366eb8f8611eb67a360adb8b08d5bce3",
+    "mode": "positive-independent-pointwise",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\"status\": \"PASS\", \"pointwise_nodes\": 306, \"max_derivative_error\": 8.008926855040954e-11, \"max_wrong_denominator_error\": 0.9304120899063271, \"scope\": \"Independent shape quadrature, monotone radial bisection and numerical angular derivative. Finite control only.\"}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2600",
+    "path": "computations/verification/verify_groth_pointwise_independent_jacobian.py",
+    "sha256": "b6fa5845f3fce30975a4acbf8e6d1a70366eb8f8611eb67a360adb8b08d5bce3",
+    "mode": "optimizer-refusal-independent-O",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/2405303300ef/int-resume31/repo/computations/verification/verify_groth_pointwise_independent_jacobian.py\", line 4, in <module>\n    if not __debug__: raise RuntimeError('run without optimization')\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: run without optimization\n"
+  },
+  {
+    "claim": "BGS-TRACE-2600",
+    "path": "computations/verification/verify_groth_pointwise_independent_jacobian.py",
+    "sha256": "b6fa5845f3fce30975a4acbf8e6d1a70366eb8f8611eb67a360adb8b08d5bce3",
+    "mode": "optimizer-refusal-independent-OO",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/2405303300ef/int-resume31/repo/computations/verification/verify_groth_pointwise_independent_jacobian.py\", line 4, in <module>\n    if not __debug__: raise RuntimeError('run without optimization')\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: run without optimization\n"
+  },
+  {
+    "claim": "BGS-TRACE-2600",
+    "path": "computations/verification/verify_groth_pointwise_independent_jacobian.py",
+    "sha256": "b6fa5845f3fce30975a4acbf8e6d1a70366eb8f8611eb67a360adb8b08d5bce3",
+    "mode": "optimizer-refusal-independent-env1",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/2405303300ef/int-resume31/repo/computations/verification/verify_groth_pointwise_independent_jacobian.py\", line 4, in <module>\n    if not __debug__: raise RuntimeError('run without optimization')\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: run without optimization\n"
+  },
+  {
+    "claim": "BGS-TRACE-2600",
+    "path": "computations/verification/verify_groth_pointwise_independent_jacobian.py",
+    "sha256": "b6fa5845f3fce30975a4acbf8e6d1a70366eb8f8611eb67a360adb8b08d5bce3",
+    "mode": "optimizer-refusal-independent-env2",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/2405303300ef/int-resume31/repo/computations/verification/verify_groth_pointwise_independent_jacobian.py\", line 4, in <module>\n    if not __debug__: raise RuntimeError('run without optimization')\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: run without optimization\n"
+  }
+]

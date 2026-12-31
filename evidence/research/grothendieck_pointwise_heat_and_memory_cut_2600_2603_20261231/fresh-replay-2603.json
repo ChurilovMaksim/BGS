@@ -1,0 +1,186 @@
+[
+  {
+    "claim": "BGS-TRACE-2603",
+    "path": "computations/verification/verify_groth_memory_cut_replay_core_finite.py",
+    "sha256": "65743ee62477c3ae51ff5b348e60a686bf56468919b30a91f998aa64db6bcec9",
+    "mode": "positive-normal-verify_groth_memory_cut_replay_core_finite",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"checks\": {\n    \"IE\": 522,\n    \"bound\": 522,\n    \"core\": 522,\n    \"rooted_count\": 522,\n    \"Stirling\": 21\n  },\n  \"max_errors\": {\n    \"IE\": 3.53349844155449e-15,\n    \"core\": 5.551115123125783e-16,\n    \"Stirling\": 1.4210854715202004e-14\n  }\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2603",
+    "path": "computations/verification/verify_groth_memory_cut_replay_core_finite.py",
+    "sha256": "65743ee62477c3ae51ff5b348e60a686bf56468919b30a91f998aa64db6bcec9",
+    "mode": "positive-repeat-verify_groth_memory_cut_replay_core_finite",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"checks\": {\n    \"IE\": 522,\n    \"bound\": 522,\n    \"core\": 522,\n    \"rooted_count\": 522,\n    \"Stirling\": 21\n  },\n  \"max_errors\": {\n    \"IE\": 3.53349844155449e-15,\n    \"core\": 5.551115123125783e-16,\n    \"Stirling\": 1.4210854715202004e-14\n  }\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2603",
+    "path": "evidence/research/grothendieck_pointwise_heat_and_memory_cut_2600_2603_20261231/originals/memory-cut-1-replay_core_finite.py.txt",
+    "sha256": "b1a84e3cb2013b24660cc8942f1f95921f62c85d53a7ca9894a5a1a99baf6a8c",
+    "mode": "original-normal-verify_groth_memory_cut_replay_core_finite",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"checks\": {\n    \"IE\": 522,\n    \"bound\": 522,\n    \"core\": 522,\n    \"rooted_count\": 522,\n    \"Stirling\": 21\n  },\n  \"max_errors\": {\n    \"IE\": 3.53349844155449e-15,\n    \"core\": 5.551115123125783e-16,\n    \"Stirling\": 1.4210854715202004e-14\n  }\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2603",
+    "path": "computations/verification/verify_groth_memory_cut_replay_core_finite.py",
+    "sha256": "65743ee62477c3ae51ff5b348e60a686bf56468919b30a91f998aa64db6bcec9",
+    "mode": "optimizer-refusal-verify_groth_memory_cut_replay_core_finite-O",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_memory_cut_replay_core_finite.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2603",
+    "path": "computations/verification/verify_groth_memory_cut_replay_core_finite.py",
+    "sha256": "65743ee62477c3ae51ff5b348e60a686bf56468919b30a91f998aa64db6bcec9",
+    "mode": "optimizer-refusal-verify_groth_memory_cut_replay_core_finite-OO",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_memory_cut_replay_core_finite.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2603",
+    "path": "computations/verification/verify_groth_memory_cut_replay_core_finite.py",
+    "sha256": "65743ee62477c3ae51ff5b348e60a686bf56468919b30a91f998aa64db6bcec9",
+    "mode": "optimizer-refusal-verify_groth_memory_cut_replay_core_finite-env1",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_memory_cut_replay_core_finite.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2603",
+    "path": "computations/verification/verify_groth_memory_cut_replay_core_finite.py",
+    "sha256": "65743ee62477c3ae51ff5b348e60a686bf56468919b30a91f998aa64db6bcec9",
+    "mode": "optimizer-refusal-verify_groth_memory_cut_replay_core_finite-env2",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_memory_cut_replay_core_finite.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2603",
+    "path": "computations/verification/verify_groth_memory_cut_replay_cut_completion.py",
+    "sha256": "b1650cc09941fc2f95466f4974ac8fb600748743a62b1fa390145851317dfdc4",
+    "mode": "positive-normal-verify_groth_memory_cut_replay_cut_completion",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"actual_completion_weight_checks\": 26,\n  \"max_error\": 1.1102230246251565e-16,\n  \"status\": \"PASS\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2603",
+    "path": "computations/verification/verify_groth_memory_cut_replay_cut_completion.py",
+    "sha256": "b1650cc09941fc2f95466f4974ac8fb600748743a62b1fa390145851317dfdc4",
+    "mode": "positive-repeat-verify_groth_memory_cut_replay_cut_completion",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"actual_completion_weight_checks\": 26,\n  \"max_error\": 1.1102230246251565e-16,\n  \"status\": \"PASS\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2603",
+    "path": "evidence/research/grothendieck_pointwise_heat_and_memory_cut_2600_2603_20261231/originals/memory-cut-2-replay_cut_completion.py.txt",
+    "sha256": "362c95c71e2fcf2a5a293ae618784e8c28b86fc43ef778eeb25c04e06e3f475f",
+    "mode": "original-normal-verify_groth_memory_cut_replay_cut_completion",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"actual_completion_weight_checks\": 26,\n  \"max_error\": 1.1102230246251565e-16,\n  \"status\": \"PASS\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2603",
+    "path": "computations/verification/verify_groth_memory_cut_replay_cut_completion.py",
+    "sha256": "b1650cc09941fc2f95466f4974ac8fb600748743a62b1fa390145851317dfdc4",
+    "mode": "optimizer-refusal-verify_groth_memory_cut_replay_cut_completion-O",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_memory_cut_replay_cut_completion.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2603",
+    "path": "computations/verification/verify_groth_memory_cut_replay_cut_completion.py",
+    "sha256": "b1650cc09941fc2f95466f4974ac8fb600748743a62b1fa390145851317dfdc4",
+    "mode": "optimizer-refusal-verify_groth_memory_cut_replay_cut_completion-OO",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_memory_cut_replay_cut_completion.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2603",
+    "path": "computations/verification/verify_groth_memory_cut_replay_cut_completion.py",
+    "sha256": "b1650cc09941fc2f95466f4974ac8fb600748743a62b1fa390145851317dfdc4",
+    "mode": "optimizer-refusal-verify_groth_memory_cut_replay_cut_completion-env1",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_memory_cut_replay_cut_completion.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2603",
+    "path": "computations/verification/verify_groth_memory_cut_replay_cut_completion.py",
+    "sha256": "b1650cc09941fc2f95466f4974ac8fb600748743a62b1fa390145851317dfdc4",
+    "mode": "optimizer-refusal-verify_groth_memory_cut_replay_cut_completion-env2",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_memory_cut_replay_cut_completion.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2603",
+    "path": "formalization/Bgs/EulerCoreMemoryFinite.lean",
+    "sha256": "707820ee1efb4b21cb679fb5b9eb6f6f7c73316e11423e30c837806b29082420",
+    "mode": "lean-warning-error",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2603",
+    "path": "formalization/Bgs/EulerCoreMemoryFinite.lean",
+    "sha256": "707820ee1efb4b21cb679fb5b9eb6f6f7c73316e11423e30c837806b29082420",
+    "mode": "lean-axiom-probe",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'quotient_excess' depends on axioms: [propext, Quot.sound]\n'branch_excess' depends on axioms: [propext, Quot.sound]\n'memory_cost_exponent' depends on axioms: [propext, Quot.sound]\n'valence_two_count' depends on axioms: [propext, Quot.sound]\n'root_row_factor' depends on axioms: [propext, Quot.sound]\n",
+    "stderr": "",
+    "exact_appended_probe": "#print axioms quotient_excess\n#print axioms branch_excess\n#print axioms memory_cost_exponent\n#print axioms valence_two_count\n#print axioms root_row_factor\n",
+    "probe_sha256": "cc7a88fd9c6d8210d0ad47b598ba98d4a897d8b28af5b052b9bb1f6a37f44c81"
+  },
+  {
+    "claim": "BGS-TRACE-2603",
+    "path": "formalization/Bgs/CommonMemoryCutFinite.lean",
+    "sha256": "f7b8b3a0141926fda6e20ef4ba84935a483a5c47f3b3e96dc1ec103acb5ac474",
+    "mode": "lean-warning-error",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2603",
+    "path": "formalization/Bgs/CommonMemoryCutFinite.lean",
+    "sha256": "f7b8b3a0141926fda6e20ef4ba84935a483a5c47f3b3e96dc1ec103acb5ac474",
+    "mode": "lean-axiom-probe",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'exception_excess' depends on axioms: [propext, Quot.sound]\n'unspanned_memory_exponent' depends on axioms: [propext, Quot.sound]\n'spanning_memory_exponent' depends on axioms: [propext, Quot.sound]\n'sum_exception_excess' depends on axioms: [propext, Quot.sound]\n",
+    "stderr": "",
+    "exact_appended_probe": "#print axioms exception_excess\n#print axioms unspanned_memory_exponent\n#print axioms spanning_memory_exponent\n#print axioms sum_exception_excess\n",
+    "probe_sha256": "c48fcb9f3097fd8f3acd81b148048295e7893fcbaa218f923dc84d97c9a1f8b4"
+  }
+]

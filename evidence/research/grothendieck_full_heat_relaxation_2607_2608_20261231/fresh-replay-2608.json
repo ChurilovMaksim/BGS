@@ -1,0 +1,162 @@
+[
+  {
+    "claim": "BGS-TRACE-2608",
+    "path": "computations/verification/verify_groth_arbitrary_heat_relaxation_verify_arbitrary_density_heat_scaling.py",
+    "sha256": "aadc6ca24ff9b424fddf58b1e345d93eefd4154b4664db4055273972ff3ca94e",
+    "mode": "positive-normal-verify_groth_arbitrary_heat_relaxation_verify_arbitrary_density_heat_scaling",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"scaling_cases\": 140,\n  \"eigenvalue_scaling_max_error\": 2.5011104298755527e-12,\n  \"mixture_mean\": 0.64,\n  \"zero_density_weight\": 0.3,\n  \"large_density_max\": 4.0\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2608",
+    "path": "computations/verification/verify_groth_arbitrary_heat_relaxation_verify_arbitrary_density_heat_scaling.py",
+    "sha256": "aadc6ca24ff9b424fddf58b1e345d93eefd4154b4664db4055273972ff3ca94e",
+    "mode": "positive-repeat-verify_groth_arbitrary_heat_relaxation_verify_arbitrary_density_heat_scaling",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"scaling_cases\": 140,\n  \"eigenvalue_scaling_max_error\": 2.5011104298755527e-12,\n  \"mixture_mean\": 0.64,\n  \"zero_density_weight\": 0.3,\n  \"large_density_max\": 4.0\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2608",
+    "path": "evidence/research/grothendieck_full_heat_relaxation_2607_2608_20261231/originals/arbitrary-heat-relaxation-1-verify_arbitrary_density_heat_scaling.py.txt",
+    "sha256": "c0a29dfe49a8fb0561fd8dbc23adbcf2d2defd836fd45631ff40e8c45dad8cea",
+    "mode": "original-normal-verify_groth_arbitrary_heat_relaxation_verify_arbitrary_density_heat_scaling",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"scaling_cases\": 140,\n  \"eigenvalue_scaling_max_error\": 2.5011104298755527e-12,\n  \"mixture_mean\": 0.64,\n  \"zero_density_weight\": 0.3,\n  \"large_density_max\": 4.0\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2608",
+    "path": "computations/verification/verify_groth_arbitrary_heat_relaxation_verify_arbitrary_density_heat_scaling.py",
+    "sha256": "aadc6ca24ff9b424fddf58b1e345d93eefd4154b4664db4055273972ff3ca94e",
+    "mode": "optimizer-refusal-verify_groth_arbitrary_heat_relaxation_verify_arbitrary_density_heat_scaling-O",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_arbitrary_heat_relaxation_verify_arbitrary_density_heat_scaling.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2608",
+    "path": "computations/verification/verify_groth_arbitrary_heat_relaxation_verify_arbitrary_density_heat_scaling.py",
+    "sha256": "aadc6ca24ff9b424fddf58b1e345d93eefd4154b4664db4055273972ff3ca94e",
+    "mode": "optimizer-refusal-verify_groth_arbitrary_heat_relaxation_verify_arbitrary_density_heat_scaling-OO",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_arbitrary_heat_relaxation_verify_arbitrary_density_heat_scaling.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2608",
+    "path": "computations/verification/verify_groth_arbitrary_heat_relaxation_verify_arbitrary_density_heat_scaling.py",
+    "sha256": "aadc6ca24ff9b424fddf58b1e345d93eefd4154b4664db4055273972ff3ca94e",
+    "mode": "optimizer-refusal-verify_groth_arbitrary_heat_relaxation_verify_arbitrary_density_heat_scaling-env1",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_arbitrary_heat_relaxation_verify_arbitrary_density_heat_scaling.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2608",
+    "path": "computations/verification/verify_groth_arbitrary_heat_relaxation_verify_arbitrary_density_heat_scaling.py",
+    "sha256": "aadc6ca24ff9b424fddf58b1e345d93eefd4154b4664db4055273972ff3ca94e",
+    "mode": "optimizer-refusal-verify_groth_arbitrary_heat_relaxation_verify_arbitrary_density_heat_scaling-env2",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_arbitrary_heat_relaxation_verify_arbitrary_density_heat_scaling.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2608",
+    "path": "computations/verification/verify_groth_arbitrary_heat_relaxation_verify_component_density_laplace_independent.py",
+    "sha256": "4c16c54ef598cfa2e8597457643407d19f903d093fbb547f7a9fe4ae31168047",
+    "mode": "positive-normal-verify_groth_arbitrary_heat_relaxation_verify_component_density_laplace_independent",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"cases\": 320,\n  \"max_correct_integration_error\": 8.326672684688674e-17,\n  \"max_wrong_sign_error\": 0.2177919401749751,\n  \"wrong_sign_rejections\": 303,\n  \"cr_max_error\": 1.7053025658242404e-13,\n  \"max_H_abs_derivative_over_X\": 0.9998265905979868,\n  \"scaled_generator_bound_ratio\": 0.39135904233079666\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2608",
+    "path": "computations/verification/verify_groth_arbitrary_heat_relaxation_verify_component_density_laplace_independent.py",
+    "sha256": "4c16c54ef598cfa2e8597457643407d19f903d093fbb547f7a9fe4ae31168047",
+    "mode": "positive-repeat-verify_groth_arbitrary_heat_relaxation_verify_component_density_laplace_independent",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"cases\": 320,\n  \"max_correct_integration_error\": 8.326672684688674e-17,\n  \"max_wrong_sign_error\": 0.2177919401749751,\n  \"wrong_sign_rejections\": 303,\n  \"cr_max_error\": 1.7053025658242404e-13,\n  \"max_H_abs_derivative_over_X\": 0.9998265905979868,\n  \"scaled_generator_bound_ratio\": 0.39135904233079666\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2608",
+    "path": "evidence/research/grothendieck_full_heat_relaxation_2607_2608_20261231/originals/arbitrary-heat-relaxation-1-verify_component_density_laplace_independent.py.txt",
+    "sha256": "1917cfbc36bc69f7f953f2c381bb03b112c678603c2b83333d80bb578872e99a",
+    "mode": "original-normal-verify_groth_arbitrary_heat_relaxation_verify_component_density_laplace_independent",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"cases\": 320,\n  \"max_correct_integration_error\": 8.326672684688674e-17,\n  \"max_wrong_sign_error\": 0.2177919401749751,\n  \"wrong_sign_rejections\": 303,\n  \"cr_max_error\": 1.7053025658242404e-13,\n  \"max_H_abs_derivative_over_X\": 0.9998265905979868,\n  \"scaled_generator_bound_ratio\": 0.39135904233079666\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2608",
+    "path": "computations/verification/verify_groth_arbitrary_heat_relaxation_verify_component_density_laplace_independent.py",
+    "sha256": "4c16c54ef598cfa2e8597457643407d19f903d093fbb547f7a9fe4ae31168047",
+    "mode": "optimizer-refusal-verify_groth_arbitrary_heat_relaxation_verify_component_density_laplace_independent-O",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_arbitrary_heat_relaxation_verify_component_density_laplace_independent.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2608",
+    "path": "computations/verification/verify_groth_arbitrary_heat_relaxation_verify_component_density_laplace_independent.py",
+    "sha256": "4c16c54ef598cfa2e8597457643407d19f903d093fbb547f7a9fe4ae31168047",
+    "mode": "optimizer-refusal-verify_groth_arbitrary_heat_relaxation_verify_component_density_laplace_independent-OO",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_arbitrary_heat_relaxation_verify_component_density_laplace_independent.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2608",
+    "path": "computations/verification/verify_groth_arbitrary_heat_relaxation_verify_component_density_laplace_independent.py",
+    "sha256": "4c16c54ef598cfa2e8597457643407d19f903d093fbb547f7a9fe4ae31168047",
+    "mode": "optimizer-refusal-verify_groth_arbitrary_heat_relaxation_verify_component_density_laplace_independent-env1",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_arbitrary_heat_relaxation_verify_component_density_laplace_independent.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2608",
+    "path": "computations/verification/verify_groth_arbitrary_heat_relaxation_verify_component_density_laplace_independent.py",
+    "sha256": "4c16c54ef598cfa2e8597457643407d19f903d093fbb547f7a9fe4ae31168047",
+    "mode": "optimizer-refusal-verify_groth_arbitrary_heat_relaxation_verify_component_density_laplace_independent-env2",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_arbitrary_heat_relaxation_verify_component_density_laplace_independent.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2608",
+    "path": "formalization/Bgs/ArbitraryDensityHeatFinite.lean",
+    "sha256": "4440974180fc2dbf617bb77524a0c0cfe83127c89ace35c4d2223ef9240532ea",
+    "mode": "lean-warning-error",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'Bgs.ArbitraryDensityHeatFinite.varianceScale' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.ArbitraryDensityHeatFinite.successiveAgeScale' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.ArbitraryDensityHeatFinite.compositionDensity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.ArbitraryDensityHeatFinite.weightedScale' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2608",
+    "path": "formalization/Bgs/ComponentIntensityLaplaceFinite.lean",
+    "sha256": "3036eb43acf1d765e00bb124a742e73699f1f33d418a29365e4644260dbf25db",
+    "mode": "lean-warning-error",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'Bgs.ComponentIntensityLaplaceFinite.chainIntegrand' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.ComponentIntensityLaplaceFinite.integrationCoefficient' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.ComponentIntensityLaplaceFinite.doubledAge' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.ComponentIntensityLaplaceFinite.scaledAge' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "stderr": ""
+  }
+]
