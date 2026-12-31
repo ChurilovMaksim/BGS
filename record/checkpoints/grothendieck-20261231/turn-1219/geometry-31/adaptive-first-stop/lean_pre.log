@@ -1,0 +1,78 @@
+geometry-31/adaptive-first-stop/AdaptiveStopFinite.lean:3:59: error: Tactic `decide` failed for proposition
+  2 - 2 * (3 / 5) - 2 * (1 / 20) = 7 / 10
+because its `Decidable` instance
+  instDecidableEqRat (2 - 2 * (3 / 5) - 2 * (1 / 20)) (7 / 10)
+did not reduce to `isTrue` or `isFalse`.
+
+After unfolding the instances `instDecidableEqRat`, `Int.decEq`, `Int.instDecidableEq`, and `instDecidableEqRat.decEq`, reduction got stuck at the `Decidable` instance
+  match ((2 - 2 * (3 / 5)).sub (2 * (1 / 20))).num, (Rat.mul 7 (Rat.inv 10)).num with
+  | Int.ofNat a, Int.ofNat b =>
+    match decEq a b with
+    | isTrue h => isTrue ⋯
+    | isFalse h => isFalse ⋯
+  | Int.ofNat a, Int.negSucc a_1 => isFalse ⋯
+  | Int.negSucc a, Int.ofNat a_1 => isFalse ⋯
+  | Int.negSucc a, Int.negSucc b =>
+    match decEq a b with
+    | isTrue h => isTrue ⋯
+    | isFalse h => isFalse ⋯
+geometry-31/adaptive-first-stop/AdaptiveStopFinite.lean:4:68: error: Tactic `decide` failed for proposition
+  3 / 5 - 1 / 5 - (1 + 1 / 20) * (1 / 100) = 779 / 2000
+because its `Decidable` instance
+  instDecidableEqRat (3 / 5 - 1 / 5 - (1 + 1 / 20) * (1 / 100)) (779 / 2000)
+did not reduce to `isTrue` or `isFalse`.
+
+After unfolding the instances `instDecidableEqRat`, `Int.decEq`, `Int.instDecidableEq`, and `instDecidableEqRat.decEq`, reduction got stuck at the `Decidable` instance
+  match ((3 / 5 - 1 / 5).sub ((1 + 1 / 20) * (1 / 100))).num, (Rat.mul 779 (Rat.inv 2000)).num with
+  | Int.ofNat a, Int.ofNat b =>
+    match decEq a b with
+    | isTrue h => isTrue ⋯
+    | isFalse h => isFalse ⋯
+  | Int.ofNat a, Int.negSucc a_1 => isFalse ⋯
+  | Int.negSucc a, Int.ofNat a_1 => isFalse ⋯
+  | Int.negSucc a, Int.negSucc b =>
+    match decEq a b with
+    | isTrue h => isTrue ⋯
+    | isFalse h => isFalse ⋯
+geometry-31/adaptive-first-stop/AdaptiveStopFinite.lean:5:81: error: Tactic `decide` failed for proposition
+  1 / 5 * (99 / 100) - 3 * (1 / 100) - 2 * (6 / 100) = 48 / 1000
+because its `Decidable` instance
+  instDecidableEqRat (1 / 5 * (99 / 100) - 3 * (1 / 100) - 2 * (6 / 100)) (48 / 1000)
+did not reduce to `isTrue` or `isFalse`.
+
+After unfolding the instances `instDecidableEqRat`, `Int.decEq`, `Int.instDecidableEq`, and `instDecidableEqRat.decEq`, reduction got stuck at the `Decidable` instance
+  match ((1 / 5 * (99 / 100) - 3 * (1 / 100)).sub (2 * (6 / 100))).num, (Rat.mul 48 (Rat.inv 1000)).num with
+  | Int.ofNat a, Int.ofNat b =>
+    match decEq a b with
+    | isTrue h => isTrue ⋯
+    | isFalse h => isFalse ⋯
+  | Int.ofNat a, Int.negSucc a_1 => isFalse ⋯
+  | Int.negSucc a, Int.ofNat a_1 => isFalse ⋯
+  | Int.negSucc a, Int.negSucc b =>
+    match decEq a b with
+    | isTrue h => isTrue ⋯
+    | isFalse h => isFalse ⋯
+geometry-31/adaptive-first-stop/AdaptiveStopFinite.lean:6:81: error: Tactic `decide` failed for proposition
+  6 / 100 * (99 / 100) - (1 + 1 / 100) * (2 / 100) = 392 / 10000
+because its `Decidable` instance
+  instDecidableEqRat (6 / 100 * (99 / 100) - (1 + 1 / 100) * (2 / 100)) (392 / 10000)
+did not reduce to `isTrue` or `isFalse`.
+
+After unfolding the instances `instDecidableEqRat`, `Int.decEq`, `Int.instDecidableEq`, and `instDecidableEqRat.decEq`, reduction got stuck at the `Decidable` instance
+  match ((6 / 100 * (99 / 100)).sub ((1 + 1 / 100) * (2 / 100))).num, (Rat.mul 392 (Rat.inv 10000)).num with
+  | Int.ofNat a, Int.ofNat b =>
+    match decEq a b with
+    | isTrue h => isTrue ⋯
+    | isFalse h => isFalse ⋯
+  | Int.ofNat a, Int.negSucc a_1 => isFalse ⋯
+  | Int.negSucc a, Int.ofNat a_1 => isFalse ⋯
+  | Int.negSucc a, Int.negSucc b =>
+    match decEq a b with
+    | isTrue h => isTrue ⋯
+    | isFalse h => isFalse ⋯
+'Bgs.AdaptiveStopFinite.nearExponent' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Bgs.AdaptiveStopFinite.farMargin' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Bgs.AdaptiveStopFinite.phaseMarkovMargin' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Bgs.AdaptiveStopFinite.longChartMargin' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Bgs.AdaptiveStopFinite.ratioGuard' does not depend on any axioms
+'Bgs.AdaptiveStopFinite.telescopingGrowth' depends on axioms: [propext, Classical.choice, Quot.sound]
