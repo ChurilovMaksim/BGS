@@ -1,5 +1,82 @@
 # Claim ledger
 
+## 2026-12-31: Actual signed geometric apertures and quantitative positive budget
+
+**BGS-TRACE-2585 (proved):** [Deterministic mean-root interval-count convex order and sharp nonlinear reverse moment threshold](../mathematics/fixed-map/registration_trace_2585.md). Any finite input, all interval lengths, all mean-root heat times, convex-order contraction and nonlinear reverse moment transfer with sharp threshold. Actual unheated criterion remains conditional.
+
+**BGS-TRACE-2586 (proved):** [Actual half-clock full sharp adjacency deletion for temporally repeated anchor records](../mathematics/fixed-map/registration_trace_2586.md). Original signed W6 full sharp broad projector, repeated temporal labels with specified high occupancy. Exact chronology and nested loss for positive density repeats. No generic nonreturn estimate.
+
+**BGS-TRACE-2587 (proved):** [Actual uncoloured and interlaced doubleton deletion with full sharp adjacency](../mathematics/fixed-map/registration_trace_2587.md). Physical two-tape signed W6, dimension-free four-tape row-column bound, arbitrary disjoint chronological repeated doubletons, complete sharp adjacency. Positive-density repeat deletion, not generic unmatched.
+
+**BGS-TRACE-2588 (proved):** [Causal adaptive switching of actual signed anchor readouts without alphabet entropy](../mathematics/fixed-map/registration_trace_2588.md). Actual anchored signed W6 proper-period seam for the admissible adaptive prefix geometry; prefix tree, not future-conditioned arbitrary selectors. Dense unmarked complement open.
+
+**BGS-TRACE-2589 (proved):** [Actual continuous moving-band signed seam deletion without a common code partition](../mathematics/fixed-map/registration_trace_2589.md). Moving bands of width cN/log N with fragmented sparse failures and unknown affine center, original signed proper-period seam; fixed coindex and spectator conditions as stated. No full sharp generic k=2 bound.
+
+**BGS-TRACE-2590 (proved):** [Native sorted spectral cycle block approximation and canonical winding restrictions](../mathematics/fixed-map/registration_trace_2590.md). Spectral sorted-basis exact unitary block construction, short block deletion and winding restrictions. This is not a physical Weyl-coordinate approximation nor canonical pair limit.
+
+**BGS-TRACE-2591 (proved):** [Sharp geometrical cluster capacity for the unheated positive pin](../mathematics/fixed-map/registration_trace_2591.md). Complete unheated positive pin comparable to adaptive geometric capacity, including label multiplicity. Conditional sharp scaling and nonnative equality examples, no actual native upper.
+
+**BGS-TRACE-2592 (proved):** [Short trace Fejer pin rigidity and mesoscopic Bragg concentration](../mathematics/fixed-map/registration_trace_2592.md). General complete unheated pin extremality implies near-mesoscopic cluster and comb rigidity; sharp reference short-window coefficient. The actual pressure-prefix exclusion is separately stated.
+
+**BGS-TRACE-2593 (proved):** [Actual full previously proved short trace horizon excludes earlier pressure-cell extremality and pins population](../mathematics/fixed-map/registration_trace_2593.md). Original literal map on all odd dimensions; uses exact stronger prior TRACE651 L12 horizon, improving the old headline comparison, uniform population in pressure-cell arcs, not extending registered TRACE651 itself or establishing Planck scale.
+
+**BGS-TRACE-2594 (proved):** [Unheated pin sharp increasing-concave order and adaptive origin quantile threshold](../mathematics/fixed-map/registration_trace_2594.md). Actual rescaled positive pin lower order and trimmed quantile, subcritical moment lower bounds and origin shift stability. Extremal matching comparison is nonnative; no native sharp upper.
+
+**BGS-TRACE-2595 (proved):** [Physical kick torus algebraic unseparated intensity tomography](../mathematics/fixed-map/registration_trace_2595.md). Literal native torus family, algebraic independence rank and dimension count for unseparated full intensity, finite ambiguity not global uniqueness; no native asymptotic local law.
+
+**BGS-TRACE-2596 (proved):** [Physical synchronized inverse gain infinite Cesaro mean with coercive gradient frame](../mathematics/fixed-map/registration_trace_2596.md). Actual finite native dimensions and joint powering determines inverse-gain tail, no uniform horizon or native BGS.
+
+**BGS-TRACE-2597 (proved):** [Actual inverse heat eightfold Sturm escape on literal tower level 32](../mathematics/fixed-map/registration_trace_2597.md). One explicit finite N=41^32, genuine moving rails, monotone large escape fraction and Mahler lower bound; no infinite-tower or unheated Sine claim.
+
+**BGS-TRACE-2598 (proved):** [Effective all-tower inverse secular tropical radial distribution](../mathematics/fixed-map/registration_trace_2598.md). Actual full 41 tower in the very large inverse age regime relative to the effective coefficient floor; uniform limiting scaled root radii, half outside and sharp Mahler slope. Not bounded or slowly diverging-age evaluation and not unheated BGS.
+
+**BGS-TRACE-2599 (proved):** [Sharp quantitative complete half-Heisenberg positive-budget stability with hidden diffraction defect](../mathematics/fixed-map/registration_trace_2599.md). Assuming original bounded marked Ward limits and a near-sharp positive sub-half-Heisenberg budget, quantitative variance and linear canonical signed stability despite hidden pair escape; exact sharp variance coefficient. Neither actual Ward nor scalar budget evaluated.
+
+
+## 2026-12-31: Signed mixed-order apertures and deterministic mean-secular flow
+
+**BGS-TRACE-2576 (proved):** [Actual signed cancellation in translated mixed-order winding apertures at doubly logarithmic coindex](../mathematics/fixed-map/registration_trace_2576.md). All odd N, actual full root-summed signed l1 on every translate of exponential-in-m/loglog N mixed additive orders; exact proper-period readout and true unsigned obstruction. Dense unmatched, J2 and Sine2 open.
+
+**BGS-TRACE-2577 (proved):** [Actual all-coset fixed-coindex sparse carry residue and positive obstruction](../mathematics/fixed-map/registration_trace_2577.md). All odd N, fixed sufficiently large coindex, refined affine endpoint list size four and exponential deletion outside carry strip; exceptional coset entropy and true positive lower within strip do not control its signed mass.
+
+**BGS-TRACE-2578 (proved):** [Native entropy-free two-anchor coarse signed proper-period seam for three or more Weyl tapes](../mathematics/fixed-map/registration_trace_2578.md). Fixed k>=3 on the actual 41 tower, rectangular contained subfamilies with two disjoint anchor calendars, arbitrary word-dependent narrow spectators and uniform Taylor transfer. Not all crossings, no k=2 or full J2.
+
+**BGS-TRACE-2579 (proved):** [Reversible mean-secular microscopic flow on stationary laws and actual native pressure-scale clock](../mathematics/fixed-map/registration_trace_2579.md). All finite-intensity stationary laws, exact bounded-age homeomorphism onto image; the original unitary conditional mean roots are clock at the stated diverging pressure age after endogenous unfolding while genuine Dyson sample is Sine2 there. No unheated limit.
+
+**BGS-TRACE-2580 (proved):** [Dimension-free Gaussian convex order and log-weighted two-sided mean-root Dyson count transport](../mathematics/fixed-map/registration_trace_2580.md). Finite arbitrary spectra including multiplicities; actual common heat vs deterministic conditional mean roots. Equal-power tail transfer with logarithmic padding, not the identity of the two laws, no unheated BGS.
+
+**BGS-TRACE-2581 (proved):** [Sine exclusion from every positive mean-root age and necessary inverse-secular Mahler escape](../mathematics/fixed-map/registration_trace_2581.md). Stationary compact-diffeomorphism quasi-invariant laws have zero attractive real-root boundary on nonempty components. Uniform exclusion of Sine2 from positive-age mean zeros, fixed-age annulus and Mahler necessary conditions for original weak Sine; no actual native upper evaluation.
+
+**BGS-TRACE-2582 (proved):** [Sharp deterministic complex-root flux of the inverse secular polynomial](../mathematics/fixed-map/registration_trace_2582.md). All finite dimensions, monotone inside root count, sharp squared Mahler growth from conjugate-pair coercivity. Diverging-age native lower growth is conditional on original weak Sine2; no computed asymptotic native upper.
+
+**BGS-TRACE-2583 (proved):** [Quantitative Sine-beta attractive secular heat cluster escape hierarchy](../mathematics/fixed-map/registration_trace_2583.md). All fixed positive beta and cluster cardinalities, quantitative Gibbs/Hermite lower escape exponents; same for actual deterministic unheated sequences only IF weak Sine-beta. Fixed small s then N limit, not shrinking-age or native BGS.
+
+**BGS-TRACE-2584 (proved):** [Actual inverse-secular Hermite eight-cluster and Mahler escape through literal tower level 31](../mathematics/fixed-map/registration_trace_2584.md). True finite N=41^n, 1<=n<=31, at one common fixed microscopic age s*=1/40000; actual rail guards, deterministic root counts and Mahler lower bound, no infinite tower or Sine claim.
+
+
+## 2026-12-31: Native charge, strong-pressure and positive-time Dyson results
+
+**BGS-TRACE-2566 (proved):** [Complete conductor erasure and flat coherent interference on every nonradical displacement coset](../mathematics/fixed-map/registration_trace_2566.md). The finite literal radical erasure is at levels 34 through 45. On the full fixed tower the nonradical bound applies to each chosen coset, not their complete coherent sum.
+
+**BGS-TRACE-2567 (proved):** [Total variation law of the complete chirp-removed W6 net-charge history](../mathematics/fixed-map/registration_trace_2567.md). This is a Born law on the whole chirp-removed charge space and its separated decoded histories at weak steps, including the stated literal finite levels. It is not a Poisson eigenphase law or an unheated fixed-strength asymptotic.
+
+**BGS-TRACE-2568 (proved):** [Strong-pressure sampling frame, cluster rigidity and occupancy exclusion on the unheated map](../mathematics/fixed-map/registration_trace_2568.md). Uses the proved longer trace cutoff of TRACE651/1558. The inverse conclusions are conditional on the actual cluster, with an unconditional strong-pressure occupancy exclusion. No Sine intensity or signed form factor follows.
+
+**BGS-TRACE-2569 (proved):** [Pathwise density conservation and separated-calendar conditional mixing for circular Dyson flow](../mathematics/fixed-map/registration_trace_2569.md). This genuine heated-flow result takes the thermodynamic limit before the long relative-time gaps. It does not give a simultaneous time rate, an unheated local law, or a claim at all uncountably many dates.
+
+**BGS-TRACE-2570 (proved):** [Authentic unmarked far-frequency minus-four sector through literal level 48](../mathematics/fixed-map/registration_trace_2570.md). Every tested clock is included at literal levels 33 through 48, but the evaluated signed channel is a selected far sector. Its value is not the full infinite-tower signed complement or the canonical 8/3 limit.
+
+**BGS-TRACE-2571 (proved):** [Cubic-compensated Poisson approximation for the true W6 net charge and its dated list](../mathematics/fixed-map/registration_trace_2571.md). The approximation controls the chirp-removed Born law and decoded history when m times the fourth power of the step tends to zero, not microscopic eigenangle spacings. Its mixed-convention historical peer fixture is comparator-only; physical evidence uses ERR-146.
+
+**BGS-TRACE-2572 (proved):** [Sharp birthday threshold for the complete shortest dated W6 excitation list](../mathematics/fixed-map/registration_trace_2572.md). The necessary-and-sufficient threshold is for the full marked multiset only; no sharp converse holds by this argument after the many-to-one net-charge projection. ERR-147 corrects the native interpretation of the old six-mode fixture. No eigenangle spacing law follows.
+
+**BGS-TRACE-2573 (proved):** [Unheated spectral pinching and total-variation Palm demarking of the frozen field](../mathematics/fixed-map/registration_trace_2573.md). For the dephasing onto full degenerate eigenprojections and the true frozen observable, this controls static marked data at an eigenlabel. It does not prove that the unmarked eigenlabel-Palm law or the original point process is Sine.
+
+**BGS-TRACE-2574 (proved):** [Phase-calibrated coherent approximation of the full W6 winding vector in every measurement basis](../mathematics/fixed-map/registration_trace_2574.md). Use the signed midpoint addendum and both basis and coefficient conversions. The weak-step norm approximation and the literal three-level bounds transfer bounded measurements; they do not control a single amplified pin, the infinite fixed-strength microscopic law or the separate fixed-weight companion.
+
+**BGS-TRACE-2575 (proved):** [Universal common-origin circular Dyson bulk at every joint diverging microscopic age](../mathematics/fixed-map/registration_trace_2575.md). Positive genuine heat only: the integrated one-terminal Laplace functional is compared with Sine at the deterministic endogenous free density for arbitrary starts. No identification of this density with the original component or unheated Sine is claimed.
+
+
 ## 2026-12-31: ERR-146, physical midpoint test correction
 
 For **BGS-TRACE-2557** and **BGS-TRACE-2562**, the historical mixed-midpoint nonzero-kick fixtures tested a comparator, not the physical generator. Use the [corrected physical replays and scope](audits/err146_raw_modular_midpoint_gauge_20261231.md). Neither claim changes state; this is not an admission of later source-only successors.

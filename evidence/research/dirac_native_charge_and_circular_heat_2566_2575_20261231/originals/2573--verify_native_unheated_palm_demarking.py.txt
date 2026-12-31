@@ -1,0 +1,106 @@
+"""Finite conditional Floquet algebra, genuine frozen Gabor matrices and charge-band readouts."""
+if not __debug__: raise RuntimeError("normal verification required; optimized Python rejected")
+from collections import Counter
+import itertools,math,hashlib,json,numpy as np
+from pathlib import Path
+C=Counter();E={};T=2*np.pi;rng=np.random.default_rng(41309)
+def ck(k,t):
+ if not t: raise AssertionError(k)
+ C[k]+=1
+def err(k,x,t):
+ z=float(np.max(abs(x)));E[k]=max(E.get(k,0),z);ck(k,z<t)
+src=Path(__file__).with_name('native_unheated_spectral_pinching_and_total_variation_palm_demarking.md')
+ck('exact_proof_sha256',hashlib.sha256(src.read_bytes()).hexdigest()=='14c2b105c265282eca1e93575e6d5182093f43ea97a2c7f91e4f9ab626c09479')
+# Exact normal forms in Z(mark) * Z²(group); the mark is symmetric generator+inverse,
+# used only as a transparent finite-coefficient model for the analytic support argument.
+def red(w):
+ s=[]
+ for t in w:
+  if s and len(s[-1])==len(t): t=tuple(u+v for u,v in zip(s.pop(),t))
+  if any(t):s.append(t)
+ return tuple(s)
+def inv(w):return tuple(tuple(-j for j in c) for c in w[::-1])
+def mul(A,B):
+ c=Counter()
+ for u,a in A.items():
+  for v,b in B.items():c[red(u+v)]+=a*b
+ return {w:x for w,x in c.items() if x}
+def adj(A):return {inv(w):np.conj(a) for w,a in A.items()}
+def plus(A,B):
+ a=Counter(A);a.update(B);return {w:x for w,x in a.items() if x}
+def minus(A,B):return plus(A,{w:-c for w,c in B.items()})
+def G(a,b):return {red(((a,b),)):1}
+I=G(0,0);H={((1,),):1,((-1,),):1}
+V=G(1,0);Z=G(0,1)
+def aug(a):return sum(u[0] for u in a if len(u)==2)
+for i in range(135):
+ P={}
+ for _ in range(4):
+  word=I
+  for s in rng.choice(3,size=rng.integers(1,8)):word=mul(word,[H,V,G(-1,0)][s])
+  co=int(rng.integers(-3,4));P=plus(P,{w:co*x for w,x in word.items()})
+ base={w:c for w,c in P.items() if not any(len(u)==1 for u in w)}
+ R=minus(P,base)
+ for a in range(-4,5): ck('free_conditional_Laurent_via_all_group_coefficients',mul(P,G(-a,0)).get((),0)==base.get(red(((a,0),)),0))
+ for r in [-5,-1,1,2,7]:
+  corr=mul(adj(R),mul(G(0,r),mul(R,G(0,-r)))).get((),0)
+  ck('independent_vertical_shift_centered_word_orthogonality',corr==0)
+ck('two_group_coordinates_really_commute',mul(V,mul(Z,mul(G(-1,0),G(0,-1))))==I)
+ck('mark_not_commuting_with_group',mul(H,V)!=mul(V,H))
+# Genuine finite H from the real spatial correlation, not an iid/Haar field.
+def physH(n):
+ j=np.arange(n);v=sum(np.exp(-np.pi*(j+n*l)**2/n) for l in range(-4,5));v=v/np.linalg.norm(v)
+ g=np.array([np.roll(v,a)*np.exp(1j*T*j*b/n) for a,b in itertools.product(range(n),repeat=2)])
+ corr=(abs(g.conj()@v)**2).reshape(n,n)-1/n
+ lam=np.fft.fft2(corr).real;ck('positive_true_centered_real_Gabor_input',min(lam.ravel())> -2e-12)
+ z=np.fft.ifft2(np.sqrt(np.maximum(lam,0))*np.fft.fft2(rng.normal(size=(n,n)))).real
+ z-=z.mean();return g.T@(z.ravel()[:,None]*g.conj())/n
+def haar(n):return np.linalg.qr(rng.normal(size=(n,n))+1j*rng.normal(size=(n,n)))[0]
+for N in [5,9,15,23]:
+ Hn=physH(N);eig,w=np.linalg.eigh(Hn);B=haar(N)
+ # Unchanged physical basis, exact degeneracies + adjacent distinct gaps on true unfolded scale.
+ t=(T/N*np.arange(N))+.005*np.sin(np.arange(N));t[1::4]=t[0::4][:len(t[1::4])]
+ if N>8:t[5]=t[4]+.08/N
+ U=B@np.diag(np.exp(1j*t))@B.conj().T
+ gap=t[:,None]-t[None,:];same=abs(gap)<1e-14
+ for m in [-2*N+1, 0, N, 2*N+2]:
+  Vn=np.linalg.matrix_power(U,m)
+  Yn=(Hn@Hn-.5*np.eye(N))@Vn+Vn.conj().T@Hn@Vn@Hn
+  y=B.conj().T@Yn@B;mass=abs(y)**2/N
+  for k in [3,5]:
+   for n in [1,2,3]:
+    eta=.15/(k*n);cover=[]
+    qi=[np.sum(mass*np.exp(1j*l*n*gap)) for l in range(k)]
+    for l in range(k):err('true_matrix_correlation_convention',qi[l]-np.trace(Yn.conj().T@np.linalg.matrix_power(U,l*n)@Yn@np.linalg.matrix_power(U,-l*n))/N,3e-13)
+    for a0 in ((t[:,None]-t[None,:]).ravel()[::max(1,N//2)]):
+     mask=abs(np.angle(np.exp(1j*(gap-a0))))<=eta
+     kernel=abs(np.exp(1j*np.arange(k)[:,None,None]*n*(gap-a0)).mean(axis=0))**2
+     ck('auxiliary_clock_spectral_domination_original_band',np.min(kernel[mask],initial=1)>=.5)
+     cover.append(float(mass[mask].sum()))
+    bound=2*qi[0].real/k+4*np.dot(np.arange(k-1,0,-1),abs(np.array(qi[1:])))/k**2
+    ck('true_supremum_over_adaptive_original_charge_centers',max(cover)<=bound+1e-12)
+  ck('pinching_dominates_every_diagonal_entry',np.sum(abs(np.diag(y))**2)/N<=mass[same].sum()+1e-12)
+ # Micro-Palm data can be chosen after H. Include an eigenbasis explicitly diagonalizing the full true blocks.
+ for q in [.3,.7]:
+  sel=w[:,eig<=np.quantile(eig,q)];Q=sel@sel.conj().T;b=B.copy();weights=np.empty(N)
+  for val in np.unique(t):
+   idx=np.flatnonzero(t==val);u=b[:,idx];R0=u.conj().T@Q@u
+   _,p=np.linalg.eigh(R0);b[:,idx]=u@p
+  weights=np.maximum(np.diag(b.conj().T@Q@b).real,0)
+  post=weights/weights.sum();diff=post-1/N;tv=sum(abs(diff))/2
+  err('postselected_Born_joint_event_and_uniform_label_probability',post-N**-1*weights/(np.trace(Q).real/N),4e-15)
+  err('data_adaptive_Palm_event_attains_true_TV',sum(diff[diff>0])-tv,3e-14)
+  env=np.array([round(min(abs(np.angle(np.exp(1j*(v-t[np.arange(N)!=i])))))*N,2) for i,v in enumerate(t)])
+  ck('true_labelled_nearest_gap_pushforward_total_variation_contracts',sum(abs(diff[env==x].sum()) for x in set(env))/2<=tv+3e-14)
+  ck('normalization_inequality_with_actual_reference',tv<=sum(abs(weights-.47))/(weights.sum())+3e-14)
+ # Critical error when using main-Heisenberg clock as dephaser of a physical microscopic width:
+ K=5;m=N;theta=T/(K*m)
+ err('single_main_clock_false_nearband_kernel_can_be_zero',abs(np.exp(1j*np.arange(K)*m*theta).sum()/K),2e-14)
+# Full box slice translations and simple combinatorial estimates including skew aspect ratios.
+for shape in [(9,13),(15,21),(11,27,13)]:
+ for u in itertools.product([-2,0,1],repeat=len(shape)):
+  if not any(u):continue
+  for j in [1,2,3]:
+   intersect=np.prod([max(0,L-abs(j*a)) for L,a in zip(shape,u)])/np.prod(shape)
+   ck('oblique_box_translation_symmetric_difference_control',2*(1-intersect)<=2*j*sum(abs(a)/L for a,L in zip(u,shape))+1e-13)
+print(json.dumps(dict(total=sum(C.values()),counts=C,max_errors=E,scope='genuine finite Planck field; exact free group ring, adaptive charge, pinching and Palm checks; no comparison of the unknown unheated local law to Sine'),indent=2,sort_keys=True))

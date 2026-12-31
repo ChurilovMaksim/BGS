@@ -1,0 +1,134 @@
+if not __debug__: raise RuntimeError("Run without -O/-OO/PYTHONOPTIMIZE.")
+import itertools, math, sys, pathlib, hashlib, json
+from collections import Counter,defaultdict
+from decimal import Decimal as D, getcontext
+from fractions import Fraction as F
+import numpy as np
+from scipy.special import gammaln
+base=pathlib.Path(__file__).resolve().parent
+proof_name='native_unmarked_w6_cubic_compensated_poisson_law_and_constant_gap_history.md'
+required_sha='48e5560662afd3871b2bd40f8d9925a131aca7fd640a94bb6cde69092a0238dc'
+paths=[base/proof_name,base.parent.parent/'mathematics'/'fixed-map'/proof_name]
+present=[p for p in paths if p.is_file()]
+if not present: raise RuntimeError('missing exact proof source: '+proof_name)
+if any(hashlib.sha256(p.read_bytes()).hexdigest()!=required_sha for p in present): raise RuntimeError('source drift')
+src=present[0];sha=required_sha
+counts=Counter(); neg=Counter(); eps={}
+def ck(k,z):
+ if not z:raise AssertionError(k)
+ counts[k]+=1
+def err(k,x,tol=3e-10):
+ eps[k]=max(eps.get(k,0),float(x));ck(k,x<tol)
+def adverse(k,y):
+ if y:neg[k]+=1
+T=((3,2),(4,3)); S=((3,-2),(-4,3)); I=((1,0),(0,1))
+def mv(A,d):return (A[0][0]*d[0]+A[0][1]*d[1],A[1][0]*d[0]+A[1][1]*d[1])
+def mul(A,B):return tuple(tuple(A[i][0]*B[0][j]+A[i][1]*B[1][j] for j in (0,1)) for i in (0,1))
+def powT(k):
+ z=I; t=T if k>=0 else S;k=abs(k)
+ while k:
+  if k&1:z=mul(z,t)
+  k>>=1;t=mul(t,t)
+ return z
+R={0:4,-1:2,1:2,-6:-1,6:-1,-7:-2,7:-2,-8:-1,8:-1}
+raw={}
+for x,y in itertools.product(range(-10,11),range(-1,2)):
+ k=R.get(x,0);a,b=( (2000*(abs(x)==7)+100*k-400*(x==0),5*(R.get(x+1,0)-R.get(x-1,0))) if y==0 else (-3*k,-4*y*k))
+ if a or b:raw[x,y]=(a,b)
+ck('centered_native_support',len(raw)==32 and (0,0) not in raw)
+absraw=lambda z:abs(z[0])+abs(z[1])
+W=Counter(); bag=defaultdict(list)
+for h,p in itertools.product(range(-55,56),raw):
+ q=mv(powT(h),p);W[q]+=absraw(raw[p]);bag[q].append((h,p))
+def summaps(d):return sum(u*W[d[0]-x,d[1]-y] for (x,y),u in W.items())
+Cby={p:summaps(p) for p in raw};mult=Counter(Cby.values())
+ck('published_all_raw_second_residue_numerators',mult=={85184:4,100136:2,110364:2,113540:8,119280:4,131600:2,139160:4,798752:2,895552:2,899320:2})
+nuc=0;cmin=10**100;classes={tuple(sorted(q for _,q in bag[p])) for p in raw};rep=[]
+for o in sorted(classes):
+ a,b=map(sum,zip(*(raw[v] for v in o)));c=a*a+b*b
+ nuc+=c;cmin=min(cmin,c);rep.append(o[0])
+ck('signed_orbit_weights',len(rep)==30 and nuc==6603188 and cmin==25)
+M2=sum(F(z,2*4000**2)**2 for z in Cby.values())
+ck('second_absolute_bound',M2==F(151349062357,32000000000000) and M2<F(473,100000)) # also check rational, no floating requirement
+ck('rate_inequality_all',all(2*math.sqrt(2)*Cby[p]/(2*4000**2)/400 < math.sqrt(25/4000**2)/2 for p in rep))
+lam=3+math.sqrt(8);ck('exact_Green_cyclic_coefficient',abs(1/(1-1/lam)+1/(lam-1)-math.sqrt(2))<1e-14)
+# Full finite native cyclic quotient, *not* the bounded infinite lattice support used to derive (4).
+rng=np.random.default_rng(283680)
+for m in (113,121,172,239):
+ M=powT(m); A=((M[0][0]-1,M[0][1]),(M[1][0],M[1][1]-1)); adj=((A[1][1],-A[0][1]),(-A[1][0],A[0][0]));det=abs(A[0][0]*A[1][1]-A[0][1]*A[1][0])
+ def cl(x):return tuple(z%det for z in mv(adj,x))
+ B=defaultdict(list);G={}
+ for k in range(m):
+  E=powT(k)
+  for p,wt in raw.items():B[cl(mv(E,p))].append((k,p,absraw(wt)))
+  for p in rep:G[k,p]=cl(mv(E,p))
+ ck('all_dated_representatives_nonzero_and_distinct',len(set(G.values()))==m*30 and (0,0) not in G.values())
+ weights={x:sum(z[2] for z in a) for x,a in B.items()}
+ first={x:complex(*map(sum,zip(*(raw[q] for k,q,w in a)))) for x,a in B.items()}
+ for i in (0,1,m//2,m-2,m-1):
+  for p in rep:
+   point=G[i,p]; tot=0;distance=0
+   for (u,v),w in weights.items():
+    c=((point[0]-u)%det,(point[1]-v)%det)
+    if c not in weights:continue
+    tot+=w*weights[c]
+    for k,q,_ in B[u,v]:
+     # Every native contribution to the one-charge second Taylor channel is indeed local to its target.
+     di=(k-i+m//2)%m-m//2;distance=max(distance,abs(di))
+     for n,r,_ in B[c]:
+      dn=(n-i+m//2)%m-m//2; v1=mv(powT(di),q);v2=mv(powT(dn),r)
+      ck('quotient_pair_is_lifted_integer_three_event_excursion',v1[0]+v2[0]==p[0] and v1[1]+v2[1]==p[1])
+   ck('complete_cyclic_second_amplitude_majorant_equals_local_census',tot==Cby[p] and distance<=55)
+   ck('physical_coherent_first_channel',first[point]==sum(complex(*raw[q]) for _,q in bag[p]))
+   adverse('false_one_raw_per_dated_charge',len(B[point])!=1)
+ # independent directional forcing residuals for arbitrary integer cycles and adverse wrapping forces
+ for k in range(18):
+  y=np.zeros((m,2),dtype=np.int64)
+  for j in rng.choice(m,size=4+k%8,replace=False):y[j]=rng.integers(-7,8,2)
+  f=np.roll(y,-1,axis=0)-y@np.array(T).T
+  rr=lambda z:np.abs(z[:,0])+np.abs(z[:,1])/math.sqrt(2)
+  ck('closed_native_Green_budget',rr(y).sum()<=math.sqrt(2)*rr(f).sum()+1e-12)
+  uu=y[:,0]+y[:,1]/math.sqrt(2);vv=y[:,0]-y[:,1]/math.sqrt(2)
+  fu=f[:,0]+f[:,1]/math.sqrt(2);fv=f[:,0]-f[:,1]/math.sqrt(2)
+  predU=-sum(lam**(-h-1)*np.roll(fu,-h) for h in range(48))
+  predV=sum(lam**(-h)*np.roll(fv,h+1) for h in range(48))
+  err('both_sided_Green_actual_calendar_identity',max(abs(uu-predU).max(),abs(vv-predV).max()))
+  adverse('wrong_stable_time_orientation',max(abs(vv-sum(lam**(-h)*np.roll(fv,-h-1) for h in range(48))))>1)
+# Actual first/second complex coefficient support vs an incorrectly conjugated cubic or linear-in-Hellinger surrogate.
+for K in (11,13,17,19,23):
+ for l in range(12):
+  alpha=rng.normal(size=K)+1j*rng.normal(size=K);alpha[rng.random(K)<.3]=0;alpha[0]=0
+  b=rng.normal(size=K)+1j*rng.normal(size=K);c=rng.normal(size=K)+1j*rng.normal(size=K)
+  a=np.zeros(K,complex);a[0]=1
+  cc=np.conj(a)*c+a*np.conj(c)+np.conj(alpha)*b+alpha*np.conj(b)
+  ck('actual_Born_cubic_drops_non_singletons',np.all(abs(cc[1:][alpha[1:]==0])<1e-13))
+  err('real_cubic_rate',np.max(abs(cc[1:]-2*np.real(np.conj(alpha[1:])*b[1:]))))
+  adverse('no_conjugation_is_false',np.max(abs(cc[1:]-2*np.real(alpha[1:]*b[1:])))>1)
+  rates=.04+.2*rng.random(K);rates2=rates*(1+.45*rng.uniform(-1,1,K))
+  n=np.arange(35);aff=1;tv=0;XY=[];X0=[]
+  for a1,a2 in zip(rates,rates2):
+   A=np.exp(-a1+n*np.log(a1)-gammaln(n+1));B0=np.exp(-a2+n*np.log(a2)-gammaln(n+1));aff*=np.sqrt(A*B0).sum();XY.append(A[:12]);X0.append(B0[:12])
+  H=(np.sqrt(rates2)-np.sqrt(rates))@(np.sqrt(rates2)-np.sqrt(rates))
+  err('independent_full_Poisson_affinity',abs(aff-math.exp(-H/2)))
+  ck('multidimensional_TV_Hellinger_upper',1-aff**2<=H+1e-13)
+  def net(lm):
+   root=np.exp(2j*np.pi*np.outer(np.arange(K),np.arange(K))/K)
+   ans=np.fft.fft(np.exp((root-1)@lm))/K
+   err('genuine_compound_character_positive',np.max(abs(ans.imag))+max(0.,-ans.real.min())+abs(ans.sum()-1))
+   return ans.real
+  p0=net(rates);p1=net(rates2);tv=.5*np.linalg.norm(p0-p1,1)
+  ck('net_pushforward_recovers_unmodified_law',tv<=math.sqrt(max(0.,1-aff*aff))+1e-12)
+  adverse('a_signed_exponent_is_not_the_Poisson_law',np.linalg.norm(rates2-rates,1)>tv*2)
+# Mixed genuine and comparator labels can coincide on the same transition. Geometric integer budget must be local per excursion.
+for t in range(2,1004):ck('no_two_true_jumps_in_underfunded_excursion',81*(t-1)>36*t+1)
+getcontext().prec=75;nu=D(nuc)/4000**2
+lit={}
+for n in (33,34,35,36,37,38):
+ N=41**n;s=D(N)*D(10)**-80;m=D(7)*N/4;X=m*s**4
+ D0=D('2.56e8')*X+D('1e-95');delta=(D0/(1-D0)+2*D('1e-100'))/(2*(1-D('1e-100')))+(D('.0131')*X).sqrt()
+ bound=delta+36*nu*s**2+D('80.5')*nu**2*X
+ lit[str(n)]={'safe_upper':str(bound),'mean_floor':str(D(5)*nu*N*s*s/4)}
+ if n==37:ck('literal_37',bound<D('2.4e-12'))
+ if n==38:ck('literal_38',bound<D('6.1e-6') and D(5)*nu*N*s*s/4>D('3.7e23'))
+if min(neg.values())<5 or len(neg)!=4:raise AssertionError(neg)
+print(json.dumps({'status':'PASS','source':sha,'counts':counts,'negative':neg,'max_errors':eps,'total':sum(counts.values()),'sec2_squares_rational':str(M2),'literal':lit,'scope':'full finite winding alias and local amplitude enumeration, orientation/Poisson/spacing bounds and thresholds; numerical checks do not prove asymptotic analytic result.'},indent=2,sort_keys=True))
