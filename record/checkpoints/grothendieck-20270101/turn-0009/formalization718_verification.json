@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "run_id": 53015521945,
+  "job_id": 164156296330,
+  "checkout": "b2dec491efe3815de195467586f84d4d11344e53",
+  "build_jobs": 10373,
+  "decoded_char_count": 1944214,
+  "bounded_exports": [
+    "2026-12-31T18:36:40.2327851Z info: Bgs/EntropyPVMPoleFinite.lean:37:0: 'Bgs.EntropyPVMPoleFinite.lowThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "2026-12-31T18:36:40.2340712Z info: Bgs/EntropyPVMPoleFinite.lean:38:0: 'Bgs.EntropyPVMPoleFinite.highThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "2026-12-31T18:36:40.2342140Z info: Bgs/EntropyPVMPoleFinite.lean:39:0: 'Bgs.EntropyPVMPoleFinite.stationaryAccretive' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "2026-12-31T18:36:40.2343618Z info: Bgs/EntropyPVMPoleFinite.lean:40:0: 'Bgs.EntropyPVMPoleFinite.eigenLens' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "2026-12-31T18:36:40.2344974Z info: Bgs/EntropyPVMPoleFinite.lean:41:0: 'Bgs.EntropyPVMPoleFinite.coefficientBounds' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "2026-12-31T18:36:40.2346354Z info: Bgs/EntropyPVMPoleFinite.lean:42:0: 'Bgs.EntropyPVMPoleFinite.stationaryNumerator' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "2026-12-31T18:36:40.2348109Z info: Bgs/EntropyPVMPoleFinite.lean:43:0: 'Bgs.EntropyPVMPoleFinite.roundWeight' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "2026-12-31T18:36:40.3331416Z info: Bgs/MetricNeutralHeatFinite.lean:36:0: 'Bgs.MetricNeutralHeatFinite.steinScaled' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "2026-12-31T18:36:40.3358808Z info: Bgs/MetricNeutralHeatFinite.lean:37:0: 'Bgs.MetricNeutralHeatFinite.bilateralLinear' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "2026-12-31T18:36:40.3391853Z info: Bgs/MetricNeutralHeatFinite.lean:38:0: 'Bgs.MetricNeutralHeatFinite.localMetricConstant' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "2026-12-31T18:36:40.3421220Z info: Bgs/MetricNeutralHeatFinite.lean:39:0: 'Bgs.MetricNeutralHeatFinite.projectionConstant' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "2026-12-31T18:36:40.3481356Z info: Bgs/MetricNeutralHeatFinite.lean:40:0: 'Bgs.MetricNeutralHeatFinite.neutralQuotient' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "2026-12-31T18:36:40.3563205Z info: Bgs/MetricNeutralHeatFinite.lean:41:0: 'Bgs.MetricNeutralHeatFinite.quadraticPair' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "2026-12-31T18:36:40.3564912Z info: Bgs/MetricNeutralHeatFinite.lean:42:0: 'Bgs.MetricNeutralHeatFinite.squareCompleteScaled' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "2026-12-31T18:36:40.3566483Z info: Bgs/MetricNeutralHeatFinite.lean:43:0: 'Bgs.MetricNeutralHeatFinite.braidCross' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "checkout_lines": [
+    "2026-12-31T18:19:00.4305015Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +b2dec491efe3815de195467586f84d4d11344e53:refs/remotes/pull/718/merge",
+    "2026-12-31T18:19:14.8706085Z  * [new ref]           b2dec491efe3815de195467586f84d4d11344e53 -> pull/718/merge",
+    "2026-12-31T18:19:18.4163057Z b2dec491efe3815de195467586f84d4d11344e53"
+  ],
+  "build_line": "2026-12-31T18:47:54.1828501Z Build completed successfully (10373 jobs).",
+  "scope": "Actual decoded fresh GitHub hosted logs; exact checkout, full build and 15 new standard-axiom bounded exports checked. Entire analytic theorem not axiomatized."
+}
