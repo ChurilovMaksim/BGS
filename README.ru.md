@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2543 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2606.**
-Доказано в заявленном объёме: 2472; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**2545 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2608.**
+Доказано в заявленном объёме: 2474; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,8 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-2608](mathematics/fixed-map/registration_trace_2608.md) | Exact preservation of the complete ergodic-intensity distribution and full large-fixed microscopic Dyson relaxation to the corresponding sine mixture | proved |
+| [BGS-TRACE-2607](mathematics/fixed-map/registration_trace_2607.md) | Full large fixed microscopic circular Dyson heat relaxation to Sine2 at unit component density | proved |
 | [BGS-TRACE-2606](mathematics/fixed-map/registration_trace_2606.md) | Rooted fixed microscopic Dyson heat preserves every initial intensity and propagates same-order count uniform integrability | proved |
 | [BGS-TRACE-2605](mathematics/fixed-map/registration_trace_2605.md) | Sharp zero-frequency compressibility separates ergodic density mixing from every hidden local-pair diffraction defect | proved |
 | [BGS-TRACE-2604](mathematics/fixed-map/registration_trace_2604.md) | Full native sharp broad difference escape with three genuine legs and every affine proper-period signed stratum of coindex at least three | proved |
@@ -142,8 +144,6 @@ $$
 | [BGS-TRACE-2595](mathematics/fixed-map/registration_trace_2595.md) | Physical kick torus algebraic unseparated intensity tomography | proved |
 | [BGS-TRACE-2594](mathematics/fixed-map/registration_trace_2594.md) | Unheated pin sharp increasing-concave order and adaptive origin quantile threshold | proved |
 | [BGS-TRACE-2593](mathematics/fixed-map/registration_trace_2593.md) | Actual full previously proved short trace horizon excludes earlier pressure-cell extremality and pins population | proved |
-| [BGS-TRACE-2592](mathematics/fixed-map/registration_trace_2592.md) | Short trace Fejer pin rigidity and mesoscopic Bragg concentration | proved |
-| [BGS-TRACE-2591](mathematics/fixed-map/registration_trace_2591.md) | Sharp geometrical cluster capacity for the unheated positive pin | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 
