@@ -1,0 +1,130 @@
+{
+  "status": "PASS",
+  "artifacts": [
+    {
+      "name": "wave2-portable-ZEN3-52920773673",
+      "id": 18311433035,
+      "digest": "sha256:fda986d0f38f96233fce118211c657de49306367e359fa0500afdb2efe9a9077",
+      "verified": {
+        "status": "PASS",
+        "artifact_sha256": "fda986d0f38f96233fce118211c657de49306367e359fa0500afdb2efe9a9077",
+        "sources": 70,
+        "files": 44,
+        "tasks": {
+          "echo": {
+            "scientific": "1af1744e165e7f0a3b8fc066ab39581f6000c5883882db593d619dbcf1e201af",
+            "mode": "strict_typed_exact",
+            "source": "b7377f0c368c7d9fea7c41eeea78b5815fd2e1fe2b2a5e0f6d4597d1b460a4fd",
+            "stdout": "fe58a41e37ee8dc55e449dcdf1bc7f86584d92fc4431535617518ab8df9a67fa"
+          },
+          "centering": {
+            "scientific": "ad5df54b29713bc076ebdc11e690398be23ba920e86222c9008f9b06863e2403",
+            "mode": "strict_typed_exact",
+            "source": "44b0afc0181d2090dda2cc6b9b007b0bcb16b869948ebe47b32979057a7c8f1d",
+            "stdout": "d1c75e81401ad0cebc0426b97b61da67b6d9d318383cf3997aeecc58a092af59"
+          },
+          "rounding": {
+            "scientific": "785d6f72c01aa8218e66fafd9f08b0af7417283c48c884bee2c5c9f4c6c93a1a",
+            "mode": "authenticated_exact_v1_except_four_basis_invariant_schur_split_norms_v2",
+            "source": "61e0cded2dd304dd876b4c72033db0c922e344e145ce45b2ec311dfbde86f6c5",
+            "stdout": "07f720095ed57976d1f5e9e82375760fcabd69d1f1d49d8aeb7180f0670534dd"
+          },
+          "actual_one_pinch": {
+            "scientific": "101a59e6ec4e3c946ccca89b523dcc1f2aaac0fc831b32cfc135dbf001ca7dac",
+            "mode": "strict_typed_exact",
+            "source": "da8cc8f11f955e26c7c7996e7dca34bf5d5c7ed148866e81b315a3d48e5c313c",
+            "stdout": "ce72aeb52b7f4b27a4298404ff63cce7b8217b67ca018394ce72822dc4870c4d"
+          },
+          "hook_bridge": {
+            "scientific": "d4406db8b54f04ce2c4defff0ef6a7bb0ea993b5e5c5bbdef58201f38a371d23",
+            "mode": "strict_typed_exact",
+            "source": "77d07faa6de52a0ea8539f32d7951d9d23c3256b095f132bafbc0c9da74e7863",
+            "stdout": "5f4f772eb8a06526b298b48e470ffd940776248ed080b2ca13ee57637eb592d1"
+          },
+          "hook_downstream": {
+            "scientific": "3afd5337da2f765140f9aea800933c7eaaae9e9c864384abe37cf1152e294207",
+            "mode": "strict_typed_exact",
+            "source": "e3232fd9b6f006892e6254bfb1d0c74291e4ea5166c12cc7e3e8525c85910dfb",
+            "stdout": "d022bca6423b0d92666bc8dc2be0c45c89eabd6672caed4c600c98d5bd80100d"
+          },
+          "ward_covariance": {
+            "scientific": "26ba84a6c6f3716edd0fd385577dec335c498aa6890a1b2fcf4ed283e57ee064",
+            "mode": "strict_typed_exact_with_declared_numeric_diagnostics",
+            "source": "e490069bab34844eac812d00ee43f3fc51ce17fc311d182cb5556302816d397c",
+            "stdout": "fe0565457e0f18173e9fa787070d532a44d3ebd1b149925a92c4b592f8b927f9"
+          },
+          "ward_permutations": {
+            "scientific": "500e67be3a4c5ac65bb994e83222a5808224f603b8ed65cf6dca6b274e091193",
+            "mode": "strict_typed_exact",
+            "source": "8fffdf145579f6f7edb3998403ee0d6a0b7616f1cbc49bed2a46de6413234a95",
+            "stdout": "225c1d15889ea85576bc949dde241b0aabbdff017c03c9861b05663ebf327ff7"
+          }
+        }
+      }
+    },
+    {
+      "name": "wave2-portable-HASWELL-52920773673",
+      "id": 18310604242,
+      "digest": "sha256:feb8e9848c186619bfb63549d40f9371f5611afe9a0907bea4426562bb6f68bc",
+      "verified": {
+        "status": "PASS",
+        "artifact_sha256": "feb8e9848c186619bfb63549d40f9371f5611afe9a0907bea4426562bb6f68bc",
+        "sources": 70,
+        "files": 44,
+        "tasks": {
+          "echo": {
+            "scientific": "1af1744e165e7f0a3b8fc066ab39581f6000c5883882db593d619dbcf1e201af",
+            "mode": "strict_typed_exact",
+            "source": "b7377f0c368c7d9fea7c41eeea78b5815fd2e1fe2b2a5e0f6d4597d1b460a4fd",
+            "stdout": "bab3feb70290bcef280c0134fba6ffa72db790c4045bb89260b50106fecd0943"
+          },
+          "centering": {
+            "scientific": "ad5df54b29713bc076ebdc11e690398be23ba920e86222c9008f9b06863e2403",
+            "mode": "strict_typed_exact",
+            "source": "44b0afc0181d2090dda2cc6b9b007b0bcb16b869948ebe47b32979057a7c8f1d",
+            "stdout": "d1c75e81401ad0cebc0426b97b61da67b6d9d318383cf3997aeecc58a092af59"
+          },
+          "rounding": {
+            "scientific": "785d6f72c01aa8218e66fafd9f08b0af7417283c48c884bee2c5c9f4c6c93a1a",
+            "mode": "authenticated_exact_v1_except_four_basis_invariant_schur_split_norms_v2",
+            "source": "61e0cded2dd304dd876b4c72033db0c922e344e145ce45b2ec311dfbde86f6c5",
+            "stdout": "07f720095ed57976d1f5e9e82375760fcabd69d1f1d49d8aeb7180f0670534dd"
+          },
+          "actual_one_pinch": {
+            "scientific": "101a59e6ec4e3c946ccca89b523dcc1f2aaac0fc831b32cfc135dbf001ca7dac",
+            "mode": "strict_typed_exact",
+            "source": "da8cc8f11f955e26c7c7996e7dca34bf5d5c7ed148866e81b315a3d48e5c313c",
+            "stdout": "d82309365b7da7565a32a8dd8179a801f3aafa675be6411c3258c3663c109173"
+          },
+          "hook_bridge": {
+            "scientific": "d4406db8b54f04ce2c4defff0ef6a7bb0ea993b5e5c5bbdef58201f38a371d23",
+            "mode": "strict_typed_exact",
+            "source": "77d07faa6de52a0ea8539f32d7951d9d23c3256b095f132bafbc0c9da74e7863",
+            "stdout": "e0ddf073a076b177044935e02e75ad5441b66b7b8d5f45a01cfb1f5ee345156d"
+          },
+          "hook_downstream": {
+            "scientific": "3afd5337da2f765140f9aea800933c7eaaae9e9c864384abe37cf1152e294207",
+            "mode": "strict_typed_exact",
+            "source": "e3232fd9b6f006892e6254bfb1d0c74291e4ea5166c12cc7e3e8525c85910dfb",
+            "stdout": "d022bca6423b0d92666bc8dc2be0c45c89eabd6672caed4c600c98d5bd80100d"
+          },
+          "ward_covariance": {
+            "scientific": "26ba84a6c6f3716edd0fd385577dec335c498aa6890a1b2fcf4ed283e57ee064",
+            "mode": "strict_typed_exact_with_declared_numeric_diagnostics",
+            "source": "e490069bab34844eac812d00ee43f3fc51ce17fc311d182cb5556302816d397c",
+            "stdout": "fe0565457e0f18173e9fa787070d532a44d3ebd1b149925a92c4b592f8b927f9"
+          },
+          "ward_permutations": {
+            "scientific": "500e67be3a4c5ac65bb994e83222a5808224f603b8ed65cf6dca6b274e091193",
+            "mode": "strict_typed_exact",
+            "source": "8fffdf145579f6f7edb3998403ee0d6a0b7616f1cbc49bed2a46de6413234a95",
+            "stdout": "225c1d15889ea85576bc949dde241b0aabbdff017c03c9861b05663ebf327ff7"
+          }
+        }
+      }
+    }
+  ],
+  "sameScientific": true,
+  "sameSource": true,
+  "sameStdout": 5
+}
