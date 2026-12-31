@@ -1,0 +1,13 @@
+# Independent analytical exact-source review: gauge-free two-hole harmonic mean and scalar stationary mixture
+
+Verdict: PASS in the stated scopes.
+
+Exact sources: `micro-heat-31/gauge_free_levy_two_hole_harmonic_mean.md` SHA 2eb463121ae9d135ac9688a04c92afa980c83c5bf8b128de6c5f815e8426572a; `micro-heat-31/gauge_free_levy_scalar_stationarity_by_exact_harmonic_mean.md` SHA dc2cc3be42f359d226dc7533d88b85926975e9f6cfeeb5ffe39b411748474d92. Reviewed complete files.
+
+1. Weyl confluent alternant gives normalized one-coordinate Laurent character with the signed product denominator, calibrated on the sea binomial sum. Weight probabilities are nonnegative by restriction of the unitary representation; neutrality gives zero mean. The coefficient z^-1 of (f−1)/(z−1)^2 is exactly the negative-part mean, with zero polynomial contribution from f−1's nonnegative powers. In the two-hole state only v=i−n<0 contributes. The coefficient sign (−1)^(N+1) cancels denominator sign (−1)^(N−1); rising-factorial cancellation gives nM/[N(M+n)]. Thus E|W|=2nM/[N(M+n)] and J eigenvalue −4π nM/[N(M+n)] on every translated signed block. Angular cot-level Jacobian and Fejer multiplier normalization agree. The complement interchange preserves the multiplier.
+
+2. Exact finite radial identity: mixed derivative of exp[−2(bM+an)/N] multiplies 4Mn/N², and integrating t≥0 simultaneously in a,b contributes N/[2(M+n)], giving J multiplier −4πMn/[N(M+n)]. Antisymmetric wedge term has the same factor. Fixed N absolute convergence of the signed polynomial-growth character sums justifies differentiation and integration. No limit of differentiated signed native sums used.
+
+3. Distributional passage: compact subwedges have locally bounded ratio and J ratio means by the separately established gauge-free continuity and tail bounds. k_N N²→4a²b²/(b²−a²) locally uniformly positive, hence distributional mixed derivative identity. If JZ=0, W=A(a)+B(b); bounded Z and diverging k at b↓a give B=−A. Broad fixed-contrast boundary uses stationary component intensity and normalized positive Cauchy ergodic averaging, including possible lost intensity; bounded ratio yields L(2a). This fixes the function A up to a constant and gives (b² L(2a)−a²L(2b))/(b²−a²) after adding the correctly simplified finite Haar limit. Conditional scalar equality can imply corresponding pair via second monotone/Fatou expansion and Stieltjes uniqueness as stated. It does not assert higher-order law, original native stationarity, finite pair UI or J2.
+
+Conclusion: exact harmonic multiplier and scalar stationary mixture theorem valid under their stated premises. No inference of physical unmatched cancellation. This review is analytical; finite/Lean evidence is recorded separately in micro-heat's manifest.

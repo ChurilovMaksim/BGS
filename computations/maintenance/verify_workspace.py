@@ -254,6 +254,13 @@ HILBERT_STANDALONE_CHECKS = frozenset({
 # Keep this explicit: other top-level programs may be library fragments or heavy
 # generators and must not enter default CI solely from lexical heuristics.
 REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
+    'verify_groth_levy_clock_localization_verify_low_clock_nonzero_exterior_independent',
+    'verify_groth_gaugefree_levy_verify_gauge_free_cot_generator',
+    'verify_groth_gaugefree_levy_verify_gauge_free_two_hole_harmonic_mean',
+    'verify_groth_gaugefree_levy_verify_gauge_free_wave_stationarity',
+    'verify_groth_gaugefree_levy_verify_gaugefree_broad_conditioning_independent',
+    'verify_groth_levy_clock_localization_verify_gauge_free_compact_low_clock',
+    'verify_groth_levy_clock_localization_verify_gauge_free_two_clock_localization',
     'verify_groth_phase_mixture_verify_one_sided_mixture',
     'verify_groth_reflection_trotter_verify_small_reflection_generator',
     'verify_groth_reflection_trotter_verify_thinning',

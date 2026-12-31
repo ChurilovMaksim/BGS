@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2548 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2611.**
-Доказано в заявленном объёме: 2477; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**2550 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2613.**
+Доказано в заявленном объёме: 2479; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,8 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-2613](mathematics/fixed-map/registration_trace_2613.md) | Exact signed compact complementary-clock localization of the complete microscopic Lévy equation for every original finite spectrum | proved |
+| [BGS-TRACE-2612](mathematics/fixed-map/registration_trace_2612.md) | Gauge-free cot-level generator on arbitrary realizable rooted laws and exact complete two-hole harmonic mean stationary scalar and pair characterization | proved |
 | [BGS-TRACE-2611](mathematics/fixed-map/registration_trace_2611.md) | Stationarity under a single commuting finite phase probability mixture accumulating at identity forces the full unit-density weak Sine2 law | proved |
 | [BGS-TRACE-2610](mathematics/fixed-map/registration_trace_2610.md) | Uniform compact-gauge rank-one Trotter comparison and a new conditional full Sine2 characterization, with exact stationary pair and thinning consequences | proved |
 | [BGS-TRACE-2609](mathematics/fixed-map/registration_trace_2609.md) | Rooted rank-one reflection continuity at unit component density, native fixed-design implementation, and sharp escaped-Hilbert obstruction | proved |
@@ -142,8 +144,6 @@ $$
 | [BGS-TRACE-2600](mathematics/fixed-map/registration_trace_2600.md) | Intensity-preserving weak initial spectra determine every pointwise positive microscopic heat pair energy with the critical low-clock weight | proved |
 | [BGS-TRACE-2599](mathematics/fixed-map/registration_trace_2599.md) | Sharp quantitative complete half-Heisenberg positive-budget stability with hidden diffraction defect | proved |
 | [BGS-TRACE-2598](mathematics/fixed-map/registration_trace_2598.md) | Effective all-tower inverse secular tropical radial distribution | proved |
-| [BGS-TRACE-2597](mathematics/fixed-map/registration_trace_2597.md) | Actual inverse heat eightfold Sturm escape on literal tower level 32 | proved |
-| [BGS-TRACE-2596](mathematics/fixed-map/registration_trace_2596.md) | Physical synchronized inverse gain infinite Cesaro mean with coercive gradient frame | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

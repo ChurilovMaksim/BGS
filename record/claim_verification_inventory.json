@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "ba368abb00b8a9c6b7777dede266e7fcdfcbcf61",
+  "source_blob_sha": "43ef4bcfeea7de2c0a6e265720f582f8afeccfc2",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -103204,6 +103204,145 @@
         "evidence": 13,
         "verifiers": 1,
         "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261231"
+    },
+    {
+      "id": "BGS-TRACE-2612",
+      "title": "Gauge-free cot-level generator on arbitrary realizable rooted laws and exact complete two-hole harmonic mean stationary scalar and pair characterization",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Exact symmetric cot-level PV gauge removal for positive ratio generator on arbitrary realizable rooted weak laws incl nonunit component density, intensity loss and vacuum; native fixed-design implementation under moment accuracy; no limiting Lévy semigroup implied. Exact finite central rate -2π E|W| and harmonic-mean rate -4π M n/[N(M+n)] for each complete signed two-hole block, with full actual W6 coefficients retained. One-ratio J stationarity forces exact scalar means Z=(b² L(2a)-a² L(2b))/(b²-a²) corresponding to Sine-density mixture. Pair measure identification when EΛ² finite; all product J stationarity conditions on component-intensity tag, not full ergodic decomposition, and permits conditional pair conclusion without global second moment. Optional convex density bound requires bounded curvature as explicitly clarified (Laplace sufficient). No actual native J-stationarity, no higher-order weak Sine conclusion and no prelimit pair UI/J2.",
+      "evidence": [
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/MANIFEST.json",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/finite_replay.json",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/canonical_render.json",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/README.md",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/verifier_adaptations.json",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/adverse_replay.json",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/gaugefree-levy-1-GaugeFreeBroadConditioningFinite.initial-linter.log.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/gaugefree-levy-1-GaugeFreeBroadConditioningFinite.lean.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/gaugefree-levy-1-GaugeFreeBroadConditioningFinite.log.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/gaugefree-levy-1-GaugeFreeHarmonicMeanFinite.fresh.log.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/gaugefree-levy-1-GaugeFreeHarmonicMeanFinite.lean.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/gaugefree-levy-1-GaugeFreeHarmonicMeanFinite.log.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/gaugefree-levy-1-GaugeFreeScalarWaveFinite.fresh.log.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/gaugefree-levy-1-GaugeFreeScalarWaveFinite.lean.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/gaugefree-levy-1-GaugeFreeScalarWaveFinite.log.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/gaugefree-levy-1-gauge_free_cot_generator_scope_clarification.md.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/gaugefree-levy-1-gauge_free_cot_level_rank_one_levy_generator.md.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/gaugefree-levy-1-gauge_free_levy_conditioning_on_component_density.md.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/gaugefree-levy-1-gauge_free_levy_scalar_stationarity_by_exact_harmonic_mean.md.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/gaugefree-levy-1-gauge_free_levy_two_hole_harmonic_mean.md.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/gaugefree-levy-1-independent_gauge_free_levy_prerequisites_audit.md.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/gaugefree-levy-1-independent_gaugefree_cot_and_conditioning_audit.md.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/gaugefree-levy-1-independent_levy_harmonic_mean_scalar_audit.md.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/gaugefree-levy-1-integrator_supplement_manifest.json.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/gaugefree-levy-1-manifest.json",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/gaugefree-levy-1-replay_gauge_free_cot_generator.json.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/gaugefree-levy-1-replay_gauge_free_two_hole_harmonic_mean.json.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/gaugefree-levy-1-replay_gauge_free_wave_stationarity.json.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/gaugefree-levy-1-replay_gaugefree_broad_conditioning_independent.json.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/gaugefree-levy-1-source-manifest-extract.json.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/gaugefree-levy-1-verify_gauge_free_cot_generator.fresh.json.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/gaugefree-levy-1-verify_gauge_free_cot_generator.py.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/gaugefree-levy-1-verify_gauge_free_two_hole_harmonic_mean.fresh.json.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/gaugefree-levy-1-verify_gauge_free_two_hole_harmonic_mean.py.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/gaugefree-levy-1-verify_gauge_free_wave_stationarity.fresh.json.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/gaugefree-levy-1-verify_gauge_free_wave_stationarity.py.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/gaugefree-levy-1-verify_gaugefree_broad_conditioning_independent.py.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/reviews/gaugefree-levy-independent_gauge_free_levy_prerequisites_audit.md",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/reviews/gaugefree-levy-independent_gaugefree_cot_and_conditioning_audit.md",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/reviews/gaugefree-levy-independent_levy_harmonic_mean_scalar_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_groth_gaugefree_levy_verify_gauge_free_cot_generator.py",
+        "computations/verification/verify_groth_gaugefree_levy_verify_gauge_free_two_hole_harmonic_mean.py",
+        "computations/verification/verify_groth_gaugefree_levy_verify_gauge_free_wave_stationarity.py",
+        "computations/verification/verify_groth_gaugefree_levy_verify_gaugefree_broad_conditioning_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/GaugeFreeHarmonicMeanFinite.lean",
+        "formalization/Bgs/GaugeFreeScalarWaveFinite.lean",
+        "formalization/Bgs/GaugeFreeBroadConditioningFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 40,
+        "verifiers": 4,
+        "formalization": 3
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261231"
+    },
+    {
+      "id": "BGS-TRACE-2613",
+      "title": "Exact signed compact complementary-clock localization of the complete microscopic Lévy equation for every original finite spectrum",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Exact smooth lower cutoff deletion of full signed two-hole J residual with O(1/L) and upper cutoff O(exp(-2cR)), simultaneously compact away from zero in n/N,M/N, for every original finite spectrum and fixed positive separated real probes. Key separate complex radial bounds, swapped numerator pole assignments, exact full wedge Fourier shift, exterior M>N/2 and disjoint deletion supports. No absolute amplitude or hard-cut suppression, no simultaneous complex-variable bound, no native central compact cancellation; raw unheated zero-frequency B and canonical J2 remain open.",
+      "evidence": [
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/MANIFEST.json",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/finite_replay.json",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/canonical_render.json",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/README.md",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/verifier_adaptations.json",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/adverse_replay.json",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/levy-clock-localization-1-GaugeFreeCompactLowFinite.fresh.log.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/levy-clock-localization-1-GaugeFreeCompactLowFinite.lean.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/levy-clock-localization-1-GaugeFreeCompactLowFinite.log.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/levy-clock-localization-1-GaugeFreeTwoClockLocalizationFinite.fresh.log.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/levy-clock-localization-1-GaugeFreeTwoClockLocalizationFinite.lean.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/levy-clock-localization-1-GaugeFreeTwoClockLocalizationFinite.log.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/levy-clock-localization-1-gauge_free_levy_compact_low_clock_cutoff.md.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/levy-clock-localization-1-gauge_free_levy_compact_two_clock_localization.md.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/levy-clock-localization-1-independent_compact_clock_localization_audit.md.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/levy-clock-localization-1-manifest.json",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/levy-clock-localization-1-replay_gauge_free_compact_low_clock.json.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/levy-clock-localization-1-replay_gauge_free_two_clock_localization.json.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/levy-clock-localization-1-source-manifest-extract.json.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/levy-clock-localization-1-verify_gauge_free_compact_low_clock.fresh.json.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/levy-clock-localization-1-verify_gauge_free_compact_low_clock.py.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/levy-clock-localization-1-verify_gauge_free_two_clock_localization.fresh.json.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/levy-clock-localization-1-verify_gauge_free_two_clock_localization.py.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/reviews/levy-clock-localization-independent_compact_clock_localization_audit.md",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/levy-clock-localization-1-verify_low_clock_nonzero_exterior_independent.py.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_groth_levy_clock_localization_verify_gauge_free_compact_low_clock.py",
+        "computations/verification/verify_groth_levy_clock_localization_verify_gauge_free_two_clock_localization.py",
+        "computations/verification/verify_groth_levy_clock_localization_verify_low_clock_nonzero_exterior_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/GaugeFreeCompactLowFinite.lean",
+        "formalization/Bgs/GaugeFreeTwoClockLocalizationFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 25,
+        "verifiers": 3,
+        "formalization": 2
       },
       "methods": [
         "analytic_proof",

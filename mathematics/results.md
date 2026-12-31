@@ -1,5 +1,14 @@
 # Theorem families and their limits
 
+## 2026-12-31: Gauge-free cot-level harmonic scalar stationarity and signed compact clock localization
+
+**BGS-TRACE-2612 (proved):** [Gauge-free cot-level generator on arbitrary realizable rooted laws and exact complete two-hole harmonic mean stationary scalar and pair characterization](../mathematics/fixed-map/registration_trace_2612.md). Exact symmetric cot-level PV gauge removal for positive ratio generator on arbitrary realizable rooted weak laws incl nonunit component density, intensity loss and vacuum; native fixed-design implementation under moment accuracy; no limiting Lévy semigroup implied. Exact finite central rate -2π E|W| and harmonic-mean rate -4π M n/[N(M+n)] for each complete signed two-hole block, with full actual W6 coefficients retained. One-ratio J stationarity forces exact scalar means Z=(b² L(2a)-a² L(2b))/(b²-a²) corresponding to Sine-density mixture. Pair measure identification when EΛ² finite; all product J stationarity conditions on component-intensity tag, not full ergodic decomposition, and permits conditional pair conclusion without global second moment. Optional convex density bound requires bounded curvature as explicitly clarified (Laplace sufficient). No actual native J-stationarity, no higher-order weak Sine conclusion and no prelimit pair UI/J2.
+
+**BGS-TRACE-2613 (proved):** [Exact signed compact complementary-clock localization of the complete microscopic Lévy equation for every original finite spectrum](../mathematics/fixed-map/registration_trace_2613.md). Exact smooth lower cutoff deletion of full signed two-hole J residual with O(1/L) and upper cutoff O(exp(-2cR)), simultaneously compact away from zero in n/N,M/N, for every original finite spectrum and fixed positive separated real probes. Key separate complex radial bounds, swapped numerator pole assignments, exact full wedge Fourier shift, exterior M>N/2 and disjoint deletion supports. No absolute amplitude or hard-cut suppression, no simultaneous complex-variable bound, no native central compact cancellation; raw unheated zero-frequency B and canonical J2 remain open.
+
+Independent reviews: [evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231](../evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/README.md).
+
+
 ## 2026-12-31: Rooted rank-one continuity, constant-gauge Trotter and phase-mixture stationarity
 
 **BGS-TRACE-2609 (proved):** [Rooted rank-one reflection continuity at unit component density, native fixed-design implementation, and sharp escaped-Hilbert obstruction](../mathematics/fixed-map/registration_trace_2609.md). Exact common-root joint weak convergence of standard Haar rank-one reflection for any realizable unit-component-density stationary law, multiplicities and random spectra included, no second count moment/pathwise counting rate. Compensated marked cot field fixed by weak input; complete native fixed-design short bridge implementation on literal 41-power tower under same density assumption. Sharp nonnative regular simple clocks with bounded gaps and exact long vanishing trace prefixes show failure without unit component density by escaped Hilbert level, output-only distinguishing statistic. No actual native unit density, original pin rank-one invariance, full BGS or J2.
@@ -2104,7 +2113,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2548 registered claims: 2477 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2550 registered claims: 2479 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -2271,7 +2280,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (2438 claims)
+### TRACE family (2440 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -4713,5 +4722,7 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2609` | **PROVED** | Rooted rank-one reflection continuity at unit component density, native fixed-design implementation, and sharp escaped-Hilbert obstruction |
 | `BGS-TRACE-2610` | **PROVED** | Uniform compact-gauge rank-one Trotter comparison and a new conditional full Sine2 characterization, with exact stationary pair and thinning consequences |
 | `BGS-TRACE-2611` | **PROVED** | Stationarity under a single commuting finite phase probability mixture accumulating at identity forces the full unit-density weak Sine2 law |
+| `BGS-TRACE-2612` | **PROVED** | Gauge-free cot-level generator on arbitrary realizable rooted laws and exact complete two-hole harmonic mean stationary scalar and pair characterization |
+| `BGS-TRACE-2613` | **PROVED** | Exact signed compact complementary-clock localization of the complete microscopic Lévy equation for every original finite spectrum |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
