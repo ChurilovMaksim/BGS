@@ -1,0 +1,94 @@
+[
+  {
+    "claim": "BGS-TRACE-2602",
+    "path": "computations/verification/verify_groth_weighted_graph_replay.py",
+    "sha256": "cd4a00d3843337b1158de9efe56a595f58f9f9907af8a083154bff61f78d2127",
+    "mode": "positive-normal-verify_groth_weighted_graph_replay",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "PASS 16 weighted support-tree sums, 203 Eulerian coefficients, 56 connected tree factors, 24 rank completion controls\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2602",
+    "path": "computations/verification/verify_groth_weighted_graph_replay.py",
+    "sha256": "cd4a00d3843337b1158de9efe56a595f58f9f9907af8a083154bff61f78d2127",
+    "mode": "positive-repeat-verify_groth_weighted_graph_replay",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "PASS 16 weighted support-tree sums, 203 Eulerian coefficients, 56 connected tree factors, 24 rank completion controls\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2602",
+    "path": "evidence/research/grothendieck_pointwise_heat_and_memory_cut_2600_2603_20261231/originals/weighted-graph-1-replay.py.txt",
+    "sha256": "10e14edc47be4e6aa12cd6ae980c94004670e651fe65353f9e919c1ccb174016",
+    "mode": "original-normal-verify_groth_weighted_graph_replay",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "PASS 16 weighted support-tree sums, 203 Eulerian coefficients, 56 connected tree factors, 24 rank completion controls\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2602",
+    "path": "computations/verification/verify_groth_weighted_graph_replay.py",
+    "sha256": "cd4a00d3843337b1158de9efe56a595f58f9f9907af8a083154bff61f78d2127",
+    "mode": "optimizer-refusal-verify_groth_weighted_graph_replay-O",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_weighted_graph_replay.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2602",
+    "path": "computations/verification/verify_groth_weighted_graph_replay.py",
+    "sha256": "cd4a00d3843337b1158de9efe56a595f58f9f9907af8a083154bff61f78d2127",
+    "mode": "optimizer-refusal-verify_groth_weighted_graph_replay-OO",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_weighted_graph_replay.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2602",
+    "path": "computations/verification/verify_groth_weighted_graph_replay.py",
+    "sha256": "cd4a00d3843337b1158de9efe56a595f58f9f9907af8a083154bff61f78d2127",
+    "mode": "optimizer-refusal-verify_groth_weighted_graph_replay-env1",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_weighted_graph_replay.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2602",
+    "path": "computations/verification/verify_groth_weighted_graph_replay.py",
+    "sha256": "cd4a00d3843337b1158de9efe56a595f58f9f9907af8a083154bff61f78d2127",
+    "mode": "optimizer-refusal-verify_groth_weighted_graph_replay-env2",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_weighted_graph_replay.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2602",
+    "path": "formalization/Bgs/GaborGraphMergeFinite.lean",
+    "sha256": "ad208015912fdf0d53f0e356a8796d6a49a45cb7c591b7b80198ee52fa0930fe",
+    "mode": "lean-warning-error",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2602",
+    "path": "formalization/Bgs/GaborGraphMergeFinite.lean",
+    "sha256": "ad208015912fdf0d53f0e356a8796d6a49a45cb7c591b7b80198ee52fa0930fe",
+    "mode": "lean-axiom-probe",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'exponent_strict' depends on axioms: [propext, Classical.choice, Quot.sound]\n'excess_branch_count' depends on axioms: [propext, Quot.sound]\n'flat_majorant_factor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'scalar_ratio_square' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "stderr": "",
+    "exact_appended_probe": "#print axioms exponent_strict\n#print axioms excess_branch_count\n#print axioms flat_majorant_factor\n#print axioms scalar_ratio_square\n",
+    "probe_sha256": "9a1bb662a343f190fa0ee152c6318709361cbea8a27628161c2ebd5f6c0393ee"
+  }
+]

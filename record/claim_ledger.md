@@ -1,5 +1,18 @@
 # Claim ledger
 
+## 2026-12-31: Recovered pointwise heat, native primitive coefficients and coherent graph completion
+
+**BGS-TRACE-2600 (proved):** [Intensity-preserving weak initial spectra determine every pointwise positive microscopic heat pair energy with the critical low-clock weight](../mathematics/fixed-map/registration_trace_2600.md). General deterministic or random finite initial circular spectra with common uniform origins and intensity-preserving stationary weak limit. At every fixed positive microscopic time compact band pair energy with weight O(u) at zero determined by weak limit, without second count UI. The exact low-clock variance criterion identifies the extra broad subordinate variance condition for nonvanishing-zero weights, with vanishing original broad second variance sufficient. Conditional on weak Sine (before heat or one fixed positive age), all fixed-positive-age pair bands equal CUE; no native premise or unheated J2.
+
+**BGS-TRACE-2601 (proved):** [Uniform actual primitive-zeta analytic multiplier stability transfers the complete fixed-positive microscopic heat compact-band pair energy](../mathematics/fixed-map/registration_trace_2601.md). Literal N=41^n tower and actual corrected strictly primitive orbit determinant. Uniform moving-shape diagonal H2 multiplier estimate yields the complete physical heated compact-band pair expression with explicit primitive coefficients, error O(1/log N+N^-kappa), and removes the logarithmic initial trace prefix before heat. Scalar proxy not an inner function or unitary model. No evaluation of the surviving primitive coefficient law, zero-frequency extension, unheated J2 or universality.
+
+**BGS-TRACE-2602 (proved):** [Weighted native Gabor complete Eulerian graph deletion of small branches and spatially spread giant high-excess components](../mathematics/fixed-map/registration_trace_2602.md). Actual fixed unitary, exact N-squared label Gabor transfer, all odd large N. Exact full ratio/polymer completion permits deleting small repeated components on up to kappa log N/loglog N occupied exact labels, and arbitrary giant supports under stated weighted spatial spread and excess. No conclusion for almost-simple or locally overloaded giants, raw W6 sector matching, native density or J2.
+
+**BGS-TRACE-2603 (proved):** [Coherent signed Euler-core memory contraction and exact support-dependent full ratio deletion across a common memory cut](../mathematics/fixed-map/registration_trace_2603.md). For the exact physical frame, signed Euler-core contraction with full quotient partition injectivity and branch determinant compression controls dense connected coefficient sums at sublinear clocks. Genuine all-length full positive ratio deletion with exact arbitrary support-dependent completion for linearly large supports k<=kappa N and a common memory cut spanning all but k/log N vertices, even geometrically overloaded. These are signed sums, not absolute support variation or full raw W6 sectors. Near-simple giant cycles and unrestricted signed primitive interference remain open.
+
+Independent reviews: [evidence/research/grothendieck_pointwise_heat_and_memory_cut_2600_2603_20261231](../evidence/research/grothendieck_pointwise_heat_and_memory_cut_2600_2603_20261231/README.md).
+
+
 ## 2026-12-31: Actual signed geometric apertures and quantitative positive budget
 
 **BGS-TRACE-2585 (proved):** [Deterministic mean-root interval-count convex order and sharp nonlinear reverse moment threshold](../mathematics/fixed-map/registration_trace_2585.md). Any finite input, all interval lengths, all mean-root heat times, convex-order contraction and nonlinear reverse moment transfer with sharp threshold. Actual unheated criterion remains conditional.

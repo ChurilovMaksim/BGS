@@ -1,5 +1,7 @@
 # BGS research brief
 
+Four recovered exact independently reviewed December 30 results: pointwise positive heat energy continuity at intensity one with critical weight, actual primitive zeta multiplier, weighted complete Gabor phase-space graphs, and full common-memory cut ratio deletion. Literal all-odd common-origin microscopic Sine2 and J2 remain open.
+
 Actual native geometric signed apertures, pin capacity, inverse heat, and quantitative positive budget. Full original signed J2 and weak Sine remain open.
 
 
