@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "c2dd7ba9c3faf55d671fae74ef107159ec548f8e",
+  "source_blob_sha": "ba368abb00b8a9c6b7777dede266e7fcdfcbcf61",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -103055,6 +103055,155 @@
         "evidence": 20,
         "verifiers": 2,
         "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261231"
+    },
+    {
+      "id": "BGS-TRACE-2609",
+      "title": "Rooted rank-one reflection continuity at unit component density, native fixed-design implementation, and sharp escaped-Hilbert obstruction",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Exact common-root joint weak convergence of standard Haar rank-one reflection for any realizable unit-component-density stationary law, multiplicities and random spectra included, no second count moment/pathwise counting rate. Compensated marked cot field fixed by weak input; complete native fixed-design short bridge implementation on literal 41-power tower under same density assumption. Sharp nonnative regular simple clocks with bounded gaps and exact long vanishing trace prefixes show failure without unit component density by escaped Hilbert level, output-only distinguishing statistic. No actual native unit density, original pin rank-one invariance, full BGS or J2.",
+      "evidence": [
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/MANIFEST.json",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/finite_replay.json",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/canonical_render.json",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/README.md",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/verifier_adaptations.json",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/adverse_replay.json",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/originals/rooted-rankone-1-RootedRankOneFinite.lean.txt",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/originals/rooted-rankone-1-RootedRankOneFinite.log.txt",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/originals/rooted-rankone-1-manifest.json",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/originals/rooted-rankone-1-rooted_rank_one_interlacing_continuity_and_escaped_hilbert_barrier.md.txt",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/originals/rooted-rankone-1-verify_rooted_rank_one.log.txt",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/originals/rooted-rankone-1-verify_rooted_rank_one.py.txt",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/originals/rooted-rankone-1-verify_rooted_rank_one_pre_asymptotic.py.txt",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/reviews/rooted-rankone-root_trotter_and_mixture_analytic_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_groth_rooted_rankone_verify_rooted_rank_one.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/RootedRankOneFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 14,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261231"
+    },
+    {
+      "id": "BGS-TRACE-2610",
+      "title": "Uniform compact-gauge rank-one Trotter comparison and a new conditional full Sine2 characterization, with exact stationary pair and thinning consequences",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For every realizable unit-component-density stationary weak law, sign-symmetrized rank-one invariance at an arbitrary sequence of phases tending to zero forces exact full Dyson weak-law semigroup invariance and hence Sine2. New uniform finite compact-gauge positive-probe Trotter estimate O_F,M((1+s)|φ|+(1+s)/N) uses exact closed cot field covariance algebra and central convolution commutation, no evolved-probe derivative control or count moments. Prior small-phase Taylor gives exact Sine pair law and one-ratio matching, plus finite Bernoulli thinning and exponential local-count consequences. Actual physical native symmetrized reflection invariance and unit density remain unproved; original finite-array pair UI/J2 separate.",
+      "evidence": [
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/MANIFEST.json",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/finite_replay.json",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/canonical_render.json",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/README.md",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/verifier_adaptations.json",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/adverse_replay.json",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/originals/reflection-trotter-1-SmallReflectionFinite.lean.txt",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/originals/reflection-trotter-1-SmallReflectionFinite_final.log.txt",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/originals/reflection-trotter-1-compact_gauge_reflection_trotter_full_heat_stationarity.md.txt",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/originals/reflection-trotter-1-manifest.json",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/originals/reflection-trotter-1-manifest.json.txt",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/originals/reflection-trotter-1-positive_ratio_thinning_exponential_corollary.md.txt",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/originals/reflection-trotter-1-small_reflection_stationarity_forces_dyson_positive_generator_and_sine_pair.md.txt",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/originals/reflection-trotter-1-verify_small_reflection_generator.log.txt",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/originals/reflection-trotter-1-verify_small_reflection_generator.py.txt",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/originals/reflection-trotter-1-verify_thinning.log.txt",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/originals/reflection-trotter-1-verify_thinning.py.txt",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/originals/reflection-trotter-1-verify_trotter_probe_closure.log.txt",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/originals/reflection-trotter-1-verify_trotter_probe_closure.py.txt",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/reviews/reflection-trotter-SmallReflectionFinite.log",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/reviews/reflection-trotter-root_trotter_and_mixture_analytic_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_groth_reflection_trotter_verify_small_reflection_generator.py",
+        "computations/verification/verify_groth_reflection_trotter_verify_trotter_probe_closure.py",
+        "computations/verification/verify_groth_reflection_trotter_verify_thinning.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/SmallReflectionFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 21,
+        "verifiers": 3,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261231"
+    },
+    {
+      "id": "BGS-TRACE-2611",
+      "title": "Stationarity under a single commuting finite phase probability mixture accumulating at identity forces the full unit-density weak Sine2 law",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For unit-component-density realizable stationary rooted law, central finite reflection kernels induce commuting weak transitions. Bounded iid symmetric harmonic martingale and Hewitt-Savage imply invariance under every supported interior phase from a single probability mixture; one-sided Taylor exact global-root first derivative cancellation gives full Dyson semigroup stationarity when support accumulates at identity from either side. Full Sine2 follows, no native stationarity, actual unit density or J2. The mixture may have infinite support but is a probability, not an infinite-activity principal-value Lévy generator; finite proof checks are not asymptotic formalization.",
+      "evidence": [
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/MANIFEST.json",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/finite_replay.json",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/canonical_render.json",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/README.md",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/verifier_adaptations.json",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/adverse_replay.json",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/originals/phase-mixture-1-commuting_phase_mixture_stationarity_suffices.md.txt",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/originals/phase-mixture-1-full_conditional_manifest.json.txt",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/originals/phase-mixture-1-manifest.json",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/originals/phase-mixture-1-verify_one_sided_mixture.log.txt",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/originals/phase-mixture-1-verify_one_sided_mixture.py.txt",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/reviews/phase-mixture-root_trotter_and_mixture_analytic_audit.md",
+        "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/reviews/commuting-phase-mixture-independent-Lean.log"
+      ],
+      "verifiers": [
+        "computations/verification/verify_groth_phase_mixture_verify_one_sided_mixture.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/CommutingPhaseMixtureFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 13,
+        "verifiers": 1,
+        "formalization": 1
       },
       "methods": [
         "analytic_proof",

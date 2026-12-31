@@ -400,6 +400,7 @@ def audit_recent_frontier(claims: dict[str, dict]) -> None:
     groth_heat_memory_2603_numbers = None
     groth_affine_zero_2606_numbers = None
     groth_heat_relaxation_2608_numbers = None
+    groth_rankone_mixture_2611_numbers = None
     neumann_aperture_2565_numbers = None
     groth_fixed_echo_heat_numbers = None
     groth_retrospective_numbers = None
@@ -951,6 +952,12 @@ def audit_recent_frontier(claims: dict[str, dict]) -> None:
                 groth_heat_relaxation_2608_numbers=winding_w6_anchors(ROOT,'manuscript/unified_sections/grothendieck_affine_proper_zero_intensity_2604_2606.tex','manuscript/unified_sections/grothendieck_full_heat_relaxation_2607_2608.tex')
             if 'manuscript/unified_sections/grothendieck_full_heat_relaxation_2607_2608.tex' not in row['manuscript'] or i not in groth_heat_relaxation_2608_numbers:
                 fail(f'{cid}: full heat relaxation chapter lacks its own inline anchor')
+            continue
+        if 2609 <= i <= 2611:
+            if groth_rankone_mixture_2611_numbers is None:
+                groth_rankone_mixture_2611_numbers=winding_w6_anchors(ROOT,'manuscript/unified_sections/grothendieck_full_heat_relaxation_2607_2608.tex','manuscript/unified_sections/grothendieck_rankone_trotter_mixture_2609_2611.tex')
+            if 'manuscript/unified_sections/grothendieck_rankone_trotter_mixture_2609_2611.tex' not in row['manuscript'] or i not in groth_rankone_mixture_2611_numbers:
+                fail(f'{cid}: rank-one reflection and Trotter chapter lacks its own inline anchor')
             continue
         if i >= FRONTIER_START and (FRONTIER_TEX not in row["manuscript"] or i not in numbers):
             fail(f"{cid}: proved recent frontier claim lacks an inline manuscript anchor")

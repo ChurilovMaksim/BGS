@@ -1,0 +1,57 @@
+{
+  "counts": {
+    "conjugate_kernel_integral_cases": 12,
+    "endpoint_log_slopes": 18,
+    "exact_gap_labels": 11016,
+    "local_far_splits": 224,
+    "marked_lattice_roots": 30000,
+    "missing_far_rejected": 75,
+    "periodization_cases": 48,
+    "rank_one_eigenlabels": 2016,
+    "wrong_level_sign_rejected": 1368
+  },
+  "marked_lattice": {
+    "8": {
+      "empirical_scaled_var": 0.09493800117772626,
+      "level2_dispersion": 1.8017845061227789,
+      "scaled_root_mae": 0.017426429471568052
+    },
+    "16": {
+      "empirical_scaled_var": 0.09652660336607508,
+      "level2_dispersion": 1.885434772107459,
+      "scaled_root_mae": 0.008705797290323072
+    },
+    "32": {
+      "empirical_scaled_var": 0.09697406757208733,
+      "level2_dispersion": 1.9090427445148634,
+      "scaled_root_mae": 0.004349080395589518
+    },
+    "64": {
+      "empirical_scaled_var": 0.0971032587597308,
+      "level2_dispersion": 1.9154394215188404,
+      "scaled_root_mae": 0.002173802618191489
+    },
+    "128": {
+      "empirical_scaled_var": 0.09714344606978746,
+      "level2_dispersion": 1.9172078106475965,
+      "scaled_root_mae": 0.0010866709528245802
+    }
+  },
+  "max_observed": {
+    "cot_near_far_by_K": {
+      "101": 0.029604150632775883,
+      "1001": 0.002812888561289806,
+      "10001": 0.0002799262347310538
+    },
+    "derivative_scaled_sup": [
+      3.9906047859433396,
+      19.60057216978564,
+      0.9929711010034347
+    ],
+    "log_slope_max": 8.121524519925387e-09,
+    "normalized_short_trace": 9.278308289393558e-16,
+    "periodization_max": 5.056400215197598e-09,
+    "rank_one_spectrum": 1.4935285297003374e-14
+  },
+  "scope": "finite arithmetic, floating comparisons, 75-digit endpoint slopes, seeded finite-lattice empirical stress; no asymptotic/native proof"
+}

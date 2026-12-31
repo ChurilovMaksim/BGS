@@ -1,0 +1,16 @@
+import os,sys,subprocess,pathlib,tempfile,hashlib,json
+R=pathlib.Path('repo').resolve();q=json.load(open('next_meta_2609.json')); E=R/q['E'];D=R/'computations/verification';env={**os.environ,'OPENBLAS_NUM_THREADS':'1','OMP_NUM_THREADS':'1','PYTHONOPTIMIZE':'0','PYTHONDONTWRITEBYTECODE':'1'}
+mutants=[
+('wrong-secular-level-sign','verify_groth_rooted_rankone_verify_rooted_rank_one.py','w @ cot(u - th) - lev','w @ cot(u - th) + lev','original finite predicate failed at line 88'),
+('omitted-cot-covariance-constant','verify_groth_reflection_trotter_verify_trotter_probe_closure.py','return k(w - z) * (q(z) - q(w)) - N * c * c','return k(w - z) * (q(z) - q(w))','cot_divided_difference'),
+('incorrect-thinning-height-sign','verify_groth_reflection_trotter_verify_thinning.py','C2 = B * B * (1 - s)','C2 = B * B * (1 + s)','original finite predicate failed at line 12'),
+('incorrect-symmetrized-generator-factor','verify_groth_reflection_trotter_verify_small_reflection_generator.py','target = N / (2 * pi * pi * (N + 1)) * G','target = N / (4 * pi * pi * (N + 1)) * G','original finite predicate failed at line 94'),
+('incorrect-one-sided-generator-factor','verify_groth_phase_mixture_verify_one_sided_mixture.py','target = N / (4 * pi * pi * (N + 1)) * np.mean(G)','target = N / (2 * pi * pi * (N + 1)) * np.mean(G)','original finite predicate failed at line 46')]
+
+rec=[]
+for tag,filename,before,after,diag in mutants:
+ p=D/filename;b=p.read_bytes();s=b.decode();assert s.count(before)==1,(filename,before);mut=s.replace(before,after);compile(mut,'<mutation>','exec')
+ with tempfile.TemporaryDirectory() as d:
+  pp=pathlib.Path(d)/filename;pp.write_text(mut); r=subprocess.run([sys.executable,str(pp)],cwd=R,env=env,capture_output=True,timeout=600)
+ txt=(r.stdout+r.stderr).decode(errors='replace');assert r.returncode!=0 and diag in txt and 'SyntaxError' not in txt and 'ModuleNotFoundError' not in txt and 'Verification requires assertions' not in txt, (tag,r.returncode,txt[-1500:]); rec.append(dict(tag=tag,path=p.relative_to(R).as_posix(),original_sha256=hashlib.sha256(b).hexdigest(),mutant_sha256=hashlib.sha256(mut.encode()).hexdigest(),old=before,new=after,expected_failure=diag,returncode=r.returncode,output_tail=txt[-400:],status='PASS'));print(tag,'counterexample detected',flush=True)
+(E/'adverse_replay.json').write_text(json.dumps(dict(scope='Fresh independently selected false scientific mutations rejected at substantive finite checks; these are finite guards only.',results=rec),ensure_ascii=False,indent=2)+'\n')
