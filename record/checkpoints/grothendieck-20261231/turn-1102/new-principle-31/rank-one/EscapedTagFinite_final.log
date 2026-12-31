@@ -1,0 +1,12 @@
+../../new-principle-31/rank-one/EscapedTagFinite.lean:16:31: error: unsolved goals
+t l g L : ℝ
+hl : 0 < l
+hL : |g| < L
+hl0 : l ≠ 0
+hd : L - |g| + l ≠ 0
+hd2 : 1 + (L - |g|) / l ≠ 0
+⊢ t * |g| * (L - |g| + l) / (l + (L - |g|)) = t * |g|
+'EscapedTagFinite.compensated_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EscapedTagFinite.shifted_interval' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'EscapedTagFinite.herglotz_tail_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EscapedTagFinite.shift_telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
