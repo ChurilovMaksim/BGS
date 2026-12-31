@@ -1,0 +1,48 @@
+{
+  "scope": "local strict PDF build, source rehash; no hosted verification or proof claim",
+  "status": "PASS",
+  "pages": 6702,
+  "pdf_sha256": "35e66b82c80304e09c5676f63b664d377be1541786136919e7a8f64e7bd7266c",
+  "source_count": 219,
+  "sources_unchanged": true,
+  "manifest_sha256": "120def423fa895b61ad7f39248cb51a6dc7b787200aff69abbbd2d8270e55db9",
+  "passes": [
+    {
+      "command": [
+        "/usr/bin/pdflatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-output-directory=/workspace/scratch/2405303300ef/holonomy-integration/strict2",
+        "BGS_unified.tex"
+      ],
+      "returncode": 0,
+      "log": "pass-1.log",
+      "sha256": "c9d5256a3253aa265cf338b073cc417c22983d29ef9f046f7c5ee691c20a9100"
+    },
+    {
+      "command": [
+        "/usr/bin/pdflatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-output-directory=/workspace/scratch/2405303300ef/holonomy-integration/strict2",
+        "BGS_unified.tex"
+      ],
+      "returncode": 0,
+      "log": "pass-2.log",
+      "sha256": "5afd4ff6620952f05f286e82e8a8bb23218b1fa47259b1d4d532567c50ff5a8d"
+    },
+    {
+      "command": [
+        "/usr/bin/pdflatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-output-directory=/workspace/scratch/2405303300ef/holonomy-integration/strict2",
+        "BGS_unified.tex"
+      ],
+      "returncode": 0,
+      "log": "pass-3.log",
+      "sha256": "7191a4618f4e1e36b6dfcd1290f7f623411ad6f195b411ee16204670e8ad569b"
+    }
+  ],
+  "initial_failure": "Unsupported combining hat in presentation corrected through renderer literal glyph mapping; exact original source and math AST unchanged."
+}
