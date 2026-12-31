@@ -1,5 +1,7 @@
 # BGS research brief
 
+The source-checked native W6 charge and strong-pressure results, as well as positive-time circular Dyson laws, do not settle the unheated microscopic law. See ERR-146/147 for the signed finite fixtures.
+
 Seventeen independently reviewed results distinguish original finite primitive sectors, conditional positive-time Sine mixtures, closed-map operator escape and marked Planck free propagation. The original fixed-strength unmarked microscopic limit remains open.
 
 Seven independently reviewed claims separate the translated-window joint free law of the original propagator and one frozen field from local unmarked spacing, and positive Brownian bulk from initial density flatness. The original fixed-strength unmarked BGS problem remains open.

@@ -39,6 +39,8 @@ archive snapshot.
 
 ## Editorial and implementation corrections
 
+**ERR-147 (31 December 2026).** The signed six-mode quartic historical fixture is a comparator; its even trace terms cannot expose the wrong dictionary. [Corrected physical replay and odd sentinel](audits/err147_six_mode_quartic_physical_fixture_20261231.md).
+
 **ERR-146 (31 December 2026).** Some nonzero-kick fixtures used raw modular coefficients with ordinary midpoint multiplication. The old outputs remain historical comparator evidence only. The [exact correction and independent adverse witness](audits/err146_raw_modular_midpoint_gauge_20261231.md) and five complete corrected replays govern physical-phase evidence for TRACE2557 and TRACE2562; their analytical bounds are unchanged.
 
 During the 2026-09-03 audit, an intermediate note had the inverse pair-key
