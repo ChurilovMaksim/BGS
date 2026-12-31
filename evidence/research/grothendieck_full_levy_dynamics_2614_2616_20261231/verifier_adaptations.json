@@ -1,0 +1,101 @@
+{
+  "scope": "Exact original evidence bytes retained. AST-equivalent assert to explicit RuntimeError, optimizer refusal, no change in mathematical predicates; no changed mathematical predicate or numerical computation.",
+  "adaptations": [
+    {
+      "original": "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-scalar-dynamics-1-verify_one_ratio_levy_resolvent.py.txt",
+      "original_sha256": "fc1181bc083e85dce089a4b1c29f3cccc07da559a5a5e2039552dfe9e37972ff",
+      "maintained": "computations/verification/verify_groth_levy_scalar_dynamics_verify_one_ratio_levy_resolvent.py",
+      "maintained_sha256": "520ababaccd67f6416d894b3a75938246a6059376a2df38bab02e2bae0e1f058",
+      "changes": [
+        {
+          "kind": "assert_AST_to_explicit_runtime_error",
+          "count": 0
+        },
+        {
+          "kind": "optimizer_refusal"
+        }
+      ],
+      "source_path": "int-resume31/levy-dynamics-raw/scalar/verify_one_ratio_levy_resolvent.py"
+    },
+    {
+      "original": "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-scalar-dynamics-1-verify_gauge_free_gaussian_pointwise.py.txt",
+      "original_sha256": "83f6526340a17f040d4b50c17c0e92cf617e8234fa85f74638cda757b23e20fb",
+      "maintained": "computations/verification/verify_groth_levy_scalar_dynamics_verify_gauge_free_gaussian_pointwise.py",
+      "maintained_sha256": "0539c31cfe3d269c51f2c544b7ceca98c8a06a60041a93702822cdb24912c105",
+      "changes": [
+        {
+          "kind": "assert_AST_to_explicit_runtime_error",
+          "count": 4
+        },
+        {
+          "kind": "optimizer_refusal"
+        }
+      ],
+      "source_path": "int-resume31/levy-dynamics-raw/scalar/verify_gauge_free_gaussian_pointwise.py"
+    },
+    {
+      "original": "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-scalar-dynamics-1-verify_gauge_free_low_band_conservation.py.txt",
+      "original_sha256": "51515c20e80b22389bc12f4d41c0044d3c69162f76fa860a952bd7d1171bb400",
+      "maintained": "computations/verification/verify_groth_levy_scalar_dynamics_verify_gauge_free_low_band_conservation.py",
+      "maintained_sha256": "3454a309c73093bf7a469fcc21e3efa9b791d1410a7167e23b843a46fdc85e06",
+      "changes": [
+        {
+          "kind": "assert_AST_to_explicit_runtime_error",
+          "count": 4
+        },
+        {
+          "kind": "optimizer_refusal"
+        }
+      ],
+      "source_path": "int-resume31/levy-dynamics-raw/scalar/verify_gauge_free_low_band_conservation.py"
+    },
+    {
+      "original": "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-full-dynamics-1-verify_uniform_levy_weak_tail_and_gradient.py.txt",
+      "original_sha256": "83dafb560627deeb4a229b7ccb6ac359f3ab939ac90c9fb6538bdf0ae35b9c10",
+      "maintained": "computations/verification/verify_groth_levy_full_dynamics_verify_uniform_levy_weak_tail_and_gradient.py",
+      "maintained_sha256": "e6b73a3552701ebb85237267f554d0415eeff310ed173c09268d2d59b6207086",
+      "changes": [
+        {
+          "kind": "assert_AST_to_explicit_runtime_error",
+          "count": 0
+        },
+        {
+          "kind": "optimizer_refusal"
+        }
+      ],
+      "source_path": "int-resume31/levy-dynamics-raw/full/verify_uniform_levy_weak_tail_and_gradient.py"
+    },
+    {
+      "original": "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-full-dynamics-1-verify_escaped_tag_semigroup.py.txt",
+      "original_sha256": "562ab9a72ef399fb5c42b8c2aa91888a70abe00f52bc0d5e2fd2103089bc74b0",
+      "maintained": "computations/verification/verify_groth_levy_full_dynamics_verify_escaped_tag_semigroup.py",
+      "maintained_sha256": "d1778639c5ea0c37bd6f7445bab7028eb33e7769fcbbce34af54842d8ac99107",
+      "changes": [
+        {
+          "kind": "assert_AST_to_explicit_runtime_error",
+          "count": 0
+        },
+        {
+          "kind": "optimizer_refusal"
+        }
+      ],
+      "source_path": "int-resume31/levy-dynamics-raw/full/verify_escaped_tag_semigroup.py"
+    },
+    {
+      "original": "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-scalar-retrospection-1-verify_scalar_retrospection.py.txt",
+      "original_sha256": "69efdebcd0d72360c39d0ccd383d063c4643f9c9ab10fce7f0f1f90dda601151",
+      "maintained": "computations/verification/verify_groth_levy_scalar_retrospection_verify_scalar_retrospection.py",
+      "maintained_sha256": "edf093f668deee58eac43b461728aa8cfa560fd633fa8284f9e881abdc257792",
+      "changes": [
+        {
+          "kind": "assert_AST_to_explicit_runtime_error",
+          "count": 3
+        },
+        {
+          "kind": "optimizer_refusal"
+        }
+      ],
+      "source_path": "int-resume31/levy-dynamics-raw/retro/verify_scalar_retrospection.py"
+    }
+  ]
+}

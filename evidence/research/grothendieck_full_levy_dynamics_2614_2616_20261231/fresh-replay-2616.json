@@ -1,0 +1,82 @@
+[
+  {
+    "claim": "BGS-TRACE-2616",
+    "path": "computations/verification/verify_groth_levy_scalar_retrospection_verify_scalar_retrospection.py",
+    "sha256": "edf093f668deee58eac43b461728aa8cfa560fd633fa8284f9e881abdc257792",
+    "mode": "positive-normal-verify_groth_levy_scalar_retrospection_verify_scalar_retrospection",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"checks\": {\n    \"antisymmetry_complex_real\": 192,\n    \"one_complex_variable_ratio_bound\": 192,\n    \"complex_reciprocal_bound\": 192,\n    \"joint_local_chebyshev\": 18,\n    \"beta_integral\": 42,\n    \"factorial_power_bound\": 42,\n    \"harmonic_rate_power\": 42\n  },\n  \"maximum_errors\": {\n    \"antisymmetry_complex_real\": 6.810394813511022e-14,\n    \"one_complex_variable_ratio_bound\": 0,\n    \"complex_reciprocal_bound\": 0,\n    \"joint_local_chebyshev\": 9.595389675624812e-13,\n    \"beta_integral\": 2.220446049250313e-16,\n    \"factorial_power_bound\": 0,\n    \"harmonic_rate_power\": 1.3322676295501878e-15\n  },\n  \"adverse_both_complex_ratio_abs\": 279079085399165.22,\n  \"scope\": \"finite complex ratio, Chebyshev and beta/rate algebra checks only; analytic injectivity relies on the proof and scalar semigroup\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2616",
+    "path": "computations/verification/verify_groth_levy_scalar_retrospection_verify_scalar_retrospection.py",
+    "sha256": "edf093f668deee58eac43b461728aa8cfa560fd633fa8284f9e881abdc257792",
+    "mode": "positive-repeat-verify_groth_levy_scalar_retrospection_verify_scalar_retrospection",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"checks\": {\n    \"antisymmetry_complex_real\": 192,\n    \"one_complex_variable_ratio_bound\": 192,\n    \"complex_reciprocal_bound\": 192,\n    \"joint_local_chebyshev\": 18,\n    \"beta_integral\": 42,\n    \"factorial_power_bound\": 42,\n    \"harmonic_rate_power\": 42\n  },\n  \"maximum_errors\": {\n    \"antisymmetry_complex_real\": 6.810394813511022e-14,\n    \"one_complex_variable_ratio_bound\": 0,\n    \"complex_reciprocal_bound\": 0,\n    \"joint_local_chebyshev\": 9.595389675624812e-13,\n    \"beta_integral\": 2.220446049250313e-16,\n    \"factorial_power_bound\": 0,\n    \"harmonic_rate_power\": 1.3322676295501878e-15\n  },\n  \"adverse_both_complex_ratio_abs\": 279079085399165.22,\n  \"scope\": \"finite complex ratio, Chebyshev and beta/rate algebra checks only; analytic injectivity relies on the proof and scalar semigroup\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2616",
+    "path": "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-scalar-retrospection-1-verify_scalar_retrospection.py.txt",
+    "sha256": "69efdebcd0d72360c39d0ccd383d063c4643f9c9ab10fce7f0f1f90dda601151",
+    "mode": "original-normal-verify_groth_levy_scalar_retrospection_verify_scalar_retrospection",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"checks\": {\n    \"antisymmetry_complex_real\": 192,\n    \"one_complex_variable_ratio_bound\": 192,\n    \"complex_reciprocal_bound\": 192,\n    \"joint_local_chebyshev\": 18,\n    \"beta_integral\": 42,\n    \"factorial_power_bound\": 42,\n    \"harmonic_rate_power\": 42\n  },\n  \"maximum_errors\": {\n    \"antisymmetry_complex_real\": 6.810394813511022e-14,\n    \"one_complex_variable_ratio_bound\": 0,\n    \"complex_reciprocal_bound\": 0,\n    \"joint_local_chebyshev\": 9.595389675624812e-13,\n    \"beta_integral\": 2.220446049250313e-16,\n    \"factorial_power_bound\": 0,\n    \"harmonic_rate_power\": 1.3322676295501878e-15\n  },\n  \"adverse_both_complex_ratio_abs\": 279079085399165.22,\n  \"scope\": \"finite complex ratio, Chebyshev and beta/rate algebra checks only; analytic injectivity relies on the proof and scalar semigroup\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2616",
+    "path": "computations/verification/verify_groth_levy_scalar_retrospection_verify_scalar_retrospection.py",
+    "sha256": "edf093f668deee58eac43b461728aa8cfa560fd633fa8284f9e881abdc257792",
+    "mode": "optimizer-refusal-verify_groth_levy_scalar_retrospection_verify_scalar_retrospection-O",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_levy_scalar_retrospection_verify_scalar_retrospection.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2616",
+    "path": "computations/verification/verify_groth_levy_scalar_retrospection_verify_scalar_retrospection.py",
+    "sha256": "edf093f668deee58eac43b461728aa8cfa560fd633fa8284f9e881abdc257792",
+    "mode": "optimizer-refusal-verify_groth_levy_scalar_retrospection_verify_scalar_retrospection-OO",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_levy_scalar_retrospection_verify_scalar_retrospection.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2616",
+    "path": "computations/verification/verify_groth_levy_scalar_retrospection_verify_scalar_retrospection.py",
+    "sha256": "edf093f668deee58eac43b461728aa8cfa560fd633fa8284f9e881abdc257792",
+    "mode": "optimizer-refusal-verify_groth_levy_scalar_retrospection_verify_scalar_retrospection-env1",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_levy_scalar_retrospection_verify_scalar_retrospection.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2616",
+    "path": "computations/verification/verify_groth_levy_scalar_retrospection_verify_scalar_retrospection.py",
+    "sha256": "edf093f668deee58eac43b461728aa8cfa560fd633fa8284f9e881abdc257792",
+    "mode": "optimizer-refusal-verify_groth_levy_scalar_retrospection_verify_scalar_retrospection-env2",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_levy_scalar_retrospection_verify_scalar_retrospection.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2616",
+    "path": "formalization/Bgs/ScalarRetrospectionFinite.lean",
+    "sha256": "556724d6e700d23380beaa1c895cf386f952f91396778e6a3f0123b8d0d44c6f",
+    "mode": "lean-warning-error",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'Bgs.ScalarRetrospectionFinite.factorialProduct' depends on axioms: [propext, Quot.sound]\n'Bgs.ScalarRetrospectionFinite.betaFactorialDomination' depends on axioms: [propext, Quot.sound]\n'Bgs.ScalarRetrospectionFinite.chebyshevGeometricMeanSquared' does not depend on any axioms\n'Bgs.ScalarRetrospectionFinite.ellipseRealMargin' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.ScalarRetrospectionFinite.ellipseMinorAxis' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.ScalarRetrospectionFinite.harmonicScaling' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "stderr": ""
+  }
+]

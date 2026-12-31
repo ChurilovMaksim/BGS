@@ -1,5 +1,11 @@
 # BGS research brief
 
+Four independently reviewed coherent native half-clock prerequisite and insertion results: exact relative holonomy/fast winding access, broad nonlinear first-exit and true log survival, true static HS signed insertion, and actual soft core/chiral index/short-block replacement. Literal original signed central residual and all-odd microscopic Sine2 and J2 remain open.
+
+Three independently reviewed universal auxiliary Lévy dynamics results: exact scalar real-shift resolvent/pointwise relaxation and raw slope invariance, full weak arbitrary-density semigroup and late/joint sine-mixture characterization, and exact scalar-only retrospective injectivity. Actual literal all-odd unperturbed microscopic Sine2 and J2 remain open.
+
+Two independently reviewed gauge-free cot-level Lévy results: exact harmonic-mean scalar stationarity and density-tag pair characterization, plus complete signed compact complementary-clock localization. Actual native compact J cancellation, literal all-odd microscopic Sine2 and J2 remain open.
+
 Three independently reviewed general rooted rank-one results: unit-component-density continuity and sharp escaped-level countermodels, uniform compact-gauge Trotter and full conditional Sine2, and one probability phase-mixture criterion. Literal all-odd common-origin microscopic Sine2 and J2 remain open.
 
 Two independently reviewed general microscopic Dyson heat relaxation results: full weak relaxation at any realizable component intensity, preservation of the complete component density law, and exact invariant-law classification. Literal all-odd common-origin microscopic Sine2 and J2 remain open.

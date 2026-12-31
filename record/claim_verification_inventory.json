@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "ba368abb00b8a9c6b7777dede266e7fcdfcbcf61",
+  "source_blob_sha": "5d6f91cb41f4f7be6e6b6717893392f5f3f4e6f9",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -103202,6 +103202,553 @@
       ],
       "receipt_counts": {
         "evidence": 13,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261231"
+    },
+    {
+      "id": "BGS-TRACE-2612",
+      "title": "Gauge-free cot-level generator on arbitrary realizable rooted laws and exact complete two-hole harmonic mean stationary scalar and pair characterization",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Exact symmetric cot-level PV gauge removal for positive ratio generator on arbitrary realizable rooted weak laws incl nonunit component density, intensity loss and vacuum; native fixed-design implementation under moment accuracy; no limiting Lévy semigroup implied. Exact finite central rate -2π E|W| and harmonic-mean rate -4π M n/[N(M+n)] for each complete signed two-hole block, with full actual W6 coefficients retained. One-ratio J stationarity forces exact scalar means Z=(b² L(2a)-a² L(2b))/(b²-a²) corresponding to Sine-density mixture. Pair measure identification when EΛ² finite; all product J stationarity conditions on component-intensity tag, not full ergodic decomposition, and permits conditional pair conclusion without global second moment. Optional convex density bound requires bounded curvature as explicitly clarified (Laplace sufficient). No actual native J-stationarity, no higher-order weak Sine conclusion and no prelimit pair UI/J2.",
+      "evidence": [
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/MANIFEST.json",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/finite_replay.json",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/canonical_render.json",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/README.md",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/verifier_adaptations.json",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/adverse_replay.json",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/gaugefree-levy-1-GaugeFreeBroadConditioningFinite.initial-linter.log.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/gaugefree-levy-1-GaugeFreeBroadConditioningFinite.lean.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/gaugefree-levy-1-GaugeFreeBroadConditioningFinite.log.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/gaugefree-levy-1-GaugeFreeHarmonicMeanFinite.fresh.log.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/gaugefree-levy-1-GaugeFreeHarmonicMeanFinite.lean.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/gaugefree-levy-1-GaugeFreeHarmonicMeanFinite.log.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/gaugefree-levy-1-GaugeFreeScalarWaveFinite.fresh.log.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/gaugefree-levy-1-GaugeFreeScalarWaveFinite.lean.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/gaugefree-levy-1-GaugeFreeScalarWaveFinite.log.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/gaugefree-levy-1-gauge_free_cot_generator_scope_clarification.md.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/gaugefree-levy-1-gauge_free_cot_level_rank_one_levy_generator.md.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/gaugefree-levy-1-gauge_free_levy_conditioning_on_component_density.md.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/gaugefree-levy-1-gauge_free_levy_scalar_stationarity_by_exact_harmonic_mean.md.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/gaugefree-levy-1-gauge_free_levy_two_hole_harmonic_mean.md.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/gaugefree-levy-1-independent_gauge_free_levy_prerequisites_audit.md.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/gaugefree-levy-1-independent_gaugefree_cot_and_conditioning_audit.md.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/gaugefree-levy-1-independent_levy_harmonic_mean_scalar_audit.md.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/gaugefree-levy-1-integrator_supplement_manifest.json.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/gaugefree-levy-1-manifest.json",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/gaugefree-levy-1-replay_gauge_free_cot_generator.json.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/gaugefree-levy-1-replay_gauge_free_two_hole_harmonic_mean.json.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/gaugefree-levy-1-replay_gauge_free_wave_stationarity.json.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/gaugefree-levy-1-replay_gaugefree_broad_conditioning_independent.json.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/gaugefree-levy-1-source-manifest-extract.json.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/gaugefree-levy-1-verify_gauge_free_cot_generator.fresh.json.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/gaugefree-levy-1-verify_gauge_free_cot_generator.py.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/gaugefree-levy-1-verify_gauge_free_two_hole_harmonic_mean.fresh.json.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/gaugefree-levy-1-verify_gauge_free_two_hole_harmonic_mean.py.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/gaugefree-levy-1-verify_gauge_free_wave_stationarity.fresh.json.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/gaugefree-levy-1-verify_gauge_free_wave_stationarity.py.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/gaugefree-levy-1-verify_gaugefree_broad_conditioning_independent.py.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/reviews/gaugefree-levy-independent_gauge_free_levy_prerequisites_audit.md",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/reviews/gaugefree-levy-independent_gaugefree_cot_and_conditioning_audit.md",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/reviews/gaugefree-levy-independent_levy_harmonic_mean_scalar_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_groth_gaugefree_levy_verify_gauge_free_cot_generator.py",
+        "computations/verification/verify_groth_gaugefree_levy_verify_gauge_free_two_hole_harmonic_mean.py",
+        "computations/verification/verify_groth_gaugefree_levy_verify_gauge_free_wave_stationarity.py",
+        "computations/verification/verify_groth_gaugefree_levy_verify_gaugefree_broad_conditioning_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/GaugeFreeHarmonicMeanFinite.lean",
+        "formalization/Bgs/GaugeFreeScalarWaveFinite.lean",
+        "formalization/Bgs/GaugeFreeBroadConditioningFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 40,
+        "verifiers": 4,
+        "formalization": 3
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261231"
+    },
+    {
+      "id": "BGS-TRACE-2613",
+      "title": "Exact signed compact complementary-clock localization of the complete microscopic Lévy equation for every original finite spectrum",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Exact smooth lower cutoff deletion of full signed two-hole J residual with O(1/L) and upper cutoff O(exp(-2cR)), simultaneously compact away from zero in n/N,M/N, for every original finite spectrum and fixed positive separated real probes. Key separate complex radial bounds, swapped numerator pole assignments, exact full wedge Fourier shift, exterior M>N/2 and disjoint deletion supports. No absolute amplitude or hard-cut suppression, no simultaneous complex-variable bound, no native central compact cancellation; raw unheated zero-frequency B and canonical J2 remain open.",
+      "evidence": [
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/MANIFEST.json",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/finite_replay.json",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/canonical_render.json",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/README.md",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/verifier_adaptations.json",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/adverse_replay.json",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/levy-clock-localization-1-GaugeFreeCompactLowFinite.fresh.log.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/levy-clock-localization-1-GaugeFreeCompactLowFinite.lean.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/levy-clock-localization-1-GaugeFreeCompactLowFinite.log.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/levy-clock-localization-1-GaugeFreeTwoClockLocalizationFinite.fresh.log.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/levy-clock-localization-1-GaugeFreeTwoClockLocalizationFinite.lean.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/levy-clock-localization-1-GaugeFreeTwoClockLocalizationFinite.log.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/levy-clock-localization-1-gauge_free_levy_compact_low_clock_cutoff.md.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/levy-clock-localization-1-gauge_free_levy_compact_two_clock_localization.md.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/levy-clock-localization-1-independent_compact_clock_localization_audit.md.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/levy-clock-localization-1-manifest.json",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/levy-clock-localization-1-replay_gauge_free_compact_low_clock.json.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/levy-clock-localization-1-replay_gauge_free_two_clock_localization.json.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/levy-clock-localization-1-source-manifest-extract.json.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/levy-clock-localization-1-verify_gauge_free_compact_low_clock.fresh.json.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/levy-clock-localization-1-verify_gauge_free_compact_low_clock.py.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/levy-clock-localization-1-verify_gauge_free_two_clock_localization.fresh.json.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/levy-clock-localization-1-verify_gauge_free_two_clock_localization.py.txt",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/reviews/levy-clock-localization-independent_compact_clock_localization_audit.md",
+        "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/levy-clock-localization-1-verify_low_clock_nonzero_exterior_independent.py.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_groth_levy_clock_localization_verify_gauge_free_compact_low_clock.py",
+        "computations/verification/verify_groth_levy_clock_localization_verify_gauge_free_two_clock_localization.py",
+        "computations/verification/verify_groth_levy_clock_localization_verify_low_clock_nonzero_exterior_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/GaugeFreeCompactLowFinite.lean",
+        "formalization/Bgs/GaugeFreeTwoClockLocalizationFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 25,
+        "verifiers": 3,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261231"
+    },
+    {
+      "id": "BGS-TRACE-2614",
+      "title": "Exact central cot-level microscopic Lévy flow, real-shift resolvent and pointwise scalar sine-mixture relaxation with extended raw low-band slope conservation",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Actual auxiliary finite central cot-level Lévy Markov flow constructed by symmetric truncation and compact-group characters. Unique dimension-first scalar one-ratio fixed-age evolution under exact real-shift resolvent, Abel/Cesaro large-age means and dimension-uniform broad entropy transport. Independent positive Gaussian real-shift with radial half derivative strengthens scalar relaxation to pointwise original component-density Sine-mixture including lost intensity and vacuum. Exact finite quadratic production yields extended raw low-band slope B(t)=B(0) for every fixed microscopic Lévy time (also dimension-first ηt(η)→0; bounded ηt preserves finiteness), even infinite B. No full weak law inferred from scalar ratios, no native initial B/density/stationarity, no pair UI or J2.",
+      "evidence": [
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/MANIFEST.json",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/finite_replay.json",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/canonical_render.json",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/README.md",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/verifier_adaptations.json",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/adverse_replay.json",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-scalar-dynamics-1-GaugeFreeGaussianPointwiseFinite.lean.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-scalar-dynamics-1-GaugeFreeGaussianPointwiseFinite.log.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-scalar-dynamics-1-GaugeFreeLowBandConservationFinite.lean.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-scalar-dynamics-1-GaugeFreeLowBandConservationFinite.log.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-scalar-dynamics-1-LevyResolventFinite.lean.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-scalar-dynamics-1-LevyResolventFinite.log.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-scalar-dynamics-1-LevyResolventFinite_final.log.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-scalar-dynamics-1-gauge_free_levy_gaussian_real_shift_pointwise_relaxation.md.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-scalar-dynamics-1-gauge_free_levy_raw_low_band_slope_conservation.md.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-scalar-dynamics-1-independent_gaussian_pointwise_and_raw_slope_audit.md.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-scalar-dynamics-1-independent_levy_resolvent_cesaro_audit.md.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-scalar-dynamics-1-manifest.json",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-scalar-dynamics-1-replay_gauge_free_gaussian_pointwise.json.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-scalar-dynamics-1-replay_gauge_free_low_band_conservation.json.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-scalar-dynamics-1-replay_one_ratio_levy_resolvent.json.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-scalar-dynamics-1-universal_one_ratio_levy_resolvent_and_cesaro_relaxation.md.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-scalar-dynamics-1-verify_gauge_free_gaussian_pointwise.py.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-scalar-dynamics-1-verify_gauge_free_low_band_conservation.py.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-scalar-dynamics-1-verify_one_ratio_levy_resolvent.py.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/reviews/levy-scalar-dynamics-independent_gaussian_pointwise_and_raw_slope_audit.md",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/reviews/levy-scalar-dynamics-independent_levy_resolvent_cesaro_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_groth_levy_scalar_dynamics_verify_one_ratio_levy_resolvent.py",
+        "computations/verification/verify_groth_levy_scalar_dynamics_verify_gauge_free_gaussian_pointwise.py",
+        "computations/verification/verify_groth_levy_scalar_dynamics_verify_gauge_free_low_band_conservation.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/LevyResolventFinite.lean",
+        "formalization/Bgs/GaugeFreeGaussianPointwiseFinite.lean",
+        "formalization/Bgs/GaugeFreeLowBandConservationFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 27,
+        "verifiers": 3,
+        "formalization": 3
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261231"
+    },
+    {
+      "id": "BGS-TRACE-2615",
+      "title": "Full strongly weak-continuous fixed-microscopic Lévy semigroup on all stationary finite-mean laws and full late/joint sine-mixture relaxation via invariant escaped tags",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Genuine finite cot-level Lévy dynamics gives a unique full dimension-first strongly weak-continuous Markov semigroup L_t on all stationary point laws of mean intensity ≤1 (realizability by iid periodic blocks and negligible label edits, fixed-time continuity in initial law). Exact invariant escaped-gauge disintegration over density Λ with L_t P = integral D_λ^-1 S_{λt}(D_λP_λ) dLaw(Λ), including vacuum and lost intensity. Every fixed time preserves original component-density distribution; full dimension-first pointwise large-time relaxation to same-density Sine mixture, hence one full positive-time fixed point forces this mixture. Unit initial component density yields full Sine2 at arbitrary simultaneous N,t_N→∞ without rate or moment UI. More general joint late law is Sine mixture at its own density with exact initial-density Laplace sandwich, NOT unconditional preservation of original varying density under arbitrary joint schedule. J-stationarity on probe algebra alone is not full semigroup invariance, no native density/stationarity or J2.",
+      "evidence": [
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/MANIFEST.json",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/finite_replay.json",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/canonical_render.json",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/README.md",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/verifier_adaptations.json",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/adverse_replay.json",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-full-dynamics-1-EscapedTagFinite.lean.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-full-dynamics-1-EscapedTagFinite.log.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-full-dynamics-1-EscapedTagFinite_final.log.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-full-dynamics-1-UniformLevyGradientFinite.lean.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-full-dynamics-1-UniformLevyGradientFinite.log.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-full-dynamics-1-escaped_tag_semigroup_manifest.json.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-full-dynamics-1-full_fixed_time_levy_weak_semigroup_with_density_tag.md.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-full-dynamics-1-independent_escaped_tag_full_levy_semigroup_audit.md.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-full-dynamics-1-independent_uniform_levy_gradient_and_joint_time_audit.md.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-full-dynamics-1-independent_uniform_levy_gradient_joint_late_sine_audit.md.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-full-dynamics-1-late_levy_escaped_gauge_tag_full_sine_mixture_relaxation.md.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-full-dynamics-1-manifest.json",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-full-dynamics-1-replay_uniform_levy_weak_tail_and_gradient.json.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-full-dynamics-1-root_independent_escaped_tag_semigroup_audit_receipt.md.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-full-dynamics-1-uniform_levy_gradient_decay_and_joint_time_full_sine_relaxation.md.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-full-dynamics-1-verify_escaped_tag_semigroup.log.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-full-dynamics-1-verify_escaped_tag_semigroup.py.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-full-dynamics-1-verify_escaped_tag_semigroup_pre_precision.py.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-full-dynamics-1-verify_uniform_levy_weak_tail_and_gradient.py.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/reviews/levy-full-dynamics-independent_escaped_tag_full_levy_semigroup_audit.md",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/reviews/levy-full-dynamics-independent_uniform_levy_gradient_and_joint_time_audit.md",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/reviews/levy-full-dynamics-independent_uniform_levy_gradient_joint_late_sine_audit.md",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/reviews/levy-full-dynamics-root_independent_escaped_tag_semigroup_audit_receipt.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_groth_levy_full_dynamics_verify_uniform_levy_weak_tail_and_gradient.py",
+        "computations/verification/verify_groth_levy_full_dynamics_verify_escaped_tag_semigroup.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/UniformLevyGradientFinite.lean",
+        "formalization/Bgs/EscapedTagFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 29,
+        "verifiers": 2,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261231"
+    },
+    {
+      "id": "BGS-TRACE-2616",
+      "title": "Uniform time analyticity and one-ratio-only exact positive-time retrospective injectivity for the microscopic central Lévy flow",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Uniform finite real-time analyticity of complete one-ratio scalar signed wedge at fixed separated positive radial margins, and exact dimension-first scalar flow injectivity: equality of all one-ratio data at one positive time implies equality of initial one-ratio data. Uses separate one-complex-variable margins and exact PDE/time analytic derivative bounds, not uniform total signed variation. Hence same-density Sine-mixture scalar statistics at a fixed positive time force them already at the original weak limit, conditional on that scalar premise. No full weak-law retrospective injectivity, higher correlations, pair UI or J2; no inference actual native positive-time statistics.",
+      "evidence": [
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/MANIFEST.json",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/finite_replay.json",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/canonical_render.json",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/README.md",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/verifier_adaptations.json",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/adverse_replay.json",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-scalar-retrospection-1-ScalarRetrospectionFinite.lean.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-scalar-retrospection-1-author-manifest.json.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-scalar-retrospection-1-finite.json.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-scalar-retrospection-1-independent_analytic_audit.md.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-scalar-retrospection-1-lean.log.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-scalar-retrospection-1-manifest.json",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-scalar-retrospection-1-uniform_time_analyticity_and_scalar_levy_retrospection.md.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/originals/levy-scalar-retrospection-1-verify_scalar_retrospection.py.txt",
+        "evidence/research/grothendieck_full_levy_dynamics_2614_2616_20261231/reviews/levy-scalar-retrospection-independent_analytic_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_groth_levy_scalar_retrospection_verify_scalar_retrospection.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/ScalarRetrospectionFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 15,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261231"
+    },
+    {
+      "id": "BGS-TRACE-2617",
+      "title": "Exact native deformed Weyl and relative scattering transport, near-inverse-dimension fixed-winding multiplication and ordered polynomial mixed-sign digit access",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Exact literal scalar-free native deformed Weyl all-clock routing and ordinary frame obstruction, arbitrary-base leaf transport with uniform Lipschitz/tails and exact linear periodic-center balanced trace bridge (not identification with nonlinear physical roots or fixed fibre). Near-inverse-dimension fast fixed-label multiplication ε_N=O(polylog N N^-b_*), b_*>.99 via true homogeneous commutator propagation and common-date relative derivative, exact dual/deck coordinate dictionary. Common boost plus descending bounded-digit word gives every fixed polynomial-size genuine mixed-sign library on actual near-Floquet vector/true moving trajectories, including negative windings in identical factor order, not inverse growing label substitution. No paired design, full mixed gap, signed trace cancellation or J2.",
+      "evidence": [
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/MANIFEST.json",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/finite_replay.json",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/canonical_render.json",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/README.md",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/verifier_adaptations.json",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/adverse_replay.json",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-fast-holonomy-1-NativeDeformedWeylHolonomyFinite.lean.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-fast-holonomy-1-finite.json.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-fast-holonomy-1-guards.json.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-fast-holonomy-1-lean.log.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-fast-holonomy-1-manifest-working.json.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-fast-holonomy-1-manifest.json",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-fast-holonomy-1-native_exact_all_clock_deformed_weyl_holonomy_and_frame_growth.md.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-fast-holonomy-1-root_exact_deformed_weyl_holonomy_audit.md.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-fast-holonomy-1-verify_native_deformed_weyl_holonomy.py.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-fast-holonomy-2-PeriodicCenterRelativeTransportFinite.lean.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-fast-holonomy-2-PeriodicCenterRelativeTransportFinite.log.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-fast-holonomy-2-finite.json.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-fast-holonomy-2-independent_periodic_center_transport_audit.md.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-fast-holonomy-2-manifest.json",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-fast-holonomy-2-native_uniform_all_periodic_center_scattering_trace_bridge.md.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-fast-holonomy-2-periodic-fresh.json.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-fast-holonomy-2-verify_periodic_center_scattering.py.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-fast-holonomy-3-NativeFastHolonomyDigitAccessFinite.lean.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-fast-holonomy-3-finite.json.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-fast-holonomy-3-independent_combined_log_digit_audit.md.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-fast-holonomy-3-lean.log.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-fast-holonomy-3-manifest.json",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-fast-holonomy-3-manifest.json.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-fast-holonomy-3-native_fast_fixed_winding_holonomy_flatness_and_multiplicativity.md.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-fast-holonomy-3-native_one_sided_boosted_digit_library_access.md.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-fast-holonomy-3-native_scalar_free_dual_holonomy_coordinate_dictionary.md.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-fast-holonomy-3-root_fast_flatness_audit.md.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-fast-holonomy-3-verify_fast_holonomy_digit_access.py.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/reviews/native-fast-holonomy-independent_combined_log_digit_audit.md",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/reviews/native-fast-holonomy-independent_periodic_center_transport_audit.md",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/reviews/native-fast-holonomy-root_exact_deformed_weyl_holonomy_audit.md",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/reviews/native-fast-holonomy-root_fast_flatness_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_groth_native_fast_holonomy_verify_native_deformed_weyl_holonomy.py",
+        "computations/verification/verify_groth_native_fast_holonomy_verify_periodic_center_scattering.py",
+        "computations/verification/verify_groth_native_fast_holonomy_verify_fast_holonomy_digit_access.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeDeformedWeylHolonomyFinite.lean",
+        "formalization/Bgs/PeriodicCenterRelativeTransportFinite.lean",
+        "formalization/Bgs/NativeFastHolonomyDigitAccessFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 38,
+        "verifiers": 3,
+        "formalization": 3
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261231"
+    },
+    {
+      "id": "BGS-TRACE-2618",
+      "title": "Exact sharp native nonlinear broad difference localization and summed noncommutative real-logarithm hyperbolic defect over true Heisenberg trajectories",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Literal N=41^n true static/moving broad two-tape compression with genuine orthogonal loss. Exact reducing spectral separator and coherent intertwining first-exit control nonlinear physical differences to almost Planck on Heisenberg clocks, plus exact real-log recurrence without growing symbol floor under actual fast ε_N from TRACE2617. Summed fixed-axis squared defect ≤C(D+h(λ^-2J+ε_N²+N^-2b)), J∼log N achieves O(D)+o(1) forward/reverse, and actual ordered true mixed digit access transfers to full polynomial library. No claim of complementary mixed norm gap, complete signed half-clock deletion or J2.",
+      "evidence": [
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/MANIFEST.json",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/finite_replay.json",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/canonical_render.json",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/README.md",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/verifier_adaptations.json",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/adverse_replay.json",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-true-log-survival-1-SpectralLogSurvivalFinite.lean.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-true-log-survival-1-SpectralLogSurvivalFinite.log.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-true-log-survival-1-independent_combined_log_digit_audit.md.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-true-log-survival-1-manifest.json",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-true-log-survival-1-manifest.json.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-true-log-survival-1-native_exact_noncommutative_log_hyperbolic_survival.md.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-true-log-survival-1-native_sharp_broad_nonlinear_difference_near_planck_survival.md.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-true-log-survival-1-root_first_exit_audit.md.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-true-log-survival-1-spectral-log-fresh.log.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-true-log-survival-1-verify_spectral_log_separation.py.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/reviews/native-true-log-survival-independent_combined_log_digit_audit.md",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/reviews/native-true-log-survival-root_first_exit_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_groth_native_true_log_survival_verify_spectral_log_separation.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/SpectralLogSurvivalFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 18,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261231"
+    },
+    {
+      "id": "BGS-TRACE-2619",
+      "title": "Actual static half-clock spectral near-mode count, true Frobenius survival and no-cost signed insertion of the genuine mixed holonomy walk",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Literal N=41^n static true unmarked signed half-clock on all-traceless pair K, S. Actual Schur algebraic near-peripheral count O(N^{2-c_*}) with genuine correlated scalar moment ladder TRACE2124 and signed common boost; smooth-weight spectral minimum, no silent smooth tent substitution. True forward/reverse Frobenius squared survival O(N^{2-c_*}) by three-block trajectory contraction, independent of eigenvector conditioning. Signed insertion of B^m=(I+Re A)^m/2^m exact lazy true mixed holonomy walk costs O(m N^{1-c_*}polylog), hence o(N) per compact clock for m≤N^{c_*/2} and canonical normalized o(1). Inserted signed trace itself not evaluated; no o(N) absolute count or full native J2.",
+      "evidence": [
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/MANIFEST.json",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/finite_replay.json",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/canonical_render.json",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/README.md",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/verifier_adaptations.json",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/adverse_replay.json",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-hs-insertion-1-StaticHalfClockRankFinite.lean.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-hs-insertion-1-finite.json.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-hs-insertion-1-lean.log.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-hs-insertion-1-manifest.json",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-hs-insertion-1-manifest.json.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-hs-insertion-1-native_static_half_clock_spectral_minimum_and_rank_bound.md.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-hs-insertion-1-verify_static_half_clock_spectral_count.py.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-hs-insertion-2-HsSignedInsertionFinite.lean.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-hs-insertion-2-finite.json.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-hs-insertion-2-independent_static_rank_hs_core_and_short_block_audit.md.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-hs-insertion-2-lean.log.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-hs-insertion-2-manifest.json",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-hs-insertion-2-manifest.json.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-hs-insertion-2-native_half_clock_true_hs_survival_and_signed_holonomy_insertion.md.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-hs-insertion-2-verify_hs_signed_insertion.py.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/reviews/native-hs-insertion-independent_static_rank_hs_core_and_short_block_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_groth_native_hs_insertion_verify_static_half_clock_spectral_count.py",
+        "computations/verification/verify_groth_native_hs_insertion_verify_hs_signed_insertion.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/StaticHalfClockRankFinite.lean",
+        "formalization/Bgs/HsSignedInsertionFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 22,
+        "verifiers": 2,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261231"
+    },
+    {
+      "id": "BGS-TRACE-2620",
+      "title": "Actual deep soft core in sharp native aperture, opposite-sign flux, exact chiral index boundary and genuine growing short signed soft-block replacement",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Actual literal deep holonomy core positive R leaks into original mask or ± clock transports by O(η_N), one-step opposite sign Sylvester flux O(η_N(1+s^-1)), true separate soft transfer geometric one-sided endpoints without h-linear error. Exact anti-swap index d=N²−1 guarantees joint near-null scale sqrt(η_N) but does not imply those vectors survive K. Genuine short block L=R_P K R_P replaces ℓ consecutive dates inside original signed Tr(SK^h) with error O(ℓ^{5/2} N^{1-c_*}polylog), o(N) for ℓ≤N^{c_*/4}; central one-sided cutoff and ordered corner gain only at explicit scale, no all-date replacement. Original sign cancellation on index sector, full J2 and BGS remain open.",
+      "evidence": [
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/MANIFEST.json",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/finite_replay.json",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/canonical_render.json",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/README.md",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/verifier_adaptations.json",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/adverse_replay.json",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-soft-chiral-block-1-AntiSwapFluxFinite.lean.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-soft-chiral-block-1-finite.json.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-soft-chiral-block-1-independent_static_rank_hs_core_and_short_block_audit.md.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-soft-chiral-block-1-lean.log.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-soft-chiral-block-1-manifest.json",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-soft-chiral-block-1-manifest.json.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-soft-chiral-block-1-native_short_soft_block_signed_insertion.md.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-soft-chiral-block-1-native_true_soft_core_signed_flux_and_chiral_index_boundary.md.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-soft-chiral-block-1-verify_soft_core_and_short_block.py.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/reviews/native-soft-chiral-block-independent_static_rank_hs_core_and_short_block_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_groth_native_soft_chiral_block_verify_soft_core_and_short_block.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/AntiSwapFluxFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 16,
         "verifiers": 1,
         "formalization": 1
       },

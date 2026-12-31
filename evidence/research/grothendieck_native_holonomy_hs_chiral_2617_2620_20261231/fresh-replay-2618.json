@@ -1,0 +1,82 @@
+[
+  {
+    "claim": "BGS-TRACE-2618",
+    "path": "computations/verification/verify_groth_native_true_log_survival_verify_spectral_log_separation.py",
+    "sha256": "b2ae22b32c2dfc49013eb1771803e00322845f23b287ffa82c4499476a964586",
+    "mode": "positive-normal-verify_groth_native_true_log_survival_verify_spectral_log_separation",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "spectral separation 480 max ratio 0.05202476134141989\nlog recurrence fixtures 960 max ratio 0.05758554853730431\ntwo-sided Green fixtures PASS\nnoncommuting leakage adverse PASS\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2618",
+    "path": "computations/verification/verify_groth_native_true_log_survival_verify_spectral_log_separation.py",
+    "sha256": "b2ae22b32c2dfc49013eb1771803e00322845f23b287ffa82c4499476a964586",
+    "mode": "positive-repeat-verify_groth_native_true_log_survival_verify_spectral_log_separation",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "spectral separation 480 max ratio 0.05202476134141989\nlog recurrence fixtures 960 max ratio 0.05758554853730431\ntwo-sided Green fixtures PASS\nnoncommuting leakage adverse PASS\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2618",
+    "path": "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-true-log-survival-1-verify_spectral_log_separation.py.txt",
+    "sha256": "6d246ae6a21ecd92e1519304985a9c6ea38910f0adf21315cdfce8d0cdc5a0e9",
+    "mode": "original-normal-verify_groth_native_true_log_survival_verify_spectral_log_separation",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "spectral separation 480 max ratio 0.05202476134141989\nlog recurrence fixtures 960 max ratio 0.05758554853730431\ntwo-sided Green fixtures PASS\nnoncommuting leakage adverse PASS\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2618",
+    "path": "computations/verification/verify_groth_native_true_log_survival_verify_spectral_log_separation.py",
+    "sha256": "b2ae22b32c2dfc49013eb1771803e00322845f23b287ffa82c4499476a964586",
+    "mode": "optimizer-refusal-verify_groth_native_true_log_survival_verify_spectral_log_separation-O",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_native_true_log_survival_verify_spectral_log_separation.py\", line 5, in <module>\n    raise RuntimeError('original finite predicate failed at line 4')\nRuntimeError: original finite predicate failed at line 4\n"
+  },
+  {
+    "claim": "BGS-TRACE-2618",
+    "path": "computations/verification/verify_groth_native_true_log_survival_verify_spectral_log_separation.py",
+    "sha256": "b2ae22b32c2dfc49013eb1771803e00322845f23b287ffa82c4499476a964586",
+    "mode": "optimizer-refusal-verify_groth_native_true_log_survival_verify_spectral_log_separation-OO",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_native_true_log_survival_verify_spectral_log_separation.py\", line 5, in <module>\n    raise RuntimeError('original finite predicate failed at line 4')\nRuntimeError: original finite predicate failed at line 4\n"
+  },
+  {
+    "claim": "BGS-TRACE-2618",
+    "path": "computations/verification/verify_groth_native_true_log_survival_verify_spectral_log_separation.py",
+    "sha256": "b2ae22b32c2dfc49013eb1771803e00322845f23b287ffa82c4499476a964586",
+    "mode": "optimizer-refusal-verify_groth_native_true_log_survival_verify_spectral_log_separation-env1",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_native_true_log_survival_verify_spectral_log_separation.py\", line 5, in <module>\n    raise RuntimeError('original finite predicate failed at line 4')\nRuntimeError: original finite predicate failed at line 4\n"
+  },
+  {
+    "claim": "BGS-TRACE-2618",
+    "path": "computations/verification/verify_groth_native_true_log_survival_verify_spectral_log_separation.py",
+    "sha256": "b2ae22b32c2dfc49013eb1771803e00322845f23b287ffa82c4499476a964586",
+    "mode": "optimizer-refusal-verify_groth_native_true_log_survival_verify_spectral_log_separation-env2",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_native_true_log_survival_verify_spectral_log_separation.py\", line 5, in <module>\n    raise RuntimeError('original finite predicate failed at line 4')\nRuntimeError: original finite predicate failed at line 4\n"
+  },
+  {
+    "claim": "BGS-TRACE-2618",
+    "path": "formalization/Bgs/SpectralLogSurvivalFinite.lean",
+    "sha256": "d8c4e0964445a04ce3dd61b82a51ef88d6b1fbe07af4523ed46aed11d6690353",
+    "mode": "lean-warning-error",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'tiny_spectral_support' does not depend on any axioms\n'tiny_separation_exact' depends on axioms: [propext, Quot.sound]\n'log_no_wrap' does not depend on any axioms\n'cat_inverse_columns' does not depend on any axioms\n'inverse_column_guard' does not depend on any axioms\n'two_sided_no_wrap' does not depend on any axioms\n",
+    "stderr": ""
+  }
+]

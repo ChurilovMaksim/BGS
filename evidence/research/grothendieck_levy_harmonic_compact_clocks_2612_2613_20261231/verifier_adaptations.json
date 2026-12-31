@@ -1,0 +1,117 @@
+{
+  "scope": "Exact original evidence bytes retained. AST-equivalent assert to explicit RuntimeError, optimizer refusal, no change in mathematical predicates; no changed mathematical predicate or numerical computation.",
+  "adaptations": [
+    {
+      "original": "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/gaugefree-levy-1-verify_gauge_free_cot_generator.py.txt",
+      "original_sha256": "c0f1bdfde516eec3d75aa007d75241567c85f4675ac4316143dce9f361633319",
+      "maintained": "computations/verification/verify_groth_gaugefree_levy_verify_gauge_free_cot_generator.py",
+      "maintained_sha256": "c05684be25b55f5ef965a8838dc976e3320652122423884b0da4bf6907e11703",
+      "changes": [
+        {
+          "kind": "assert_AST_to_explicit_runtime_error",
+          "count": 2
+        },
+        {
+          "kind": "optimizer_refusal"
+        }
+      ],
+      "source_path": "int-resume31/levy-raw/verify_gauge_free_cot_generator.py"
+    },
+    {
+      "original": "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/gaugefree-levy-1-verify_gauge_free_two_hole_harmonic_mean.py.txt",
+      "original_sha256": "9fac312d4ffbb7ca3b40eeda2e57b4639040aa751f73168b425832389c5ba91b",
+      "maintained": "computations/verification/verify_groth_gaugefree_levy_verify_gauge_free_two_hole_harmonic_mean.py",
+      "maintained_sha256": "f764786186d77f4c562cd0c0dd5087052e73249713cdfe2bee438ea47c0ecf1b",
+      "changes": [
+        {
+          "kind": "assert_AST_to_explicit_runtime_error",
+          "count": 5
+        },
+        {
+          "kind": "optimizer_refusal"
+        }
+      ],
+      "source_path": "int-resume31/levy-raw/verify_gauge_free_two_hole_harmonic_mean.py"
+    },
+    {
+      "original": "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/gaugefree-levy-1-verify_gauge_free_wave_stationarity.py.txt",
+      "original_sha256": "eb543db6ffd25902a15b10347d42691af52a1b62c8e4a68a4156b0a27db92690",
+      "maintained": "computations/verification/verify_groth_gaugefree_levy_verify_gauge_free_wave_stationarity.py",
+      "maintained_sha256": "5656d4d2c8d58698cb214eaa04ecb864c97ce5a8adbdf9d70b6221f427d3ce1b",
+      "changes": [
+        {
+          "kind": "assert_AST_to_explicit_runtime_error",
+          "count": 3
+        },
+        {
+          "kind": "optimizer_refusal"
+        }
+      ],
+      "source_path": "int-resume31/levy-raw/verify_gauge_free_wave_stationarity.py"
+    },
+    {
+      "original": "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/gaugefree-levy-1-verify_gaugefree_broad_conditioning_independent.py.txt",
+      "original_sha256": "9c2b140bd77f9290c3fd4ea18b7fde831ef9ee24f9cfab2ef9ee56f2e0a445a7",
+      "maintained": "computations/verification/verify_groth_gaugefree_levy_verify_gaugefree_broad_conditioning_independent.py",
+      "maintained_sha256": "5648ad66ae7eb7270025ca09a428c2078cba68cf3107814d8ffb0fe58ee60035",
+      "changes": [
+        {
+          "kind": "assert_AST_to_explicit_runtime_error",
+          "count": 3
+        },
+        {
+          "kind": "optimizer_refusal"
+        }
+      ],
+      "source_path": "int-resume31/levy-raw/verify_gaugefree_broad_conditioning_independent.py"
+    },
+    {
+      "original": "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/levy-clock-localization-1-verify_gauge_free_compact_low_clock.py.txt",
+      "original_sha256": "955e7e90e2d417a05f4478754ba67f51029425fa494e3b8e688dce9807f2f7a4",
+      "maintained": "computations/verification/verify_groth_levy_clock_localization_verify_gauge_free_compact_low_clock.py",
+      "maintained_sha256": "4ee4bf9e59601c12fe0e10988e0667da6f7bfdca62e2254358d43fd85c46bd3a",
+      "changes": [
+        {
+          "kind": "assert_AST_to_explicit_runtime_error",
+          "count": 9
+        },
+        {
+          "kind": "optimizer_refusal"
+        }
+      ],
+      "source_path": "int-resume31/localization-raw/verify_gauge_free_compact_low_clock.py"
+    },
+    {
+      "original": "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/levy-clock-localization-1-verify_gauge_free_two_clock_localization.py.txt",
+      "original_sha256": "5b662512d33ef93143394e3f09afd0fc48f330e0a0fcc1d0348c7fe9c7ba975c",
+      "maintained": "computations/verification/verify_groth_levy_clock_localization_verify_gauge_free_two_clock_localization.py",
+      "maintained_sha256": "c106b8fb94f28616a7f0b307bed1e9c451f8e69ba2d059ca9f6aa50597638006",
+      "changes": [
+        {
+          "kind": "assert_AST_to_explicit_runtime_error",
+          "count": 9
+        },
+        {
+          "kind": "optimizer_refusal"
+        }
+      ],
+      "source_path": "int-resume31/localization-raw/verify_gauge_free_two_clock_localization.py"
+    },
+    {
+      "original": "evidence/research/grothendieck_levy_harmonic_compact_clocks_2612_2613_20261231/originals/levy-clock-localization-1-verify_low_clock_nonzero_exterior_independent.py.txt",
+      "original_sha256": "f604b22429de39e3c4a77753beb41af2dad6912557ab287e3e8d22680fabaa1d",
+      "maintained": "computations/verification/verify_groth_levy_clock_localization_verify_low_clock_nonzero_exterior_independent.py",
+      "maintained_sha256": "3293858e22ea0beade5ba3d3a453777cb2998cb65dd41088c95ef6afcaff0d1a",
+      "changes": [
+        {
+          "kind": "assert_AST_to_explicit_runtime_error",
+          "count": 2
+        },
+        {
+          "kind": "optimizer_refusal_preserved"
+        }
+      ],
+      "source_path": "int-resume31/localization-raw/verify_low_clock_nonzero_exterior_independent.py"
+    }
+  ]
+}

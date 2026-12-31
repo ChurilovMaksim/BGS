@@ -1,0 +1,39 @@
+# BGS-TRACE-2617: Exact native deformed Weyl and relative scattering transport, near-inverse-dimension fixed-winding multiplication and ordered polynomial mixed-sign digit access
+
+Exact literal scalar-free native deformed Weyl all-clock routing and ordinary frame obstruction, arbitrary-base leaf transport with uniform Lipschitz/tails and exact linear periodic-center balanced trace bridge (not identification with nonlinear physical roots or fixed fibre). Near-inverse-dimension fast fixed-label multiplication ε_N=O(polylog N N^-b_*), b_*>.99 via true homogeneous commutator propagation and common-date relative derivative, exact dual/deck coordinate dictionary. Common boost plus descending bounded-digit word gives every fixed polynomial-size genuine mixed-sign library on actual near-Floquet vector/true moving trajectories, including negative windings in identical factor order, not inverse growing label substitution. No paired design, full mixed gap, signed trace cancellation or J2.
+
+## Exact direct proof and imported inputs
+
+Exact frozen independent analytic review, complete prior dependency binding and fresh numerical/Lean finite replay. No unheated full BGS result or inference from CI.
+
+- [native_exact_all_clock_deformed_weyl_holonomy_and_frame_growth.md](native_exact_all_clock_deformed_weyl_holonomy_and_frame_growth.md): SHA256 `ff4dcfdc7c8655ab6e7a71b1dc0fd1002903470a00ade957a8b2c767537bc73a`.
+- [native_uniform_all_periodic_center_scattering_trace_bridge.md](native_uniform_all_periodic_center_scattering_trace_bridge.md): SHA256 `1f0ac9b837d08a5a45713e1931ab80d7fb8454b1759ac8eb94052f25a104ed09`.
+- [native_fast_fixed_winding_holonomy_flatness_and_multiplicativity.md](native_fast_fixed_winding_holonomy_flatness_and_multiplicativity.md): SHA256 `81400a4538307d3de6fc3b711b7cc427568dc9987e0c028a533fdddb5bf51743`.
+- [native_scalar_free_dual_holonomy_coordinate_dictionary.md](native_scalar_free_dual_holonomy_coordinate_dictionary.md): SHA256 `6f79c90db72ce1d4a6fe386593fd81df8749b8d7029d3ef067fc03692763439f`.
+- [native_one_sided_boosted_digit_library_access.md](native_one_sided_boosted_digit_library_access.md): SHA256 `74d30afcc1b2d4a277622b7d8bc3913035fb04a6243f9fb828055dffdc1179d3`.
+- [fixed_kick_uniform_trace_bound.md](fixed_kick_uniform_trace_bound.md): SHA256 `6617622fa390938539a9cd4e86fce35d8949a55a6ddb5d9bb22ff63fdc51497b`.
+- [odd_trace_and_algebraic_rigidity.md](../spectral_research/proofs/research_continuation_2026_10_20/odd_trace_and_algebraic_rigidity.md): SHA256 `ec642c6527ba0de1a6cc916172962f7a16345872b36a7f7188cab0d61949d73f`.
+- [exact_amplitude.md](../spectral_research/proofs/research_continuation_2026_10_20/exact_amplitude.md): SHA256 `491b18729aca4a2d36fd26463fe8c573d67883abcc515e70a3ddb057f7cd6db8`.
+- [gaussian_cocycle_and_modulus.md](../spectral_research/proofs/research_continuation_2026_10_20/gaussian_cocycle_and_modulus.md): SHA256 `96822adf0d1511b736a6a758395a647e3da5e7610e63850d32f63dd5834548bb`.
+- [physical_native_corrected_prequantum_bridge.md](physical_native_corrected_prequantum_bridge.md): SHA256 `04603021ce98b993302c9eefa7ae7907b41869e7eaf74c185ab8796190892bd1`.
+- [native_dual_bloch_holonomy_cross_spectral_multiplicity.md](native_dual_bloch_holonomy_cross_spectral_multiplicity.md): SHA256 `c62bcc10be616fd8c8d184cdcddc1c8f9762719bee706d3ff374567f85edb177`.
+- [native_uniform_near_peripheral_holonomy_bounds_and_obstructions.md](native_uniform_near_peripheral_holonomy_bounds_and_obstructions.md): SHA256 `02ab96b101e432393373c0fd42b49faaa153877e418bb789b3508c0812906a9c`.
+- [native_sharp_one_copy_joint_holonomy_gap_and_bridge_coercivity.md](native_sharp_one_copy_joint_holonomy_gap_and_bridge_coercivity.md): SHA256 `4150295aac97d87ffdf74b678f1ef20f1ca4f9eaac979f17dda6246924df76b7`.
+- [native-hard-monitor-logarithmic-pressure-rank-law.md](native-hard-monitor-logarithmic-pressure-rank-law.md): SHA256 `a6c99634ee1f3a48cfa1a6f5e97d0db8a487b52fe219d8dd5a498f5c671a3937`.
+- [native-hard-monitor-supercritical-collision-pressure-lower.md](native-hard-monitor-supercritical-collision-pressure-lower.md): SHA256 `ea92f26a0207f94dfee3b9f55c1719ca29e05770b0f09765c795accc1f02c55e`.
+- [native_holonomy_subcritical_multiplicativity_and_critical_curvature.md](native_holonomy_subcritical_multiplicativity_and_critical_curvature.md): SHA256 `533631ed85ce6a2fa07563ff4d5a025de32e19109c0fa73fb0eb29fe37e181b3`.
+- [native_half_density_winding_reciprocal_barrier.md](native_half_density_winding_reciprocal_barrier.md): SHA256 `2b1abbeed9d6bf24c03fab5addc7ba18ebb63a2ad1c5eca1d4cb5b5eb50037bd`.
+- [physical_affine_normalizer_partner_suppression_20261202.md](physical_affine_normalizer_partner_suppression_20261202.md): SHA256 `1f87701c1872c050f04209ee4e4b7dc63266ceef94ef5760ad3be3abf4752c3b`.
+- [physical_arithmetic_radical_suppression_20261204.md](physical_arithmetic_radical_suppression_20261204.md): SHA256 `b08ba877c0bc1fb1e6d3c64b006e2f1358e06b768225006bd2fa71059cee6c19`.
+- [weighted_periodic_equidistribution.md](weighted_periodic_equidistribution.md): SHA256 `fcd2a0e67ef02b74faf31d8712c89a81f13269eea6779c44ff06b7976475ed60`.
+- [registration_trace_2124.md](registration_trace_2124.md): SHA256 `60b77f6a3a630f4e2d34a0916206c6f4c1ee8c10f9b04a872cd3888d4a0896bc`.
+- [native_sharp_winding_rectangle_scalar_moment_ladder_and_superquadratic_packing.md](native_sharp_winding_rectangle_scalar_moment_ladder_and_superquadratic_packing.md): SHA256 `6b1d2c85f66e49deedc19b5398c23384b498343a503e745937c82c60ae71db43`.
+- [physical_local_holonomy_winding_high_moment_ladder.md](physical_local_holonomy_winding_high_moment_ladder.md): SHA256 `f6ebb98c3ced010c416a26c05b1a4e67351681dded08d28cd6fba6179833bd09`.
+- [physical_near_full_entropy_compatible_code_scalar_moment_ladder.md](physical_near_full_entropy_compatible_code_scalar_moment_ladder.md): SHA256 `d6c163927f9e69a914b082784ab7945402fdd352441e50ac10545191d7ca69a3`.
+- [registration_trace_2481.md](registration_trace_2481.md): SHA256 `12ec7c5479ac7f00472a8010955c75be45079b06a62deaa28eb49cc216b03991`.
+- [native_fixed_difference_prequantum_coherent_cross_echo_long_clock_decay.md](native_fixed_difference_prequantum_coherent_cross_echo_long_clock_decay.md): SHA256 `fcd09f39ff2a940509e89522c44faee4212ac285e9f2ddf8e7cea599b7824644`.
+- [native_fixed_difference_coherent_echo_logarithmic_uniform_long_clock_rate_locator_corrected.md](native_fixed_difference_coherent_echo_logarithmic_uniform_long_clock_rate_locator_corrected.md): SHA256 `9a71a313443248ba02a6cc7be83f4c3a9eb86251b02f94b713d3ffd56e57e2d5`.
+- [native_exact_positive_gaussian_relative_weyl_mark.md](native_exact_positive_gaussian_relative_weyl_mark.md): SHA256 `751d94876f99a5f2d421701659cd1f9fad9c39b139d8d371370693b869764274`.
+- [native_exact_signed_difference_level_coproduct_and_bell_erasure.md](native_exact_signed_difference_level_coproduct_and_bell_erasure.md): SHA256 `97c4e97d4dd7c8bd73b03f78105aca2b7c1117c684bab9a397dfef99516d8e68`.
+
+See the [independently reviewed packet](../../evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/README.md).

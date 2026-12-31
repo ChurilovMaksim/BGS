@@ -1,0 +1,135 @@
+{
+  "scope": "Exact original evidence bytes retained. AST-equivalent assert to explicit RuntimeError, optimizer refusal, no change in mathematical predicates; no changed mathematical predicate or numerical computation.",
+  "adaptations": [
+    {
+      "original": "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-fast-holonomy-1-verify_native_deformed_weyl_holonomy.py.txt",
+      "original_sha256": "0baca1e1e6a43a7c7808d72c6e2fb036ead005fdfacadbfaf79f8382c4e987ab",
+      "maintained": "computations/verification/verify_groth_native_fast_holonomy_verify_native_deformed_weyl_holonomy.py",
+      "maintained_sha256": "cdc7e62ca83b77a0ca35fde784fc0d4c86f00274072c0918bbd8ce850adaa58b",
+      "changes": [
+        {
+          "kind": "same_directory_exact_existing_import",
+          "removed_line": "sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'signed-coproduct-recovered'))\n",
+          "helper": "computations/verification/verify_native_signed_difference_level_coproduct.py",
+          "sha256": "968cd8198aa8a08b719345758978c81c255b39809e9ce6c907acf0b401e62e13"
+        },
+        {
+          "kind": "assert_AST_to_explicit_runtime_error",
+          "count": 0
+        },
+        {
+          "kind": "optimizer_refusal_preserved"
+        }
+      ],
+      "source_path": "inverse-global/deformed-weyl-holonomy/verify_native_deformed_weyl_holonomy.py"
+    },
+    {
+      "original": "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-fast-holonomy-2-verify_periodic_center_scattering.py.txt",
+      "original_sha256": "b225871ac664ab6717efa752f606a6ba6262ca65576c1f670fa119923acba770",
+      "maintained": "computations/verification/verify_groth_native_fast_holonomy_verify_periodic_center_scattering.py",
+      "maintained_sha256": "3a75ef95603ae5f0606df1abb3154ce0e8b1c4ed419dac11b40404a1aca986a6",
+      "changes": [
+        {
+          "kind": "same_directory_exact_existing_import",
+          "removed_line": "sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'signed-coproduct-recovered'))\n",
+          "helper": "computations/verification/verify_native_signed_difference_level_coproduct.py",
+          "sha256": "968cd8198aa8a08b719345758978c81c255b39809e9ce6c907acf0b401e62e13"
+        },
+        {
+          "kind": "assert_AST_to_explicit_runtime_error",
+          "count": 0
+        },
+        {
+          "kind": "optimizer_refusal_preserved"
+        }
+      ],
+      "source_path": "inverse-global/periodic-center-scattering/verify_periodic_center_scattering.py"
+    },
+    {
+      "original": "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-fast-holonomy-3-verify_fast_holonomy_digit_access.py.txt",
+      "original_sha256": "78c4e3c5422652ab91baf987dc5f364e12de0708e1ad1ff283db9fdd58fd5697",
+      "maintained": "computations/verification/verify_groth_native_fast_holonomy_verify_fast_holonomy_digit_access.py",
+      "maintained_sha256": "ef170262e17e3fe4f11a9884993f1193c18fe0a9213033999563e7c456b40d1d",
+      "changes": [
+        {
+          "kind": "same_directory_exact_existing_import",
+          "removed_line": "sys.path.insert(0,str(Path(__file__).resolve().parents[2]/'inverse-global'/'signed-coproduct-recovered'))\n",
+          "helper": "computations/verification/verify_native_signed_difference_level_coproduct.py",
+          "sha256": "968cd8198aa8a08b719345758978c81c255b39809e9ce6c907acf0b401e62e13"
+        },
+        {
+          "kind": "assert_AST_to_explicit_runtime_error",
+          "count": 0
+        },
+        {
+          "kind": "optimizer_refusal_preserved"
+        }
+      ],
+      "source_path": "geometry-31/fast-holonomy-flatness/verify_fast_holonomy_digit_access.py"
+    },
+    {
+      "original": "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-true-log-survival-1-verify_spectral_log_separation.py.txt",
+      "original_sha256": "6d246ae6a21ecd92e1519304985a9c6ea38910f0adf21315cdfce8d0cdc5a0e9",
+      "maintained": "computations/verification/verify_groth_native_true_log_survival_verify_spectral_log_separation.py",
+      "maintained_sha256": "b2ae22b32c2dfc49013eb1771803e00322845f23b287ffa82c4499476a964586",
+      "changes": [
+        {
+          "kind": "assert_AST_to_explicit_runtime_error",
+          "count": 7
+        },
+        {
+          "kind": "optimizer_refusal_preserved"
+        }
+      ],
+      "source_path": "int-resume31/native-hs-raw/log/verify_spectral_log_separation.py"
+    },
+    {
+      "original": "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-hs-insertion-1-verify_static_half_clock_spectral_count.py.txt",
+      "original_sha256": "a1c917b59d1f627ad27f6ebcb81f47fc1f17fc1592ebd286ff096e18f0178875",
+      "maintained": "computations/verification/verify_groth_native_hs_insertion_verify_static_half_clock_spectral_count.py",
+      "maintained_sha256": "c6a3997eb3a4ddc92335f7d57c08278cc7e8cdfe3e98d57e83d6a01a1d7f2e7c",
+      "changes": [
+        {
+          "kind": "assert_AST_to_explicit_runtime_error",
+          "count": 3
+        },
+        {
+          "kind": "optimizer_refusal"
+        }
+      ],
+      "source_path": "int-resume31/native-hs-raw/spectral/verify_static_half_clock_spectral_count.py"
+    },
+    {
+      "original": "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-hs-insertion-2-verify_hs_signed_insertion.py.txt",
+      "original_sha256": "f3a7f590885d02f9910c86604bc1c2ecc411c495d6ba113a52fafb2019a4642c",
+      "maintained": "computations/verification/verify_groth_native_hs_insertion_verify_hs_signed_insertion.py",
+      "maintained_sha256": "107a1f6d5ed0dd9f392b7a71b0baddf8f6a611b69972528f437097a597506077",
+      "changes": [
+        {
+          "kind": "assert_AST_to_explicit_runtime_error",
+          "count": 2
+        },
+        {
+          "kind": "optimizer_refusal"
+        }
+      ],
+      "source_path": "int-resume31/native-hs-raw/hs/verify_hs_signed_insertion.py"
+    },
+    {
+      "original": "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-soft-chiral-block-1-verify_soft_core_and_short_block.py.txt",
+      "original_sha256": "f7be67b8cdf19f57c944e7e04e9672c0660811eff51b1d1dd75726b4b8a58193",
+      "maintained": "computations/verification/verify_groth_native_soft_chiral_block_verify_soft_core_and_short_block.py",
+      "maintained_sha256": "4fa08c4431f623c8a17266b6db63593f8f0c398f91f637b70c295af748f669fb",
+      "changes": [
+        {
+          "kind": "assert_AST_to_explicit_runtime_error",
+          "count": 4
+        },
+        {
+          "kind": "optimizer_refusal"
+        }
+      ],
+      "source_path": "int-resume31/native-hs-raw/core/verify_soft_core_and_short_block.py"
+    }
+  ]
+}

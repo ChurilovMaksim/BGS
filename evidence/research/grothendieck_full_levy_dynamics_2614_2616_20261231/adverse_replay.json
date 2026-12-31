@@ -1,0 +1,77 @@
+{
+  "scope": "Fresh independently selected false scientific mutations rejected at substantive finite checks; these are finite guards only.",
+  "results": [
+    {
+      "tag": "wrong-geometric-resolvent-factor",
+      "path": "computations/verification/verify_groth_levy_scalar_dynamics_verify_one_ratio_levy_resolvent.py",
+      "original_sha256": "520ababaccd67f6416d894b3a75938246a6059376a2df38bab02e2bae0e1f058",
+      "mutant_sha256": "f81fa69e0a58be67e7b7e9f536c23fea3d64cc7491c710f46d2fc2319620527e",
+      "old": "got = (a + b - 2 * a * b) / (1 - a * b)",
+      "new": "got = (a + b - a * b) / (1 - a * b)",
+      "expected_failure": "exact_fraction",
+      "returncode": 1,
+      "output_tail": "last):\n  File \"/tmp/tmp9xkhz5oe/verify_groth_levy_scalar_dynamics_verify_one_ratio_levy_resolvent.py\", line 28, in <module>\n    check('exact_fraction', abs(got - expected), 0)\n  File \"/tmp/tmp9xkhz5oe/verify_groth_levy_scalar_dynamics_verify_one_ratio_levy_resolvent.py\", line 14, in check\n    raise AssertionError((label, error, tolerance))\nAssertionError: ('exact_fraction', Fraction(1, 13600), 0)\n",
+      "status": "PASS"
+    },
+    {
+      "tag": "same-direction-Gaussian-shifts",
+      "path": "computations/verification/verify_groth_levy_scalar_dynamics_verify_gauge_free_gaussian_pointwise.py",
+      "original_sha256": "0539c31cfe3d269c51f2c544b7ceca98c8a06a60041a93702822cdb24912c105",
+      "mutant_sha256": "c8b22c99e0e0b9d697cbfea98e0a6e2625e8ed805bbbaf9993eeeb8ce2c1052f",
+      "old": "- q * (x + np.pi * t) ** 2 / (2 * np.pi * t)",
+      "new": "- q * (x - np.pi * t) ** 2 / (2 * np.pi * t)",
+      "expected_failure": "original finite predicate failed at line 15",
+      "returncode": 1,
+      "output_tail": "Traceback (most recent call last):\n  File \"/tmp/tmpv_xa076n/verify_groth_levy_scalar_dynamics_verify_gauge_free_gaussian_pointwise.py\", line 28, in <module>\n    raise RuntimeError('original finite predicate failed at line 15')\nRuntimeError: original finite predicate failed at line 15\n",
+      "status": "PASS"
+    },
+    {
+      "tag": "one-sided-Parseval-omission",
+      "path": "computations/verification/verify_groth_levy_scalar_dynamics_verify_gauge_free_low_band_conservation.py",
+      "original_sha256": "3454a309c73093bf7a469fcc21e3efa9b791d1410a7167e23b843a46fdc85e06",
+      "mutant_sha256": "ecb496e2b2e3446baeea1d9285c7b4d48e4d3fe071db137dd79352d7b11fee5d",
+      "old": "lhs = 2 * np.dot",
+      "new": "lhs = np.dot",
+      "expected_failure": "original finite predicate failed at line 33",
+      "returncode": 1,
+      "output_tail": "Traceback (most recent call last):\n  File \"/tmp/tmpwzr46pnx/verify_groth_levy_scalar_dynamics_verify_gauge_free_low_band_conservation.py\", line 43, in <module>\n    raise RuntimeError('original finite predicate failed at line 33')\nRuntimeError: original finite predicate failed at line 33\n",
+      "status": "PASS"
+    },
+    {
+      "tag": "wrong-half-Herglotz-threshold",
+      "path": "computations/verification/verify_groth_levy_full_dynamics_verify_uniform_levy_weak_tail_and_gradient.py",
+      "original_sha256": "e6b73a3552701ebb85237267f554d0415eeff310ed173c09268d2d59b6207086",
+      "mutant_sha256": "c2b999058759e7ca46122ac66a37606913631dbf19d1bdda474dc0719147a50e",
+      "old": "nom = b * b + y * y + L * b",
+      "new": "nom = b * b + y * y",
+      "expected_failure": "half_threshold_exact",
+      "returncode": 1,
+      "output_tail": "y_full_dynamics_verify_uniform_levy_weak_tail_and_gradient.py\", line 24, in <module>\n    check('half_threshold_exact', abs(2 * nom - den - (b * b + y * y - L * L)), 0)\n  File \"/tmp/tmphit0a03e/verify_groth_levy_full_dynamics_verify_uniform_levy_weak_tail_and_gradient.py\", line 14, in check\n    raise AssertionError((name, err, tol))\nAssertionError: ('half_threshold_exact', Fraction(14094, 221), 0)\n",
+      "status": "PASS"
+    },
+    {
+      "tag": "erase-escaped-gauge-tag",
+      "path": "computations/verification/verify_groth_levy_full_dynamics_verify_escaped_tag_semigroup.py",
+      "original_sha256": "d1778639c5ea0c37bd6f7445bab7028eb33e7769fcbbce34af54842d8ac99107",
+      "mutant_sha256": "bd43c7c7c3c2bac6e35542706d46dfb9d60418d965ede30c50f916aa58b5133e",
+      "old": "cot - (centered + markdiff + tag0)",
+      "new": "cot - (centered + markdiff)",
+      "expected_failure": "centered gauge identity",
+      "returncode": 1,
+      "output_tail": "Traceback (most recent call last):\n  File \"/tmp/tmpxm9jgkjx/verify_groth_levy_full_dynamics_verify_escaped_tag_semigroup.py\", line 50, in <module>\n    req(max_comp < 1e-10, 'centered gauge identity')\n  File \"/tmp/tmpxm9jgkjx/verify_groth_levy_full_dynamics_verify_escaped_tag_semigroup.py\", line 10, in req\n    raise RuntimeError(msg)\nRuntimeError: centered gauge identity\n",
+      "status": "PASS"
+    },
+    {
+      "tag": "wrong-beta-factorial-denominator",
+      "path": "computations/verification/verify_groth_levy_scalar_retrospection_verify_scalar_retrospection.py",
+      "original_sha256": "edf093f668deee58eac43b461728aa8cfa560fd633fa8284f9e881abdc257792",
+      "mutant_sha256": "e00674886ceccc45d0b0d7723453db93a86963bc057be1a015ab664909d0adc1",
+      "old": "math.factorial(k - 1) * math.factorial(k + 1) / math.factorial(2 * k + 1)",
+      "new": "math.factorial(k - 1) * math.factorial(k + 1) / math.factorial(2 * k + 2)",
+      "expected_failure": "beta_integral",
+      "returncode": 1,
+      "output_tail": "Traceback (most recent call last):\n  File \"/tmp/tmpcfi_p_pn/verify_groth_levy_scalar_retrospection_verify_scalar_retrospection.py\", line 67, in <module>\n    ck('beta_integral', abs(val / exact - 1), 2e-09)\n  File \"/tmp/tmpcfi_p_pn/verify_groth_levy_scalar_retrospection_verify_scalar_retrospection.py\", line 15, in ck\n    raise RuntimeError((k, x))\nRuntimeError: ('beta_integral', 3.0)\n",
+      "status": "PASS"
+    }
+  ]
+}
