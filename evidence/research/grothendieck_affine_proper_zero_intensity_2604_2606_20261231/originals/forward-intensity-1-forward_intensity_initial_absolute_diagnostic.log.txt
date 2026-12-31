@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/2405303300ef/int-resume31/dirac-raw/verify_forward_heat_intensity_ui_independent.py", line 16, in <module>
+    phip=p*X**(p-1);psip=(p-1)*X**p;L=np.mean(phip*GX);R=.5*np.mean(psip*dh.real);e=abs(L-R);worst=max(worst,float(e));false_entropy=max(false_entropy,float(abs(L-.5*np.mean((p*X**p)*dh.real))));require(e<1e-10 and R<=1e-10,'convex Poisson entropy drift sign');cases+=1
+                                                                                                                                                                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/2405303300ef/int-resume31/dirac-raw/verify_forward_heat_intensity_ui_independent.py", line 6, in require
+    if not c:raise RuntimeError(msg)
+             ^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: convex Poisson entropy drift sign

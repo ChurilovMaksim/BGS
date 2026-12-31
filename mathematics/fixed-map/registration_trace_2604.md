@@ -1,0 +1,44 @@
+# BGS-TRACE-2604: Full native sharp broad difference escape with three genuine legs and every affine proper-period signed stratum of coindex at least three
+
+Literal N=41^n, original sharp fixed-width difference projector, three or more Weyl tapes and at least one traceless leg, exact comparison first-edge orbit. Complete native signed affine displacement cosets of every coindex k>=3 negligible with uniform exp(-c m/(log^3 N log log N)); proper dynamical period exact strata and distinct-primitive excision included. At odd m every nonzero proper-period displacement is deleted as a signed sum; at even m genuine half-period and full-period remain. Not absolute per-displacement suppression at bounded coindex, no unrestricted full-period estimate or canonical J2.
+
+## Exact direct proof and imported inputs
+
+Exact frozen independent analytic review, complete prior dependency binding and fresh numerical/Lean finite replay. No unheated full BGS result or inference from CI.
+
+- [native_complete_three_leg_broad_difference_escape_and_proper_period.md](native_complete_three_leg_broad_difference_escape_and_proper_period.md): SHA256 `1c58a93a35ea493c95dffd5e32fc4ce8d5546656685d3cee54431003ea584454`.
+- [native_all_affine_proper_period_signed_uniform_and_exact_strata.md](native_all_affine_proper_period_signed_uniform_and_exact_strata.md): SHA256 `ab611f78fa278d1a81f8c576477f8b91685ce2f6e8cf8b800bc589258ea2de2b`.
+- [native_complete_one_copy_broad_green_mixing_and_canonical_second_trace_renewal.md](native_complete_one_copy_broad_green_mixing_and_canonical_second_trace_renewal.md): SHA256 `93ce3b00024aa552aa806c1720566657f7f7035c9bb3d80c4644bd5a103fa712`.
+- [native_literal_heisenberg_uniform_deck_conditional_energy.md](native_literal_heisenberg_uniform_deck_conditional_energy.md): SHA256 `b9ecc0f81b7c027da68cc682d8b462efb9d989d64104d81a42081f8f5ac03713`.
+- [native_real_moving_aperture_excursion_loss.md](native_real_moving_aperture_excursion_loss.md): SHA256 `5ae4de6b0142b9b4a7e38fafcf884f8f4d3357fa9f832f15c56f8429c5f7e5f5`.
+- [native_arbitrary_moving_weyl_tube_traceless_escape.md](native_arbitrary_moving_weyl_tube_traceless_escape.md): SHA256 `47523f7ac8859fb7dda51878d57e155d8d55cf346c8e8643470f367c34859350`.
+- [native-broad-survivor-marginals-and-moving-gap-reduction.md](native-broad-survivor-marginals-and-moving-gap-reduction.md): SHA256 `b6a708e8b6cafe38221fc6a2c787e051ab36474bb6b5936ec7e80d77e3096ea9`.
+- [native_proper_period_displacement_exact_cyclic_difference_fold.md](native_proper_period_displacement_exact_cyclic_difference_fold.md): SHA256 `ff7fc9d672d4e21096673effbd5335cf82576bd9dcdcc26df50184eb78e3223b`.
+- [native-arbitrary-mask-twist-gauge.md](native-arbitrary-mask-twist-gauge.md): SHA256 `c3bc6bec6e79d771c50ef27eaf8b562e96843412d083b9cba069f0a0a013c8ce`.
+- [native_auxiliary_algebraic_frequency_and_cyclotomic_conductor.md](native_auxiliary_algebraic_frequency_and_cyclotomic_conductor.md): SHA256 `2d4345e13e68d0d9cdf8e3a72a1aaa786164367b3bbec22faeb792d1473b3241`.
+- [native_broad_green_nonpair_period4_micro_avoiding_pseudospectrum.md](native_broad_green_nonpair_period4_micro_avoiding_pseudospectrum.md): SHA256 `c5f33d5d15231e91383c458d668253c55094cc8eb1374fbc52702763ba018eb2`.
+- [native_conditional_gcd_energy_and_four_slot_clock_cancellation.md](native_conditional_gcd_energy_and_four_slot_clock_cancellation.md): SHA256 `fe11f705ffe7708cbdcebed69b394d967099f0ddf14a9826dfe8815076f2cf93`.
+- [native_exact_quantum_modulus_pressure_zero_bloch_transfer.md](native_exact_quantum_modulus_pressure_zero_bloch_transfer.md): SHA256 `c39fd18d33c8f76f8a95fe570a56a329e1ada907193feaace8a1323a2b3633b4`.
+- [native_signed_incidence_atom_overlap_and_staggered_monitor_gap.md](native_signed_incidence_atom_overlap_and_staggered_monitor_gap.md): SHA256 `f8b338c06b9b1877713bd45d1f2bf69c5641ce0cd3f251601066d7e08ce6fb6b`.
+- [native_uniform_mixed_sign_affine_collective_calendar_gap.md](native_uniform_mixed_sign_affine_collective_calendar_gap.md): SHA256 `d2d9db47998736c67629ece79cba8c8b26252b2f7954035c17696a597b637e36`.
+- [native_w6_arithmetic_radical_and_retained_signed_cross_nonvanishing.md](native_w6_arithmetic_radical_and_retained_signed_cross_nonvanishing.md): SHA256 `3a090d1c930bae3eaa59b3803cb51b5e05eb9190aca82176c19d2477967c9aaa`.
+- [physical_native_bloch_higher_moment_floor.md](physical_native_bloch_higher_moment_floor.md): SHA256 `2b3ae67ba33a1c535529d2f0264a5de776aa1df2abbb42d39282c10312256c29`.
+- [physical_native_bloch_near_grid_energy.md](physical_native_bloch_near_grid_energy.md): SHA256 `1e382f618d53c5cd3f6558dfa3b65e9315e44885c4bc7d12736830bd0355c058`.
+- [native_prime_power_unique_center_and_signed_static_difference_seam.md](native_prime_power_unique_center_and_signed_static_difference_seam.md): SHA256 `06c18d17ff722a610c45f69202b10f7120bd38163ad6eb72d71a556edd683615`.
+- [physical_native_split_line_fejer_bridge.md](physical_native_split_line_fejer_bridge.md): SHA256 `a3a8c7e1fd1bf4ff862e5325c808c7eeea4cc15b0ded6f9d8b0186b79a3b5185`.
+- [native_joint_kick_bare_phase_stripe_uncertainty.md](native_joint_kick_bare_phase_stripe_uncertainty.md): SHA256 `8f60e0c5e9cf95e01687bc4685b9bc634eb78a78963ade96a6bb5004f5628220`.
+- [native_w6_exact_scalar_pressure_matched_factorization.md](native_w6_exact_scalar_pressure_matched_factorization.md): SHA256 `4d0ab803cfdc67799a281bf95ccc745455f3aa31b7c8acd43196bbaa091634d6`.
+- [physical_dense_winding_mass_and_sign_20261202.md](physical_dense_winding_mass_and_sign_20261202.md): SHA256 `280af5ce7a10bb15028231eadf4d57152bd58adf95b593767fdee8ba1972f78c`.
+- [physical_dense_guarded_core_20261202.md](physical_dense_guarded_core_20261202.md): SHA256 `0b0f7a2a4aa6ea63565e125946dff741e91e7de51e83274e614f04d10dcb8448`.
+- [physical_affine_normalizer_partner_suppression_20261202.md](physical_affine_normalizer_partner_suppression_20261202.md): SHA256 `1f87701c1872c050f04209ee4e4b7dc63266ceef94ef5760ad3be3abf4752c3b`.
+- [weighted_periodic_equidistribution.md](weighted_periodic_equidistribution.md): SHA256 `fcd2a0e67ef02b74faf31d8712c89a81f13269eea6779c44ff06b7976475ed60`.
+- [gaussian_cocycle_and_modulus.md](../spectral_research/proofs/research_continuation_2026_10_20/gaussian_cocycle_and_modulus.md): SHA256 `96822adf0d1511b736a6a758395a647e3da5e7610e63850d32f63dd5834548bb`.
+- [physical_logarithmic_blank_winding_suppression_2026-12-04.md](physical_logarithmic_blank_winding_suppression_2026-12-04.md): SHA256 `f3f4870985fe703c802cb058916b4874cf2f3f578e3d1296a8d862df623b98b4`.
+- [registration_trace_2576.md](registration_trace_2576.md): SHA256 `7999e93576001fb883c0575ca94ac721ecd58ac99e35a66d9049a65812166345`.
+- [native_doubly_logarithmic_mixed_order_signed_readout.md](native_doubly_logarithmic_mixed_order_signed_readout.md): SHA256 `90c5efb9739d057c97357bbfc3477a1b68a032b245abf018e430a33d3ac140d7`.
+- [physical_arithmetic_radical_suppression_20261204.md](physical_arithmetic_radical_suppression_20261204.md): SHA256 `b08ba877c0bc1fb1e6d3c64b006e2f1358e06b768225006bd2fa71059cee6c19`.
+- [physical_uniform_signed_winding_entropy_20261204.md](physical_uniform_signed_winding_entropy_20261204.md): SHA256 `588536e0ba51f8955d9c4e99de49720256aeade24bfebaefd18cd2b3bf2da1e6`.
+- [registration_trace_2578.md](registration_trace_2578.md): SHA256 `7cd2d50b0aace1bc92b26998bce49f4954765ba5537269d1bc47550c2ce64792`.
+- [native_three_tape_entropy_free_coarse_signed_period_seam.md](native_three_tape_entropy_free_coarse_signed_period_seam.md): SHA256 `61980317bf140443932dd4e0d70441667e0e846dfebfcf4e96d47a865997460e`.
+
+See the [independently reviewed packet](../../evidence/research/grothendieck_affine_proper_zero_intensity_2604_2606_20261231/README.md).

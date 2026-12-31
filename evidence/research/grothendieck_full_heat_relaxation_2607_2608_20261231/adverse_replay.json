@@ -1,0 +1,53 @@
+{
+  "scope": "Fresh independently selected false scientific mutations rejected at substantive finite checks; these are finite guards only.",
+  "results": [
+    {
+      "tag": "wrong-free-boundary-clock",
+      "path": "computations/verification/verify_groth_unit_heat_relaxation_verify_two_height_free_density_pin.py",
+      "original_sha256": "0b180a7ab6155046e2d96c8d29436043539da6ab18debdf3de6d13b5160e3d51",
+      "mutant_sha256": "11efcc3d0c8803629ef886673195cf6c0ec9a4cba33c79a72e58200c95cb27ff",
+      "old": "[0] / b - 2 / t",
+      "new": "[0] / b - 1 / t",
+      "expected_failure": "root",
+      "returncode": 1,
+      "output_tail": "cent call last):\n  File \"/tmp/tmps02l0tfe/verify_groth_unit_heat_relaxation_verify_two_height_free_density_pin.py\", line 43, in <module>\n    ck('root', abs(b - t * H(angles, s, b)[0] / 2), 2e-10)\n  File \"/tmp/tmps02l0tfe/verify_groth_unit_heat_relaxation_verify_two_height_free_density_pin.py\", line 15, in ck\n    raise RuntimeError((key, x))\nRuntimeError: ('root', np.float64(0.033018082436718735))\n",
+      "status": "PASS"
+    },
+    {
+      "tag": "one-height-false-bracket",
+      "path": "computations/verification/verify_groth_unit_heat_relaxation_verify_two_height_free_density_pin.py",
+      "original_sha256": "0b180a7ab6155046e2d96c8d29436043539da6ab18debdf3de6d13b5160e3d51",
+      "mutant_sha256": "3cbb7635456322ee976b58c24bfe31ebb166446170110fb49048d3190e166cea",
+      "old": "abs(rlo - 1) < delta / 2 and abs(rhi - 1) < delta / 2",
+      "new": "abs(rlo - 1) < delta / 2",
+      "expected_failure": "original finite predicate failed at line 39",
+      "returncode": 1,
+      "output_tail": "Traceback (most recent call last):\n  File \"/tmp/tmps5x7613f/verify_groth_unit_heat_relaxation_verify_two_height_free_density_pin.py\", line 55, in <module>\n    raise RuntimeError('original finite predicate failed at line 39')\nRuntimeError: original finite predicate failed at line 39\n",
+      "status": "PASS"
+    },
+    {
+      "tag": "wrong-spatial-time-scaling",
+      "path": "computations/verification/verify_groth_arbitrary_heat_relaxation_verify_arbitrary_density_heat_scaling.py",
+      "original_sha256": "aadc6ca24ff9b424fddf58b1e345d93eefd4154b4664db4055273972ff3ca94e",
+      "mutant_sha256": "6066abbc5693399ca8c6609e0945dc38ef7f42bf86120a018f21108ced7c0def",
+      "old": "B = lam * H",
+      "new": "B = lam**2 * H",
+      "expected_failure": "original finite predicate failed at line 18",
+      "returncode": 1,
+      "output_tail": "Traceback (most recent call last):\n  File \"/tmp/tmp44jzcr81/verify_groth_arbitrary_heat_relaxation_verify_arbitrary_density_heat_scaling.py\", line 28, in <module>\n    raise RuntimeError('original finite predicate failed at line 18')\nRuntimeError: original finite predicate failed at line 18\n",
+      "status": "PASS"
+    },
+    {
+      "tag": "wrong-Cauchy-Riemann-integration-sign",
+      "path": "computations/verification/verify_groth_arbitrary_heat_relaxation_verify_component_density_laplace_independent.py",
+      "original_sha256": "4c16c54ef598cfa2e8597457643407d19f903d093fbb547f7a9fe4ae31168047",
+      "mutant_sha256": "3aa47dfc90145ef4ad3757b2ea67ccd2b681dc2ef19a6a5f7ee81ac8a1e29ec9",
+      "old": "correct = -0.5 * np.mean(E * XH)",
+      "new": "correct = 0.5 * np.mean(E * XH)",
+      "expected_failure": "original finite predicate failed at line 25",
+      "returncode": 1,
+      "output_tail": "Traceback (most recent call last):\n  File \"/tmp/tmprrmvvehk/verify_groth_arbitrary_heat_relaxation_verify_component_density_laplace_independent.py\", line 55, in <module>\n    raise RuntimeError('original finite predicate failed at line 25')\nRuntimeError: original finite predicate failed at line 25\n",
+      "status": "PASS"
+    }
+  ]
+}

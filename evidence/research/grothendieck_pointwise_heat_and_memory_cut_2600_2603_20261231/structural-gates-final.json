@@ -1,0 +1,193 @@
+{
+  "scope": "Final exact source wording and inert audit whitespace normalization recheck; all 66 prior structural gates passed. No change to numerical predicates or Lean propositions. Exact warning-free Lean reattestation, final strict full TeX and proof source binding independently retained.",
+  "previous_receipt_sha256": "33df62c379ee092c8de50f68b82efb695dd39baef733b1d9d78e5f88e11ba51b",
+  "gates": [
+    {
+      "name": "repository",
+      "command": [
+        "python",
+        "computations/verification/repository_audit.py"
+      ],
+      "status": "PASS",
+      "exit": 0,
+      "output_sha256": "197d1403b25a79462793357cd5700c87217b146eb72d193c7bf74f810018461c",
+      "output_tail": "PASS check_canonical_identity\nPASS check_required\nPASS check_retired_julia\nPASS check_archive_contract\nPASS check_manuscript_surface\nPASS check_workflows\nPASS check_maintenance_surface\nPASS check_cpp_coverage\nPASS check_lean_coverage\nPASS check_bilingual_readmes\nPASS check_active_markdown_links\nPASS repository_audit\n"
+    },
+    {
+      "name": "scientific",
+      "command": [
+        "python",
+        "computations/verification/scientific_registry_audit.py"
+      ],
+      "status": "PASS",
+      "exit": 0,
+      "output_sha256": "f101f4f5ec98e97de1303b699c85e4b8445d925671d7d04a2d7d5f1e13f8e6e9",
+      "output_tail": "scientific-registry-audit: OK (2540 claims, 199 external dependencies)\n"
+    },
+    {
+      "name": "text",
+      "command": [
+        "python",
+        "computations/verification/text_control_audit.py"
+      ],
+      "status": "PASS",
+      "exit": 0,
+      "output_sha256": "1a42505db00fd87b236024ac4a4552838336183bf3a8474b65c43ce47017b0d0",
+      "output_tail": "Maintained-text C0/UTF-8 audit passed (binary/evidence/archive/papers excluded).\n"
+    },
+    {
+      "name": "bibliography",
+      "command": [
+        "python",
+        "computations/verification/bibliographic_metadata_audit.py",
+        "--self-test"
+      ],
+      "status": "PASS",
+      "exit": 0,
+      "output_sha256": "c2cb7645d3c00e1d5862c58fc861b67c0280b6d88b617400da023e9023f56959",
+      "output_tail": "e_translation': 1, 'verified_degree_hypothesis_only': 1, 'verified_finite_kernel_translation': 1, 'verified_spatial_ergodicity_application': 1, 'verified_source_application_scoped': 7, 'verified_attribution_or_law_identification': 4, 'verified_application_scoped_local_box': 1, 'verified_imported_coherent_projector_and_boundary_application': 1, 'verified_imported_generalized_emi_body_application': 1, 'scoped-reviewed-input-or-prior-formula': 7, 'scoped-review-carried-forward': 6, 'primary-source-hypotheses-checked': 6, 'verified_application_reviewed_in_note': 2, 'verified_application_scoped_primary_author_version': 1, 'verified_application_scoped_alternative_original': 1, 'verified_application_with_supplementary_primary_theorem': 1, 'author_and_referee_checked_application': 4, 'verification_pending_in_project': 1, 'scoped_application_checked': 97, 'verified_application_via_registered_alternative': 2}\nNON-CLAIM: metadata agreement and locator hits do not establish theorem applicability.\n"
+    },
+    {
+      "name": "link",
+      "command": [
+        "python",
+        "computations/maintenance/audit_manuscript_references.py",
+        "--check",
+        "--strict-labels"
+      ],
+      "status": "PASS",
+      "exit": 0,
+      "output_sha256": "958309419b2e65321c57c7e06235762899b3d1649b4fff360543ee60f9a156bc",
+      "output_tail": "{\n  \"root\": \"manuscript/BGS_unified.tex\",\n  \"input_files\": 207,\n  \"visited_files\": 208,\n  \"cited_keys\": 82,\n  \"bibliography_keys\": 115,\n  \"labels\": 5207,\n  \"references\": 1829,\n  \"unresolved_labels\": [],\n  \"duplicate_labels\": [],\n  \"errors\": []\n}\n"
+    },
+    {
+      "name": "render_registry",
+      "command": [
+        "python",
+        "computations/maintenance/render_claim_registry.py",
+        "--check"
+      ],
+      "status": "PASS",
+      "exit": 0,
+      "output_sha256": "ca57b079e313b85e314f167b8b2784cc10aadcdf7ec672b35a78d9065ad3dc5a",
+      "output_tail": "claim-registry-render: OK\n"
+    },
+    {
+      "name": "render_atlas",
+      "command": [
+        "python",
+        "computations/maintenance/render_research_views.py",
+        "--check"
+      ],
+      "status": "PASS",
+      "exit": 0,
+      "output_sha256": "77d8f3f326c3a4c06c05f9e6a853324a9dc2cdf600821ce85a2ab0f3638e6683",
+      "output_tail": "Research navigation views synchronized\n"
+    },
+    {
+      "name": "render_results",
+      "command": [
+        "python",
+        "computations/maintenance/render_results.py",
+        "--check"
+      ],
+      "status": "PASS",
+      "exit": 0,
+      "output_sha256": "a91233605418c179587c5f70dd78809b14cc1585911359a16e9be8fc834ad7dc",
+      "output_tail": "results-render: OK\n"
+    },
+    {
+      "name": "render_status",
+      "command": [
+        "python",
+        "computations/maintenance/render_status.py",
+        "--check"
+      ],
+      "status": "PASS",
+      "exit": 0,
+      "output_sha256": "c13d82bc335c4b8ca33961a4e133fd64824209af734e8257b816d8e74bce78b0",
+      "output_tail": "status-render: OK\n"
+    },
+    {
+      "name": "render_appendix",
+      "command": [
+        "python",
+        "computations/maintenance/render_appendix_a.py",
+        "--check"
+      ],
+      "status": "PASS",
+      "exit": 0,
+      "output_sha256": "4ce73b828e9d4f920320281eb177240ed42317a4dceb16adfe5c45147ba23599",
+      "output_tail": "appendix-a: OK\n"
+    },
+    {
+      "name": "render_scope",
+      "command": [
+        "python",
+        "computations/maintenance/render_manuscript_scope.py",
+        "--check"
+      ],
+      "status": "PASS",
+      "exit": 0,
+      "output_sha256": "dfaa2362c3682a5f164694ec88585ca9c84579e879817263e34acfe612700fdd",
+      "output_tail": "manuscript-scope: OK (2540 claims)\n"
+    },
+    {
+      "name": "render_errata",
+      "command": [
+        "python",
+        "computations/maintenance/render_errata.py",
+        "--check"
+      ],
+      "status": "PASS",
+      "exit": 0,
+      "output_sha256": "4c0cee0495ac114569d0dc29c4b2d2ffec590d0b532696fa296de85e50e96efc",
+      "output_tail": "errata-render: OK\n"
+    },
+    {
+      "name": "render_bibliography",
+      "command": [
+        "python",
+        "computations/maintenance/render_bibliography.py",
+        "--check"
+      ],
+      "status": "PASS",
+      "exit": 0,
+      "output_sha256": "ea588207ecb962b9313dfaaeb55bbf2b12d7a3439a73d8891c798b7e64fbaeed",
+      "output_tail": "bibliography-render: OK\n"
+    },
+    {
+      "name": "external_epoch",
+      "command": [
+        "python",
+        "computations/maintenance/tests/test_external_epoch_preservation.py"
+      ],
+      "status": "PASS",
+      "exit": 0,
+      "output_sha256": "9aaa8f5edfa94bcba775b01dfe054c61c5bbf3ff5f00c89a1cf611534e5d6b93",
+      "output_tail": "...........................\n----------------------------------------------------------------------\nRan 27 tests in 1.676s\n\nOK\n"
+    },
+    {
+      "name": "reviewed_root_discovery",
+      "command": [
+        "python",
+        "computations/maintenance/tests/test_reviewed_root_workspace_coverage.py"
+      ],
+      "status": "PASS",
+      "exit": 0,
+      "output_sha256": "24da8ac0b7056cd14a0551e2c6cd76f6688716fed649a0064e9667bccb6351ad",
+      "output_tail": "..\n----------------------------------------------------------------------\nRan 2 tests in 2.732s\n\nOK\n"
+    },
+    {
+      "name": "test_grothendieck_pointwise_heat_memory_2600_2603.py",
+      "command": [
+        "python",
+        "computations/maintenance/tests/test_grothendieck_pointwise_heat_memory_2600_2603.py"
+      ],
+      "status": "PASS",
+      "exit": 0,
+      "output_sha256": "debd07481818cb7243f7fa8ffbe3c757ea29c856d11f4e547c63fc96d8485ef7",
+      "output_tail": "....\n----------------------------------------------------------------------\nRan 4 tests in 0.082s\n\nOK\n"
+    }
+  ]
+}

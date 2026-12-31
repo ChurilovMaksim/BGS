@@ -1,0 +1,82 @@
+[
+  {
+    "claim": "BGS-TRACE-2609",
+    "path": "computations/verification/verify_groth_rooted_rankone_verify_rooted_rank_one.py",
+    "sha256": "d4e2cc0d17cd3ca47b20112c67934a0093946e9024bd93154939d8334842f361",
+    "mode": "positive-normal-verify_groth_rooted_rankone_verify_rooted_rank_one",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"counts\": {\n    \"conjugate_kernel_integral_cases\": 12,\n    \"endpoint_log_slopes\": 18,\n    \"exact_gap_labels\": 11016,\n    \"local_far_splits\": 224,\n    \"marked_lattice_roots\": 30000,\n    \"missing_far_rejected\": 75,\n    \"periodization_cases\": 48,\n    \"rank_one_eigenlabels\": 2016,\n    \"wrong_level_sign_rejected\": 1368\n  },\n  \"marked_lattice\": {\n    \"8\": {\n      \"empirical_scaled_var\": 0.09493800117772626,\n      \"level2_dispersion\": 1.8017845061227789,\n      \"scaled_root_mae\": 0.017426429471568052\n    },\n    \"16\": {\n      \"empirical_scaled_var\": 0.09652660336607508,\n      \"level2_dispersion\": 1.885434772107459,\n      \"scaled_root_mae\": 0.008705797290323072\n    },\n    \"32\": {\n      \"empirical_scaled_var\": 0.09697406757208733,\n      \"level2_dispersion\": 1.9090427445148634,\n      \"scaled_root_mae\": 0.004349080395589518\n    },\n    \"64\": {\n      \"empirical_scaled_var\": 0.0971032587597308,\n      \"level2_dispersion\": 1.9154394215188404,\n      \"scaled_root_mae\": 0.002173802618191489\n    },\n    \"128\": {\n      \"empirical_scaled_var\": 0.09714344606978746,\n      \"level2_dispersion\": 1.9172078106475965,\n      \"scaled_root_mae\": 0.0010866709528245802\n    }\n  },\n  \"max_observed\": {\n    \"cot_near_far_by_K\": {\n      \"101\": 0.029604150632775883,\n      \"1001\": 0.002812888561289806,\n      \"10001\": 0.0002799262347310538\n    },\n    \"derivative_scaled_sup\": [\n      3.9906047859433396,\n      19.60057216978564,\n      0.9929711010034347\n    ],\n    \"log_slope_max\": 8.121524519925387e-09,\n    \"normalized_short_trace\": 9.278308289393558e-16,\n    \"periodization_max\": 5.056400215197598e-09,\n    \"rank_one_spectrum\": 1.4935285297003374e-14\n  },\n  \"scope\": \"finite arithmetic, floating comparisons, 75-digit endpoint slopes, seeded finite-lattice empirical stress; no asymptotic/native proof\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2609",
+    "path": "computations/verification/verify_groth_rooted_rankone_verify_rooted_rank_one.py",
+    "sha256": "d4e2cc0d17cd3ca47b20112c67934a0093946e9024bd93154939d8334842f361",
+    "mode": "positive-repeat-verify_groth_rooted_rankone_verify_rooted_rank_one",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"counts\": {\n    \"conjugate_kernel_integral_cases\": 12,\n    \"endpoint_log_slopes\": 18,\n    \"exact_gap_labels\": 11016,\n    \"local_far_splits\": 224,\n    \"marked_lattice_roots\": 30000,\n    \"missing_far_rejected\": 75,\n    \"periodization_cases\": 48,\n    \"rank_one_eigenlabels\": 2016,\n    \"wrong_level_sign_rejected\": 1368\n  },\n  \"marked_lattice\": {\n    \"8\": {\n      \"empirical_scaled_var\": 0.09493800117772626,\n      \"level2_dispersion\": 1.8017845061227789,\n      \"scaled_root_mae\": 0.017426429471568052\n    },\n    \"16\": {\n      \"empirical_scaled_var\": 0.09652660336607508,\n      \"level2_dispersion\": 1.885434772107459,\n      \"scaled_root_mae\": 0.008705797290323072\n    },\n    \"32\": {\n      \"empirical_scaled_var\": 0.09697406757208733,\n      \"level2_dispersion\": 1.9090427445148634,\n      \"scaled_root_mae\": 0.004349080395589518\n    },\n    \"64\": {\n      \"empirical_scaled_var\": 0.0971032587597308,\n      \"level2_dispersion\": 1.9154394215188404,\n      \"scaled_root_mae\": 0.002173802618191489\n    },\n    \"128\": {\n      \"empirical_scaled_var\": 0.09714344606978746,\n      \"level2_dispersion\": 1.9172078106475965,\n      \"scaled_root_mae\": 0.0010866709528245802\n    }\n  },\n  \"max_observed\": {\n    \"cot_near_far_by_K\": {\n      \"101\": 0.029604150632775883,\n      \"1001\": 0.002812888561289806,\n      \"10001\": 0.0002799262347310538\n    },\n    \"derivative_scaled_sup\": [\n      3.9906047859433396,\n      19.60057216978564,\n      0.9929711010034347\n    ],\n    \"log_slope_max\": 8.121524519925387e-09,\n    \"normalized_short_trace\": 9.278308289393558e-16,\n    \"periodization_max\": 5.056400215197598e-09,\n    \"rank_one_spectrum\": 1.4935285297003374e-14\n  },\n  \"scope\": \"finite arithmetic, floating comparisons, 75-digit endpoint slopes, seeded finite-lattice empirical stress; no asymptotic/native proof\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2609",
+    "path": "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/originals/rooted-rankone-1-verify_rooted_rank_one.py.txt",
+    "sha256": "9465e6e582b9535c994479ba0eb2b3b6af034ffdfc52021b0c62cb4954982572",
+    "mode": "original-normal-verify_groth_rooted_rankone_verify_rooted_rank_one",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"counts\": {\n    \"conjugate_kernel_integral_cases\": 12,\n    \"endpoint_log_slopes\": 18,\n    \"exact_gap_labels\": 11016,\n    \"local_far_splits\": 224,\n    \"marked_lattice_roots\": 30000,\n    \"missing_far_rejected\": 75,\n    \"periodization_cases\": 48,\n    \"rank_one_eigenlabels\": 2016,\n    \"wrong_level_sign_rejected\": 1368\n  },\n  \"marked_lattice\": {\n    \"8\": {\n      \"empirical_scaled_var\": 0.09493800117772626,\n      \"level2_dispersion\": 1.8017845061227789,\n      \"scaled_root_mae\": 0.017426429471568052\n    },\n    \"16\": {\n      \"empirical_scaled_var\": 0.09652660336607508,\n      \"level2_dispersion\": 1.885434772107459,\n      \"scaled_root_mae\": 0.008705797290323072\n    },\n    \"32\": {\n      \"empirical_scaled_var\": 0.09697406757208733,\n      \"level2_dispersion\": 1.9090427445148634,\n      \"scaled_root_mae\": 0.004349080395589518\n    },\n    \"64\": {\n      \"empirical_scaled_var\": 0.0971032587597308,\n      \"level2_dispersion\": 1.9154394215188404,\n      \"scaled_root_mae\": 0.002173802618191489\n    },\n    \"128\": {\n      \"empirical_scaled_var\": 0.09714344606978746,\n      \"level2_dispersion\": 1.9172078106475965,\n      \"scaled_root_mae\": 0.0010866709528245802\n    }\n  },\n  \"max_observed\": {\n    \"cot_near_far_by_K\": {\n      \"101\": 0.029604150632775883,\n      \"1001\": 0.002812888561289806,\n      \"10001\": 0.0002799262347310538\n    },\n    \"derivative_scaled_sup\": [\n      3.9906047859433396,\n      19.60057216978564,\n      0.9929711010034347\n    ],\n    \"log_slope_max\": 8.121524519925387e-09,\n    \"normalized_short_trace\": 9.278308289393558e-16,\n    \"periodization_max\": 5.056400215197598e-09,\n    \"rank_one_spectrum\": 1.4935285297003374e-14\n  },\n  \"scope\": \"finite arithmetic, floating comparisons, 75-digit endpoint slopes, seeded finite-lattice empirical stress; no asymptotic/native proof\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2609",
+    "path": "computations/verification/verify_groth_rooted_rankone_verify_rooted_rank_one.py",
+    "sha256": "d4e2cc0d17cd3ca47b20112c67934a0093946e9024bd93154939d8334842f361",
+    "mode": "optimizer-refusal-verify_groth_rooted_rankone_verify_rooted_rank_one-O",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_rooted_rankone_verify_rooted_rank_one.py\", line 3, in <module>\n    raise RuntimeError('Assertions required')\nRuntimeError: Assertions required\n"
+  },
+  {
+    "claim": "BGS-TRACE-2609",
+    "path": "computations/verification/verify_groth_rooted_rankone_verify_rooted_rank_one.py",
+    "sha256": "d4e2cc0d17cd3ca47b20112c67934a0093946e9024bd93154939d8334842f361",
+    "mode": "optimizer-refusal-verify_groth_rooted_rankone_verify_rooted_rank_one-OO",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_rooted_rankone_verify_rooted_rank_one.py\", line 3, in <module>\n    raise RuntimeError('Assertions required')\nRuntimeError: Assertions required\n"
+  },
+  {
+    "claim": "BGS-TRACE-2609",
+    "path": "computations/verification/verify_groth_rooted_rankone_verify_rooted_rank_one.py",
+    "sha256": "d4e2cc0d17cd3ca47b20112c67934a0093946e9024bd93154939d8334842f361",
+    "mode": "optimizer-refusal-verify_groth_rooted_rankone_verify_rooted_rank_one-env1",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_rooted_rankone_verify_rooted_rank_one.py\", line 3, in <module>\n    raise RuntimeError('Assertions required')\nRuntimeError: Assertions required\n"
+  },
+  {
+    "claim": "BGS-TRACE-2609",
+    "path": "computations/verification/verify_groth_rooted_rankone_verify_rooted_rank_one.py",
+    "sha256": "d4e2cc0d17cd3ca47b20112c67934a0093946e9024bd93154939d8334842f361",
+    "mode": "optimizer-refusal-verify_groth_rooted_rankone_verify_rooted_rank_one-env2",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_rooted_rankone_verify_rooted_rank_one.py\", line 3, in <module>\n    raise RuntimeError('Assertions required')\nRuntimeError: Assertions required\n"
+  },
+  {
+    "claim": "BGS-TRACE-2609",
+    "path": "formalization/Bgs/RootedRankOneFinite.lean",
+    "sha256": "60032ef487c5fb364f9d3681c6da7c1abf451c00e3a50971ca23af281a99eccc",
+    "mode": "lean-warning-error",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'RootedRankOneFinite.compensated_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]\n'RootedRankOneFinite.pole_difference' depends on axioms: [propext, Classical.choice, Quot.sound]\n'RootedRankOneFinite.within_gap_positive' depends on axioms: [propext, Classical.choice, Quot.sound]\n'RootedRankOneFinite.dirichlet_covariance_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'RootedRankOneFinite.profile_normalization' depends on axioms: [propext, Classical.choice, Quot.sound]\n'RootedRankOneFinite.jump_rates_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "stderr": ""
+  }
+]

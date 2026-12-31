@@ -1,0 +1,3 @@
+# Reversible exact source typography repair
+
+The original broad three-leg source SHA-256 f91f8c4b8faa75759c7640c552f89431ac6c9282e1785e9481148da73318bd63 contains precisely one embedded U+000D control byte followed by `m between` in the subscript of the original lag-loss sum. This is the corrupted backslash-rm TeX macro. The maintained source replaces that exact byte by a literal backslash and `r`, producing `\rm between` with no other mathematical content change, SHA-256 1c58a93a35ea493c95dffd5e32fc4ce8d5546656685d3cee54431003ea584454. Original byte-exact source retained in base64 and in the original checkpoint at 727bf319. The independent analytic review explicitly verifies the intended intervening-date sum.

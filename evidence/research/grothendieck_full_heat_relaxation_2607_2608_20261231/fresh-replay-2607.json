@@ -1,0 +1,82 @@
+[
+  {
+    "claim": "BGS-TRACE-2607",
+    "path": "computations/verification/verify_groth_unit_heat_relaxation_verify_two_height_free_density_pin.py",
+    "sha256": "0b180a7ab6155046e2d96c8d29436043539da6ab18debdf3de6d13b5160e3d51",
+    "mode": "positive-normal-verify_groth_unit_heat_relaxation_verify_two_height_free_density_pin",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"counts\": {\n    \"adverse_high_only\": 4849,\n    \"adverse_low_only\": 1455,\n    \"derivative\": 1341,\n    \"monotone\": 2800,\n    \"root\": 1341,\n    \"scale\": 2800,\n    \"threshold\": 1086\n  },\n  \"worst\": {\n    \"root\": 4.143907439413397e-14,\n    \"scale\": 5.9685589803848416e-12\n  }\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2607",
+    "path": "computations/verification/verify_groth_unit_heat_relaxation_verify_two_height_free_density_pin.py",
+    "sha256": "0b180a7ab6155046e2d96c8d29436043539da6ab18debdf3de6d13b5160e3d51",
+    "mode": "positive-repeat-verify_groth_unit_heat_relaxation_verify_two_height_free_density_pin",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"counts\": {\n    \"adverse_high_only\": 4849,\n    \"adverse_low_only\": 1455,\n    \"derivative\": 1341,\n    \"monotone\": 2800,\n    \"root\": 1341,\n    \"scale\": 2800,\n    \"threshold\": 1086\n  },\n  \"worst\": {\n    \"root\": 4.143907439413397e-14,\n    \"scale\": 5.9685589803848416e-12\n  }\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2607",
+    "path": "evidence/research/grothendieck_full_heat_relaxation_2607_2608_20261231/originals/unit-heat-relaxation-1-verify_two_height_free_density_pin.py.txt",
+    "sha256": "a80361a52dce704c9a8e8b28c955e319427c196d6dc2f84967d2fc20f6ab4fb8",
+    "mode": "original-normal-verify_groth_unit_heat_relaxation_verify_two_height_free_density_pin",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"counts\": {\n    \"adverse_high_only\": 4849,\n    \"adverse_low_only\": 1455,\n    \"derivative\": 1341,\n    \"monotone\": 2800,\n    \"root\": 1341,\n    \"scale\": 2800,\n    \"threshold\": 1086\n  },\n  \"worst\": {\n    \"root\": 4.143907439413397e-14,\n    \"scale\": 5.9685589803848416e-12\n  }\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2607",
+    "path": "computations/verification/verify_groth_unit_heat_relaxation_verify_two_height_free_density_pin.py",
+    "sha256": "0b180a7ab6155046e2d96c8d29436043539da6ab18debdf3de6d13b5160e3d51",
+    "mode": "optimizer-refusal-verify_groth_unit_heat_relaxation_verify_two_height_free_density_pin-O",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_unit_heat_relaxation_verify_two_height_free_density_pin.py\", line 6, in <module>\n    raise RuntimeError('scientific assertions required')\nRuntimeError: scientific assertions required\n"
+  },
+  {
+    "claim": "BGS-TRACE-2607",
+    "path": "computations/verification/verify_groth_unit_heat_relaxation_verify_two_height_free_density_pin.py",
+    "sha256": "0b180a7ab6155046e2d96c8d29436043539da6ab18debdf3de6d13b5160e3d51",
+    "mode": "optimizer-refusal-verify_groth_unit_heat_relaxation_verify_two_height_free_density_pin-OO",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_unit_heat_relaxation_verify_two_height_free_density_pin.py\", line 6, in <module>\n    raise RuntimeError('scientific assertions required')\nRuntimeError: scientific assertions required\n"
+  },
+  {
+    "claim": "BGS-TRACE-2607",
+    "path": "computations/verification/verify_groth_unit_heat_relaxation_verify_two_height_free_density_pin.py",
+    "sha256": "0b180a7ab6155046e2d96c8d29436043539da6ab18debdf3de6d13b5160e3d51",
+    "mode": "optimizer-refusal-verify_groth_unit_heat_relaxation_verify_two_height_free_density_pin-env1",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_unit_heat_relaxation_verify_two_height_free_density_pin.py\", line 6, in <module>\n    raise RuntimeError('scientific assertions required')\nRuntimeError: scientific assertions required\n"
+  },
+  {
+    "claim": "BGS-TRACE-2607",
+    "path": "computations/verification/verify_groth_unit_heat_relaxation_verify_two_height_free_density_pin.py",
+    "sha256": "0b180a7ab6155046e2d96c8d29436043539da6ab18debdf3de6d13b5160e3d51",
+    "mode": "optimizer-refusal-verify_groth_unit_heat_relaxation_verify_two_height_free_density_pin-env2",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_unit_heat_relaxation_verify_two_height_free_density_pin.py\", line 6, in <module>\n    raise RuntimeError('scientific assertions required')\nRuntimeError: scientific assertions required\n"
+  },
+  {
+    "claim": "BGS-TRACE-2607",
+    "path": "formalization/Bgs/TwoHeightDensityFinite.lean",
+    "sha256": "ccabc1be8f14dd07f6df9848e424683a80fbd1682556e3356f4b62160bcd869e",
+    "mode": "lean-warning-error",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'monotone_two_height_bracket' depends on axioms: [propext, Quot.sound]\n'target_bad_budget' depends on axioms: [propext, Quot.sound]\n'symmetric_height_order' depends on axioms: [propext, Classical.choice, Quot.sound]\n'two_height_normalized_clock' depends on axioms: [propext, Quot.sound]\n'joint_time_age' depends on axioms: [propext, Quot.sound]\n",
+    "stderr": ""
+  }
+]

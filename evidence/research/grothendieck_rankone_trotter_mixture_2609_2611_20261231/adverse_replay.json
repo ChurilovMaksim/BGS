@@ -1,0 +1,65 @@
+{
+  "scope": "Fresh independently selected false scientific mutations rejected at substantive finite checks; these are finite guards only.",
+  "results": [
+    {
+      "tag": "wrong-secular-level-sign",
+      "path": "computations/verification/verify_groth_rooted_rankone_verify_rooted_rank_one.py",
+      "original_sha256": "d4e2cc0d17cd3ca47b20112c67934a0093946e9024bd93154939d8334842f361",
+      "mutant_sha256": "b7a4e8f440d0eae5a085a1355a954f8d79abb6000875803ab7e44341a56a9c31",
+      "old": "w @ cot(u - th) - lev",
+      "new": "w @ cot(u - th) + lev",
+      "expected_failure": "original finite predicate failed at line 88",
+      "returncode": 1,
+      "output_tail": "Traceback (most recent call last):\n  File \"/tmp/tmpcbxp1yp7/verify_groth_rooted_rankone_verify_rooted_rank_one.py\", line 118, in <module>\n    raise RuntimeError('original finite predicate failed at line 88')\nRuntimeError: original finite predicate failed at line 88\n",
+      "status": "PASS"
+    },
+    {
+      "tag": "omitted-cot-covariance-constant",
+      "path": "computations/verification/verify_groth_reflection_trotter_verify_trotter_probe_closure.py",
+      "original_sha256": "8abd30c4a7b0b7ed9596514347f6af732fae6c5c233d78fb012cdaafe456c692",
+      "mutant_sha256": "09bc777faa966fbaf934d2a9fdfa01532b9dd6226608b1047aa710953bc889f1",
+      "old": "return k(w - z) * (q(z) - q(w)) - N * c * c",
+      "new": "return k(w - z) * (q(z) - q(w))",
+      "expected_failure": "cot_divided_difference",
+      "returncode": 1,
+      "output_tail": " ck('cot_divided_difference', A(z1, w1), sum((k(z1 - x) * k(w1 - x) for x in xs)))\n  File \"/tmp/tmpza69bbcp/verify_groth_reflection_trotter_verify_trotter_probe_closure.py\", line 16, in ck\n    raise RuntimeError((name, err))\nRuntimeError: ('cot_divided_difference', mpf('0.528578596300381999990959198691514240876843288622854724452246869437787003576892264746877705719704121586562626977131733006494'))\n",
+      "status": "PASS"
+    },
+    {
+      "tag": "incorrect-thinning-height-sign",
+      "path": "computations/verification/verify_groth_reflection_trotter_verify_thinning.py",
+      "original_sha256": "1e8ce2a3460a089fb14afc34f91060ffbcb11323d0b1c754f94c9c3d607b85f7",
+      "mutant_sha256": "82ffee3d81be61b4e9ffabc8c1f974c00bace81cbf8cf5c87ac80fd1215adfc4",
+      "old": "C2 = B * B * (1 - s)",
+      "new": "C2 = B * B * (1 + s)",
+      "expected_failure": "original finite predicate failed at line 12",
+      "returncode": 1,
+      "output_tail": "Traceback (most recent call last):\n  File \"/tmp/tmpdkswazca/verify_groth_reflection_trotter_verify_thinning.py\", line 15, in <module>\n    raise RuntimeError('original finite predicate failed at line 12')\nRuntimeError: original finite predicate failed at line 12\n",
+      "status": "PASS"
+    },
+    {
+      "tag": "incorrect-symmetrized-generator-factor",
+      "path": "computations/verification/verify_groth_reflection_trotter_verify_small_reflection_generator.py",
+      "original_sha256": "6e820767d6e44c7ad73a004747d445f83ce079dde76bcbc0ee8cbb4999017d4d",
+      "mutant_sha256": "088274384a37b652b011e0b6411cf18e49c73bcfe094462faa956b199710e72c",
+      "old": "target = N / (2 * pi * pi * (N + 1)) * G",
+      "new": "target = N / (4 * pi * pi * (N + 1)) * G",
+      "expected_failure": "original finite predicate failed at line 95",
+      "returncode": 1,
+      "output_tail": "Traceback (most recent call last):\n  File \"/tmp/tmphw9blhrl/verify_groth_reflection_trotter_verify_small_reflection_generator.py\", line 130, in <module>\n    raise RuntimeError('original finite predicate failed at line 95')\nRuntimeError: original finite predicate failed at line 95\n",
+      "status": "PASS"
+    },
+    {
+      "tag": "incorrect-one-sided-generator-factor",
+      "path": "computations/verification/verify_groth_phase_mixture_verify_one_sided_mixture.py",
+      "original_sha256": "e368a260de3d868e42b82bbcc7cddea42ea8a15fac035f7b856212594f013989",
+      "mutant_sha256": "f0d1c5424a7ff1e04d9a2647bae4ace6a74aa83bae07f3f4912a140aafd143cc",
+      "old": "target = N / (4 * pi * pi * (N + 1)) * np.mean(G)",
+      "new": "target = N / (2 * pi * pi * (N + 1)) * np.mean(G)",
+      "expected_failure": "original finite predicate failed at line 46",
+      "returncode": 1,
+      "output_tail": "Traceback (most recent call last):\n  File \"/tmp/tmp5yzywij4/verify_groth_phase_mixture_verify_one_sided_mixture.py\", line 67, in <module>\n    raise RuntimeError('original finite predicate failed at line 46')\nRuntimeError: original finite predicate failed at line 46\n",
+      "status": "PASS"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "claim": "BGS-TRACE-2601",
+    "path": "computations/verification/verify_groth_primitive_mult_replay_subordination_multiplier.py",
+    "sha256": "f89c045805a213afd5f32d3d2982b982098529443742724c9eeee983341f6a4b",
+    "mode": "positive-normal-verify_groth_primitive_mult_replay_subordination_multiplier",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{'exact_multiplier_Lagrange_cases': 600}\n{'moving_multiplier_spectral_cases': 9, 'max_normalized_band_mass': np.float64(0.0131924640723307)}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2601",
+    "path": "computations/verification/verify_groth_primitive_mult_replay_subordination_multiplier.py",
+    "sha256": "f89c045805a213afd5f32d3d2982b982098529443742724c9eeee983341f6a4b",
+    "mode": "positive-repeat-verify_groth_primitive_mult_replay_subordination_multiplier",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{'exact_multiplier_Lagrange_cases': 600}\n{'moving_multiplier_spectral_cases': 9, 'max_normalized_band_mass': np.float64(0.0131924640723307)}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2601",
+    "path": "evidence/research/grothendieck_pointwise_heat_and_memory_cut_2600_2603_20261231/originals/primitive-mult-1-replay_subordination_multiplier.py.txt",
+    "sha256": "0bb47c5a6f29ba82c3e61516bdd8573a25957b3e17cf686c33fde171d8b87ee0",
+    "mode": "original-normal-verify_groth_primitive_mult_replay_subordination_multiplier",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{'exact_multiplier_Lagrange_cases': 600}\n{'moving_multiplier_spectral_cases': 9, 'max_normalized_band_mass': np.float64(0.0131924640723307)}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2601",
+    "path": "computations/verification/verify_groth_primitive_mult_replay_subordination_multiplier.py",
+    "sha256": "f89c045805a213afd5f32d3d2982b982098529443742724c9eeee983341f6a4b",
+    "mode": "optimizer-refusal-verify_groth_primitive_mult_replay_subordination_multiplier-O",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_primitive_mult_replay_subordination_multiplier.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2601",
+    "path": "computations/verification/verify_groth_primitive_mult_replay_subordination_multiplier.py",
+    "sha256": "f89c045805a213afd5f32d3d2982b982098529443742724c9eeee983341f6a4b",
+    "mode": "optimizer-refusal-verify_groth_primitive_mult_replay_subordination_multiplier-OO",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_primitive_mult_replay_subordination_multiplier.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2601",
+    "path": "computations/verification/verify_groth_primitive_mult_replay_subordination_multiplier.py",
+    "sha256": "f89c045805a213afd5f32d3d2982b982098529443742724c9eeee983341f6a4b",
+    "mode": "optimizer-refusal-verify_groth_primitive_mult_replay_subordination_multiplier-env1",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_primitive_mult_replay_subordination_multiplier.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2601",
+    "path": "computations/verification/verify_groth_primitive_mult_replay_subordination_multiplier.py",
+    "sha256": "f89c045805a213afd5f32d3d2982b982098529443742724c9eeee983341f6a4b",
+    "mode": "optimizer-refusal-verify_groth_primitive_mult_replay_subordination_multiplier-env2",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_primitive_mult_replay_subordination_multiplier.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2601",
+    "path": "formalization/Bgs/PrimitiveSubordinationMultiplierFinite.lean",
+    "sha256": "6c7bb7eb1579962bb44ad545099549c810d372bedfc9e6c19a00aa5703202379",
+    "mode": "lean-warning-error",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'Bgs.PrimitiveSubordinationMultiplierFinite.logarithmicDerivative' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.PrimitiveSubordinationMultiplierFinite.degreeWeight' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.PrimitiveSubordinationMultiplierFinite.coefficientSquareDiff' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.PrimitiveSubordinationMultiplierFinite.factorMultiply' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.PrimitiveSubordinationMultiplierFinite.bracketDifference' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+    "stderr": ""
+  }
+]

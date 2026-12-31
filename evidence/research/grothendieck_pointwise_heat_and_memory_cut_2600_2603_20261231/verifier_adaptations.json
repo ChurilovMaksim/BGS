@@ -1,0 +1,125 @@
+{
+  "scope": "Exact original evidence bytes retained. AST-equivalent assert to explicit RuntimeError, optimizer refusal, exact helper prefix inline in companion and one unused Lean hypothesis alpha rename; no changed mathematical predicate or numerical computation.",
+  "adaptations": [
+    {
+      "original": "evidence/research/grothendieck_pointwise_heat_and_memory_cut_2600_2603_20261231/originals/pointwise-heat-1-replay.py.txt",
+      "original_sha256": "bd1a3732318fb271f0831c4969d8ec7dc7bac5bceef03f4e486bde66e9e1f316",
+      "maintained": "computations/verification/verify_groth_pointwise_heat_replay.py",
+      "maintained_sha256": "4a76239b61e763e43dd713bc7e74a15ddcf040f8ffa5b21fe53ad25d8acdfc73",
+      "changes": [
+        {
+          "kind": "assert_AST_to_explicit_runtime_error",
+          "count": 4
+        },
+        {
+          "kind": "optimizer_refusal"
+        }
+      ],
+      "source_path": "global-character-new/pointwise-pair-continuity/replay.py"
+    },
+    {
+      "original": "evidence/research/grothendieck_pointwise_heat_and_memory_cut_2600_2603_20261231/originals/pointwise-heat-1-replay_low_criterion.py.txt",
+      "original_sha256": "86fdd31442fe7c224fe8bf784b5766ca00d0c50069af57badc17b325ae70d0d8",
+      "maintained": "computations/verification/verify_groth_pointwise_heat_replay_low_criterion.py",
+      "maintained_sha256": "d1c041568b6b52bdc38d4a4dc88dc3625a39fc14e73b15f4211c32fb2a165c75",
+      "changes": [
+        {
+          "kind": "inline_exact_original_helper_prefix",
+          "sha256": "4b3acd6e42bd4c41fa4d75bc649db46037dd7c6a06ccf6b26bf9bfe97774e1a4",
+          "boundary": "before Q=4096;"
+        },
+        {
+          "kind": "assert_AST_to_explicit_runtime_error",
+          "count": 4
+        },
+        {
+          "kind": "optimizer_refusal"
+        }
+      ],
+      "source_path": "global-character-new/pointwise-pair-continuity/replay_low_criterion.py"
+    },
+    {
+      "original": "evidence/research/grothendieck_pointwise_heat_and_memory_cut_2600_2603_20261231/originals/primitive-mult-1-replay_subordination_multiplier.py.txt",
+      "original_sha256": "0bb47c5a6f29ba82c3e61516bdd8573a25957b3e17cf686c33fde171d8b87ee0",
+      "maintained": "computations/verification/verify_groth_primitive_mult_replay_subordination_multiplier.py",
+      "maintained_sha256": "f89c045805a213afd5f32d3d2982b982098529443742724c9eeee983341f6a4b",
+      "changes": [
+        {
+          "kind": "assert_AST_to_explicit_runtime_error",
+          "count": 2
+        },
+        {
+          "kind": "optimizer_refusal"
+        }
+      ],
+      "source_path": "native-time-mixture-new/replay_subordination_multiplier.py"
+    },
+    {
+      "original": "evidence/research/grothendieck_pointwise_heat_and_memory_cut_2600_2603_20261231/originals/weighted-graph-1-replay.py.txt",
+      "original_sha256": "10e14edc47be4e6aa12cd6ae980c94004670e651fe65353f9e919c1ccb174016",
+      "maintained": "computations/verification/verify_groth_weighted_graph_replay.py",
+      "maintained_sha256": "cd4a00d3843337b1158de9efe56a595f58f9f9907af8a083154bff61f78d2127",
+      "changes": [
+        {
+          "kind": "assert_AST_to_explicit_runtime_error",
+          "count": 5
+        },
+        {
+          "kind": "optimizer_refusal"
+        }
+      ],
+      "source_path": "global-character-new/gabor-graph-merges/replay.py"
+    },
+    {
+      "original": "evidence/research/grothendieck_pointwise_heat_and_memory_cut_2600_2603_20261231/originals/weighted-graph-1-GaborGraphMergeFinite.lean.txt",
+      "original_sha256": "6278e8ab4fe4a841a9aac9ae3407cb70d3bb3e6f14f1f23814feb4bd552d32d4",
+      "maintained": "formalization/Bgs/GaborGraphMergeFinite.lean",
+      "maintained_sha256": "ad208015912fdf0d53f0e356a8796d6a49a45cb7c591b7b80198ee52fa0930fe",
+      "changes": [
+        {
+          "kind": "unused_hypothesis_binder_rename",
+          "old": "hm",
+          "new": "_hm",
+          "proposition_unchanged": true
+        },
+        {
+          "kind": "remove_blank_final_line",
+          "original_archive": "evidence/research/grothendieck_pointwise_heat_and_memory_cut_2600_2603_20261231/audit_whitespace_originals.json",
+          "proposition_unchanged": true
+        }
+      ]
+    },
+    {
+      "original": "evidence/research/grothendieck_pointwise_heat_and_memory_cut_2600_2603_20261231/originals/memory-cut-1-replay_core_finite.py.txt",
+      "original_sha256": "b1a84e3cb2013b24660cc8942f1f95921f62c85d53a7ca9894a5a1a99baf6a8c",
+      "maintained": "computations/verification/verify_groth_memory_cut_replay_core_finite.py",
+      "maintained_sha256": "65743ee62477c3ae51ff5b348e60a686bf56468919b30a91f998aa64db6bcec9",
+      "changes": [
+        {
+          "kind": "assert_AST_to_explicit_runtime_error",
+          "count": 6
+        },
+        {
+          "kind": "optimizer_refusal"
+        }
+      ],
+      "source_path": "groth-next/gabor-core-compression/replay_core_finite.py"
+    },
+    {
+      "original": "evidence/research/grothendieck_pointwise_heat_and_memory_cut_2600_2603_20261231/originals/memory-cut-2-replay_cut_completion.py.txt",
+      "original_sha256": "362c95c71e2fcf2a5a293ae618784e8c28b86fc43ef778eeb25c04e06e3f475f",
+      "maintained": "computations/verification/verify_groth_memory_cut_replay_cut_completion.py",
+      "maintained_sha256": "b1650cc09941fc2f95466f4974ac8fb600748743a62b1fa390145851317dfdc4",
+      "changes": [
+        {
+          "kind": "assert_AST_to_explicit_runtime_error",
+          "count": 3
+        },
+        {
+          "kind": "optimizer_refusal"
+        }
+      ],
+      "source_path": "groth-next/gabor-cut-completion/replay_cut_completion.py"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "analytic": "peer PASS final exact source+odd addendum",
+  "files": {
+    "TwoHeightDensityFinite.lean": "ccabc1be8f14dd07f6df9848e424683a80fbd1682556e3356f4b62160bcd869e",
+    "TwoHeightDensityFinite.log": "616e2d48ed07dea132198cd8220f646e9665cbf5dcd593cd4f609275b9b769a6",
+    "full_large_fixed_microscopic_heat_relaxation_unit_component_density.md": "06d4035ca2ca8160c7ddafbe61bfaf1f9bb5e2b658c84903efb0508fb3d1592c",
+    "independent_analytic_audit.md": "afeb3faae3b26487e056a09e65338f990ab514cd76e325d80bfd77cbf228dd92",
+    "replay_two_height_free_density_pin.json": "cfb989e0e1fb85d454f9eea45f2c867292c682792c269ba9dbf8f87e8f3b2a34",
+    "verify_two_height_free_density_pin.py": "a80361a52dce704c9a8e8b28c955e319427c196d6dc2f84967d2fc20f6ab4fb8"
+  },
+  "finite": {
+    "counts": {
+      "adverse_high_only": 4849,
+      "adverse_low_only": 1455,
+      "derivative": 1341,
+      "monotone": 2800,
+      "root": 1341,
+      "scale": 2800,
+      "threshold": 1086
+    },
+    "worst": {
+      "root": 4.143907439413397e-14,
+      "scale": 5.9685589803848416e-12
+    }
+  },
+  "lean": "5 finite declarations, standard axioms, Lean 4.33.1",
+  "scope": "full weak large fixed microscopic heat relaxation with unit component density; no native premise or pair UI"
+}

@@ -1,0 +1,222 @@
+[
+  {
+    "claim": "BGS-TRACE-2610",
+    "path": "computations/verification/verify_groth_reflection_trotter_verify_small_reflection_generator.py",
+    "sha256": "6e820767d6e44c7ad73a004747d445f83ce079dde76bcbc0ee8cbb4999017d4d",
+    "mode": "positive-normal-verify_groth_reflection_trotter_verify_small_reflection_generator",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"burgers_cases\": 200,\n  \"burgers_error\": 3.4321991467245444e-11,\n  \"design_tensor_error\": 1.887379141862766e-15,\n  \"finite_design_eig_solves\": 19728,\n  \"max_jump_to_bound\": 0.3041677102457358,\n  \"max_normalized_derivative\": 0.9980016325705297,\n  \"phase_quotient_errors\": {\n    \"0.01\": 6.584365974724588e-05,\n    \"0.02\": 0.0002624427136734067,\n    \"0.04\": 0.0010349921744966309\n  },\n  \"rank_one_jump_cases\": 720,\n  \"scalar_expansion_cases\": 36,\n  \"scaled_scalar_remainder_max\": 0.6667066695240318,\n  \"scope\": \"finite deterministic complex Burgers, rank-one spectra, finite exact second-design central derivative and numerical small-phase convergence, high precision scalar expansion only\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2610",
+    "path": "computations/verification/verify_groth_reflection_trotter_verify_small_reflection_generator.py",
+    "sha256": "6e820767d6e44c7ad73a004747d445f83ce079dde76bcbc0ee8cbb4999017d4d",
+    "mode": "positive-repeat-verify_groth_reflection_trotter_verify_small_reflection_generator",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"burgers_cases\": 200,\n  \"burgers_error\": 3.4321991467245444e-11,\n  \"design_tensor_error\": 1.887379141862766e-15,\n  \"finite_design_eig_solves\": 19728,\n  \"max_jump_to_bound\": 0.3041677102457358,\n  \"max_normalized_derivative\": 0.9980016325705297,\n  \"phase_quotient_errors\": {\n    \"0.01\": 6.584365974724588e-05,\n    \"0.02\": 0.0002624427136734067,\n    \"0.04\": 0.0010349921744966309\n  },\n  \"rank_one_jump_cases\": 720,\n  \"scalar_expansion_cases\": 36,\n  \"scaled_scalar_remainder_max\": 0.6667066695240318,\n  \"scope\": \"finite deterministic complex Burgers, rank-one spectra, finite exact second-design central derivative and numerical small-phase convergence, high precision scalar expansion only\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2610",
+    "path": "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/originals/reflection-trotter-1-verify_small_reflection_generator.py.txt",
+    "sha256": "809b5b52e202bab721b0ae1733b95c1e271c5b2a9f8372159fd052cb5113fbd2",
+    "mode": "original-normal-verify_groth_reflection_trotter_verify_small_reflection_generator",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"burgers_cases\": 200,\n  \"burgers_error\": 3.4321991467245444e-11,\n  \"design_tensor_error\": 1.887379141862766e-15,\n  \"finite_design_eig_solves\": 19728,\n  \"max_jump_to_bound\": 0.3041677102457358,\n  \"max_normalized_derivative\": 0.9980016325705297,\n  \"phase_quotient_errors\": {\n    \"0.01\": 6.584365974724588e-05,\n    \"0.02\": 0.0002624427136734067,\n    \"0.04\": 0.0010349921744966309\n  },\n  \"rank_one_jump_cases\": 720,\n  \"scalar_expansion_cases\": 36,\n  \"scaled_scalar_remainder_max\": 0.6667066695240318,\n  \"scope\": \"finite deterministic complex Burgers, rank-one spectra, finite exact second-design central derivative and numerical small-phase convergence, high precision scalar expansion only\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2610",
+    "path": "computations/verification/verify_groth_reflection_trotter_verify_small_reflection_generator.py",
+    "sha256": "6e820767d6e44c7ad73a004747d445f83ce079dde76bcbc0ee8cbb4999017d4d",
+    "mode": "optimizer-refusal-verify_groth_reflection_trotter_verify_small_reflection_generator-O",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_reflection_trotter_verify_small_reflection_generator.py\", line 3, in <module>\n    raise RuntimeError('Assertions required')\nRuntimeError: Assertions required\n"
+  },
+  {
+    "claim": "BGS-TRACE-2610",
+    "path": "computations/verification/verify_groth_reflection_trotter_verify_small_reflection_generator.py",
+    "sha256": "6e820767d6e44c7ad73a004747d445f83ce079dde76bcbc0ee8cbb4999017d4d",
+    "mode": "optimizer-refusal-verify_groth_reflection_trotter_verify_small_reflection_generator-OO",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_reflection_trotter_verify_small_reflection_generator.py\", line 3, in <module>\n    raise RuntimeError('Assertions required')\nRuntimeError: Assertions required\n"
+  },
+  {
+    "claim": "BGS-TRACE-2610",
+    "path": "computations/verification/verify_groth_reflection_trotter_verify_small_reflection_generator.py",
+    "sha256": "6e820767d6e44c7ad73a004747d445f83ce079dde76bcbc0ee8cbb4999017d4d",
+    "mode": "optimizer-refusal-verify_groth_reflection_trotter_verify_small_reflection_generator-env1",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_reflection_trotter_verify_small_reflection_generator.py\", line 3, in <module>\n    raise RuntimeError('Assertions required')\nRuntimeError: Assertions required\n"
+  },
+  {
+    "claim": "BGS-TRACE-2610",
+    "path": "computations/verification/verify_groth_reflection_trotter_verify_small_reflection_generator.py",
+    "sha256": "6e820767d6e44c7ad73a004747d445f83ce079dde76bcbc0ee8cbb4999017d4d",
+    "mode": "optimizer-refusal-verify_groth_reflection_trotter_verify_small_reflection_generator-env2",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_reflection_trotter_verify_small_reflection_generator.py\", line 3, in <module>\n    raise RuntimeError('Assertions required')\nRuntimeError: Assertions required\n"
+  },
+  {
+    "claim": "BGS-TRACE-2610",
+    "path": "computations/verification/verify_groth_reflection_trotter_verify_trotter_probe_closure.py",
+    "sha256": "8abd30c4a7b0b7ed9596514347f6af732fae6c5c233d78fb012cdaafe456c692",
+    "mode": "positive-normal-verify_groth_reflection_trotter_verify_trotter_probe_closure",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"adverse_sign_and_constant_rejected\": 2,\n  \"cases\": {\n    \"burgers_jet\": 54,\n    \"coincident_A\": 18,\n    \"coincident_gamma\": 18,\n    \"cot_divided_difference\": 36,\n    \"mixed_gamma_jet\": 324,\n    \"product_gamma_jet\": 27,\n    \"product_generator_dual\": 9\n  },\n  \"max_relative_errors\": {\n    \"burgers_jet\": \"1.02783745729303496037602967764744353362221640784854297954139857467761603598511141606008711951613377206663455888618413903e-119\",\n    \"coincident_A\": \"3.66646280629099991120207604900736891148417915923607201558830902060174910202454548762461125682343607497685958831119941784e-121\",\n    \"coincident_gamma\": \"1.38322636241708368343506367966038378278279958641588412931300917067874375838597999654964308311838113014298239088153829336e-121\",\n    \"cot_divided_difference\": \"8.99229522802291088328219657424209979654293430829124918741886806381910400916108137284919363694588055964324734521573689079e-109\",\n    \"mixed_gamma_jet\": \"4.00338214260147527851420348452671227405674400400076233621685291606710194928300125184681142463428182838384093101902979105e-120\",\n    \"product_gamma_jet\": \"7.57189006795181993861608367936592514025413347249477185223146692506649819495502550719198774079639527972825335226372475552e-121\",\n    \"product_generator_dual\": \"1.2106070603764454001955721265143386229071332907075766070546248239858472881535270210662395019367058774163968342102288769e-120\"\n  },\n  \"scope\": \"120-digit finite cot covariance jet identities and exact generator product closure; no asymptotic or native result\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2610",
+    "path": "computations/verification/verify_groth_reflection_trotter_verify_trotter_probe_closure.py",
+    "sha256": "8abd30c4a7b0b7ed9596514347f6af732fae6c5c233d78fb012cdaafe456c692",
+    "mode": "positive-repeat-verify_groth_reflection_trotter_verify_trotter_probe_closure",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"adverse_sign_and_constant_rejected\": 2,\n  \"cases\": {\n    \"burgers_jet\": 54,\n    \"coincident_A\": 18,\n    \"coincident_gamma\": 18,\n    \"cot_divided_difference\": 36,\n    \"mixed_gamma_jet\": 324,\n    \"product_gamma_jet\": 27,\n    \"product_generator_dual\": 9\n  },\n  \"max_relative_errors\": {\n    \"burgers_jet\": \"1.02783745729303496037602967764744353362221640784854297954139857467761603598511141606008711951613377206663455888618413903e-119\",\n    \"coincident_A\": \"3.66646280629099991120207604900736891148417915923607201558830902060174910202454548762461125682343607497685958831119941784e-121\",\n    \"coincident_gamma\": \"1.38322636241708368343506367966038378278279958641588412931300917067874375838597999654964308311838113014298239088153829336e-121\",\n    \"cot_divided_difference\": \"8.99229522802291088328219657424209979654293430829124918741886806381910400916108137284919363694588055964324734521573689079e-109\",\n    \"mixed_gamma_jet\": \"4.00338214260147527851420348452671227405674400400076233621685291606710194928300125184681142463428182838384093101902979105e-120\",\n    \"product_gamma_jet\": \"7.57189006795181993861608367936592514025413347249477185223146692506649819495502550719198774079639527972825335226372475552e-121\",\n    \"product_generator_dual\": \"1.2106070603764454001955721265143386229071332907075766070546248239858472881535270210662395019367058774163968342102288769e-120\"\n  },\n  \"scope\": \"120-digit finite cot covariance jet identities and exact generator product closure; no asymptotic or native result\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2610",
+    "path": "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/originals/reflection-trotter-1-verify_trotter_probe_closure.py.txt",
+    "sha256": "a9aeb0127817219b5173f28dd684c2704a6eb642d71befccf518e8b8edd6f44c",
+    "mode": "original-normal-verify_groth_reflection_trotter_verify_trotter_probe_closure",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"adverse_sign_and_constant_rejected\": 2,\n  \"cases\": {\n    \"burgers_jet\": 54,\n    \"coincident_A\": 18,\n    \"coincident_gamma\": 18,\n    \"cot_divided_difference\": 36,\n    \"mixed_gamma_jet\": 324,\n    \"product_gamma_jet\": 27,\n    \"product_generator_dual\": 9\n  },\n  \"max_relative_errors\": {\n    \"burgers_jet\": \"1.02783745729303496037602967764744353362221640784854297954139857467761603598511141606008711951613377206663455888618413903e-119\",\n    \"coincident_A\": \"3.66646280629099991120207604900736891148417915923607201558830902060174910202454548762461125682343607497685958831119941784e-121\",\n    \"coincident_gamma\": \"1.38322636241708368343506367966038378278279958641588412931300917067874375838597999654964308311838113014298239088153829336e-121\",\n    \"cot_divided_difference\": \"8.99229522802291088328219657424209979654293430829124918741886806381910400916108137284919363694588055964324734521573689079e-109\",\n    \"mixed_gamma_jet\": \"4.00338214260147527851420348452671227405674400400076233621685291606710194928300125184681142463428182838384093101902979105e-120\",\n    \"product_gamma_jet\": \"7.57189006795181993861608367936592514025413347249477185223146692506649819495502550719198774079639527972825335226372475552e-121\",\n    \"product_generator_dual\": \"1.2106070603764454001955721265143386229071332907075766070546248239858472881535270210662395019367058774163968342102288769e-120\"\n  },\n  \"scope\": \"120-digit finite cot covariance jet identities and exact generator product closure; no asymptotic or native result\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2610",
+    "path": "computations/verification/verify_groth_reflection_trotter_verify_trotter_probe_closure.py",
+    "sha256": "8abd30c4a7b0b7ed9596514347f6af732fae6c5c233d78fb012cdaafe456c692",
+    "mode": "optimizer-refusal-verify_groth_reflection_trotter_verify_trotter_probe_closure-O",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_reflection_trotter_verify_trotter_probe_closure.py\", line 3, in <module>\n    raise RuntimeError('Assertions required')\nRuntimeError: Assertions required\n"
+  },
+  {
+    "claim": "BGS-TRACE-2610",
+    "path": "computations/verification/verify_groth_reflection_trotter_verify_trotter_probe_closure.py",
+    "sha256": "8abd30c4a7b0b7ed9596514347f6af732fae6c5c233d78fb012cdaafe456c692",
+    "mode": "optimizer-refusal-verify_groth_reflection_trotter_verify_trotter_probe_closure-OO",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_reflection_trotter_verify_trotter_probe_closure.py\", line 3, in <module>\n    raise RuntimeError('Assertions required')\nRuntimeError: Assertions required\n"
+  },
+  {
+    "claim": "BGS-TRACE-2610",
+    "path": "computations/verification/verify_groth_reflection_trotter_verify_trotter_probe_closure.py",
+    "sha256": "8abd30c4a7b0b7ed9596514347f6af732fae6c5c233d78fb012cdaafe456c692",
+    "mode": "optimizer-refusal-verify_groth_reflection_trotter_verify_trotter_probe_closure-env1",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_reflection_trotter_verify_trotter_probe_closure.py\", line 3, in <module>\n    raise RuntimeError('Assertions required')\nRuntimeError: Assertions required\n"
+  },
+  {
+    "claim": "BGS-TRACE-2610",
+    "path": "computations/verification/verify_groth_reflection_trotter_verify_trotter_probe_closure.py",
+    "sha256": "8abd30c4a7b0b7ed9596514347f6af732fae6c5c233d78fb012cdaafe456c692",
+    "mode": "optimizer-refusal-verify_groth_reflection_trotter_verify_trotter_probe_closure-env2",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_reflection_trotter_verify_trotter_probe_closure.py\", line 3, in <module>\n    raise RuntimeError('Assertions required')\nRuntimeError: Assertions required\n"
+  },
+  {
+    "claim": "BGS-TRACE-2610",
+    "path": "computations/verification/verify_groth_reflection_trotter_verify_thinning.py",
+    "sha256": "1e8ce2a3460a089fb14afc34f91060ffbcb11323d0b1c754f94c9c3d607b85f7",
+    "mode": "positive-normal-verify_groth_reflection_trotter_verify_thinning",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"scope\": \"exact rational thinning-factor, finite Bernoulli PGF incl repeated labels, void-tail envelope algebra only\",\n  \"factor_cases\": 80,\n  \"enumerated_Bernoulli_configs\": 1280,\n  \"tail_cases\": 36\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2610",
+    "path": "computations/verification/verify_groth_reflection_trotter_verify_thinning.py",
+    "sha256": "1e8ce2a3460a089fb14afc34f91060ffbcb11323d0b1c754f94c9c3d607b85f7",
+    "mode": "positive-repeat-verify_groth_reflection_trotter_verify_thinning",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"scope\": \"exact rational thinning-factor, finite Bernoulli PGF incl repeated labels, void-tail envelope algebra only\",\n  \"factor_cases\": 80,\n  \"enumerated_Bernoulli_configs\": 1280,\n  \"tail_cases\": 36\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2610",
+    "path": "evidence/research/grothendieck_rankone_trotter_mixture_2609_2611_20261231/originals/reflection-trotter-1-verify_thinning.py.txt",
+    "sha256": "57ebedcc65feb5765d3ea17c6bc2332290aa536dc306c2cf002899de4df1ee94",
+    "mode": "original-normal-verify_groth_reflection_trotter_verify_thinning",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"scope\": \"exact rational thinning-factor, finite Bernoulli PGF incl repeated labels, void-tail envelope algebra only\",\n  \"factor_cases\": 80,\n  \"enumerated_Bernoulli_configs\": 1280,\n  \"tail_cases\": 36\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2610",
+    "path": "computations/verification/verify_groth_reflection_trotter_verify_thinning.py",
+    "sha256": "1e8ce2a3460a089fb14afc34f91060ffbcb11323d0b1c754f94c9c3d607b85f7",
+    "mode": "optimizer-refusal-verify_groth_reflection_trotter_verify_thinning-O",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_reflection_trotter_verify_thinning.py\", line 2, in <module>\n    raise RuntimeError('Assertions required')\nRuntimeError: Assertions required\n"
+  },
+  {
+    "claim": "BGS-TRACE-2610",
+    "path": "computations/verification/verify_groth_reflection_trotter_verify_thinning.py",
+    "sha256": "1e8ce2a3460a089fb14afc34f91060ffbcb11323d0b1c754f94c9c3d607b85f7",
+    "mode": "optimizer-refusal-verify_groth_reflection_trotter_verify_thinning-OO",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_reflection_trotter_verify_thinning.py\", line 2, in <module>\n    raise RuntimeError('Assertions required')\nRuntimeError: Assertions required\n"
+  },
+  {
+    "claim": "BGS-TRACE-2610",
+    "path": "computations/verification/verify_groth_reflection_trotter_verify_thinning.py",
+    "sha256": "1e8ce2a3460a089fb14afc34f91060ffbcb11323d0b1c754f94c9c3d607b85f7",
+    "mode": "optimizer-refusal-verify_groth_reflection_trotter_verify_thinning-env1",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_reflection_trotter_verify_thinning.py\", line 2, in <module>\n    raise RuntimeError('Assertions required')\nRuntimeError: Assertions required\n"
+  },
+  {
+    "claim": "BGS-TRACE-2610",
+    "path": "computations/verification/verify_groth_reflection_trotter_verify_thinning.py",
+    "sha256": "1e8ce2a3460a089fb14afc34f91060ffbcb11323d0b1c754f94c9c3d607b85f7",
+    "mode": "optimizer-refusal-verify_groth_reflection_trotter_verify_thinning-env2",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_reflection_trotter_verify_thinning.py\", line 2, in <module>\n    raise RuntimeError('Assertions required')\nRuntimeError: Assertions required\n"
+  },
+  {
+    "claim": "BGS-TRACE-2610",
+    "path": "formalization/Bgs/SmallReflectionFinite.lean",
+    "sha256": "35548caaec05f246d85ee2960cc2fac31395aeb9af3b7c9bdd25cc1c96eb9848",
+    "mode": "lean-warning-error",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'SmallReflectionFinite.burgers_cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SmallReflectionFinite.phase_scale' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SmallReflectionFinite.thinning_factor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SmallReflectionFinite.inverse_thinning_factor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SmallReflectionFinite.void_tail_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "stderr": ""
+  }
+]
