@@ -1,0 +1,9 @@
+# Relay frontier, 31 December 2026 22:20 EKB
+
+Raw checkpoint on ace2760f; protected main and PR #717 exact unchanged. Main BGS, unmarked J2 and Half remain OPEN. The priority review corrected that native generator overlap invertibility is already TRACE1112 (credit TRACE544/FM008), with new use in full contact cyclicity and Abel renewal, not a new Jacobian theorem.
+
+- Entropy-shifted one-copy frame: sharp fixed-mass rank N^{2βχ/H+o(1)} for every fixed β<H/(2χ); lower from Gibbs Bowen good centers/Schur, upper from typical cylinder cover, transfer by anti-Wick dilation in trace norm. Multiscale design obstruction liminf log_N B≥(H+χ)/(2χ). Scope: not sharp Rényi-2 or broad design threshold; not native unmarked stationarity.
+- Two-scale common curvature norm Ward by rectangular vector averaging (defect improves to N^-3/4+η polylog), common marker after signed inverse alignment. No signed Heisenberg-time cost estimate.
+- Finite positive singular marker no-go: rare-rank polar edit preserves exact balanced reduced densities, o(1) bounded tests and logarithmic survival; does not preserve exact flags or polynomial rates. Actual signed weak positive marker need not be positive. Collective Weyl projection orbit identity supplies precise gap criterion; product-Haar tensor model defeats rank coverage + first design. Existing TRACE2129 rules out exact op tensor reduction on native prime-power anchors, but its normalized HS bound is order N^-1 in squared loss, not a constant spectral gap.
+- Independent marked source checks: entropy/rank and multiscale design analytic PASS; 60+84 root finite checks; independent rare-marker 50 edits/100 comm, both signed/flag/rate adverse controls PASS; Ward finite 140 reported.
+- 17:18 UTC official #717 formalization job successful; computation-preflight still in progress. Fresh final aggregate audit/merge not performed here. Actual manuscript and architecture artifacts already audited separately.
