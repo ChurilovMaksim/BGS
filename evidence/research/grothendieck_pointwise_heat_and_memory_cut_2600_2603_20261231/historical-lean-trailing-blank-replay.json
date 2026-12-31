@@ -1,0 +1,24 @@
+[
+  {
+    "claim": "BGS-TRACE-2602",
+    "path": "formalization/Bgs/GaborGraphMergeFinite.lean",
+    "sha256": "f0f7dc991fe290962915f08fa4c2bf2feadb87228c2086b35734349e5620dcdf",
+    "mode": "lean-warning-error",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2602",
+    "path": "formalization/Bgs/GaborGraphMergeFinite.lean",
+    "sha256": "f0f7dc991fe290962915f08fa4c2bf2feadb87228c2086b35734349e5620dcdf",
+    "mode": "lean-axiom-probe",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'exponent_strict' depends on axioms: [propext, Classical.choice, Quot.sound]\n'excess_branch_count' depends on axioms: [propext, Quot.sound]\n'flat_majorant_factor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'scalar_ratio_square' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "stderr": "",
+    "exact_appended_probe": "#print axioms exponent_strict\n#print axioms excess_branch_count\n#print axioms flat_majorant_factor\n#print axioms scalar_ratio_square\n",
+    "probe_sha256": "ffb0b30343cceb9ca551f76b5744809637555c011570580f4ef4814fc48fa565"
+  }
+]

@@ -1,0 +1,16 @@
+import os,sys,subprocess,pathlib,tempfile,hashlib,json
+R=pathlib.Path('repo').resolve();q=json.load(open('next_meta_2600.json')); E=R/q['E'];D=R/'computations/verification';env={**os.environ,'OPENBLAS_NUM_THREADS':'1','OMP_NUM_THREADS':'1','PYTHONOPTIMIZE':'0','PYTHONDONTWRITEBYTECODE':'1'}
+mutants=[
+('pointwise-jacobian-denominator','verify_groth_pointwise_heat_replay.py','obs = k * k * np.mean(abs(D) ** 2 / den)','obs = 2 * k * k * np.mean(abs(D) ** 2 / den)','RuntimeError: ('),
+('low-clock-variance-factor','verify_groth_pointwise_heat_replay_low_criterion.py','left2 = 0.5 * np.sum(gsq * np.exp(-2 * b * t))','left2 = np.sum(gsq * np.exp(-2 * b * t))','original finite predicate failed at line 50'),
+('multiplier-missing-log-derivative','verify_groth_primitive_mult_replay_subordination_multiplier.py','quot = mul(deriv, inv(phi, D), D)','quot = [Q(0)] * (D + 1)','original finite predicate failed at line 30'),
+('weighted-flat-coefficient-half','verify_groth_weighted_graph_replay.py','ref = (C - A) * C ** (m - 1) * q ** m','ref = (C - A) / 2 * C ** (m - 1) * q ** m','RuntimeError: ('),
+('euler-core-erase-chain-length','verify_groth_memory_cut_replay_core_finite.py','mul / n[i] * v ** l','mul / n[i] * v','original finite predicate failed at line 63'),
+('memory-cut-ignore-completion','verify_groth_memory_cut_replay_cut_completion.py','expected += f * prod','expected += prod','original finite predicate failed at line 42')]
+rec=[]
+for tag,filename,before,after,diag in mutants:
+ p=D/filename;b=p.read_bytes();s=b.decode();assert s.count(before)==1,(filename,before);mut=s.replace(before,after);compile(mut,'<mutation>','exec')
+ with tempfile.TemporaryDirectory() as d:
+  pp=pathlib.Path(d)/filename;pp.write_text(mut); r=subprocess.run([sys.executable,str(pp)],cwd=R,env=env,capture_output=True,timeout=600)
+ txt=(r.stdout+r.stderr).decode(errors='replace');assert r.returncode!=0 and diag in txt and 'SyntaxError' not in txt and 'ModuleNotFoundError' not in txt and 'Verification requires assertions' not in txt, (tag,r.returncode,txt[-1500:]); rec.append(dict(tag=tag,path=p.relative_to(R).as_posix(),original_sha256=hashlib.sha256(b).hexdigest(),mutant_sha256=hashlib.sha256(mut.encode()).hexdigest(),old=before,new=after,expected_failure=diag,returncode=r.returncode,output_tail=txt[-400:],status='PASS'));print(tag,'counterexample detected',flush=True)
+(E/'adverse_replay.json').write_text(json.dumps(dict(scope='Fresh independently selected false scientific mutations rejected at substantive finite checks; these are finite guards only.',results=rec),ensure_ascii=False,indent=2)+'\n')

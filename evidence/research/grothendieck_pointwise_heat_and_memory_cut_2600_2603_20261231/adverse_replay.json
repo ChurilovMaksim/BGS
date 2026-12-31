@@ -1,0 +1,77 @@
+{
+  "scope": "Fresh independently selected false scientific mutations rejected at substantive finite checks; these are finite guards only.",
+  "results": [
+    {
+      "tag": "pointwise-jacobian-denominator",
+      "path": "computations/verification/verify_groth_pointwise_heat_replay.py",
+      "original_sha256": "4a76239b61e763e43dd713bc7e74a15ddcf040f8ffa5b21fe53ad25d8acdfc73",
+      "mutant_sha256": "cf9d5099948683313b1e814879b9896d4824dab89342b511ded568ab4cd2a2f6",
+      "old": "obs = k * k * np.mean(abs(D) ** 2 / den)",
+      "new": "obs = 2 * k * k * np.mean(abs(D) ** 2 / den)",
+      "expected_failure": "RuntimeError: (",
+      "returncode": 1,
+      "output_tail": "Traceback (most recent call last):\n  File \"/tmp/tmpsfga43jb/verify_groth_pointwise_heat_replay.py\", line 69, in <module>\n    raise RuntimeError((N, mode, a, b, err))\nRuntimeError: (2, 0, 0.0, 0.15, np.float64(0.016380207466987325))\n",
+      "status": "PASS"
+    },
+    {
+      "tag": "low-clock-variance-factor",
+      "path": "computations/verification/verify_groth_pointwise_heat_replay_low_criterion.py",
+      "original_sha256": "d1c041568b6b52bdc38d4a4dc88dc3625a39fc14e73b15f4211c32fb2a165c75",
+      "mutant_sha256": "54be7cca5e1838dfbe20a82a5bebaaf47afdaa61f9afbd91c608070ddbbd5dff",
+      "old": "left2 = 0.5 * np.sum(gsq * np.exp(-2 * b * t))",
+      "new": "left2 = np.sum(gsq * np.exp(-2 * b * t))",
+      "expected_failure": "original finite predicate failed at line 50",
+      "returncode": 1,
+      "output_tail": "Traceback (most recent call last):\n  File \"/tmp/tmpppf4ldsz/verify_groth_pointwise_heat_replay_low_criterion.py\", line 70, in <module>\n    raise RuntimeError('original finite predicate failed at line 50')\nRuntimeError: original finite predicate failed at line 50\n",
+      "status": "PASS"
+    },
+    {
+      "tag": "multiplier-missing-log-derivative",
+      "path": "computations/verification/verify_groth_primitive_mult_replay_subordination_multiplier.py",
+      "original_sha256": "f89c045805a213afd5f32d3d2982b982098529443742724c9eeee983341f6a4b",
+      "mutant_sha256": "b311ddd15ed012cd1f15bbb92f974e9fe1b9f7a688c4e1a6a198b28d99fc8cde",
+      "old": "quot = mul(deriv, inv(phi, D), D)",
+      "new": "quot = [Q(0)] * (D + 1)",
+      "expected_failure": "original finite predicate failed at line 30",
+      "returncode": 1,
+      "output_tail": "Traceback (most recent call last):\n  File \"/tmp/tmpx45zkbmq/verify_groth_primitive_mult_replay_subordination_multiplier.py\", line 44, in <module>\n    raise RuntimeError('original finite predicate failed at line 30')\nRuntimeError: original finite predicate failed at line 30\n",
+      "status": "PASS"
+    },
+    {
+      "tag": "weighted-flat-coefficient-half",
+      "path": "computations/verification/verify_groth_weighted_graph_replay.py",
+      "original_sha256": "cd4a00d3843337b1158de9efe56a595f58f9f9907af8a083154bff61f78d2127",
+      "mutant_sha256": "9b29fc7c1054145b874c45d52e2ab2029236f7b080a6b1d4d17a7da0b52914b1",
+      "old": "ref = (C - A) * C ** (m - 1) * q ** m",
+      "new": "ref = (C - A) / 2 * C ** (m - 1) * q ** m",
+      "expected_failure": "RuntimeError: (",
+      "returncode": 1,
+      "output_tail": "Traceback (most recent call last):\n  File \"/tmp/tmpw9ov7pt7/verify_groth_weighted_graph_replay.py\", line 91, in <module>\n    raise RuntimeError((k, m, total, ref))\nRuntimeError: (1, 1, Fraction(1, 70), Fraction(1, 140))\n",
+      "status": "PASS"
+    },
+    {
+      "tag": "euler-core-erase-chain-length",
+      "path": "computations/verification/verify_groth_memory_cut_replay_core_finite.py",
+      "original_sha256": "65743ee62477c3ae51ff5b348e60a686bf56468919b30a91f998aa64db6bcec9",
+      "mutant_sha256": "46cc40464d3cdfa823560dc9c39ef83b808af10081a70af0a922244da04b7a37",
+      "old": "mul / n[i] * v ** l",
+      "new": "mul / n[i] * v",
+      "expected_failure": "original finite predicate failed at line 63",
+      "returncode": 1,
+      "output_tail": "ing\": 21\n  },\n  \"max_errors\": {\n    \"IE\": 3.53349844155449e-15,\n    \"core\": 0.08506583089207312,\n    \"Stirling\": 1.4210854715202004e-14\n  }\n}\nTraceback (most recent call last):\n  File \"/tmp/tmp0mvaya6c/verify_groth_memory_cut_replay_core_finite.py\", line 105, in <module>\n    raise RuntimeError('original finite predicate failed at line 63')\nRuntimeError: original finite predicate failed at line 63\n",
+      "status": "PASS"
+    },
+    {
+      "tag": "memory-cut-ignore-completion",
+      "path": "computations/verification/verify_groth_memory_cut_replay_cut_completion.py",
+      "original_sha256": "b1650cc09941fc2f95466f4974ac8fb600748743a62b1fa390145851317dfdc4",
+      "mutant_sha256": "fef61724da5ea302814f3722df1a6746e986abc5f44f85de4f53f3c2a2a479ea",
+      "old": "expected += f * prod",
+      "new": "expected += prod",
+      "expected_failure": "original finite predicate failed at line 42",
+      "returncode": 1,
+      "output_tail": "Traceback (most recent call last):\n  File \"/tmp/tmpkd3w0128/verify_groth_memory_cut_replay_cut_completion.py\", line 87, in <module>\n    raise RuntimeError('original finite predicate failed at line 42')\nRuntimeError: original finite predicate failed at line 42\n",
+      "status": "PASS"
+    }
+  ]
+}

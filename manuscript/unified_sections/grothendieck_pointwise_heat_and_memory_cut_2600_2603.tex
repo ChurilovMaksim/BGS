@@ -1,0 +1,614 @@
+% Exact fixed-positive microscopic retrospective weak law and audited moment companion; finite kernels only.
+\begingroup\sloppy\setlength{\emergencystretch}{5em}
+\newcommand{\GrothHeatMemoryDisplay}[2]{\par\begingroup\smallskip\noindent\makebox[\linewidth][c]{\sbox0{\(\displaystyle #1\)}\ifdim\wd0>.91\linewidth\resizebox{.91\linewidth}{!}{\usebox0}\else\usebox0\fi\hspace{.5em}#2}\par\smallskip\endgroup}
+
+% exact source ca4d933c1ff8ff4fddd6c3661d3a80f708058e5a99f961f01f0a04d9a1bf8097
+\noindent\textbf{BGS-TRACE-2600.} \BgsSource{mathematics/fixed-map/intensity_preserving_weak_law_pointwise_heated_compact_band.md}{Proof source.}\par
+\subsection{Intensity-preserving weak initial spectra determine every positive microscopic-time compact-band pair energy}
+
+\textbf{Theorem and scope.} Let U\_N and U'\_N be any deterministic unitary spectra, or random unitary spectra independent of subsequent heat, of the same dimensions N\ensuremath{\to}\ensuremath{\infty} (multiplicities allowed). Root each by one independent uniform circular origin and unfold by N/(2\ensuremath{\pi}). Suppose their original rooted point processes tend weakly to the same stationary locally finite law \ensuremath{\mu} of \textbf{intensity exactly one}. For every fixed s\textgreater0 and bounded continuous real compactly supported clock weight w on (0,\ensuremath{\infty}),
+
+N\^{}-2 \ensuremath{\sum}\_\{p\ensuremath{\ge}1\} w(p/N) {[}E\textbar Tr(B\_\{4\ensuremath{\pi}\textsuperscript{2}s/N\}U\_N)\^{}p\textbar\textsuperscript{2}\ensuremath{\mathord{-}}E\textbar Tr(B\_\{4\ensuremath{\pi}\textsuperscript{2}s/N\}U'\_N)\^{}p\textbar\textsuperscript{2}{]} \ensuremath{\to}0. (1)
+
+In fact each of the two compact-band energies has a limit determined by \ensuremath{\mu}, s and w. No original or heated second-count UI hypothesis is used. In particular if original weak law is Sine\textsubscript{2}, comparison to independent Haar matrices gives every \textbf{pointwise} positive microscopic-time compact-band CUE pair value \ensuremath{\int} w(t)min(t,1)dt, including canonical 8/3. Combined with the independently audited fixed-positive-microscopic-time retrospective Sine\textsubscript{2} theorem, hypothetical weak Sine\textsubscript{2} at any one fixed positive microscopic time entails this compact-band pair value at every fixed positive microscopic time, without fourth-count UI. It does NOT entail unheated original pair UI or J\textsubscript{2}. The native actual weak Sine\textsubscript{2} premise remains unknown.
+
+New mechanism: the positive moving secular diagonal is controlled by a local real Poisson field and its derivative under exact univalent subordination, with cancellation of the angular change-of-variables denominator. A truncation of overloaded spatial bins converts exact first-count intensity preservation into uniform integrability of the subordinate radial coordinate. The proof uses the independently established dimension-free holomorphic vector subordination cap of \nolinkurl{native_univalent_subordination_uniform_pointwise_microscopic_heat_band.md} (source SHA 356d69d0\ldots); no new general claim of first weak\ensuremath{\to}pair transfer at time zero is made.
+
+\subsubsection{1. Complete character energy and analytic coefficients}
+
+Write k=2\ensuremath{\pi}\textsuperscript{2}s\textgreater0, a\_p=kp/N, D(z)=det(I\ensuremath{\mathord{-}}zU\_N), a\_N\^{}\{det\}={[}z\^{}N{]}D, and B\_a(z)=overline(a\_N\^{}\{det\})e\^{}-a D(e\^{}\{a/N\}z)/D(e\^{}\{-a/N\}z)=\ensuremath{\sum} \ensuremath{\beta}\_p(a)z\^{}p.~The Blaschke probability \ensuremath{\nu}\_\{N,a\}=\ensuremath{\sum}\textbar \ensuremath{\beta}\_j(a)\textbar\textsuperscript{2}\ensuremath{\delta}\_\{j/N\} has exact mass and mean one. The complete finite heat identity, with expectation conditional on the initial spectrum (and averaged over it afterwards if random), is
+
+E\textbar Tr(B\_\{4\ensuremath{\pi}\textsuperscript{2}s/N\}U\_N)\^{}p\textbar\textsuperscript{2} = \textbar \ensuremath{\beta}\_p(a\_p)\textbar\textsuperscript{2}/{[}4 sinh\textsuperscript{2}(a\_p/N){]} +N \ensuremath{\int}min(p/N,v)\ensuremath{\nu}\_\{N,a\_p\}(dv). (2)
+
+First prove (1) for nonnegative continuous w with compact support {[}u\_0,u\_1{]}\ensuremath{\subset}(0,\ensuremath{\infty}), then extend by positive/negative parts. Fix A\textgreater ku\_1, and define Herglotz sources
+
+H\_h(z)=N\^{}-1 \ensuremath{\sum}\_\{\ensuremath{\lambda}\ensuremath{\in}spec U\_N\}(1+e\^{}\{-h/N\}z\ensuremath{\lambda})/(1\ensuremath{\mathord{-}}e\^{}\{-h/N\}z\ensuremath{\lambda}), C\_a(z)= (1/2)\ensuremath{\int}\_\{\ensuremath{\mathord{-}}1\}\^{}1 H\_\{A+a v\}(z)dv.
+
+For complex a with \textbar Re a\textbar\textless A these have Re C\_a\textgreater0, C\_a(0)=1 and are jointly analytic. For real a set
+
+b\_p(k,a)={[}z\^{}p{]} exp{[}\ensuremath{\mathord{-}}kp C\_a(z)/N{]}.
+
+The exact coefficient identity yields \textbar \ensuremath{\beta}\_p(a\_p)\textbar=e\^{}\{A p/N\}\textbar b\_p(k,a\_p)\textbar{} on the band. The prior univalent-subordination cap gives both (i) \ensuremath{\sum}\_\{p\ensuremath{\ge}1\}\textbar b\_p(k,a)\textbar\textsuperscript{2}/p\ensuremath{\le}C\_k/N for every a in that complex strip, and (ii) bounded \ensuremath{\ell}\textsuperscript{2} norm and uniformly bounded a-derivative \ensuremath{\ell}\textsuperscript{2} norm on the band I=\{p:u\_0\ensuremath{\le}p/N\ensuremath{\le}u\_1\}, for real a\ensuremath{\in}{[}ku\_0,ku\_1{]} (from the holomorphic vector Cauchy bound). The moving diagonal \ensuremath{\ell}\textsuperscript{2} norm on I is also uniformly bounded by that theorem. Constants depend only on k,A,u\_0,u\_1 and their positive margin, never on spectrum or N. We will freeze the \textbf{shape parameter a}, keeping the amplitude kp/N exact, and determine the resulting coefficient measures by Laplace tests.
+
+\subsubsection{2. Fixed-shape univalent energy becomes a local source-coordinate observable}
+
+Fix real a\ensuremath{\in}{[}ku\_0,ku\_1{]}, let C=C\_a, and let \ensuremath{\psi}:D\ensuremath{\to}D be the unique injective analytic self-map solving \ensuremath{\psi}(w)=w exp{[}\ensuremath{\mathord{-}}k C(\ensuremath{\psi}(w))/N{]} (established by Rouché as in prior cap). Let G(w)=C(\ensuremath{\psi}(w)). Lagrange--Bürmann identity for L=log(\ensuremath{\psi}(w)/w)=\ensuremath{\mathord{-}}kG(w)/N gives, for p\ensuremath{\ge}1,
+
+b\_p(k,a)/p={[}w\^{}p{]}L=\ensuremath{\mathord{-}}(k/N){[}w\^{}p{]}G. (3)
+
+Fix Laplace test height b\textgreater0. For each source angle \ensuremath{\theta} in radians define x=x\_N(\ensuremath{\theta})\textgreater0 by
+
+x=b+k Re C(e\^{}\{-x/N+i\ensuremath{\theta}\}). (4)
+
+Use D\_1=(z/N)C'(z) with z=e\^{}\{-x/N+i\ensuremath{\theta}\}. The standard Herglotz Schwarz-Pick derivative estimate (apply Schwarz-Pick to (C\ensuremath{\mathord{-}}1)/(C+1)) gives
+
+\textbar D\_1\textbar\ensuremath{\le} {[}2\textbar z\textbar/(N(1\ensuremath{\mathord{-}}\textbar z\textbar\textsuperscript{2})){]} Re C(z)\ensuremath{\le} Re C(z)/x. (5)
+
+The same estimate holds for nonnegative Herglotz sources with any mass by rescaling (zero mass is trivial). For every \ensuremath{\theta}, f(x)=x\ensuremath{\mathord{-}}b\ensuremath{\mathord{-}}k Re C(e\^{}\{-x/N+i\ensuremath{\theta}\}) is negative at or just below x=b and positive for x large. At EVERY root its derivative is 1+k Re D\_1\ensuremath{\ge}1\ensuremath{\mathord{-}}k Re C/x=b/x\textgreater0 by (4),(5). It has a unique root (two distinct roots would require a crossing from positive to nonpositive in between, contradictory to every root being strictly upwards crossing); the implicit theorem makes x(\ensuremath{\theta}) smooth. When the source is zero mass, x=b directly. The curve z=e\^{}\{-x(\ensuremath{\theta})/N+i\ensuremath{\theta}\} is exactly \ensuremath{\psi} applied to the circle \textbar w\textbar=e\^{}-b/N, since w=z exp(kC(z)/N) lies on that circle and the defining root of \ensuremath{\psi} is unique. The angular map \ensuremath{\theta}\ensuremath{\mapsto}\ensuremath{\varphi}=arg(w), modulo 2\ensuremath{\pi}, is bijective, and direct differentiation of log w=log z+kC(z)/N along the source contour yields the strictly positive Jacobian
+
+d\ensuremath{\varphi}/d\ensuremath{\theta} = \textbar1+k D\_1\textbar\textsuperscript{2}/(1+k Re D\_1). (6)
+
+Indeed its real derivative is zero along the contour, giving \ensuremath{\mathord{-}}x'/N=Im(1+kD\_1)/Re(1+kD\_1), and the imaginary derivative is (6). The orientation is preserved. On the other hand at fixed output angle \ensuremath{\varphi} differentiation of log w in b gives
+
+\ensuremath{\partial}\_b G(e\^{}\{-b/N+i\ensuremath{\varphi}\})=\ensuremath{\mathord{-}}D\_1/(1+k D\_1). (7)
+
+Now Parseval in radian angular convention and (3), followed by change of variables (6), give the key identity
+
+\ensuremath{\sum}\_\{p\ensuremath{\ge}1\}\textbar b\_p(k,a)\textbar\textsuperscript{2}e\^{}\{-2bp/N\} = k\textsuperscript{2} \ensuremath{\int} \textbar\ensuremath{\partial}\_b G(e\^{}\{-b/N+i\ensuremath{\varphi}\})\textbar\textsuperscript{2} d\ensuremath{\varphi}/(2\ensuremath{\pi}) = k\textsuperscript{2} \ensuremath{\int} \textbar D\_1\textbar\textsuperscript{2}/(1+k Re D\_1) d\ensuremath{\theta}/(2\ensuremath{\pi}). (8)
+
+The denominator is positive and the final integrand including k\textsuperscript{2} is bounded by x/b, since \textbar D\_1\textbar\ensuremath{\le}(x\ensuremath{\mathord{-}}b)/(kx) and 1+k Re D\_1\ensuremath{\ge}b/x. No potentially nonlocal additive imaginary value of C occurs in that integrand. This avoids the far-field phase issue in directly comparing \ensuremath{\psi}'s output-angle values from a weak local law.
+
+\subsubsection{3. Uniform integrability of x from original first-intensity preservation}
+
+Here and below probability includes uniform \ensuremath{\theta} and any initial spectral randomness. We prove x\_N(\ensuremath{\theta}) uniformly integrable along the given weak-convergent sequence, for each fixed b,k,A,a as above. Original intensity is exactly one at each N. A weak stationary limit of intensity one means the count X\_N on a fixed unit interval converges in law to X with E X=1, and E X\_N=1. Deterministic endpoints have no atoms in law since intensity is Lebesgue. Nonnegative count weak convergence with mean convergence implies uniform integrability (truncate by min(X,L), then use convergence of expectations). In particular
+
+lim\_\{J\ensuremath{\to}\ensuremath{\infty}\} limsup\_N E{[}X\_N 1\_\{X\_N\textgreater J\}{]}=0. (9)
+
+Partition the original unfolded circle of length N into unit intervals using an arbitrary offset in {[}0,1). Remove all labels in cells with \textgreater J particles, forming the bad source; the rest is good. Each source Herglotz splits additively, with C\_bad(0)=\ensuremath{\delta} (removed fraction) and C\_good(0)=1\ensuremath{\mathord{-}}\ensuremath{\delta}. The average over offsets of \ensuremath{\delta}, also over initial spectral randomness if any, is E{[}X\_N 1\_\{X\_N\textgreater J\}{]} by stationarity; no measurable choice of offset is needed.
+
+For the good source, every unit cell contains \ensuremath{\le}J points, so at any source angle the real Poisson sum at a fixed positive height b is \ensuremath{\le}C\_b J uniformly in N, by the elementary inverse-square kernel bound and summing cells by distance. At all larger heights this same supremum bound holds because the Poisson kernels convolve and preserve constants (multiplication of radial factors is exact). In C\_a the effective height is x+A+a v\ensuremath{\ge}x\ensuremath{\ge}b, hence Re C\_good\ensuremath{\le}C\_b J whenever x\ensuremath{\ge}b. Put B=b+k C\_b J, fixed for fixed J. Let x\_bad(B,\ensuremath{\theta}) be the subordinate radial coordinate solving
+
+x\_bad=B+k Re C\_bad(e\^{}\{-x\_bad/N+i\ensuremath{\theta}\}).
+
+This exists and is unique by the previous argument with mass \ensuremath{\delta}. Since x\_total from (4) satisfies x\_total\ensuremath{\mathord{-}}kRe C\_bad(z)\ensuremath{\le}B, uniqueness and the strict upwards crossing give x\_total\ensuremath{\le}x\_bad(B,\ensuremath{\theta}). The latter is \ensuremath{\ge}B, and the elementary normalized Herglotz real-part bound at radius e\^{}-x/N gives
+
+x\_bad \ensuremath{\le} B+k\ensuremath{\delta}+\ensuremath{\surd}(2k\ensuremath{\delta}N).
+
+Indeed C\_bad real part \ensuremath{\le}\ensuremath{\delta} coth(x/(2N))\ensuremath{\le}\ensuremath{\delta}(1+2N/x), and the positive root of this quadratic inequality is bounded by the displayed expression. Thus uniformly in \ensuremath{\delta}\ensuremath{\in}{[}0,1{]} and \ensuremath{\theta}, x\_bad/N\ensuremath{\to}0 as N\ensuremath{\to}\ensuremath{\infty} for fixed B,k.
+
+Use the univalent subordination map for C\_bad at output radius e\^{}-B/N (it also exists for nonnormalized positive Herglotz sources, by the same Rouché proof, including \ensuremath{\delta}=0). Its image is the disk-shaped domain with star-shaped boundary e\^{}-x\_bad/N as in §2. Its area divided by \ensuremath{\pi} is \ensuremath{\int}e\^{}-2x\_bad/N d\ensuremath{\theta}/(2\ensuremath{\pi}). The map \ensuremath{\psi}\_bad(e\^{}-B/N w) has derivative e\^{}\{-(B+k\ensuremath{\delta})/N\} at w=0. Parseval of the derivative/area identity for an injective analytic map gives area divided by \ensuremath{\pi} at least this derivative squared. Consequently
+
+\ensuremath{\int}(e\^{}-2B/N\ensuremath{\mathord{-}}e\^{}-2x\_bad/N) d\ensuremath{\theta}/(2\ensuremath{\pi}) \ensuremath{\le} e\^{}-2B/N(1\ensuremath{\mathord{-}}e\^{}-2k\ensuremath{\delta}/N) \ensuremath{\le}2k\ensuremath{\delta}/N.
+
+For N large (depending only on B,k, not source or \ensuremath{\delta}), all x\_bad/N are small enough that the left integrand is \ensuremath{\ge}(x\_bad\ensuremath{\mathord{-}}B)/N by the mean value theorem. Thus E\_\ensuremath{\theta}(x\_bad\ensuremath{\mathord{-}}B)\ensuremath{\le}2k\ensuremath{\delta}. As x\_total\ensuremath{\le}x\_bad, for x\_total\textgreater2B we have x\_total\ensuremath{\le}2(x\_bad\ensuremath{\mathord{-}}B). Average over offsets and source randomness to conclude
+
+E{[}x\_total 1\_\{x\_total\textgreater2B\}{]} \ensuremath{\le}4k E{[}X\_N 1\_\{X\_N\textgreater J\}{]}. (10)
+
+The left side is independent of offset. Taking limsup N then J\ensuremath{\to}\ensuremath{\infty} using (9) proves the asserted uniform integrability, and in particular tightness. Finite small N are irrelevant for convergence. This is stronger than the unconditional area bound on E min(x,N), which alone would not ensure UI. No bound on original second count power is needed.
+
+\subsubsection{4. Local weak convergence of the source integrand and fixed-shape coefficient measures}
+
+Under the unfolded point coordinate y=N(\ensuremath{\theta}+arg\ensuremath{\lambda})/(2\ensuremath{\pi}) taken modulo N, C's real part at z=e\^{}-x/N+i\ensuremath{\theta} is the average, v\ensuremath{\in}{[}-1,1{]}, of exact periodized Poisson kernels at heights H=x+A+a v. Its kernel per particle is
+
+(1/N)(1\ensuremath{\mathord{-}}e\^{}\{-2H/N\})/\textbar1\ensuremath{\mathord{-}}e\^{}\{-H/N\} e\^{}\{2\ensuremath{\pi}iy/N\}\textbar\textsuperscript{2},
+
+which tends uniformly on compact x\textgreater0 and y to 2H/(H\textsuperscript{2}+4\ensuremath{\pi}\textsuperscript{2} y\textsuperscript{2}). Similarly D\_1 is the average of kernels
+
+(2/N\textsuperscript{2})e\^{}\{-H/N\}e\^{}\{2\ensuremath{\pi}iy/N\}/(1\ensuremath{\mathord{-}}e\^{}\{-H/N\}e\^{}\{2\ensuremath{\pi}iy/N\})\textsuperscript{2},
+
+which tend to 2/(H\ensuremath{\mathord{-}}2\ensuremath{\pi}iy)\textsuperscript{2}. For x in any fixed compact positive interval, both kernels are bounded by C/(1+d(y,0)\textsuperscript{2}), where d is the centered periodic distance in unfolded units; use \textbar1\ensuremath{\mathord{-}}r e\^{}\{i\ensuremath{\gamma}\}\textbar\textsuperscript{2}=(1\ensuremath{\mathord{-}}r)\textsuperscript{2}+4r sin\textsuperscript{2}(\ensuremath{\gamma}/2) and the elementary sine lower bound on \textbar \ensuremath{\gamma}\textbar\ensuremath{\le}\ensuremath{\pi}. The same inverse-square bound applies to the averages in v. Their tails outside \textbar y\textbar\ensuremath{\le}R have uniform expected absolute sum O(1/R) by exact unit intensity, and the supremum over x in that compact obeys the same bound. The limit has unit intensity, so the limit tails do also.
+
+Truncate smoothly in y. On compact x intervals the resulting continuous kernel family is uniformly continuous, and weak point-process convergence implies joint convergence in law of the real field and derivative field as random continuous functions of x (truncate and use a finite x net; the kernel derivative is uniformly bounded there times the random total count in compact y, which is tight by first intensity). Remove the tails by the stated uniform expected inverse-square estimate. This proves joint local-uniform convergence in law of the fields on every compact subinterval of x\textgreater0 to their analogues for \ensuremath{\mu}. The sign of \ensuremath{\theta}'s origin is consistent with the original point process because the original uniform origin is \ensuremath{\mathord{-}}\ensuremath{\theta}.
+
+For almost every limiting \ensuremath{\mu}-configuration these fields are finite and smooth on positive x, by the same locally uniform inverse-square majorant and finite expected sums. The limiting real field P(x) satisfies \textbar P'(x)\textbar\ensuremath{\le}P(x)/x as one sees termwise for the Poisson kernel at effective height H\ensuremath{\ge}x (or passes the finite inequality on compact intervals). Also P(x)/x\ensuremath{\to}0 as x\ensuremath{\to}\ensuremath{\infty}: after division by x each summand tends zero and is dominated by C/(b\textsuperscript{2}+4\ensuremath{\pi}\textsuperscript{2}y\textsuperscript{2}) for x\ensuremath{\ge}b, which is summable almost surely under intensity one. There is a unique finite solution of x=b+kP(x), by the same strictly upwards root argument; its derivative there is positive. Tightness from (10) and the local-uniform field convergence now imply convergence in law of x\_N and the value of the derivative field there, to those at this unique solution. One formal route: on every continuous-field convergent subsequence use a Skorokhod coupling on the countable compact intervals, then roots lie between fixed bracketing points with opposite signs near the unique limit root; uniqueness at finite N rules out another root. Evaluations of the derivative converge by local uniform convergence. The integrand in (8) thus converges in law. Its bound x/b and UI from (10) yield convergence of its expectation.
+
+Therefore for each fixed k,a and each b\textgreater0 the left side of (8) converges to a quantity determined ONLY by \ensuremath{\mu},k,a,b,A. Put \ensuremath{\rho}\_\{N,k,a\}=\ensuremath{\sum}\_\{p\ensuremath{\ge}1\}\textbar b\_p(k,a)\textbar\textsuperscript{2}\ensuremath{\delta}\_\{p/N\}. These positive locally finite measures have convergent Laplace tests at every b\textgreater0. To check uniqueness and compact test convergence without assuming no atoms, fix b\_0\textgreater0 and weight them by e\^{}-2b\_0 t. Their total masses are bounded, and mass beyond t\ensuremath{\ge}R is at most e\^{}-b\_0R times the uniformly bounded Laplace at b\_0/2. Hence they are tight finite measures on {[}0,\ensuremath{\infty}), and any limit has the same Laplace transform by the preceding results (including its total mass). Uniqueness of Laplace transforms of finite measures gives convergence of all bounded continuous tests after weighting, hence compact continuous tests of \ensuremath{\rho} itself. No limit density or atomlessness is required.
+
+\subsubsection{5. Unfreeze the actual moving radial shape and pass the positive diagonal at one fixed s}
+
+Cover {[}u\_0,u\_1{]} by O(1/\ensuremath{\varepsilon}) short intervals with a smooth nonnegative partition \ensuremath{\chi}\_j of unity (restricted to the band), each supported where \textbar kt\ensuremath{\mathord{-}}a\_j\textbar\ensuremath{\le}\ensuremath{\varepsilon}, for real a\_j\ensuremath{\in}{[}ku\_0,ku\_1{]}. By the uniform band-vector derivative bound from §1 and elementary Cauchy-Schwarz in integration of each component,
+
+\ensuremath{\sum}\_\{p\ensuremath{\in}I\} \ensuremath{\chi}\_j(p/N)\textbar b\_p(k,a\_p)\ensuremath{\mathord{-}}b\_p(k,a\_j)\textbar\textsuperscript{2} \ensuremath{\le} \ensuremath{\varepsilon} \ensuremath{\int}\_\{a\_j\ensuremath{\mathord{-}}\ensuremath{\varepsilon}\}\^{}\{a\_j+\ensuremath{\varepsilon}\} \ensuremath{\sum}\_\{p\ensuremath{\in}I\}\textbar\ensuremath{\partial}\_a b\_p(k,a)\textbar\textsuperscript{2} da \ensuremath{\le} C \ensuremath{\varepsilon}\textsuperscript{2}.
+
+At endpoints integrate only over {[}ku\_0,ku\_1{]}; bounds hold uniformly. Summing j gives O(\ensuremath{\varepsilon}) total squared error. The moving vector has bounded norm by the prior subordination cap; the resultant frozen vector with weights has bounded norm by the triangle inequality in the product Hilbert sum indexed by (p,j) and the error estimate. Thus replacing \textbar b\_p(k,a\_p)\textbar\textsuperscript{2} by the partition-weighted frozen coefficients incurs O(\ensuremath{\surd}\ensuremath{\varepsilon}) error in any uniformly bounded weighted sum, by Cauchy-Schwarz for difference of squares. This is the actual p-dependent radial shape, not an assumed frozen-height approximation.
+
+In the N\^{}-2 positive part of (2) the additional weight is w(t)e\^{}\{2At\}/{[}4N\textsuperscript{2} sinh\textsuperscript{2}(kt/N){]}, t=p/N. Uniformly on the compact band it converges to w(t)e\^{}\{2At\}/(4k\textsuperscript{2}t\textsuperscript{2}), bounded and continuous there. For each frozen a\_j, §4 gives convergence of the corresponding compact continuous weight times \ensuremath{\chi}\_j against \ensuremath{\rho}\_\{N,k,a\_j\}, to a limit determined by \ensuremath{\mu}. For w extended by zero outside its support, these are legitimate compact continuous tests; no discontinuous cutoff at a possibly atomic spectral-measure edge is needed. The O(\ensuremath{\surd}\ensuremath{\varepsilon}) freeze error is uniform N and same for both sequences; taking \ensuremath{\varepsilon}\ensuremath{\to}0 proves convergence of the actual positive moving diagonal to a common limit. In particular the sequence of limits of frozen approximations is Cauchy by the same error bound. This establishes pointwise positive compact-band convergence, rather than only a time integral or an a.e. time statement.
+
+\subsubsection{6. Negative/survival part and final conclusion}
+
+For each a\textgreater0, \ensuremath{\nu}\_\{N,a\} has weak limit determined by \ensuremath{\mu}. Indeed its Laplace at parameter 2b is the exact positive ratio Z\_N(a,b) for b\textgreater a (bounded physical product of sine ratios), which tends by original weak law and uniform inverse-square tails under first intensity. Tightness follows from exact mean one; uniqueness of Laplace transforms on b\textgreater a determines its limit \ensuremath{\nu}\_a. For b\textless a the exact self-inversive symmetry Z\_N(a,b)=Z\_N(b,a) gives the limit as the same bounded ratio with swapped heights. The limiting degree probability has mean exactly one: for b\ensuremath{\downarrow}0, use the swapped product expression
+
+Z\_\ensuremath{\mu}(b,a)=E\_\ensuremath{\mu} \ensuremath{\prod}\_\{y\ensuremath{\in}\ensuremath{\xi}\} {[}(a\ensuremath{\mathord{-}}b)\textsuperscript{2}+4\ensuremath{\pi}\textsuperscript{2}y\textsuperscript{2}{]}/{[}(a+b)\textsuperscript{2}+4\ensuremath{\pi}\textsuperscript{2}y\textsuperscript{2}{]}.
+
+For b\textless a/2 its negative log divided by b tends to \ensuremath{\sum}\_y 4a/(a\textsuperscript{2}+4\ensuremath{\pi}\textsuperscript{2}y\textsuperscript{2}) and is bounded by a fixed-a multiple of \ensuremath{\sum}\_y(1+y\textsuperscript{2})\^{}\ensuremath{\mathord{-}}1, integrable by intensity one. The latter sum has expected limiting value \ensuremath{\int}4a/(a\textsuperscript{2}+4\ensuremath{\pi}\textsuperscript{2}y\textsuperscript{2})dy=2. Dominated convergence using (1\ensuremath{\mathord{-}}e\^{}-v)\ensuremath{\le}v shows {[}1\ensuremath{\mathord{-}}Z\_\ensuremath{\mu}(b,a){]}/(2b)\ensuremath{\to}1; by the Laplace derivative characterization this equals E\_\{\ensuremath{\nu}\_a\}Y. Thus exact first means converge and \ensuremath{\nu}\_\{N,a\}\ensuremath{\to}\ensuremath{\nu}\_a in first-moment Wasserstein topology. The target a\ensuremath{\mapsto}\ensuremath{\nu}\_a is continuous in that topology: compare bounded positive ratio Laplaces at b larger than the supremum of any compact a-range, then use exact limiting mean one. More directly, take any a\_n\ensuremath{\to}a\textgreater0, tightness from mean and dominated positive-product continuity at every fixed b\textgreater a\_n,a eventually, so weak convergence and then W\textsubscript{1} convergence follow.
+
+The stop-loss functions S\_N(a,t)=E\_\{\ensuremath{\nu}\_\{N,a\}\}(Y\ensuremath{\mathord{-}}t)\_+ are 1-Lipschitz in t and nonincreasing in a by the exact established model-space radial projection flux / convex-order contraction. For random input spectra take expectations of that finite identity or monotonicity (equivalently use their average \ensuremath{\nu}). Laplace/area and coefficient measures in §§4--7 are likewise averaged over the initial spectra. Pointwise first-moment convergence for all a,t, plus the continuous limiting stop-loss in (a,t), gives uniform convergence on compact positive a,t rectangles by finite grids: bracket a by nearby mesh values using monotonicity, and t by Lipschitz continuity. Therefore a=kp/N moving survival values converge uniformly in the compact band. Since E min(t,Y)=1\ensuremath{\mathord{-}}E(Y\ensuremath{\mathord{-}}t)\_+ for exact mean one, the negative/survival term of (2) converges under the ordinary N\^{}-1 Riemann sum to the same compact-band integral determined by \ensuremath{\mu}. Together with §5 this proves (1).
+
+For \ensuremath{\mu}=Sine\textsubscript{2} the comparison to Haar is valid since the finite Haar rooted processes converge weakly to Sine\textsubscript{2} with exact intensity and Haar is stationary under independent unitary Brownian multiplication. E\textbar Tr Haar\^{}p\textbar\textsuperscript{2}=min(p,N) gives the pointwise heated reference by Riemann sum. The entire result applies also to the actual deterministic native family \textbf{if} its original weak Sine\textsubscript{2} is proved; or via the fixed-positive-time retrospective theorem if such a heated weak law is proved. No native weak law, pair UI or literal unheated canonical signed cancellation is established by this conditional result.
+
+\textbf{Trust limits.} The exact finite character grouping, model-space flux and vector subordination bound are independently audited prior inputs. The new proof is the local source-coordinate Parseval/Jacobian identity with the bad-source area UI argument, followed by legitimate moving-shape freezing. It has no need for a uniform bound on the unheated absolute Hilbert-transform phase, no atomlessness assumption on fixed-shape coefficient measures, and no exchange of N with vanishing microscopic heat s.
+
+\subsubsection{7. Critical low-clock extension: all intensity-preserving laws, no hidden weighted mass at zero}
+
+The conclusion in fact holds for all continuous real w on (0,\ensuremath{\infty}) with bounded upper support and \textbar w(t)\textbar\ensuremath{\le}C t as t\ensuremath{\downarrow}0. This needs an additional mass identity at the source boundary and its general large-height limit, not just the unconditional weighted cap or convergence of Laplace tests on positive t. We supply these details because a hidden near-zero mass would otherwise invalidate the critical weight.
+
+\paragraph{7.1 Source boundary and the complete weighted coefficient mass}
+
+For real a in a compact subinterval of \textbar a\textbar\textless A containing 0, write h\_0=A\ensuremath{\mathord{-}}\textbar a\textbar\textgreater0. The source C\_a is smoothed by at least h\_0 and extends with positive real part to \textbar z\textbar\textless e\^{}\{h\_0/N\}. In (5) improve the component derivative bound by its smoothing height and positivity: for x\ensuremath{\ge}0 each H\_\{A+a v\} has
+
+\textbar z H'\_\{A+a v\}(z)/N\textbar{} \ensuremath{\le} Re H\_\{A+a v\}(z)/(x+A+a v),
+
+and averaging gives \textbar D\_1\textbar\ensuremath{\le}Re C/(x+h\_0). Thus (4) at b=0 has unique positive root x\_0(\ensuremath{\theta}), with derivative 1+k Re D\_1\ensuremath{\ge}h\_0/(x+h\_0)\textgreater0 there. The zero-root case only occurs for zero source at finite N, not the full source of mass1. The limiting process may have an empty ergodic component; there x\_0=0, with one-sided root stability since the limiting f(x)=x is positive for every x\textgreater0. The implicit boundary parametrization and source-angle change are valid, by the same univalence/root argument as §2 (and analytic inverse extends through each boundary point because \textbar z\textbar\textless1 and denominator nonzero). The UI proof §3 works at b=0: good source height at least h\_0 bounds its Poisson field uniformly by C\_\{h\_0\}J, so use B=k C\_\{h\_0\}J\textgreater0 for the bad-only comparison. Local weak convergence of x\_0 follows by §4 on compact x intervals including 0 (effective smoothing h\_0\textgreater0), the unique root argument, and tightness; no derivative integrability at b=0 is assumed. Consequently E x\_\{N,0\}\ensuremath{\to}E\_\ensuremath{\mu} x\_0.
+
+There is an exact finite-N total weighted mass identity, stronger than an asymptotic area-minus-boundary Dirichlet estimate. At b\textgreater0 set d=1+k Re D\_1\textgreater0. The angle Jacobian (6) rewrites exactly as
+
+J=2\ensuremath{\mathord{-}}1/d+k\textsuperscript{2}\textbar D\_1\textbar\textsuperscript{2}/d.
+
+Its angular integral is 1. Differentiating (4) at fixed source angle gives \ensuremath{\partial}\_b x=1/d.~Consequently the Laplace energy in (8) is E\_\ensuremath{\theta} \ensuremath{\partial}\_b x\ensuremath{\mathord{-}}1. For fixed N and source, x\_\{N,b\}\ensuremath{\downarrow}x\_\{N,0\} as b\ensuremath{\downarrow}0 by smoothing and unique roots, and x\_\{N,b\}\ensuremath{\mathord{-}}b\ensuremath{\to}k uniformly in \ensuremath{\theta} as b\ensuremath{\to}\ensuremath{\infty} because the source radius is \ensuremath{\le}e\^{}-b/N and C(0)=1. Integrate the nonnegative Laplace energy in b; Tonelli then gives the EXACT identity
+
+\ensuremath{\sum}\_\{p\ensuremath{\ge}1\} \textbar b\_p(k,a)\textbar\textsuperscript{2}/(p/N)=2\ensuremath{\int}\_0\^{}\ensuremath{\infty} \ensuremath{\sum}\_\{p\ensuremath{\ge}1\}\textbar b\_p(k,a)\textbar\textsuperscript{2}e\^{}-2bp/N db =2k\ensuremath{\mathord{-}}2E\_\ensuremath{\theta} x\_\{N,0\}. (11)
+
+By UI and local weak convergence at b=0 proved above, the right side tends to 2k\ensuremath{\mathord{-}}2E\_\ensuremath{\mu} x\_0. For random sources take expectation; 0\ensuremath{\le}2k\ensuremath{\mathord{-}}2E\_\ensuremath{\theta} x\_\{N,0\}\ensuremath{\le}2k by the identity, so no additional integrability is needed. This is the complete weighted mass, not a local Laplace test.
+
+\paragraph{7.2 Every unit of this mass is accounted for at positive finite clock}
+
+Let F\_\ensuremath{\mu}(b) denote the limiting Laplace energy in (8) and let \ensuremath{\rho}\_\ensuremath{\mu} be the limiting coefficient measure on {[}0,\ensuremath{\infty}) from §4 (suppressing fixed k,a,A in notation). A further exact identity identifies its integral over all heights. By the same local field convergence and UI using \ensuremath{\partial}\_b x\ensuremath{\le}x/b, the limit of the finite identity in §7.1 is
+
+F\_\ensuremath{\mu}(b)=E\_\ensuremath{\mu} \ensuremath{\partial}\_b x\_b\ensuremath{\mathord{-}}1. (12)
+
+The continuum roots x\_b were identified in §4. For a fixed local configuration their slopes are strictly positive, by the limiting derivative bound and implicit theorem, so x\_b increases with b. For b ranging over a compact positive interval {[}B\_1,B\_2{]}, \ensuremath{\partial}\_b x\_b\ensuremath{\le}x\_\{B\_2\}/B\_1 integrable by §3. Hence integrating (12) legitimately gives
+
+\ensuremath{\int}\_\{B\_1\}\^{}\{B\_2\} F\_\ensuremath{\mu}(b) db=E x\_\{B\_2\}\ensuremath{\mathord{-}}E x\_\{B\_1\}\ensuremath{\mathord{-}}(B\_2\ensuremath{\mathord{-}}B\_1). (13)
+
+We have x\_b\ensuremath{\downarrow}x\_0 as b\ensuremath{\downarrow}0 by unique smooth roots (positive smoothing h\_0), and dominated x\_b\ensuremath{\le}x\_1 for b\ensuremath{\le}1 gives E x\_b\ensuremath{\to}E x\_0.
+
+As b\ensuremath{\to}\ensuremath{\infty} a different argument is needed; do not assume \ensuremath{\mu} is ergodic. By the pointwise ergodic theorem applied to the stationary integer-shift sequence of unit-bin counts, both forward and reverse Cesàro averages tend almost surely to the same integrable conditional intensity I with E I=1. In particular for almost every configuration n({[}-L,L{]})/(2L)\ensuremath{\to}I and this ratio has a finite sample-dependent bound for all L\ensuremath{\ge}1. For the even Poisson kernel P\_h(y)=2h/(h\textsuperscript{2}+4\ensuremath{\pi}\textsuperscript{2}y\textsuperscript{2}), integration against this cumulative count shows its broad sum tends I as h\ensuremath{\to}\ensuremath{\infty}: after scaling y by h, cumulative counts /h tend 2I times the scaled radius on each positive radius, and integration by parts against the decreasing radial kernel gives dominated convergence using the sample linear growth bound (equivalently, first truncate the scaled radius then bound its 1/r\textsuperscript{2} tail by the same growth). Any finite offset in h has no effect; the same convergence holds for the average over h=x+A+a v, uniformly v\ensuremath{\in}{[}-1,1{]}. Thus the limiting source P(x)\ensuremath{\to}I as x\ensuremath{\to}\ensuremath{\infty}, and x\_b\ensuremath{\mathord{-}}b=kP(x\_b)\ensuremath{\to}kI almost surely since x\_b\ensuremath{\ge}b.
+
+At every finite N the full-source map at output radius e\^{}-b/N has derivative e\^{}\{-(b+k)/N\}; hence E e\^{}-2x\_\{N,b\}/N\ensuremath{\ge}e\^{}-2(b+k)/N by area. The uniform x\_\{N,b\}\ensuremath{\le}b+k+\ensuremath{\surd}(2kN) and UI §3 give in the limit E x\_b\ensuremath{\le}b+k for each fixed b. Together with the nonnegative x\_b\ensuremath{\mathord{-}}b and the almost sure large-b limit having expectation k, Fatou implies liminf\_\{b\ensuremath{\to}\ensuremath{\infty}\}E(x\_b\ensuremath{\mathord{-}}b)\ensuremath{\ge}k, and the area bound gives the opposite limsup. This proves E x\_b\ensuremath{\mathord{-}}b\ensuremath{\to}k, not just convergence in probability.
+
+Taking B\_1\ensuremath{\downarrow}0 then B\_2\ensuremath{\to}\ensuremath{\infty} in (13) (the energies are nonnegative) yields
+
+2\ensuremath{\int}\_0\^{}\ensuremath{\infty} F\_\ensuremath{\mu}(b) db = 2k\ensuremath{\mathord{-}}2E\_\ensuremath{\mu} x\_0. (14)
+
+But F\_\ensuremath{\mu}(b)=\ensuremath{\int}e\^{}-2bt d\ensuremath{\rho}\_\ensuremath{\mu}(t) by §4. Tonelli and (14) imply \ensuremath{\rho}\_\ensuremath{\mu}(\{0\})=0, and \ensuremath{\int}\_\{t\textgreater0\}t\^{}-1 d\ensuremath{\rho}\_\ensuremath{\mu}(t) equals exactly the right side of (14). Comparing with (11), we see \textbf{all} of the limiting weighted mass is accounted for at strictly positive finite t. Indeed \ensuremath{\lambda}\_N(dt)=t\^{}-1\ensuremath{\rho}\_N(dt) on t\textgreater0 converges vaguely there by §4 and its total masses converge to the total mass of that vague limit. Positivity gives no lost mass at either endpoint: approximate the limiting total mass by a compact interior test between 0 and 1, use vague convergence and the total mass bound, then enlarge that compact. In particular
+
+lim\_\{\ensuremath{\eta}\ensuremath{\downarrow}0\} limsup\_N \ensuremath{\sum}\_\{1\ensuremath{\le}p\ensuremath{\le}\ensuremath{\eta}N\}\textbar b\_p(k,a)\textbar\textsuperscript{2}/(p/N)=0. (15)
+
+This works for ANY stationary intensity-preserving weak limit; an ergodic Sine\textsubscript{2} hypothesis was never needed for the near-zero endpoint. If intensity were lost, Fatou's terminal expectation and the bad-source UI argument would not have these strengths.
+
+\paragraph{7.3 Moving shape at zero and the critical weight}
+
+For the extension of (1), choose A as before and use frozen a=0 near the endpoint. The prior positive weighted bound from the univalent cap is \ensuremath{\sum}\_\{p\ensuremath{\ge}1\}\textbar b\_p(k,a)\textbar\textsuperscript{2}/(p/N)\ensuremath{\le}C\_k for ALL complex a in \textbar Re a\textbar\textless A. Apply the vector Cauchy formula to this weighted \ensuremath{\ell}\textsuperscript{2} norm on finite coefficient truncations, uniformly in N and cutoff, and then pass by monotone convergence. This gives a uniform weighted derivative norm for real a\ensuremath{\in}{[}0,\ensuremath{\eta}k{]} when \ensuremath{\eta} small and A fixed. Exactly as in §5, now without a partition, for p\ensuremath{\le}\ensuremath{\eta}N, a\_p=kp/N,
+
+\ensuremath{\sum}\_\{1\ensuremath{\le}p\ensuremath{\le}\ensuremath{\eta}N\} \textbar b\_p(k,a\_p)\ensuremath{\mathord{-}}b\_p(k,0)\textbar\textsuperscript{2}/(p/N) \ensuremath{\le} (k\ensuremath{\eta}) \ensuremath{\int}\_0\^{}\{k\ensuremath{\eta}\} \ensuremath{\sum}\_\{p\ensuremath{\ge}1\}\textbar\ensuremath{\partial}\_a b\_p(k,a)\textbar\textsuperscript{2}/(p/N) da \ensuremath{\le} C\ensuremath{\eta}\textsuperscript{2}.
+
+Using (15) at a=0 and the triangle inequality, the actual moving coefficients have no weighted mass near zero either. The recovery factor e\^{}\{A p/N\} is uniformly bounded there. For \textbar w(t)\textbar\ensuremath{\le}C t near zero, their positive diagonal contribution below \ensuremath{\eta} in (2), after normalization N\^{}-2, is bounded by a fixed constant times this weighted mass (use N\textsuperscript{2}sinh\textsuperscript{2}(kt/N)\ensuremath{\ge}k\textsuperscript{2}t\textsuperscript{2}). Hence it tends uniformly to zero in limsup N then \ensuremath{\eta}\ensuremath{\downarrow}0. The survival part below \ensuremath{\eta} is bounded by N\^{}-1\ensuremath{\sum}\_\{p\ensuremath{\le}\ensuremath{\eta}N\}\textbar w(t)\textbar min(t,1)=O(\ensuremath{\eta}\textsuperscript{3}) directly. Truncate w near zero by continuous cutoffs and apply (1) on compact-away-zero support; then remove cutoff by these bounds. No continuity of w(t)/t at t=0 is required. This completes the stated stronger pointwise theorem with critical linear low-clock weight.
+
+The extension does not cover nonvanishing weights at zero. In such tests spatially broad fluctuations and hidden low-frequency mass can alter the answer even under weak local intensity-preserving convergence. No unrestricted Poisson count-second-moment or unheated pair UI inference is made.
+
+\textbf{Classical credit.} The univalent multiplicative Brownian subordination domain and its radial boundary geometry are classical, not claimed novel here; see Ping Zhong, *On the free convolution with a free multiplicative analogue of the normal distribution*, arXiv:1211.3160v3, Theorem 3.2 (printed p.~6) and Theorem 3.8, https://arxiv.org/pdf/1211.3160. The domain/angle calculations were also proved directly above for this finite positive source. The scoped contribution is the exact finite heat-character coefficient/energy application, local weak-intensity transfer and complete weighted endpoint identity, not a priority claim on the classical subordination map itself.
+
+
+% exact source 11fb553165fcfeb115acc5db1f6c336c0626aca499d671e83d57f4d6cdad61c6
+\noindent\textbf{Exact audited companion proof.} \BgsSource{mathematics/fixed-map/exact_low_clock_subordinate_variance_criterion.md}{Proof source.}\par
+\subsection{Exact all-low-frequency failure criterion for heated pair energy and an original Poisson sufficient condition}
+
+\textbf{Companion, same theorem family.} Arbitrary deterministic or random spectra with actual circular Dyson heat at one fixed microscopic s\textgreater0; no original weak-law hypothesis for this criterion. It characterizes possible nonvanishing ordinary low-clock energy not covered by the critical w(t)=O(t) continuity theorem. Original broad Poisson variance vanishing is a substantive sufficient condition, not implied by first-density L\textsuperscript{1} or original weak Sine\textsubscript{2} alone, and not known for the literal fixed map.
+
+Put k=2\ensuremath{\pi}\textsuperscript{2}s, t\_p=p/N, and fix any A\textgreater k (for low clock p/N\ensuremath{\le}\ensuremath{\eta}\ensuremath{\le}1). Use the exact finite heat identity (2) and b\_p(k,a) of the main pointwise continuity proof, C\_a the averaged Herglotz source. Define
+
+E\_N(\ensuremath{\eta})=N\^{}-2 \ensuremath{\sum}\_\{1\ensuremath{\le}p\ensuremath{\le}\ensuremath{\eta}N\} E\textbar Tr(B\_\{4\ensuremath{\pi}\textsuperscript{2}s/N\}U\_N)\^{}p\textbar\textsuperscript{2}.
+
+All expectations below average any initial spectral randomness as well. Let C\_0=H\_A and \ensuremath{\psi}\_0 be the fixed-shape univalent subordination map, G\_N=C\_0(\ensuremath{\psi}\_0)=1+\ensuremath{\sum}\_\{p\ensuremath{\ge}1\}g\_p w\^{}p.~Lagrange gives b\_p(k,0)=\ensuremath{\mathord{-}}k t\_p g\_p.~Define low subordinate mass and broad subordinate real variance
+
+Q\_N(\ensuremath{\eta})=E \ensuremath{\sum}\_\{1\ensuremath{\le}p\ensuremath{\le}\ensuremath{\eta}N\}\textbar g\_p\textbar\textsuperscript{2}, W\_N(b)=E\ensuremath{\int}{[}Re G\_N(e\^{}-b/N e\^{}\{i\ensuremath{\varphi}\})\ensuremath{\mathord{-}}1{]}\textsuperscript{2}d\ensuremath{\varphi}/(2\ensuremath{\pi}) =(1/2) E \ensuremath{\sum}\_\{p\ensuremath{\ge}1\}\textbar g\_p\textbar\textsuperscript{2}e\^{}-2bt\_p.~(1)
+
+The 1/2 factor is exact for an analytic function's nonconstant Fourier modes: its real part has half the positive coefficient plus its negative reflected conjugate. We have the equivalence
+
+lim\_\{\ensuremath{\eta}\ensuremath{\downarrow}0\}limsup\_N E\_N(\ensuremath{\eta})=0 \ensuremath{\Leftrightarrow} lim\_\{\ensuremath{\eta}\ensuremath{\downarrow}0\}limsup\_N Q\_N(\ensuremath{\eta})=0 \ensuremath{\Leftrightarrow} lim\_\{b\ensuremath{\to}\ensuremath{\infty}\}limsup\_N W\_N(b)=0. (2)
+
+The statement also identifies the failure mode quantitatively in terms of hidden low subordinate variance rather than making an a.e.-time assertion.
+
+\paragraph{Exact moving-shape error at the stronger low-clock norm}
+
+The complete holomorphic subordination bound gives \ensuremath{\sum}\textbar b\_p(k,a)\textbar\textsuperscript{2}/t\_p\ensuremath{\le}C over all complex a with \textbar Re a\textbar\textless A. By vector Cauchy, \ensuremath{\sum}\textbar\ensuremath{\partial}\_a b\_p(k,a)\textbar\textsuperscript{2}/t\_p\ensuremath{\le}C' uniformly on real {[}0,k\ensuremath{\eta}{]} for \ensuremath{\eta} small (apply to finite truncations and then let the cutoff grow). The separate component fundamental theorem, integrating a from 0 to a\_p=kt\_p, yields
+
+\ensuremath{\sum}\_\{p\ensuremath{\le}\ensuremath{\eta}N\} \textbar b\_p(k,a\_p)\ensuremath{\mathord{-}}b\_p(k,0)\textbar\textsuperscript{2}/t\_p\textsuperscript{2} \ensuremath{\le} \ensuremath{\sum}\_\{p\ensuremath{\le}\ensuremath{\eta}N\} (k/t\_p) \ensuremath{\int}\_0\^{}\{kt\_p\} \textbar\ensuremath{\partial}\_a b\_p(k,a)\textbar\textsuperscript{2} da \ensuremath{\le} k \ensuremath{\int}\_0\^{}\{k\ensuremath{\eta}\} \ensuremath{\sum}\_\{p\ensuremath{\ge}1\}\textbar\ensuremath{\partial}\_a b\_p(k,a)\textbar\textsuperscript{2}/t\_p da = O(\ensuremath{\eta}). (3)
+
+Uniform N and all spectra; no original moment bound. For the actual positive low-clock energy, square-root coefficients are
+
+\ensuremath{\beta}\_p(a\_p)/(2N sinh(kt\_p/N)) = unit-phase \ensuremath{\cdot} e\^{}\{A t\_p\} {[}kt\_p/(N sinh(kt\_p/N)){]} b\_p(k,a\_p)/(2 k t\_p).
+
+The bracketed real radial factor times e\^{}\{A t\_p\} lies between 1\ensuremath{\mathord{-}}C\ensuremath{\eta} and 1+C\ensuremath{\eta} uniformly on 0\textless t\_p\ensuremath{\le}\ensuremath{\eta} for small \ensuremath{\eta} and all N. The survival part of (2) has low-clock normalized sum \ensuremath{\le}N\^{}-1 \ensuremath{\sum}\_\{p\ensuremath{\le}\ensuremath{\eta}N\} t\_p=O(\ensuremath{\eta}\textsuperscript{2}) (empty bands omitted; for nonempty ones 1/N\ensuremath{\le}\ensuremath{\eta}). Hence by triangle inequality in \ensuremath{\ell}\textsuperscript{2} over p and initial randomness, for a constant independent of N,\ensuremath{\eta},
+
+(1\ensuremath{\mathord{-}}C\ensuremath{\eta})(1/2) Q\_N(\ensuremath{\eta})\^{}\{1/2\}\ensuremath{\mathord{-}}C\ensuremath{\surd}\ensuremath{\eta} \ensuremath{\le} E\_N(\ensuremath{\eta})\^{}\{1/2\} \ensuremath{\le} (1+C\ensuremath{\eta})(1/2) Q\_N(\ensuremath{\eta})\^{}\{1/2\}+C\ensuremath{\surd}\ensuremath{\eta}. (4)
+
+The extra square root of the survival O(\ensuremath{\eta}\textsuperscript{2}) is absorbed in C\ensuremath{\surd}\ensuremath{\eta}. This proves first equivalence in (2), and controls the discrepancy of the square roots even if the low masses themselves are large. It does NOT assert uniform O(\ensuremath{\surd}\ensuremath{\eta}) difference of un-squared energies without a bound on those energies.
+
+\paragraph{Broad variance and a sufficient unheated low-frequency condition}
+
+The weighted cap gives \ensuremath{\sum}\textbar g\_p\textbar\textsuperscript{2} t\_p\ensuremath{\le}C/k\textsuperscript{2} (since b\_p=\ensuremath{\mathord{-}}k t\_p g\_p), hence for every \ensuremath{\eta}\textgreater0,b\textgreater0
+
+\ensuremath{\sum}\_\{t\_p\textgreater \ensuremath{\eta}\}\textbar g\_p\textbar\textsuperscript{2}e\^{}-2bt\_p \ensuremath{\le} (C/k\textsuperscript{2})e\^{}-2b\ensuremath{\eta}/\ensuremath{\eta}.
+
+On t\_p\ensuremath{\le}\ensuremath{\eta} the exponential is at least e\^{}-2b\ensuremath{\eta} and at most one. These two inequalities and (1) prove the second equivalence in (2): if Q low mass vanishes as \ensuremath{\eta}\ensuremath{\downarrow}0, first choose \ensuremath{\eta} small then b large; in the other direction for fixed b bound Q\_N(\ensuremath{\eta})\ensuremath{\le}2e\^{}\{2b\ensuremath{\eta}\}W\_N(b), then \ensuremath{\eta}\ensuremath{\downarrow}0 and b\ensuremath{\to}\ensuremath{\infty}. All limsups are over the same sequence.
+
+Moreover \ensuremath{\eta}\_b(w)=e\^{}\{b/N\}\ensuremath{\psi}\_0(e\^{}-b/N w) is an analytic self-map of the unit disk fixing 0, by \textbar \ensuremath{\psi}\_0(z)\textbar\ensuremath{\le}\textbar z\textbar. Then
+
+G\_N(e\^{}-b/N w)=C\_0(e\^{}-b/N \ensuremath{\eta}\_b(w)).
+
+Littlewood's classical H\textsuperscript{2} subordination inequality for analytic self-map fixing 0, applied to C\_0(e\^{}-b/N w)\ensuremath{\mathord{-}}1, implies
+
+W\_N(b) \ensuremath{\le} (1/2) E\ensuremath{\int}\textbar C\_0(e\^{}-b/N e\^{}\{i\ensuremath{\theta}\})\ensuremath{\mathord{-}}1\textbar\textsuperscript{2}d\ensuremath{\theta}/(2\ensuremath{\pi}) = (2/N\textsuperscript{2}) \ensuremath{\sum}\_\{d\ensuremath{\ge}1\} e\^{}-2(A+b)d/N E\textbar Tr U\_N\^{}d\textbar\textsuperscript{2}. (5)
+
+For clarity the inequality follows directly by taking the harmonic Poisson majorant of the squared modulus of the outer analytic function on the closed unit disk (it extends beyond that boundary for this positive damping); compose that harmonic majorant with \ensuremath{\eta}\_b, which is still harmonic, apply the mean-value property on subdisks and let their radii increase to 1. This is the ordinary classical subordination theorem, not a new Herglotz inequality. The final Fourier expression follows from C\_0=H\_A and coefficient 2p\_d e\^{}\{-(A+b)d/N\}/N. Its value is exactly the variance of the original uniformly rooted Poisson-smoothed density at height A+b (mean one).
+
+Consequently the substantive original broad condition
+
+lim\_\{B\ensuremath{\to}\ensuremath{\infty}\} limsup\_N (2/N\textsuperscript{2}) \ensuremath{\sum}\_\{d\ensuremath{\ge}1\}e\^{}-2Bd/N E\textbar Tr U\_N\^{}d\textbar\textsuperscript{2} =0 (6)
+
+suffices for vanishing full low-clock energy after this fixed positive microscopic heat. It concerns a SECOND moment, much stronger than convergence in L\textsuperscript{1} of the broad source density to its mean or mere preservation of intensity. No such condition is asserted unconditionally for the actual native map. Neither a converse to (5)/(6) nor time-zero pair UI is claimed. In conjunction with the main theorem, if original weak Sine\textsubscript{2} AND (6) hold, every bounded continuous compact-upper-support weight (even nonvanishing at zero) has the pointwise heated CUE value: first truncate near zero and use weak\ensuremath{\to}pair transfer away, then use (2),(5),(6) and the elementary Haar low-clock estimate. This additional hypothesis is not needed for weights w=O(t) at zero, already covered by the stronger main theorem without it.
+
+
+% exact source 317e484ae5dcfecb4fabeec0d2925640876d4525d3bde577ce79e00acff81bde
+\noindent\textbf{BGS-TRACE-2601.} \BgsSource{mathematics/fixed-map/native_primitive_subordination_multiplier_pair_transfer.md}{Proof source.}\par
+\subsection{Univalent analytic-multiplier stability and direct primitive-zeta evaluation formula for actual heated canonical bands}
+
+\textbf{Native scope.} Literal fixed map on the canonical odd tower N=41\^{}n, unchanged \ensuremath{\tau}=10\^{}-80 and zero character. Uses actual corrected prequantum band TRACE765, exact strictly primitive determinant TRACE1128/1132, native short-trace arc cap TRACE113, exact finite heated Blaschke pair formula and new dimension-free moving subordination band bound (SHA 356d69d0\ldots). The theorem replaces the entire linear-clock positive-time heated compact-band pair expression by explicit coefficients of the actual strictly primitive orbit zeta, with additive O(1/log N+N\^{}-\ensuremath{\kappa}) error, without extracting zeta zeros, count UI or weak-law assumptions. This is a new stable analytic source identity, not an evaluation of those primitive coefficients or proof of J\textsubscript{2}/Sine\textsubscript{2}.
+
+\subsubsection{1. Multiplier-stable moving subordination coefficient bound}
+
+Inherit the normalized positive-real Herglotz source C\_a(z) on \textbar z\textbar\textless1, analytic in the complex shape parameter a in a strip, and the univalent subordination mechanism of the prior dimension-free cap. For k in a fixed positive bounded interval, set F\_a(z)=exp(\ensuremath{\mathord{-}}k C\_a(z)/N), \ensuremath{\psi}\_a(w)=w F\_a(\ensuremath{\psi}\_a(w)), and L\_a(w)=log(\ensuremath{\psi}\_a(w)/w), with the analytic origin value. The prior theorem proves \ensuremath{\psi}\_a is an injective self-map, C\_a(0)=1, and
+
+\ensuremath{\sum}\_\{j\ensuremath{\ge}1\} j \textbar{[}w\^{}j{]}L\_a\textbar\textsuperscript{2} \ensuremath{\le} C/N, (1)
+
+uniformly over all such normalized Herglotz functions (including complex shapes since their real parts remain positive).
+
+Let g\_a(z) be any jointly holomorphic multiplier on the disk and on a fixed complex neighborhood of the bounded real shape interval, with uniform supnorm \ensuremath{\le}\ensuremath{\varepsilon} there. Define
+
+b\_p\^{}g(k,a)={[}z\^{}p{]} g\_a(z) exp{[}\ensuremath{\mathord{-}}(kp/N) C\_a(z){]} . (2)
+
+For fixed a the local analytic substitution w=z/F\_a(z) (inverse \ensuremath{\psi}\_a near zero, since F\_a(0)\ensuremath{\ne}0) gives by Cauchy's coefficient formula
+
+b\_p\^{}g(k,a)={[}w\^{}p{]} g\_a(\ensuremath{\psi}\_a(w)) \ensuremath{\cdot} (w \ensuremath{\psi}\_a\textquotesingle(w)/\ensuremath{\psi}\_a(w))\\
+={[}w\^{}p{]} g\_a(\ensuremath{\psi}\_a(w)) (1+w L\_a\textquotesingle(w)). (3)
+
+Indeed F\_a(z)\^{}p z\^{}\{-p\}=w\^{}\{-p\} and dz/z=\ensuremath{\psi}\_a'(w)dw/\ensuremath{\psi}\_a(w); this is an exact local change of contour, not an assertion of a global inverse outside the univalent image. All functions on the right are analytic at zero. Since \ensuremath{\psi}\_a maps the disk to itself, the bounded multiplier m\_a=g\_a\ensuremath{\circ}\ensuremath{\psi}\_a has supnorm\ensuremath{\le}\ensuremath{\varepsilon}. For any fixed B\textgreater0, projection P\_\{\ensuremath{\le}BN\} onto Taylor degrees\ensuremath{\le}floor(BN) gives
+
+\textbar\textbar P\_\{\ensuremath{\le}BN\} m\_a wL\_a'\textbar\textbar H\textsuperscript{2} \ensuremath{\le} \ensuremath{\varepsilon} \textbar\textbar P\_\{\ensuremath{\le}BN\} wL\_a'\textbar\textbar H\textsuperscript{2} \ensuremath{\le} \ensuremath{\varepsilon} sqrt(BN \ensuremath{\sum} j\textbar{[}w\^{}j{]}L\_a\textbar\textsuperscript{2}) \ensuremath{\le} C\_B \ensuremath{\varepsilon}.
+
+The first inequality uses the triangularity of multiplication by an analytic Taylor series (discarded higher coefficients of wL\_a' cannot affect lower coefficients) and the standard H\textsuperscript{2} multiplier norm. The direct m\_a term is also bounded in H\textsuperscript{2} by \ensuremath{\varepsilon}. Thus (3) gives a uniform entire fixed-shape coefficient band \ensuremath{\ell}\textsuperscript{2} bound \ensuremath{\le}C\_B \ensuremath{\varepsilon}. Restrict to any band I\_N=\{p:u\_0\ensuremath{\le}p/N\ensuremath{\le}u\_1\}, 0\textless u\_0\textless u\_1\ensuremath{\le}B, with shapes a\_p=k p/N in the real interval. The finite vector (b\_p\^{}g)\_\{p\ensuremath{\in}I\_N\} is holomorphic in a by (2). Apply vector Cauchy on circles of a fixed radius within the neighborhood to bound its \ensuremath{\ell}\textsuperscript{2} derivative norm by C \ensuremath{\varepsilon}, with no componentwise dimension loss. On the bounded real shape interval, componentwise fundamental theorem gives
+
+\ensuremath{\sum}\_\{p\ensuremath{\in}I\_N\}\textbar b\_p\^{}g(k,a\_p)\textbar\textsuperscript{2} \ensuremath{\le} 2\textbar\textbar b\_I\^{}g(k,a\_0)\textbar\textbar\textsuperscript{2} +2 length\ensuremath{\int}\textbar\textbar\ensuremath{\partial}\_a b\_I\^{}g\textbar\textbar\textsuperscript{2} da \ensuremath{\le} C \ensuremath{\varepsilon}\textsuperscript{2}. (4)
+
+This multiplier stability is stronger than pointwise coefficient comparison (which loses \ensuremath{\surd}N on the moving diagonal). It relies only on the exact subordination Dirichlet bound and H\textsuperscript{2} multiplication, not on trace energy of the source.
+
+\subsubsection{2. Direct strictly primitive zeta perturbation of the native radial source}
+
+Let D\_U(\ensuremath{\zeta})=det(I\ensuremath{\mathord{-}}\ensuremath{\zeta}U\_N), let B be the native corrected finite prequantum-band matrix identified in TRACE765 with \textbar\textbar B\ensuremath{\mathord{-}}U\_N\textbar\textbar op\ensuremath{\le}C N\^{}-2, and let Z\_prim(\ensuremath{\zeta}) be the actual strictly primitive corrected orbit determinant, with exact relation
+
+Z\_prim(\ensuremath{\zeta})=det(I\ensuremath{\mathord{-}}\ensuremath{\zeta} B) exp L\_N(\ensuremath{\zeta})
+
+on a common fixed disk radius \textgreater1 and \textbar\textbar L\_N'\textbar\textbar\ensuremath{\le}C N\^{}\{1\ensuremath{\mathord{-}}\ensuremath{\kappa}\} on a smaller fixed disk of radius still \textgreater1, \ensuremath{\kappa}\textgreater0, from TRACE1128/1132. This removes every nonprimitive repeat in the genuine calibrated corrected orbit trace determinant without moving its outer zeros. The constant phase of D\_U is retained where useful.
+
+For every \ensuremath{\zeta} satisfying either \textbar \ensuremath{\zeta}\textbar\ensuremath{\le}e\^{}\{\ensuremath{\mathord{-}}c/N\} or e\^{}\{c/N\}\ensuremath{\le}\textbar \ensuremath{\zeta}\textbar\ensuremath{\le}e\^{}\{C\_0/N\}, with c\textgreater0 fixed, the exact native arc cap gives
+
+\textbar\textbar(I\ensuremath{\mathord{-}}\ensuremath{\zeta}U\_N)\^{}\ensuremath{\mathord{-}}1\textbar\textbar op\ensuremath{\le}C\_c N, \textbar\textbar(I\ensuremath{\mathord{-}}\ensuremath{\zeta}U\_N)\^{}\ensuremath{\mathord{-}}1\textbar\textbar\_1\ensuremath{\le}C\_c N\textsuperscript{2}/log N . (5)
+
+To verify the second bound uniformly in center, if \textbar \ensuremath{\zeta}\textbar\ensuremath{\le}1/2 it is immediate. Otherwise partition into native angles within turn distance 1/log N of the rotated probe (\ensuremath{\le}C N/log N levels, each cost O\_c(N)) and the rest (each cost O(log N)); use the usual chord/radial lower bound on \textbar1\ensuremath{\mathord{-}}\ensuremath{\zeta}\ensuremath{\lambda}\textbar. The same applies outside the circle in the stated radial corridor. Neumann along the straight path U\_N+r(B\ensuremath{\mathord{-}}U\_N), r\ensuremath{\in}{[}0,1{]}, gives invertibility and nuclear resolvent bound at most twice (5) for large N. Integrate the exact trace logarithmic derivative along this path to get a continuous-branch comparison
+
+log{[}det(I\ensuremath{\mathord{-}}\ensuremath{\zeta} B)/D\_U(\ensuremath{\zeta}){]}=O\_c(1/log N). (6)
+
+This bound is uniform across complex \ensuremath{\zeta} in those regions and needs no global single-valued log branch; for analytic multiplier arguments below one can choose the canonical log at \ensuremath{\zeta}=0 inside disk, or work directly with the determinant ratio. Outside estimates use the same path branch locally and hence the same multiplicative near-one estimate. No physical minimum gap is assumed.
+
+For real a\textgreater0 define the actual finite Blaschke B\_a(z)=overline\{a\_N\} e\^{}\{-a\} D\_U(e\^{}\{a/N\}z)/D\_U(e\^{}\{-a/N\}z), and its primitive analytic analogue
+
+\ensuremath{\widetilde{B}}\_a(z)=overline\{a\_N\} e\^{}\{-a\} Z\_prim(e\^{}\{a/N\}z)/Z\_prim(e\^{}\{-a/N\}z)=\ensuremath{\sum}\_\{p\ensuremath{\ge}0\}\ensuremath{\tilde{\beta}}\_p(a) z\^{}p.
+
+Here a\_N is the actual leading determinant unit phase; any fixed unit scalar would leave the squared coefficients unchanged. The primitive function is not asserted inner. For bounded positive a its denominator is nonzero on \textbar z\textbar\ensuremath{\le}1 (inside radial margin larger than B radius error), and numerator/denom lie in the fixed continuation disk. Thus the series and boundary values are genuine analytic functions, not formal divergent primitive products.
+
+Fix k range from s\ensuremath{\in}{[}s0,s1{]}\ensuremath{\subset}(0,\ensuremath{\infty}), compact clock band {[}u0,u1{]}\ensuremath{\subset}(0,\ensuremath{\infty}), and A larger than every a\_p=k p/N on the band by a fixed positive margin. Consider a in a fixed complex rectangle containing the entire real shape range in its interior, with \textbar Re a\textbar\textless A by positive margin and bounded \textbar Im a\textbar. On \textbar z\textbar\ensuremath{\le}1 and \ensuremath{\zeta}\ensuremath{\pm}=e\^{}\{-(A\ensuremath{\mp}a)/N\}z, both probes satisfy the inside condition of (5),(6). The zero-free factor obeys
+
+\textbar L\_N(\ensuremath{\zeta}+)\ensuremath{\mathord{-}}L\_N(\ensuremath{\zeta}\ensuremath{\mathord{-}})\textbar{} \ensuremath{\le} C N\^{}\{1\ensuremath{\mathord{-}}\ensuremath{\kappa}\}\textbar \ensuremath{\zeta}+\ensuremath{\mathord{-}}\ensuremath{\zeta}\ensuremath{\mathord{-}}\textbar{} \ensuremath{\le} C N\^{}-\ensuremath{\kappa},
+
+because a remains in a fixed bounded complex set and the probes lie in the smaller fixed continuation disk. Consequently the ratio
+
+1+g\_a(z)= {[}Z\_prim(\ensuremath{\zeta}+)/D\_U(\ensuremath{\zeta}+){]}/{[}Z\_prim(\ensuremath{\zeta}\ensuremath{\mathord{-}})/D\_U(\ensuremath{\zeta}\ensuremath{\mathord{-}}){]}
+
+is jointly holomorphic there and sup\_\{a,z\}\textbar g\_a(z)\textbar\ensuremath{\le}\ensuremath{\varepsilon}\_N=C(1/log N+N\^{}-\ensuremath{\kappa}). This directly uses the actual primitive analytic relation, including all its corrected physical phases; no generic source is introduced. From the exact Herglotz representation B\_a(e\^{}\{-A/N\}z)=overline a\_N exp{[}\ensuremath{\mathord{-}}a C\_a(z){]} of the prior subordination proof (C\_a positive-real for complex shape),
+
+\ensuremath{\widetilde{B}}\_a(e\^{}\{-A/N\}z)\ensuremath{\mathord{-}}B\_a(e\^{}\{-A/N\}z)=overline a\_N g\_a(z) exp{[}\ensuremath{\mathord{-}}a C\_a(z){]}.
+
+Evaluate its pth coefficient at the actual moving a\_p=k p/N. The multiplier lemma (4), followed by multiplication by the bounded recovery factor e\^{}\{A p/N\}, gives
+
+\ensuremath{\sum}\_\{p/N\ensuremath{\in}{[}u0,u1{]}\} \textbar{}\ensuremath{\tilde{\beta}}\_p(a\_p)\ensuremath{\mathord{-}}\ensuremath{\beta}\_p(a\_p)\textbar\textsuperscript{2} \ensuremath{\le} C \ensuremath{\varepsilon}\_N\textsuperscript{2}. (7)
+
+This is the actual native moving-diagonal improvement; relying only on uniform scalar coefficient error would cost \ensuremath{\surd}N on this band.
+
+For real a in the same fixed positive interval, apply (6) on \textbar z\textbar=1 to the two unshifted radial probes e\^{}\{\ensuremath{\pm}a/N\}z (inside and outside respectively). The same L difference bound holds, so \textbar{}\ensuremath{\widetilde{B}}\_a(z)\ensuremath{\mathord{-}}B\_a(z)\textbar\ensuremath{\le}C \ensuremath{\varepsilon}\_N\textbar B\_a(z)\textbar=C\ensuremath{\varepsilon}\_N since the actual finite B\_a is inner. Ordinary Parseval yields
+
+\ensuremath{\sum}\_\{j\ensuremath{\ge}0\}\textbar{}\ensuremath{\tilde{\beta}}\_j(a)\ensuremath{\mathord{-}}\ensuremath{\beta}\_j(a)\textbar\textsuperscript{2}\ensuremath{\le}C \ensuremath{\varepsilon}\_N\textsuperscript{2}, \ensuremath{\sum}\_\{j\ensuremath{\ge}0\} \textbar\textbar{}\ensuremath{\tilde{\beta}}\_j(a)\textbar\textsuperscript{2}\ensuremath{\mathord{-}}\textbar \ensuremath{\beta}\_j(a)\textbar\textsuperscript{2}\textbar\ensuremath{\le}C \ensuremath{\varepsilon}\_N, (8)
+
+uniformly in real a in this interval. The second follows by Cauchy--Schwarz and \textbar\textbar \ensuremath{\beta}(a)\textbar\textbar\textsubscript{2}=1, \textbar\textbar{}\ensuremath{\tilde{\beta}}(a)\textbar\textbar\textsubscript{2}\ensuremath{\le}1+C\ensuremath{\varepsilon}\_N. The primitive squared-coefficient measure need not have exact mass or mean one; only its TV closeness is used. In particular no unjustified primitive Blaschke inner-function claim is introduced.
+
+\subsubsection{3. Complete heated compact-band pair expression by strictly primitive zeta coefficients}
+
+The exact finite heat identity for actual U\_N at normalized group time 4\ensuremath{\pi}\textsuperscript{2}s/N is
+
+E\textbar Tr(Brownian\_\{4\ensuremath{\pi}\textsuperscript{2}s/N\}U\_N)\^{}p\textbar\textsuperscript{2} = \textbar \ensuremath{\beta}\_p(a\_p)\textbar\textsuperscript{2}/{[}4sinh\textsuperscript{2}(a\_p/N){]} + N \ensuremath{\sum}\_\{j\ensuremath{\ge}0\} min(p/N,j/N)\textbar \ensuremath{\beta}\_j(a\_p)\textbar\textsuperscript{2}, a\_p=2\ensuremath{\pi}\textsuperscript{2}s p/N.
+
+Let V\_\{N,w\}\^{}\{heat\}(s)=N\^{}-2 \ensuremath{\sum}\_p w(p/N) times this expression, for bounded signed w supported in {[}u0,u1{]}\ensuremath{\subset}(0,\ensuremath{\infty}). Define the strictly primitive analytic proxy by exactly the same displayed formula with every \ensuremath{\beta} replaced by \ensuremath{\tilde{\beta}} from the genuine primitive determinant. This is a scalar proxy, not the energy of an invented unitary or of a noisy classical primitive model. The actual univalent cap gives \ensuremath{\sum}\_\{p band\}\textbar \ensuremath{\beta}\_p(a\_p)\textbar\textsuperscript{2}\ensuremath{\le}C; (7) gives the same bounded \ensuremath{\ell}\textsuperscript{2} norm for the primitive proxy diagonal. Also 4N\textsuperscript{2} sinh\textsuperscript{2}(a\_p/N)\ensuremath{\ge}4a\_p\textsuperscript{2}\ensuremath{\ge}c\textgreater0. Therefore Cauchy--Schwarz and (7) bound the total weighted first-term difference by C\_w \ensuremath{\varepsilon}\_N. The min factor in the second term is bounded by u1 on the active band; (8) bounds its difference per normalized p-term by C \ensuremath{\varepsilon}\_N/N, summing O(N) terms gives C \ensuremath{\varepsilon}\_N. Thus
+
+\textbar V\_\{N,w\}\^{}\{heat\}(s) \ensuremath{\mathord{-}} N\^{}-2 \ensuremath{\sum}\_p w(p/N)\{ \textbar{}\ensuremath{\tilde{\beta}}\_p(a\_p)\textbar\textsuperscript{2}/{[}4sinh\textsuperscript{2}(a\_p/N){]} +N \ensuremath{\sum}\_j min(p/N,j/N)\textbar{}\ensuremath{\tilde{\beta}}\_j(a\_p)\textbar\textsuperscript{2} \}\textbar{} \ensuremath{\le} C\_\{w,s0,s1\} (1/log N+N\^{}-\ensuremath{\kappa}). (9)
+
+This is uniformly valid at every fixed positive microscopic time in the interval, without weak convergence or UI, and integrates over arbitrary mixture supported there. It is an actual direct native primitive analytic formula for the complete heated canonical energy (in particular the prescribed real squared tent in {[}5/4,7/4{]}), stronger than comparison via bounded weak laws or extracting and radial-projecting primitive zeros. Its evaluation is still precisely the unknown signed primitive interference: neither the moving first term nor the primitive survival term is claimed to equal the Haar reference. The theorem does not transfer unheated canonical J\textsubscript{2} or give a compact band near u=0 (denominator a\_p\textsuperscript{2} then vanishes).
+
+\subsubsection{4. Optional pre-heat native short-log deletion at linear clocks}
+
+The same multiplier lemma also justifies removing the literal early source trace logs *before* the heat-character pair weighting, not only after actual heat on the physical ratios. Delete m\ensuremath{\le}L=floor(c log N) from both determinant logarithms defining B\_a, using their interior log power series on the shifted disk \ensuremath{\zeta}\ensuremath{\pm} above. Multiply B\_a by exp{[}\ensuremath{\sum}\_\{m\ensuremath{\le}L\}(p\_m(U)/m)(e\^{}\{am/N\}\ensuremath{\mathord{-}}e\^{}\{-am/N\}) z\^{}m{]}, an entire finite-log factor. This is the formal truncated source, not a new physical unitary. By native TRACE113 \textbar p\_m\textbar\ensuremath{\le}C a\_*\^{}m, for bounded real or complex a the multiplier minus one has uniform sup\ensuremath{\le}\ensuremath{\varepsilon}'\_N=C N\^{}\{-1+c log a\_*\} on \textbar z\textbar\ensuremath{\le}1 (choose c log a\_*\textless1, small fixed margin) because the bracket is O(m/N). The shifted complex shape representation then gives the same moving \ensuremath{\ell}\textsuperscript{2} error O(\ensuremath{\varepsilon}'\_N) by (4), and the real full coefficient TV bound by ordinary Parseval as before. Thus (9) holds with C\ensuremath{\varepsilon}'\_N for this alternate truncated-source proxy. The low-log deletion is genuinely on the initial source inside the exact positive-time heated pair formula, and makes no claim that heat of a formal source is a stochastic matrix law. At fixed s canonical bands, actual native short traces are therefore not the missing contribution. The intermediate/linear-clock signed primitive source bands remain unevaluated.
+
+
+% exact source 10d7a277b6b97633d0efa6a45db96d34a24519bd54e3e2297c7bd35c246833b1
+\noindent\textbf{BGS-TRACE-2602.} \BgsSource{mathematics/fixed-map/native_weighted_phase_space_graph_complete_merge_deletion.md}{Proof source.}\par
+\subsection{Complete signed fermionic reconnections in the actual Gabor phase-space graph: weighted-tree deletion of small branches and spread giant components}
+
+\textbf{Native scope and result.} Use the unchanged physical odd-dimensional unitary of TRACE556 and its exact finite Weyl-Gaussian tight frame. Apply the established complete Eulerian-edge graph determinant and compression-completed deletion algebra to the \textbf{actual rank-N Gabor transfer on N\textsuperscript{2} phase-space-grid labels}. The one-step Gaussian localization now permits weighted spanning-tree counting, without truncating links, choosing random phases or replacing the physical spectrum. This improves the coordinate-basis small-support deletion threshold and, more substantially, deletes all spatially spread connected components with adequate excess edges, even for giant support sizes up to N\textsuperscript{2}. Every cycle-cover reconnection sign within each complete graph and every other completing component is retained. The remaining near-single-cycle and locally overloaded supports are not controlled, and no complete W6 unmatched identification or canonical BGS limit is claimed.
+
+\subsubsection{1. Exact physical transfer, rank and geometry}
+
+Let \ensuremath{\Gamma}\_N=(N\^{}-1 Z/Z)\^{}2 with D=N\textsuperscript{2} labels, and \{g\_z:z\ensuremath{\in}\ensuremath{\Gamma}\_N\} be the normalized periodized Gaussian Weyl orbit of TRACE556, so N\^{}-1 \ensuremath{\sum}\_z \textbar g\_z\textgreater\textless g\_z\textbar=I\_N. Let J:C\^{}N\ensuremath{\to}C\^{}D be the isometry (Jv)\_z=N\^{}-1/2\textless g\_z,v\textgreater, J*J=I\_N. Define the actual frame transfer K=J U\_N J*. Then \ensuremath{\Vert}K\ensuremath{\Vert}=1, rank K=N, K\^{}d=J U\_N\^{}d J* for every positive integer d.~In particular \textbar(K\^{}d)\_\{ij\}\textbar\ensuremath{\le}1/N for all d, not just fixed clocks. Its one-step Gaussian bound from TRACE556 §2 is
+
+\textbar K\_\{ij\}\textbar{} \ensuremath{\le} (L/N) E\_\{ij\}, E\_\{ij\}=exp{[}\ensuremath{\mathord{-}}cN dist(i,Fj)\^{}2{]}, (1)
+
+with fixed L,c\textgreater0 independent of odd N large; distance is on the physical torus. All entries, including very distant ones, are retained. For any fixed \ensuremath{\gamma}\textgreater0,
+
+sup\_i \ensuremath{\sum}\_j E\_\{ij\}\^{}\ensuremath{\gamma} + sup\_j \ensuremath{\sum}\_i E\_\{ij\}\^{}\ensuremath{\gamma} \ensuremath{\le} C\_\ensuremath{\gamma} N. (2)
+
+The column sum is elementary grid Gaussian summation (mesh 1/N, effective area 1/N, hence O(N) labels). For the row sum use the globally Lipschitz inverse of the fixed torus diffeomorphism F to bound dist(i,Fj) below by c\_F dist(F\^{}-1 i,j), and apply the same grid estimate. This uses exactly the phase-space-local geometry, not only entry flatness. Constants may depend on the fixed \ensuremath{\gamma}.
+
+Fix physical positive ratio parameters b\textgreater a\textgreater0 and scalar radii A=e\^{}\{-(b+a)/N\}, C=e\^{}\{-(b-a)/N\}, source T=C/A=e\^{}\{2a/N\}. For any principal compression Q of K to a subset of \ensuremath{\Gamma}\_N write F\_Q(z)=det(I\ensuremath{\mathord{-}}C zQ)/det(I\ensuremath{\mathord{-}}A zQ). Since K is U\_N on ran J and zero on its orthogonal complement,
+
+F\_K(z)=det(I\ensuremath{\mathord{-}}C z U\_N)/det(I\ensuremath{\mathord{-}}A z U\_N) (3)
+
+exactly. Every principal compression Q is a contraction of rank\ensuremath{\le}N, even though its size may be N\textsuperscript{2}. Thus there are at most N nonzero eigenvalues with multiplicity; each scalar ratio for \textbar z\ensuremath{\lambda}\textbar\ensuremath{\le}1 has modulus\ensuremath{\le}(1+C)/(1+A)\ensuremath{\le}\ensuremath{\surd}(C/A). The bound is the elementary disk Möbius estimate also used in the existing coordinate graph theorem. Zero eigenvalues contribute factor one. Hence
+
+sup\_\{\textbar z\textbar\ensuremath{\le}1\}\textbar F\_Q(z)\textbar\ensuremath{\le}e\^{}a (4)
+
+uniformly in every subset. Denominator zeros are strictly outside the unit disk. This rank-N fact is essential: a mere size-D contraction bound would instead cost e\^{}\{aN\}. We use it without perturbing or hard-trimming the physical transfer.
+
+\subsubsection{2. Exact graph sign resummation and polymer completion}
+
+Recall the established complete coordinate graph coefficient identity, applicable in any finite dimension: for each connected or disconnected finite Eulerian directed edge-multiplicity array M=(m\_ij) with row degrees n\_i\textgreater0 on occupied support S, total edge count \ensuremath{\ell}=\ensuremath{\sum}\_i n\_i, empirical stochastic matrix P\_M(i,j)=m\_ij/n\_i, define
+
+c(M)=\ensuremath{\prod}\_i n\_i! /\ensuremath{\prod}\_ij m\_ij!, \ensuremath{\Omega}(M)=A\^{}\ensuremath{\ell} c(M) det(I\ensuremath{\mathord{-}}T P\_M) \ensuremath{\prod}\_ij K\_ij\^{}\{m\_ij\}. (5)
+
+The homogeneous graph coefficient in F\_K is \ensuremath{\Omega}(M) z\^{}\ensuremath{\ell}. Non-Eulerian arrays are zero. This sums every fermionic numerator reconnection on the fixed complete directed graph exactly, not a chosen successor assignment: reciprocal determinant coefficients are c(M) by counting local incoming\ensuremath{\to}outgoing bijections; selecting a numerator permutation on occupied vertices contributes its cycle sign times T per selected vertex and factorial ratio \ensuremath{\prod} m\_i\ensuremath{\pi}(i)/n\_i. The determinant expansion on the empirical P\_M then gives (5). This applies to rank-deficient K just as to U, since it is formal coefficient algebra in independent matrix entries. Activities multiply across true connected components of the underlying undirected graph.
+
+For each candidate support S declare any chosen class of connected Eulerian graphs bad, and let B\_S be its signed component activity summed over its graph coefficients. If all these series are analytic near the closed disk and \ensuremath{\varepsilon}=\ensuremath{\sum}\_S sup\_\{\textbar z\textbar\ensuremath{\le}1\}\textbar B\_S(z)\textbar{} tends to zero, the exact completing-compression polymer identity of the earlier coordinate theorem yields
+
+F\_K\ensuremath{\mathord{-}}F\_trim = \ensuremath{\sum}\_\{nonempty disjoint unordered family \ensuremath{\mathcal{B}}\} (\ensuremath{\mathord{-}}1)\^{}\{\textbar \ensuremath{\mathcal{B}}\textbar+1\} (\ensuremath{\prod}\_\{S\ensuremath{\in}\ensuremath{\mathcal{B}}\} B\_S) F\_\{K\_\{\ensuremath{\widehat{\cup\mathcal{B}}}\}\}.
+
+It is exact coefficientwise by inclusion-exclusion: a graph with r actual bad connected components receives \ensuremath{\sum}\_\{j=1\}\^{}r (\ensuremath{\mathord{-}}1)\^{}\{j+1\} binom(r,j)=1, and other components are unrestricted. With (4) it defines the analytic trimmed representative on the physical disk and gives
+
+sup\_\{\textbar z\textbar\ensuremath{\le}1\}\textbar F\_K\ensuremath{\mathord{-}}F\_trim\textbar{} \ensuremath{\le} e\^{}a(e\^{}\ensuremath{\varepsilon}\ensuremath{\mathord{-}}1). (6)
+
+No sum of absolute full graph amplitudes at the physical pin is assumed. The polynomial rank/infinite clock issue for K does not arise; all finite principal compressions use the actual unaltered K. Absolute summability is required only for the bad component activities, proved next. By (3),(4) the true positive ratio e\^{}-2a\textbar F\_U\textbar\textsuperscript{2} under the original one common origin and each fixed finite product of translated positive ratios have o(1) uniform error when \ensuremath{\varepsilon}\ensuremath{\to}0. This deletion is of labeled Gabor graph connected components, not yet identified with a primitive-orbit W6 partition.
+
+\subsubsection{3. Weighted spanning-tree support entropy}
+
+For each support S with k=\textbar S\textbar\ensuremath{\ge}1 and exponent \ensuremath{\gamma}\textgreater0 define
+
+G\_\ensuremath{\gamma}(S)= \ensuremath{\sum}\_\{undirected spanning trees on S\} \ensuremath{\prod}\_\{ \{i,j\} edge\}(E\_\{ij\}\^{}\ensuremath{\gamma}+E\_\{ji\}\^{}\ensuremath{\gamma}),
+
+with value 1 for a singleton (empty tree). Every connected directed graph M on S has an undirected spanning tree using actual edges of positive multiplicity (choose an orientation supported by M for each tree edge). Since E\ensuremath{\le}1,
+
+\ensuremath{\prod}\_ij E\_\{ij\}\^{}\{\ensuremath{\gamma} m\_ij\} \ensuremath{\le} G\_\ensuremath{\gamma}(S). (7)
+
+This reserves only the geometry factor of an available tree, irrespective of how many other edges the component has. Summing S over all k-sets of \ensuremath{\Gamma}\_N, for k\ensuremath{\ge}2 write the sum as 1/k! times the sum over ordered distinct k-tuples and labeled trees; relax distinctness in this nonnegative bound. Fix label of a root freely (D=N\textsuperscript{2} choices) and sum successively over leaves, using (2) for the symmetrized edge weight. Cayley's k\^{}\{k\ensuremath{\mathord{-}}2\} labeled tree count gives
+
+\ensuremath{\sum}\_\{\textbar S\textbar=k\} G\_\ensuremath{\gamma}(S) \ensuremath{\le} N\textsuperscript{2} (C\_\ensuremath{\gamma} N)\^{}\{k\ensuremath{\mathord{-}}1\} k\^{}\{k\ensuremath{\mathord{-}}2\}/k! \ensuremath{\le} N\textsuperscript{2} (C'\_\ensuremath{\gamma} N)\^{}\{k\ensuremath{\mathord{-}}1\}. (8)
+
+The same final bound holds for k=1. The factor k\^{}\{k\ensuremath{\mathord{-}}2\}/k!\ensuremath{\le}e\^{}k (e.g.~k!\ensuremath{\ge}(k/e)\^{}k) absorbs in C'\_\ensuremath{\gamma}. This counts every possible label support, with no arbitrary phase averaging, no hard geometric threshold, and no combinatorial log\^{}2 loss. The reduction from ambient N\textsuperscript{2} neighbors to effective O(N) weighted neighbors follows directly from phase-space Gaussian locality.
+
+\subsubsection{4. Exact activity majorant and all small branching components}
+
+For any support S let K\_flat be the k\ensuremath{\times}k positive constant matrix with entries L/N. For graph M on S, by (1),(5),(7) with \ensuremath{\gamma}=1,
+
+\textbar \ensuremath{\Omega}(M)\textbar\ensuremath{\le}G\_1(S) \textbar \ensuremath{\Omega}\_flat(M)\textbar,
+
+where the coefficient functional (5) is evaluated on K\_flat in place of K but with the same M,A,T. To bound the mean absolute sum of coefficients on this small support, expand the logarithmic cycle series of the ratio and replace signs and edge phases by absolute values BEFORE grouping by M; grouping can only reduce the sum. Since K\_flat is rank one and its nonnegative trace powers are q\^{}d, q=Lk/N, the resulting positive majorant series is exactly
+
+exp{[}\ensuremath{\sum}\_\{d\ensuremath{\ge}1\} (C\^{}d\ensuremath{\mathord{-}}A\^{}d)(q z)\^{}d/d{]}=(1\ensuremath{\mathord{-}}A q z)/(1\ensuremath{\mathord{-}}C q z).
+
+Its coefficient at degree m\ensuremath{\ge}1 is (C\ensuremath{\mathord{-}}A)C\^{}\{m\ensuremath{\mathord{-}}1\}q\^{}m. This avoids an unnecessary k factor and repeated 2\^{}m Cauchy loss. When q\textless1 and \ensuremath{\ell}\_0\ensuremath{\ge}1, the signed bad connected tail activity on S with total edge count m\ensuremath{\ge}\ensuremath{\ell}\_0 is analytic beyond \textbar z\textbar\ensuremath{\le}1 and bounded by
+
+\textbar\textbar B\_S\textbar\textbar\_\ensuremath{\infty}\ensuremath{\le}G\_1(S)(C\ensuremath{\mathord{-}}A) C\^{}\{\ensuremath{\ell}\_0\ensuremath{\mathord{-}}1\}q\^{}\{\ensuremath{\ell}\_0\}/(1\ensuremath{\mathord{-}}Cq) \ensuremath{\le} C\_a N\^{}-1 G\_1(S) (Lk/N)\^{}\{\ensuremath{\ell}\_0\} (9)
+
+for q\ensuremath{\le}1/2, using C\ensuremath{\mathord{-}}A\ensuremath{\le}2a/N. All absolute coefficient bounds are taken on the small support or its comparison matrix, never on a full large completing graph.
+
+Take K\_N=floor(\ensuremath{\kappa} log N/loglog N), any fixed 0\textless \ensuremath{\kappa}\textless1, with no bad support above K\_N. Every nonempty connected Eulerian component has at least k edges, and equality iff every vertex has degree one (a single directed cycle, including singleton loop). Declare bad EVERY component with \ensuremath{\ell}\ensuremath{\ge}k+1, i.e.~any repeat/branching, for 1\ensuremath{\le}k\ensuremath{\le}K\_N. Then q\ensuremath{\le}1/2 eventually. Summing (9) with (8) gives
+
+\ensuremath{\varepsilon}\_N \ensuremath{\le} C\_a \ensuremath{\sum}\_\{k\ensuremath{\le}K\_N\} (C')\^{}\{k\} k\^{}\{k+1\}/N \ensuremath{\le} N\^{}\{-1+\ensuremath{\kappa}+o(1)\}=o(1). (10)
+
+Here N\textsuperscript{2} N\^{}\{k\ensuremath{\mathord{-}}1\}N\^{}-1 N\^{}-(k+1)=N\^{}-1; k log k\ensuremath{\le}(\ensuremath{\kappa}+o(1))logN uniformly. Thus every such entire branching component is deleted by (6) even within unrestricted dense other physical graph components. This improves the coordinate-edge bound threshold \ensuremath{\ell}\ensuremath{\ge}2k\ensuremath{\mathord{-}}1 and \ensuremath{\kappa}\textless1/2 to \ensuremath{\ell}\ensuremath{\ge}k+1 and \ensuremath{\kappa}\textless1 on the actual phase-space-local graph. Single-cycle components, including singleton once, are not removed.
+
+Similarly for fixed \ensuremath{\eta}\textgreater0 and 0\textless \ensuremath{\delta}\textless \ensuremath{\eta}/(1+\ensuremath{\eta}), use K\_N=floor(N\^{}\ensuremath{\delta}) and threshold \ensuremath{\ell}\_0=ceil((1+\ensuremath{\eta})k). Then (9),(8), q\textless1 eventually, give per-k bound with logarithm
+
+k{[}\ensuremath{\mathord{-}}\ensuremath{\eta} log N+(1+\ensuremath{\eta})log k+O(1){]} \ensuremath{\le}\ensuremath{\mathord{-}}c\_\ensuremath{\eta} k log N,
+
+choosing a fixed c\_\ensuremath{\eta}\textgreater0 depending on the strict \ensuremath{\delta} gap. The total \ensuremath{\varepsilon} is O(N\^{}-c\_\ensuremath{\eta}) by the geometric series. All growing cardinality supports up to that range are allowed regardless of their local occupation pattern.
+
+\subsubsection{5. Genuine giant spread components, including beyond small support}
+
+Split each actual Gaussian factor E\_ij into square roots. Reserve one half for the tree (7) with \ensuremath{\gamma}=1/2, and retain the other half in the nonnegative comparison matrix R\_S with entries (L/N) E\_ij\^{}1/2 for i,j\ensuremath{\in}S. Then graphwise \textbar \ensuremath{\Omega}(M)\textbar\ensuremath{\le}G\_\{1/2\}(S)\textbar \ensuremath{\Omega}\_R(M)\textbar. This comparison need not be unitary; it is used only for absolutely convergent small-row-sum activity, not for compression completion, which still uses actual K.
+
+Let d(S)=max\_\{i\ensuremath{\in}S\} \ensuremath{\sum}\_\{j\ensuremath{\in}S\} E\_ij\^{}1/2. Suppose q\_S=L d(S)/N\ensuremath{\le}1/2. The trace of the nonnegative R\_S\^{}d is \ensuremath{\le}k q\_S\^{}d by its row sum, so using (C\^{}d\ensuremath{\mathord{-}}A\^{}d)/d\ensuremath{\le}C\ensuremath{\mathord{-}}A\ensuremath{\le}2a/N, the positive absolute coefficient majorant on radius R=(2q\_S)\^{}-1 has nonconstant mass \ensuremath{\le}exp(2ak/N)\ensuremath{\mathord{-}}1. For a large support k\ensuremath{\gg}N this latter bound must \textbf{not} be silently treated as O(k/N). Instead use the sharper trace bound from rank/entry information:
+
+tr R\_S\^{}d \ensuremath{\le} k (L/N) q\_S\^{}\{d\ensuremath{\mathord{-}}1\}, d\ensuremath{\ge}1,
+
+because each diagonal entry is bounded by the max entry L/N times the row sum of R\_S\^{}\{d\ensuremath{\mathord{-}}1\}. Then on radius (2q\_S)\^{}-1 its exponent is at most
+
+(2a/N) k (L/N) q\_S\^{}-1 \ensuremath{\sum}\_\{d\ensuremath{\ge}1\}2\^{}-d = 2aL k/(N\textsuperscript{2} q\_S).
+
+This may still be large if q\_S tiny, and no assumption on that ratio is needed. Use instead the direct bound exp(2ak/N)\ensuremath{\mathord{-}}1\ensuremath{\le}(2ak/N) exp(2ak/N), valid for all k, even k=N\textsuperscript{2}. Applying the radius tail estimate therefore yields
+
+\textbar\textbar B\_S\textbar\textbar\_\ensuremath{\infty} \ensuremath{\le} G\_\{1/2\}(S) (C\_a k/N) exp(2ak/N) (2q\_S)\^{}\{\ensuremath{\ell}\_0\}. (11)
+
+The harmless exponential exp(2ak/N) is absorbed by a fixed C\^{}k (indeed k/N\ensuremath{\le}k); keeping it explicit prevents a large-support linearization error. Analyticity beyond the unit disk follows from q\_S\ensuremath{\le}1/2 with strict margin in all classes below.
+
+\textbf{Polynomial spread.} Fix 0\textless \ensuremath{\eta} and 0\textless \ensuremath{\delta}\textless \ensuremath{\eta}/(1+\ensuremath{\eta}). Allow EVERY support size 1\ensuremath{\le}k\ensuremath{\le}N\textsuperscript{2} subject only to d(S)\ensuremath{\le}N\^{}\ensuremath{\delta}, and declare all its connected components of total length \ensuremath{\ell}\ensuremath{\ge}ceil((1+\ensuremath{\eta})k) bad. This includes genuinely giant supports of cardinality proportional to N (or substantially larger when geometrically spread), not just small cardinality graphs. Now q\_S\ensuremath{\le}L N\^{}\{\ensuremath{\delta}-1\}\ensuremath{\to}0 uniformly. Sum (11) by (8) at \ensuremath{\gamma}=1/2, over all k\ensuremath{\le}N\textsuperscript{2} and all such supports (relax the spread condition in the positive tree sum). The per-k upper bound is
+
+C\_a k (C')\^{}k N\^{}k {[}2L N\^{}\{\ensuremath{\delta}-1\}{]}\^{}\{(1+\ensuremath{\eta})k\} = C\_a k exp\{k({[}\ensuremath{\mathord{-}}\ensuremath{\eta}+\ensuremath{\delta}(1+\ensuremath{\eta}){]}log N+O(1))\}.
+
+The exp(2ak/N) was safely incorporated in (C')\^{}k. Thus \ensuremath{\varepsilon}\ensuremath{\le}C\ensuremath{\sum}\_\{k\ensuremath{\ge}1\} k N\^{}\{-c\_\ensuremath{\eta} k\}=O(N\^{}-c\_\ensuremath{\eta}). The complete class, irrespective of all other occupied components and including large connected graphs, is negligible in the actual physical ratio.
+
+\textbf{Polylogarithmic spread and vanishing excess fraction.} Fix L\_0\textgreater0 and c\_0\textgreater L\_0. Allow ALL support sizes with d(S)\ensuremath{\le}(log N)\^{}\{L\_0\} and declare bad components satisfying
+
+\ensuremath{\ell}\ensuremath{\ge}k+ceil(c\_0 k loglog N/log N).
+
+Now q\_S\ensuremath{\le}L (logN)\^{}\{L\_0\}/N, and setting \ensuremath{\eta}\_N=c\_0 loglogN/log N, the same activity bound has per-k exponent
+
+k{[}log N+(1+\ensuremath{\eta}\_N)(\ensuremath{\mathord{-}}log N+L\_0 loglog N+O(1))+O(1){]} =\ensuremath{\mathord{-}}(c\_0\ensuremath{\mathord{-}}L\_0\ensuremath{\mathord{-}}o(1)) k loglog N.
+
+So \ensuremath{\varepsilon}\ensuremath{\le}C \ensuremath{\sum}\_\{k\ensuremath{\ge}1\} k (log N)\^{}\{-c\_1 k\}=o(1), for any fixed 0\textless c\_1\textless c\_0\ensuremath{\mathord{-}}L\_0 eventually. In this class a vanishing proportional excess above a simple cycle suffices even for giant components, when the actual weighted local occupation is only polylogarithmic. The condition d(S) is explicitly on the Gabor phase-space support near the shifted classical image (row orientation of K); it is not inferred automatically for all orbit graphs. Nonempty examples of large spread supports can be made by sampling separated points on a phase-space subgrid of mesh comparable to 1/\ensuremath{\surd}N, with O(N) labels and uniform weighted row occupancy O(1); this is only geometry, not a claim that every such support carries an admitted Eulerian orbit graph. The theorem covers any actual graph with such support and admissible edge count irrespective of whether it is common or rare in the full signed sum.
+
+All these deletion classes can be united, because the activity of their union is bounded by the sum of absolute coefficient bounds for the classes; their finitely many candidate supports may overlap with different thresholds but coefficientwise union is unambiguous. Equation (6) then gives the same o(1) error for physical ratio and fixed finite products. This is a true positive-ratio error through complete signed reconnections of each declared graph, not direct deletion of positive phase weights in the primitive orbit formula.
+
+\subsubsection{6. What remains of the actual merge mechanism}
+
+The Gabor path theorem supplies a relation of coherently summed individual trace shadow packets to actual periodic orbit winding coefficients; it does not identify the complete Eulerian multigraph partition of the ratio with the original W6 marker matching. These results explicitly exploit the native local phase-space geometry, preserve all signs in each graph and retain arbitrary other dense components. In particular they delete an actual large-support class beyond coordinate cutoff, and constitute a reduction of the full physical ratio different from monitored adjacency/occupation approximations. They do NOT evaluate the contributions of simple cycles, near-simple giant cores with too little excess, or locally overloaded supports. They also do not show those residual classes have sign or small total mass after comparison to the matched reference. Exact trace transport and complete core reconnection signs do not yet bound cross-graph phase interference. The canonical signed V\_N/J\textsubscript{2} target and true native intensity preservation remain open.
+
+
+% exact source e70cbb14f2d55a6def291fc3280208ce3ecd35ab70ae50e0567be122102426dd
+\noindent\textbf{BGS-TRACE-2603.} \BgsSource{mathematics/fixed-map/native_euler_core_memory_and_injective_chain_compression.md}{Proof source.}\par
+\subsection{Actual coherent Euler-core compression by label memories, exact injectivity, and sublinear dense signed coefficients}
+
+\textbf{Scope.} Keep the original fixed physical \(U_N\) and the positive normalized periodized Gaussian Weyl frame in TRACE556. Put \(D=N^2\), \(E_x=|g_x\rangle\langle g_x|/N\) for its labels, \(Jv=(\langle g_x,v\rangle/\sqrt N)_x\), \(T_r=JU_N^rJ^*\). Then \(J^*J=I\), \(\sum E_x=I\), \(E_x^2=E_x/N\) and \(T_rT_s=T_{r+s}\). The following is an actual signed coherent estimate; it is \textbf{not} a bound on absolute microscopic path variation, an identification of coordinate graph components with true classical primitive orbits, or a full positive ratio deletion at Heisenberg degrees. The algebra applies to any unitary and such an equal-norm tight frame. For the complete directed Eulerian graph determinant factor use the native complete-edge graph algebra and the Gabor transfer of the independent weighted phase-space graph source; no new use of independent phases occurs here.
+
+\subsubsection{1. Exact signed Euler tour contraction with long chains}
+
+Let \(G\) be a connected directed Eulerian multigraph with \(k\) vertices and \(m\) edges, loops and multiplicities allowed, all vertices occupied. At every vertex the common in/out degree is \(n_v\ge1\), so \(h=m-k=\sum_v(n_v-1)\). Edges may carry arbitrary integer powers \(T_{r_e}\) (including zero and negative). Write the unrestricted contraction
+\GrothHeatMemoryDisplay{S_G=\sum_{x:V(G)\to[D]}\prod_{e:i\to j}(T_{r_e})_{x_j,x_i}.}{}
+ All labels in this sum are free, including coincidences. Serialize edges in an Euler circuit (choose any such circuit). The product inside the sum is exactly the physical trace of the chronological product of \(U_N^{r_e}\) between rank-one factors \(E_{x_v}\), with each vertex visited \(n_v\) times. At a vertex visited just once summing its label gives \(I\). At a repeated vertex introduce a memory \(\mathbb C^D\) for that vertex alone. The opening operator, in the chronological order of its visits, is
+\GrothHeatMemoryDisplay{O:\mathbb C^N\longrightarrow\mathbb C^N\otimes\mathbb C^D,\qquad O\psi=\sum_x E_x\psi\otimes |x\rangle.}{}
+ Since \(O^*O=\sum_xE_x^2=I/N\), its norm, and the norm of the closing operator \(O^*\), equal \(N^{-1/2}\). At intermediate visits apply the controlled operator \(\sum_x E_x\otimes |x\rangle\langle x|\), of norm \(N^{-1}\). Tensor every operator with identity on the other currently open memories; reorder memory factors by unitary swaps if necessary. Expand the openings, controlled operations and closings in their orthonormal memory labels: every permitted equality of a vertex's visits is imposed exactly, even if the intervals of two memories cross. All memories close by the end, producing a physical \(N\times N\) operator. The unitary propagations have norm one; a vertex of multiplicity \(n_v\ge2\) costs \(N^{-(n_v-1)}\). Therefore the resulting physical operator has norm at most \(N^{-h}\), and
+\GrothHeatMemoryDisplay{|S_G|\le N^{1-h}.                         }{(1)}
+ No long-time approximation or phase locality is needed for (1). It improves the absolute spanning-tree bound for arbitrary long compressed chains, which only gives \(N^{(b+1)/2-h}\) for \(b\) branch vertices of an Eulerian core. It is the modulus \textbf{after} coherent summation of all unrestricted labels. It does not bound the sum of moduli of the label summands. For multiple directed Euler circuits, the same construction on a physical tensor product, with independent registers for their propagations and shared memory for equality blocks crossing the circuits, gives \(N^{r-h}\) for \(r\) circuits before tracing over the \(r\) registers.
+
+\subsubsection{2. Exact global injectivity and chain exclusions}
+
+Let \(S_G^{\mathrm{inj}}\) restrict the graph label map to be injective. For a partition \(\pi\) of its \(k\) vertices write \(G/\pi\) for the quotient identifying all vertices in a block. This remains connected Eulerian, retains every edge and has excess \(h+k-|\pi|\). The partition-lattice identity gives exactly
+\GrothHeatMemoryDisplay{S_G^{\mathrm{inj}}=\sum_{\pi}\mu(\pi)S_{G/\pi},\qquad
+ \mu(\pi)=\prod_{B\in\pi}(-1)^{|B|-1}(|B|-1)! .                  }{(2)}
+ For verification at any fixed label map, let \(\rho\) be its equality partition. The total factor is \(\sum_{\pi\le\rho}\mu(\pi)\); on each block of \(\rho\) this is the signed count of permutations by their cycle partitions, hence equals one for a singleton and zero for size greater than one (pair permutations by multiplication by a fixed transposition). Thus (2) is exact, with no truncation by collision number. Likewise \(\sum_{\pi}|\mu(\pi)|t^{k-|\pi|}=\prod_{j=0}^{k-1}(1+jt)\): a permutation of \(k\) elements is obtained by adding the last element as singleton or inserting it after any of the other \(k-1\) elements in its cycle, multiplying the respective excess weight by 1 or t. Equations (1)--(2) imply
+\GrothHeatMemoryDisplay{|S_G^{\mathrm{inj}}|\le N^{1-h}\prod_{j<k}(1+j/N),\qquad
+ |S_G^{\mathrm{inj}}-S_G|\le N^{1-h}\big(e^{k(k-1)/(2N)}-1\big).
+                                                                    }{(3)}
+ The error is small relative to the \textbf{upper scale} \(N^{1-h}\) when \(k=o(\sqrt N)\), not relative to potentially vanishing \(S_G\). In particular it handles intersecting, nested or crossed exclusion pairs; no disjointness of merger intervals is assumed.
+
+For an open chain with \(L\) internal contacts, the same proof without taking a trace gives the physical operator-norm error at most \(\exp(L(L-1)/(2N))-1\) between its injective sum and the unrestricted chain, and the latter is exactly the product of the physical powers (equivalently \(T_{r_1+\cdots+r_{L+1}}\) at frame endpoints). Excluding a fixed label set \(S\) in addition is exact by replacing singleton \(I\) with \(I-B_S\), \(B_S=\sum_{x\in S}E_x\) and restricting memory labels to the complement. All memory norm bounds remain valid because \(0\le I-B_S\le I\). The unrestricted excluded-chain product differs from the original unitary product by at most \(L\|B_S\|\le L|S|/N\) by telescoping contractions. Thus an open chain with internal distinct labels avoiding S differs from its unmarked unrestricted physical power in norm by at most
+\GrothHeatMemoryDisplay{e^{L(L-1)/(2N)}-1+L|S|/N.                            }{(4)}
+ The same memory serialization gives global injectivity across different chains; exclusion of each chain independently is not global injectivity. At linear \(L\asymp N\) the first error in (4) is exponential and supplies no useful Heisenberg compression. This is the precise point at which the formal identity \(T_rT_s=T_{r+s}\) cannot simply be used for a fixed simple-chain core.
+
+\subsubsection{3. Exact determinant compression to the branch core}
+
+For the original complete graph degree \(m\) use its empirical stochastic matrix \(P_M(i,j)=m_{ij}/n_i\), and set \(v=C/A=e^{2a/N}\), \(A=e^{-(b+a)/N}\), \(C=e^{-(b-a)/N}\) with fixed \(b>a>0\). The exact complete coefficient is \(c(M)\det(I-vP_M)\), \(c(M)=\prod_i n_i!/\prod_{ij}m_{ij}!\). If \(h=0\) the connected graph is one directed simple cycle with determinant \(1-v^m\). Otherwise choose the \(q\le h\) branch vertices \(n_i\ge2\). Every degree-one internal vertex lies on a unique maximal directed degree-one chain ending at another (possibly the same) branch vertex: a closed isolated degree-one cycle would contradict connectedness. There are \(q+h\) directed core arcs, with positive integer lengths \(\ell_e\) summing to m. Partition \(I-vP_M\) into branch and internal blocks; the internal part has acyclic adjacency and determinant one. Its nilpotent inverse finite geometric expansion transports every maximal chain to one arc, so exactly
+\GrothHeatMemoryDisplay{\det(I-vP_M)=\det(I-Q(v)),\qquad
+ Q(v)_{ij}=\frac1{n_i}\sum_{e:i\to j}v^{\ell_e}.                  }{(5)}
+ Parallel arcs are counted with multiplicity. This is a true Schur complement, not a phase replacement for the chain amplitudes. \(Q(1)\) is row stochastic. For \(m\le B N\) with fixed \(B>0\), all row L1 norms of \(Q(v)\) are at most \(e^{2aB}\), and those of \(Q(v)-Q(1)\) are at most \(v^m-1\le C_{a,B}m/N\). Apply determinant multilinearity in rows to telescope \(I-Q(v)\) to singular \(I-Q(1)\) and Hadamard to each replaced-row term. For fixed \(a,B\) there is \(C_0\) with
+\GrothHeatMemoryDisplay{|\det(I-vP_M)|\le (m/N) C_0^{h+1}.         }{(6)}
+ Indeed \(q\) row replacements each cost at most \(C_{a,B}m/N\) with remaining rows bounded by \(1+e^{2aB}\), and \(q\le h\); the h=0 formula satisfies the same estimate. The power \(v^{\ell_e}\) is exact and cannot be replaced by a single-step \(v\) after compression.
+
+\subsubsection{4. All-label summed dense connected signed coefficients at sublinear total clocks}
+
+Let \(B_{m,h}\) be the sum of the actual complete graph weights \(A^m c(M)\det(I-vP_M)\prod_{ij}(T_1)_{j,i}^{m_{ij}}\) over connected directed Eulerian labelled graphs of total degree m and excess h, on the full Gabor label set (no external support factor). The formal graph expansion is finite at fixed m. We bound this \textbf{signed sum}, not the sum over supportwise absolute component activities.
+
+For a fixed actual labelled graph \(M\), let \(L(M)\) count all length-m cyclic rooted vertex sequences with that directed edge multiplicity. Then
+\GrothHeatMemoryDisplay{L(M)\ge m\frac{\prod_i(n_i-1)!}{\prod_{ij}m_{ij}!},\qquad
+ \frac{c(M)}{L(M)}\le\frac{2^h}{m}.                                }{(7)}
+ To see the first bound, distinguish parallel edges temporarily. For a chosen root r choose any directed last-exit arborescence towards r (exists because a connected Eulerian graph is strongly connected: the directed source component in its strongly-connected condensation could have no outgoing without incoming by balance). Place its selected edge last in the outgoing order at every nonroot vertex; put all others in arbitrary order, and any order at r. Starting at r and always taking the next unused outgoing edge traverses all edges. Indeed balance means a premature stop must occur at r; any vertex with unused outgoing edges has its last tree edge unused, and following that edge towards r forces a successor with unused outgoing edges by balance of the already closed walk, contradiction. Thus there are at least \(n_r!\prod_{i\ne r}(n_i-1)!\) distinct edge-labelled tours from r. Divide by \(\prod m_{ij}!\) (each vertex sequence has exactly that many possible distinguished-edge assignments), sum over r, use \(\sum n_r=m\) and \(n_i\le2^{n_i-1}\), proving (7). No exact Euler circuit counting theorem is needed.
+
+Replace each labelled graph sum by the sum over its rooted sequences weighted by \(c(M)/L(M)\); this weight and the determinant are invariant under label bijections. Partition the m chronological positions of a rooted sequence by their equal labels. Each one of the \(S(m,m-h)\) set partitions determines a connected abstract multigraph with injective assignments of its block labels. Thus (3), (6), and (7), with \(A^m\le1\), give
+\GrothHeatMemoryDisplay{|B_{m,h}|\le C_0 (2C_0)^h N^{-h} e^{m(m-1)/(2N)}S(m,m-h)
+        \le C_0 e^{m(m-1)/(2N)}\frac{(C_0m^2/N)^h}{h!}.           }{(8)}
+ The last bound follows by encoding each block as a star from its least chronological position: the encoding is an injective forest of h unordered edges on m vertices, so \(S(m,m-h)\le\binom{\binom m2}{h}\le(m^2/2)^h/h!\). In particular if \(M_N=o(N)\) and fixed \(\eta>0\), then
+\GrothHeatMemoryDisplay{\sum_{1\le m\le M_N}\ \sum_{h\ge\eta m}|B_{m,h}|=o(1).           }{(9)}
+ For \(h\ge\eta m\) use \(h!\ge(h/e)^h\), obtaining \((C_0e M_N/(\eta N))^h\) and \(\exp(mM_N/(2N))\). For large N the base is less than one; sum the bound over at most m choices of h and then all positive m as a geometric sum tending to zero. This removes every geometrically arbitrary dense connected coherent \textbf{coefficient sum} at sublinear clock, without a support-size restriction or a local spread bound. It can coexist with the independent local Gabor weighted-spanning-tree estimate, which is an absolute supportwise activity bound and has an actual completing-ratio deletion at larger total clocks. Neither implies the other.
+
+At \(m\asymp N\), the factor \(S(m,m-h)\) and the injectivity bound in (8) can overwhelm the saved powers. Moreover (9) is not a ratio norm estimate after polymer completion: the complement ratio \(F_{U_{\widehat S}}\) depends on the exact support S, so cannot be factored out of a coherent sum in which phases cancel between distinct supports. No Heisenberg-scale unmatched evaluation, density theorem, or local law follows from (1)--(9). Repeated-label graph branches are not identical with primitive orbital encounters without a separate geometric argument.
+
+
+% exact source 752b60c1337b814e98a1847cfd76bafd048b29197436b82cefc07c41ae2a00f3
+\noindent\textbf{Exact audited companion proof.} \BgsSource{mathematics/fixed-map/native_common_memory_cut_full_ratio_completion.md}{Proof source.}\par
+\subsection{Actual Gabor complete-component deletion with an open memory cut: global injectivity and support-dependent ratio completion}
+
+\textbf{Native scope and main result.} Retain the unmodified physical \(U_N\) at the literal coupling, all odd N, and the exact Gabor frame \(E_x=|g_x\rangle\langle g_x|/N\), \(J^*J=I\), \(K=JU_NJ^*\) on \(D=N^2\) labels of TRACE556. Let \(A=e^{-(b+a)/N}, C=e^{-(b-a)/N}, v=C/A=e^{2a/N}\) for fixed \(b>a>0\). We apply the established complete Eulerian-edge graph algebra and polymer-completion identity (coordinate theorem, and its weighted Gabor extension). This new result permits \textbf{coherent summation across different supports even with the actual support-dependent completing ratio} for a specified graph class, by evaluating its bounded multiplier at a common cut in label-memory space. In particular, some geometrically overloaded supports of linear size, with \textbf{unrestricted total graph length}, are genuinely deleted from the entire original positive ratio. It is not a classification of the true classical primitive W6 orbit sectors or a microscopic eigenphase limit.
+
+For a connected Eulerian directed multigraph with k occupied vertices, \(m\) directed edges, in/out degrees \(n_i\ge1\), and excess \(h=m-k\), define an \textbf{open cut} as follows. In some rooted directed Euler circuit, consider the chronological word of m vertex visits (one per outgoing edge, the duplicated endpoint not counted). Split this word at one position into a prefix and suffix. A vertex is *spanning* if at least one of its occurrences is in each half, and otherwise is *unspanned*. Say that the graph admits a \(s\)-exception cut if a choice of circuit and split has at most s unspanned vertices. This is an existence property of its directed complete graph, invariant under relabeling, \textbf{not} of a preselected representation or one particular rooted tour. For example, any graph which is the union of two directed connected spanning Eulerian multigraphs admits a zero-exception cut: start both Euler circuits at a common root and concatenate their vertex words. Two parallel copies of a directed Hamiltonian cycle are an especially simple example.
+
+\textbf{Theorem.} For each fixed \(a,b\) there is a fixed \(\kappa>0\) such that the following entire class of bad connected components can be deleted in the exact complete-graph expansion of the original physical ratio \(F_U(z)=\det(I-CzU_N)/\det(I-AzU_N)\), uniformly on \(|z|\le1\), with \(o(1)\) error:
+\GrothHeatMemoryDisplay{1\le k\le\lfloor\kappa N\rfloor,
+       \qquad \text{the graph admits a }\lfloor k/\log N\rfloor
+                     \text{-exception cut}.                     }{(1)}
+ All total edge multiplicities m are included and unrestricted; no spatial spread/occupation condition and no extra clock averaging is used. There is no condition on any other connected components in the original ratio. The trimmed ratio is defined by the exact complete component inclusion-exclusion and is analytic near the physical disk for each sufficiently large N. Consequently the original positive test \(e^{-2a}|F_U|^2\), and each fixed finite product of such tests at possibly translated common origins and different fixed radii, have \(o(1)\) uniform error when these components are removed in the respective factors. This mechanism complements the independent weighted spanning-tree deletion of spatially spread giant components (and small arbitrary supports); it is not inferred from that estimate, which requires absolute supportwise activities.
+
+\subsubsection{1. The memory contraction with bounded global support function}
+
+Recall from the companion Euler core source that \(\sum E_x=I\), \(E_x^2=E_x/N\), \(K_{y x}=\langle g_y,U_N g_x\rangle/N\). A product of edge amplitudes around an Euler tour is the physical trace of its successive factors \(E_{x_i}\) and intervening physical unitary propagations. For any abstract equality block with r occurrences, one can open its memory by \(O=\sum_x E_x\otimes|x\rangle\), of norm \(N^{-1/2}\); close it by \(O^*\); and at intermediate occurrences apply \(\sum_x E_x\otimes|x\rangle\langle x|\), of norm \(N^{-1}\). These exact equalities continue to hold for overlapping/crossing memory intervals, because different memory registers are distinct tensor factors and unitary swaps merely reorder them. In particular a spanning block with r visits has cost \(N^{-(r-1)}\) and its label memory is open at the chosen cut.
+
+For an unspanned vertex with all its r occurrences in the prefix, open at its first occurrence, use the controlled operator at each of its remaining r\ensuremath{\mathord{-}}1 occurrences, keep the memory open to the cut, and then erase it with \(\langle\mathbf1|=\sum_x\langle x|\), of norm \(\sqrt D=N\). This retains the exact label summation and costs \(N^{-1/2}N^{-(r-1)}N=N^{-(r-1)+1/2}\). For a vertex with all occurrences in the suffix, prepare its memory before the cut with \(|\mathbf1\rangle\) of norm N, use r\ensuremath{\mathord{-}}1 controlled operations followed by \(O^*\) at the last occurrence, giving the same cost. In particular this argument includes singletons, with cost \(\sqrt N\) instead of the usual free sum \(\sum E_x=I\). At the common cut, every vertex (spanning or not) now has its own open memory. All are finally closed or erased, yielding a physical operator.
+
+For any bounded function \(f\) of the entire array of vertex labels define a diagonal operator on their tensor memory space at the cut by multiplication by those values. Its operator norm is \(\sup|f|\); expansion of the label basis shows that it imposes the weight \textbf{exactly}, without any discarded terms or absolute variation over microscopic paths. The norm of the resulting physical operator is at most \(\|f\|_\infty N^{-h+s/2}\), where s is the number of unspanned vertices. Taking the physical trace gives
+\GrothHeatMemoryDisplay{\left|\sum_{x:V\to[D]} f(x)\prod_{e:i\to j}K_{x_j,x_i}\right|
+         \le \|f\|_\infty N^{1-h+s/2}.                         }{(2)}
+ The diagonal can enforce \textbf{global injectivity} of the label map, by setting f=0 on any duplicate labels, with no inclusion-exclusion cost. In particular the exponential factor from the previous quotient-partition injectivity bound is unnecessary for this cut class. The same proof allows edges carrying arbitrary signed physical powers \(JU^rJ^*\), though the ratio application below uses the original one-step K throughout and graph m counts its physical factors.
+
+For r separate connected component graphs with cuts, use r independent physical \(N\)-dimensional registers. Serialize all their prefixes (on their respective register and memories) before any of their suffixes. At this common combined cut all the component labels are held jointly. Insert the diagonal weight f there, then execute all suffixes. Expansion and taking the trace on the physical tensor product gives
+\GrothHeatMemoryDisplay{\left|\sum_{x} f(x)\prod_{i=1}^{r}\prod_{e\in G_i}K_{x_{e^+},x_{e^-}}\right|
+     \le\|f\|_\infty \prod_{i=1}^r N^{1-h_i+s_i/2}.              }{(3)}
+ This imposes mutual injectivity across distinct components as well, even if the cutoff depends on all their supports. Equation (3) is \textbf{not} an estimate of the sum of absolute masses over supports: it bounds their coherent joint sum for the actual specified bounded function f.~The memory position of f is why the support-dependent completion is admissible here, unlike general global label contractions without such a cut.
+
+\subsubsection{2. Apply the actual completing ratio at the cut}
+
+For any set S of frame labels, let \(K_{\widehat S}\) be the principal compression to the complement. It is a contraction of rank at most N, hence its ratio \(F_{K_{\widehat S}}(z)\) is analytic near the closed unit disk, with \(|F_{K_{\widehat S}}(z)|\le e^a\) for \(|z|\le1\) (weighted Gabor graph theorem §1). Indeed on each nonzero eigenvalue the scalar quotient is bounded by \((1+C)/(1+A)\le\sqrt{C/A}\); zero eigenvalues contribute one. For each component family choose
+\GrothHeatMemoryDisplay{f(x)=\mathbf1_{\{\text{all labels in the family distinct}\}}
+                      F_{K_{\widehat{S(x)}}}(z),                 }{(4)}
+ where S(x) is the union of their actual labels. This is a diagonal weight of norm at most \(e^a\) and is \textbf{exactly} the support-dependent completion in the polymer difference identity. It is harmless that f may be complex and depend arbitrarily on the chosen label sets. The physical spectrum is not averaged and no substitution by a constant or approximate completion is made. Now (3) bounds each such family sum, for every z in the disk, by \(e^a\prod N^{1-h_i+s_i/2}\).
+
+The complete component algebra writes the weight of an Eulerian labelled graph M as
+\GrothHeatMemoryDisplay{\omega(M) z^m=A^m z^m c(M)\det(I-vP_M)\prod_{ij}K_{j i}^{m_{ij}},
+ \qquad c(M)=\frac{\prod_i n_i!}{\prod_{ij}m_{ij}!},
+ \quad P_M(i,j)=m_{ij}/n_i .                                     }{(5)}
+ We orient edges from i to j and use column-input K; transposing all labels consistently does not alter cyclic factors. The exact polymer formula for deleting a prescribed connected class is
+\GrothHeatMemoryDisplay{F_K-F_{\rm trim}=\sum_{r\ge1}\frac{(-1)^{r+1}}{r!}
+    \sum_{\substack{S_1,\ldots,S_r\text{ pairwise disjoint}}}
+         B_{S_1}(z)\cdots B_{S_r}(z) F_{K_{\widehat{\cup S_i}}}(z), }{(6)}
+ where \(B_S\) is the signed connected bad activity on that support. This is the established exact graph inclusion-exclusion (ordered family convention). Every fixed support \(k\le\kappa N\) has absolute convergent bad activity beyond the unit disk: \(|K_{ij}|\le1/N\), so the constant k\ensuremath{\times}k positive comparison matrix has eigenvalue \(q=k/N\le\kappa<1\). The exact absolute majorant from the logarithmic cycle expansion is \((1-Aq z)/(1-Cq z)\) on positive coefficient z; its radius exceeds one. Thus finite support sums, their finite family inclusion-exclusion and subsequent infinite edge-multiplicity series can be regrouped legitimately for \(|z|\le1\). This argument does \textbf{not} assert an absolutely convergent expansion of unrestricted full graph activities at the microscopic radius. The completing compression in (6) already accounts for all other components, and is analytic there.
+
+\subsubsection{3. Count abstract rooted partitions, not supports; unrestricted m}
+
+The complete coefficient of an abstract graph is invariant under relabeling, apart from its product of physical edges. For a labelled graph M with m edges, let \(L(M)\) count its rooted Euler tours as vertex sequences. The companion Euler core proof gives \(c(M)/L(M)\le2^h/m\) by elementary last-exit arborescence counting. Represent each graph sum, in each factor of (6), by the sum over its rooted vertex sequences with this correcting weight. The rooted chronological equality pattern is a set partition of its m positions into k blocks. It determines the abstract complete graph and its graph invariants independently of labels. If that graph admits a cut, we may evaluate its weighted injective contraction using \textbf{any} such Euler tour and cut, not necessarily the rooted sequence which counted it: the product of scalar edge factors is unchanged by reordering the same complete graph. The correcting factor \(c(M)/L(M)\) uses all rooted sequences, not just good ones, so no lower bound on the number of cut-admitting rooted tours is needed. Consequently each tuple of rooted patterns in (6) can be bounded by (3)--(4) with \(s_i\) the number of exceptions of a chosen witnessing cut. No factor for the number of possible cuts is required.
+
+There is a particularly simple determinant bound valid for all m, even arbitrarily far beyond the Heisenberg time. Since \(P_M\) is row stochastic, \(\det(I-P_M)=0\). Telescope the determinant by rows from \(I-P_M\) to \(I-vP_M\), using Hadamard and the row L\textsuperscript{1} norm. The changed row has Euclidean norm at most \(v-1\le C_a/N\); every other row, changed or not, has norm at most \(1+v\le C_a'\) for all N. Therefore
+\GrothHeatMemoryDisplay{|\det(I-vP_M)|\le (C_a k/N)(C_a')^{k-1}.             }{(7)}
+ No long-arc approximation or number-of-edges dependence is hidden in (7). Combining \(A^m|z|^m\le1\), \(c(M)/L(M)\le2^h/m\), \(k/m\le1\), (7), and the factor \(N^{1-h+s/2}\) in (3), the single-pattern bound is at most
+\GrothHeatMemoryDisplay{C_1^k 2^h N^{-h+s/2}.                      }{(8)}
+ The number of possible rooted set partitions is at most \(k^m/k!\le e^k k^{m-k}=e^k k^h\) (surjective maps to k named blocks, divide by k!, then use \(k!\ge(k/e)^k\)). We may overcount all partitions while using (8) with the worst allowed s, because every graph in (1) has \(s\le s_k=\lfloor k/\log N\rfloor\) and \(h\ge k-s\ge k-s_k\) (each spanning vertex contributes at least one excess visit). Thus the sum of single-pattern bounds, over all admissible k and all m, is bounded by
+\GrothHeatMemoryDisplay{\epsilon_N:=\sum_{k=1}^{\lfloor\kappa N\rfloor}
+     (e C_1)^k N^{s_k/2}\sum_{h\ge k-s_k}(2k/N)^h.                }{(9)}
+ Choose \(\kappa>0\) small enough that \(2\kappa<1/2\) and \(e^{3/2} C_1(2\kappa)^{1/2}<1/2\). For all sufficiently large N, \(s_k/k\le1/\log N\le1/2\) and \(N^{s_k/2}\le e^{k/2}\). Then the per-k term of (9) is bounded by \(2[e^{3/2} C_1(2\kappa)^{1/2}]^k\le2^{1-k}\). For fixed k, eventually \(s_k=0\), so that term tends to zero as \(N\to\infty\). Geometric domination gives \(\epsilon_N=o(1)\). This uses the genuine linear allowance \(k\le\kappa N\) and \textbf{all} m; it is not limited to \(m=o(N)\) or fixed branch count. It also shows why the equality case of simple cycles is not controlled: most or all of their labels are unspanned, and the \(\sqrt N\) per exception cannot be absorbed.
+
+Finally bound each r-family sum in (6) by first regrouping into its tuple of rooted partitions, then inserting (4) and using (3). The weights and graph factors are invariant within each such tuple, and the factor \(e^a\) appears only once (for the actual completion). Summing the independent pattern bounds over all tuples, dropping all further family restrictions only in this nonnegative majorant, gives
+\GrothHeatMemoryDisplay{\sup_{|z|\le1}|F_K-F_{\rm trim}|
+                  \le e^a\sum_{r\ge1}\frac{\epsilon_N^r}{r!}
+                  =e^a(e^{\epsilon_N}-1)=o(1).                   }{(10)}
+ All distinct labels within and between components were imposed exactly by (4), not by an unjustified factorization. The alternating signs in (6) may be dropped after the family estimate, not before the native coherent label contraction. The ratio equality \(F_K=F_U\) holds exactly by the rank-N tight-frame transfer. The stated positive-product error follows from \(|F_K|\le e^a\), (10) and the elementary difference-of-products bound for fixed finitely many uniformly bounded factors. For each radius pair the admissible \(\kappa\) may be reduced to the minimum of finitely many chosen constants.
+
+\subsubsection{4. Genuine overloaded supports and boundaries}
+
+The class (1) allows strongly overloaded spatial support, not just a small fixed number of labels. To see the geometry explicitly, take a fixed point of the actual F (exists by the native Anosov fixed-point count), and grid labels inside a small fixed multiple of the Planck radius \(N^{-1/2}\) around that point. There are \(c_*N+o(N)\) such labels for fixed positive radius. For a sufficiently small fixed \(0<\kappa'<\min(c_*,\kappa)\) choose k=\(\lfloor\kappa' N\rfloor\) of them. The Gaussian geometry weights from the weighted Gabor source satisfy \(E_{ij}^{1/2}=\exp[-cN\operatorname{dist}(x_i,F x_j)^2/2]\ge c_{**}>0\) uniformly on this support, by Lipschitz continuity and the fixed point. Thus its maximum internal weighted row is of order N, far outside that source's polynomial or polylogarithmic spread conditions. All theorems use the exact untrimmed K and no change of map. Moreover the fixed-time leading Gaussian overlap formula (FM013, applied to two possibly different centers) gives actual \(|K_{ij}|\ge c_r/N\) for such bounded relative scaled displacements, for all large N: the covariance is uniformly bounded and nonsingular at one step, the leading Gaussian modulus has a positive lower bound there, and higher packets and other comb images have vanishing errors. Hence a doubled Hamiltonian cycle on this support gives a genuine nonzero graph coefficient: \(P_M\) is the directed cycle permutation, its determinant factor \(1-v^k\) is nonzero and the edge weights are not zero. It admits a zero-exception cut. This demonstrates that the newly deleted large, spatially overloaded class is nonvacuous for the physical map, and that its summation argument differs materially from the weighted support-spread one. No inference about its total mass before cancellation is made.
+
+The theorem still excludes almost simple giant cycles, graphs lacking a common cut up to the allowed exceptions, or support sizes exceeding the chosen small linear constant. A graph may be connected and Eulerian with every vertex visited repeatedly yet admit no suitable cut; no converse combinatorial claim is made. Primitive orbit restrictions can impose additional temporal/geometric constraints not represented by these edge equalities, and the actual W6 unmatched phase interference has not been identified with the complement of (1). Thus (10) is a true physical positive-ratio deletion with exact support-dependent completion, but not an evaluation of the surviving graph class, a density theorem, or Sine\textsubscript{2}/J\textsubscript{2} closure.
+
+
+\endgroup
