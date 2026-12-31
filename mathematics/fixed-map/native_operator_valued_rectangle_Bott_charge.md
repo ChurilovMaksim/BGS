@@ -1,0 +1,55 @@
+# Actual operator-valued rectangle curvature law and logarithmic absolute Bott charge for the two basic winding gates
+
+Use the literal reference-base windings $U=H_{e_1}$, $V=H_{e_2}$, $N=41^n$, with the physical oriented sign $\iota$ chosen so that $D_0=N\operatorname{Log}[U,V]/(2\pi i\iota)$ has normalized trace 1. Let $\mathcal A=C^*(U,V)\subset M_N$, $\mathcal C=\mathcal A'$, and $E_{\mathcal C}$ be normalized-trace-preserving conditional expectation onto the **entire** commutant. Define the central, selfadjoint Bott density $Z=E_{\mathcal C}(D_0)$. For the genuine contractible Wilson rectangle of side length $\ell=\lfloor N^{.45}\rfloor$ with signed area parameter $|\Delta|\asymp N^{-.1}$, let $D_R=\operatorname{Log}W_R/(2\pi i\Delta)$. Let $Y$ be the structural coordinate chart and $\operatorname{AW}_N$ the same normalized coherent quantization as in the actual trace calibration.
+
+**Operator-valued theorem.** For every fixed smooth physical symbol $f$,
+
+$$\left\|E_{\mathcal C}\big((D_R+I)\operatorname{AW}_N(f)\big)-\left(\int_{\mathbb T^2}f(Y^{-1}y)\,dy\right)Z\right\|_{op}=o(1).\tag{A}$$
+
+The reverse product follows by adjoints. Keeping the indicated Haar integral, the same statement applies to the actual growing structural rare selector $f_N=\chi_N\circ Y$ below and to the predecessor's growing physical Fourier tests $|q|\le N^{.00001}$. In particular $E_{\mathcal C}(D_R+I)=Z+o_{op}(1)$. This is an operator-norm conditional correlation, uniform over every state of the full multiplicity algebra, not just over scalar traces on a chosen basis. $Z$ is not assumed to be nonscalar. If $U,V$ are irreducible then (A) specializes to the known scalar law.
+
+Decompose the actual basic-pair algebra on $\bigoplus_\lambda V_\lambda\otimes T_\lambda$ as $\bigoplus_\lambda\operatorname{End}(V_\lambda)\otimes I_{T_\lambda}$, with $d_\lambda=\dim V_\lambda$, $t_\lambda=\dim T_\lambda$. Let $k_\lambda$ be the signed integer Bott index of the restricted pair on one irreducible copy. Then
+
+$$Z|_{V_\lambda\otimes T_\lambda}=\frac{Nk_\lambda}{d_\lambda}I,\qquad \sum_\lambda t_\lambda k_\lambda=1,\qquad \boxed{\sum_\lambda t_\lambda|k_\lambda|\le C\log(2+N).}\tag{B}$$
+
+Every charged copy satisfies $d_\lambda\ge c |k_\lambda|N^{1-\eta}$ with the native commutator exponent $\eta=10^{-8}$ of the cited curvature calibration. Thus at least one actual irreducible matrix algebra is of dimension at least $cN^{1-\eta}$ **in its defining space**, and there are at most $O(\log N)$ charged irreducible copies counting multiplicities. There can be arbitrarily many neutral summands from the perspective of this estimate. None of these statements require an approximating compact group, Haar mixing, scalarization of near-invariants, or assumption on irreducibility of the physical pair.
+
+## 1. Relative trace and exact central local indices
+
+$E_{\mathcal C}$ is the Haar average of conjugation by the unitary group of $\mathcal A$. It is a unital completely positive operator-norm and trace-norm contraction (each conjugation is isometric). It kills off-isotype blocks; on a diagonal block it replaces the $V_\lambda$ coordinate by its normalized matrix trace, times the identity, leaving the full $T_\lambda$ matrix. Therefore for **any** $Q\in\mathcal A$ and **any** ambient $X$, $E_{\mathcal C}(QX)=E_{\mathcal C}(XQ)$. We never assert cyclicity for two arbitrary physical matrices. Since $D_0\in\mathcal A$, its expectation is central; on one copy the determinant-one commutator has sum of principal phases $2\pi\iota k_\lambda$, $k_\lambda\in\mathbb Z$. The physical identity $\operatorname{tr}_N D_0=1$ gives the signed sum in (B). Small operator norm of the true commutator gives $\|D_0\|_{op}\le C N^\eta$. Hence $|Nk_\lambda/d_\lambda|\le CN^\eta$.
+
+## 2. Transfer the true integer and real rectangle calculus through the full commutant
+
+We use the exact predecessor [individual real rectangle calibration](https://github.com/ChurilovMaksim/BGS/blob/0ce7ea87/record/checkpoints/grothendieck-20270101/turn-0110/native_individual_real_rectangle_curvature_rare_positive_spectral_mass.md) with its actual unitary words, Wilson orientation, and stated error exponents. The formulas below explain why all errors needed at this stronger, operator-valued level are still controlled. Use the fixed physical phase conventions matching the character $e(k\cdot Y)$; for this proof let $F_k=U^p V^q$, $k=(p,q)$, with the corresponding orientation/dictionary. Fixed scalar gauges can be included in the Fourier test coefficients and do not change bounds at nonzero modes. Write $E=E_{\mathcal C}$.
+
+For $k\ne0$ the ordinary trace-by-conjugation proof applied separately to each irreducible copy yields the same dimension-independent inequality
+
+$$\| E(D_0 F_k)\|_{op}\le C(1+|p|+|pq|)N^{-1+2\eta}.$$
+
+Indeed $D_0F_k\in\mathcal A$, so the left is precisely the maximum absolute normalized irreducible trace. Conjugate $F_k$ by $V$ (or $U$ on the other axis). In the expansion of the nonzero power into conjugates of $[U,V]-I$, the quadratic remainders cost $O(p^2\|[U,V]-I\|_{op}^2)$ and commuting a cyclic term through $V^q$ costs $O(|q|j\|[U,V]-I\|_{op}^2)$ per term. Normalize by $N/|p|$ as in the scalar proof. Restriction to an invariant block only decreases the participating operator norms; switching axes covers $p=0$. At zero frequency the answer is exactly $Z$, not a presumed identity matrix.
+
+Let $b,c$ be the same rounded transverse long labels, $|b|+|c|=O(\ell)$, $|\det(b,c)|\asymp\ell^2$. The word commutator $[F_b,F_c]$ is a product of $O(\ell^2)$ signed conjugates of $[U,V]$ by words in $\mathcal A$ of length $O(\ell)$, with signed count $\det(b,c)$. The word curvature is its principal log normalized by $2\pi i\Delta$, calibrated with $\iota$. As in the predecessor, it is the signed average of the corresponding conjugates of $D_0$ up to $O(|\Delta|N^{2\eta})$ in operator norm. Moving the conjugating words past $F_k$ under $E$ is legal and costs $O(\ell |k|N^{-1+2\eta})$ in operator norm. This evaluates the relative trace of the word curvature multiplied by $F_k$ as $1_{k=0}Z$ up to the displayed errors and the single-word error above.
+
+For clarity the replacement by the **actual** $H_b,H_c$ does not require either to lie in $\mathcal A$ or normalize it. Up to phases they differ from $F_b,F_c$ by left unitary factors $I+L$ with $\|L\|_{op}=O(|\Delta| N^\eta)$. Changing one argument of the short commutator changes its logarithm, to first order, by a coboundary $\pm(L-\operatorname{Ad}F_j L)$ (possibly conjugated by the other short commutator, at quadratic cost), with $j=b$ or $c$, plus $O((|\Delta|N^\eta)^2)$ in operator norm. This follows by multiplication of the four factors and $\operatorname{Log}(I+E_0)=E_0+O(\|E_0\|^2)$; if the opposite argument was already replaced, its adjoint on $L$ differs from that of $F_j$ by $O((|\Delta|N^\eta)^2)$. When $F_k$ is multiplied on the right, relative cyclicity through $F_j\in\mathcal A$ bounds the residual linear term by $\|L\|\,\|[F_k,F_j]\|=O(|\Delta|\ell |k|N^{-1+2\eta})$. Dividing by $|\Delta|$ gives the same error as for the scalar trace. An equivalent explicit second-slot identity is $[A,(I+L)B]=\operatorname{Ad}_A(I+L)[A,B](I+L)^*$, giving the opposite signed coboundary.
+
+Finally the exact Wilson identity of the predecessor gives
+
+$$D_R=\operatorname{Ad}_{H_c^*}(D_{b,c}-I)+O(N^{-1+\eta}/|\Delta|),\qquad D_{b,c}=\operatorname{Log}[H_b,H_c]/(2\pi i\Delta).$$
+
+Here $\|D_{b,c}\|_{op}=O(N^\eta)$. In the outer conjugation replace $H_c$ by $F_c$ at operator cost $O(|\Delta|N^{2\eta})$, and move $F_c$ through $E$; passing $F_k$ costs $O(\ell |k|N^{-1+2\eta})$. Thus, even retaining just the word test, for every $|k|\le N^{.0001}$,
+
+$$\|E((D_R+I)F_k)-1_{k=0}Z\|_{op}\le C\{(1+|k|^2+\ell |k|)N^{-1+2\eta}+|\Delta|N^{2\eta}+N^{-1+\eta}/|\Delta|\}.\tag{C}$$
+
+Distinct scalar gauge choices at nonzero $k$ need only be read consistently when approximating the symbols. All potentially noncyclic leading terms have been reduced to a coboundary of an element actually in $\mathcal A$ acting on an arbitrary ambient error.
+
+## 3. From character words to symbols; charges and rare local bounds
+
+The cited calculation gives uniform native fixed-chart operator approximation, $H_k$ by $\operatorname{AW}(e(k\cdot Y))$ with error $O(N^{-.01})$ for $|k|\le N^{.0001}$, and $H_k$ by the correspondingly phased $F_k$ with error $O(|k|^2N^{-1+\eta})$. Use $\|D_R+I\|_{op}+\|Z\|_{op}\le C N^\eta$. The Fourier truncation of $f\circ Y^{-1}$ at $L=N^{.0001}$ has uniform error $O_f(L^{-\alpha})$ for any fixed $\alpha<.99$ and $\ell^1$ coefficient bound $O_f(L)$ (smooth positive bandlimited approximation, Cauchy–Schwarz and Parseval). For $|q|\le N^{.00001}$ physical Fourier modes the Hölder constant costs $O(1+|q|)$ and the $L^2$ norm stays bounded. These errors, and $O(L)$ times (C) and the quantified character approximation error times $N^\eta$, vanish with the stated exponents. The constant Fourier coefficient is precisely the structural Haar integral in (A). For the actual smooth selector $\chi_N$ use its precursor derivative bounds $O_j(N^{j(\kappa+\zeta)})$, $\kappa=10^{-7}$, $\zeta=10^{-6}$, so the same cutoff has superpolynomial uniform tail by integration by parts of sufficiently high order; the $\ell^1$-norm bound is still $O(L)$. This proves (A) and the stated extensions; no variation bound for a matrix-valued signed measure is assumed.
+
+The [actual logarithmic nuclear bound at this exact oriented rectangle and scale](https://github.com/ChurilovMaksim/BGS/blob/2f75b7c365d3c2fd36a2d8a795d09d2444f25262/record/checkpoints/grothendieck-20270101/turn-0150/native_logarithmic_trace_norm_actual_rectangle_graph_coarea.md) says $\|D_R\|_{1,N}\le C\log(2+N)$. Taking $f=1$ in (A), normalized trace norm is bounded by the operator error and $E$ is trace-norm contractive. Thus $\|Z\|_{1,N}\le 1+\|D_R\|_{1,N}+o(1)$. The exact central spectrum from §1 identifies its trace norm with the total absolute integer charge in (B).
+
+For any selfadjoint central sign selector $S=\operatorname{sign}Z$, the conditional law consequently extracts the actual signed curvature channel: $\operatorname{tr}_N S(D_R+I)\operatorname{AW}(f)=\|Z\|_{1,N}\int f(Y^{-1}y)dy+o(1)$ for fixed smooth $f$. More locally, write $P_N=\operatorname{AW}(\chi_N\circ Y)$, a positive contraction of normalized trace $O(N^{-c_1})$, $h_N=\int\chi_N\to1$. For any state $\omega$ on $\mathcal C$, uniformly,
+
+$$\omega(E((D_R+I)^2))\,\omega(E(P_N))\ \ge\ \big(h_N|\omega(Z)|-o(1)\big)_+^2.$$
+
+This is Cauchy–Schwarz for the positive functional $\omega\circ E$, with $P_N^2\le P_N$ and (A) kept with its **exact** $h_N$ (not $1+o(1)$ multiplied by uncontrolled $\|Z\|$). It quantifies local rare mass/curvature even on multiplicity coherences, but does not state small conditional mass in every block. The physical common horizontal near-invariant space is not presumed to lie in $\mathcal C$, and these unconditional statements do not estimate its dimension or prove Half or Sine₂.

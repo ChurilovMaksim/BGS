@@ -2167,7 +2167,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2572 registered claims: 2501 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2590 registered claims: 2519 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -2334,7 +2334,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (2462 claims)
+### TRACE family (2480 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -4800,5 +4800,23 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2637` | **PROVED** | Literal canonical signed Half Tauberian box and common pinned-clock obstruction |
 | `BGS-TRACE-2638` | **PROVED** | Whole-bin labelled backward moment transport with loss 2p-1 |
 | `BGS-TRACE-2639` | **PROVED** | Stationary Janossy Neumann kinetic minimum characterizes Sine2 and one marginal heat criterion |
+| `BGS-TRACE-2640` | **PROVED** | Optimal deterministic-source circular heat global total variation scale and exact clock rates |
+| `BGS-TRACE-2641` | **PROVED** | Actual all-odd one-step mesoscopic heat specific Fisher saturation and random statistic convergence |
+| `BGS-TRACE-2642` | **PROVED** | Full specific Fisher obstruction for finite prefix-silent combs across divisibility scales |
+| `BGS-TRACE-2643` | **PROVED** | Exact native complex trace prefix and determinant do not enforce earlier weak heat universality |
+| `BGS-TRACE-2644` | **PROVED** | Native canonical signed Half failure forces phase scattering excess on every microscopic arc |
+| `BGS-TRACE-2645` | **PROVED** | Exact native zero-angle delay escape plateau of the signed canonical response |
+| `BGS-TRACE-2646` | **PROVED** | Actual all-base rare Wilson curvature covariance effective-rank growth and rank ceiling |
+| `BGS-TRACE-2647` | **PROVED** | Actual operator-valued Wilson rectangle structural trace and logarithmic absolute Bott charges |
+| `BGS-TRACE-2648` | **PROVED** | Actual two-copy transverse structural Fourier curvature currents |
+| `BGS-TRACE-2649` | **PROVED** | Actual two-copy Fejer curvature current anti-concentration and sharp Bell offset distribution |
+| `BGS-TRACE-2650` | **PROVED** | Uniform native subpower Lie dispersion for arbitrary traceless Hermitian observables |
+| `BGS-TRACE-2651` | **PROVED** | Universal complex native tangent uncertainty and near-linear exact port dictionary |
+| `BGS-TRACE-2652` | **PROVED** | Growing-depth normalized native derived curvature fields with polynomial evaluation budget |
+| `BGS-TRACE-2653` | **PROVED** | Prime-power tensor comparison shows strong observable uncertainty and rare commutator marker cannot alone exclude extensive fixed space |
+| `BGS-TRACE-2654` | **PROVED** | Native quadratic cut dispersion, two-share decoding obstruction and one-reader PPT witness |
+| `BGS-TRACE-2655` | **PROVED** | Native linear cut-readout and adaptive recorded entropy against delayed quantum side information |
+| `BGS-TRACE-2656` | **PROVED** | True signed Wilson curvature cannot admit monotone or sharply locked pair records |
+| `BGS-TRACE-2657` | **PROVED** | Occupied native curvature pair-sum branching versus vertical branching |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
