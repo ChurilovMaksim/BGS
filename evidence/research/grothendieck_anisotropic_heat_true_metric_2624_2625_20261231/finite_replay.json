@@ -1,0 +1,99 @@
+{
+  "scope": "Fresh exact original and maintained replays, optimizer-safe explicit tests, bounded Lean warnings-as-errors. Finite, not analytic proof.",
+  "claims": [
+    "BGS-TRACE-2624",
+    "BGS-TRACE-2625"
+  ],
+  "runs": [
+    {
+      "mode": "positive-normal",
+      "sha256": "361ce2e51be35a21e1b21ae02c105b20887093a14485503e32cfc1adfe45e05f",
+      "path": "computations/verification/verify_groth_true_metric_neutral_heat.py",
+      "returncode": 0,
+      "status": "PASS",
+      "stdout": "nonnormal parity bilateral Gramian cases 100\nexact modular cyclic actions 360\ncomposite modular flat Gauss cases 48\nradial Hessian cases 80 max scaled error 2.890871701743958e-09\n",
+      "stderr": ""
+    },
+    {
+      "mode": "positive-repeat",
+      "sha256": "361ce2e51be35a21e1b21ae02c105b20887093a14485503e32cfc1adfe45e05f",
+      "path": "computations/verification/verify_groth_true_metric_neutral_heat.py",
+      "returncode": 0,
+      "status": "PASS",
+      "stdout": "nonnormal parity bilateral Gramian cases 100\nexact modular cyclic actions 360\ncomposite modular flat Gauss cases 48\nradial Hessian cases 80 max scaled error 2.890871701743958e-09\n",
+      "stderr": ""
+    },
+    {
+      "mode": "original-exact",
+      "sha256": "361ce2e51be35a21e1b21ae02c105b20887093a14485503e32cfc1adfe45e05f",
+      "path": "check_metric_neutral_heat.py",
+      "returncode": 0,
+      "status": "PASS",
+      "stdout": "nonnormal parity bilateral Gramian cases 100\nexact modular cyclic actions 360\ncomposite modular flat Gauss cases 48\nradial Hessian cases 80 max scaled error 2.890871701743958e-09\n",
+      "stderr": ""
+    },
+    {
+      "mode": "explicit-optimized--O",
+      "sha256": "361ce2e51be35a21e1b21ae02c105b20887093a14485503e32cfc1adfe45e05f",
+      "path": "computations/verification/verify_groth_true_metric_neutral_heat.py",
+      "returncode": 0,
+      "status": "PASS",
+      "stdout": "nonnormal parity bilateral Gramian cases 100\nexact modular cyclic actions 360\ncomposite modular flat Gauss cases 48\nradial Hessian cases 80 max scaled error 2.890871701743958e-09\n",
+      "stderr": ""
+    },
+    {
+      "mode": "explicit-optimized--OO",
+      "sha256": "361ce2e51be35a21e1b21ae02c105b20887093a14485503e32cfc1adfe45e05f",
+      "path": "computations/verification/verify_groth_true_metric_neutral_heat.py",
+      "returncode": 0,
+      "status": "PASS",
+      "stdout": "nonnormal parity bilateral Gramian cases 100\nexact modular cyclic actions 360\ncomposite modular flat Gauss cases 48\nradial Hessian cases 80 max scaled error 2.890871701743958e-09\n",
+      "stderr": ""
+    },
+    {
+      "mode": "explicit-optimized-env1",
+      "sha256": "361ce2e51be35a21e1b21ae02c105b20887093a14485503e32cfc1adfe45e05f",
+      "path": "computations/verification/verify_groth_true_metric_neutral_heat.py",
+      "returncode": 0,
+      "status": "PASS",
+      "stdout": "nonnormal parity bilateral Gramian cases 100\nexact modular cyclic actions 360\ncomposite modular flat Gauss cases 48\nradial Hessian cases 80 max scaled error 2.890871701743958e-09\n",
+      "stderr": ""
+    },
+    {
+      "mode": "explicit-optimized-env2",
+      "sha256": "361ce2e51be35a21e1b21ae02c105b20887093a14485503e32cfc1adfe45e05f",
+      "path": "computations/verification/verify_groth_true_metric_neutral_heat.py",
+      "returncode": 0,
+      "status": "PASS",
+      "stdout": "nonnormal parity bilateral Gramian cases 100\nexact modular cyclic actions 360\ncomposite modular flat Gauss cases 48\nradial Hessian cases 80 max scaled error 2.890871701743958e-09\n",
+      "stderr": ""
+    },
+    {
+      "mode": "lean-warning-error",
+      "sha256": "5bedad8034483c589125e131a45f932f3a558519b5a22e8a3c13e447098d78bf",
+      "path": "formalization/Bgs/MetricNeutralHeatFinite.lean",
+      "returncode": 0,
+      "status": "PASS",
+      "stdout": "'Bgs.MetricNeutralHeatFinite.steinScaled' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.MetricNeutralHeatFinite.bilateralLinear' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.MetricNeutralHeatFinite.localMetricConstant' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.MetricNeutralHeatFinite.projectionConstant' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.MetricNeutralHeatFinite.neutralQuotient' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.MetricNeutralHeatFinite.quadraticPair' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.MetricNeutralHeatFinite.squareCompleteScaled' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.MetricNeutralHeatFinite.braidCross' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "mode": "adverse-wrong-cyclic-phase",
+      "sha256": "a66e1dd2afb6aee1865a4abb7aaa69cf3b9c6bfb8043d10b3bea26b64d618e1e",
+      "path": "wrong-cyclic-phase.py",
+      "returncode": 1,
+      "status": "PASS",
+      "stdout": "nonnormal parity bilateral Gramian cases 100\n",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/2405303300ef/metric-integration/tmp7ma3s6rr/wrong-cyclic-phase.py\", line 73, in <module>\n    check((Ap-A+loc-g)%N==0,'vector local neutral action')\n  File \"/workspace/scratch/2405303300ef/metric-integration/tmp7ma3s6rr/wrong-cyclic-phase.py\", line 7, in check\n    if not test:raise AssertionError(name)\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: vector local neutral action\n"
+    },
+    {
+      "mode": "adverse-wrong-radial-drift",
+      "sha256": "c189bdcd1693151e31ae9624ccb6cae19d49883db65592219f46b1b1160e8c69",
+      "path": "wrong-radial-drift.py",
+      "returncode": 1,
+      "status": "PASS",
+      "stdout": "nonnormal parity bilateral Gramian cases 100\nexact modular cyclic actions 360\ncomposite modular flat Gauss cases 48\n",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/2405303300ef/metric-integration/tmp7ma3s6rr/wrong-radial-drift.py\", line 114, in <module>\n    err=abs(obs-want)/max(1,abs(want));check(err<2e-6,'ratio radial Hessian')\n                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/scratch/2405303300ef/metric-integration/tmp7ma3s6rr/wrong-radial-drift.py\", line 7, in check\n    if not test:raise AssertionError(name)\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ratio radial Hessian\n"
+    }
+  ]
+}

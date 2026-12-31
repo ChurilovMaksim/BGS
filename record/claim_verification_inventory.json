@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "29969622ed7eed806a5ba1475bf9ea85d9551aea",
+  "source_blob_sha": "cbdb3af108f29e760e310714fc8f65d43938d343",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -103804,6 +103804,182 @@
         "evidence": 19,
         "verifiers": 1,
         "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261231"
+    },
+    {
+      "id": "BGS-TRACE-2622",
+      "title": "Stationary-pole sign recovery for projected unitary contact renewal with dimension-free microscopic gap rounding",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "General projected unitary adjoint determinant: exact frozen stationary coefficients nonnegative even nonnormal; weak exterior nonstationary Abel effective-rank condition after arbitrary ultra-close gap rounding implies one-sided canonical contact tail sign. No actual exterior tightness, two-sided UI, damped or zero-contact value, full J2/Half/Sine2. Generator overlap invertibility is prior TRACE1112.",
+      "evidence": [
+        "evidence/research/grothendieck_stationary_pole_entropy_2622_2623_20261231/MANIFEST.json",
+        "evidence/research/grothendieck_stationary_pole_entropy_2622_2623_20261231/finite_replay.json",
+        "evidence/research/grothendieck_stationary_pole_entropy_2622_2623_20261231/canonical_render.json",
+        "evidence/research/grothendieck_stationary_pole_entropy_2622_2623_20261231/README.md",
+        "evidence/research/grothendieck_stationary_pole_entropy_2622_2623_20261231/verifier_adaptations.json",
+        "evidence/research/grothendieck_stationary_pole_entropy_2622_2623_20261231/adverse_replay.json",
+        "evidence/research/grothendieck_stationary_pole_entropy_2622_2623_20261231/strict-pdf.json",
+        "evidence/research/grothendieck_stationary_pole_entropy_2622_2623_20261231/originals/EntropyPVMPoleFinite.log.txt",
+        "evidence/research/grothendieck_stationary_pole_entropy_2622_2623_20261231/originals/EntropyPVMPoleFinite_initial_warning.log.txt",
+        "evidence/research/grothendieck_stationary_pole_entropy_2622_2623_20261231/originals/check_entropy_pvm_stationary_freeze.log.txt",
+        "evidence/research/grothendieck_stationary_pole_entropy_2622_2623_20261231/originals/check_entropy_pvm_stationary_freeze.py.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_groth_stationary_pole_entropy_pvm.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/EntropyPVMPoleFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 11,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261231"
+    },
+    {
+      "id": "BGS-TRACE-2623",
+      "title": "Entropy-shifted orthogonal quantum Koopman normal form, exact effective frame rank and sparse structural transitions",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Literal native hyperbolic map under prior fixed entropy gap, Gibbs, coherent/Weyl and exact digit routing premises: for every fixed beta<H/(2chi), actual holonomy frame fixed-mass rank N^{2 beta chi/H+o(1)}, true common orthogonal PVM, sparse block U and positive one-step structural joint law. Critical trace Bott collapse and intermediate-design obstruction. Normalized HS/trace errors do not transfer microscopic eigenangles; tensor sum count is ambient, not arbitrary survivor. Full J2/Half/Sine2 remains open.",
+      "evidence": [
+        "evidence/research/grothendieck_stationary_pole_entropy_2622_2623_20261231/MANIFEST.json",
+        "evidence/research/grothendieck_stationary_pole_entropy_2622_2623_20261231/finite_replay.json",
+        "evidence/research/grothendieck_stationary_pole_entropy_2622_2623_20261231/canonical_render.json",
+        "evidence/research/grothendieck_stationary_pole_entropy_2622_2623_20261231/README.md",
+        "evidence/research/grothendieck_stationary_pole_entropy_2622_2623_20261231/verifier_adaptations.json",
+        "evidence/research/grothendieck_stationary_pole_entropy_2622_2623_20261231/adverse_replay.json",
+        "evidence/research/grothendieck_stationary_pole_entropy_2622_2623_20261231/strict-pdf.json",
+        "evidence/research/grothendieck_stationary_pole_entropy_2622_2623_20261231/originals/EntropyPVMPoleFinite.log.txt",
+        "evidence/research/grothendieck_stationary_pole_entropy_2622_2623_20261231/originals/EntropyPVMPoleFinite_initial_warning.log.txt",
+        "evidence/research/grothendieck_stationary_pole_entropy_2622_2623_20261231/originals/check_entropy_pvm_stationary_freeze.log.txt",
+        "evidence/research/grothendieck_stationary_pole_entropy_2622_2623_20261231/originals/check_entropy_pvm_stationary_freeze.py.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_groth_stationary_pole_entropy_pvm.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/EntropyPVMPoleFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 11,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261231"
+    },
+    {
+      "id": "BGS-TRACE-2624",
+      "title": "Uniform microscopic heat comparison under relative anisotropic Hermitian covariance by root-averaged Laplace tests and central Casimir",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "General finite unitary microscopic heat comparison: fixed relative constant covariance delta=o(1/log N), or integrated deterministic schedule analogue, gives same limiting weak common-origin Laplace/positive ratio laws, no count UI or eigenangle simplicity. No actual stationary or heated Sine2 premise inferred; traceless quotient suffices.",
+      "evidence": [
+        "evidence/research/grothendieck_anisotropic_heat_true_metric_2624_2625_20261231/MANIFEST.json",
+        "evidence/research/grothendieck_anisotropic_heat_true_metric_2624_2625_20261231/finite_replay.json",
+        "evidence/research/grothendieck_anisotropic_heat_true_metric_2624_2625_20261231/canonical_render.json",
+        "evidence/research/grothendieck_anisotropic_heat_true_metric_2624_2625_20261231/README.md",
+        "evidence/research/grothendieck_anisotropic_heat_true_metric_2624_2625_20261231/verifier_adaptations.json",
+        "evidence/research/grothendieck_anisotropic_heat_true_metric_2624_2625_20261231/adverse_replay.json",
+        "evidence/research/grothendieck_anisotropic_heat_true_metric_2624_2625_20261231/strict-pdf.json",
+        "evidence/research/grothendieck_anisotropic_heat_true_metric_2624_2625_20261231/originals/MetricNeutralHeatFinite.log.txt",
+        "evidence/research/grothendieck_anisotropic_heat_true_metric_2624_2625_20261231/originals/MetricNeutralHeatFinite_initial_failure.log.txt",
+        "evidence/research/grothendieck_anisotropic_heat_true_metric_2624_2625_20261231/originals/check_metric_neutral_heat.log.txt",
+        "evidence/research/grothendieck_anisotropic_heat_true_metric_2624_2625_20261231/originals/check_metric_neutral_heat.py.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_groth_true_metric_neutral_heat.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/MetricNeutralHeatFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 11,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261231"
+    },
+    {
+      "id": "BGS-TRACE-2625",
+      "title": "Exact true signed similarity metric and every-date bilateral native holonomy/curvature deflation",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "General discounted all-horizon observability-to-Lyapunov algebra applied to the literal compressive native K; true local-log metric and all-H broad penalty, exact signed similarity, bilateral factors and Schatten heat bound. Normalized curvature and conjugate penalty at alpha in (eta,1/2) has diverging true cumulative strength N^(1−2alpha)/polylog, removing previous insertion exponent restriction. No o(N) collective heat trace, signed parity gain, J2/Half/Sine2.",
+      "evidence": [
+        "evidence/research/grothendieck_anisotropic_heat_true_metric_2624_2625_20261231/MANIFEST.json",
+        "evidence/research/grothendieck_anisotropic_heat_true_metric_2624_2625_20261231/finite_replay.json",
+        "evidence/research/grothendieck_anisotropic_heat_true_metric_2624_2625_20261231/canonical_render.json",
+        "evidence/research/grothendieck_anisotropic_heat_true_metric_2624_2625_20261231/README.md",
+        "evidence/research/grothendieck_anisotropic_heat_true_metric_2624_2625_20261231/verifier_adaptations.json",
+        "evidence/research/grothendieck_anisotropic_heat_true_metric_2624_2625_20261231/adverse_replay.json",
+        "evidence/research/grothendieck_anisotropic_heat_true_metric_2624_2625_20261231/strict-pdf.json",
+        "evidence/research/grothendieck_anisotropic_heat_true_metric_2624_2625_20261231/originals/MetricNeutralHeatFinite.log.txt",
+        "evidence/research/grothendieck_anisotropic_heat_true_metric_2624_2625_20261231/originals/MetricNeutralHeatFinite_initial_failure.log.txt",
+        "evidence/research/grothendieck_anisotropic_heat_true_metric_2624_2625_20261231/originals/check_metric_neutral_heat.log.txt",
+        "evidence/research/grothendieck_anisotropic_heat_true_metric_2624_2625_20261231/originals/check_metric_neutral_heat.py.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_groth_true_metric_neutral_heat.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/MetricNeutralHeatFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 11,
+        "verifiers": 1,
+        "formalization": 1
       },
       "methods": [
         "analytic_proof",

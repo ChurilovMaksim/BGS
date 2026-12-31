@@ -1,0 +1,99 @@
+{
+  "scope": "Fresh exact original and maintained replays, optimizer-safe explicit tests, bounded Lean warnings-as-errors. Finite, not analytic proof.",
+  "claims": [
+    "BGS-TRACE-2622",
+    "BGS-TRACE-2623"
+  ],
+  "runs": [
+    {
+      "mode": "positive-normal",
+      "sha256": "00bfdc66940646aadaf95a4ffb10acf8073752d9d5b70eb77c0ace14c6964b88",
+      "path": "computations/verification/verify_groth_stationary_pole_entropy_pvm.py",
+      "returncode": 0,
+      "status": "PASS",
+      "stdout": "orthogonal POVM and sparse block replay 150\nstationary determinants 900 nonnegative coefficient predicates 2100\nnegative-tail scalar controls 4\n",
+      "stderr": ""
+    },
+    {
+      "mode": "positive-repeat",
+      "sha256": "00bfdc66940646aadaf95a4ffb10acf8073752d9d5b70eb77c0ace14c6964b88",
+      "path": "computations/verification/verify_groth_stationary_pole_entropy_pvm.py",
+      "returncode": 0,
+      "status": "PASS",
+      "stdout": "orthogonal POVM and sparse block replay 150\nstationary determinants 900 nonnegative coefficient predicates 2100\nnegative-tail scalar controls 4\n",
+      "stderr": ""
+    },
+    {
+      "mode": "original-exact",
+      "sha256": "00bfdc66940646aadaf95a4ffb10acf8073752d9d5b70eb77c0ace14c6964b88",
+      "path": "check_entropy_pvm_stationary_freeze.py",
+      "returncode": 0,
+      "status": "PASS",
+      "stdout": "orthogonal POVM and sparse block replay 150\nstationary determinants 900 nonnegative coefficient predicates 2100\nnegative-tail scalar controls 4\n",
+      "stderr": ""
+    },
+    {
+      "mode": "explicit-optimized--O",
+      "sha256": "00bfdc66940646aadaf95a4ffb10acf8073752d9d5b70eb77c0ace14c6964b88",
+      "path": "computations/verification/verify_groth_stationary_pole_entropy_pvm.py",
+      "returncode": 0,
+      "status": "PASS",
+      "stdout": "orthogonal POVM and sparse block replay 150\nstationary determinants 900 nonnegative coefficient predicates 2100\nnegative-tail scalar controls 4\n",
+      "stderr": ""
+    },
+    {
+      "mode": "explicit-optimized--OO",
+      "sha256": "00bfdc66940646aadaf95a4ffb10acf8073752d9d5b70eb77c0ace14c6964b88",
+      "path": "computations/verification/verify_groth_stationary_pole_entropy_pvm.py",
+      "returncode": 0,
+      "status": "PASS",
+      "stdout": "orthogonal POVM and sparse block replay 150\nstationary determinants 900 nonnegative coefficient predicates 2100\nnegative-tail scalar controls 4\n",
+      "stderr": ""
+    },
+    {
+      "mode": "explicit-optimized-env1",
+      "sha256": "00bfdc66940646aadaf95a4ffb10acf8073752d9d5b70eb77c0ace14c6964b88",
+      "path": "computations/verification/verify_groth_stationary_pole_entropy_pvm.py",
+      "returncode": 0,
+      "status": "PASS",
+      "stdout": "orthogonal POVM and sparse block replay 150\nstationary determinants 900 nonnegative coefficient predicates 2100\nnegative-tail scalar controls 4\n",
+      "stderr": ""
+    },
+    {
+      "mode": "explicit-optimized-env2",
+      "sha256": "00bfdc66940646aadaf95a4ffb10acf8073752d9d5b70eb77c0ace14c6964b88",
+      "path": "computations/verification/verify_groth_stationary_pole_entropy_pvm.py",
+      "returncode": 0,
+      "status": "PASS",
+      "stdout": "orthogonal POVM and sparse block replay 150\nstationary determinants 900 nonnegative coefficient predicates 2100\nnegative-tail scalar controls 4\n",
+      "stderr": ""
+    },
+    {
+      "mode": "lean-warning-error",
+      "sha256": "4ff37ac549a58fb86d9e33877c1d331602cb71fefcafea521daae8fda72eebbe",
+      "path": "formalization/Bgs/EntropyPVMPoleFinite.lean",
+      "returncode": 0,
+      "status": "PASS",
+      "stdout": "'Bgs.EntropyPVMPoleFinite.lowThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.EntropyPVMPoleFinite.highThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.EntropyPVMPoleFinite.stationaryAccretive' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.EntropyPVMPoleFinite.eigenLens' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.EntropyPVMPoleFinite.coefficientBounds' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.EntropyPVMPoleFinite.stationaryNumerator' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.EntropyPVMPoleFinite.roundWeight' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "mode": "adverse-wrong-frozen-determinant",
+      "sha256": "0a558612efa566abfc3901fb2843742fefc986b2ee2aaa3b7b989ac013c19bbd",
+      "path": "wrong-frozen-determinant.py",
+      "returncode": 1,
+      "status": "PASS",
+      "stdout": "orthogonal POVM and sparse block replay 150\n",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/2405303300ef/entropy-integration/tmpyzk3q76i/wrong-frozen-determinant.py\", line 90, in <module>\n    require(abs(lhs-rhs)<1e-7*max(1,abs(rhs)),'det')\n  File \"/workspace/scratch/2405303300ef/entropy-integration/tmpyzk3q76i/wrong-frozen-determinant.py\", line 7, in require\n    if not cond: raise AssertionError(tag)\n                 ^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: det\n"
+    },
+    {
+      "mode": "adverse-wrong-sparse-normalization",
+      "sha256": "60f3c9ab79267d25df8e347cc2442c2c1fd28bfe0fe9eb9c75c90a32acf17740",
+      "path": "wrong-sparse-normalization.py",
+      "returncode": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/2405303300ef/entropy-integration/tmpyzk3q76i/wrong-sparse-normalization.py\", line 60, in <module>\n    require(abs(hs(U-sparse)**2-b[~Eij].sum())<1e-8,'sparse exact')\n  File \"/workspace/scratch/2405303300ef/entropy-integration/tmpyzk3q76i/wrong-sparse-normalization.py\", line 7, in require\n    if not cond: raise AssertionError(tag)\n                 ^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: sparse exact\n"
+    }
+  ]
+}

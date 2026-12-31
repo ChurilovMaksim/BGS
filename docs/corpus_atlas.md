@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**3727 maintained proof notes; 10 topic views; 2558 core claim IDs.**
+**3736 maintained proof notes; 10 topic views; 2562 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 2487 |
+| proved | 2491 |
 | refuted | 1 |
 | verification-pending | 4 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 3525 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 3534 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -503,6 +503,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Mesoscopic fused-charge screening up to the sharp square-root window](../mathematics/fixed-map/mesoscopic_all_beta_screening_to_the_sharp_square_root_edge.md) | Consult proof and full ledger |
 | [A mesoscopic Toeplitz–Hankel transition for the fixed kicked cat](../mathematics/fixed-map/mesoscopic_kick_toeplitz_hankel_20261208.md) | Consult proof and full ledger |
 | [Fixed toral metaplectics: infinite order exactly characterizes affine free scrambling of the Planck mark, not unheated spectral chaos](../mathematics/fixed-map/metaplectic_affine_free_shift_classification_and_integrable_arithmetic_local_law.md) | Consult proof and full ledger |
+| [Dimension-free microscopic heat comparison by root-averaged positive ratios and the Casimir](../mathematics/fixed-map/microscopic_anisotropic_heat_root_ratio_stability.md) | Consult proof and full ledger |
 | [Exact microscopic noise defect and barriers to deterministic transfer](../mathematics/fixed-map/microscopic_noise_removal.md) | `BGS-FLOW-015` (proved) |
 | [Microscopic stability obstruction: fixed-block mixing and every-lag deletion do not bound the full unmarked Heisenberg moments](../mathematics/fixed-map/microscopic_rounding_fixed_block_deletion_obstruction.md) | `BGS-TRACE-1207` (proved) |
 | [Minimal-port angular averaging and a coherent all-pair obstruction](../mathematics/fixed-map/minimal_port_angular_averaging_paley_obstruction.md) | `BGS-TRACE-1549` (proved) |
@@ -965,6 +966,8 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Exact occupation endpoint derivatives and sharp dephasing information barrier](../mathematics/fixed-map/native_endpoint_occupation_derivatives_and_dephasing_information_barrier.md) | `BGS-TRACE-1377` (proved) |
 | [Energy-transfer bounds for the native kicked map](../mathematics/fixed-map/native_energy_transfer_shifted_windows_and_phase_plate_volume.md) | `BGS-TRACE-1112` (proved) |
 | [A one-leg readout obstruction for actual transported entangled charge blocks](../mathematics/fixed-map/native_entangled_charge_local_readout.md) | Consult proof and full ledger |
+| [Entropy-shifted semiclassical scale and critical holonomy frame collapse](../mathematics/fixed-map/native_entropy_shifted_critical_holonomy_frame.md) | Consult proof and full ledger |
+| [Entropy-shifted orthogonal quantum Koopman normal form](../mathematics/fixed-map/native_entropy_shifted_orthogonal_quantum_koopman.md) | Consult proof and full ledger |
 | [Actual equal-clock W6 absolute pair deletion for approximate time-dependent affine partners with sparse unknown failures](../mathematics/fixed-map/native_equal_clock_approximate_piecewise_affine_partner_deletion.md) | `BGS-TRACE-1956` (proved) |
 | [Actual equal-clock complete-displacement joint phase law at exponential angular resolution](../mathematics/fixed-map/native_equal_clock_complete_displacement_joint_phase_law.md) | `BGS-TRACE-1962` (proved) |
 | [Endpoint \(N^{-2/3}\) gap by the critical semiclassical cutoff](../mathematics/fixed-map/native_equal_offset_all_power_critical_cutoff.md) | Consult proof and full ledger |
@@ -1788,6 +1791,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Static spectral pair Gram and uniform logarithmic atom exclusion for every nonzero native Weyl row](../mathematics/fixed-map/native_static_spectral_pair_gram_all_label_log_atom_exclusion.md) | `BGS-TRACE-1506` (proved) |
 | [Actual protected static transpose Wick sector: Poisson collision calendars at Heisenberg clocks](../mathematics/fixed-map/native_static_transpose_wick_poisson_calendar.md) | `BGS-TRACE-1927` (proved) |
 | [Uniform native static gap for time-varying microscopic generator permutation graphs](../mathematics/fixed-map/native_static_varying_microscopic_permutation_gap.md) | Consult proof and full ledger |
+| [Stationary-pole sign recovery for the exact contact renewal determinant](../mathematics/fixed-map/native_stationary_pole_signed_contact_freeze.md) | Consult proof and full ledger |
 | [Strict Shannon–collision dimension gap and product-marginal typical aperture rank](../mathematics/fixed-map/native_strict_Shannon_collision_gap_and_typical_aperture_rank.md) | Consult proof and full ledger |
 | [Strictly subcubic true broad Green rank by square-root marginal uniformization](../mathematics/fixed-map/native_strict_subcubic_actual_hard_green_density_uniformization.md) | `BGS-TRACE-1318` (proved) |
 | [Exact two-mode compression of the shorter-only raw prefix and its matched identity limit](../mathematics/fixed-map/native_strictly_shorter_two_mode_exact_ward_compression.md) | Consult proof and full ledger |
@@ -1843,6 +1847,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Scrambling of a single frozen Planck observable on every translated long calendar](../mathematics/fixed-map/native_true_frozen_planck_heisenberg_window_fourth_order_freeness.md) | Consult proof and full ledger |
 | [The very same physical Gabor occupation derivative in native single-impulse W6, and a quenched negative distinct-primitive identity](../mathematics/fixed-map/native_true_gabor_occupation_single_impulse_and_negative_distinct_primitive_shear.md) | Consult proof and full ledger |
 | [The true W6 matching resolution has an intrinsically decodable permutation and a pooled Poisson activation law](../mathematics/fixed-map/native_true_matching_cycle_hellinger_decoding_and_pooled_poisson_gumbel.md) | Consult proof and full ledger |
+| [Exact signed-similarity Lyapunov metric and every-date native holonomy deflation](../mathematics/fixed-map/native_true_metric_every_date_signed_holonomy_deflation.md) | Consult proof and full ledger |
 | [Linear near-rotation neighborhoods in the true no-common dictionaries](../mathematics/fixed-map/native_true_no_common_near_rotation.md) | `BGS-TRACE-1041` (proved) |
 | [True real unitary noise preserves the actual factorial hierarchy with no higher-moment condition](../mathematics/fixed-map/native_true_quenched_factorial_hierarchy_and_equal_order_transfer.md) | Consult proof and full ledger |
 | [Signed thermal freezing in displacement variation, including the intrinsically decoded full matching](../mathematics/fixed-map/native_true_signed_thermal_displacement_freezing.md) | Consult proof and full ledger |
@@ -3452,6 +3457,10 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [BGS-TRACE-2619: Actual static half-clock spectral near-mode count, true Frobenius survival and no-cost signed insertion of the genuine mixed holonomy walk](../mathematics/fixed-map/registration_trace_2619.md) | `BGS-TRACE-2619` (proved) |
 | [BGS-TRACE-2620: Actual deep soft core in sharp native aperture, opposite-sign flux, exact chiral index boundary and genuine growing short signed soft-block replacement](../mathematics/fixed-map/registration_trace_2620.md) | `BGS-TRACE-2620` (proved) |
 | [BGS-TRACE-2621: Dimension-free fermionic particle-hole comparison, local total-variation universality and sharp kinetic Fisher saturation](../mathematics/fixed-map/registration_trace_2621.md) | `BGS-TRACE-2621` (proved) |
+| [BGS-TRACE-2622: Stationary-pole sign recovery for projected unitary contact renewal with dimension-free microscopic gap rounding](../mathematics/fixed-map/registration_trace_2622.md) | `BGS-TRACE-2622` (proved) |
+| [BGS-TRACE-2623: Entropy-shifted orthogonal quantum Koopman normal form, exact effective frame rank and sparse structural transitions](../mathematics/fixed-map/registration_trace_2623.md) | `BGS-TRACE-2623` (proved) |
+| [BGS-TRACE-2624: Uniform microscopic heat comparison under relative anisotropic Hermitian covariance by root-averaged Laplace tests and central Casimir](../mathematics/fixed-map/registration_trace_2624.md) | `BGS-TRACE-2624` (proved) |
+| [BGS-TRACE-2625: Exact true signed similarity metric and every-date bilateral native holonomy/curvature deflation](../mathematics/fixed-map/registration_trace_2625.md) | `BGS-TRACE-2625` (proved) |
 | [Finite-jet interpolation at the literal map: all prescribed short trace data can survive](../mathematics/fixed-map/relative_primitive_actions_preserve_native_jets_20261211.md) | `BGS-TRACE-493` (proved) |
 | [Residual-125 packets and uniform second-order splitting](../mathematics/fixed-map/residual125_uniform_splitting.md) | Consult proof and full ledger |
 | [Residual-25 affine-return discriminator](../mathematics/fixed-map/residual25_affine_dictionary.md) | Consult proof and full ledger |
