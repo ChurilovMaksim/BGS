@@ -1,5 +1,38 @@
 # Theorem families and their limits
 
+## 2026-12-31: Actual signed geometric apertures and quantitative positive budget
+
+**BGS-TRACE-2585 (proved):** [Deterministic mean-root interval-count convex order and sharp nonlinear reverse moment threshold](../mathematics/fixed-map/registration_trace_2585.md). Any finite input, all interval lengths, all mean-root heat times, convex-order contraction and nonlinear reverse moment transfer with sharp threshold. Actual unheated criterion remains conditional.
+
+**BGS-TRACE-2586 (proved):** [Actual half-clock full sharp adjacency deletion for temporally repeated anchor records](../mathematics/fixed-map/registration_trace_2586.md). Original signed W6 full sharp broad projector, repeated temporal labels with specified high occupancy. Exact chronology and nested loss for positive density repeats. No generic nonreturn estimate.
+
+**BGS-TRACE-2587 (proved):** [Actual uncoloured and interlaced doubleton deletion with full sharp adjacency](../mathematics/fixed-map/registration_trace_2587.md). Physical two-tape signed W6, dimension-free four-tape row-column bound, arbitrary disjoint chronological repeated doubletons, complete sharp adjacency. Positive-density repeat deletion, not generic unmatched.
+
+**BGS-TRACE-2588 (proved):** [Causal adaptive switching of actual signed anchor readouts without alphabet entropy](../mathematics/fixed-map/registration_trace_2588.md). Actual anchored signed W6 proper-period seam for the admissible adaptive prefix geometry; prefix tree, not future-conditioned arbitrary selectors. Dense unmarked complement open.
+
+**BGS-TRACE-2589 (proved):** [Actual continuous moving-band signed seam deletion without a common code partition](../mathematics/fixed-map/registration_trace_2589.md). Moving bands of width cN/log N with fragmented sparse failures and unknown affine center, original signed proper-period seam; fixed coindex and spectator conditions as stated. No full sharp generic k=2 bound.
+
+**BGS-TRACE-2590 (proved):** [Native sorted spectral cycle block approximation and canonical winding restrictions](../mathematics/fixed-map/registration_trace_2590.md). Spectral sorted-basis exact unitary block construction, short block deletion and winding restrictions. This is not a physical Weyl-coordinate approximation nor canonical pair limit.
+
+**BGS-TRACE-2591 (proved):** [Sharp geometrical cluster capacity for the unheated positive pin](../mathematics/fixed-map/registration_trace_2591.md). Complete unheated positive pin comparable to adaptive geometric capacity, including label multiplicity. Conditional sharp scaling and nonnative equality examples, no actual native upper.
+
+**BGS-TRACE-2592 (proved):** [Short trace Fejer pin rigidity and mesoscopic Bragg concentration](../mathematics/fixed-map/registration_trace_2592.md). General complete unheated pin extremality implies near-mesoscopic cluster and comb rigidity; sharp reference short-window coefficient. The actual pressure-prefix exclusion is separately stated.
+
+**BGS-TRACE-2593 (proved):** [Actual full previously proved short trace horizon excludes earlier pressure-cell extremality and pins population](../mathematics/fixed-map/registration_trace_2593.md). Original literal map on all odd dimensions; uses exact stronger prior TRACE651 L12 horizon, improving the old headline comparison, uniform population in pressure-cell arcs, not extending registered TRACE651 itself or establishing Planck scale.
+
+**BGS-TRACE-2594 (proved):** [Unheated pin sharp increasing-concave order and adaptive origin quantile threshold](../mathematics/fixed-map/registration_trace_2594.md). Actual rescaled positive pin lower order and trimmed quantile, subcritical moment lower bounds and origin shift stability. Extremal matching comparison is nonnative; no native sharp upper.
+
+**BGS-TRACE-2595 (proved):** [Physical kick torus algebraic unseparated intensity tomography](../mathematics/fixed-map/registration_trace_2595.md). Literal native torus family, algebraic independence rank and dimension count for unseparated full intensity, finite ambiguity not global uniqueness; no native asymptotic local law.
+
+**BGS-TRACE-2596 (proved):** [Physical synchronized inverse gain infinite Cesaro mean with coercive gradient frame](../mathematics/fixed-map/registration_trace_2596.md). Actual finite native dimensions and joint powering determines inverse-gain tail, no uniform horizon or native BGS.
+
+**BGS-TRACE-2597 (proved):** [Actual inverse heat eightfold Sturm escape on literal tower level 32](../mathematics/fixed-map/registration_trace_2597.md). One explicit finite N=41^32, genuine moving rails, monotone large escape fraction and Mahler lower bound; no infinite-tower or unheated Sine claim.
+
+**BGS-TRACE-2598 (proved):** [Effective all-tower inverse secular tropical radial distribution](../mathematics/fixed-map/registration_trace_2598.md). Actual full 41 tower in the very large inverse age regime relative to the effective coefficient floor; uniform limiting scaled root radii, half outside and sharp Mahler slope. Not bounded or slowly diverging-age evaluation and not unheated BGS.
+
+**BGS-TRACE-2599 (proved):** [Sharp quantitative complete half-Heisenberg positive-budget stability with hidden diffraction defect](../mathematics/fixed-map/registration_trace_2599.md). Assuming original bounded marked Ward limits and a near-sharp positive sub-half-Heisenberg budget, quantitative variance and linear canonical signed stability despite hidden pair escape; exact sharp variance coefficient. Neither actual Ward nor scalar budget evaluated.
+
+
 ## 2026-12-31: Signed mixed-order apertures and deterministic mean-secular flow
 
 **BGS-TRACE-2576 (proved):** [Actual signed cancellation in translated mixed-order winding apertures at doubly logarithmic coindex](../mathematics/fixed-map/registration_trace_2576.md). All odd N, actual full root-summed signed l1 on every translate of exponential-in-m/loglog N mixed additive orders; exact proper-period readout and true unsigned obstruction. Dense unmatched, J2 and Sine2 open.
@@ -2027,7 +2060,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2521 registered claims: 2450 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2536 registered claims: 2465 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -2194,7 +2227,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (2411 claims)
+### TRACE family (2426 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -4609,5 +4642,20 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2582` | **PROVED** | Sharp deterministic complex-root flux of the inverse secular polynomial |
 | `BGS-TRACE-2583` | **PROVED** | Quantitative Sine-beta attractive secular heat cluster escape hierarchy |
 | `BGS-TRACE-2584` | **PROVED** | Actual inverse-secular Hermite eight-cluster and Mahler escape through literal tower level 31 |
+| `BGS-TRACE-2585` | **PROVED** | Deterministic mean-root interval-count convex order and sharp nonlinear reverse moment threshold |
+| `BGS-TRACE-2586` | **PROVED** | Actual half-clock full sharp adjacency deletion for temporally repeated anchor records |
+| `BGS-TRACE-2587` | **PROVED** | Actual uncoloured and interlaced doubleton deletion with full sharp adjacency |
+| `BGS-TRACE-2588` | **PROVED** | Causal adaptive switching of actual signed anchor readouts without alphabet entropy |
+| `BGS-TRACE-2589` | **PROVED** | Actual continuous moving-band signed seam deletion without a common code partition |
+| `BGS-TRACE-2590` | **PROVED** | Native sorted spectral cycle block approximation and canonical winding restrictions |
+| `BGS-TRACE-2591` | **PROVED** | Sharp geometrical cluster capacity for the unheated positive pin |
+| `BGS-TRACE-2592` | **PROVED** | Short trace Fejer pin rigidity and mesoscopic Bragg concentration |
+| `BGS-TRACE-2593` | **PROVED** | Actual full previously proved short trace horizon excludes earlier pressure-cell extremality and pins population |
+| `BGS-TRACE-2594` | **PROVED** | Unheated pin sharp increasing-concave order and adaptive origin quantile threshold |
+| `BGS-TRACE-2595` | **PROVED** | Physical kick torus algebraic unseparated intensity tomography |
+| `BGS-TRACE-2596` | **PROVED** | Physical synchronized inverse gain infinite Cesaro mean with coercive gradient frame |
+| `BGS-TRACE-2597` | **PROVED** | Actual inverse heat eightfold Sturm escape on literal tower level 32 |
+| `BGS-TRACE-2598` | **PROVED** | Effective all-tower inverse secular tropical radial distribution |
+| `BGS-TRACE-2599` | **PROVED** | Sharp quantitative complete half-Heisenberg positive-budget stability with hidden diffraction defect |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

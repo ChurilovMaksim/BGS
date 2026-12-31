@@ -87508,6 +87508,807 @@
         "mathematics/fixed-map/literal_native_cayley_spectral_flow_transport_through32.md"
       ],
       "boundary": "True finite N=41^n, 1<=n<=31, at one common fixed microscopic age s*=1/40000; actual rail guards, deterministic root counts and Mahler lower bound, no infinite tower or Sine claim."
+    },
+    {
+      "id": "BGS-TRACE-2585",
+      "title": "Deterministic mean-root interval-count convex order and sharp nonlinear reverse moment threshold",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2585.md",
+      "dependencies": [
+        "BGS-TRACE-2580",
+        "BGS-TRACE-2495"
+      ],
+      "dependency_scope": "Exact checked primary proof with named inherited closure. Finite replays, independent review and bounded Lean kernels do not establish original unheated BGS.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/MANIFEST.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/program_manifest.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/finite_replays.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/lean_replays.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/review_bindings.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/canonical_render.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/README.md",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/reviews/independent_mean_root_convex_count_order_audit.md",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/reviews/independent_convex_and_doubleton_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_dirac_signed_geometry_positive_budget_2585_2599.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeMeanRootConvexCountsFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/dirac_signed_geometry_and_positive_budget_2585_2599.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_mean_root_convex_count_order_and_sharp_reverse_threshold.md",
+        "mathematics/fixed-map/native_conditional_mean_root_dyson_convex_transport.md",
+        "mathematics/fixed-map/native_mean_secular_heat_reversible_stationary_laws_and_critical_clock.md",
+        "mathematics/fixed-map/common_origin_principal_value_minimal_type_and_escape.md",
+        "mathematics/fixed-map/native_pressure_scale_poisson_envelopes_and_critical_all_angle_sine.md",
+        "mathematics/spectral_research/proofs/research_continuation_2026_10_20/odd_trace_and_algebraic_rigidity.md",
+        "mathematics/spectral_research/proofs/research_continuation_2026_10_20/gaussian_cocycle_and_modulus.md",
+        "mathematics/fixed-map/weighted_periodic_equidistribution.md",
+        "mathematics/fixed-map/circular_dyson_actual_start.md",
+        "mathematics/fixed-map/cauchy_schur_exact_radial_extremizers.md",
+        "mathematics/fixed-map/native_full_sine_above_inverse_log_vanishing_heat.md",
+        "mathematics/fixed-map/frozen_mesoscopic_regularity.md",
+        "mathematics/fixed-map/poisson_pair_heat_global_complement.md",
+        "mathematics/fixed-map/one_ratio_heat_mean_trace_and_time_average_endpoints.md",
+        "mathematics/fixed-map/native_high_clock_exact_two_particle_hole_heat_and_cross_covariance.md",
+        "mathematics/fixed-map/native_full_positive_ratio_finite_hole_character_cancellation.md",
+        "mathematics/fixed-map/exact_multi_probe_finite_schur_projection_and_sine_positive_ratio_reference.md",
+        "mathematics/fixed-map/native_postheisenberg_pair_fermionic_reflection_relaxation.md",
+        "mathematics/fixed-map/all_odd_full_schur_scope_working_20261230.md",
+        "mathematics/fixed-map/all_odd_triangular_matched_scope_working_20261230.md",
+        "mathematics/fixed-map/heat_transfer_global_microscopic_positive_ratio_dual.md",
+        "mathematics/fixed-map/native_rational_character_casimir_shell_microscopic_heat_scale.md",
+        "mathematics/fixed-map/native_wide_ratio_heat_and_ergodic_intensity_invariance.md",
+        "mathematics/fixed-map/native_projective_phase_independence.md",
+        "mathematics/fixed-map/palm_sharp_backward_heat.md",
+        "mathematics/fixed-map/deterministic_sharp_dyson_threshold.md",
+        "mathematics/fixed-map/fixed_positive_microscopic_dyson_time_retrospective_sine2.md",
+        "mathematics/fixed-map/fixed_micro_dyson_backward_count_moment_corollary.md",
+        "mathematics/fixed-map/jacobi_overcrowding_halo.md",
+        "mathematics/fixed-map/native_discriminant_quantitative_canonical_pair_transfer.md",
+        "mathematics/fixed-map/weak_sine2_fixed_grid_energy_defect.md",
+        "mathematics/fixed-map/slow_diffeomorphism_dyson_stability_and_native_prefix_bragg_memory.md",
+        "mathematics/fixed-map/coboundary_mobius_diffusion.md",
+        "mathematics/fixed-map/clock_structure_and_noise_scale.md",
+        "mathematics/spectral_research/proofs/research_continuation_2026_10_20/exact_amplitude.md",
+        "mathematics/fixed-map/native_diffuse_phase_dlr_transfer_and_static_charge_filter.md",
+        "mathematics/fixed-map/native_crowding_weighted_planck_canonical_stability_and_smooth_angle_transport.md",
+        "mathematics/fixed-map/native_unconditional_static_scattering_signed_positive_transfer.md",
+        "mathematics/fixed-map/native_circular_dlr_residual_transport_and_primitive_purification.md",
+        "mathematics/fixed-map/exact_low_trace_surgery_and_sharp_discriminant_energy_indistinguishability.md",
+        "mathematics/fixed-map/positive_blaschke_moving_diagonal_time_average_and_radial_flux.md",
+        "mathematics/fixed-map/native_microscopic_heat_positive_band_transport_radial_holder.md",
+        "mathematics/fixed-map/native_fixed_micro_heat_lower_calendar_signed_reversal.md",
+        "mathematics/fixed-map/native_w6_projected_matched_full_canonical_plateau.md",
+        "mathematics/fixed-map/native_triangular_two_primitive_early_clock_feedback.md",
+        "mathematics/fixed-map/native_lower_secular_channel_exact_rational_characters_and_cue_hs_scale.md",
+        "mathematics/fixed-map/native_companion_two_minor_lower_channel_hs_barrier.md"
+      ],
+      "boundary": "Any finite input, all interval lengths, all mean-root heat times, convex-order contraction and nonlinear reverse moment transfer with sharp threshold. Actual unheated criterion remains conditional."
+    },
+    {
+      "id": "BGS-TRACE-2586",
+      "title": "Actual half-clock full sharp adjacency deletion for temporally repeated anchor records",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2586.md",
+      "dependencies": [
+        "BGS-TRACE-1972",
+        "BGS-TRACE-1974",
+        "BGS-TRACE-1703"
+      ],
+      "dependency_scope": "Exact checked primary proof with named inherited closure. Finite replays, independent review and bounded Lean kernels do not establish original unheated BGS.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/MANIFEST.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/program_manifest.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/finite_replays.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/lean_replays.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/review_bindings.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/canonical_render.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/README.md",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/reviews/independent_convex_and_doubleton_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_dirac_signed_geometry_positive_budget_2585_2599.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeSharpDoubletonRecordFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/dirac_signed_geometry_and_positive_budget_2585_2599.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_half_clock_sharp_adjacency_temporal_anchor_deletion.md",
+        "mathematics/fixed-map/native-arbitrary-mask-twist-gauge.md",
+        "mathematics/fixed-map/native_auxiliary_algebraic_frequency_and_cyclotomic_conductor.md",
+        "mathematics/fixed-map/native_broad_green_nonpair_period4_micro_avoiding_pseudospectrum.md",
+        "mathematics/fixed-map/native_conditional_gcd_energy_and_four_slot_clock_cancellation.md",
+        "mathematics/fixed-map/native_exact_quantum_modulus_pressure_zero_bloch_transfer.md",
+        "mathematics/fixed-map/native_literal_heisenberg_uniform_deck_conditional_energy.md",
+        "mathematics/fixed-map/native_signed_incidence_atom_overlap_and_staggered_monitor_gap.md",
+        "mathematics/fixed-map/native_uniform_mixed_sign_affine_collective_calendar_gap.md",
+        "mathematics/fixed-map/native_w6_arithmetic_radical_and_retained_signed_cross_nonvanishing.md",
+        "mathematics/fixed-map/physical_native_bloch_higher_moment_floor.md",
+        "mathematics/fixed-map/physical_native_bloch_near_grid_energy.md",
+        "mathematics/fixed-map/physical_native_split_line_fejer_bridge.md",
+        "mathematics/fixed-map/native_joint_kick_bare_phase_stripe_uncertainty.md",
+        "mathematics/fixed-map/native_proper_period_displacement_exact_cyclic_difference_fold.md",
+        "mathematics/fixed-map/native_arbitrary_moving_weyl_tube_traceless_escape.md"
+      ],
+      "boundary": "Original signed W6 full sharp broad projector, repeated temporal labels with specified high occupancy. Exact chronology and nested loss for positive density repeats. No generic nonreturn estimate."
+    },
+    {
+      "id": "BGS-TRACE-2587",
+      "title": "Actual uncoloured and interlaced doubleton deletion with full sharp adjacency",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2587.md",
+      "dependencies": [
+        "BGS-TRACE-2586",
+        "BGS-TRACE-1972",
+        "BGS-TRACE-1703"
+      ],
+      "dependency_scope": "Exact checked primary proof with named inherited closure. Finite replays, independent review and bounded Lean kernels do not establish original unheated BGS.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/MANIFEST.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/program_manifest.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/finite_replays.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/lean_replays.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/review_bindings.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/canonical_render.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/README.md",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/reviews/independent_convex_and_doubleton_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_dirac_signed_geometry_positive_budget_2585_2599.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeSharpDoubletonRecordFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/dirac_signed_geometry_and_positive_budget_2585_2599.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_half_clock_uncoloured_doubleton_sharp_adjacent_records.md",
+        "mathematics/fixed-map/native_half_clock_sharp_adjacency_temporal_anchor_deletion.md",
+        "mathematics/fixed-map/native-arbitrary-mask-twist-gauge.md",
+        "mathematics/fixed-map/native_auxiliary_algebraic_frequency_and_cyclotomic_conductor.md",
+        "mathematics/fixed-map/native_broad_green_nonpair_period4_micro_avoiding_pseudospectrum.md",
+        "mathematics/fixed-map/native_conditional_gcd_energy_and_four_slot_clock_cancellation.md",
+        "mathematics/fixed-map/native_exact_quantum_modulus_pressure_zero_bloch_transfer.md",
+        "mathematics/fixed-map/native_literal_heisenberg_uniform_deck_conditional_energy.md",
+        "mathematics/fixed-map/native_signed_incidence_atom_overlap_and_staggered_monitor_gap.md",
+        "mathematics/fixed-map/native_uniform_mixed_sign_affine_collective_calendar_gap.md",
+        "mathematics/fixed-map/native_w6_arithmetic_radical_and_retained_signed_cross_nonvanishing.md",
+        "mathematics/fixed-map/physical_native_bloch_higher_moment_floor.md",
+        "mathematics/fixed-map/physical_native_bloch_near_grid_energy.md",
+        "mathematics/fixed-map/physical_native_split_line_fejer_bridge.md",
+        "mathematics/fixed-map/native_joint_kick_bare_phase_stripe_uncertainty.md",
+        "mathematics/fixed-map/native_proper_period_displacement_exact_cyclic_difference_fold.md",
+        "mathematics/fixed-map/native_arbitrary_moving_weyl_tube_traceless_escape.md"
+      ],
+      "boundary": "Physical two-tape signed W6, dimension-free four-tape row-column bound, arbitrary disjoint chronological repeated doubletons, complete sharp adjacency. Positive-density repeat deletion, not generic unmatched."
+    },
+    {
+      "id": "BGS-TRACE-2588",
+      "title": "Causal adaptive switching of actual signed anchor readouts without alphabet entropy",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2588.md",
+      "dependencies": [
+        "BGS-TRACE-2578",
+        "BGS-TRACE-1972",
+        "BGS-TRACE-1703"
+      ],
+      "dependency_scope": "Exact checked primary proof with named inherited closure. Finite replays, independent review and bounded Lean kernels do not establish original unheated BGS.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/MANIFEST.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/program_manifest.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/finite_replays.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/lean_replays.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/review_bindings.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/canonical_render.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/README.md",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/reviews/independent_adaptive_anchor_analytic_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_dirac_signed_geometry_positive_budget_2585_2599.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeAnchoredCoarseSeamFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/dirac_signed_geometry_and_positive_budget_2585_2599.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_adaptive_switching_anchor_signed_seam.md",
+        "mathematics/fixed-map/native_three_tape_entropy_free_coarse_signed_period_seam.md",
+        "mathematics/fixed-map/native_arbitrary_moving_weyl_tube_traceless_escape.md",
+        "mathematics/fixed-map/native-arbitrary-mask-twist-gauge.md",
+        "mathematics/fixed-map/native_auxiliary_algebraic_frequency_and_cyclotomic_conductor.md",
+        "mathematics/fixed-map/native_broad_green_nonpair_period4_micro_avoiding_pseudospectrum.md",
+        "mathematics/fixed-map/native_conditional_gcd_energy_and_four_slot_clock_cancellation.md",
+        "mathematics/fixed-map/native_exact_quantum_modulus_pressure_zero_bloch_transfer.md",
+        "mathematics/fixed-map/native_literal_heisenberg_uniform_deck_conditional_energy.md",
+        "mathematics/fixed-map/native_signed_incidence_atom_overlap_and_staggered_monitor_gap.md",
+        "mathematics/fixed-map/native_uniform_mixed_sign_affine_collective_calendar_gap.md",
+        "mathematics/fixed-map/native_w6_arithmetic_radical_and_retained_signed_cross_nonvanishing.md",
+        "mathematics/fixed-map/physical_native_bloch_higher_moment_floor.md",
+        "mathematics/fixed-map/physical_native_bloch_near_grid_energy.md"
+      ],
+      "boundary": "Actual anchored signed W6 proper-period seam for the admissible adaptive prefix geometry; prefix tree, not future-conditioned arbitrary selectors. Dense unmarked complement open."
+    },
+    {
+      "id": "BGS-TRACE-2589",
+      "title": "Actual continuous moving-band signed seam deletion without a common code partition",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2589.md",
+      "dependencies": [
+        "BGS-TRACE-2588",
+        "BGS-TRACE-2578",
+        "BGS-TRACE-1972"
+      ],
+      "dependency_scope": "Exact checked primary proof with named inherited closure. Finite replays, independent review and bounded Lean kernels do not establish original unheated BGS.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/MANIFEST.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/program_manifest.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/finite_replays.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/lean_replays.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/review_bindings.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/canonical_render.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/README.md",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/reviews/independent_contiguous_moving_band_analytic_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_dirac_signed_geometry_positive_budget_2585_2599.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeContiguousMovingBandFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/dirac_signed_geometry_and_positive_budget_2585_2599.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_contiguous_moving_band_proper_seam_no_code.md",
+        "mathematics/fixed-map/native_adaptive_switching_anchor_signed_seam.md",
+        "mathematics/fixed-map/native_three_tape_entropy_free_coarse_signed_period_seam.md",
+        "mathematics/fixed-map/native_arbitrary_moving_weyl_tube_traceless_escape.md",
+        "mathematics/fixed-map/native-arbitrary-mask-twist-gauge.md",
+        "mathematics/fixed-map/native_auxiliary_algebraic_frequency_and_cyclotomic_conductor.md",
+        "mathematics/fixed-map/native_broad_green_nonpair_period4_micro_avoiding_pseudospectrum.md",
+        "mathematics/fixed-map/native_conditional_gcd_energy_and_four_slot_clock_cancellation.md",
+        "mathematics/fixed-map/native_exact_quantum_modulus_pressure_zero_bloch_transfer.md",
+        "mathematics/fixed-map/native_literal_heisenberg_uniform_deck_conditional_energy.md",
+        "mathematics/fixed-map/native_signed_incidence_atom_overlap_and_staggered_monitor_gap.md",
+        "mathematics/fixed-map/native_uniform_mixed_sign_affine_collective_calendar_gap.md",
+        "mathematics/fixed-map/native_w6_arithmetic_radical_and_retained_signed_cross_nonvanishing.md",
+        "mathematics/fixed-map/physical_native_bloch_higher_moment_floor.md",
+        "mathematics/fixed-map/physical_native_bloch_near_grid_energy.md"
+      ],
+      "boundary": "Moving bands of width cN/log N with fragmented sparse failures and unknown affine center, original signed proper-period seam; fixed coindex and spectator conditions as stated. No full sharp generic k=2 bound."
+    },
+    {
+      "id": "BGS-TRACE-2590",
+      "title": "Native sorted spectral cycle block approximation and canonical winding restrictions",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2590.md",
+      "dependencies": [
+        "BGS-TRACE-113",
+        "BGS-TRACE-2446",
+        "BGS-TRACE-2466"
+      ],
+      "dependency_scope": "Exact checked primary proof with named inherited closure. Finite replays, independent review and bounded Lean kernels do not establish original unheated BGS.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/MANIFEST.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/program_manifest.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/finite_replays.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/lean_replays.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/review_bindings.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/canonical_render.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/README.md",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/reviews/independent_audit_ward_spectral_cycle_blocks.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_dirac_signed_geometry_positive_budget_2585_2599.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeSpectralBlockWindingFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/dirac_signed_geometry_and_positive_budget_2585_2599.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_spectral_cycle_blocks_and_ballistic_winding.md",
+        "mathematics/spectral_research/proofs/research_continuation_2026_10_20/odd_trace_and_algebraic_rigidity.md",
+        "mathematics/spectral_research/proofs/research_continuation_2026_10_20/exact_amplitude.md",
+        "mathematics/spectral_research/proofs/research_continuation_2026_10_20/gaussian_cocycle_and_modulus.md",
+        "mathematics/fixed-map/native_marked_screened_ward_as_fixed_positive_ratio_unmatched_combinations.md",
+        "mathematics/fixed-map/native_complete_edge_graph_fermionic_determinant_and_polymer_deletion.md",
+        "mathematics/fixed-map/position_chain_mixing.md",
+        "mathematics/fixed-map/four_branch_parametrix.md"
+      ],
+      "boundary": "Spectral sorted-basis exact unitary block construction, short block deletion and winding restrictions. This is not a physical Weyl-coordinate approximation nor canonical pair limit."
+    },
+    {
+      "id": "BGS-TRACE-2591",
+      "title": "Sharp geometrical cluster capacity for the unheated positive pin",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2591.md",
+      "dependencies": [
+        "BGS-TRACE-113",
+        "BGS-TRACE-2436"
+      ],
+      "dependency_scope": "Exact checked primary proof with named inherited closure. Finite replays, independent review and bounded Lean kernels do not establish original unheated BGS.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/MANIFEST.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/program_manifest.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/finite_replays.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/lean_replays.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/review_bindings.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/canonical_render.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/README.md",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/reviews/independent_audit_ward_capacity_fejer_and_finite_mahler.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_dirac_signed_geometry_positive_budget_2585_2599.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePositivePinClusterCapacityFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/dirac_signed_geometry_and_positive_budget_2585_2599.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_positive_pin_cluster_capacity_and_sharp_escape.md",
+        "mathematics/spectral_research/proofs/research_continuation_2026_10_20/odd_trace_and_algebraic_rigidity.md",
+        "mathematics/spectral_research/proofs/research_continuation_2026_10_20/exact_amplitude.md",
+        "mathematics/spectral_research/proofs/research_continuation_2026_10_20/gaussian_cocycle_and_modulus.md",
+        "mathematics/fixed-map/native_bounded_ward_single_projected_positive_ratio_upper_criterion.md"
+      ],
+      "boundary": "Complete unheated positive pin comparable to adaptive geometric capacity, including label multiplicity. Conditional sharp scaling and nonnative equality examples, no actual native upper."
+    },
+    {
+      "id": "BGS-TRACE-2592",
+      "title": "Short trace Fejer pin rigidity and mesoscopic Bragg concentration",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2592.md",
+      "dependencies": [
+        "BGS-TRACE-2591",
+        "BGS-TRACE-113"
+      ],
+      "dependency_scope": "Exact checked primary proof with named inherited closure. Finite replays, independent review and bounded Lean kernels do not establish original unheated BGS.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/MANIFEST.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/program_manifest.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/finite_replays.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/lean_replays.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/review_bindings.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/canonical_render.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/README.md",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/reviews/independent_audit_ward_capacity_fejer_and_finite_mahler.md",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/reviews/independent_full_pressure_and_concave_order_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_dirac_signed_geometry_positive_budget_2585_2599.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeFejerCapacityRigidityFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/dirac_signed_geometry_and_positive_budget_2585_2599.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_short_trace_fejer_capacity_rigidity_and_mesoscopic_bragg.md",
+        "mathematics/fixed-map/native_positive_pin_cluster_capacity_and_sharp_escape.md",
+        "mathematics/spectral_research/proofs/research_continuation_2026_10_20/odd_trace_and_algebraic_rigidity.md",
+        "mathematics/spectral_research/proofs/research_continuation_2026_10_20/exact_amplitude.md",
+        "mathematics/spectral_research/proofs/research_continuation_2026_10_20/gaussian_cocycle_and_modulus.md",
+        "mathematics/fixed-map/native_bounded_ward_single_projected_positive_ratio_upper_criterion.md"
+      ],
+      "boundary": "General complete unheated pin extremality implies near-mesoscopic cluster and comb rigidity; sharp reference short-window coefficient. The actual pressure-prefix exclusion is separately stated."
+    },
+    {
+      "id": "BGS-TRACE-2593",
+      "title": "Actual full previously proved short trace horizon excludes earlier pressure-cell extremality and pins population",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2593.md",
+      "dependencies": [
+        "BGS-TRACE-2592",
+        "BGS-TRACE-651",
+        "BGS-TRACE-1558",
+        "BGS-TRACE-2568"
+      ],
+      "dependency_scope": "Exact checked primary proof with named inherited closure. Finite replays, independent review and bounded Lean kernels do not establish original unheated BGS.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/MANIFEST.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/program_manifest.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/finite_replays.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/lean_replays.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/review_bindings.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/canonical_render.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/README.md",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/reviews/independent_full_pressure_and_concave_order_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_dirac_signed_geometry_positive_budget_2585_2599.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/PhysicalPostPressureGroundStateFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/dirac_signed_geometry_and_positive_budget_2585_2599.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/physical_post_pressure_native_exclusion_and_uniform_gap_population.md",
+        "mathematics/fixed-map/native_short_trace_fejer_capacity_rigidity_and_mesoscopic_bragg.md",
+        "mathematics/fixed-map/native_positive_pin_cluster_capacity_and_sharp_escape.md",
+        "mathematics/spectral_research/proofs/research_continuation_2026_10_20/odd_trace_and_algebraic_rigidity.md",
+        "mathematics/spectral_research/proofs/research_continuation_2026_10_20/exact_amplitude.md",
+        "mathematics/spectral_research/proofs/research_continuation_2026_10_20/gaussian_cocycle_and_modulus.md",
+        "mathematics/fixed-map/native_bounded_ward_single_projected_positive_ratio_upper_criterion.md",
+        "mathematics/fixed-map/physical_homoclinic_weights.md",
+        "mathematics/fixed-map/physical_dense_guarded_core_20261202.md",
+        "mathematics/fixed-map/paired_character_identity.md",
+        "mathematics/fixed-map/exact_homoclinic_potential.md",
+        "mathematics/fixed-map/phase_map_frostman.md",
+        "mathematics/fixed-map/weighted_periodic_equidistribution.md",
+        "mathematics/fixed-map/native_pell_hard_void_marked_clock_aliases.md",
+        "mathematics/fixed-map/native_strong_pressure_sampling_exact_cluster_rigidity_and_occupancy_exclusion.md",
+        "mathematics/fixed-map/native_unheated_pressure_void_crystallization_and_microscopic_hitting.md",
+        "mathematics/fixed-map/native_pressure_scale_poisson_envelopes_and_critical_all_angle_sine.md",
+        "mathematics/fixed-map/circular_dyson_actual_start.md",
+        "mathematics/fixed-map/cauchy_schur_exact_radial_extremizers.md",
+        "mathematics/fixed-map/native_full_sine_above_inverse_log_vanishing_heat.md",
+        "mathematics/fixed-map/frozen_mesoscopic_regularity.md",
+        "mathematics/fixed-map/poisson_pair_heat_global_complement.md",
+        "mathematics/fixed-map/one_ratio_heat_mean_trace_and_time_average_endpoints.md",
+        "mathematics/fixed-map/native_high_clock_exact_two_particle_hole_heat_and_cross_covariance.md",
+        "mathematics/fixed-map/native_full_positive_ratio_finite_hole_character_cancellation.md",
+        "mathematics/fixed-map/exact_multi_probe_finite_schur_projection_and_sine_positive_ratio_reference.md",
+        "mathematics/fixed-map/native_postheisenberg_pair_fermionic_reflection_relaxation.md",
+        "mathematics/fixed-map/all_odd_full_schur_scope_working_20261230.md",
+        "mathematics/fixed-map/all_odd_triangular_matched_scope_working_20261230.md",
+        "mathematics/fixed-map/heat_transfer_global_microscopic_positive_ratio_dual.md",
+        "mathematics/fixed-map/native_rational_character_casimir_shell_microscopic_heat_scale.md",
+        "mathematics/fixed-map/native_wide_ratio_heat_and_ergodic_intensity_invariance.md",
+        "mathematics/fixed-map/native_projective_phase_independence.md"
+      ],
+      "boundary": "Original literal map on all odd dimensions; uses exact stronger prior TRACE651 L12 horizon, improving the old headline comparison, uniform population in pressure-cell arcs, not extending registered TRACE651 itself or establishing Planck scale."
+    },
+    {
+      "id": "BGS-TRACE-2594",
+      "title": "Unheated pin sharp increasing-concave order and adaptive origin quantile threshold",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2594.md",
+      "dependencies": [
+        "BGS-TRACE-2548",
+        "BGS-TRACE-2560",
+        "BGS-TRACE-2568",
+        "BGS-TRACE-2591"
+      ],
+      "dependency_scope": "Exact checked primary proof with named inherited closure. Finite replays, independent review and bounded Lean kernels do not establish original unheated BGS.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/MANIFEST.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/program_manifest.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/finite_replays.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/lean_replays.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/review_bindings.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/canonical_render.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/README.md",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/reviews/independent_full_pressure_and_concave_order_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_dirac_signed_geometry_positive_budget_2585_2599.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/PhysicalConcaveOrderTranslationFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/dirac_signed_geometry_and_positive_budget_2585_2599.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/physical_unheated_concave_order_quantiles_and_shift_threshold.md",
+        "mathematics/fixed-map/native_pressure_scale_poisson_envelopes_and_critical_all_angle_sine.md",
+        "mathematics/spectral_research/proofs/research_continuation_2026_10_20/odd_trace_and_algebraic_rigidity.md",
+        "mathematics/spectral_research/proofs/research_continuation_2026_10_20/gaussian_cocycle_and_modulus.md",
+        "mathematics/fixed-map/weighted_periodic_equidistribution.md",
+        "mathematics/fixed-map/circular_dyson_actual_start.md",
+        "mathematics/fixed-map/cauchy_schur_exact_radial_extremizers.md",
+        "mathematics/fixed-map/native_full_sine_above_inverse_log_vanishing_heat.md",
+        "mathematics/fixed-map/frozen_mesoscopic_regularity.md",
+        "mathematics/fixed-map/poisson_pair_heat_global_complement.md",
+        "mathematics/fixed-map/one_ratio_heat_mean_trace_and_time_average_endpoints.md",
+        "mathematics/fixed-map/native_high_clock_exact_two_particle_hole_heat_and_cross_covariance.md",
+        "mathematics/fixed-map/native_full_positive_ratio_finite_hole_character_cancellation.md",
+        "mathematics/fixed-map/exact_multi_probe_finite_schur_projection_and_sine_positive_ratio_reference.md",
+        "mathematics/fixed-map/native_postheisenberg_pair_fermionic_reflection_relaxation.md",
+        "mathematics/fixed-map/all_odd_full_schur_scope_working_20261230.md",
+        "mathematics/fixed-map/all_odd_triangular_matched_scope_working_20261230.md",
+        "mathematics/fixed-map/heat_transfer_global_microscopic_positive_ratio_dual.md",
+        "mathematics/fixed-map/native_rational_character_casimir_shell_microscopic_heat_scale.md",
+        "mathematics/fixed-map/native_wide_ratio_heat_and_ergodic_intensity_invariance.md",
+        "mathematics/fixed-map/native_projective_phase_independence.md",
+        "mathematics/fixed-map/native_unheated_pressure_void_crystallization_and_microscopic_hitting.md",
+        "mathematics/fixed-map/native_strong_pressure_sampling_exact_cluster_rigidity_and_occupancy_exclusion.md",
+        "mathematics/fixed-map/physical_homoclinic_weights.md",
+        "mathematics/fixed-map/physical_dense_guarded_core_20261202.md",
+        "mathematics/fixed-map/paired_character_identity.md",
+        "mathematics/fixed-map/exact_homoclinic_potential.md",
+        "mathematics/fixed-map/phase_map_frostman.md",
+        "mathematics/fixed-map/native_pell_hard_void_marked_clock_aliases.md",
+        "mathematics/fixed-map/native_positive_pin_cluster_capacity_and_sharp_escape.md",
+        "mathematics/spectral_research/proofs/research_continuation_2026_10_20/exact_amplitude.md",
+        "mathematics/fixed-map/native_bounded_ward_single_projected_positive_ratio_upper_criterion.md"
+      ],
+      "boundary": "Actual rescaled positive pin lower order and trimmed quantile, subcritical moment lower bounds and origin shift stability. Extremal matching comparison is nonnative; no native sharp upper."
+    },
+    {
+      "id": "BGS-TRACE-2595",
+      "title": "Physical kick torus algebraic unseparated intensity tomography",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2595.md",
+      "dependencies": [
+        "BGS-TRACE-1295",
+        "BGS-TRACE-1354",
+        "BGS-TRACE-826"
+      ],
+      "dependency_scope": "Exact checked primary proof with named inherited closure. Finite replays, independent review and bounded Lean kernels do not establish original unheated BGS.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/MANIFEST.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/program_manifest.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/finite_replays.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/lean_replays.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/review_bindings.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/canonical_render.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/README.md",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/reviews/independent_audit_fundamental_rank_inverse_gain.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_dirac_signed_geometry_positive_budget_2585_2599.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/PhysicalKickTorusIntensityTomographyFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/dirac_signed_geometry_and_positive_budget_2585_2599.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/physical_kick_torus_unseparated_intensity_tomography.md",
+        "mathematics/fixed-map/native_lacunary_tower_full_energy_algebraic_independence.md",
+        "mathematics/fixed-map/native_generator_all_41_power_two_occupation_rigidity.md",
+        "mathematics/fixed-map/physical_native_41_late_clock_gaussian_plateau.md"
+      ],
+      "boundary": "Literal native torus family, algebraic independence rank and dimension count for unseparated full intensity, finite ambiguity not global uniqueness; no native asymptotic local law."
+    },
+    {
+      "id": "BGS-TRACE-2596",
+      "title": "Physical synchronized inverse gain infinite Cesaro mean with coercive gradient frame",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2596.md",
+      "dependencies": [
+        "BGS-TRACE-2045",
+        "BGS-TRACE-2595"
+      ],
+      "dependency_scope": "Exact checked primary proof with named inherited closure. Finite replays, independent review and bounded Lean kernels do not establish original unheated BGS.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/MANIFEST.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/program_manifest.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/finite_replays.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/lean_replays.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/review_bindings.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/canonical_render.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/README.md",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/reviews/independent_audit_fundamental_rank_inverse_gain.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_dirac_signed_geometry_positive_budget_2585_2599.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/PhysicalKickTorusIntensityTomographyFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/dirac_signed_geometry_and_positive_budget_2585_2599.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/physical_synchronized_inverse_gain_infinite_mean.md",
+        "mathematics/fixed-map/native_all_tower_joint_projective_charge_independence.md",
+        "mathematics/fixed-map/physical_kick_torus_unseparated_intensity_tomography.md",
+        "mathematics/fixed-map/native_lacunary_tower_full_energy_algebraic_independence.md",
+        "mathematics/fixed-map/native_generator_all_41_power_two_occupation_rigidity.md",
+        "mathematics/fixed-map/physical_native_41_late_clock_gaussian_plateau.md"
+      ],
+      "boundary": "Actual finite native dimensions and joint powering determines inverse-gain tail, no uniform horizon or native BGS."
+    },
+    {
+      "id": "BGS-TRACE-2597",
+      "title": "Actual inverse heat eightfold Sturm escape on literal tower level 32",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2597.md",
+      "dependencies": [
+        "BGS-TRACE-2584",
+        "BGS-TRACE-2582"
+      ],
+      "dependency_scope": "Exact checked primary proof with named inherited closure. Finite replays, independent review and bounded Lean kernels do not establish original unheated BGS.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/MANIFEST.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/program_manifest.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/finite_replays.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/lean_replays.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/review_bindings.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/canonical_render.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/README.md",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/reviews/independent_audit_heat32_and_tropical.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_dirac_signed_geometry_positive_budget_2585_2599.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeInverseSturmEightEscapeFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/dirac_signed_geometry_and_positive_budget_2585_2599.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_inverse_heat_sturm_eight_escape_level32.md",
+        "mathematics/fixed-map/native_inverse_heat_hermite_eight_escape_through31.md",
+        "mathematics/fixed-map/native_inverse_heat_mahler_escape_flux.md",
+        "mathematics/fixed-map/native_fixed_age_mean_root_sine_exclusion_and_inverse_mahler.md",
+        "mathematics/fixed-map/native_mean_secular_heat_reversible_stationary_laws_and_critical_clock.md",
+        "mathematics/fixed-map/common_origin_principal_value_minimal_type_and_escape.md",
+        "mathematics/fixed-map/native_pressure_scale_poisson_envelopes_and_critical_all_angle_sine.md",
+        "mathematics/spectral_research/proofs/research_continuation_2026_10_20/odd_trace_and_algebraic_rigidity.md",
+        "mathematics/spectral_research/proofs/research_continuation_2026_10_20/gaussian_cocycle_and_modulus.md",
+        "mathematics/fixed-map/weighted_periodic_equidistribution.md",
+        "mathematics/fixed-map/circular_dyson_actual_start.md",
+        "mathematics/fixed-map/cauchy_schur_exact_radial_extremizers.md",
+        "mathematics/fixed-map/native_full_sine_above_inverse_log_vanishing_heat.md",
+        "mathematics/fixed-map/frozen_mesoscopic_regularity.md",
+        "mathematics/fixed-map/poisson_pair_heat_global_complement.md",
+        "mathematics/fixed-map/one_ratio_heat_mean_trace_and_time_average_endpoints.md",
+        "mathematics/fixed-map/native_high_clock_exact_two_particle_hole_heat_and_cross_covariance.md",
+        "mathematics/fixed-map/native_full_positive_ratio_finite_hole_character_cancellation.md",
+        "mathematics/fixed-map/exact_multi_probe_finite_schur_projection_and_sine_positive_ratio_reference.md",
+        "mathematics/fixed-map/native_postheisenberg_pair_fermionic_reflection_relaxation.md",
+        "mathematics/fixed-map/all_odd_full_schur_scope_working_20261230.md",
+        "mathematics/fixed-map/all_odd_triangular_matched_scope_working_20261230.md",
+        "mathematics/fixed-map/heat_transfer_global_microscopic_positive_ratio_dual.md",
+        "mathematics/fixed-map/native_rational_character_casimir_shell_microscopic_heat_scale.md",
+        "mathematics/fixed-map/native_wide_ratio_heat_and_ergodic_intensity_invariance.md",
+        "mathematics/fixed-map/native_projective_phase_independence.md",
+        "mathematics/fixed-map/physical_native_41_cayley_spectral_barriers.md",
+        "mathematics/fixed-map/physical_native_41power_two_clock_weights.md",
+        "mathematics/fixed-map/literal_native_binary_slope_return_against_sine.md",
+        "mathematics/fixed-map/literal_native_cayley_spectral_flow_transport_through32.md"
+      ],
+      "boundary": "One explicit finite N=41^32, genuine moving rails, monotone large escape fraction and Mahler lower bound; no infinite-tower or unheated Sine claim."
+    },
+    {
+      "id": "BGS-TRACE-2598",
+      "title": "Effective all-tower inverse secular tropical radial distribution",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2598.md",
+      "dependencies": [
+        "BGS-TRACE-2209",
+        "BGS-TRACE-2582"
+      ],
+      "dependency_scope": "Exact checked primary proof with named inherited closure. Finite replays, independent review and bounded Lean kernels do not establish original unheated BGS.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/MANIFEST.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/program_manifest.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/finite_replays.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/lean_replays.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/review_bindings.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/canonical_render.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/README.md",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/reviews/independent_audit_heat32_and_tropical.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_dirac_signed_geometry_positive_budget_2585_2599.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeTropicalInverseSecularFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/dirac_signed_geometry_and_positive_budget_2585_2599.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_inverse_secular_all_tower_effective_tropical_radial_law.md",
+        "mathematics/fixed-map/native_all_secular_schur_nonvanishing_and_exact_register_defect.md",
+        "mathematics/fixed-map/native_inverse_heat_mahler_escape_flux.md",
+        "mathematics/fixed-map/native_fixed_age_mean_root_sine_exclusion_and_inverse_mahler.md",
+        "mathematics/fixed-map/native_mean_secular_heat_reversible_stationary_laws_and_critical_clock.md",
+        "mathematics/fixed-map/common_origin_principal_value_minimal_type_and_escape.md",
+        "mathematics/fixed-map/native_pressure_scale_poisson_envelopes_and_critical_all_angle_sine.md",
+        "mathematics/spectral_research/proofs/research_continuation_2026_10_20/odd_trace_and_algebraic_rigidity.md",
+        "mathematics/spectral_research/proofs/research_continuation_2026_10_20/gaussian_cocycle_and_modulus.md",
+        "mathematics/fixed-map/weighted_periodic_equidistribution.md",
+        "mathematics/fixed-map/circular_dyson_actual_start.md",
+        "mathematics/fixed-map/cauchy_schur_exact_radial_extremizers.md",
+        "mathematics/fixed-map/native_full_sine_above_inverse_log_vanishing_heat.md",
+        "mathematics/fixed-map/frozen_mesoscopic_regularity.md",
+        "mathematics/fixed-map/poisson_pair_heat_global_complement.md",
+        "mathematics/fixed-map/one_ratio_heat_mean_trace_and_time_average_endpoints.md",
+        "mathematics/fixed-map/native_high_clock_exact_two_particle_hole_heat_and_cross_covariance.md",
+        "mathematics/fixed-map/native_full_positive_ratio_finite_hole_character_cancellation.md",
+        "mathematics/fixed-map/exact_multi_probe_finite_schur_projection_and_sine_positive_ratio_reference.md",
+        "mathematics/fixed-map/native_postheisenberg_pair_fermionic_reflection_relaxation.md",
+        "mathematics/fixed-map/all_odd_full_schur_scope_working_20261230.md",
+        "mathematics/fixed-map/all_odd_triangular_matched_scope_working_20261230.md",
+        "mathematics/fixed-map/heat_transfer_global_microscopic_positive_ratio_dual.md",
+        "mathematics/fixed-map/native_rational_character_casimir_shell_microscopic_heat_scale.md",
+        "mathematics/fixed-map/native_wide_ratio_heat_and_ergodic_intensity_invariance.md",
+        "mathematics/fixed-map/native_projective_phase_independence.md"
+      ],
+      "boundary": "Actual full 41 tower in the very large inverse age regime relative to the effective coefficient floor; uniform limiting scaled root radii, half outside and sharp Mahler slope. Not bounded or slowly diverging-age evaluation and not unheated BGS."
+    },
+    {
+      "id": "BGS-TRACE-2599",
+      "title": "Sharp quantitative complete half-Heisenberg positive-budget stability with hidden diffraction defect",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2599.md",
+      "dependencies": [
+        "BGS-TRACE-2431",
+        "BGS-TRACE-113"
+      ],
+      "dependency_scope": "Exact checked primary proof with named inherited closure. Finite replays, independent review and bounded Lean kernels do not establish original unheated BGS.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/MANIFEST.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/program_manifest.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/finite_replays.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/lean_replays.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/review_bindings.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/canonical_render.json",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/README.md",
+        "evidence/research/dirac_signed_geometry_and_positive_budget_2585_2599_20261231/reviews/independent_positive_budget_stability_analytic_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_dirac_signed_geometry_positive_budget_2585_2599.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePositiveBudgetStabilityFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/dirac_signed_geometry_and_positive_budget_2585_2599.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_positive_half_heisenberg_budget_quantitative_stability.md",
+        "mathematics/fixed-map/native_bounded_positive_ward_mixture_and_one_pair_abel_pin.md",
+        "mathematics/spectral_research/proofs/research_continuation_2026_10_20/odd_trace_and_algebraic_rigidity.md",
+        "mathematics/spectral_research/proofs/research_continuation_2026_10_20/exact_amplitude.md",
+        "mathematics/spectral_research/proofs/research_continuation_2026_10_20/gaussian_cocycle_and_modulus.md"
+      ],
+      "boundary": "Assuming original bounded marked Ward limits and a near-sharp positive sub-half-Heisenberg budget, quantitative variance and linear canonical signed stability despite hidden pair escape; exact sharp variance coefficient. Neither actual Ward nor scalar budget evaluated."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

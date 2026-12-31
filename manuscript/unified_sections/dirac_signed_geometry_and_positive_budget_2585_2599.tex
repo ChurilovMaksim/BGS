@@ -1,0 +1,1010 @@
+% Exact native source chapter. All finite mechanical kernels retain bounded scope.
+\begingroup\sloppy\setlength{\emergencystretch}{5em}
+\newcommand{\BgsRecoveredInline}[1]{\sbox0{\(#1\)}\ifdim\wd0>.82\linewidth\resizebox{.82\linewidth}{!}{\usebox0}\else\usebox0\fi}
+\newcommand{\BgsRecoveredDisplay}[2]{\par\begingroup\smallskip\noindent\makebox[\linewidth][c]{\sbox0{\(\displaystyle #1\)}\ifdim\wd0>.89\linewidth\resizebox{.89\linewidth}{!}{\usebox0}\else\usebox0\fi\hspace{.5em}#2}\par\smallskip\endgroup}
+\noindent\textbf{BGS-TRACE-2585.} \BgsSource{mathematics/fixed-map/native_mean_root_convex_count_order_and_sharp_reverse_threshold.md}{Proof source.}\par
+\par\medskip\noindent\textbf{All-window convex count order and the sharp deterministic reverse threshold for the genuine mean-secular flow}\par
+
+Let \BgsRecoveredInline{n\ge1} labels on a circle of length \BgsRecoveredInline{n} (multiplicities allowed) be evolved by the real-rooted repulsive conditional-readout trajectory
+
+\BgsRecoveredDisplay{y_i'(s)=b_i(y(s))=\sum_{j\ne i} k_n(y_i-y_j),
+ \qquad k_n(t)=\frac{\pi}{n}\cot(\pi t/n),\qquad y_{i+n}=y_i+n.}{}
+
+Use continuous ordered lifts and the contractive repeated-start extension of the earlier exact conditional mean-polynomial theorem. Thus for the actual unheated unitary, these are \textbf{all} radially centered conditional mean-polynomial roots of genuine unitary matrix heat at raw time \BgsRecoveredInline{4\pi^2s/n}; they are not the random Dyson sample. Every expectation below about these finite deterministic configurations is just the uniform common origin (or an outer mixture of starts, if stated).
+
+\textbf{Theorem A (exact all-window convex order).} For every \BgsRecoveredInline{0<L<n}, write \BgsRecoveredInline{C_s(L)} for the count in an angular interval of unfolded length \BgsRecoveredInline{L} at uniform origin. At any \BgsRecoveredInline{s_2\ge s_1\ge0},
+
+\BgsRecoveredDisplay{C_{s_2}(L)\preceq_{\rm cx} C_{s_1}(L) .}{(1)}
+
+Here convex order means that every real convex test on the nonnegative integer count has nonincreasing expectation; the mean remains exactly \BgsRecoveredInline{L}. This holds for every finite dimension, arbitrary starting spectrum, at arbitrarily large or small age. In particular every convex factorial count moment of order at least two, the count variance, and all convex tail-loss readouts decrease. For \BgsRecoveredInline{p\ge1},
+
+\BgsRecoveredDisplay{E[C_{s_2}(L)^p1_{\{C_{s_2}(L)\ge R\}}]\le
+ 2^p E[C_{s_1}(L)^p1_{\{C_{s_1}(L)\ge R/2\}}],
+ \qquad R\ge0.}{(2)}
+
+Thus boundedness and UI of each initial count power transfer without loss to any later deterministic mean-polynomial root spectrum, even at diverging ages. This is not a stochastic Dyson convex-order claim and does not compare the mean roots to Sine.
+
+\textbf{Theorem B (exact sharp inverse count scale).} At unit window length (for \BgsRecoveredInline{n=1} with the full circle by continuity), every nonnegative nondecreasing function \BgsRecoveredInline{F} and every \BgsRecoveredInline{s\ge0} satisfy
+
+\BgsRecoveredDisplay{E[C_0(1) F(c C_0(1)/\sqrt{1+s C_0(1)})]
+ \ \le\ 4 E[C_s(1) F(C_s(1))],\qquad c=1/20.}{(3)}
+
+At a bounded microscopic age \BgsRecoveredInline{s\le H}, UI of mean-root count powers of order \BgsRecoveredInline{2p-1} transfers backwards to initial count powers \BgsRecoveredInline{p>1}, including arbitrary deterministic starts or mixtures. At any fixed \BgsRecoveredInline{s>0} this exponent is sharp: the deterministic comparators in TRACE2495 have original weak Sine\textsubscript{2} and every deterministic mean-root count power \BgsRecoveredInline{q<2p-1} uniformly integrable while original \BgsRecoveredInline{p}-th moments diverge. They can simultaneously match the literal short native traces, determinant and eigenbasis, but are not the native quantization.
+
+\textbf{All-deterministic canonical consequence.} At any one fixed \BgsRecoveredInline{s>0}, the actual native weak Sine\textsubscript{2} law is equivalent to convergence of its exact mean-root point process to \BgsRecoveredInline{\Phi_s(\mathrm{Sine}_2)}, by the reversible stationary secular flow theorem. Together with mean-root \textbf{third} count UI, (3) and the existing weak-law pair bridge yield the canonical \BgsRecoveredInline{V_N\to8/3}, hence \BgsRecoveredInline{J_2\to-4/3} along the original fixed tower, with no premise on the statistics of any stochastic heated sample. In this implication the two deterministic mean-root hypotheses remain unproved natively. The reference \BgsRecoveredInline{\Phi_s(\mathrm{Sine}_2)} itself has all finite unit count moments, and every fixed-order count moment converges along the finite CUE mean-root reference sequence: CUE counts have uniformly bounded higher moments by Gram--Hadamard, (1)--(2) transfer them, and the reversible weak theorem gives its limiting counts, with uniform-origin endpoints null. Thus the deterministic criterion is genuinely testable using bounded mean-polynomial root weak observables and one extra deterministic third-order UI condition. It cannot be reduced to the weak law plus all strict subthird moment bounds in the class of arbitrary deterministic spectra with the prescribed native logarithmic trace prefix, by the sharp comparator.
+
+\par\medskip\noindent\textbf{1. Convex dissipation on cyclic chords}\par
+
+For any \BgsRecoveredInline{j=0,\ldots,n-1}, take the two trajectories \BgsRecoveredInline{x_i=y_{i+j}} (periodic lifts) and \BgsRecoveredInline{y_i}. The translated/cyclically permuted trajectory \BgsRecoveredInline{x} satisfies the identical ODE because the kernel is periodic of period \BgsRecoveredInline{n}. Both ordered lifts belong to the same chamber \BgsRecoveredInline{y_1<\cdots<y_n<y_1+n}, and similarly for \BgsRecoveredInline{x}. Put \BgsRecoveredInline{d_i=x_i-y_i}, the positive cyclic \BgsRecoveredInline{j}-chord. For a smooth convex scalar \BgsRecoveredInline{f}, direct symmetrization gives
+
+\BgsRecoveredDisplay{{d\over ds}\sum_i f(d_i)=
+ \sum_{i<\ell}(f'(d_i)-f'(d_\ell))
+        [k_n(x_i-x_\ell)-k_n(y_i-y_\ell)]\le0.}{(4)}
+
+Indeed both ordered pair differences are in \BgsRecoveredInline{(-n,0)}, \BgsRecoveredInline{k_n} is strictly decreasing there, and the difference of those two arguments is \BgsRecoveredInline{d_i-d_\ell}. Convexity gives the opposite sign. For any strictly convex smooth test with strictly increasing derivative, at simple configurations the inequality is strict unless all the \BgsRecoveredInline{j}-chords are equal. For \BgsRecoveredInline{j=1} equality of chords is exactly the regular clock; no claim of strict loss of every stop-loss count test is implied. Approximate a general continuous convex test on \BgsRecoveredInline{[0,n]} by smooth convex functions on a slightly larger interval (or monotone supporting-line approximation). The continuous contraction approximation from repeated starts gives (4) integrated over any two times, including time zero. All lifts remain ordered; no division by a gap at time zero is made.
+
+For any \BgsRecoveredInline{j\ge0} with \BgsRecoveredInline{j<n}, the exact finite identity is
+
+\BgsRecoveredDisplay{E (C_s(L)-j)_+=\frac1n\sum_i (L-d_i^{(j)}(s))_+ .}{(5)}
+
+At a regular origin, a window of length \BgsRecoveredInline{L<n} contains a consecutive block of \BgsRecoveredInline{m\le n} labels when lifted to a single arc. Exactly \BgsRecoveredInline{(m-j)_+} starting labels in this block have their \BgsRecoveredInline{j}-th successor in the same lifted arc. For each initial label and its fixed cyclic \BgsRecoveredInline{j}-th successor, the set of uniform origins for which both are in that arc has length \BgsRecoveredInline{(L-d_i^{(j)})_+}. This proof remains true with multiplicities, since all labels are counted and almost every origin avoids the two boundaries. For \BgsRecoveredInline{j=0} the identity gives the mean \BgsRecoveredInline{L}; for \BgsRecoveredInline{j\ge n} the left is zero. Apply (4) with the convex function \BgsRecoveredInline{d\mapsto(L-d)_+}, so all stop-loss expectations decrease. Every convex test \BgsRecoveredInline{\psi} on the integer set \BgsRecoveredInline{\{0,\ldots,n\}} has the representation
+
+\BgsRecoveredDisplay{\psi(m)=\psi(0)+(\psi(1)-\psi(0))m+
+ \sum_{j=1}^{n-1}[\psi(j+1)-2\psi(j)+\psi(j-1)](m-j)_+.}{}
+
+The coefficients in the sum are nonnegative by convexity. This proves (1); factorial convexity follows from the second finite difference of \BgsRecoveredInline{\binom mr}, and (2) follows by testing \BgsRecoveredInline{(m-R/2)_+^p}. No factorial joint-window comparison is asserted.
+
+\par\medskip\noindent\textbf{2. Deterministic backward Palm transfer}\par
+
+Partition the circle of length \BgsRecoveredInline{n} into \BgsRecoveredInline{n} unit bins with a uniform offset. The initial occupied bins partition labels into contiguous cyclic blocks. For each block of \BgsRecoveredInline{r} labels choose its continuous ordered lifts in the original cyclic order; if it crosses the seam, add the circumference to the required terminal labels. Their current mean is \BgsRecoveredInline{\bar y} and squared spread \BgsRecoveredInline{S=\sum_{\rm block}(y_i-\bar y)^2}. Initially \BgsRecoveredInline{S(0)\le r}. Internal pair terms in \BgsRecoveredInline{S'=2\sum_{\rm block}(y_i-\bar y)b_i(y)} contribute
+
+\BgsRecoveredDisplay{2\sum_{i<\ell,\ {\rm block}}(y_i-y_\ell) k_n(y_i-y_\ell)
+ \le r(r-1)}{}
+
+since \BgsRecoveredInline{u(\pi/n)\cot(\pi u/n)\le1} for \BgsRecoveredInline{0<|u|<n}, by the elementary circular cotangent inequality, and the negative region also satisfies the upper bound. An exterior label has a lift \BgsRecoveredInline{z} in the complementary arc after the block and before its start plus \BgsRecoveredInline{n}, since the cyclic order is preserved. Its contribution is nonpositive by the identity
+
+\BgsRecoveredDisplay{\sum_i (y_i-\bar y) k_n(y_i-z)
+ =r^{-1}\sum_{i<\ell}(y_i-y_\ell)
+                     [k_n(y_i-z)-k_n(y_\ell-z)]\le0.}{}
+
+All arguments lie in \BgsRecoveredInline{(-n,0)}. For the whole-circle block there is no exterior term. Consequently \BgsRecoveredInline{S(s)\le r(1+sr)}. Repeated-start configurations follow by approximation, with blocks fixed by a regular initial offset.
+
+At least \BgsRecoveredInline{r/2} of the terminal labels of this block lie in a real interval of length at most \BgsRecoveredInline{2\sqrt{2(1+sr)}} about their mean, by the squared-spread bound. Its projection into the terminal circle intersects at most \BgsRecoveredInline{J\le5\sqrt{1+sr}} unit bins for every terminal grid offset (when it wraps, at most all \BgsRecoveredInline{n}). Among these labels, bins of total terminal occupancy strictly less than \BgsRecoveredInline{r/(4J)} can hold fewer than \BgsRecoveredInline{r/4}. Thus at least \BgsRecoveredInline{r/4} terminal labels of this block lie in bins whose total count is \BgsRecoveredInline{\ge r/(20\sqrt{1+sr})}. The inequality holds simultaneously for all blocks; every selected initial label is counted at most once. Summing \BgsRecoveredInline{F} of the qualifying terminal total counts over labels and dividing by \BgsRecoveredInline{n} proves (3), after averaging both offsets independently. In contrast to the stochastic TRACE2495 proof, no Markov-probability success factor is needed.
+
+For \BgsRecoveredInline{p>1}, the inverse of \BgsRecoveredInline{g_s(r)=cr/\sqrt{1+sr}} satisfies \BgsRecoveredInline{g_s^{-1}(z)\le C(z+sz^2)} by the quadratic formula. Choose the nondecreasing \BgsRecoveredInline{F(z)=g_s^{-1}(z)^{p-1}1_{\{z\ge g_s(R)\}}}. Equation (3) yields the full moment-tail comparison with \BgsRecoveredInline{4C^{p-1} E[C_s(C_s+s C_s^2)^{p-1}1_{\{C_s\ge g_s(R)\}}]}. At bounded time this is controlled by a constant times the tail of \BgsRecoveredInline{C_s^{2p-1}}, since nonzero counts are integers. The threshold tends to infinity uniformly for bounded times, proving UI backward transfer. Combining the deterministic weak reversibility and the existing pair-moment bridge yields the stated fully deterministic sufficient criterion.
+
+\par\medskip\noindent\textbf{3. Sharpness without confusing mean roots and sample roots}\par
+
+Use the proved deterministic comparator in TRACE2495, whose two source files are palm\_sharp\_backward\_heat.md and deterministi\allowbreak{}c\_sharp\_dyso\allowbreak{}n\_threshold.\allowbreak{}md. At the one fixed age \BgsRecoveredInline{s>0} its actual sample Dyson count moments of every order \BgsRecoveredInline{u<2p-1} are UI, initial \BgsRecoveredInline{p}-th moments diverge, and original weak limit is Sine\textsubscript{2}. The earlier conditional mean-root vs Dyson convex transport has a two-sided high-count tail transfer: \BgsRecoveredInline{q+\epsilon} bounded moments on one side imply UI of \BgsRecoveredInline{q>1} on the other at this bounded time. For each fixed \BgsRecoveredInline{1<q<2p-1}, take \BgsRecoveredInline{\epsilon>0} such that \BgsRecoveredInline{q+\epsilon<2p-1} and apply it to the sample and deterministic mean readout of the identical comparator. For \BgsRecoveredInline{q=1}, any slightly higher bounded moment gives UI. Thus \textbf{every} subthreshold mean-root moment is UI, whereas original \BgsRecoveredInline{p}-th moments diverge. The weak mean-root limit itself is \BgsRecoveredInline{\Phi_s(\mathrm{Sine}_2)} by deterministic continuity. In particular when \BgsRecoveredInline{p=2} its original \BgsRecoveredInline{V_N\sim(8/3)(\log N)^2} by that comparator source. This transfers the genuinely sharp exponent to the deterministic criterion, not to the native map. The construction still matches exactly the stated genuine native low complex traces, determinant and eigenbasis, not the native one-body matrix or its fixed-strength long-clock dynamics.
+
+The new statements are the simultaneous all-window convex order of the finite mean-polynomial flow, and the wholly deterministic sharp reverse moment and weak-law criterion. Prior circular gradient flow, stochastic backward Palm transfer and its sharp comparator are credited, not re-claimed. The proofs use the actual heat-coefficient transform as an observable on unchanged spectral data. No native mean-root weak limit, third count UI, canonical signed deficit or BGS universality is supplied merely by these inequalities. Finite tests and Lean certify finite combinatorial constituents only.
+
+\noindent\textbf{BGS-TRACE-2586.} \BgsSource{mathematics/fixed-map/native_half_clock_sharp_adjacency_temporal_anchor_deletion.md}{Proof source.}\par
+\par\medskip\noindent\textbf{The actual half-clock proper-period seam: complete sharp spatial adjacency and macroscopic repeated coarse records in time}\par
+
+\textbf{Status and novelty.} On the literal nonlinear fixed pin, tower \BgsRecoveredInline{N=41^n}, this evaluates a signed sector of the actual \BgsRecoveredInline{k=2} half-clock monitor of TRACE1972/1974, including every spatially adjacent allowed Weyl pair at every uncoloured date, not just a rectangular approximation to spatial adjacency. A record is an ordinary \textbf{two-dimensional macroscopic cell}, not an exact modular scalar character or an offset congruence. An optional two-leg colour at some anchor windows adds doubletons to the deletion. The cost of the new tensor loss estimate is a cube of a logarithm. This does not evaluate unrestricted half-clock interference, or the full \BgsRecoveredInline{V_N}.
+
+\par\medskip\noindent\textbf{1. Statement}\par
+
+Set \BgsRecoveredInline{m=2h} in a fixed positive Heisenberg band, \BgsRecoveredInline{Q=\operatorname{Ad} U_N}, \BgsRecoveredInline{W=Q\otimes Q}, \BgsRecoveredInline{P=1_{d_2-d_1\in G}} the \textit{whole} genuine broad aperture \BgsRecoveredInline{|d_2-d_1|_*\le4096\tau N} modulo \BgsRecoveredInline{N}, \BgsRecoveredInline{\tau=10^{-80}}, and \BgsRecoveredInline{S} the true tape swap at the single terminal seam. In particular \BgsRecoveredInline{P} projects onto an entangled coordinate set; its replacement by a tensor product is not assumed. Zero is the unique moving center at \BgsRecoveredInline{k=2} for every \BgsRecoveredInline{h} on this tower by TRACE1974. The contraction at unconstrained dates can be written \BgsRecoveredInline{WP} by cyclic sewing. At any date both \BgsRecoveredInline{P} and all the masks below respect the two separate scalar/traceless flags.
+
+Take \BgsRecoveredInline{b} disjoint ordered blocks of length \BgsRecoveredInline{r} in the \BgsRecoveredInline{h}-clock, with \BgsRecoveredInline{br\asymp h} (they need not be adjacent). Outside those blocks leave \textit{all} broad paths, or impose additional fixed orthogonal Weyl-submasks of \BgsRecoveredInline{P}. On each block, label each date by the code cell of \textbf{one} chosen tape, with tape choice \textit{fixed throughout that block} (may vary between blocks). The partitions may differ with date and block, can be relabelled injectively, and can be any genuine coordinate partitions into sets lying in sup-balls of radius \BgsRecoveredInline{10^{-3}} in \BgsRecoveredInline{Jd/N}. Empty cells are allowed; use a common product alphabet to compare words. Merely requiring equality of two code symbols can allow macroscopically many different fine labels.
+
+One may also mark a prescribed subset \BgsRecoveredInline{K} of the blocks as \textit{coloured anchors}. Only on these blocks, in place of arbitrary spatial adjacency, each code symbol imposes a Weyl rectangle \BgsRecoveredInline{E_{1,i}\times E_{2,i}\subset\operatorname{ran}P} with mutually disjoint sets on \textbf{both} tapes as \BgsRecoveredInline{i} varies; all nonzero sets on the chosen record tape remain narrow. Equivalently, on an admitted path both colour readings are related by a prescribed one-to-one pairing. This assumption is not made on any other block or date. All-date true \BgsRecoveredInline{P} is always present; on coloured rectangles it is redundant, by verified set containment. Scalar membership is defined literally by the zero-Weyl trajectory with all chosen restrictions.
+
+For an admitted microscopic path let \BgsRecoveredInline{\pi} be the exact equality partition of its \BgsRecoveredInline{b} whole code words. Define
+
+\BgsRecoveredDisplay{E_K(\pi)=\sum_{B\in\pi}\left[(|B|-2)_++1_{\{B\cap K\ne\varnothing,\ |B|\ge2\}}\right].}{}
+
+For every fixed \BgsRecoveredInline{\epsilon>0}, any bounded complex test \BgsRecoveredInline{|f|\le1} supported on \BgsRecoveredInline{E_K(\pi)\ge\epsilon b}, and \BgsRecoveredInline{r\ge C_\epsilon(\log(2N))^4}, the \textbf{full original signed folded microhistory sum} with this test is its exact one scalar contribution plus
+
+\BgsRecoveredDisplay{O\!\left(\exp[-c_\epsilon br/(\log(2N))^3]\right).}{(1)}
+
+The scalar contribution is zero if any imposed filter excludes the zero tuple, otherwise \BgsRecoveredInline{f(\pi(0))}. Constants depend on the fixed band and \BgsRecoveredInline{\epsilon}, not on the alphabets, masks, order of the classes or chosen bounded test. If \BgsRecoveredInline{K=\varnothing}, spatial adjacency remains the entire true sharp \BgsRecoveredInline{P} on \textbf{every date of every block}, even in the middle of repeated records (unless the user chooses the optional fixed exterior restrictions). In this case only third-and-later occurrences count. With a coloured anchor in a class of size two, even its second occurrence counts despite \textit{entirely unrestricted sharp spatial adjacency} throughout that second block. All classes may be completely interlaced in physical time; no extra temporal sewings are introduced. A single specified repeated triple, or a coloured anchor with one matching record, yields the simpler \BgsRecoveredInline{\operatorname{poly}(N)e^{-cr/\log^3 N}} bound without a density hypothesis, leaving all other dates truly unrestricted subject to \BgsRecoveredInline{P}. For a single coloured pair the multiplicity estimate in \S{}3 gives this bound directly.
+
+\par\medskip\noindent\textbf{2. Robust one-observed-tape escape under the entangled, full broad projector}\par
+
+Write \BgsRecoveredInline{H_*=I^\perp} on one copy; both flags are traceless here. In a prescribed word, the true local two-copy projector \BgsRecoveredInline{F_t} on \BgsRecoveredInline{H_*\otimes H_*} satisfies \BgsRecoveredInline{F_t\le A_t}, where \BgsRecoveredInline{A_t} is the single observed tape's narrow ball projector times identity on the other tape. This is a containment \textbf{at a single date}, not monotonicity of projected products. It holds for arbitrary word cells, even with arbitrary entangled sharper subprojections respecting the flags. For an \BgsRecoveredInline{r}-date block with a fixed observed tape,
+
+\BgsRecoveredDisplay{\|F_{r-1}W\cdots W F_0|_{H_*^{\otimes2}}\|\le C\exp[-cr/\log^3(2N)].}{(2)}
+
+
+We detail the loss comparison. TRACE1703 \S{}4 gives the following local, stronger-than-long-block input for all centre sequences: at \BgsRecoveredInline{L=3M}, \BgsRecoveredInline{M=2\lceil A\log N\rceil}, the exact single-copy traceless monitored product of \BgsRecoveredInline{L} steps has \textbf{squared} norm \BgsRecoveredInline{\le1-c/\log(2N)}. A nonviable step makes its whole superwindow even smaller. This applies to the actual ball projectors \BgsRecoveredInline{A_t} on the observed tape and amplifies isometrically on tensoring the spectator unitary \BgsRecoveredInline{Q} (on the other copy). It is important that only \textit{this base product} is factorized.
+
+Start a window with any unit \BgsRecoveredInline{x_0\in\operatorname{ran}F_0}. Write \BgsRecoveredInline{x_t=F_t W x_{t-1}}, \BgsRecoveredInline{y_0=x_0}, \BgsRecoveredInline{y_t=A_t W y_{t-1}}. Let \BgsRecoveredInline{D=1-\|x_L\|^2=\sum_{t=1}^L\|(I-F_t)Wx_{t-1}\|^2}. The full stack of base losses \BgsRecoveredInline{((I-A_t)W y_{t-1})_t} has squared norm \BgsRecoveredInline{1-\|y_L\|^2}. Its part formed using \BgsRecoveredInline{x_{t-1}} costs at most \BgsRecoveredInline{\sqrt D} in stack norm, by nested orthogonal projections. Put \BgsRecoveredInline{z_t=y_t-x_t=A_t W z_{t-1}+u_t} with \BgsRecoveredInline{u_t=(A_t-F_t)Wx_{t-1}}, \BgsRecoveredInline{z_0=0} and \BgsRecoveredInline{\sum\|u_t\|^2\le D}. The map from each one impulse \BgsRecoveredInline{u_s} to the entire stack of \textit{future} base losses of \BgsRecoveredInline{z} is an \BgsRecoveredInline{\ell^2} contraction by the telescoping norm-loss identity for the homogeneous base evolution starting at \BgsRecoveredInline{s}. Triangle across impulses and Cauchy thus cost at most \BgsRecoveredInline{\sum_s\|u_s\|\le\sqrt{LD}}, not one uncontrolled factor per path. Consequently
+
+\BgsRecoveredDisplay{1-\|y_L\|^2\le (1+\sqrt L)^2 D.}{}
+
+The base gap implies \BgsRecoveredInline{D\ge c/(\log(2N))^2}. Multiply over disjoint consecutive superwindows (a shared end projection can be used twice by idempotence; an unprojected outer unitary costs nothing) to obtain (2). All constants are uniform in the decoder and in the unobserved, sharp broad neighbor. This argument makes \textbf{no} uniform two-copy gap claim if there is no specified spatial cell word.
+
+\par\medskip\noindent\textbf{3. Exact equality classes, including temporal doubletons at two-leg coloured anchors}\par
+
+On the all-traceless pair space write \BgsRecoveredInline{D_*=(N^2-1)^2}. For a full code word \BgsRecoveredInline{u} on block \BgsRecoveredInline{j}, let \BgsRecoveredInline{B_j(u)=\prod_t W F_{j,t,u_t}} in the true chronological order (last factor acts first); at uncoloured blocks \BgsRecoveredInline{F_{j,t,i}=P\,1_{\{\mathrm{cell\ on\ observed\ tape}=i\}}}. The disjoint orthogonal child projections for each local code give the unconditional budget \BgsRecoveredInline{\sum_u\|B_j(u)\|_{HS}^2\le D_*} by iterating Pythagoras over prefixes. Moreover \BgsRecoveredInline{\|B_j(u)\|\le\rho_r=C e^{-cr/\log^3(2N)}} by (2). Singletons of a prescribed equality partition can be \textbf{summed before estimating}: \BgsRecoveredInline{\sum_u B_j(u)} is a contraction, since each one-date sum is a projection. At coloured blocks \BgsRecoveredInline{B_j(u)=B_{j,1}(u)\otimes B_{j,2}(u)} on the two physical tapes, and the two separate budgets give
+
+\BgsRecoveredDisplay{\sum_u\|B_j(u)\|\le\sum_u\|B_{j,1}(u)\|_{HS}\|B_{j,2}(u)\|_{HS}\le N^2-1.}{(3)}
+
+Thus an uncoloured repeated class can pay for two independent whole-word budgets to sum its common code, with factor \BgsRecoveredInline{D_*} and \BgsRecoveredInline{\rho_r} for each remaining occurrence. A class having a coloured anchor need pay only one block via (3), with \BgsRecoveredInline{\rho_r} on \textbf{all} other occurrences using their true broad operators. This is why a doubleton gives a gain when just one anchor is coloured. There is no assumption of independence, positivity, or a separate trace for each class. More explicitly take the one trace of \BgsRecoveredInline{S} times the chronological product with fixed free contractions, bounded at most by \BgsRecoveredInline{D_*} times its product of operator norms; then sum over the independent code labels of the equality \textit{constraints} (different classes may use the same label). The two word budgets for an uncoloured class are combined by Cauchy in the one common whole word. All extra \BgsRecoveredInline{\rho_r} factors are uniform before this summation. The result for the all-traceless subtotal is bounded by \BgsRecoveredInline{D_*^{b+1}\rho_r^{E_K(\pi)}}. The original transitive swap gives zero trace on mixed scalar/traceless flag sectors. The only other contribution is the actual scalar.
+
+Subtract the scalar first. Merging classes can never decrease \BgsRecoveredInline{E_K}: their uncoloured free allowance is at most two and their coloured allowance at most one (for a singleton it is one). The allowance of a merged class is at most the sum of those of its parts. Möbius inversion on set partitions therefore bounds the absolute mass of each \textbf{exact} partition by \BgsRecoveredInline{b!D_*^{b+1}\rho_r^{\epsilon b}} on the indicated support; indeed the total absolute Möbius coefficients of a partition with \BgsRecoveredInline{s} classes is \BgsRecoveredInline{s!} by cycle decomposition of permutations. There are at most \BgsRecoveredInline{b^b} partitions. Since \BgsRecoveredInline{b\le h=O(N)} and \BgsRecoveredInline{r\ge C_\epsilon\log^4(2N)}, the full combinatorial and dimensional prefactor is absorbed by half the decay, proving (1). The simple one-triple and one-coloured-doubleton statements follow by using a single equality event before Möbius inversion.
+
+\textbf{Cut and scope.} The true-to-Taylor-cut transfer costs \BgsRecoveredInline{\operatorname{poly}(m)b^b b!D_*^{b+1}\epsilon_N(1+\epsilon_N)^m}, still exponentially small at \BgsRecoveredInline{br\asymp N,~r\gtrsim\log^4N}, where \BgsRecoveredInline{\epsilon_N=2^{-\lceil64\tau N\rceil}} and fixed factors of two can be absorbed in the polynomial. Indeed telescope the \BgsRecoveredInline{m} one-copy \BgsRecoveredInline{Q} occurrences, divide the changed step by \BgsRecoveredInline{\epsilon_N}, the unchanged cut steps by \BgsRecoveredInline{1+\epsilon_N}, and use the same whole-word budgets for contractions without any \BgsRecoveredInline{\rho_r} improvement. The equality-class and Möbius counts above apply also to the marked tensor factor. The cut preserves the individual scalar/traceless flags. By TRACE1972 the all-date sharp cut is the genuine proper-period signed fold; the retained word masks are \textbf{refinements of its folded microscopic histories}, not necessarily indicators depending solely on the original displacement \BgsRecoveredInline{v}. In particular no improper-endpoint cancellation or selected per-displacement coefficient can be inferred for an arbitrary such refinement. Neither an uncoloured doubleton-only family nor generic nonrepeating records have been evaluated. The whole half-clock primitive discrepancy, the unrestricted canonical signed complement \BgsRecoveredInline{-4/3}, and BGS remain open.
+
+\noindent\textbf{BGS-TRACE-2587.} \BgsSource{mathematics/fixed-map/native_half_clock_uncoloured_doubleton_sharp_adjacent_records.md}{Proof source.}\par
+\par\medskip\noindent\textbf{No spatial colouring even for doubletons: a dimension-free four-leg row/column bound and mass deletion in the actual half-clock proper-period seam}\par
+
+\textbf{Status.} This strengthens the sharp-adjacency temporal-anchor theorem \texttt{80917883a3e6\allowbreak{}6cc04402db60\allowbreak{}8e2d4527c7ba\allowbreak{}81c1dd3259ac\allowbreak{}a09906bd64bd\allowbreak{}8267}; read its fixed physical setup and the elementary impulse-stack estimate in \S{}2. Here the spatial broad projector is the full, entangled, sharp \BgsRecoveredInline{P=1_{d_2-d_1\in G}} at \textbf{every single date}, including every anchor and witness. No spatial colour or additional pair-wise cutout is needed to eliminate a positive density of even \textit{doubleton} temporal records. A finite-area ordinary Weyl cell is not an exact modular scalar character. The signed result concerns refined paths of TRACE1972, not equality partitions of the original W6 displacements themselves.
+
+Use the tower, true folded half-clock \BgsRecoveredInline{h=m/2}, and the \BgsRecoveredInline{b} disjoint ordered blocks of length \BgsRecoveredInline{r}, \BgsRecoveredInline{br\asymp h}, in the companion theorem. In each block observe a chosen single tape (can differ between blocks, fixed within one block). Use its decoder with a common product alphabet and each nonempty coordinate cell contained in a physical torus sup-ball of radius \BgsRecoveredInline{1/2000}. Decoders can vary arbitrarily with block and date; the cells and paired relabelings need not match geometrically between the different blocks. They must be chosen without looking at future symbols. We require here that the partition at a given block and date is deterministic, independent of \textbf{all} other symbols, so both forward and reverse word budgets are available. For each admitted microscopic history let \BgsRecoveredInline{\pi} be the exact equality partition of its complete \BgsRecoveredInline{b} recorded macrocell words, and write
+
+\BgsRecoveredDisplay{J(\pi)=\sum_{B\in\pi, |B|\ge2}|B|.}{}
+
+For every \BgsRecoveredInline{\epsilon>0}, any bounded complex \BgsRecoveredInline{|f|\le1} supported on \BgsRecoveredInline{J(\pi)\ge\epsilon b}, and every \BgsRecoveredInline{r\ge C_\epsilon(\log(2N))^4},
+
+\BgsRecoveredDisplay{\boxed{\quad \text{true }k=2\text{ signed sharp-adjacency seam subtotal with }f
+           = f(\pi(0))+O\big(e^{-c_\epsilon br/\log^3(2N)}\big).\quad}}{(1)}
+
+If extra fixed Weyl-submasks remove the zero tuple, the scalar term is instead zero. For just two specified temporal windows and a common cell word constraint, with every other part of the half-clock free subject to the true \BgsRecoveredInline{P}, the error is at most \BgsRecoveredInline{D_*^2 C e^{-cr/\log^3(2N)}} where \BgsRecoveredInline{D_*=(N^2-1)^2}. In particular any one fixed long pair is already a signed deletion at all orders in the remaining spatial adjacency. A \textit{single} equality partition can be completely interlaced doubletons. Equation (1) controls arbitrary bounded functions on \textbf{exact patterns}, not just prescribed disjoint equalities, and pays for all \BgsRecoveredInline{N}-dependent centers at once. There is no claim about words that are generically all different.
+
+\par\medskip\noindent\textbf{1. Unrestricted-interval doubleton gap: project first, sum all centres, then compare the sharp loss}\par
+
+Consider two temporal blocks in which the recorded words must agree. On their four physical traceless tapes and one common date, reorder the factors so that tapes \BgsRecoveredInline{1,2} are the respective observed tapes and \BgsRecoveredInline{3,4} the respective spatial neighbours from the \textit{same} original two-copy time blocks. At a date let \BgsRecoveredInline{E_{1,i},E_{2,i}} be the decoded code-\BgsRecoveredInline{i} cells on the two observations. Let \BgsRecoveredInline{E_{3,i}^{+},E_{4,i}^{+}} be sup-balls of radius at most \BgsRecoveredInline{10^{-3}} containing \textbf{all} genuine broad spatial neighbors of \BgsRecoveredInline{E_{1,i},E_{2,i}} respectively. These exist because an actual ring displacement in \BgsRecoveredInline{G} is at most \BgsRecoveredInline{4096\sqrt2\tau} in \BgsRecoveredInline{Jd/N} sup coordinates, with \BgsRecoveredInline{\tau =10^{-80}}, and the original radii are \BgsRecoveredInline{1/2000}. If an observed cell is empty take the rectangle empty. Let \BgsRecoveredInline{A_t} be the sum over \BgsRecoveredInline{i} of the Cartesian products of the four corresponding Weyl coordinate projectors. This is an orthogonal projection because the observed cells are disjoint on each of tapes \BgsRecoveredInline{1} and \BgsRecoveredInline{2}. The full physical two-block projection \BgsRecoveredInline{F_t} imposing only word-symbol equality and both genuine sharp spatial adjacencies is a \textbf{subprojection} of \BgsRecoveredInline{A_t}: no hard-corner or Wiener approximation is implied. Other fixed Weyl refinements may be retained if desired.
+
+Write \BgsRecoveredInline{H_*=I^\perp}, drop the harmless unrestricted exterior unitary factors, and use \BgsRecoveredInline{W_4=Q^{\otimes4}} for four constant physical traceless factors. Over \BgsRecoveredInline{L} edges the product with the envelopes \BgsRecoveredInline{A_t} expands exactly as
+
+\BgsRecoveredDisplay{\sum_u B_1(u)\otimes B_2(u)\otimes Z(u),\qquad
+       Z(u)=B_3^+(u)\otimes B_4^+(u),}{}
+
+where \BgsRecoveredInline{u} ranges over all \BgsRecoveredInline{L+1}-symbol words and each one-tape product \BgsRecoveredInline{B_a} has the true \BgsRecoveredInline{Q} and its prescribed local cuts. Two \textbf{operator}, not Hilbert–Schmidt, budgets hold:
+
+\BgsRecoveredDisplay{\sum_u B_1(u)^* B_1(u)\le I,\qquad
+       \sum_u B_2(u) B_2(u)^*\le I.}{(2)}
+
+The first follows iterating orthogonal one-date sums in forward time, the second by iterating the adjoint chronology in reverse, since all the second tape's code partitions are date-dependent but independent of any prefix or suffix. The following tensor row--column inequality has no dimensional prefactor:
+
+\BgsRecoveredDisplay{\left\|\sum_u B_1(u)\otimes B_2(u)\otimes Z(u)\right\|
+          \le \left\|\sum_u B_1(u)^* B_1(u)\right\|^{1/2}
+              \left\|\sum_u B_2(u) B_2(u)^*\right\|^{1/2}
+                      \sup_u\|Z(u)\|.}{(3)}
+
+Indeed factor the sum as the column \BgsRecoveredInline{x\mapsto ((B_1(u)\otimes I\otimes I)x)_u}, then block diagonal multiplication by \BgsRecoveredInline{Z(u)} on spectators, then the row \BgsRecoveredInline{(x_u)\mapsto\sum_u(I\otimes B_2(u)\otimes I)x_u}. The tensor labels commute in exactly those separate positions. This is one coherent sum over the full code library: replacing it by a Hilbert–Schmidt sum prematurely would introduce \BgsRecoveredInline{N^2-1} and yield a weaker scale.
+
+Take \BgsRecoveredInline{L=3M}, \BgsRecoveredInline{M=2\lceil A\log N\rceil} from TRACE1703 \S{}4. Every spectator product over \BgsRecoveredInline{L} edges on \BgsRecoveredInline{H_*} has squared norm \BgsRecoveredInline{\le1-c/\log(2N)}, uniformly in its moving balls; this uses the actual native one-copy pinned gap. Therefore the four-copy \textit{entire envelope product}, not just its trace or a selected one-word term, has squared norm \BgsRecoveredInline{\le1-c/\log(2N)} by (2)–(3). Apply the impulse-stack inequality of the companion \S{}2 to \BgsRecoveredInline{F_t\le A_t} only \textbf{after} this all-centre operator estimate. The genuine sharp four-tape product loses squared norm at least \BgsRecoveredInline{c/\log^2(2N)} per \BgsRecoveredInline{L} edges, and hence at length \BgsRecoveredInline{r}
+
+\BgsRecoveredDisplay{\left\|\sum_u B_{j}(u)\otimes B_{j'}(u)\right\|
+       \le C\exp[-c r/\log^3(2N)]}{(4)}
+
+on the tensor product of its two original all-traceless pair spaces. Here \BgsRecoveredInline{B_j(u)} are the \textbf{uncoloured} sharp two-tape word products, so they generally do not factor over their physical spatial neighbours. Equation (4) includes full sharp masks even inside the long blocks. In particular no illegal monotonicity theorem for products of nested projections is being used.
+
+\par\medskip\noindent\textbf{2. Actual chronological seam and arbitrary exact patterns}\par
+
+First impose only the equalities of a partition, not inequalities between different classes. Fold the single \BgsRecoveredInline{h}-step pair-space chronology into \BgsRecoveredInline{b} labelled pair-space block legs, retaining original free gap contractions and the terminal swap in its sole cyclic sewing operator. The finite identity \BgsRecoveredInline{\mathrm{Tr}(B_b\cdots B_1)=\mathrm{Tr}(S_b^{-1}\bigotimes_j B_j)} in the matching orientation (the gap contractions and original swap may be multiplied into the ends of blocks) shows the regrouped terminal sewing has operator norm at most one. This is an exact algebraic fold: it does not pretend the original time intervals are independent. First remove mixed flags using the \textbf{original} two-leg transitive swap, before auxiliary unfolding. The sector left after the scalar is the single pair space \BgsRecoveredInline{H_*\otimes H_*} of dimension \BgsRecoveredInline{D_*} and its \BgsRecoveredInline{b} block legs.
+
+After regrouping, different equality classes operate on disjoint tensor factors. Singletons simply sum to the full sharp contraction. Doubleton classes have the operator bound (4). For \BgsRecoveredInline{s=|B|\ge3} use the elementary uncompared whole-word HS budgets and the true single-prescribed-word two-tape bound (2) of the companion:
+
+\BgsRecoveredDisplay{\left\|\sum_u\bigotimes_{j\in B}B_j(u)\right\|
+       \le D_* [C e^{-c r/\log^3(2N)}]^{s-2}.}{}
+
+Indeed two factors pay the word entropy by squared HS/Cauchy, and every remaining uncoloured word product is a true sharp contraction for a prescribed observed cell. Since \BgsRecoveredInline{s-2\ge s/3} for \BgsRecoveredInline{s\ge3} and one doubleton gain accounts for two repeated blocks, the trace bound on the equality sum after scalar removal is at most \BgsRecoveredInline{D_*^{2b} C^{b}\exp[-c r J(\pi)/(3\log^3(2N))]}. Merge monotonicity of \BgsRecoveredInline{J}, exact pattern Möbius inversion (absolute coefficients at most \BgsRecoveredInline{b!}), and summation over at most \BgsRecoveredInline{b^b} partitions now give (1). For the single pair there is one block operator (4) on dimension \BgsRecoveredInline{D_*^2} and no pattern inversion cost. True cut-to-exact error at the stated scales is exponentially small by the same telescoping contraction argument as in the companion (ignore the analytic suppression for the sole marked difference but retain both exact HS budgets to avoid the unrestricted word count; with just two windows the same two budgets cost at most \BgsRecoveredInline{D_*}). Thus we really retained a once-counted subfamily of the native proper-period signed fold.
+
+\textbf{Boundary.} Exact microscopic positions, arbitrary patterns of nonrepeating words, and the sum over non-proper-period W6 displacements remain uncontrolled. In particular this does not assert that a positive fraction of arbitrarily long imposed macrocell words repeat; there is no such pigeonhole principle at the stated scale. This is an actual signed removal of the repeated-record high-entropy assignment sector \textit{inside the full spatial half-clock aperture}; not a new unconditional bound on the whole half-clock subgroup, \BgsRecoveredInline{-4/3}, or \BgsRecoveredInline{V_N}.
+
+\noindent\textbf{BGS-TRACE-2588.} \BgsSource{mathematics/fixed-map/native_adaptive_switching_anchor_signed_seam.md}{Proof source.}\par
+\par\medskip\noindent\textbf{Causally switching anchors in the actual broad proper-period seam, without an entropy cost}\par
+
+\textbf{Status.} Actual fixed-pin operator theorem for subfamilies of TRACE1972; companion to the three-tape seam proof \texttt{61980317bf14\allowbreak{}0443932dd4e0\allowbreak{}d70441667e0e\allowbreak{}846dfebfcf4e\allowbreak{}96d47a865997\allowbreak{}460e}. All Weyl-coordinate sets and the single physical unitary \BgsRecoveredInline{Q}, seam, circle power \BgsRecoveredInline{N=41^n}, and original proper-period arithmetic fold are as there; none of the claims below computes the whole broad seam or the full canonical variance. The new ingredient is \textit{prefix-by-prefix} squared-Hilbert–Schmidt budgeting. Distinct from a noncausal choice of tape dressings after summing words.
+
+Use a finite rooted code tree of depth \BgsRecoveredInline{h=m/k}. The alphabet can depend arbitrarily on the prefix \BgsRecoveredInline{w} already generated. For each tape \BgsRecoveredInline{a=1,\ldots,k} and child \BgsRecoveredInline{wi} choose a Weyl-coordinate projection \BgsRecoveredInline{P_{a,wi}} at the next date, supported in \textbf{some} radius-\BgsRecoveredInline{10^{-3}} ball in the physical \BgsRecoveredInline{Jd/N} torus, the balls allowed to depend on \BgsRecoveredInline{a,w,i}. Each is zero or one on the exact scalar. At each prefix \BgsRecoveredInline{w} suppose a designated set of anchor tapes \BgsRecoveredInline{A(w)}, allowed to change with the whole prefix, has \textit{pairwise disjoint child ranges} in \BgsRecoveredInline{i} on every tape \BgsRecoveredInline{a\in A(w)}. On tapes not designated there is no distinctness or cross-child condition at all. All matrices act in chronological order. Suppose there are fixed \BgsRecoveredInline{0\le\alpha_a\le1/2} with
+
+\BgsRecoveredDisplay{\sum_{a\in A(w)}\alpha_a\ge1\quad\text{at every prefix},\qquad
+        \Delta=\sum_{a=1}^k(1-2\alpha_a)>0 .}{(1)}
+
+For leaf \BgsRecoveredInline{v} let \BgsRecoveredInline{B_a(v)=Q P_{a,v}\cdots Q P_{a,v|1}} and \BgsRecoveredInline{S(v)} be the indicator that all \BgsRecoveredInline{k} tapes retain their scalar at every date. Then the entire signed, cyclically sewn family satisfies
+
+\BgsRecoveredDisplay{\sum_{v\;\mathrm{leaf}}\left|\mathrm{Tr}(B_k(v)\cdots B_1(v))-S(v)\right|
+ \le (N^2-1)^{k/2}\,[C e^{-c(h-1)/(\log N)^2}]^{\Delta}.}{(2)}
+
+For each fixed \BgsRecoveredInline{k} and \BgsRecoveredInline{\Delta>0} this is superpolynomial at Heisenberg scale. In particular \textbf{any three anchor tapes at each node} suffice for arbitrary switching and arbitrary branch-dependent selection: take every \BgsRecoveredInline{\alpha_a=1/3}, giving \BgsRecoveredInline{\Delta=k/3}. The \textit{same} two anchors at every node recover the simpler \BgsRecoveredInline{\Delta=k-2} with two \BgsRecoveredInline{\alpha_a=1/2} and all others zero (its sharper \BgsRecoveredInline{N^2} prefactor is in the companion). Arbitrary additional causal code labels on the loose tapes are allowed inside a child. No post-selection on microscopic transitions inside a leaf is implied.
+
+\textbf{Proof.} Write \BgsRecoveredInline{d_0=N^2-1}, \BgsRecoveredInline{D_a(w)=B_a(w)|_{\mathcal K_0}}, \BgsRecoveredInline{p_a(w)=\|D_a(w)\|_{HS}^2/d_0}, initialized at 1. For any child \BgsRecoveredInline{p_a(wi)\le p_a(w)}, and for an anchor \BgsRecoveredInline{\sum_i p_a(wi)\le p_a(w)}, by the orthogonal-square identity before the unitary step. For each parent whose positive-exponent factors have positive mass, let \BgsRecoveredInline{q_{ai}=p_a(wi)/p_a(w)} for these factors. All these ratios are in \BgsRecoveredInline{[0,1]}. At this node choose numbers \BgsRecoveredInline{0\le\alpha'_a\le\alpha_a} on the anchors summing to one, and zero on other tapes (e.g. normalize the anchor sum). Local Hölder gives
+
+\BgsRecoveredDisplay{\sum_i\prod_{a:\alpha_a>0}q_{ai}^{\alpha_a}
+  \le\sum_i\prod_{a:\alpha'_a>0}q_{ai}^{\alpha'_a}
+  \le\prod_{a:\alpha'_a>0}\left(\sum_iq_{ai}\right)^{\alpha'_a}\le1 .}{(3)}
+
+If any positive-exponent parent factor is zero, every child product is zero as well. Zero-exponent tapes are omitted, so no \BgsRecoveredInline{0^0} convention is needed. By induction \BgsRecoveredInline{\sum_{v\;\mathrm{leaf}}\prod_{a:\alpha_a>0}p_a(v)^{\alpha_a}\le1}. This argument would not be justified by taking a supremum over unknown \textit{future} branch labels interleaved with independently summed prefix budgets.
+
+Each leaf tape has \BgsRecoveredInline{\|D_a(v)\|\le\rho=C e^{-c(h-1)/(\log N)^2}} by the native arbitrary-moving Weyl tube theorem TRACE1703, with the last unrestricted \BgsRecoveredInline{Q} factored off. Thus \BgsRecoveredInline{\|D_a(v)\|_{HS}\le\sqrt{d_0}\rho} and equals \BgsRecoveredInline{\sqrt{d_0p_a(v)}}. For \BgsRecoveredInline{k\ge2}, \BgsRecoveredInline{|\operatorname{Tr}(D_k\dots D_1)|\le\prod_a\|D_a\|_{HS}} by Schatten Hölder and \BgsRecoveredInline{\|D\|_k\le\|D\|_{HS}}. Use the exact HS value for the power \BgsRecoveredInline{2\alpha_a} and the supremum HS bound for the remaining \BgsRecoveredInline{1-2\alpha_a}; (3) then proves (2). Scalar factors split exactly, and at most one scalar leaf survives, since paths diverging at their first different child have disjoint ranges on some common anchor. The same first-divergence argument shows the full rectangular subfamilies at different leaves are disjoint.
+
+To sit inside the actual broad seam, use the same per-leaf, per-date Cartesian containment test as in the companion; it allows irregular shifts and differently translated charts of every single true center. This has a direct nonzero-center AND zero-center physical interpretation. Example: at each prefix choose, as any deterministic function of the codes seen so far, three tapes whose current Weyl labels must indicate the same cell in disjoint nearby partitions, with the other \BgsRecoveredInline{k-3} tapes allowed any nearby labels, enlarged balls or unions of finitely many shifted cells in that chart. Choose diameters and enlargement \BgsRecoveredInline{\ll4096\tau} as in the companion, after accounting for the seam's moving centers and the fixed \BgsRecoveredInline{J} norm, so all adjacent differences are allowed. There can be exponentially many possible complete anchor schedules, determined online by the actual codes. No separate count of those schedules is paid. This conclusion also holds for arbitrary bounded complex leaf weights after full microscopic signed summation.
+
+\textbf{Cut robustness.} The exact cut with \BgsRecoveredInline{Q^c} alters the signed \textit{sum} by \BgsRecoveredInline{O_k(N^k m\epsilon_N(1+\epsilon_N)^m)}, still exponentially small at fixed \BgsRecoveredInline{k}. To verify without paying for leaves, telescope one changed tape/date at a time in the unprojected cyclic trace sum. On the full \BgsRecoveredInline{d=N^2}-dimensional space, divide each step by \BgsRecoveredInline{1+\epsilon_N} and the single changed factor by \BgsRecoveredInline{\epsilon_N} (if zero omit the term). Every remaining operator has norm at most one. For each normalized tape/prefix use \BgsRecoveredInline{p_a=\|B_a\|_{HS}^2/d}; local contraction and the anchor child-budget inequality still hold because \BgsRecoveredInline{\sum_i\|A P_i X\|_{HS}^2\le\sum_i\|P_i X\|_{HS}^2\le\|X\|_{HS}^2} for a contraction \BgsRecoveredInline{A}. Use the argument (3) for power \BgsRecoveredInline{2\alpha_a}, bounding the remaining HS factors by \BgsRecoveredInline{\sqrt d} (no gap needed). This bounds the absolute sum of telescoped traces by \BgsRecoveredInline{d^{k/2}} times the normalization factors. Summing over the \BgsRecoveredInline{m} positions proves the stated error. No microscopic rectangle outside the sharp seam is added. A library of \textbf{different} code trees with no disjointness certificate is not automatically a once-counted family; and the broad relation need not possess one such tree covering every history. Those statements remain open. This also does not give a new uniform \BgsRecoveredInline{k=2} broad norm gap.
+
+\noindent\textbf{BGS-TRACE-2589.} \BgsSource{mathematics/fixed-map/native_contiguous_moving_band_proper_seam_no_code.md}{Proof source.}\par
+\par\medskip\noindent\textbf{No code equality: true contiguous moving bands of width N/log N with unprescribed sporadic failures in the original proper-period seam}\par
+
+\textbf{Status.} Actual literal fixed map \BgsRecoveredInline{N=41^n}, \BgsRecoveredInline{Q=\operatorname{Ad} U_N}, physical coordinate \BgsRecoveredInline{x=Jd/N\in\mathbb T^2}, Heisenberg \BgsRecoveredInline{m\asymp N}. This is a new signed portion of the proper-period fold, not a proof of the complete broad seam or of the canonical variance. The monitors below constrain physical \textbf{proximity}, not common cell addresses, exact modular characters, spaced congruences, or equality of fine records. The mixed sign of observed coordinates corresponds to a difference; no replacement of the actual \BgsRecoveredInline{Q^{\otimes k}} or its phase conventions is made.
+
+\par\medskip\noindent\textbf{1. Two actual consequences}\par
+
+1. **Every fixed coindex \BgsRecoveredInline{k\ge3}, no temporal repetition required.** In any one length-\BgsRecoveredInline{h=m/k} true broad moving-center seam of TRACE1972 (consecutive cyclic \BgsRecoveredInline{k}-tape differences \BgsRecoveredInline{d_{a+1}-d_a-c_{a,j}\in G} at all dates), choose one ordered neighboring pair, say \BgsRecoveredInline{(1,2)}. Keep every original sharp condition, including \textbf{the entire} admissible relation for every other neighbouring pair. Refine only this observed difference by counting the dates
+
+\BgsRecoveredDisplay{q=\#\{j:\operatorname{dist}_\infty(J(d_2-d_1-c_{1,j})/N,0)>a/\log(2N)\}.}{}
+
+For sufficiently small fixed \BgsRecoveredInline{a>0}, any \BgsRecoveredInline{|f(q)|\le1} supported on \BgsRecoveredInline{q\le c h/\log^3(2N)}, the signed subtotal of the \textbf{original sharply folded histories} equals its actual scalar membership weighted by \BgsRecoveredInline{f} plus \BgsRecoveredInline{O_k(N^{2k}\exp[-\gamma h/\log^3(2N)])}. This holds separately at every actual moving center and summing the at most \BgsRecoveredInline{N^2} centers only costs that polynomial. The constrained difference is allowed a \textit{contiguous} two-dimensional region with order \BgsRecoveredInline{N^2/\log^2 N} ordinary label choices at every good date, not just one residue or the union of spaced cosets. Since \BgsRecoveredInline{\tau} is fixed, this band eventually lies inside the fixed nonzero broad width; the finite onset need not be physically small.
+
+2. **Half-clock \BgsRecoveredInline{k=2}, all sharp spatial adjacencies at every date, a continuous temporal recurrence.** Take any two disjoint \BgsRecoveredInline{r}-date windows inside \BgsRecoveredInline{h=m/2} and observe one of their two physical tapes in each, with arbitrary deterministic decoder translations \BgsRecoveredInline{u_j\in\mathbb T^2} comparing the two readings (the chosen tape is fixed within each window, but can differ between them). Count \BgsRecoveredInline{q=\#\{j:\operatorname{dist}_\infty(x'_j-x_j,u_j)>a/\log(2N)\}}. All original sharp spatial neighbours and all other dates are wholly free subject to the original broad \BgsRecoveredInline{P}. The signed subtotal for any \BgsRecoveredInline{|f|\le1} supported on \BgsRecoveredInline{q\le c r/\log^3(2N)} equals its literal scalar weighted membership plus \BgsRecoveredInline{O(N^8(r+1)e^{-\gamma r/\log^3(2N)})}; the harmless factor \BgsRecoveredInline{r+1} can be absorbed at \BgsRecoveredInline{r\gtrsim (\log N)^4}. No auxiliary spatial partition has to agree on the two observations, even on a single date. The result also permits simultaneous summation over every choice \BgsRecoveredInline{u_j=JT^j z/N} with \textbf{unknown} \BgsRecoveredInline{z\in(\mathbb Z/N)^2}. When \BgsRecoveredInline{r\ge C\log^4(2N)} these events are disjoint at the given failure threshold, by \S{}4; the union is therefore once-counted, at an additional polynomial factor \BgsRecoveredInline{N^2}. Both cases stay within all the actual sharp spatial filters. The result concerns signed folded subfamilies, not a mask solely of the W6 original displacement \BgsRecoveredInline{v}.
+
+\par\medskip\noindent\textbf{2. Positive smooth square partition and correctly normalized sum over all local charts}\par
+
+Choose finitely many nonnegative smooth real functions \BgsRecoveredInline{\phi_i} on the ordinary physical torus with \BgsRecoveredInline{\sum_i\phi_i^2=1} pointwise and support in fixed sup-balls of radius \BgsRecoveredInline{1/4000}. For instance take translates of a positive-on-inner-ball smooth bump on a sufficiently fine lattice covering the torus, divided by the positive square root of the sum of their squares. The finite vector \BgsRecoveredInline{\phi=(\phi_i)} has a fixed Lipschitz bound in Euclidean norm relative to torus sup-distance. Its Gram multiplier obeys
+
+\BgsRecoveredDisplay{0\le g(x,y)=\sum_i\phi_i(x)\phi_i(y)\le1,\qquad
+ 1-g(x,y)=\tfrac12\|\phi(x)-\phi(y)\|_2^2\le C\operatorname{dist}_\infty(x,y)^2 .}{(1)}
+
+Use \BgsRecoveredInline{x,y} for the two observed readings after removing their prescribed translations, so good means \BgsRecoveredInline{\operatorname{dist}(x,y)\le s_N=a/\log(2N)}. At every date define the \textbf{positive diagonal contraction}
+
+\BgsRecoveredDisplay{A_t=\sum_i \phi_i(x)\,\phi_i(y)\,R_{i,t}}{}
+
+on the actual tensor of physical traceless tapes. Here \BgsRecoveredInline{R_{i,t}} is the spatial Weyl projector on the spectator(s), with identity on every unneeded tape. In assertion 1 take tape 3 only: true broad \BgsRecoveredInline{d_3-d_2-c_{2,j}\in G} ensures that whenever \BgsRecoveredInline{\phi_i(y)\ne0} its physical position lies within \BgsRecoveredInline{1/4000+4096\sqrt2\tau<1/1000} of the appropriately translated chart center; take this entire ball for tape 3, including the prescribed center translation. In assertion 2 one can take both spatial neighbours of the observed labels as spectators with the analogous translated balls. The choice of separate chart for the two observed legs is just the deterministic shift \BgsRecoveredInline{u_j}; it does not conjugate the maps \BgsRecoveredInline{Q} or substitute translated dynamical steps. Whenever an actual sharp tuple is present and \BgsRecoveredInline{\phi_i(x)\phi_i(y)\ne0}, its spectators do belong to \BgsRecoveredInline{R_{i,t}}, so on it \BgsRecoveredInline{A_t=g(x,y)} exactly. On all tuples \BgsRecoveredInline{0\le A_t\le1} by (1). In particular \BgsRecoveredInline{\|(I-A_t)P_{\rm good}\|\le\eta=C s_N^2}, where \BgsRecoveredInline{P_{\rm good}} incorporates all actual local broad masks.
+
+The full \BgsRecoveredInline{A_L W\cdots W A_0} with \BgsRecoveredInline{W} the genuine tensor \BgsRecoveredInline{Q^{\otimes k}} (or the four true physical tapes of the two temporal windows) expands as in the dimension-free row--column inequality (3) of \texttt{925a09a43dbc\allowbreak{}4627c737d7d6\allowbreak{}e1db3c4cc97f\allowbreak{}e91705ec9dee\allowbreak{}eba6655b4ae4\allowbreak{}b752}. The two observed tapes now have multiplication by the non-idempotent \BgsRecoveredInline{\phi_i}. Their squared sums are exactly identity, so the forward column and reverse row budgets continue to be \BgsRecoveredInline{\le I} by finite iteration, without a number-of-charts factor. Each spectator term is the actual moving narrow hard one-copy product. At \BgsRecoveredInline{L=3(2\lceil A\log N\rceil)}, TRACE1703 \S{}4 gives its squared norm \BgsRecoveredInline{\le1-c_1/\log(2N)} uniformly over all chart words; one spectator suffices. Other unused legs just propagate unitarily. Thus for arbitrary input, the full positive-contraction base product at these \BgsRecoveredInline{L} edges has squared norm \BgsRecoveredInline{\le1-c_1/\log(2N)}, including all possible local chart boundaries and choices \textbf{coherently}.
+
+\par\medskip\noindent\textbf{3. Perturbed impulse-stack comparison with a complex marker for unknown bad dates}\par
+
+At each date let \BgsRecoveredInline{F_t} denote the full actual sharp broad projector (in the \BgsRecoveredInline{k=2} temporal comparison it is the product of the original broad projectors of the two disjoint windows). Let \BgsRecoveredInline{B_t\le F_t} impose the additional contiguous good-band condition. For complex \BgsRecoveredInline{|z|\le1/2} set \BgsRecoveredInline{D_t=B_t+z(F_t-B_t)}. This is a contraction, not a projection. All \BgsRecoveredInline{A_t,B_t,F_t} commute as single-date Weyl-coordinate multipliers. With \BgsRecoveredInline{v} any incoming vector its physical squared loss is \BgsRecoveredInline{\ell_t(v)=\|v\|^2-\|D_tv\|^2}, at least \BgsRecoveredInline{3\|(I-B_t)v\|^2/4}. On the good component \BgsRecoveredInline{D_t=1} and \BgsRecoveredInline{0\le1-A_t\le\eta}. On the rest use \BgsRecoveredInline{\|A_t-D_t\|\le3/2}. Consequently
+
+\BgsRecoveredDisplay{\|(I-A_t^2)^{1/2}v\|^2\le C\ell_t(v)+2\eta\|v\|^2,\qquad
+ \|(A_t-D_t)v\|^2\le C\ell_t(v)+\eta^2\|v\|^2.}{(2)}
+
+Start from a unit vector just before the first date; one preceding unitary may be inserted or omitted without changing the product norm. Propagate true soft and base states by \BgsRecoveredInline{D_t W} and \BgsRecoveredInline{A_t W} respectively over \BgsRecoveredInline{n_0=L+1} factors, starting from the same vector. The former's total loss is \BgsRecoveredInline{D=1-\|x_{n_0}\|^2}. The base stack uses the \textbf{defect operator} \BgsRecoveredInline{(I-A_t^2)^{1/2}} at each date, and its squared norm telescopes to \BgsRecoveredInline{1-\|y_{n_0}\|^2} even though \BgsRecoveredInline{A_t} is not a projection. Exactly as in the sharp impulse proof, each single forcing \BgsRecoveredInline{u_t=(A_t-D_t)Wx_{t-1}} has future base defect stack norm at most \BgsRecoveredInline{\|u_t\|}. From (2) and Cauchy over impulses we obtain
+
+\BgsRecoveredDisplay{\sqrt{1-\|y_{n_0}\|^2}
+ \le C(1+\sqrt{n_0})\sqrt D+\sqrt{2n_0\eta}+n_0\eta.}{(3)}
+
+Since \BgsRecoveredInline{n_0=O(\log N)} and \BgsRecoveredInline{\eta\le C a^2/\log^2(2N)}, choosing the fixed \BgsRecoveredInline{a} sufficiently small makes the last two terms combined at most half the base lower bound \BgsRecoveredInline{\sqrt{c_1/\log(2N)}} for large \BgsRecoveredInline{N}. It follows that \BgsRecoveredInline{D\ge c_2/\log^2(2N)} uniformly on the disk \BgsRecoveredInline{|z|\le1/2}. Nonoverlapping windows of \BgsRecoveredInline{L+1} factors (no duplicated positive/soft contractions) now give for an \BgsRecoveredInline{r}-date product
+
+\BgsRecoveredDisplay{\left\|\prod_t D_t W\right\|\le C e^{-c_3 r/\log^3(2N)} .}{(4)}
+
+The unmonitored dates in assertion 2 are physical broad contractions in the chronological terminal sewing connector after folding the two windows; its norm is at most one. After the original transitive \BgsRecoveredInline{k}-seam only all-scalar or all-traceless flags can contribute. In assertion 2 perform that flag removal on the initial two-tape seam \textbf{before} folding it into two new temporal intervals (dimension at most \BgsRecoveredInline{N^8} after temporal folding). The scalar trace polynomial is exactly zero when some broad condition excludes the all-zero tuple, and \BgsRecoveredInline{z^{q(0)}} otherwise. On the non-scalar sector use (4) and dimension times operator norm. The coefficient of \BgsRecoveredInline{z^j} is the actual signed subtotal with exactly \BgsRecoveredInline{j} bad dates. Cauchy on \BgsRecoveredInline{|z|=1/2} costs \BgsRecoveredInline{2^j}; summing the allowed \BgsRecoveredInline{j} costs at most \BgsRecoveredInline{r+1} and half the exponent if \BgsRecoveredInline{j\le c r/\log^3(2N)} with \BgsRecoveredInline{c} small. The factor \BgsRecoveredInline{h+1} in assertion 1 is absorbed in its stated exponential with smaller \BgsRecoveredInline{\gamma}, since \BgsRecoveredInline{h\asymp N} for fixed \BgsRecoveredInline{k}. This counts fragmented exceptions without a binomial enumeration. The literal \BgsRecoveredInline{Q} versus Taylor cut changes the disk estimate by at most \BgsRecoveredInline{\operatorname{poly}(N)m\epsilon_N(1+\epsilon_N)^m} by ordinary telescoping of contractions; after the same coefficient cost it is still exponentially small. This is the genuine cut fold of TRACE1972, not a fictitious continuum-only filter.
+
+\par\medskip\noindent\textbf{4. Unique moving arithmetic center of a continuous near-return even with unprescribed failures}\par
+
+In assertion 2 suppose two centers \BgsRecoveredInline{z,z'} qualify, each with at most \BgsRecoveredInline{q_0\le c r/\log^3(2N)} bad dates. On the complement of at most \BgsRecoveredInline{2q_0} dates their difference satisfies \BgsRecoveredInline{\operatorname{dist}_\infty(JT^j(z-z')/N,0)\le2 a/\log(2N)}. For \BgsRecoveredInline{r\ge C\log^4(2N)} there is a contiguous run of at least \BgsRecoveredInline{(r-2q_0)/(2q_0+1)\ge C_1\log N} such dates, with \BgsRecoveredInline{C_1} as large fixed as needed eventually. Along that run choose the centered integral lift at each date; consecutive lifts must obey the exact \BgsRecoveredInline{T} recurrence because \BgsRecoveredInline{\|T\|_\infty=7} and coordinates are at most \BgsRecoveredInline{2aN/\log(2N)=o(N)}. Nonzero integral \BgsRecoveredInline{v} has adapted coordinates \BgsRecoveredInline{v_1\pm v_2/\sqrt2} whose product is a nonzero half-integer, so if both magnitudes are \BgsRecoveredInline{\le R=O(N/\log N)} each has magnitude \BgsRecoveredInline{\ge1/(2R)}. The unstable coordinate expands by \BgsRecoveredInline{\lambda=3+2\sqrt2} each step; for a run longer than \BgsRecoveredInline{2+\log(2R^2)/\log\lambda} this is impossible unless the lift vanishes. Hence \BgsRecoveredInline{T^j(z-z')=0\pmod N} and \BgsRecoveredInline{z=z'} because \BgsRecoveredInline{T} is invertible. This proof asserts no uniqueness for unrestricted continuous nonlattice shadows. The all-zero tuple is counted at most once as well.
+
+\textbf{What is not proved.} The full \BgsRecoveredInline{k=2} broad norm has no spectator without the additional temporal comparison. For \BgsRecoveredInline{k\ge3} the true unshrunk radius is fixed in normalized units; its eventual uniform replacement by \BgsRecoveredInline{a/\log N} is not valid. The almost-linear contiguous width is new here, but the wider actual strip and generic temporal nonreturns can still contribute. No asymptotic evaluation of the unrestricted primitive complement or \BgsRecoveredInline{V_N\to8/3} follows.
+
+\noindent\textbf{BGS-TRACE-2590.} \BgsSource{mathematics/fixed-map/native_spectral_cycle_blocks_and_ballistic_winding.md}{Proof source.}\par
+\par\medskip\noindent\textbf{A cyclic spectral gauge: complete positive-contrast graph deletion, absolute Heisenberg winding concentration, and the remaining near-level pin}\par
+
+\par\medskip\noindent\textbf{Statement and scope}\par
+
+Take the literal fixed native unitary of TRACE-113, at its original fixed parameter and through all sufficiently large odd dimensions. No averaging of kicks, eigenvalues, bases or couplings is introduced. Put \BgsRecoveredInline{p_m=\operatorname{Tr}U_N^m} and fix \BgsRecoveredInline{0<a<b}, \BgsRecoveredInline{A=e^{-(b+a)/N}}, \BgsRecoveredInline{C=e^{-(b-a)/N}}, \BgsRecoveredInline{F_Q(z)=\det(I-CzQ)/\det(I-AzQ)}, \BgsRecoveredInline{Z_N=e^{-2a}|F_U|^2}, as in TRACE-2466. We prove the following results for the same, unheated observables.
+
+\par\noindent\textbullet{} For any \BgsRecoveredInline{0<\eta<2/3} set \BgsRecoveredInline{K=\max(2,\lfloor(\log N)^\eta\rfloor)}. There is an explicit, spectrum-dependent unitary basis with blocks of order \BgsRecoveredInline{K} or \BgsRecoveredInline{K+1}. In the complete Eulerian edge-graph expansion of the determinant ratio in this basis, discard every graph having even one connected component that does not span its entire block. The discarded part has supremum norm \BgsRecoveredInline{O_a(K^{3/2}/\log N)} on the \textit{physical closed unit disk}. Coefficients of all retained labelled graphs are unchanged. This permits any fixed products, angular translates and fixed signed combinations of the bounded positive probes. The number of blocks is of order \BgsRecoveredInline{N/K}, not bounded.
+\par\noindent\textbullet{} For \BgsRecoveredInline{m\in[c_0N,c_1N]}, in the full two-shore path expansion of \BgsRecoveredInline{|p_m|^2}, paths outside a forward-winding window of relative width \BgsRecoveredInline{O(K^{3/2}/\log N)}, or not spanning their blocks, can be removed with an \textbf{absolute} discarded pair weight \BgsRecoveredInline{O(N^2e^{-cN\sqrt K/\log N})}, before computing any complex cancellation. There is also a signed convolution formula using only the first \BgsRecoveredInline{O(m/\log N)} defect powers at exponentially small signed error.
+\par\noindent\textbullet{} There is a separate, \textit{uniform at every origin} positive-contrast formula: retain only the nearest actual eigenlevel of each block, with its exact scalar pin. The resulting product brackets the entire positive pin within a multiplicative factor \BgsRecoveredInline{\exp(O_{a,b}(K/N))}, independent of how coherently the blocks align. The remaining convolution/near-level product is in general indispensable. Two simple comparison sequences of discrepancy \BgsRecoveredInline{o(1/\log N)} have separated positive pins and radically different canonical scalar.
+\par\noindent\textbullet{} This is a deterministic representation of the actual map in an \textbf{eigenangle-dependent non-position basis}, not the removal of any prescribed native position graph, primitive history or original matched/unmatched individual summand. It gives no new numerical limiting value for the distinguished pin, no cancellation estimate for the original unmatched observable, and no proof of BGS. In particular these conclusions by themselves cannot distinguish the literal map from the counterexamples below.
+
+\par\medskip\noindent\textbf{1. Balanced clocks for arbitrary dimension; the exact conjugacy}\par
+
+Write \BgsRecoveredInline{e(x)=e^{2\pi i x}}. With sorted phase turns \BgsRecoveredInline{\theta_j\in[0,1)} (\BgsRecoveredInline{0\le j<N}, including multiplicity), let \BgsRecoveredInline{D} be the supremum of the absolute difference of the anchored normalized counting function and \BgsRecoveredInline{x}, including both one-sided limits. TRACE-113 gives \BgsRecoveredInline{|p_h|\le C_0\beta^h,\ \beta>1} for all sufficiently large odd \BgsRecoveredInline{N}. The Erdős--Turán inequality with \BgsRecoveredInline{H=\lfloor\log N/(2\log\beta)\rfloor} gives \BgsRecoveredInline{D=O(1/\log N)}: the Fourier sum is at most \BgsRecoveredInline{O(N^{-1/2}\log(H+1))}, with the cutoff term \BgsRecoveredInline{O(1/H)}. This input, including order matching with ties, is also documented in section 2 of native\_order\allowbreak{}\_shift\_bott\_\allowbreak{}qualitative\_\allowbreak{}egorov\_obstr\allowbreak{}uction.md; an original source is P. Erdős and P. Turán, ``On a problem in the theory of uniform distribution. I'', \href{https://users.renyi.hu/~p_erdos/1948-02.pdf}{1948 paper}. The rest is finite algebra and elementary estimates.
+
+Write \BgsRecoveredInline{N=BK+r,\ 0\le r<K}; for large \BgsRecoveredInline{N}, \BgsRecoveredInline{B\ge r}. Use \BgsRecoveredInline{B-r} blocks of size \BgsRecoveredInline{K} and \BgsRecoveredInline{r} of size \BgsRecoveredInline{K+1}. Within a group of \BgsRecoveredInline{n>0} size-\BgsRecoveredInline{k} blocks mark block \BgsRecoveredInline{s} by \BgsRecoveredInline{\phi_s=s/(nk)} and give it templates \BgsRecoveredInline{\phi_s+j/k}, \BgsRecoveredInline{0\le j<k}. Across a size group these templates constitute exactly the \BgsRecoveredInline{nk}-clock. The merged list has counting error at most two labels on each anchored initial arc. Match sorted actual phases to the sorted template list, breaking ties arbitrarily. A sorted rank differs from its empirical quantile by at most \BgsRecoveredInline{D+1/N} in turns (bound the counts strictly below and at the rank); the template analogue is at most \BgsRecoveredInline{3/N}. Thus every actual eigenvalue differs from its assigned complex template by at most
+
+\BgsRecoveredDisplay{\delta=2\pi(D+4/N).}{(1)}
+
+This construction avoids a long-block \BgsRecoveredInline{1/K} phase seam from naively interleaving ranks modulo \BgsRecoveredInline{\lfloor N/K\rfloor}. Any orthonormal basis of a repeated eigenspace can be used.
+
+For each assigned ordered block transform its eigenbasis by the finite Fourier matrix. In this basis \BgsRecoveredInline{W=\bigoplus W_s} is exactly conjugate to \BgsRecoveredInline{U}, \BgsRecoveredInline{W_{xy}=u_{x-y}} with
+
+\BgsRecoveredDisplay{u_d=k^{-1}\sum_{j=0}^{k-1}\lambda_j e(-jd/k),\quad
+ \alpha=u_1,\quad W_s=\alpha S+R,\quad S_{xy}=\mathbf1_{x-y=1\ (k)}.}{(2)}
+
+The two circulants commute. With \BgsRecoveredInline{l=K+1}, \BgsRecoveredInline{|\alpha|\le1}, \BgsRecoveredInline{|\alpha-e(\phi_s)|\le\delta}, \BgsRecoveredInline{\|R\|_{\rm op}\le2\delta}. By Parseval and least squares about the constant phase, \BgsRecoveredInline{\sum_{d\ne1}|u_d|^2=1-|\alpha|^2\le\delta^2}. Thus \BgsRecoveredInline{q_s=\sum_{d\ne1}|u_d|\le\sqrt l\,\delta}; put \BgsRecoveredInline{q=\max_s q_s}.
+
+\par\medskip\noindent\textbf{2. Absolute proper-support activities, with the factor of k saved by closure}\par
+
+Read a path in the direction in which a step is \BgsRecoveredInline{d=x_{\rm next}-x_{\rm old}} modulo \BgsRecoveredInline{k}; the trace orientation may always be indexed this way. For a closed path of length \BgsRecoveredInline{m\ge1} supported on a strict subset of its block let \BgsRecoveredInline{h} be the number of steps other than \BgsRecoveredInline{1}, counting multiplicity. There must be a defect, since a nonempty closed pure-forward path visits every vertex. Between consecutive defects \textit{cyclically} there are at most \BgsRecoveredInline{k-1} forward steps; otherwise all vertices are visited. Hence \BgsRecoveredInline{m\le kh}. For any ordered list \BgsRecoveredInline{d_1,\ldots,d_h} of the defects, closure gives the further condition
+
+\BgsRecoveredDisplay{m-h+\sum_i d_i\equiv0\pmod k.}{(3)}
+
+At most \BgsRecoveredInline{h+1} integers \BgsRecoveredInline{m\in[h,kh]} satisfy this congruence. For each there are at most \BgsRecoveredInline{\binom{kh}h\le(ek)^h} choices of defect slots. Dropping every other support restriction and using \BgsRecoveredInline{|\alpha|\le1}, the total absolute weight of all proper rooted closed paths of \textit{all lengths} out of one fixed site is at most
+
+\BgsRecoveredDisplay{\sum_{h\ge1}(h+1)(ekq)^h=O(kq)
+                    \quad(ekq\le1/2).}{(4)}
+
+Without (3), a factor of order \BgsRecoveredInline{k} is lost. For fixed \BgsRecoveredInline{N} this also converges on a neighborhood of \BgsRecoveredInline{|z|\le1}: in the proof weight length \BgsRecoveredInline{m} by \BgsRecoveredInline{t^m}, \BgsRecoveredInline{t>1} sufficiently close to 1, using \BgsRecoveredInline{m\le kh}.
+
+Give every edge an independent formal variable. The logarithm of the full ratio is a sum of rooted closed walks, each carrying the factor \BgsRecoveredInline{(A^m-C^m)z^m/m}. Its absolute value per weight is at most \BgsRecoveredInline{C-A\le2a/N} for \BgsRecoveredInline{|z|\le1}. In every monomial decomposition of a \textit{connected} proper-support graph into this exponential of walks, every constituent walk is proper. Therefore the sum of absolute coefficients evaluated in edge moduli over such connected graphs is at most \BgsRecoveredInline{\exp(L)-1}, where \BgsRecoveredInline{L\le(2a/N)\sum_x O(lq)=O_a(lq)} by (4). The exponential majorant overcounts disconnected graphs and disconnected choices whose union spans a block; that is harmless. In particular if \BgsRecoveredInline{B_I} is the true signed sum of bad connected components of support exactly \BgsRecoveredInline{I}, \BgsRecoveredInline{\epsilon=\sum_{I\ne\varnothing}\sup_{|z|\le1}|B_I(z)|=O_a(lq)}. The neighborhood convergence just established applies to all of these activities. Cross-block graph monomials vanish.
+
+Now use the exact disjoint-component inclusion--exclusion of TRACE-2466 in this basis:
+
+\BgsRecoveredDisplay{F_{\rm trim}=\sum_{\mathcal I\ {\rm disjoint}}(-1)^{|\mathcal I|}
+        \prod_{I\in\mathcal I}B_I\,F_{W_{\widehat{\cup\mathcal I}}}.}{(5)}
+
+Families of sets are unordered and the empty family is \BgsRecoveredInline{F_W}. A graph with \BgsRecoveredInline{t} bad components is counted with net weight \BgsRecoveredInline{(1-1)^t}, and the compression in (5) completes with \textbf{all} other possible components. Every such compression has eigenvalues in the unit disk, and the scalar maximum \BgsRecoveredInline{(1+C)/(1+A)\le\sqrt{C/A}} shows \BgsRecoveredInline{|F_Q|\le e^a}. Hence
+
+\BgsRecoveredDisplay{\sup_{|z|\le1}|F_W-F_{\rm trim}|\le e^a(e^\epsilon-1)
+              =O_a(l^{3/2}\delta)=o(1).}{(6)}
+
+The uniform contrast \BgsRecoveredInline{2a/N}, not a one-block error multiplied blindly by \BgsRecoveredInline{N/K}, is essential. The remaining full graphs factor blockwise: their formal series is the product over blocks of one plus the activity of one connected spanning graph. Each factor is defined analytically by (5) in its own block, without absolute convergence of the unrestricted full graph series on the unit circle. Fixed products of \BgsRecoveredInline{Z_N} or shifted probes, and their fixed finite signed combinations, are stable by the telescoping product identity and (6). Accuracy-dependent coefficients in TRACE-2446 are fixed before the limit, not uniform in the simultaneous accuracy limit.
+
+\par\medskip\noindent\textbf{3. Absolute ballistic winding and an exact signed resummation}\par
+
+Choose a positive constant \BgsRecoveredInline{\Gamma} so (1) is at most \BgsRecoveredInline{\Delta=\Gamma/\log N} for large \BgsRecoveredInline{N}; use this upper envelope even for exact clocks. Put \BgsRecoveredInline{Q=\sqrt l\,\Delta,\ d_m=\lceil6mQ\rceil}. With nonnegative step representatives \BgsRecoveredInline{0,\ldots,k-1}, winding \BgsRecoveredInline{w} of a closed path is defined by \BgsRecoveredInline{kw=\sum d_i}. A path with \BgsRecoveredInline{h} defects satisfies
+
+\BgsRecoveredDisplay{|kw-m|\le k h.}{(7)}
+
+The total absolute weight of closed paths, out of a fixed root, with \BgsRecoveredInline{h>d_m}, after even dropping closure, is at most
+
+\BgsRecoveredDisplay{2^{-d_m}(1+2q)^m\le \exp[-(6\log2-2)mQ].}{(8)}
+
+Every other root has total unrestricted path mass at most \BgsRecoveredInline{e^{mQ}}. For \BgsRecoveredInline{m\in[c_0N,c_1N]}, eventually \BgsRecoveredInline{k d_m<m} (uniformly), so every \BgsRecoveredInline{h\le d_m} closed path spans its block by (3)'s length premise. Thus both shores of the full trace product may be restricted either to \BgsRecoveredInline{h\le d_m}, or to spanning and \BgsRecoveredInline{|kw-m|\le k d_m}; the total absolute pair weight lost is at most \BgsRecoveredInline{2N^2\exp[-(6\log2-3)mQ]}. The conjugate shore is indexed in the original forward orientation before conjugation; an orientation reversal would reverse its winding. Relative width is \BgsRecoveredInline{O(lQ)=o(1)}. For the native canonical bounded \BgsRecoveredInline{w_0(t)=16(1-4|t-3/2|)_+^2}, the \BgsRecoveredInline{N^{-2}}-normalized weighted sum therefore changes by at most \BgsRecoveredInline{O(N e^{-cNQ})}. For any fixed number \BgsRecoveredInline{s} of shores with clocks in the same proportional band, the same argument uses a larger cutoff constant depending on \BgsRecoveredInline{s,c_1/c_0}, paying the absolute masses of every other shore. There is no assertion about the individual original W6 position/primitive classes.
+
+Writing \BgsRecoveredInline{r_d=u_d} for \BgsRecoveredInline{d\ne1}, \BgsRecoveredInline{r_1=0}, residue convolution \BgsRecoveredInline{*} on \BgsRecoveredInline{\mathbb Z/k} gives the exact signed trace
+
+\BgsRecoveredDisplay{p_m=\sum_s k_s\sum_{h=0}^m {m\choose h}\alpha_s^{m-h}
+                 (r_s^{*h})_{-(m-h)\bmod k_s}.}{(9)}
+
+In particular with \BgsRecoveredInline{h>\lceil10m\Delta\rceil} deleted the \textit{signed} trace error is at most \BgsRecoveredInline{N\exp[-(10\log2-4)m\Delta]}: after convolution use \BgsRecoveredInline{\|R\|\le2\Delta}, tilt by 2 as in (8). This stronger small defect order bound is not an absolute individual-path estimate. The two-shore pin has not been evaluated by (8) or (9).
+
+\par\medskip\noindent\textbf{4. A uniform positive-pin bracket leaving exactly one level per block}\par
+
+On \BgsRecoveredInline{|z|=1}, let \BgsRecoveredInline{u\in[-1/2,1/2]} be signed distance in turns from the testing origin to a level (so \BgsRecoveredInline{\cos(2\pi u)=\Re(z\lambda)}). Define
+
+\BgsRecoveredDisplay{f_N(u)=\frac{\cosh((b-a)/N)-\cos(2\pi u)}
+              {\cosh((b+a)/N)-\cos(2\pi u)}\in(0,1].}{}
+
+The external factor \BgsRecoveredInline{e^{-2a}} cancels \textit{exactly} over all \BgsRecoveredInline{N} levels, hence \BgsRecoveredInline{Z_N=\prod_j f_N(u_j)}. The numerator's unscaled raw constant must not be used in place of \BgsRecoveredInline{f_N}. For a block of size \BgsRecoveredInline{k}, angular separations between consecutive levels, including the seam, are at least \BgsRecoveredInline{1/k-2(D+4/N)\ge1/(2k)}. Rank its levels by absolute distance to the origin and retain the first one (any in a tie). The \BgsRecoveredInline{j}-th nearest, \BgsRecoveredInline{j\ge2}, has \BgsRecoveredInline{|u_j|\ge(j-1)/(4k)} by packing on a circular arc of length \BgsRecoveredInline{2|u_j|}. Since \BgsRecoveredInline{\cosh((b+a)/N)-\cosh((b-a)/N)=O_{a,b}(N^{-2})} and \BgsRecoveredInline{1-\cos(2\pi u)\ge 8u^2} for \BgsRecoveredInline{|u|\le1/2},
+
+\BgsRecoveredDisplay{0\le-\log f_N(u_j)
+ \le {O_{a,b}(N^{-2})\over1-\cos(2\pi u_j)}
+ \le O_{a,b}\bigl(k^2/[N^2(j-1)^2]\bigr).}{}
+
+Summing across blocks uses \BgsRecoveredInline{\sum_s k_s^2\le lN}. For every common origin, simultaneously,
+
+\BgsRecoveredDisplay{e^{-C_{a,b}l/N}\prod_s f_N(u_{s,\mathrm{near}})
+       \le Z_N \le \prod_s f_N(u_{s,\mathrm{near}}).}{(10)}
+
+The same estimate holds for the ideal clock blocks separately, hence the log ratio actual/template differs from the sum of the nearest-level log ratios by \BgsRecoveredInline{O_{a,b}(l/N)}, uniformly even at an eigenlevel. One can bound one-sided changes of the pin from ordered nearest-level offsets since \BgsRecoveredInline{f_N} increases with \BgsRecoveredInline{|u|}. No assertion that offsets are close on the required \BgsRecoveredInline{1/N} angular scale follows from (1). Equation (10) is independent of the graph proof and sharpens the statement of which data survive: all nonnearest levels are uniformly negligible after the correct positive normalization.
+
+\par\medskip\noindent\textbf{5. Countermodels: the remaining nearest-level and winding terms matter at leading order}\par
+
+On \BgsRecoveredInline{N=41^n} compare the simple \BgsRecoveredInline{N}-clock and a \BgsRecoveredInline{G=41^{\lfloor n/2\rfloor}}-clock repeated \BgsRecoveredInline{s=N/G} times. Rotation does not change any average or modulus. Both have anchored discrepancy \BgsRecoveredInline{O(1/G)}, and zero nonconstant prefix below \BgsRecoveredInline{G}; the elementary exponential trace majorant of TRACE-113's shape holds for each for every \BgsRecoveredInline{m} and sufficiently large \BgsRecoveredInline{N}. These are not assertions of matching the native short trace \textit{values}. On the \BgsRecoveredInline{N}-clock the canonical statistic is 0, as its window misses all multiples of \BgsRecoveredInline{N}, and
+
+\BgsRecoveredDisplay{\int Z_N=e^{-2a}\bigl(1+(C^N-A^N)^2/(1-A^{2N})\bigr)<1 .}{(11)}
+
+The identity integrates the Fourier series of \BgsRecoveredInline{(1-C^Nz^N)/(1-A^Nz^N)}; strict inequality follows also from \BgsRecoveredInline{f_N(u)<1} together with the \BgsRecoveredInline{N}-independence of the displayed formula. For the repeated clock the canonical statistic is \BgsRecoveredInline{\sum_{j\ge1}w_0(j/s)\sim (8/3)s}. Its pin is \BgsRecoveredInline{f_s(v)^s} after \BgsRecoveredInline{z^G=e(v)}, with \BgsRecoveredInline{f_s} as in section 4 with denominator dimension \BgsRecoveredInline{s}; this follows by factorizing each complete \BgsRecoveredInline{G}-clock. For fixed \BgsRecoveredInline{v\ne0\bmod1}, \BgsRecoveredInline{-\log f_s(v)=O_{a,b,v}(s^{-2})}; bounded convergence gives \BgsRecoveredInline{\int Z_N\to1}.
+
+If simplicity is required, split each repeated cluster by symmetric distinct phase offsets \BgsRecoveredInline{|t|<N^{-4}}, identical across all \BgsRecoveredInline{G} clusters. Total determinant is unchanged. Every trace with \BgsRecoveredInline{G\nmid m} is still exactly zero, and \BgsRecoveredInline{|p_m-p_m^{\rm rep}|\le 2\pi NmN^{-4}}; on the canonical band this changes the normalized scalar by \BgsRecoveredInline{O(N^{-2})}. The log derivative of each \BgsRecoveredInline{f_N} in turns is \BgsRecoveredInline{O_{a,b}(N)} uniformly (bound each term \BgsRecoveredInline{|\sin(2\pi u)|/(\cosh(t/N)-\cos(2\pi u))} by \BgsRecoveredInline{C_t N}), so the entire pin log changes by \BgsRecoveredInline{O(N^{-2})} uniformly. Both odd clocks can have determinant exactly one; a common rotation can prescribe another determinant without affecting the stated observables. The remaining coherent term in (9) or (10) cannot in general be replaced by a bare forward shift using just an operator-norm \BgsRecoveredInline{o(1)} block approximation or the stated prefix bound. The original signed canonical target \BgsRecoveredInline{V_N\to8/3}, the bounded marked Ward test and positive pin remain open for the literal fixed map.
+
+\noindent\textbf{BGS-TRACE-2591.} \BgsSource{mathematics/fixed-map/native_positive_pin_cluster_capacity_and_sharp_escape.md}{Proof source.}\par
+\par\medskip\noindent\textbf{Geometric cluster capacity and sharp small-deficiency laws for the physical positive determinant pin}\par
+
+Fix \BgsRecoveredInline{0<a<b}, a unitary with \BgsRecoveredInline{N\ge2} eigenlevels \BgsRecoveredInline{y_1,\ldots,y_N} on the circle of unfolded length \BgsRecoveredInline{N}, multiplicities allowed, and a single uniform common origin \BgsRecoveredInline{x}. Write \BgsRecoveredInline{d_N} for shortest distance. At the physical two \textit{interior} radii of TRACE-2436/2446 the exact positive mark is
+
+\BgsRecoveredDisplay{Z_N(x)=e^{-\sum_j Q_N(x-y_j)},\qquad
+ Q_N(t)=\log\frac{\sinh^2((b+a)/(2N))+\sin^2(\pi t/N)}
+                    {\sinh^2((b-a)/(2N))+\sin^2(\pi t/N)}.}{(1)}
+
+Uniformly for \BgsRecoveredInline{|t|\le N/2},
+\BgsRecoveredInline{c_{a,b}/(1+t^2)\le Q_N(t)\le C_{a,b}/(1+t^2)}.
+Indeed the difference of the two squared hyperbolic sines is
+\BgsRecoveredInline{\sinh(b/N)\sinh(a/N)\asymp_{a,b}N^{-2}}; use the two-sided chord bounds on the sine and \BgsRecoveredInline{v/(1+v)\le\log(1+v)\le v}. Moreover \BgsRecoveredInline{Q_N(t)\sim ab/(\pi^2t^2)} uniformly whenever \BgsRecoveredInline{|t|\to\infty}, \BgsRecoveredInline{|t|=o(N)}.
+
+\par\medskip\noindent\textbf{1. Positive physical variance equals geometric cluster capacity up to uniform constants}\par
+
+For any partition of \textbf{all} eigenlabels into nonempty groups put each group into a circular arc \BgsRecoveredInline{I_\nu} (zero length and the full circumference are permitted), let \BgsRecoveredInline{\ell_\nu=|I_\nu|} and \BgsRecoveredInline{n_\nu} be its number of assigned labels. Define the finite geometric capacity
+
+\BgsRecoveredDisplay{{\cal C}(Y)=\inf\sum_\nu(\ell_\nu+\sqrt{n_\nu}).}{}
+
+The cost is unchanged up to absolute constants if the arcs are required to be disjoint apart from endpoints. There are constants depending only on the indicated fixed radii such that for every dimension and configuration
+
+\BgsRecoveredDisplay{\mathbb E(1-Z_N)\ \asymp_{a,b}\ \frac{{\cal C}(Y)}N
+ \ \asymp_{a,b}\
+ \frac1N\left|\left\{x:\ \sum_j\frac1{1+d_N(x,y_j)^2}>1/2\right\}\right|.}{(2)}
+
+This is an unconditioned two-sided estimate for the actual finite one-sided pin deficit (the ANOVA variance in its previously registered convention); it is not merely the observation that the pin has the same weak limits as positive ratios.
+
+For the upper bound split the sum in (1) into the groups and use \BgsRecoveredInline{1-e^{-\sum s_\nu}\le\sum_\nu(1-e^{-s_\nu})}. A group of mass \BgsRecoveredInline{n} on an arc of length \BgsRecoveredInline{\ell} costs at most \BgsRecoveredInline{\ell} inside its arc and at most
+\BgsRecoveredInline{2\int_0^\infty\min(1,C_{a,b} n/(1+t^2))\,dt=O_{a,b}(\sqrt n)} outside, since every level is at least the distance to the arc away. Take the infimum. Conversely form the indicated open superlevel set \BgsRecoveredInline{T}. By (1), \BgsRecoveredInline{1-Z_N\ge c_{a,b}'>0} throughout \BgsRecoveredInline{T}. Every eigenlevel and its fixed-radius neighborhood (radius \BgsRecoveredInline{1/2} suffices) lie in \BgsRecoveredInline{T}. If \BgsRecoveredInline{T} is not the whole circle, take each of its components containing labels, let \BgsRecoveredInline{\ell} be its length, \BgsRecoveredInline{n} its number of labels. At its endpoint the potential is \BgsRecoveredInline{1/2} by continuity, but the \BgsRecoveredInline{n} levels in the component contribute at least \BgsRecoveredInline{n/(1+\ell^2)}; hence \BgsRecoveredInline{n\le(1+\ell^2)/2} and \BgsRecoveredInline{\ell\ge1}. Therefore \BgsRecoveredInline{\ell+\sqrt n\le2\ell}. The closures of these finitely many label-carrying components are a disjoint-interior cover of cost \BgsRecoveredInline{O(|T|)}; if \BgsRecoveredInline{T} is the whole circle take it as the single arc (cost \BgsRecoveredInline{N+\sqrt N}). This proves all three comparisons. In particular \BgsRecoveredInline{\mathbb E Z_N\to1} iff all the actual labels can be covered at cost \BgsRecoveredInline{o(N)}, an explicit geometry of total loss for this bounded detector.
+
+\par\medskip\noindent\textbf{2. A sharp upper-pin bridge from the actual close-pair population}\par
+
+For \BgsRecoveredInline{0<L<N/4} and each label define \BgsRecoveredInline{B_j=\#\{i:d_N(y_i,y_j)\le2L\}} and the true positive pair population \BgsRecoveredInline{\overline B=N^{-1}\sum_j B_j}, including the diagonal. Then
+
+\BgsRecoveredDisplay{\mathbb E(1-Z_N)\ \ge\
+ \frac1N\sum_j\frac1{B_j}\int_{-L}^L(1-e^{-B_j Q_N(t)})\,dt
+ \ \ge\ \frac1{\overline B}\int_{-L}^L(1-e^{-\overline B Q_N(t)})\,dt.}{(3)}
+
+No maximal population, determinantal repulsion or second-moment UI is assumed. To prove the first inequality discard contributions from \BgsRecoveredInline{|x-y_j|>L}. The function \BgsRecoveredInline{g(t)=1-e^{-t}} is concave, increasing and vanishes at zero. At each \BgsRecoveredInline{x}, Jensen with \BgsRecoveredInline{n_x} retained labels yields \BgsRecoveredInline{g(\sum Q)\ge \sum_j g(n_xQ_j)/n_x} (empty sum is zero). Here \BgsRecoveredInline{n_x\le B_j} for each participating \BgsRecoveredInline{j}, and \BgsRecoveredInline{g(vQ)/v=\int_0^Qe^{-vs}\,ds} is nonincreasing and convex in \BgsRecoveredInline{v>0}. Integrate in \BgsRecoveredInline{x} and use Jensen with the label mean to get (3). An analogous first bound with any common local population upper envelope \BgsRecoveredInline{B\ge n_x} holds for \BgsRecoveredInline{g_\gamma(t)=(1-e^{-t})^\gamma,\ 0<\gamma\le1}, by concavity and padding with zeros. The second Jensen in (3) is asserted only for \BgsRecoveredInline{\gamma=1}.
+
+Write \BgsRecoveredInline{D} for anchored counting discrepancy on the phase circle (one-sided limits at ties). Every interval of unfolded length \BgsRecoveredInline{\ell} has at most \BgsRecoveredInline{\ell+2ND} and at least \BgsRecoveredInline{\ell-2ND} labels, with endpoint conventions handled by one-sided limits. Put \BgsRecoveredInline{M=\max(2,2ND)}. If \BgsRecoveredInline{M\to\infty}, \BgsRecoveredInline{M=o(N)}, then for every \BgsRecoveredInline{1/2<\gamma\le1}
+
+\BgsRecoveredDisplay{\liminf \sqrt M\,\mathbb E[(1-Z_N)^\gamma]
+ \ \ge\ C_\gamma(a,b):=\int_{\mathbb R}
+      (1-e^{-ab/(\pi^2 t^2)})^\gamma\,dt .}{(4)}
+
+At the endpoint,
+
+\BgsRecoveredDisplay{\liminf\frac{\sqrt M}{\log M}\mathbb E[(1-Z_N)^{1/2}]
+ \ \ge\ \sqrt{ab}/\pi.}{(5)}
+
+In particular \BgsRecoveredInline{C_1=2\sqrt{ab/\pi}} (integrate by parts or use the Gaussian integral). For (4), set \BgsRecoveredInline{L=M/\log M,\ B=M+2L} in the concavity bound \BgsRecoveredInline{B^{-1}\int_{-L}^L g_\gamma(BQ_N(t))\,dt}. Rescale \BgsRecoveredInline{t=\sqrt B\,u} and use Fatou and (1). For (5) restrict to \BgsRecoveredInline{\sqrt M\log M\le |t|\le M/\log M}. There \BgsRecoveredInline{BQ_N(t)=o(1)} uniformly and \BgsRecoveredInline{B\sim M}; (1) gives \BgsRecoveredInline{g_{1/2}(BQ_N(t))=(1+o(1))\sqrt{Bab}/(\pi |t|)}. The two symmetric integrals of \BgsRecoveredInline{1/|t|} total \BgsRecoveredInline{(1+o(1))\log M}. The condition \BgsRecoveredInline{L<N/4} holds eventually.
+
+\par\medskip\noindent\textbf{3. All moment orders, physical shifts and the native all-odd rate}\par
+
+For every \BgsRecoveredInline{\gamma>0}, uniformly whenever \BgsRecoveredInline{M=o(N)}, including bounded \BgsRecoveredInline{M} after adjusting fixed constants, there is the lower bound
+
+\BgsRecoveredDisplay{\mathbb E[(1-Z_N)^\gamma]\ \gtrsim_{a,b,\gamma}\
+ \begin{cases}
+ M^{-\gamma},&0<\gamma<1/2,\\
+ M^{-1/2}\log(2+M),&\gamma=1/2,\\
+ M^{-1/2},&\gamma>1/2.
+ \end{cases}}{(6)}
+
+Indeed an interval centered at any \BgsRecoveredInline{x} of length \BgsRecoveredInline{2M}, once \BgsRecoveredInline{2M<N/2}, has at least \BgsRecoveredInline{M} labels. Thus the potential of (2) is at least \BgsRecoveredInline{c/M} pointwise, proving the first case (and bounded \BgsRecoveredInline{M}). To cover \BgsRecoveredInline{\gamma>1}, in the label-bearing components of \BgsRecoveredInline{T} use the two bounds \BgsRecoveredInline{n\le(1+\ell^2)/2}, \BgsRecoveredInline{n\le\ell+M} from the endpoint and discrepancy. For \BgsRecoveredInline{\ell\le\sqrt M} the former gives \BgsRecoveredInline{n\le C\ell\sqrt M}; for \BgsRecoveredInline{\ell>\sqrt M} the latter gives the same. Sum over components to get \BgsRecoveredInline{|T|\ge cN/\sqrt M}. On \BgsRecoveredInline{T} every positive power of \BgsRecoveredInline{1-Z_N} has a fixed positive lower bound. If \BgsRecoveredInline{T} is the whole circle this conclusion is immediate. The missing endpoint and intermediate range follow from (4)-(5), or directly with constants by the same truncated integration.
+
+A finite list of fixed unfolded translates \BgsRecoveredInline{x+s_i}, possibly with different fixed interior radial pairs, gives pointwise comparable \BgsRecoveredInline{1-Z_{N,i}(x+s_i)}: the profiles in (1) are all comparable to \BgsRecoveredInline{1/(1+d_N^2)}, their translates by fixed distances still are, and \BgsRecoveredInline{1-e^{-u}\asymp\min(1,u)}. Hence \BgsRecoveredInline{\mathbb E\prod_i(1-Z_{N,i}(x+s_i))^{\gamma_i}\asymp\mathbb E[(1-Z_N)^{\sum\gamma_i}]} for nonnegative exponents of fixed positive sum. This is \textbf{not} a lower bound for arbitrary signed combinations of Ward tests.
+
+For the literal original odd-dimensional fixed coupling, TRACE-113 and Erdős--Turán as in the cyclic block companion give \BgsRecoveredInline{D\ll1/\log N}. In (6) one may replace \BgsRecoveredInline{M} by \BgsRecoveredInline{C N/\log N} for all large \BgsRecoveredInline{N} (the functions on the right are eventually nonincreasing). In particular there is an actual unheated upper bound
+\BgsRecoveredInline{\mathbb E Z_N\le1-c_{a,b}\sqrt{\log N/N}}; if the real discrepancy is small (4) gives the stronger sharp coefficient bound. This is below 1 at a proved quantitative rate, \textbf{not} an \BgsRecoveredInline{N}-independent positive separation from 1 or the one-sided sine upper \BgsRecoveredInline{\mathcal M(a,b)}.
+
+\par\medskip\noindent\textbf{4. Sharpness including leading constants for the full native-style exponential prefix envelope}\par
+
+On \BgsRecoveredInline{N=41^n} take \BgsRecoveredInline{G\mid N} such that \BgsRecoveredInline{G\asymp\log N} and \BgsRecoveredInline{G\log\beta\ge\log N} for any specified \BgsRecoveredInline{\beta>1}, e.g. the next 41-power above \BgsRecoveredInline{\log N/\log\beta}. Let \BgsRecoveredInline{s=N/G} and repeat each point of the centered \BgsRecoveredInline{G}-clock \BgsRecoveredInline{(j+1/2)/G} exactly \BgsRecoveredInline{s} times. Then \BgsRecoveredInline{D=1/(2G)}, \BgsRecoveredInline{M=s}. Every positive trace below \BgsRecoveredInline{G} (indeed every trace with \BgsRecoveredInline{G\nmid m}) vanishes, and \BgsRecoveredInline{|p_m|\le\beta^m} holds for every \BgsRecoveredInline{m}. These are comparison spectra, not the native map or matches of its actual low traces. The positive ratio is exactly \BgsRecoveredInline{e^{-sQ_s(sv)}} under one common origin inducing a uniform turn \BgsRecoveredInline{v\in[-1/2,1/2]} on the smaller clock; this is the polynomial identity for a complete set of \BgsRecoveredInline{G}-roots before taking the \BgsRecoveredInline{s}-th power. Let \BgsRecoveredInline{\mu_\gamma=\int_{-1/2}^{1/2}(1-e^{-sQ_s(sv)})^\gamma dv}. For \BgsRecoveredInline{\gamma>1/2},
+
+\BgsRecoveredDisplay{\sqrt s\,\mu_\gamma\longrightarrow C_\gamma(a,b).}{}
+
+Set \BgsRecoveredInline{v=t/\sqrt s}; the integrand tends to \BgsRecoveredInline{(1-e^{-ab/(\pi^2t^2)})^\gamma} for fixed \BgsRecoveredInline{t\ne0} and is bounded on the expanding range by \BgsRecoveredInline{C\min(1,|t|^{-2\gamma})} using (1) and \BgsRecoveredInline{1-e^{-x}\le\min(1,x)}. For \BgsRecoveredInline{0<\gamma<1/2},
+
+\BgsRecoveredDisplay{s^\gamma\mu_\gamma\longrightarrow
+ (ab)^\gamma\int_{-1/2}^{1/2}|\sin\pi v|^{-2\gamma}\,dv,}{}
+
+by pointwise convergence off zero and the integrable majorant \BgsRecoveredInline{C|\sin\pi v|^{-2\gamma}} from the sine expression in (1).
+
+At \BgsRecoveredInline{\gamma=1/2}, \BgsRecoveredInline{\sqrt s\,\mu_{1/2}/\log s\to\sqrt{ab}/\pi}. For a direct two-sided bound split into the core \BgsRecoveredInline{|v|\le(\log s)/\sqrt s}, the intermediate range up to \BgsRecoveredInline{1/\log s}, and the rest. On the core, after rescaling, the integral times \BgsRecoveredInline{\sqrt s} is \BgsRecoveredInline{O(1+\log\log s)} by the same \BgsRecoveredInline{\min(1,C/|t|)} majorant; on the exterior the same order follows by integrating \BgsRecoveredInline{C/|\sin\pi v|}. On the intermediate range the rescaled integrand \BgsRecoveredInline{\sqrt{s}(1-e^{-sQ_s(sv)})^{1/2}} is \BgsRecoveredInline{(1+o(1))\sqrt{ab}/(\pi|v|)} uniformly. Both sides together give the stated limit. Thus (4)-(5) have optimal leading constants and (6) optimal exponents. The other fixed-shift positive mixed powers share the three orders by the preceding pointwise comparison.
+
+If simple spectra are required, split each repeated level by the same \BgsRecoveredInline{s} distinct centered offsets of magnitude at most \BgsRecoveredInline{e^{-N}} in turns. The \BgsRecoveredInline{G}-root symmetry and the exponential trace envelope persist exactly, \BgsRecoveredInline{D=1/(2G)+O(e^{-N})}, and every integral above changes negligibly on the stated scales. Indeed the derivative of the logarithm of each pin factor in turns is \BgsRecoveredInline{O_{a,b}(N)} by (1), so the entire pin changes by \BgsRecoveredInline{O_{a,b}(N^2e^{-N})} uniformly; positive powers on \BgsRecoveredInline{[0,1]} are Lipschitz or Hölder with exponent \BgsRecoveredInline{\min(1,\gamma)}. Splits can have zero sum to preserve the centered comparator's determinant. The results describe nontrivial actual bounds and a precise limit of what the existing uniform short-time envelope alone can force, not an actual counterexample to BGS.
+
+\noindent\textbf{BGS-TRACE-2592.} \BgsSource{mathematics/fixed-map/native_short_trace_fejer_capacity_rigidity_and_mesoscopic_bragg.md}{Proof source.}\par
+\par\medskip\noindent\textbf{Sharp short-trace upper-pin coefficient and complete mesoscopic crystallization at extremal escape}\par
+
+Use the positive physical mark \BgsRecoveredInline{Z_N=e^{-\sum_j Q_N(x-y_j)}} of the cluster-capacity companion (9a02ff13), original levels in a circle of unfolded length \BgsRecoveredInline{N}, common uniform origin, and \BgsRecoveredInline{0<a<b}. Consider an integer \BgsRecoveredInline{H=H_N\to\infty}, \BgsRecoveredInline{H=o(N)}, such that
+
+\BgsRecoveredDisplay{b_N=\frac1N\sum_{m=1}^{H-1}(1-m/H)|p_m|\longrightarrow0,\qquad
+ p_m=\operatorname{Tr}U_N^m .}{(1)}
+
+Put \BgsRecoveredInline{M=N/H}, not the discrepancy quantity of the companion. This applies to the actual all-odd fixed unitary without preprocessing the eigenbasis or assuming anything about late powers.
+
+\textbf{Conclusions.} The sharp lower bounds (4)-(5) of the companion for the \textit{deficiency} \BgsRecoveredInline{\mathbb E[(1-Z_N)^\gamma]} apply with this \BgsRecoveredInline{M}, \BgsRecoveredInline{1/2\le\gamma\le1}. In particular
+
+\BgsRecoveredDisplay{\liminf\sqrt{N/\log N}\,\mathbb E(1-Z_N)
+ \ \ge\ 2\sqrt{\frac{ab}{\pi\log\beta}}
+ \ >\ 2\sqrt{\frac{2ab}{\pi\log(3+2\sqrt2)}}}{(2)}
+
+for the native TRACE-113 exponent \BgsRecoveredInline{1<\beta<\sqrt{3+2\sqrt2}}. The first constant is class-optimal along \textit{every} dimension even restricted to simple spectra satisfying \BgsRecoveredInline{|p_m|\le C\beta^m} at all clocks. Strictness of the second inequality uses the strict TRACE-113 pressure saving, not an asserted numerical value of \BgsRecoveredInline{\beta}.
+
+If along a subsequence for any one \textbf{fixed} \BgsRecoveredInline{1/2<\gamma\le1} one has the extremal equality
+
+\BgsRecoveredDisplay{\sqrt M\,\mathbb E[(1-Z_N)^\gamma]\longrightarrow
+ C_\gamma(a,b)=\int_{\mathbb R}(1-e^{-ab/(\pi^2t^2)})^\gamma\,dt ,}{(3)}
+
+then the following two nontrivial structures are forced simultaneously.
+1. For a uniformly sampled true label \BgsRecoveredInline{j}, the number of labels in unfolded distance at most \BgsRecoveredInline{\epsilon\sqrt M}, divided by \BgsRecoveredInline{M}, tends to one in probability for \textbf{every} fixed \BgsRecoveredInline{\epsilon>0}. Equivalently one can choose a deterministic \BgsRecoveredInline{\epsilon_N\downarrow0} slowly enough in this conclusion. Sampling the label here just averages a finite deterministic list.
+2. On the coarser scale \BgsRecoveredInline{M} the entire rescaled \textit{mass measure}
+
+\BgsRecoveredDisplay{\Xi_{N,x}=M^{-1}\sum_{j=1}^N\sum_{\ell\in\mathbb Z}
+                   \delta_{(y_j-x+\ell N)/M}}{}
+
+converges vaguely \textbf{in law}, for the original uniform common origin \BgsRecoveredInline{x}, to \BgsRecoveredInline{\sum_{k\in\mathbb Z}\delta_{k+S}} with \BgsRecoveredInline{S} uniform in \BgsRecoveredInline{[0,1)}. This is not a microscopic unscaled crystal claim. Its dual diffraction statement is
+
+\BgsRecoveredDisplay{\frac1{N^2}\sum_{m\in\mathbb Z}|p_m|^2\,\delta_{m/H}
+       \ \longrightarrow\ \sum_{n\in\mathbb Z}\delta_n
+              \quad\text{vaguely}.}{(4)}
+
+In particular every fixed nonzero integer multiple of the near-Ehrenfest clock \BgsRecoveredInline{H} carries total normalized Bragg energy converging to one in any fixed open neighborhood of radius less than \BgsRecoveredInline{1/2}, with no attribution to a single clock. None of (3) or actual mesoscopic crystallization is asserted for the original map; (2) is unconditional, while (3) is a testable extremal alternative. A nonvanishing improvement on its coefficient is not yet a fixed sine pin upper.
+
+\par\medskip\noindent\textbf{1. Sharp concentration cap and coefficients directly from short traces}\par
+
+The nonnegative Fejér kernel in unfolded coordinates is
+
+\BgsRecoveredDisplay{F_H(t)=\frac{1}{H}\left|\sum_{\ell=0}^{H-1}e^{2\pi i\ell t/N}\right|^2 .}{}
+
+Uniformly in all origins,
+
+\BgsRecoveredDisplay{\left|\sum_j F_H(y_j-x)-N\right|\le 2N b_N.}{(5)}
+
+Let \BgsRecoveredInline{L=M/\log M}. For all sites of distance at most \BgsRecoveredInline{2L}, \BgsRecoveredInline{F_H(t)/H=1+o(1)}, uniformly, by the sine quotient. Thus the number of actual levels in any radius-\BgsRecoveredInline{2L} ball is at most \BgsRecoveredInline{(1+o(1))M}. Choose an integer \BgsRecoveredInline{B=(1+o(1))M} bounding all these counts, for example the ceiling of \BgsRecoveredInline{M(1+2b_N)/\inf_{|t|\le2L}F_H(t)/H} with the denominator interpreted as \BgsRecoveredInline{\inf_{|t|\le2L}(F_H(t)/H)}. More generally scaled intervals of bounded length contain \BgsRecoveredInline{O_R(M)} points: cover by a bounded number of radius \BgsRecoveredInline{M/10} balls, where \BgsRecoveredInline{F_H/H} has a positive uniform lower bound. On a ball of radius \BgsRecoveredInline{\epsilon M}, \BgsRecoveredInline{0<\epsilon<1/2}, the upper bound divided by \BgsRecoveredInline{M} is at most \BgsRecoveredInline{(1+o(1))/\min_{|s|\le\epsilon}\mathrm{sinc}^2(\pi s)}, with \BgsRecoveredInline{\mathrm{sinc}(u)=\sin(u)/u}.
+
+The padded concavity bound of the companion is
+
+\BgsRecoveredDisplay{\mathbb E[(1-Z_N)^\gamma]\ \ge\ \frac1B\int_{-L}^L
+                    (1-e^{-BQ_N(t)})^\gamma\,dt .}{(6)}
+
+For \BgsRecoveredInline{1/2<\gamma\le1}, after multiplication by \BgsRecoveredInline{\sqrt M} its right side tends to \BgsRecoveredInline{C_\gamma} by dominated convergence at \BgsRecoveredInline{t=\sqrt B\,u} (use \BgsRecoveredInline{BQ_N(\sqrt B\,u)\le C/u^2} away from zero). At \BgsRecoveredInline{\gamma=1/2} use the logarithmic shell of the companion, since \BgsRecoveredInline{B/M\to1}. TRACE-113 gives (1) with \BgsRecoveredInline{H=\lfloor(\log N-2\log\log N)/\log\beta\rfloor} by the geometric trace bound; \BgsRecoveredInline{C_1=2\sqrt{ab/\pi}} gives (2).
+
+To attain the constants without requiring divisibility let \BgsRecoveredInline{G=\lceil\log N/\log\beta\rceil}, \BgsRecoveredInline{s=\lfloor N/G\rfloor}, \BgsRecoveredInline{r=N-sG<G}. Use \BgsRecoveredInline{s} copies of the \BgsRecoveredInline{G}-clock and, if \BgsRecoveredInline{r>0}, one rotated \BgsRecoveredInline{r}-clock. For \BgsRecoveredInline{m<G}, the extra trace is zero unless \BgsRecoveredInline{r\mid m}, in which case it is bounded by \BgsRecoveredInline{r\le m\le C_\beta\beta^m}; for \BgsRecoveredInline{m\ge G} use \BgsRecoveredInline{N\le\beta^m}. The repeated group has folded uniform-turn pin \BgsRecoveredInline{\exp[-s Q_{T}(Tv)]}, \BgsRecoveredInline{T=N/G=s+O(1)}, with the same expression (1) of the capacity companion at real dimension parameter \BgsRecoveredInline{T>0}; the exact finite polynomial factorization is over the integer \BgsRecoveredInline{G}. Since \BgsRecoveredInline{T/s\to1}, the scaled half-order and higher-order integrals have precisely the same asymptotics by that companion's rescaling proof. Each filler label affects the \textit{mean} of the mark by at most \BgsRecoveredInline{O(1/N)} by its integrable profile. Thus the effect on \BgsRecoveredInline{\mathbb E[(1-Z_N)^\gamma]} is \BgsRecoveredInline{O((r/N)^\gamma)} for \BgsRecoveredInline{0<\gamma\le1} by Hölder continuity and Jensen, which is negligible at our scales for \BgsRecoveredInline{\gamma>1/2} and for the logarithmic endpoint. Choose the filler rotation disjoint from the other finite levels; split the repeated clocks by the same mutually distinct centered offsets of magnitude \BgsRecoveredInline{<e^{-N}}, avoiding any accidental filler coincidences. This preserves the trace envelope and changes the physical means negligibly by the derivative estimate of the companion. This proves sharpness for every \BgsRecoveredInline{N}, including on \BgsRecoveredInline{41^n}. It does not match the actual native short trace \textit{values}.
+
+\par\medskip\noindent\textbf{2. Positive Jensen variance remnant forces Palm aggregation on a smaller scale}\par
+
+At a given \BgsRecoveredInline{x} form a list of exactly \BgsRecoveredInline{B} nonnegative numbers \BgsRecoveredInline{s_i}: the quantities \BgsRecoveredInline{Q_N(x-y_j)} for participating levels \BgsRecoveredInline{|x-y_j|\le L}, padded with zeros. For \BgsRecoveredInline{\gamma=1} the local Jensen surplus beyond \BgsRecoveredInline{\sum (1-e^{-Bs_i})/B} equals
+
+\BgsRecoveredDisplay{B^{-1}\sum_i e^{-Bs_i}-e^{-\sum_i s_i}
+    \ \ge\ \operatorname{Var}_{i\ {\rm uniform}}
+                      (1-e^{-Bs_i/2}).}{(7)}
+
+Indeed \BgsRecoveredInline{(B^{-1}\sum e^{-Bs_i/2})^2\ge e^{-\sum s_i}}. For \BgsRecoveredInline{0<\gamma<1}, the binomial series
+\BgsRecoveredInline{(1-e^{-u})^\gamma=\sum_{k\ge1}c_k(1-e^{-ku})} has \BgsRecoveredInline{c_k=(-1)^{k+1}\binom\gamma k>0,\ \sum c_k=1,\ c_1=\gamma}, by the binomial theorem and monotone convergence at \BgsRecoveredInline{e^{-u}=1}. Thus every local Jensen surplus for \BgsRecoveredInline{g_\gamma} dominates \BgsRecoveredInline{\gamma} times the right side of (7). Far labels only increase the full local statistic. Set
+
+\BgsRecoveredDisplay{v_N(t)=\mathbf1_{|t|\le L}(1-e^{-BQ_N(t)/2}),\quad
+ R_N(d)=\frac{\int v_N(t)v_N(t+d)\,dt}{\int v_N(t)^2\,dt}}{}
+
+on the unfolded circle; all integrals are in the unnormalized length measure. Integrating (7) gives the finite nonnegative improvement to (6),
+
+\BgsRecoveredDisplay{\mathbb E[(1-Z_N)^\gamma]-\frac1B\int_{-L}^L g_\gamma(BQ_N(t))\,dt
+ \ \ge\
+ \frac{\gamma\|v_N\|_2^2}{B}
+ \left[1-\frac1{NB}\sum_{j,k}R_N(y_j-y_k)\right]\ge0 .}{(8)}
+
+No truncation of the complete unmarked determinant is hidden here. The correction contains a single genuine two-level correlation and costs no unknown higher moment.
+
+Extend \BgsRecoveredInline{v_N(\sqrt B\,u)} by zero outside its lifted central support. It converges in \BgsRecoveredInline{L^2(\mathbb R)} to the nonzero \BgsRecoveredInline{v(u)=1-e^{-ab/(2\pi^2u^2)}} by (1) and the uniform bound \BgsRecoveredInline{\min(1,C/u^2)}; hence \BgsRecoveredInline{\|v_N\|_2^2\sim\sqrt B\,\|v\|_2^2}. Its normalized correlations converge uniformly over \textit{all} translates to the real-line correlations of \BgsRecoveredInline{v}, since translations are isometries and Cauchy--Schwarz controls the uniform norm of their difference. Take the short signed distance on the circle; when \BgsRecoveredInline{4L<N} there is no wrap-around overlap near the ends of the lifted interval. A nonzero \BgsRecoveredInline{L^2(\mathbb R)} function cannot equal a nontrivial translate of itself; its correlations vanish at infinity by compact-support approximation. Consequently \BgsRecoveredInline{0\le R_N\le1}, \BgsRecoveredInline{R_N=0} outside radius \BgsRecoveredInline{2L}, and for each fixed \BgsRecoveredInline{\epsilon>0} all \BgsRecoveredInline{\epsilon\sqrt M\le |d|\le2L} have \BgsRecoveredInline{R_N(d)\le1-c_\epsilon} eventually.
+
+Under (3), (6)'s baseline already has its limiting value. Therefore by (8), \BgsRecoveredInline{\sum R_N/(NB)\to1}. Each \BgsRecoveredInline{j} has at most \BgsRecoveredInline{B} labels in radius \BgsRecoveredInline{2L}, so omitting too many inner labels or having too many in the region of strict correlation loss would produce a positive deficit. Precisely the mean fraction of ordered pairs in radius \BgsRecoveredInline{\epsilon\sqrt M}, normalized by \BgsRecoveredInline{NM}, tends to 1. The individual counts divided by \BgsRecoveredInline{M} are bounded above by \BgsRecoveredInline{B/M\to1}, giving convergence to 1 in probability under the uniform label. A diagonal choice gives the asserted slowly decreasing radii.
+
+\par\medskip\noindent\textbf{3. Complete mesoscopic lattice and dual comb, not merely large local groups}\par
+
+Let \BgsRecoveredInline{\Pi_N=(NM)^{-1}\sum_{j,k,\ell}\delta_{(y_k-y_j+\ell N)/M}} be the mesoscopic periodic Palm pair measure. For each fixed bounded interval it is uniformly bounded in mass by the local bound following (5), and the bound is uniform over its position (translation-boundedness). The previously forced near pairs have mass \BgsRecoveredInline{1+o(1)} in a shrinking neighborhood of the zero displacement, and \BgsRecoveredInline{F_H/H} tends there to one. On one period, the total integral of \BgsRecoveredInline{F_H(Mt)/H} against \BgsRecoveredInline{\Pi_N} is
+
+\BgsRecoveredDisplay{\frac{\sum_{j,k}F_H(y_k-y_j)}{N^2}
+ =1+\frac{2}{N^2}\sum_{m=1}^{H-1}(1-m/H)|p_m|^2=1+o(1),}{(9)}
+
+since \BgsRecoveredInline{|p_m|\le N} and (1) holds. The kernel is nonnegative, and \BgsRecoveredInline{F_H(Mt)/H\to\mathrm{sinc}^2(\pi t)} uniformly on bounded \BgsRecoveredInline{t}-intervals. Thus any limit of \BgsRecoveredInline{\Pi_N} is supported on \BgsRecoveredInline{\mathbb Z}: all noninteger compact subintervals are paid for by a vanishing remainder in (9).
+
+The uniformly translated local mass bounds make the stationary \BgsRecoveredInline{\Xi_{N,x}} tight in the space of locally finite measures for vague convergence. For any subsequential limit \BgsRecoveredInline{\Xi}, stationarity and intensity exactly 1 pass by local boundedness. The bound following (5) for arbitrarily small fixed balls gives that \textbf{every} limiting atom has mass at most 1 (first apply portmanteau to rational open intervals, then shrink). The product measures on bounded windows also have bounded masses. For any compactly supported continuous two-variable test \BgsRecoveredInline{f}, direct common-origin integration gives
+
+\BgsRecoveredDisplay{\mathbb E_x\iint f(u,v)\,d\Xi_{N,x}(u)d\Xi_{N,x}(v)
+ =\int_{\mathbb R}\left(\int_{\mathbb R} f(u,u+t)\,du\right)d\Pi_N(t).}{(10)}
+
+Pass to a further convergent subsequence of \BgsRecoveredInline{\Pi_N}. Equation (10), positivity and its integer support show that almost surely all differences between points of the closed support of \BgsRecoveredInline{\Xi} are integers: a contrary pair has two small rational neighborhoods whose differences avoid \BgsRecoveredInline{\mathbb Z}, with positive product mass, contradicting (10) on a countable dense family of nonnegative tests. Thus each nonempty realization lies in one coset of \BgsRecoveredInline{\mathbb Z}. In each half-open unit interval its mass is at most 1, but expectation is 1 by the exact stationary intensity. Almost surely all integer unit intervals therefore have mass one; every site of the coset is present and weighs one. Its phase is uniform by translation invariance. This identifies every subsequence and also identifies the pair measure in (10) uniquely as the unit Dirac comb.
+
+With Fourier convention \BgsRecoveredInline{e^{-2\pi i st}}, the Fourier transform of \BgsRecoveredInline{\Pi_N}, by periodization of a finite measure with period \BgsRecoveredInline{H}, is exactly the left side of (4), including \BgsRecoveredInline{m=0} with mass one. The uniform translated interval bounds on \BgsRecoveredInline{\Pi_N} upgrade its vague convergence to convergence against all Schwartz functions by tail summation. Fourier transform and Poisson summation therefore give distributional convergence to the unit comb; positivity of the transformed measures upgrades this to vague convergence (smooth majorants bound masses of compact sets, then approximate compact continuous tests). This proves (4), and the open-neighborhood assertion follows since each such interval's boundary has no mass in the limit. The pin itself still has not been evaluated asymptotically at the sine benchmark.
+
+\noindent\textbf{BGS-TRACE-2593.} \BgsSource{mathematics/fixed-map/physical_post_pressure_native_exclusion_and_uniform_gap_population.md}{Proof source.}\par
+\par\medskip\noindent\textbf{The full physical Fourier-decay edge: strict pin exclusion and uniform ground-state arc population}\par
+
+For the unheated, zero-characteristic unitary \BgsRecoveredInline{U_N=e^{iN10^{-80}A_N}M_N} at all odd dimensions put \BgsRecoveredInline{p_m=\operatorname{Tr}U_N^m} and \BgsRecoveredInline{\mu_N=N^{-1}\sum_j\delta_{\theta_j}} on the angular circle of circumference \BgsRecoveredInline{2\pi}, counting all multiplicities. We use the actual Fourier-decay theorem of TRACE-651, not just its published headline: see \S{}6, (L12) and the paragraph following it of the raw Leclerc pressure proof. With its half pressure \BgsRecoveredInline{P>0}, there are fixed \BgsRecoveredInline{\Lambda_-<1/P<\Lambda_+}, \BgsRecoveredInline{b_0>0}, such that
+
+\BgsRecoveredDisplay{|p_m|\le Ce^{Pm}\quad(1\le m<\Lambda_-\log N),\qquad
+ |p_m|\le Ce^{Pm}N^{-b_0}\quad(\Lambda_-\log N\le m\le\Lambda_+\log N).}{(1)}
+
+The project proof supplies this native input via Leclerc's \textit{Fourier decay of equilibrium states and the Fibonacci Hamiltonian}, \href{https://arxiv.org/abs/2507.23731v2}{arXiv:2507.23731v2}; the external paper is not itself a theorem about these quantum traces. No new uniformity, numerical value for its non-effective constants, or extension of its time range is assumed. The headline cut \BgsRecoveredInline{1/P+a_0} used \BgsRecoveredInline{Pa_0<b_0/2} and \BgsRecoveredInline{1/P+a_0<\Lambda_+}. Write
+
+\BgsRecoveredDisplay{c_*=\min\{\Lambda_+,(1+b_0)/P\}>1/P+a_0,\quad
+ K=\lfloor c_*\log N\rfloor,\quad h=\pi/(K+1),\quad M=N/K .}{(2)}
+
+Here \BgsRecoveredInline{c_*} is the edge for these particular admissible constants, not an optimal native exponent. TRACE-2568 already uses the headline cut and proves a strict leading-gap improvement, a higher-band sampling frame, and excludes saturation of the shorter pressure-scale cluster load on the tower. We do not claim those headlines as new. Here the full (L12) edge is strictly larger even than that cut; the endpoint Fourier-coefficient estimates, sharp positive-ratio bounds, explicit all-center arc load and finite gap remainder below remain distinct.
+
+\textbf{Endpoint concentration, pin coefficient and exclusion.} Uniformly in phase, the normalized Fejér convolution of order \BgsRecoveredInline{K} differs from its mean by \BgsRecoveredInline{O(1/K)}. At the literal interior radial parameters \BgsRecoveredInline{0<a<b}, with unfolded levels \BgsRecoveredInline{y_j=N\theta_j/(2\pi)}, single uniform common origin \BgsRecoveredInline{x}, and
+
+\BgsRecoveredDisplay{Z_N(x)=\exp[-\textstyle\sum_j Q_N(x-y_j)],\quad
+ Q_N(t)=\log\frac{\sinh^2((b+a)/(2N))+\sin^2(\pi t/N)}
+                       {\sinh^2((b-a)/(2N))+\sin^2(\pi t/N)},}{}
+
+one has for \BgsRecoveredInline{1/2<\gamma\le1}
+
+\BgsRecoveredDisplay{\liminf \sqrt{N/\log N}\,\mathbb E[(1-Z_N)^\gamma]
+ \ \ge\ \sqrt{c_*}\,C_\gamma,\qquad
+ C_\gamma=\int_{\mathbb R}(1-e^{-ab/(\pi^2t^2)})^\gamma\,dt .}{(3)}
+
+For \BgsRecoveredInline{\gamma=1/2}, the same inequality with an additional divisor \BgsRecoveredInline{\log(N/\log N)} on the left has right side \BgsRecoveredInline{\sqrt{a b c_*}/\pi}. In particular the linear deficiency coefficient is at least \BgsRecoveredInline{2\sqrt{ab c_*/\pi}}, \textbf{strictly} exceeding \BgsRecoveredInline{2\sqrt{ab/(\pi P)}}; near-equality at the absolute-pressure scale is ruled out, not left as an alternative. This is not a size-independent pin separation.
+
+Indeed, write \BgsRecoveredInline{\delta_-=1-P\Lambda_->0}. For all lower clocks in (1), \BgsRecoveredInline{|p_m|/N\le C N^{-\delta_-}}. At a later clock \BgsRecoveredInline{m=K-j} in (1),
+
+\BgsRecoveredDisplay{|p_{K-j}|/N\le Ce^{-Pj}N^{P c_*-1-b_0}\le Ce^{-Pj}.}{(4)}
+
+Thus \BgsRecoveredInline{\sum_{1\le m<K}(1-m/K)|p_m|/N=O(KN^{-\delta_-}+K^{-1}\sum_{j\ge1}j e^{-Pj})=O(1/K)}, including the \textbf{full edge} (no log-log retreat). The Fourier expansion of the nonnegative Fejér kernel proves the first assertion. Apply the Fejér capacity and rigidity theorem of the companion, under its precise weighted criterion, with this \BgsRecoveredInline{K,M}: equivalently, the Fejér bound caps the mass in every unfolded radius \BgsRecoveredInline{2M/\log M} by \BgsRecoveredInline{(1+o(1))M}; padded concavity then bounds \BgsRecoveredInline{\mathbb E[(1-Z_N)^\gamma]} below by \BgsRecoveredInline{B^{-1}\int_{-M/\log M}^{M/\log M}(1-e^{-B Q_N(t)})^\gamma dt}, \BgsRecoveredInline{B\sim M}. Rescale \BgsRecoveredInline{t=\sqrt B\,u} or integrate the \BgsRecoveredInline{1/|u|} shell at the endpoint. This gives (3) and its half-order version.
+
+For every \BgsRecoveredInline{H\sim c\log N}, \BgsRecoveredInline{0<c<c_*}, the actual diffraction \BgsRecoveredInline{\nu_H=N^{-2}\sum_{m\in\mathbb Z}|p_m|^2\delta_{m/H}}, restricted in the sense of compactly supported tests to \BgsRecoveredInline{(-c_*/c,c_*/c)}, converges vaguely to \BgsRecoveredInline{\delta_0}. Indeed, on \BgsRecoveredInline{0<|m|\le tH} for any \BgsRecoveredInline{0<t<c_*/c}, (1) gives a uniform negative power of \BgsRecoveredInline{N} after normalization by \BgsRecoveredInline{N}; there are only \BgsRecoveredInline{O(\log N)} terms. In particular open neighborhoods of a first Bragg peak at \BgsRecoveredInline{+1} or \BgsRecoveredInline{-1} strictly inside that hole carry asymptotically zero, rather than one, total mass as long as they exclude zero. Thus both the original pressure-scale near-extremal pin and its first diffraction peak are excluded on the actual map without any subsequence exception. There is also uniform translated packing: any integer block of width at most \BgsRecoveredInline{tH} yields \BgsRecoveredInline{\sum_j|\langle X,U_N^j\rangle_{\rm HS,n}|^2\le(1+o(1))\|X\|_{\rm HS,n}^2} for every \BgsRecoveredInline{X} (normalized Hilbert--Schmidt norm/inner product). The diagonal Gram entries are one; every off-diagonal entry is \BgsRecoveredInline{p_{j-k}/N}, so its absolute error row sum is \BgsRecoveredInline{o(1)}. This latter statement in isolation is the argument of TRACE-1558; it is not the Bragg exclusion beyond the pressure edge.
+
+\textbf{Uniform individual gap and population at the endpoint.} Every actual unheated circular gap, including an isolated exceptional one, has length at most
+
+\BgsRecoveredDisplay{\frac{2\pi}{K+1}+O(K^{-2}).}{(5)}
+
+More strongly, uniformly in the center and at any fixed width ratio \BgsRecoveredInline{v>1}, every open angular arc \BgsRecoveredInline{I_{v h}} of halfwidth \BgsRecoveredInline{v h} contains
+
+\BgsRecoveredDisplay{\# I_{v h}\ \ge\
+ \left(\frac{\pi^2}{8}(1-v^{-2})+o(1)\right)\frac{N}{K}.}{(6)}
+
+The estimate is uniform also for \BgsRecoveredInline{v} in compact subsets of \BgsRecoveredInline{(1,\infty)}. In particular every arc of the \textbf{old} pressure-cell width \BgsRecoveredInline{2\pi P/\log N} holds a positive constant times \BgsRecoveredInline{N/\log N} actual levels uniformly, not just a single level. This addresses all arc centers at a time, without an origin average; it is a mesoscopic conclusion, not microscopic number variance.
+
+For a proof let \BgsRecoveredInline{z=e^{it}}, measuring the angle from any center, and use the normalized path ground state
+
+\BgsRecoveredDisplay{d_\ell=\sqrt{2/(K+1)}\,\sin((\ell+1)h),\quad
+ S(z)=\sum_{\ell=0}^{K-1}d_\ell z^\ell,\quad
+ B_K=\|S\|_\infty^2=\frac{2}{K+1}\cot^2(h/2).}{}
+
+Here \BgsRecoveredInline{\sum d_\ell^2=1}, \BgsRecoveredInline{d_\ell=d_{K-1-\ell}\le(\ell+1)d_0}, \BgsRecoveredInline{d_0^2=O(K^{-3})}. The path eigenvector recurrence gives the exact Laurent identity
+
+\BgsRecoveredDisplay{(\cos t-\cos h)S(z)=\tfrac12 d_0(z^{-1}+z^K).}{(7)}
+
+Hence \BgsRecoveredInline{(\cos t-\cos h)|S|^2} has zero constant and its positive coefficient at \BgsRecoveredInline{m=K-j,\ 0\le j<K}, is \BgsRecoveredInline{d_0d_j/2=O((j+1)K^{-3})}. The positive coefficient of \BgsRecoveredInline{|S|^2} at \BgsRecoveredInline{m=K-j,\ 1\le j<K}, is bounded by
+
+\BgsRecoveredDisplay{\sum_{\ell=0}^{j-1}d_\ell d_{\ell+K-j}
+ \le d_0^2\sum_{\ell=0}^{j-1}(\ell+1)(j-\ell)=O(j^3 K^{-3}).}{(8)}
+
+Each of these two trigonometric polynomials has every coefficient bounded by an absolute constant (for the first also by (7)). Against the rotated measure \BgsRecoveredInline{\mu_N}, the contribution of the early positive and negative frequencies in (1) is \BgsRecoveredInline{O(KN^{-\delta_-})}; using (4) and (7)--(8) for the later frequencies yields bounds \textbf{uniform in the center}
+
+\BgsRecoveredDisplay{\int(\cos t-\cos h)|S|^2d\mu_N=O(K^{-3}),\qquad
+ \int |S|^2d\mu_N=1+O(K^{-3}).}{(9)}
+
+If an open centered arc of halfwidth \BgsRecoveredInline{\alpha} is empty, the support has \BgsRecoveredInline{\cos t\le\cos\alpha}, including boundary labels. Therefore \BgsRecoveredInline{\cos\alpha\ge\cos h-O(K^{-3})}; since \BgsRecoveredInline{1-\cos t\asymp t^2} for \BgsRecoveredInline{0\le t\le\pi}, this first forces \BgsRecoveredInline{\alpha=O(K^{-1})} and then \BgsRecoveredInline{(\alpha-h)_+=O(K^{-2})} by integrating \BgsRecoveredInline{\sin t\gtrsim h} when \BgsRecoveredInline{\alpha>h}. This proves (5). For any centered arc \BgsRecoveredInline{I_\alpha}, the same test \BgsRecoveredInline{(\cos t-\cos\alpha)|S|^2} is nonpositive on its complement, zero at its ends, and at most \BgsRecoveredInline{B_K(1-\cos\alpha)} inside. For \BgsRecoveredInline{h\le\alpha\le\pi}, (9) gives
+
+\BgsRecoveredDisplay{\mu_N(I_\alpha)\ge
+ \frac{[(\cos h-\cos\alpha)(1-O(K^{-3}))-O(K^{-3})]_+}
+ {B_K(1-\cos\alpha)}.}{(10)}
+
+At \BgsRecoveredInline{\alpha=vh} use \BgsRecoveredInline{B_K/K\to8/\pi^2} and \BgsRecoveredInline{(1-\cos h)/(1-\cos(vh))\to v^{-2}}. Equations (5)--(6) follow. Neither exact trigonometric-design moments nor a gap-free quantization is assumed.
+
+\textbf{Sharp envelope obstruction on every odd dimension.} The edge in (5), the constants in (3) including the half moment, and the inability to push the diffraction hole past \BgsRecoveredInline{c_*/c} cannot be improved from the two inequalities (1) alone. For any large odd \BgsRecoveredInline{N}, let \BgsRecoveredInline{G=K+1}, \BgsRecoveredInline{t=N\bmod G<G}, \BgsRecoveredInline{s=\lfloor N/G\rfloor-t\ge0}, so \BgsRecoveredInline{N=sG+t(G+1)}. Take \BgsRecoveredInline{s} complete \BgsRecoveredInline{G}-clocks and \BgsRecoveredInline{t} complete \BgsRecoveredInline{(G+1)}-clocks; rotate each grid by a different generic turn of absolute value \BgsRecoveredInline{<e^{-N}}. These configurations are simple, with a possible common rotation to prescribe the determinant. Exactly \BgsRecoveredInline{p_m=0} for \BgsRecoveredInline{1\le m<G}. For \BgsRecoveredInline{m\ge G} in the upper range of (1), either there are no such \BgsRecoveredInline{m} because \BgsRecoveredInline{c_*=\Lambda_+}, or \BgsRecoveredInline{e^{Pm}N^{-b_0}\ge N}. All lower-clock absolute bounds hold. The gap immediately after the near-zero cluster is at least \BgsRecoveredInline{2\pi/(G+1)-O(e^{-N})}; \BgsRecoveredInline{p_G/N\to1} in modulus since \BgsRecoveredInline{sG=N-O(G^2)}. The repeated dominant grid alone folds the pin to \BgsRecoveredInline{e^{-sQ_{N/G}((N/G)u)}} under a uniform turn \BgsRecoveredInline{u}, by factorizing the \BgsRecoveredInline{G}th roots; tiny rotations are negligible by the finite profile derivative bound (or direct differentiation). With \BgsRecoveredInline{s/(N/G)\to1}, rescaling and the logarithmic endpoint integration in the companion attain precisely (3). The \BgsRecoveredInline{O(G^2)} remaining levels change the mean deficiency by \BgsRecoveredInline{O(G^2/N)} at first order by the integrable estimate \BgsRecoveredInline{1-e^{-Q_N}\le C/(1+d_N^2)}, and by \BgsRecoveredInline{O((G^2/N)^\gamma)} at \BgsRecoveredInline{0<\gamma\le1} by concavity and Hölder continuity. This error is negligible after the displayed normalizations, also at \BgsRecoveredInline{\gamma=1/2} since \BgsRecoveredInline{G\asymp\log N}. If a nonzero trace at every positive integer is desired, a further generic individual splitting of size \BgsRecoveredInline{<e^{-2N}} opens every exact zero and preserves (1) with a fixed constant: for \BgsRecoveredInline{m\le\Lambda_+\log N} the trace perturbation is \BgsRecoveredInline{O(N m e^{-2N})}; the gap/pin/diffraction bounds are unchanged. These are comparison arrays, not the native map. The construction does not exclude using \textit{additional} dynamical information to go further, and no claim of optimality is made for the coefficient in (6). The original signed Heisenberg limit and weak Sine law are not decided by these mesoscopic exclusions.
+
+\noindent\textbf{BGS-TRACE-2594.} \BgsSource{mathematics/fixed-map/physical_unheated_concave_order_quantiles_and_shift_threshold.md}{Proof source.}\par
+\par\medskip\noindent\textbf{A sharp increasing-concave order for the physical pin, all trimmed common origins, and a square-root translation threshold}\par
+
+Keep the rotatable angular measure \BgsRecoveredInline{\mu_N}, actual \BgsRecoveredInline{p_m}, \BgsRecoveredInline{(a,b)}, \BgsRecoveredInline{Z_N=e^{-L_N}}, \BgsRecoveredInline{P,c_*,K=\lfloor c_*\log N\rfloor}, and \BgsRecoveredInline{M=N/K} of the physical post-pressure exclusion theorem, including its \textbf{two registered short-time inequalities only} as native input. All random expectations below are over the one common uniform origin, realized as an angular turn \BgsRecoveredInline{v\in[0,1)}; the variable denoted \BgsRecoveredInline{x} when giving translations is in unfolded length-\BgsRecoveredInline{N} units. Define \BgsRecoveredInline{D_N=M(1-Z_N)}, and let \BgsRecoveredInline{Y=ab\,\csc^2(\pi V)} with \BgsRecoveredInline{V} a dummy uniform turn used to describe a comparison law, not another native random input.
+
+\textbf{Sharp all-score statement.} For every bounded, continuous, nondecreasing concave score \BgsRecoveredInline{g:[0,\infty)\to\mathbb R},
+
+\BgsRecoveredDisplay{\liminf_{N\to\infty}\mathbb E\,g(D_N)\ \ge\ \mathbb E\,g(Y).}{(1)}
+
+The same conclusion holds for \BgsRecoveredInline{M L_N}. Every subsequential weak law on the compactification \BgsRecoveredInline{[0,\infty]} therefore dominates the displayed finite reference variable in increasing-concave order for bounded scores; this is \textbf{not} ordinary stochastic domination. In particular for every \BgsRecoveredInline{0<\gamma<1/2},
+
+\BgsRecoveredDisplay{\liminf M^\gamma\mathbb E(1-Z_N)^\gamma
+ \ \ge\ (ab)^\gamma\int_0^1|\sin\pi v|^{-2\gamma}\,dv,}{(2)}
+
+which specifies the sharp native-envelope coefficient below the half-moment threshold, not just its exponent. For \BgsRecoveredInline{\gamma\ge1/2}, (1) also implies \BgsRecoveredInline{\liminf\mathbb E D_N^\gamma=\infty} for \BgsRecoveredInline{1/2\le\gamma\le1} (and then for every \BgsRecoveredInline{\gamma>1}); the companion gives the finer normalizations and constants in the half- and supercritical concave ranges. In terms of the normalized comparison law, \BgsRecoveredInline{M=N/K\sim N/(c_*\log N)}, not \BgsRecoveredInline{N/\log N}.
+
+At the opposite extreme, uniformly over \textit{every} original angular origin,
+
+\BgsRecoveredDisplay{\min_x M(1-Z_N(x))\ge ab-O_{a,b}(1/K).}{(3)}
+
+Even after discarding any adaptively chosen \BgsRecoveredInline{1-q} fraction of the origins, for each fixed \BgsRecoveredInline{0<q<1} one has the sharp trimmed law
+
+\BgsRecoveredDisplay{\liminf\,\inf_{|A|=q}\ \int_A D_N\,dv
+     \ \ge\ \frac{2ab}{\pi}\tan(\pi q/2).}{(4)}
+
+Here \BgsRecoveredInline{A} is any measurable subset of the native common-origin circle, normalized to circumference one, chosen separately at each dimension. All lower bounds (1)--(4) are attained by the \textbf{same} simple comparison arrays on \textit{every} odd dimension that obey the full trace envelope of the post-pressure theorem. This gives limits of what this input alone controls, not asymptotic equality for the native spectrum.
+
+\textbf{Poisson representation and a pointwise finite inequality.} Let \BgsRecoveredInline{r_u=e^{-u/N}}, \BgsRecoveredInline{u\in[b-a,b+a]}, \BgsRecoveredInline{P_r(t)=(1-r^2)/|1-r e^{it}|^2}, \BgsRecoveredInline{H_u(\varphi)=(P_{r_u}*\mu_N)(\varphi)} on the angular circle. Differentiating \BgsRecoveredInline{\log(\cosh(u/N)-\cos t)} and summing the exact native log factors yields
+
+\BgsRecoveredDisplay{L_N(\varphi)=\int_{b-a}^{b+a}H_u(\varphi)\,du.}{(5)}
+
+The geometric partial sum provides an exact trigonometric minorant
+
+\BgsRecoveredDisplay{P_r(t)\ge\frac{1-r^2}{(1+r^K)^2}
+                  \left|\sum_{\ell=0}^{K-1}r^\ell e^{i\ell t}\right|^2.}{}
+
+Write \BgsRecoveredInline{T_r=\sum_{\ell=0}^{K-1}r^{2\ell}}. A nonconstant positive Fourier coefficient of the square at \BgsRecoveredInline{m<K}, divided by \BgsRecoveredInline{T_r}, is at most \BgsRecoveredInline{(K-m)/(K r^{2K})}. Thus the weighted endpoint Fejér bound \BgsRecoveredInline{\sum_{m<K}(1-m/K)|p_m|/N=O(1/K)} of the companion gives uniformly in \BgsRecoveredInline{u,\varphi},
+
+\BgsRecoveredDisplay{H_u(\varphi)\ge \frac{(1-r_u^2)T_{r_u}}{(1+r_u^K)^2}(1-O(1/K))
+                =\tanh(Ku/(2N))(1-O(1/K)).}{}
+
+Integration in \BgsRecoveredInline{u} gives \BgsRecoveredInline{ML_N(\varphi)\ge ab-O(1/K)}; since \BgsRecoveredInline{s\mapsto M(1-e^{-s/M})} is increasing and \BgsRecoveredInline{M^{-1}=o(K^{-1})}, this proves (3). A lower bound on means alone would not have implied (3).
+
+\textbf{Analytic contraction and all scores.} Use the genuine Herglotz and Schur functions \BgsRecoveredInline{F(z)=\int(1+ze^{-it})/(1-ze^{-it})\,d\mu_N(t)}, \BgsRecoveredInline{f=(F-1)/(F+1)}; \BgsRecoveredInline{f(0)=0}, \BgsRecoveredInline{|f(z)|\le1}, and \BgsRecoveredInline{H_u(\varphi)=\Re F(r_u e^{i\varphi})}. Take
+\BgsRecoveredInline{k=K-\lceil(3/P)\log K\rceil}. For all large \BgsRecoveredInline{N}, \BgsRecoveredInline{k>0}, \BgsRecoveredInline{k/K\to1}, and \BgsRecoveredInline{\varepsilon=\sum_{1\le m<k}|p_m|/N=O(KN^{-(1-P\Lambda_-)}+K^{-3})=o(1)}, by the endpoint exponential tail. The sum of the first \BgsRecoveredInline{k} Schur displacements \BgsRecoveredInline{A=\sum_{j=0}^{k-1}\operatorname{artanh}|\alpha_j|} is \BgsRecoveredInline{O(\varepsilon)}. Here is a direct proof. The first \BgsRecoveredInline{k} Taylor coefficients of \BgsRecoveredInline{f=h/(1+h)}, \BgsRecoveredInline{h=(F-1)/2}, have absolute sum \BgsRecoveredInline{B_0\le \varepsilon/(1-\varepsilon)} by the truncated geometric series. At the \BgsRecoveredInline{j}th Schur step put \BgsRecoveredInline{B_j=\sum_{\ell<k-j}|[z^\ell]f_j|}, \BgsRecoveredInline{\alpha_j=f_j(0)}. Multiplicativity of the absolute-sum bound for truncated products gives \BgsRecoveredInline{B_{j+1}\le (B_j-|\alpha_j|)/(1-|\alpha_j|B_j)} from \BgsRecoveredInline{f_{j+1}=(f_j-\alpha_j)/(z(1-\bar\alpha_j f_j))}, taking \BgsRecoveredInline{B_k=0}. Thus all these parameters are strictly inside the disk and \BgsRecoveredInline{\sum_{j<k}\operatorname{artanh}|\alpha_j|\le\operatorname{artanh} B_0}. Backwards Schur contraction gives for \BgsRecoveredInline{|z|\le r<1}
+
+\BgsRecoveredDisplay{\operatorname{artanh}|f(z)|\le\operatorname{artanh}(r^k)+A .}{(6)}
+
+Indeed each inverse step adds at most \BgsRecoveredInline{\operatorname{artanh}|\alpha_j|} after applying \BgsRecoveredInline{t\mapsto\operatorname{artanh}(r\tanh t)}, a 1-Lipschitz map; its \BgsRecoveredInline{k}-fold iterate at \BgsRecoveredInline{+\infty} is \BgsRecoveredInline{\operatorname{artanh}(r^k)}. This is the short-prefix Schur mechanism of TRACE-2548/2560: TRACE-2560 already gives the one-radius all-height concave comparison, including the clamped single Poisson-density bound, and TRACE-2568 uses the stronger headline clock range. The new conclusions concern the nonlinearly transformed \textit{whole radial integral} at Planck heights, its simultaneous sharp law after trimming even optimally chosen native origins, and joint spatial behavior, not a new one-radius disk subordination theorem.
+
+Set \BgsRecoveredInline{b_u=\tanh(\operatorname{artanh}(r_u^k)+A)<1}. The analytic disk map \BgsRecoveredInline{w(z)=f(r_u z)/b_u} maps the closed disk into the closed disk and \BgsRecoveredInline{w(0)=0}. For every continuous bounded concave \BgsRecoveredInline{G} on the nonnegative axis and every \BgsRecoveredInline{d>0} the function
+
+\BgsRecoveredDisplay{z\longmapsto G\!\left(d\,\Re\frac{1+b_u z}{1-b_u z}\right)}{}
+
+is superharmonic (an affine-harmonic input followed by a concave function, by Jensen). Its harmonic extension of its boundary values is a minorant. Evaluation at \BgsRecoveredInline{w(e^{i\varphi})}, followed by averaging over \BgsRecoveredInline{\varphi}, preserves the minorant's value at zero by harmonicity and the analytic disk map fixing zero. This proves
+
+\BgsRecoveredDisplay{\mathbb E_\varphi G(d H_u(\varphi))\
+           \ge\ \int_0^1G(d\,P_{b_u}(2\pi v))\,dv .}{(7)}
+
+No randomness of the radii, phases or physical word histories is used.
+
+For (1) let \BgsRecoveredInline{G_N(s)=g(M(1-e^{-s/M}))}, still increasing concave; for \BgsRecoveredInline{ML_N} just use \BgsRecoveredInline{G_N=g}. Jensen applied to (5) with the \textbf{probability measure} \BgsRecoveredInline{u\,du/(2ab)} gives a lower bound for \BgsRecoveredInline{\mathbb E g(D_N)} equal to the \BgsRecoveredInline{u}-average of \BgsRecoveredInline{\mathbb E G_N((2abM/u)H_u)}. Apply (7). The Cayley identity
+
+\BgsRecoveredDisplay{\frac{1-b_u}{1+b_u}=e^{-2A}\frac{1-r_u^k}{1+r_u^k}}{}
+
+shows that \BgsRecoveredInline{M P_{b_u}(2\pi v)\to (u/2)\csc^2(\pi v)} for every \BgsRecoveredInline{0<v<1}. The selected Jensen weight cancels the varying factor \BgsRecoveredInline{u}; hence dominated convergence for bounded \BgsRecoveredInline{g} gives (1). For (2) apply (1) to the increasing concave scores \BgsRecoveredInline{\min(s,R)^\gamma}, then let \BgsRecoveredInline{R\to\infty}; this also gives the stated divergences. For (4), for every \BgsRecoveredInline{T>0} and any \BgsRecoveredInline{A} with \BgsRecoveredInline{|A|=q}, \BgsRecoveredInline{\int_A D_N\ge\mathbb E\min(D_N,T)-(1-q)T}. The lower \BgsRecoveredInline{q}-quantile of \BgsRecoveredInline{Y} is \BgsRecoveredInline{ab\sec^2(\pi q/2)}, since the least scores occupy the symmetric central interval of length \BgsRecoveredInline{q} about \BgsRecoveredInline{v=1/2}. Choose \BgsRecoveredInline{T} equal to this quantile in (1). The resulting lower bound is the integral of the quantile function up to \BgsRecoveredInline{q}, giving exactly (4).
+
+\textbf{Simultaneous sharpness for every odd dimension.} For \BgsRecoveredInline{G=K+1}, use \BgsRecoveredInline{s} complete \BgsRecoveredInline{G}-clocks and \BgsRecoveredInline{t<G} complete \BgsRecoveredInline{(G+1)}-clocks with \BgsRecoveredInline{N=sG+t(G+1)}; distinct shifts \BgsRecoveredInline{< e^{-N}} open exact coincidences. This is the simple all-odd comparator of the post-pressure theorem. Ignoring the negligible tiny splits, a uniform common origin induces a uniform turn \BgsRecoveredInline{v_J} modulo each grid of order \BgsRecoveredInline{J}. Each such grid alone contributes \BgsRecoveredInline{Q_{T_J}(T_Jv_J)} to \BgsRecoveredInline{L_N}, where \BgsRecoveredInline{T_J=N/J} and \BgsRecoveredInline{Q} is the same exact pin kernel at positive real size parameter \BgsRecoveredInline{T_J}. This follows by the polynomial factorization for the \BgsRecoveredInline{J}th roots. The dominant contribution \BgsRecoveredInline{Ms Q_{T_G}(T_Gv_G)\to ab\csc^2\pi v_G} in law by direct rescaling off \BgsRecoveredInline{v_G=0}, with its \BgsRecoveredInline{\gamma}th power bounded by \BgsRecoveredInline{C|\sin\pi v_G|^{-2\gamma}}. The remaining contribution is at most \BgsRecoveredInline{C(G^2/N)|\sin\pi v_{G+1}|^{-2}} \textbf{after} multiplication by \BgsRecoveredInline{M}, using \BgsRecoveredInline{\sinh((a+b)/(2T_{G+1}))=O(1/T_{G+1})} and \BgsRecoveredInline{\log(1+t)\le t}. It vanishes in probability as well as in every absolute \BgsRecoveredInline{\gamma}-moment with \BgsRecoveredInline{0<\gamma<1/2}. Tiny rotations perturb \BgsRecoveredInline{L_N} by \BgsRecoveredInline{O(N^2e^{-N})} uniformly. Thus \BgsRecoveredInline{D_N} and \BgsRecoveredInline{M L_N} converge in law to \BgsRecoveredInline{Y}, including those fractional moments; bounded-score limits are simultaneous. The median-cell origin \BgsRecoveredInline{v=1/(2G)} has \BgsRecoveredInline{v_G=1/2,\ v_{G+1}=1/2+1/(2G)}, attaining (3) asymptotically. For (4), trimmed lowest \BgsRecoveredInline{q}-means converge by quantile convergence: since \BgsRecoveredInline{Y} has a continuous, strictly increasing finite quantile on \BgsRecoveredInline{0<q<1}, the quantiles of \BgsRecoveredInline{D_N} converge there and are uniformly bounded on \BgsRecoveredInline{(0,q]} for each fixed \BgsRecoveredInline{q<1}. This does not claim uniform integrability of \BgsRecoveredInline{D_N} at \BgsRecoveredInline{q=1}.
+
+\textbf{Joint radial and spatial identification, with a sharp translation threshold.} For any fixed finite list \BgsRecoveredInline{0<a_i<b_i}, and any possibly \BgsRecoveredInline{N}-dependent shifts \BgsRecoveredInline{|s|\le d_N=o(\sqrt M)} in unfolded units, put \BgsRecoveredInline{W_{i,N}(x)=M(1-Z_{i,N}(x))/(a_i b_i)}. Then
+
+\BgsRecoveredDisplay{\max_i\sup_x\sup_{|s|\le d_N}
+ \left|\frac{1}{1+W_{i,N}(x+s)}
+             -\frac{1}{1+W_{1,N}(x)}\right|\ \longrightarrow0 .}{(8)}
+
+In particular every compactified joint limit of these actual positive readouts is diagonal. This statement remains true for \textbf{any} spectral configuration whenever \BgsRecoveredInline{M\to\infty,\ M=o(N)}; the native prefix supplies the identified scale and reference bound (1). To prove (8), whenever one \BgsRecoveredInline{W} is bounded by a fixed \BgsRecoveredInline{R}, its total log potential is \BgsRecoveredInline{O_R(1/M)}. The pointwise estimate \BgsRecoveredInline{Q_N(t)\gtrsim_{a,b}(1+d_N(t,0)^2)^{-1}}, where in this sentence \BgsRecoveredInline{d_N(t,0)} is circle distance, implies that every eigenlevel is at unfolded distance \BgsRecoveredInline{\ge c_R\sqrt M} there. Uniformly at such an origin, at every allowed shift, and for all the chosen radii, each individual factor has the common asymptotic
+
+\BgsRecoveredDisplay{\frac{Q_{i,N}(x+s-y)}{a_i b_i}
+    =\frac{1+o_R(1)}{N^2\sin^2(\pi(x-y)/N)} .}{}
+
+Indeed the chord \BgsRecoveredInline{|N\sin(\pi(x-y)/N)|\gtrsim_R\sqrt M} changes relatively by \BgsRecoveredInline{O_R(d_N/\sqrt M)}, and the hyperbolic numerator difference is \BgsRecoveredInline{a_i b_i/N^2\,(1+O(N^{-2}))}. The logarithm can be linearized uniformly termwise; the same relative estimate persists on summing positive terms. Finally \BgsRecoveredInline{1-e^{-L}=L(1+O_R(1/M))} here. If the bounded observer is at \BgsRecoveredInline{x+s}, run the argument back from it. Hence when either readout is \BgsRecoveredInline{\le R} the compactified difference is \BgsRecoveredInline{o_R(1)}; otherwise it is at most \BgsRecoveredInline{1/(1+R)}. Send \BgsRecoveredInline{R} to infinity.
+
+The \BgsRecoveredInline{o(\sqrt M)} in (8) cannot be enlarged to all \BgsRecoveredInline{O(\sqrt M)} from the full envelope, \textbf{even in common-origin law}. To see it, put \BgsRecoveredInline{G=K+1}, \BgsRecoveredInline{\ell=\lfloor\sqrt M\rfloor}, \BgsRecoveredInline{J=G\ell}. Add one full \BgsRecoveredInline{J}-clock and tile \BgsRecoveredInline{N-J=sG+t(G+1)} with \BgsRecoveredInline{t<G} as before, shifting the grids infinitesimally to make them simple. All first \BgsRecoveredInline{G-1} traces vanish (before optional individual generic splitting); the upper envelope remains true. At shift \BgsRecoveredInline{s_N=T_J/2=N/(2J)\sim\sqrt M/2}, for the same fixed radii,
+
+\BgsRecoveredDisplay{(W_N(x),W_N(x+s_N))\ \Rightarrow\
+ \big(\csc^2\pi U+\csc^2\pi V,\
+      \csc^2\pi U+\sec^2\pi V\big).}{(9)}
+
+Here the two formal limit uniforms \BgsRecoveredInline{U,V} are independent \textbf{as a limit of one common origin only}: \BgsRecoveredInline{(v_G,v_J)=(v_G,\ell v_G\bmod1)} converges to uniform measure on the two-torus by integrating trigonometric characters. The dominant \BgsRecoveredInline{G}-phase changes by \BgsRecoveredInline{1/(2\ell)\to0}; the \BgsRecoveredInline{J}-phase changes by exactly \BgsRecoveredInline{1/2}. The single \BgsRecoveredInline{J}-clock contributes \BgsRecoveredInline{M Q_{T_J}(T_Jv_J)/(ab)\to\csc^2\pi v_J} off zero since \BgsRecoveredInline{T_J^2/M\to1}; the \BgsRecoveredInline{G+1} group is negligible in probability as above. Excluding arbitrarily small phase neighborhoods of the finite singular angles makes these approximations uniform there; their excluded probabilities tend to zero uniformly. All limiting coordinates are finite almost surely, so \BgsRecoveredInline{M(1-e^{-L_N})/(ab)} has the same limit as \BgsRecoveredInline{M L_N/(ab)}. The two entries in (9) differ almost surely. This sharp example is \textit{not} native, not a counterexample to BGS, and not a claim about a true native critical-shift law. The native Heisenberg signed complement remains open.
+
+\noindent\textbf{BGS-TRACE-2595.} \BgsSource{mathematics/fixed-map/physical_kick_torus_unseparated_intensity_tomography.md}{Proof source.}\par
+\par\medskip\noindent\textbf{Optimal unmarked intensity tomography on the literal joint kick torus}\par
+
+Fix a nonempty finite set of distinct levels \BgsRecoveredInline{N_j=41^{n_j}}, \BgsRecoveredInline{n_j\ge1}, the literal zero-characteristic maps \BgsRecoveredInline{U_j=\exp(iN_j10^{-80}A_j)M_j}, and \BgsRecoveredInline{k=\overline{\mathbb Q}}. Let \BgsRecoveredInline{a_{ji}} be the true generator eigenvalues; put \BgsRecoveredInline{D=\dim_{\mathbb Q}\operatorname{span}\{N_j10^{-80}(a_{ji}-a_{jl})\}}. This is the intrinsic dimension, not the generally larger \BgsRecoveredInline{\sum_j(N_j-1)}. Choose the \BgsRecoveredInline{b_d} to be a \BgsRecoveredInline{\mathbb Z}-basis of the lattice generated by the scaled generator eigenvalues. Trace centering makes the rational span of all scaled eigenvalues equal to that of the gaps. Write \BgsRecoveredInline{N_j10^{-80}a_{ji}=v_{ji}\cdot b}, \BgsRecoveredInline{v_{ji}\in\mathbb Z^D}. In the algebraic generator eigenbases set \BgsRecoveredInline{U_j(X)=\operatorname{diag}(X^{v_{ji}})\widetilde M_j}. The physical point is \BgsRecoveredInline{X^*=(e^{ib_d})_d}. Fixed nonzero algebraic gains \BgsRecoveredInline{g_j} give one unseparated reading at each positive integer date,
+
+\BgsRecoveredDisplay{Z_m=\sum_j g_j |\operatorname{Tr}U_j^m|^2.}{}
+
+
+\textbf{Theorem 1 (exact intrinsic rank).} On any finite list of distinct positive dates, take any algebraic filter matrix \BgsRecoveredInline{C} of rank \BgsRecoveredInline{r} and an algebraic constant vector. The trdeg over \BgsRecoveredInline{k} of the resulting readings \BgsRecoveredInline{G=CZ+c} at the literal point is exactly \BgsRecoveredInline{\min(r,D)}. If \BgsRecoveredInline{r\ge D}, every joint Floquet eigenvalue ratio within each level, and the full true kick-frequency field, are finite-algebraic over the field of the readings (finite ambiguity, not uniqueness). If \BgsRecoveredInline{r<D}, the within-block projective spectral field has residual transcendence degree exactly \BgsRecoveredInline{D-r} over the readings. Neither block diagonal detection nor consecutive clocks are required. The gains and filters may have either sign or be complex. Zero clocks/negative copies are not independent dates. A block with zero gain must first be deleted. This strengthens the ambient-angle tangent code in the different, intrinsic kick variables. It does not strengthen the two-band theorem's conditioning on all lower fields: the present base is \BgsRecoveredInline{k}.
+
+\textbf{Arithmetic inputs.} As in the registered physical two-band and unmarked tangent-code theorems, FM-008/TRACE-1295 give every principal minor of \BgsRecoveredInline{\widetilde M_j} nonzero. The nonloop ordered differences \BgsRecoveredInline{q_e=v_{ji}-v_{jl}} are all distinct: within one block use the two-occupation Sidon theorem TRACE-1354; across blocks the fractional \BgsRecoveredInline{41}-adic valuation of a nonzero scaled gap has reduced denominator of exact \BgsRecoveredInline{41}-part \BgsRecoveredInline{41^{n_j-1}}, by TRACE-826/1474. No place is applied to an exponential. These gap vectors span \BgsRecoveredInline{\mathbb R^D}. Lindemann--Weierstrass implies that evaluation \BgsRecoveredInline{k[X_1^{\pm1},\ldots,X_D^{\pm1}]\to\mathbb C} at \BgsRecoveredInline{X^*} is injective: distinct Laurent monomials have distinct algebraic exponents \BgsRecoveredInline{i\nu\cdot b}. The inverse-power extension \BgsRecoveredInline{\operatorname{Tr}U_j(X)^m\operatorname{Tr}U_j(X)^{-m}} is Laurent over \BgsRecoveredInline{k} and restricts to the actual intensity on the unit torus; do not extend conjugation antiholomorphically.
+
+\textbf{A finite exposed flag.} For any finite distinct affinely spanning set \BgsRecoveredInline{A} in a \BgsRecoveredInline{d}-dimensional affine space there is a linear ordering by a functional, strict on \BgsRecoveredInline{A}, whose first \BgsRecoveredInline{d+1} points are affine independent. For \BgsRecoveredInline{d=0} it is immediate. Otherwise select any vertex \BgsRecoveredInline{p} of \BgsRecoveredInline{\operatorname{conv}A} and set \BgsRecoveredInline{P=\operatorname{conv}(A\setminus\{p\})}. If \BgsRecoveredInline{P} has dimension \BgsRecoveredInline{d-1}, use the hyperplane of \BgsRecoveredInline{P} with \BgsRecoveredInline{p} strictly above. If \BgsRecoveredInline{P} has dimension \BgsRecoveredInline{d}, the exterior point \BgsRecoveredInline{p} violates at least one of its facet inequalities. Its violated facet then has \BgsRecoveredInline{p} strictly above, all other points at or below and spans a \BgsRecoveredInline{(d-1)}-plane. Apply induction to the full set of points of \BgsRecoveredInline{A} on this plane and use a sufficiently small perturbation of the facet normal to implement their strict order after \BgsRecoveredInline{p}; a further generic perturbation eliminates any other ties without changing the prefix. This also applies if there are extra interior or non-vertex points in the facet. Now the centrally symmetric full-dimensional gap polytope \BgsRecoveredInline{\operatorname{conv}\{q_e\}} contains \BgsRecoveredInline{0} in its interior. Expose a facet with support value \BgsRecoveredInline{c>0}; use the preceding flag lemma on all its points and small perturbations. The resulting integer functional \BgsRecoveredInline{w} has distinct edge weights and distinct within-block vertex weights. Its top \BgsRecoveredInline{D} edges have positive weights and are \textbf{linearly} independent: they are affine independent in the hyperplane \BgsRecoveredInline{w_0 q=c\ne0}. All choices of strict inequalities persist under rational perturbations and clearing denominators.
+
+\textbf{Full finite filtered Jacobian.} On \BgsRecoveredInline{X=t^wY}, as positive \BgsRecoveredInline{t\to\infty}, for \BgsRecoveredInline{Y} in a complex neighborhood of \BgsRecoveredInline{1} the roots can be labeled in each block so that
+
+\BgsRecoveredDisplay{\lambda_{ji}=c_{ji}t^{w(v_{ji})}Y^{v_{ji}}(1+O(t^{-\epsilon})),\quad c_{ji}\ne0.}{}
+
+Indeed, the elementary symmetric coefficient of order \BgsRecoveredInline{l} has a unique largest summand from the \BgsRecoveredInline{l} highest vertex weights; its coefficient is the corresponding nonzero principal minor. Rescaling a root at the \BgsRecoveredInline{i}th vertex weight leaves just two adjacent dominant coefficient terms; their nonzero simple root is the ratio of adjacent principal minors. The other finitely many terms have a positive exponent gap. Isolation of this simple root on a fixed disk gives the asserted local holomorphic expansion; Cauchy's estimate on a smaller polydisk gives it for first logarithmic derivatives. Consequently \BgsRecoveredInline{r_e=\lambda_{ji}/\lambda_{jl}\sim c_e t^{w(q_e)}Y^{q_e}} and \BgsRecoveredInline{d\log r_e=q_e\cdot d\log Y+O(t^{-\epsilon})}. These are \textit{kick-coordinate} derivatives, not arbitrary angle derivatives.
+
+Take \BgsRecoveredInline{s\le D} independent filter rows. Choose \BgsRecoveredInline{s} coordinate directions \BgsRecoveredInline{B} on which the top \BgsRecoveredInline{s} gap rows are independent. Apart from loop constants, the \BgsRecoveredInline{s}-by-\BgsRecoveredInline{s} log-Jacobian is the product
+
+\BgsRecoveredDisplay{C\,\operatorname{diag}(m)\,(r_e^m)_{m,e}\,\operatorname{diag}(g_{j(e)})\,(\partial_B\log r_e)_e.}{}
+
+Apply Cauchy--Binet twice and expand the middle alternant. Scan the date columns of \BgsRecoveredInline{C} by descending date, accepting each rank gain. The resulting basis \BgsRecoveredInline{h_1>\cdots>h_s>0} dominates coordinatewise the decreasing dates \BgsRecoveredInline{h'_1>\cdots>h'_s} of every column basis, strictly somewhere unless identical (the \BgsRecoveredInline{i}th greedy column is the first prefix reaching rank \BgsRecoveredInline{i}). The top edge weights \BgsRecoveredInline{u_1>\cdots>u_s>0} dominate the weights \BgsRecoveredInline{u'_i} from every competing edge subset, similarly strictly unless identical. Each term has bounded final-minor amplitude. Its exponent is at most
+
+\BgsRecoveredDisplay{\sum_i h'_i u'_{\pi(i)}\le\sum_i h'_i u'_i\le\sum_i h'_i u_i\le\sum_i h_i u_i.}{}
+
+Rearrangement is strict except for the ordered pairing; the two later inequalities are strict for a different edge or date subset, respectively, including when some of the lower \BgsRecoveredInline{u'_i} are negative. The unique top term has nonzero coefficient at \BgsRecoveredInline{Y=1}: the top \BgsRecoveredInline{C} minor, the nonzero top \BgsRecoveredInline{q|_B} minor, and the product of \BgsRecoveredInline{h_i g_{j(e_i)}c_{e_i}^{h_i}} up to sign. Thus the corresponding Laurent Jacobian minor is not identically zero. It stays nonzero at \BgsRecoveredInline{X^*} by injective specialization. In characteristic zero independent differentials imply algebraic independence. This proves the claimed lower bound; row rank and torus dimension give the upper bound. Individual projective Floquet roots are algebraic over \BgsRecoveredInline{k(X^*)} and the readings belong to their compositum. Applying the same argument to any \BgsRecoveredInline{D} distinct dates shows that this compositum has trdeg exactly \BgsRecoveredInline{D}, giving both field conclusions; these are finitely generated fields, so equal trdeg gives finite algebraic extension. The proof does not assume algebraic independence of all the Floquet roots.
+
+\textbf{Theorem 2 (local physical conditioning).} For real algebraic gains and any \BgsRecoveredInline{s\le D} independent real algebraic filters, set \BgsRecoveredInline{F(\phi)=G(e^{i\phi})}, \BgsRecoveredInline{\phi^*=b\bmod 2\pi}, \BgsRecoveredInline{J=DF(\phi^*)} and \BgsRecoveredInline{\sigma=\sigma_{\min}(J)>0} (smallest of its \BgsRecoveredInline{s} singular values). Put \BgsRecoveredInline{A_j^*=\max_i\|v_{ji}\|_2} and
+
+\BgsRecoveredDisplay{L=4\bigg[\sum_{a=1}^s\Big(\sum_{m,j}|C_{am}g_j|m^2N_j^2 (A_j^*)^2\Big)^2\bigg]^{1/2},\qquad R=\min(1,\sigma/(2L)).}{}
+
+On the real \BgsRecoveredInline{R}-ball in \BgsRecoveredInline{(\ker J)^\perp} based at \BgsRecoveredInline{\phi^*} the map is bi-Lipschitz with lower/upper constants \BgsRecoveredInline{\sigma/2,\ \|J\|+\sigma/2}; its image contains the ball of radius \BgsRecoveredInline{\sigma R/2} about the literal readings. In particular with one extra independent last filter, while each of the first \BgsRecoveredInline{s-1} readings stays \textbf{exactly fixed}, the last one realizes every displacement in \BgsRecoveredInline{[-\sigma R/2,\sigma R/2]}. This varies the actual joint frequency-torus coordinates, not necessarily the single physical coupling; there is no assertion of a second admissible value of the stipulated \BgsRecoveredInline{10^{-80}}.
+
+For \BgsRecoveredInline{p_{jm}=\operatorname{Tr}U_j^m}, \BgsRecoveredInline{H_{j,u}=\operatorname{diag}(v_{ji}\cdot u)}, one has \BgsRecoveredInline{\partial_u p_{jm}=im\operatorname{Tr}(H_{j,u}U_j^m)} and \BgsRecoveredInline{\partial_u I_{jm}=-2m\operatorname{Im}(\overline{p_{jm}}\operatorname{Tr}(H_{j,u}U_j^m))}. The product rule on \BgsRecoveredInline{m} unitary factors bounds the mixed second derivative of \BgsRecoveredInline{p} by \BgsRecoveredInline{N_j m^2(A_j^*)^2} for unit directions, so \BgsRecoveredInline{\|D^2F\|\le L}. Thus on the indicated ball the nonlinear remainder after subtracting \BgsRecoveredInline{J} is Lipschitz with constant \BgsRecoveredInline{LR\le\sigma/2}. Apply the triangle inequality to differences and solve for each target via contraction with the inverse of \BgsRecoveredInline{J|_{(\ker J)^\perp}} on the closed ball. Theorem 1 supplies positivity of \BgsRecoveredInline{\sigma} but no useful lower bound uniform in level or dates.
+
+\textbf{Scope.} These theorems concern the complete unmarked finite-time formal rank at the same actual fixed pin, not the magnitude of the distinguished form factor or its asymptotic law. In particular no \BgsRecoveredInline{V_N\to8/3}, opposite signed deficit, Sine limit, lower-tower conditioning beyond the proven two-band result, global unique phase retrieval, or stable Heisenberg-window reconstruction is claimed. No physical kick is averaged and no random spectrum is substituted.
+
+\noindent\textbf{BGS-TRACE-2596.} \BgsSource{mathematics/fixed-map/physical_synchronized_inverse_gain_infinite_mean.md}{Proof source.}\par
+\par\medskip\noindent\textbf{Deterministic intrinsic observability: coercive frame, but infinite mean inverse gain}\par
+
+Use the notation and Theorem 1 of \textbf{Optimal unmarked intensity tomography on the literal joint kick torus}, including real nonzero algebraic gains and the same literal fixed pin. Put \BgsRecoveredInline{P=\prod_j(\mathbb T^{N_j}/\mathbb T)} with angular coordinates of period \BgsRecoveredInline{2\pi}, dimension \BgsRecoveredInline{M=\sum_j(N_j-1)}. Write \BgsRecoveredInline{\theta_{ja}} for the actual Floquet eigenphases. Spectrum is simple by FM-008; take local branches near the literal kick point. Let \BgsRecoveredInline{\beta_e=\nabla_\phi(\theta_{ja}-\theta_{jb})} for each unoriented within-block edge \BgsRecoveredInline{e=(j,a,b)} oriented once, \BgsRecoveredInline{a<b}. The root-gradient matrix \BgsRecoveredInline{B:\mathbb R^D\to T_\theta P} sends a kick direction to all projective angular velocities. This matrix is held fixed in this proof: dates change, the literal map does not. Differentiating a unitary simple eigenvalue gives \BgsRecoveredInline{\partial_u\theta_{ja}=\langle\psi_{ja},H_{j,u}\psi_{ja}\rangle} in the generator eigenbasis, where \BgsRecoveredInline{H_{j,u}=\operatorname{diag}(v_{ji}\cdot u)}. The entries of \BgsRecoveredInline{B} need not be algebraic.
+
+\textbf{Theorem A (complete true angular-velocity frame at a fixed finite set of levels).} With \BgsRecoveredInline{W_m=\nabla_\phi Z_m/m}, the following holds uniformly in all nonnegative starting dates \BgsRecoveredInline{L}:
+
+\BgsRecoveredDisplay{\lim_{H\to\infty} H^{-1}\sum_{m=L+1}^{L+H} W_m W_m^T=\mathcal I:=2\sum_e g_{j(e)}^2\beta_e\beta_e^T\ \succ0.}{}
+
+Indeed \BgsRecoveredInline{W_m=-2\sum_e g_{j(e)}\sin(m\Delta_e)\beta_e}, \BgsRecoveredInline{\Delta_e=\theta_{ja}-\theta_{jb}}. Joint projective multiplicative independence (TRACE-2045) implies that for characters of \BgsRecoveredInline{P} along \BgsRecoveredInline{m\theta} only the constant character has nonzero Cesàro mean; the estimate \BgsRecoveredInline{2/(H|1-\chi(\theta)|)} for each nonconstant character is independent of \BgsRecoveredInline{L}. In the sine products, constant coefficients are \BgsRecoveredInline{1/2} for the same edge and zero for distinct edges, since distinct unoriented edges give distinct characters up to sign. This proves the frame identity. A vector annihilating the displayed sum kills every edge velocity and hence every intensity derivative, contradicting Theorem 1 applied to \BgsRecoveredInline{D} dates. If \BgsRecoveredInline{\delta} is the minimum of \BgsRecoveredInline{|1-\chi(\theta)|} for nontrivial characters occurring in the products of two sines, the operator-norm error is at most \BgsRecoveredInline{8(\sum_e|g_{j(e)}|\|\beta_e\|)^2/(H\delta)}. The constant is finite for fixed levels, not known uniformly at Heisenberg scale. In particular late-time averaged local information is positive definite in \textit{all} true kick directions, not only arbitrary ambient algebraic angle directions or a phase-averaged surrogate.
+
+\textbf{Theorem B (singularity tail and infinite mean for square simultaneous readouts).} Take any real algebraic rank-\BgsRecoveredInline{D} filter matrix with \BgsRecoveredInline{D} rows, on any finite set of distinct positive base dates \BgsRecoveredInline{h}. At fixed pin form the true readout-gradient matrix
+
+\BgsRecoveredDisplay{A_q=q^{-1} D_\phi \big(\sum_h C_{ih}Z_{qh}\big)_{i=1}^{D},\qquad q=1,2,\ldots .}{}
+
+Every one of these matrices is invertible. Nevertheless, for some \BgsRecoveredInline{c>0,x_0<\infty} depending only on the fixed data,
+
+\BgsRecoveredDisplay{\liminf_{H\to\infty}\ \inf_{L\ge0} H^{-1}\#\{L<q\le L+H:\|A_q^{-1}\|_{\rm op}>x\}\ \ge c/x,\qquad x\ge x_0.}{}
+
+In particular the Cesàro means of \BgsRecoveredInline{\|A_q^{-1}\|_{\rm op}} tend to \BgsRecoveredInline{+\infty}, uniformly in translated nonnegative starts. For individual readouts use \BgsRecoveredInline{C_{ih_i}=1/h_i} to remove the natural clock factor \BgsRecoveredInline{qh_i} in each row. This is absolute inverse sensitivity in natural derivative units, not an assertion that the unnormalized norm or its scale-free condition number necessarily has infinite mean.
+
+\textbf{Proof.} Define the periodic vector \BgsRecoveredInline{f_i(y)=\sum_h C_{ih}\sum_j g_j|\sum_a e^{ih y_{ja}}|^2} on the compact projective torus \BgsRecoveredInline{P}. The chain rule gives the exact identity \BgsRecoveredInline{A_q=A(q\theta)} with \BgsRecoveredInline{A(y)=Df(y)B}. Theorem 1 at the distinct dates \BgsRecoveredInline{qh} gives invertibility at \textit{every} \BgsRecoveredInline{q}, despite the generally transcendental angular velocity matrix \BgsRecoveredInline{B}. The real function \BgsRecoveredInline{d(y)=\det A(y)} has integral zero: by Cauchy--Binet it is a linear combination with constant coefficients of \BgsRecoveredInline{D}-coordinate minors of \BgsRecoveredInline{Df}. Wedge \BgsRecoveredInline{df_1\wedge\cdots\wedge df_D} is the differential of \BgsRecoveredInline{f_1df_2\wedge\cdots\wedge df_D}. Integrating each coordinate minor on its coordinate \BgsRecoveredInline{D}-torus gives zero by periodicity, with other coordinates held fixed; then apply Fubini. Since \BgsRecoveredInline{d(\theta)\ne0}, \BgsRecoveredInline{d} takes both strict signs.
+
+Take two points of opposite sign in the universal angular cover \BgsRecoveredInline{\mathbb R^M} and a small cylinder directed along their connecting segment: for all transverse offsets in one fixed disk the signs remain opposite on its two endcaps. Along every such parallel segment there is a zero, with a fixed positive margin from the ends by continuity and compactness after shrinking the disk. \BgsRecoveredInline{A} has a uniform Lipschitz bound \BgsRecoveredInline{K>0} on this cylinder. Thus a longitudinal interval of length \BgsRecoveredInline{\eta} about some zero satisfies \BgsRecoveredInline{\sigma_{\min}(A)<K\eta}, by the elementary singular-value perturbation bound. Fubini (the qualifying set is open; no measurable choice of zero is necessary) gives volume \BgsRecoveredInline{\gg\eta}. The projection to the torus of this bounded cylinder has bounded multiplicity, so its projected normalized Haar measure is also \BgsRecoveredInline{\gg\eta}. Equidistribution of \BgsRecoveredInline{q\theta} in \BgsRecoveredInline{P} uniformly over translates at these fixed levels follows from the character estimate in TRACE-2045; any open set can be minorized in integral by a continuous function. Take \BgsRecoveredInline{\eta=1/(2Kx)} to get the tail. For truncation \BgsRecoveredInline{T}, \BgsRecoveredInline{y\mapsto\min(T,1/\sigma_{\min}(A(y)))} is continuous, with value \BgsRecoveredInline{T} at a singular matrix. The same volume lower bound and layer-cake integration give Haar expectation \BgsRecoveredInline{\ge c\log T-O(1)} as \BgsRecoveredInline{T\to\infty}. Uniform translated convergence for the truncated observable proves the divergent untruncated means. This does not exchange an infinite-dimensional limit with the time limit.
+
+\textbf{Theorem C (scale-free simultaneous collapse and its tail).} Fix \BgsRecoveredInline{2\le r\le D} and any \BgsRecoveredInline{r} distinct positive base dates \BgsRecoveredInline{h_1,\ldots,h_r}. Let \BgsRecoveredInline{J_q} have rows \BgsRecoveredInline{\nabla_\phi Z_{qh_i}}, or those rows normalized to unit Euclidean norm; in both cases its \BgsRecoveredInline{r} singular values \BgsRecoveredInline{s_1\ge\cdots\ge s_r>0} are all positive for every \BgsRecoveredInline{q}. There are constants depending on the fixed data such that for every sufficiently small \BgsRecoveredInline{\epsilon>0} a set of actual \BgsRecoveredInline{q} of uniform translated lower density at least \BgsRecoveredInline{c\epsilon^{M}} simultaneously satisfies
+
+\BgsRecoveredDisplay{s_{k+1}(J_q)/s_1(J_q)\le C\epsilon^{2k}\quad(1\le k<r).}{}
+
+Consequently, for the scale-free condition number \BgsRecoveredInline{s_1/s_r} the upper tail has lower density \BgsRecoveredInline{\gg x^{-M/(2(r-1))}} for all sufficiently large \BgsRecoveredInline{x}; all moments at or above \BgsRecoveredInline{M/(2(r-1))} have divergent uniform translated Cesàro means. This tail is a lower bound, not a sharp exponent. It need not already be sampled at Heisenberg-sized dates.
+
+\textbf{Proof.} Some block \BgsRecoveredInline{j_0} has a nonzero genuine gap velocity \BgsRecoveredInline{\beta_e} by Theorem A. Choose a real unit kick direction \BgsRecoveredInline{u} with a nonconstant list \BgsRecoveredInline{\partial_u\theta_{j_0a}}, and choose a projective angle \BgsRecoveredInline{y^0} equal to this list in block \BgsRecoveredInline{j_0} and zero in all other blocks (choose any real lift for the tangent). Put \BgsRecoveredInline{v(y)=\sum_e g_{j(e)}(y_{ja}-y_{jb})\beta_e} on a linear coordinate lift near zero. Then \BgsRecoveredInline{u\cdot v(y^0)=g_{j_0}\sum_{a<b}(\partial_u\theta_{j_0a}-\partial_u\theta_{j_0b})^2\ne0}, regardless of signs of other gains. In a box of radius \BgsRecoveredInline{c_0\epsilon} about \BgsRecoveredInline{\epsilon y^0}, \BgsRecoveredInline{\|v(y)\|\asymp\epsilon} and each \BgsRecoveredInline{|y_{ja}-y_{jb}|=O(\epsilon)}. Its Haar mass is \BgsRecoveredInline{\gg\epsilon^M}; uniform translated equidistribution gives the same lower density of actual \BgsRecoveredInline{q} with \BgsRecoveredInline{q\theta} in it. On this set the \BgsRecoveredInline{i}th row equals \BgsRecoveredInline{-2qh_i\sum_e g_{j(e)}\sin(h_i(y_{ja}-y_{jb}))\beta_e}, so every row norm is comparable to \BgsRecoveredInline{q\epsilon} by the first Taylor term. For fixed \BgsRecoveredInline{k}, Taylor's formula to order \BgsRecoveredInline{2k-1} is a sum of \BgsRecoveredInline{k} rank-one matrices: the date column for term \BgsRecoveredInline{l} is proportional to \BgsRecoveredInline{(h_i^{2l})_i}, and the direction row contains \BgsRecoveredInline{\sum_e g_j(y_{ja}-y_{jb})^{2l-1}\beta_e}. The remaining matrix is \BgsRecoveredInline{O(q\epsilon^{2k+1})} in operator norm. The elementary low-rank approximation bound gives the asserted ratios. Normalizing each row preserves the approximating ranks and multiplies the error by at most \BgsRecoveredInline{O((q\epsilon)^{-1})}; the normalized first singular value is at least one. For the last moment assertion, continuous bounded truncations from below can be used on each open box; equivalently approximate the finite layer-cake sum at finitely many thresholds by continuous minorants, apply uniform equidistribution, then send the number of layers to infinity. The endpoint diverges logarithmically in truncation. No sharp tail, no uniform Heisenberg lower density, no sole-origin randomness assertion about limiting spectral spacings follows. In particular none of the late-calendar statements substitutes for the originally fixed Heisenberg window.
+
+\noindent\textbf{BGS-TRACE-2597.} \BgsSource{mathematics/fixed-map/native_inverse_heat_sturm_eight_escape_level32.md}{Proof source.}\par
+\par\medskip\noindent\textbf{A real-heat sign tube and positive macroscopic inverse-secular escape on the true level 32}\par
+
+\textbf{Finite, unconditional physical theorem.} On the unchanged zero-character \BgsRecoveredInline{U_N=e^{iN10^{-80}A_N}M_N}, \BgsRecoveredInline{N=41^{32}=4065214023175683899921868126254722311886802750234881}, form \BgsRecoveredInline{D^-_{N,s}=\sum_{j=0}^N a_{j,N}\exp(2\pi^2s j(N-j)/N^2)w^j} from the true \BgsRecoveredInline{\det(I-wU_N^*)}. At the single fixed microscopic age \BgsRecoveredInline{s_*=1/100}, more than \textbf{21.5 percent} of all roots are strictly inside the disk and equally many are outside. The full circle log Mahler integral \BgsRecoveredInline{L_N(1)>1.34}. At all \BgsRecoveredInline{s\ge s_*}, \BgsRecoveredInline{L_N(s)^2\ge4\pi^2(s-s_*)(.215)^2}. Since the escaped fraction is nondecreasing, the previous [small-window proof](nativ\allowbreak{}e\_inverse\_he\allowbreak{}at\_hermite\_e\allowbreak{}ight\_escape\_\allowbreak{}through31.md\allowbreak{}) and this theorem give the same common-age pair of lower bounds \BgsRecoveredInline{m_N(1/100)/N>.215}, \BgsRecoveredInline{L_N(1)>1.34} **at every actual level \BgsRecoveredInline{1\le n\le32}**. This is a fixed finite range, not an infinite tower or an unheated weak limit. The earlier theorem has much stronger small-time and quantitative conclusions through level 31, including exact height bands. The argument here is different: broad clusters can no longer be compared in complex disks to eight individual Hermite zeros. We instead exclude \textit{all} real roots by tracking a sign-preserving parabolic tube, using the exact uniform-origin law of the physical logarithmic slope.
+
+\par\medskip\noindent\textbf{Deterministic local criterion: an even cloud annihilates inside a moving sign tube}\par
+
+Let \BgsRecoveredInline{F(x)} be the actual centered real sine determinant on a circle of length \BgsRecoveredInline{N\ge41}, with multiplicities. At a center \BgsRecoveredInline{c} suppose exactly eight physical lifts have offsets \BgsRecoveredInline{e_j\in[-\delta,\delta]}, \BgsRecoveredInline{\delta=1/25}, and every other lift has absolute offset \BgsRecoveredInline{\ge R=27/10}. Let \BgsRecoveredInline{E\le26} bound the sum of the inverse squared offsets of all remaining lifts, including nonprincipal copies of the eight. Divide out the eight factors and real exponential as in the earlier finite theorem:
+
+\BgsRecoveredDisplay{F(c+z)=C e^{hz}\prod_{j=1}^8(z-e_j)G(z),\quad C\ne0,\quad G(0)=1,\quad G'(0)=0.}{}
+
+The normalized entire factor is the genus-one product of \BgsRecoveredInline{(1-z/x)e^{z/x}} over the remaining offsets. For all real \BgsRecoveredInline{w}, \BgsRecoveredInline{|G(w)|\le e^{Ew^2/2}}, and on \BgsRecoveredInline{|w|<R}
+
+\BgsRecoveredDisplay{1\ge G(w)\ge \exp\{-Ew^2/[2(1-|w|/R)]\}>0,
+ \qquad |G'(w)/G(w)|\le E|w|/(1-|w|/R).}{(1)}
+
+Indeed \BgsRecoveredInline{\log(1-v)+v\le0} there and its power series is bounded below by \BgsRecoveredInline{-v^2/[2(1-|v|)]}. The derivative formula follows by summing \BgsRecoveredInline{-w/[x(x-w)]}. Both bounds use the genuine finite-period factor, not a local truncation.
+
+For \BgsRecoveredInline{0\le u\le s_*} the ordinary real Gaussian convolution \BgsRecoveredInline{A_{-u}F} has the zeros of the actual inverse polynomial on the lifted line. At \BgsRecoveredInline{x=c-uh+z}, conjugating out \BgsRecoveredInline{e^{hz-uh^2/2}} and the nonzero \BgsRecoveredInline{C}, its sign equals that of
+
+\BgsRecoveredDisplay{K_u(z)= E\left[\prod_{j=1}^8(W-e_j)G(W)\right],\qquad W=z+\sqrt u\,G_0,\quad G_0\sim N(0,1).}{}
+
+We claim \BgsRecoveredInline{K_u(\pm b)>0} throughout \BgsRecoveredInline{0\le u\le s_*}, \BgsRecoveredInline{b=.36}, and \BgsRecoveredInline{K_{s_*}(z)>0} for \textbf{every} \BgsRecoveredInline{|z|\le b}. In \BgsRecoveredInline{\delta<|W|<R} the integrand is positive since the number of local factors is even. At \BgsRecoveredInline{|W|\le\delta} its absolute value is at most \BgsRecoveredInline{(2\delta)^8}. For \BgsRecoveredInline{|W|>R} and \BgsRecoveredInline{|z|\le b} the entire negative contribution in absolute value is at most \BgsRecoveredInline{10^{-40}}, uniformly in \BgsRecoveredInline{u}. To see this, for \BgsRecoveredInline{|w|\ge R} the Gaussian density is at most \BgsRecoveredInline{4e^{-50(|w|-b)^2}}: the variance is at most .01 and the density increases with standard deviation below the distance to the mean. Thus its product with our upper bound for \BgsRecoveredInline{|G|} is at most \BgsRecoveredInline{4e^{-23w^2}} there, because \BgsRecoveredInline{36|w|\le14w^2}. Also \BgsRecoveredInline{(|w|+.04)^8\le(2|w|)^8\le e^{2w^2}} for \BgsRecoveredInline{|w|\ge2.7} (check the left endpoint and logarithmic derivatives). The total tail is at most \BgsRecoveredInline{8e^{-20R^2}\int_0^\infty e^{-w^2}dw<10^{-40}}. The zero variance case has no far tail.
+
+At terminal time \BgsRecoveredInline{u=.01}, choose the outward Gaussian event \BgsRecoveredInline{1.8\le\operatorname{sgn}(z)G_0\le2.7}, taking positive sign for zero. Its probability is more than \BgsRecoveredInline{1/120}, since \BgsRecoveredInline{.9e^{-2.7^2/2}/\sqrt{2\pi}>1/120}. Here \BgsRecoveredInline{.18\le|W|\le.63}. The strictly positive integrand is at least
+
+\BgsRecoveredDisplay{p(w)=(w-.04)^8\exp\{-13 w^2/(1-w/2.7)\},\qquad w=|W|.}{}
+
+Its logarithm is concave on \BgsRecoveredInline{(.04,2.7)}: \BgsRecoveredInline{w^2/(1-w/R)} has positive second derivative \BgsRecoveredInline{2/(1-w/R)^3}. The minimum on this interval of possible \BgsRecoveredInline{|W|} is therefore at an endpoint, and the two endpoint values exceed \BgsRecoveredInline{(.14)^8/2} (the two exponents in absolute value are respectively below \BgsRecoveredInline{1/2} and 7). The central negative contribution is at most \BgsRecoveredInline{.32(.08)^8}, since its Gaussian probability is at most \BgsRecoveredInline{2\delta/(.1\sqrt{2\pi})<.32}. The positive lower bound \BgsRecoveredInline{(.14)^8/240} strictly exceeds this cost plus \BgsRecoveredInline{10^{-40}}.
+
+For the two moving boundaries at any \BgsRecoveredInline{u\in[0,.01]}, choose the outward event \BgsRecoveredInline{0\le\operatorname{sgn}(z)G_0\le1}. Its probability exceeds \BgsRecoveredInline{1/5}, and \BgsRecoveredInline{.36\le|W|\le.46}. The interior lower bound now gives at least \BgsRecoveredInline{(.32)^8 e^{-4}} on this event. Even without a probability gain on the central region, \BgsRecoveredInline{(.32)^8 e^{-4}/5>(.08)^8+10^{-40}}. This proves both positivity claims.
+
+The moving tube \BgsRecoveredInline{|x-c+uh|\le b} contains precisely the eight real roots initially and none terminally. No real root crosses its boundaries during evolution. In the finite discriminant and local Hermite event analysis of the [escape-flux theorem](nat\allowbreak{}ive\_inverse\_\allowbreak{}heat\_mahler\_\allowbreak{}escape\_flux.\allowbreak{}md), each real multiple collision only \textit{annihilates} real roots as time increases (with multiplicity prior to the collision); nonreal collisions do not affect real count. Thus the loss of all eight real branches inside this tube contributes at least four upper roots to the global terminal \BgsRecoveredInline{m_N(s_*)}. More precisely sum real-count losses over collision spacetime locations in pairwise disjoint tubes; the rest of the real circle also has no collision that creates real roots. This argument counts total escape with multiplicity, not the terminal location of any particular escaped nonreal branch.
+
+\par\medskip\noindent\textbf{Genuine native teeth and a dimension-free slope cut}\par
+
+As in TRACE807 \S{}\S{}1–2 and the earlier eight-root theorem, the bare Cartan support has \BgsRecoveredInline{T=5N/41} rotated teeth at spacing \BgsRecoveredInline{D=41/5}; \BgsRecoveredInline{40/41} of all teeth have exactly eight bare labels. Apply the genuine native barrier bound (7) of the earlier theorem, at widths \BgsRecoveredInline{\varepsilon=\delta/D} and \BgsRecoveredInline{1/3}. With \BgsRecoveredInline{a=1.151,\gamma=.9,\log T<120} and \BgsRecoveredInline{N^3 10^{-160}<6.72\cdot10^{-6}}, the respective losses in fractions of all teeth are \BgsRecoveredInline{<.123} and \BgsRecoveredInline{<.082}. The native Cayley guards \BgsRecoveredInline{aN10^{-80}\le1/2} and \BgsRecoveredInline{(aN10^{-80})^3T/(3\varepsilon)<1-\gamma} both hold. Thus at all remaining regular teeth eight true roots are within \BgsRecoveredInline{.04} and none of the others closer than \BgsRecoveredInline{D/3>R}. The mean truncated exterior \BgsRecoveredInline{H_2} from (8) of the earlier theorem is at most \BgsRecoveredInline{11\pi^2/(2D)<6.63}, so at most fraction \BgsRecoveredInline{6.63/25} are lost to \BgsRecoveredInline{H_2>25}; including the remote copies of the eight local points raises the remaining \BgsRecoveredInline{E} by less than 1.
+
+A bound on the true \textbf{signed} slope is important here: a crude sum of absolute cotangents would allow different tubes to intersect. At a uniform angular origin \BgsRecoveredInline{X}, \BgsRecoveredInline{F'(X)/F(X)} has the centered Cauchy distribution of scale \BgsRecoveredInline{\pi}, for \textit{every} deterministic spectrum. For completeness, on the disk average the \BgsRecoveredInline{N} functions \BgsRecoveredInline{(1+\overline\zeta_j z)/(1-\overline\zeta_j z)} at the unit-circle roots \BgsRecoveredInline{\zeta_j}. The average \BgsRecoveredInline{H} has positive real part, \BgsRecoveredInline{H(0)=1}, and is purely imaginary on almost every boundary point; its imaginary part there equals \BgsRecoveredInline{(F'/F)/\pi} (up to an irrelevant orientation sign). The Cayley map \BgsRecoveredInline{(H-1)/(H+1)} is bounded analytic, zero at the origin and unimodular on almost every boundary point. Every positive Fourier moment of the pushforward of uniform boundary measure vanishes by the mean-value property and bounded convergence; conjugation gives the negative ones. Hence the pushforward is uniform, and the inverse Cayley transform gives the claimed Cauchy law. In particular \BgsRecoveredInline{P(|F'(X)/F(X)|>v)\le2/v}.
+
+At an otherwise qualified tooth and every offset \BgsRecoveredInline{.4\le|v|\le.9}, subtracting the eight reciprocals and using (1) shows
+
+\BgsRecoveredDisplay{|F'(c+v)/F(c+v)-h|\le8/(.4-.04)+.9\cdot26/(1-.9/2.7)<59.}{}
+
+Therefore each such tooth with \BgsRecoveredInline{|h|>320} supplies total \textbf{length one} of disjoint angular offsets on which \BgsRecoveredInline{|F'/F|>261}. Since the circle length is \BgsRecoveredInline{DT}, at most a fraction \BgsRecoveredInline{2D/261} of all teeth are lost. For all the others \BgsRecoveredInline{|uh|+b\le3.56<D/2}, so the entire projected tubes stay pairwise disjoint and the preceding local loss can be summed. The resulting fraction of all teeth is larger than
+
+\BgsRecoveredDisplay{40/41-.123-.082-6.63/25-2D/261.}{}
+
+Multiplication by \BgsRecoveredInline{4T/N=20/41} gives \BgsRecoveredInline{m_N(1/100)/N>.215}. Finally the flux at age one gives \BgsRecoveredInline{L_N(1)\ge 2\pi\sqrt{.99}\,m_N(.01)/N>1.34}.
+
+\textbf{Scope.} The proof is a deterministic statement about the unheated matrix's actual coefficients. No auxiliary Brownian sample, phase average, lower bound on each native trace, small uniform eigenvalue velocity at level 32, or all-tower collision assumption is used. It passes a \textit{necessary} unheated Sine test on one new physical dimension, by a decidedly non-Sine near-Cartan mechanism. The proof cannot be extrapolated to arbitrary \BgsRecoveredInline{n} by ignoring the growth of the true rail budget \BgsRecoveredInline{N^3 10^{-160}}.
+
+\noindent\textbf{BGS-TRACE-2598.} \BgsSource{mathematics/fixed-map/native_inverse_secular_all_tower_effective_tropical_radial_law.md}{Proof source.}\par
+\par\medskip\noindent\textbf{The complete effective high-age radial law of the actual inverse-secular polynomial}\par
+
+\textbf{An all-tower result at a very different age.} Use the true coefficients \BgsRecoveredInline{a_{j,N}} of \BgsRecoveredInline{\det(I-wU_N^*)} at the literal \BgsRecoveredInline{U_N=e^{iN10^{-80}A_N}M_N}, \BgsRecoveredInline{N=41^n}, \BgsRecoveredInline{n\ge1}. Zeros below are those of \BgsRecoveredInline{D^-_{N,s}=\sum_{j=0}^N a_{j,N} e^{\lambda j(N-j)}w^j}, \BgsRecoveredInline{\lambda=2\pi^2s/N^2}, \textit{not} unheated spectral radii. Let \BgsRecoveredInline{B_N} be exactly the explicit FM-011/TRACE2276 Archimedean escape budget below, and \BgsRecoveredInline{A_N^*=B_N+N\log2} (not the kick operator). Define
+
+\BgsRecoveredDisplay{\epsilon_N(s)=\frac{A_N^*}{2\pi^2s}+\frac{1}{4N^2},\qquad
+ \xi_j=\frac{N}{2\pi^2s}\log|w_j|,\qquad
+ F_*(v)=\max(0,\min(1,(v+1)/2)).}{}
+
+At every \BgsRecoveredInline{n} and every \BgsRecoveredInline{s>0}, counting with multiplicity,
+
+\BgsRecoveredDisplay{\sup_{v\in\mathbb R}
+ \left|N^{-1}\#\{j:\xi_j\le v\}-F_*(v)\right|\le\sqrt{2\epsilon_N(s)},\qquad
+ \left|\frac{L_N(s)}{2\pi^2s}-\frac14\right|\le \epsilon_N(s).}{(1)}
+
+The same bound holds for strict sublevel counts. In particular along the \textbf{entire physical tower}, whenever \BgsRecoveredInline{s_N/A_N^*\to\infty}, the scaled radial zero law tends to \BgsRecoveredInline{\mathrm{Unif}[-1,1]}, \BgsRecoveredInline{m_N(s_N)/N\to1/2} and \BgsRecoveredInline{L_N(s_N)/s_N\to\pi^2/2}. These conclusions evaluate the actual secular observable, not just a conditional criterion. The effective scale is astronomical: it says NOTHING about arbitrary slowly diverging or bounded microscopic ages. The local sign-tube estimates through level 32 at a fixed age are correspondingly a separate, physically better result on finitely many levels.
+
+There is an exact annulus-by-annulus and \textit{phase} statement at a larger explicit age. At \BgsRecoveredInline{\lambda\ge4(A_N^*+\log[4(N+1)])}, put
+
+\BgsRecoveredDisplay{b_j=-\frac{a_{j-1,N}}{a_{j,N}}e^{-\lambda(N-2j+1)},\qquad j=1,\ldots,N.}{}
+
+Each disk \BgsRecoveredInline{|w/b_j-1|<e^{-\lambda/2}} contains exactly one simple actual root, and all disks are disjoint. Since \BgsRecoveredInline{N=2m+1} and the polynomial is self-inversive, exactly \BgsRecoveredInline{m} roots are inside and one is on the circle. Furthermore
+
+\BgsRecoveredDisplay{|L_N(s)-\lambda m(m+1)-\log|a_{m,N}||\le 2N e^{-\lambda/2}.}{(2)}
+
+Here even the constant-order term is an actual central exterior-power coefficient. This fully resolved limit can also be taken at each individual fixed physical level as \BgsRecoveredInline{s\to\infty}.
+
+\par\medskip\noindent\textbf{A uniform lower floor for every true elementary symmetric character}\par
+
+For clarity, the floor used here is the \textbf{same}, unoptimized budget as the registered two-reading result in [the FM-011-budget argument](na\allowbreak{}tive\_full\_un\allowbreak{}marked\_pin\_e\allowbreak{}ffective\_arc\allowbreak{}himedean\_pol\allowbreak{}ynomial\_esca\allowbreak{}pe.md):
+
+\BgsRecoveredDisplay{\begin{gathered}
+ J=N(N-1),\quad d_*=4NN!,\quad Q_*=N!(2000^2d_*)^N,\quad K_*=N2^{14d_*J},
+ \quad C_*=(2N^2)^N2^J,\\
+ D_*=2Nd_*JQ_*,\quad H_*=(K_*^JC_*)^{d_*},\quad q_*=800Q_*10^{80},
+ \quad S_*=6d_*N(N!)D_*,\\
+ B_N=3d_*S_*^N\log H_*+(2Nq_*S_*)^{18S_*^N}+Jd_*\log(2K_*).
+\end{gathered}}{}
+
+We check that each exterior coefficient fits, rather than treating it as a polynomial of two Heisenberg readings. In the formal torus model \BgsRecoveredInline{\mathcal U(X)=\sum_k X_kP_kM_N}, use the matrix \BgsRecoveredInline{M_N^{-1}\sum_k X_k^{-1}P_k}, which equals the physical adjoint at the physical phases. Take \BgsRecoveredInline{G_j(X)} to be its order-\BgsRecoveredInline{j} elementary symmetric coefficient with its determinant sign. Its total absolute Laurent degree is \BgsRecoveredInline{\le j\le N\le J}. In every allowed coefficient embedding, embedded projectors are orthogonal and the embedded metaplectic matrix is unitary as in FM-011; hence on the independent unit torus \BgsRecoveredInline{\lvert\sigma G_j\rvert\le\binom Nj\le2^J}. Fourier coefficient extraction bounds each embedded coefficient by \BgsRecoveredInline{2^J}; at most \BgsRecoveredInline{(2J+1)^N\le(2N^2)^N} are present. The same \BgsRecoveredInline{K\le K_*} makes all \BgsRecoveredInline{KM_N^{-1}P_k} integral, so \BgsRecoveredInline{K^J G_j} has algebraic-integer coefficients and all embedded coefficient sums are at most \BgsRecoveredInline{K_*^JC_*}. By [the simultaneous nonvanishing of every native Schur character, TRACE2209](n\allowbreak{}ative\_all\_se\allowbreak{}cular\_schur\_\allowbreak{}nonvanishing\allowbreak{}\_and\_exact\_r\allowbreak{}egister\_defe\allowbreak{}ct.md), its physical value is nonzero (use the exterior character at power -1, with only a sign difference). Thus the Laurent substitution into the independent exponent coordinates in FM-011 does not annihilate this polynomial.
+
+For explicit accounting, the substitution exponents are bounded by \BgsRecoveredInline{JQ_*}, joint field degree by \BgsRecoveredInline{d_*}, number of independent coordinates by \BgsRecoveredInline{N}, their algebraic exponent conjugates by \BgsRecoveredInline{2N}, and the actual integrality denominator by \BgsRecoveredInline{q_*} from above (an upper bound, not a purported denominator itself). Take the field norm of the \textbf{coefficients} of \BgsRecoveredInline{K^JG_j} with variables unchanged, clear negative exponents by a monomial of unit physical absolute value, and obtain a nonzero integer polynomial of total degree \BgsRecoveredInline{\le D_*}, coefficient bound \BgsRecoveredInline{\le H_*}. At the same unit-modulus physical coordinates its absolute value is \BgsRecoveredInline{\le (2K_*)^{Jd_*}|a_{j,N}|} by the trivial torus bounds on the other embeddings. \href{https://arxiv.org/pdf/1607.00579}{Roy, *Une version effective du théorème de Lindemann–Weierstrass*, Theorem 1.1}, with the model's arithmetic data checked in [FM-011](fro\allowbreak{}zen\_effectiv\allowbreak{}e\_gap\_floor.\allowbreak{}md), now gives
+
+\BgsRecoveredDisplay{e^{-B_N}\le |a_{j,N}|\le\binom Nj,\qquad 0\le j\le N.}{(3)}
+
+Constant normed polynomials (if encountered) have absolute value at least one before the division; the endpoints already have absolute value one. No bound of order one for the interior coefficients has been presumed.
+
+\par\medskip\noindent\textbf{Convex potential on every radius without root conditioning}\par
+
+For \BgsRecoveredInline{r=2\pi^2s/N} set \BgsRecoveredInline{h(v)=(2\pi^2s)^{-1}\int\log|D^-_{N,s}(e^{rv+i\theta})|\,d\theta/(2\pi)}. Jensen gives \BgsRecoveredInline{h(v)=N^{-1}\sum_j\max(v,\xi_j)} because the leading coefficient has absolute value one. For each radius the scaled elementary coefficient of order \BgsRecoveredInline{j} is bounded by \BgsRecoveredInline{\binom Nj} times the Mahler measure on that radius: expand it as a sum of products of roots and replace each root modulus by its maximum with one in the properly radially scaled polynomial. Conversely its circle log Mahler integral is at most the logarithm of its coefficient absolute sum. Using (3) and \BgsRecoveredInline{\sum_j\binom Nj=2^N}, it follows that \BgsRecoveredInline{h} lies between
+
+\BgsRecoveredDisplay{M_N(v)-A_N^*/(2\pi^2s)\quad\text{and}\quad M_N(v)+N\log2/(2\pi^2s),
+ \quad M_N(v)=\max_{x\in\{0,1/N,\ldots,1\}}[x(1-x)+vx].}{}
+
+The continuous envelope \BgsRecoveredInline{M} is respectively \BgsRecoveredInline{0,(1+v)^2/4,v} in the three regions split at \BgsRecoveredInline{-1,1}. Its derivative is \BgsRecoveredInline{F_*} and is \BgsRecoveredInline{1/2}-Lipschitz. Completing the square at an interior vertex, or using the exact endpoint maximizer, gives \BgsRecoveredInline{0\le M-M_N\le1/(4N^2)} \textbf{uniformly} on the full real line. Thus \BgsRecoveredInline{\|h-M\|_\infty\le\epsilon_N(s)}. The left and right derivatives of \BgsRecoveredInline{h} are respectively the strict and closed sublevel counts divided by \BgsRecoveredInline{N}. For any \BgsRecoveredInline{d>0}, convex secant bounds on both derivatives and the Lipschitz derivative of \BgsRecoveredInline{M} give errors at most \BgsRecoveredInline{2\epsilon_N(s)/d+d/4}. Put \BgsRecoveredInline{d=\sqrt{8\epsilon_N(s)}} and evaluate also at zero to obtain (1). No root separation is used here.
+
+\par\medskip\noindent\textbf{Resolving every individual disk}\par
+
+Fix \BgsRecoveredInline{j} and \BgsRecoveredInline{w=b_j(1+u)}. Divide \BgsRecoveredInline{D^-_{N,s}(w)} by its nonzero degree-\BgsRecoveredInline{(j-1)} term. The two consecutive terms at indices \BgsRecoveredInline{j-1,j} then give precisely \BgsRecoveredInline{-u}. For any other term, put \BgsRecoveredInline{\ell=k-(j-1)\notin\{0,1\}}. The exponent after geometric centering differs from the base by \BgsRecoveredInline{-\lambda\ell(\ell-1)} exactly; (3) bounds every absolute coefficient ratio by \BgsRecoveredInline{e^{A_N^*}}. On \BgsRecoveredInline{|u|=e^{-\lambda/2}<1/2}, its relative modulus is consequently at most
+
+\BgsRecoveredDisplay{\exp[(1+|\ell|)(A_N^*+\log2)-\lambda\ell(\ell-1)]
+ \le e^{-(\lambda/2)\ell(\ell-1)}\le e^{-\lambda}.}{}
+
+Here \BgsRecoveredInline{1+|\ell|\le3\ell(\ell-1)/2} at integer \BgsRecoveredInline{\ell\ne0,1}, and the chosen lower bound on \BgsRecoveredInline{\lambda} leaves slack. Their total \BgsRecoveredInline{(N+1)e^{-\lambda}< e^{-\lambda/2}}, so Rouché gives exactly one root in each disk; the normalization is analytic there. Consecutive central radii have ratio \BgsRecoveredInline{\ge e^{2\lambda-2A_N^*}>4}, making every disk disjoint. At odd \BgsRecoveredInline{N=2m+1} the first \BgsRecoveredInline{m} disks are strictly inside, the last \BgsRecoveredInline{m} strictly outside, and the central root is on the circle by reciprocal self-inversivity and exhaustion. Jensen's outer-root sum then telescopes: the last \BgsRecoveredInline{m} exponents sum to \BgsRecoveredInline{\lambda m(m+1)}, their log coefficient ratios to \BgsRecoveredInline{\log|a_{m+1,N}|=\log|a_{m,N}|}, and each logarithm of the relative deviation is bounded by \BgsRecoveredInline{2e^{-\lambda/2}}. This gives (2).
+
+The new conclusion here is the effective true-tower radial law including a quantitative distribution bound and completely resolved coefficient-ratio limit; Roy's theorem, Jensen's formula, generic tropical polynomial localization, and the native prior nonvanishing result are dependencies, not novelty claims. Neither finite Lehmer-type positivity nor this high-age profile evaluates the signed physical Heisenberg band.
+
+\noindent\textbf{BGS-TRACE-2599.} \BgsSource{mathematics/fixed-map/native_positive_half_heisenberg_budget_quantitative_stability.md}{Proof source.}\par
+\par\medskip\noindent\textbf{Sharp quantitative stability of the complete sub-half-Heisenberg positive budget}\par
+
+Scope. This theorem uses the bounded marked Ward mixture identification for the original common-origin spectra, which is not established for the literal fixed map. It quantifies the proposed single complete positive half-Heisenberg budget pin even with arbitrary hidden second-moment escape. In particular approximate evaluation, rather than an exact limiting equality, gives a quantitative canonical form-factor bound. No claim of evaluation of the native budget or Ward tests is made.
+
+\par\medskip\noindent\textbf{1. Complete unmarked finite budget and its strictly convex reference}\par
+
+Let the unfolded eigenangles, with labelled multiplicities, form a circle of length \BgsRecoveredInline{N}; the sole randomization is its uniform origin. Set \BgsRecoveredInline{p_m=\operatorname{Tr}U_N^m}. Use precisely the canonical Heisenberg window \BgsRecoveredInline{w(t)=16(1-4|t-3/2|)_+^2}, and set \BgsRecoveredInline{\omega_m=w(m/N)/\sum_j w(j/N)} and \BgsRecoveredInline{a_{N,h}=\sum_m\omega_m\omega_{m+h}}. The new budget is
+
+\BgsRecoveredDisplay{L_N=\frac2N\sum_{h>0}a_{N,h}|p_h|^2.}{}
+
+All nonzero terms have \BgsRecoveredInline{h<N/2}. Write \BgsRecoveredInline{F_N(x)=\sum_m\omega_m e^{2\pi i mx/N}}, \BgsRecoveredInline{K_N=|F_N|^2}. The distinct-labelled per-unit-length pair measure \BgsRecoveredInline{\mu_N} on the centered unfolded circle is \BgsRecoveredInline{N^{-1}\sum_{i\ne j}\delta_{(y_i-y_j)\bmod N}} using the centered representative. Exact expansion gives
+
+\BgsRecoveredDisplay{\int K_N\,d\mu_N=L_N+Na_{N,0}-1.}{(1)}
+
+The continuous density \BgsRecoveredInline{\omega=w/(\int w)=6(1-4|t-3/2|)_+^2} has autocorrelation \BgsRecoveredInline{a(u)=\int\omega(t)\omega(t+u)dt} supported on \BgsRecoveredInline{[-1/2,1/2]}; \BgsRecoveredInline{a(0)=18/5=:A}, \BgsRecoveredInline{\int a=1}, \BgsRecoveredInline{\int |u|a(u)du=5/56=:b}. The latter follows from \BgsRecoveredInline{2\int F(t)(1-F(t))dt}, where \BgsRecoveredInline{F} is the cumulative of \BgsRecoveredInline{\omega}; on the left half, \BgsRecoveredInline{F(t)=32(t-5/4)^3}. The limit \BgsRecoveredInline{K=|\widehat\omega|^2} satisfies \BgsRecoveredInline{K(0)=1}, is even and nonnegative. It has a positive minimum \BgsRecoveredInline{k_0>0} on a fixed symmetric interval \BgsRecoveredInline{[-r,r]} with \BgsRecoveredInline{0<r<1}. All integrals use the \BgsRecoveredInline{2\pi} Fourier convention.
+
+For a stationary Sine law of intensity \BgsRecoveredInline{d\ge0}, the distinct pair density is \BgsRecoveredInline{\rho_d(x)=d^2-(\sin(\pi dx)/(\pi x))^2}. The exact response is
+
+\BgsRecoveredDisplay{R(d)=\int K(x)\rho_d(x)dx=A d^2-\int a(u)(d-|u|)_+du.}{(2)}
+
+By Plancherel this uses only the elementary triangular transform of the squared sine kernel, including the vacuum. Set \BgsRecoveredInline{E(d)=R(d)-R(1)-R'(1)(d-1)}. Since \BgsRecoveredInline{a} is supported on \BgsRecoveredInline{[-1/2,1/2]},
+
+\BgsRecoveredDisplay{E(d)=A(d-1)^2-\int a(u)(|u|-d)_+du.}{(3)}
+
+For every \BgsRecoveredInline{0\le d\le1/2} and \BgsRecoveredInline{0\le z\le1/2}, \BgsRecoveredInline{(z-d)_+\le z(1-d)^2}: if \BgsRecoveredInline{z>d}, divide by \BgsRecoveredInline{z} and use \BgsRecoveredInline{1-d/z\le1-2d\le(1-d)^2}. Above \BgsRecoveredInline{1/2} the integral is zero. Consequently
+
+\BgsRecoveredDisplay{(A-b)(d-1)^2\le E(d)\le A(d-1)^2.}{(4)}
+
+The two constants are sharp pointwise (at \BgsRecoveredInline{d=0} and every \BgsRecoveredInline{d\ge1/2}, respectively). The Jensen coefficient \BgsRecoveredInline{A-b} is also sharp among probability laws of mean one by assigning mass \BgsRecoveredInline{\epsilon} to zero and the remaining mass to \BgsRecoveredInline{1/(1-\epsilon)}, then taking \BgsRecoveredInline{\epsilon\downarrow0}.
+
+\par\medskip\noindent\textbf{2. Defect measure is positive and its covariance is positive definite}\par
+
+Suppose the bounded marked Ward limits hold and \BgsRecoveredInline{\limsup_N L_N\le b+\delta}, \BgsRecoveredInline{\delta\ge0}. For any subsequence extract a common-origin weak point-law limit. By the previously proved bounded Ward classification the limit is a mixture of Sine of random intensity \BgsRecoveredInline{D}, initially with \BgsRecoveredInline{\mathbb E D\le1}. From (1), positivity of \BgsRecoveredInline{K_N} and its uniform convergence on compact sets give a uniform bound \BgsRecoveredInline{\mu_N([-r,r])\le C}. Dividing a unit count into bins of length smaller than \BgsRecoveredInline{r} yields a uniform bound on its second moment, by counting distinct within-bin pairs. Hence first counts are uniformly integrable and \BgsRecoveredInline{\mathbb E D=1}, with \BgsRecoveredInline{\mathbb E D^2<\infty} by Fatou.
+
+For any bounded centered separation interval, stationarity and Cauchy--Schwarz on counts of bins of length \BgsRecoveredInline{r/2} bound \BgsRecoveredInline{\mu_N} on the interval uniformly over translations. More explicitly, integrate the product of two bins placed at separation \BgsRecoveredInline{h} to get the triangular pair convolution, and bound it by the second moment in a single bin; the triangle at least half its maximum on the central half of its support covers the line with intervals of a fixed length. Self labels only add a nonnegative amount. This applies also at finite circle seams with circular distance. Extract vague limits on every fixed separation interval, denoting one by \BgsRecoveredInline{\mu}. By weak convergence, nonnegative compact pair tests anchored in a compact origin window satisfy Fatou (the distinct-labelled measure is the product measure minus the labelled diagonal; collision labels remain distinct). Thus
+
+\BgsRecoveredDisplay{\mu=\mathbb E[\rho_D(x)]\,dx+\sigma,
+ \qquad \sigma\ge0.}{(5)}
+
+The finite weights satisfy uniformly on centered circles \BgsRecoveredInline{|F_N(x)|\le C(1+|x|)^{-2}}. Indeed the sum of absolute second differences of the normalized, sampled, piecewise quadratic \BgsRecoveredInline{\omega_m} is \BgsRecoveredInline{O(N^{-2})}, including the derivative jump at the maximum; sum by parts twice and use \BgsRecoveredInline{|1-e^{2\pi ix/N}|\ge4|x|/N} for \BgsRecoveredInline{|x|\le N/2}. Local Riemann sums converge uniformly on compact sets. The uniform translated-bin cap makes the tails uniformly summable. Hence (1), along a further subsequence where the budget converges, gives exactly
+
+\BgsRecoveredDisplay{\delta\ \ge\ \mathbb E E(D)+\int K\,d\sigma\ \ge\ (A-b)\operatorname{Var}D+\int K\,d\sigma.}{(6)}
+
+No moment convergence of the unbounded pair readout was assumed.
+
+Crucially, \BgsRecoveredInline{\sigma} is not just nonnegative: for every real compactly supported continuous \BgsRecoveredInline{f},
+
+\BgsRecoveredDisplay{\int (f*\widetilde f)(x)\,d\sigma(x)\ge0,
+ \qquad \widetilde f(x)=f(-x).}{(7)}
+
+To see this, the finite second moment of \BgsRecoveredInline{\int f\,d\xi_N} is the pair integral plus the self term \BgsRecoveredInline{\int f^2}, and the corresponding limiting first-intensity self term is identical because \BgsRecoveredInline{\mathbb E D=1}. Fatou for its square proves (7). By continuous approximation this also holds for finite linear combinations of translated interval indicators: their autocorrelations converge uniformly on fixed compact sets, and the defect is locally finite. In particular for the triangular function \BgsRecoveredInline{T_r(x)=(r-|x|)_+}, expanding the square of a difference of two equal-length interval indicators gives
+
+\BgsRecoveredDisplay{0\le\int T_r(x-h)d\sigma(x)\le\int T_r(x)d\sigma(x)
+ \le\frac{r}{k_0}\int Kd\sigma.}{(8)}
+
+The lower bound uses positivity of the defect measure. Every interval \BgsRecoveredInline{[jr-r/2,jr+r/2]}, \BgsRecoveredInline{j\in\mathbb Z}, therefore carries defect mass at most \BgsRecoveredInline{2\int Kd\sigma/k_0}. This covariance argument achieves a LINEAR bound on hidden pair escape; a naive Cauchy--Schwarz bound on one truncated factor instead only gives a square-root loss.
+
+\par\medskip\noindent\textbf{3. Quantitative actual canonical signed value}\par
+
+Put \BgsRecoveredInline{G(x)=\int_0^\infty w(t)\cos(2\pi tx)dt}, \BgsRecoveredInline{G_N=N^{-1}\sum_{m\ge1}w(m/N)\cos(2\pi m x/N)}. Again \BgsRecoveredInline{G_N\to G} locally uniformly, \BgsRecoveredInline{|G_N(x)|\le C(1+|x|)^{-2}} on the centered circle uniformly. Direct exact trace expansion gives \BgsRecoveredInline{V_N=N^{-1}\sum_m w(m/N)+\int G_N d\mu_N}. Using the same translated-bin caps, its subsequential limit is
+
+\BgsRecoveredDisplay{V=\frac83-\mathbb E\int_0^\infty w(t)(D-t)_+dt+\int Gd\sigma.}{(9)}
+
+The diagonal is \BgsRecoveredInline{\int w=8/3}; (2)'s triangle transform gives (9)'s negative term, since \BgsRecoveredInline{w} vanishes in a neighborhood of zero. For \BgsRecoveredInline{t\ge5/4}, \BgsRecoveredInline{(d-t)_+\le (d-1)^2/[4(t-1)]\le(d-1)^2}, by completing the square when \BgsRecoveredInline{d>t}. Thus the negative term is bounded in absolute value by \BgsRecoveredInline{(8/3)\operatorname{Var}D}. The defect term is bounded using (8):
+
+\BgsRecoveredDisplay{\left|\int Gd\sigma\right|\le C_w\int Kd\sigma,\qquad
+ C_w=\frac2{k_0}\sum_{j\in\mathbb Z}\sup_{|x-jr|\le r/2}|G(x)|<\infty.}{(10)}
+
+Combining (6), (9), (10) yields the full quantitative bound
+
+\BgsRecoveredDisplay{\limsup_N |V_N-8/3|\le\max\left\{\frac{8/3}{18/5-5/56},C_w\right\}\delta,
+ \qquad \operatorname{Var}D\le\frac{\delta}{18/5-5/56}.}{(11)}
+
+Every subsequential local-law density parameter satisfies the latter inequality. At \BgsRecoveredInline{\delta=0}, \BgsRecoveredInline{D=1} and (8) gives \BgsRecoveredInline{\sigma=0} on the line, so the exact second moments of every compact window converge to those of unit Sine and square-count UI follows by the nonnegative truncation criterion. The matched native selected-sector limit 4, when invoked in its registered precise scope, transfers (11) equally to the limsup deviation of the signed complement from \BgsRecoveredInline{-4/3}. This proves neither bounded Ward convergence nor the requisite actual scalar budget bound; it is a robust conditional route retaining the full physical unreweighted calendar.
+
+\endgroup

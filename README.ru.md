@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2521 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2584.**
-Доказано в заявленном объёме: 2450; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**2536 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2599.**
+Доказано в заявленном объёме: 2465; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,22 +128,22 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-2599](mathematics/fixed-map/registration_trace_2599.md) | Sharp quantitative complete half-Heisenberg positive-budget stability with hidden diffraction defect | proved |
+| [BGS-TRACE-2598](mathematics/fixed-map/registration_trace_2598.md) | Effective all-tower inverse secular tropical radial distribution | proved |
+| [BGS-TRACE-2597](mathematics/fixed-map/registration_trace_2597.md) | Actual inverse heat eightfold Sturm escape on literal tower level 32 | proved |
+| [BGS-TRACE-2596](mathematics/fixed-map/registration_trace_2596.md) | Physical synchronized inverse gain infinite Cesaro mean with coercive gradient frame | proved |
+| [BGS-TRACE-2595](mathematics/fixed-map/registration_trace_2595.md) | Physical kick torus algebraic unseparated intensity tomography | proved |
+| [BGS-TRACE-2594](mathematics/fixed-map/registration_trace_2594.md) | Unheated pin sharp increasing-concave order and adaptive origin quantile threshold | proved |
+| [BGS-TRACE-2593](mathematics/fixed-map/registration_trace_2593.md) | Actual full previously proved short trace horizon excludes earlier pressure-cell extremality and pins population | proved |
+| [BGS-TRACE-2592](mathematics/fixed-map/registration_trace_2592.md) | Short trace Fejer pin rigidity and mesoscopic Bragg concentration | proved |
+| [BGS-TRACE-2591](mathematics/fixed-map/registration_trace_2591.md) | Sharp geometrical cluster capacity for the unheated positive pin | proved |
+| [BGS-TRACE-2590](mathematics/fixed-map/registration_trace_2590.md) | Native sorted spectral cycle block approximation and canonical winding restrictions | proved |
+| [BGS-TRACE-2589](mathematics/fixed-map/registration_trace_2589.md) | Actual continuous moving-band signed seam deletion without a common code partition | proved |
+| [BGS-TRACE-2588](mathematics/fixed-map/registration_trace_2588.md) | Causal adaptive switching of actual signed anchor readouts without alphabet entropy | proved |
+| [BGS-TRACE-2587](mathematics/fixed-map/registration_trace_2587.md) | Actual uncoloured and interlaced doubleton deletion with full sharp adjacency | proved |
+| [BGS-TRACE-2586](mathematics/fixed-map/registration_trace_2586.md) | Actual half-clock full sharp adjacency deletion for temporally repeated anchor records | proved |
+| [BGS-TRACE-2585](mathematics/fixed-map/registration_trace_2585.md) | Deterministic mean-root interval-count convex order and sharp nonlinear reverse moment threshold | proved |
 | [BGS-TRACE-2584](mathematics/fixed-map/registration_trace_2584.md) | Actual inverse-secular Hermite eight-cluster and Mahler escape through literal tower level 31 | proved |
-| [BGS-TRACE-2583](mathematics/fixed-map/registration_trace_2583.md) | Quantitative Sine-beta attractive secular heat cluster escape hierarchy | proved |
-| [BGS-TRACE-2582](mathematics/fixed-map/registration_trace_2582.md) | Sharp deterministic complex-root flux of the inverse secular polynomial | proved |
-| [BGS-TRACE-2581](mathematics/fixed-map/registration_trace_2581.md) | Sine exclusion from every positive mean-root age and necessary inverse-secular Mahler escape | proved |
-| [BGS-TRACE-2580](mathematics/fixed-map/registration_trace_2580.md) | Dimension-free Gaussian convex order and log-weighted two-sided mean-root Dyson count transport | proved |
-| [BGS-TRACE-2579](mathematics/fixed-map/registration_trace_2579.md) | Reversible mean-secular microscopic flow on stationary laws and actual native pressure-scale clock | proved |
-| [BGS-TRACE-2578](mathematics/fixed-map/registration_trace_2578.md) | Native entropy-free two-anchor coarse signed proper-period seam for three or more Weyl tapes | proved |
-| [BGS-TRACE-2577](mathematics/fixed-map/registration_trace_2577.md) | Actual all-coset fixed-coindex sparse carry residue and positive obstruction | proved |
-| [BGS-TRACE-2576](mathematics/fixed-map/registration_trace_2576.md) | Actual signed cancellation in translated mixed-order winding apertures at doubly logarithmic coindex | proved |
-| [BGS-TRACE-2575](mathematics/fixed-map/registration_trace_2575.md) | Universal common-origin circular Dyson bulk at every joint diverging microscopic age | proved |
-| [BGS-TRACE-2574](mathematics/fixed-map/registration_trace_2574.md) | Phase-calibrated coherent approximation of the full W6 winding vector in every measurement basis | proved |
-| [BGS-TRACE-2573](mathematics/fixed-map/registration_trace_2573.md) | Unheated spectral pinching and total-variation Palm demarking of the frozen field | proved |
-| [BGS-TRACE-2572](mathematics/fixed-map/registration_trace_2572.md) | Sharp birthday threshold for the complete shortest dated W6 excitation list | proved |
-| [BGS-TRACE-2571](mathematics/fixed-map/registration_trace_2571.md) | Cubic-compensated Poisson approximation for the true W6 net charge and its dated list | proved |
-| [BGS-TRACE-2570](mathematics/fixed-map/registration_trace_2570.md) | Authentic unmarked far-frequency minus-four sector through literal level 48 | proved |
-| [BGS-TRACE-2569](mathematics/fixed-map/registration_trace_2569.md) | Pathwise density conservation and separated-calendar conditional mixing for circular Dyson flow | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

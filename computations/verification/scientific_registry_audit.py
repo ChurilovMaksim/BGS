@@ -396,6 +396,7 @@ def audit_recent_frontier(claims: dict[str, dict]) -> None:
     neumann_free_2548_numbers = None
     dirac_native_2575_numbers = None
     dirac_signed_2584_numbers = None
+    dirac_geo_2599_numbers = None
     neumann_aperture_2565_numbers = None
     groth_fixed_echo_heat_numbers = None
     groth_retrospective_numbers = None
@@ -923,6 +924,12 @@ def audit_recent_frontier(claims: dict[str, dict]) -> None:
                 dirac_signed_2584_numbers=winding_w6_anchors(ROOT,'manuscript/unified_sections/dirac_native_charge_and_circular_heat_2566_2575.tex','manuscript/unified_sections/dirac_signed_and_integrated_mean_secular_2576_2584.tex')
             if 'manuscript/unified_sections/dirac_signed_and_integrated_mean_secular_2576_2584.tex' not in row['manuscript'] or i not in dirac_signed_2584_numbers:
                 fail(f'{cid}: signed mean secular chapter lacks its own inline anchor')
+            continue
+        if 2585 <= i <= 2599:
+            if dirac_geo_2599_numbers is None:
+                dirac_geo_2599_numbers=winding_w6_anchors(ROOT,'manuscript/unified_sections/dirac_signed_and_integrated_mean_secular_2576_2584.tex','manuscript/unified_sections/dirac_signed_geometry_and_positive_budget_2585_2599.tex')
+            if 'manuscript/unified_sections/dirac_signed_geometry_and_positive_budget_2585_2599.tex' not in row['manuscript'] or i not in dirac_geo_2599_numbers:
+                fail(f'{cid}: signed geometry positive budget chapter lacks its own inline anchor')
             continue
         if i >= FRONTIER_START and (FRONTIER_TEX not in row["manuscript"] or i not in numbers):
             fail(f"{cid}: proved recent frontier claim lacks an inline manuscript anchor")
