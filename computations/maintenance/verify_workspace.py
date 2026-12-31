@@ -254,6 +254,13 @@ HILBERT_STANDALONE_CHECKS = frozenset({
 # Keep this explicit: other top-level programs may be library fragments or heavy
 # generators and must not enter default CI solely from lexical heuristics.
 REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
+    'verify_groth_native_fast_holonomy_verify_fast_holonomy_digit_access',
+    'verify_groth_native_fast_holonomy_verify_native_deformed_weyl_holonomy',
+    'verify_groth_native_fast_holonomy_verify_periodic_center_scattering',
+    'verify_groth_native_hs_insertion_verify_hs_signed_insertion',
+    'verify_groth_native_hs_insertion_verify_static_half_clock_spectral_count',
+    'verify_groth_native_soft_chiral_block_verify_soft_core_and_short_block',
+    'verify_groth_native_true_log_survival_verify_spectral_log_separation',
     'verify_groth_levy_full_dynamics_verify_escaped_tag_semigroup',
     'verify_groth_levy_full_dynamics_verify_uniform_levy_weak_tail_and_gradient',
     'verify_groth_levy_scalar_dynamics_verify_gauge_free_gaussian_pointwise',

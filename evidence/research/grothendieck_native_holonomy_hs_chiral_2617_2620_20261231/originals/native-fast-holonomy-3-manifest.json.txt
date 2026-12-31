@@ -1,0 +1,60 @@
+{
+  "files": {
+    "NativeFastHolonomyDigitAccessFinite.lean": "a1ae892d5fab1f2da87d9ee3c10d408242892f7db6b8e2e94949fda16e92ff04",
+    "finite.json": "010e7f251a7ad1608276a32f3f5bb631c15f49b980d5259e4376ba9106fc82bc",
+    "lean.log": "c42f58e2b604ec11b86b7041a89ffa9f225be42fc65eec7f4822a746f69260cc",
+    "native_fast_fixed_winding_holonomy_flatness_and_multiplicativity.md": "81400a4538307d3de6fc3b711b7cc427568dc9987e0c028a533fdddb5bf51743",
+    "native_one_sided_boosted_digit_library_access.md": "74d30afcc1b2d4a277622b7d8bc3913035fb04a6243f9fb828055dffdc1179d3",
+    "native_scalar_free_dual_holonomy_coordinate_dictionary.md": "6f79c90db72ce1d4a6fe386593fd81df8749b8d7029d3ef067fc03692763439f",
+    "verify_fast_holonomy_digit_access.py": "78c4e3c5422652ab91baf987dc5f364e12de0708e1ad1ff283db9fdd58fd5697"
+  },
+  "finite": {
+    "digits": {
+      "ascending_order_bound_rejected": 146,
+      "integer_reconstructions": 280,
+      "max_digit": 3,
+      "max_scaled_stable_prefix": 0.10287621287965797,
+      "quadratic_symmetry_checks": 280,
+      "stable_prefix_checks": 9058
+    },
+    "physical": [
+      {
+        "boosts": 27,
+        "log_derivative_checks": 3,
+        "max_A1_error": 3.364235850489478e-13,
+        "max_boost_error": 1.1869130926096312e-11,
+        "max_log_derivative_error": 6.734366974519101e-09,
+        "n": 5,
+        "relative_compositions": 9,
+        "tau": 0.0002,
+        "wrong_scalar_max_error": 1.9021130325904068
+      },
+      {
+        "boosts": 27,
+        "log_derivative_checks": 3,
+        "max_A1_error": 5.778642464779429e-13,
+        "max_boost_error": 9.623744670362889e-12,
+        "max_log_derivative_error": 2.200999440241739e-09,
+        "n": 9,
+        "relative_compositions": 9,
+        "tau": 0.0002,
+        "wrong_scalar_max_error": 1.2855752193734822
+      },
+      {
+        "boosts": 27,
+        "log_derivative_checks": 3,
+        "max_A1_error": 3.356529415388132e-13,
+        "max_boost_error": 1.1555797826653461e-11,
+        "max_log_derivative_error": 1.520028581809984e-77,
+        "n": 5,
+        "relative_compositions": 9,
+        "tau": 1e-80,
+        "wrong_scalar_max_error": 1.9021130325904065
+      }
+    ],
+    "status": "PASS"
+  },
+  "lean": "7 finite lemmas; standard axioms only; Lean 4.33.1",
+  "scope": "Literal actual fixed winding multiplication and exact one-sided lifted access; full paired design and BGS not proved. Nonliteral calibrated finite checks verify identities only.",
+  "status": "fast fixed-winding multiplication root analytic PASS communicated; digit and dictionary independent review pending"
+}

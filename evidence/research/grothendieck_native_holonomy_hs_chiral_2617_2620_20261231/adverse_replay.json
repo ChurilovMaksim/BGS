@@ -1,0 +1,89 @@
+{
+  "scope": "Fresh independently selected false scientific mutations rejected at substantive finite checks; these are finite guards only.",
+  "results": [
+    {
+      "tag": "wrong-native-deck-conjugation-sign",
+      "path": "computations/verification/verify_groth_native_fast_holonomy_verify_native_deformed_weyl_holonomy.py",
+      "original_sha256": "cdc7e62ca83b77a0ca35fde784fc0d4c86f00274072c0918bbd8ce850adaa58b",
+      "mutant_sha256": "0b0db5afdd99145819dd1ae47c8a288a81cd638e68afce317d85a3c700424fec",
+      "old": "phase = Q(u * gl - gu * l, n)",
+      "new": "phase = Q(gu * l - u * gl, n)",
+      "expected_failure": "wrong ordinary deck conjugation sign",
+      "returncode": 1,
+      "output_tail": "p/tmpuau55fqo/verify_groth_native_fast_holonomy_verify_native_deformed_weyl_holonomy.py\", line 31, in exact_phases\n    require((phase - wanted).denominator == 1, 'wrong ordinary deck conjugation sign')\n  File \"/tmp/tmpuau55fqo/verify_groth_native_fast_holonomy_verify_native_deformed_weyl_holonomy.py\", line 12, in require\n    raise RuntimeError(m)\nRuntimeError: wrong ordinary deck conjugation sign\n",
+      "status": "PASS"
+    },
+    {
+      "tag": "erase-true-periodic-midpoint",
+      "path": "computations/verification/verify_groth_native_fast_holonomy_verify_periodic_center_scattering.py",
+      "original_sha256": "3a75ef95603ae5f0606df1abb3154ce0e8b1c4ed419dac11b40404a1aca986a6",
+      "mutant_sha256": "df9cd22da864a598f43e4a06de38ecbe362cc9b2cd0cf9a749bb7f31b3cf1a9a",
+      "old": "Wmid = Tm(b, O) @ Sm(c, b) @ Tm(c, a).conj().T @ Sm(a, O).conj().T",
+      "new": "Wmid = I",
+      "expected_failure": "false exact leaf midpoint factorization",
+      "returncode": 1,
+      "output_tail": "^^^^^^^^^^^^^^^^^\n  File \"/tmp/tmplf7r27fa/verify_groth_native_fast_holonomy_verify_periodic_center_scattering.py\", line 97, in check\n    require(err < 5e-08, 'false exact leaf midpoint factorization')\n  File \"/tmp/tmplf7r27fa/verify_groth_native_fast_holonomy_verify_periodic_center_scattering.py\", line 17, in require\n    raise RuntimeError(m)\nRuntimeError: false exact leaf midpoint factorization\n",
+      "status": "PASS"
+    },
+    {
+      "tag": "wrong-ordered-fixed-Weyl-scalar",
+      "path": "computations/verification/verify_groth_native_fast_holonomy_verify_fast_holonomy_digit_access.py",
+      "original_sha256": "ef170262e17e3fe4f11a9884993f1193c18fe0a9213033999563e7c456b40d1d",
+      "mutant_sha256": "6953455648c36b5aa37b49a5458c4e00a69c1947c58853b50f47849f0e69a955",
+      "old": "e = norm(act - phase * rhs)",
+      "new": "e = norm(act - phase.conjugate() * rhs)",
+      "expected_failure": "exact relative-leaf order/phase",
+      "returncode": 1,
+      "output_tail": "        ^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/tmpo6niwreb/verify_groth_native_fast_holonomy_verify_fast_holonomy_digit_access.py\", line 174, in physical\n    require(e < 1e-06, 'exact relative-leaf order/phase')\n  File \"/tmp/tmpo6niwreb/verify_groth_native_fast_holonomy_verify_fast_holonomy_digit_access.py\", line 36, in require\n    raise AssertionError(m)\nAssertionError: exact relative-leaf order/phase\n",
+      "status": "PASS"
+    },
+    {
+      "tag": "wrong-two-sided-Green-unstable-sign",
+      "path": "computations/verification/verify_groth_native_true_log_survival_verify_spectral_log_separation.py",
+      "original_sha256": "b2ae22b32c2dfc49013eb1771803e00322845f23b287ffa82c4499476a964586",
+      "mutant_sha256": "04c12d205bf0b929b005107fc2021c88a9a7a9c98869098ec36db511640e1fe1",
+      "old": "center -= lam ** (-j - 1) * Pu @ e[j + J]",
+      "new": "center += lam ** (-j - 1) * Pu @ e[j + J]",
+      "expected_failure": "original finite predicate failed at line 57",
+      "returncode": 1,
+      "output_tail": "spectral separation 480 max ratio 0.05202476134141989\nlog recurrence fixtures 960 max ratio 0.05758554853730431\nTraceback (most recent call last):\n  File \"/tmp/tmpduu2bw4o/verify_groth_native_true_log_survival_verify_spectral_log_separation.py\", line 101, in <module>\n    raise RuntimeError('original finite predicate failed at line 57')\nRuntimeError: original finite predicate failed at line 57\n",
+      "status": "PASS"
+    },
+    {
+      "tag": "wrong-Schur-compression-defect",
+      "path": "computations/verification/verify_groth_native_hs_insertion_verify_static_half_clock_spectral_count.py",
+      "original_sha256": "c6a3997eb3a4ddc92335f7d57c08278cc7e8cdfe3e98d57e83d6a01a1d7f2e7c",
+      "mutant_sha256": "218dc4dbaa8240bf3bf86a93fdf9b6f4541fc1d86a8c2badfd53b9027b852e6c",
+      "old": "(1 - abs(lam) ** 2)",
+      "new": "(1 + abs(lam) ** 2)",
+      "expected_failure": "original finite predicate failed at line 11",
+      "returncode": 1,
+      "output_tail": "Traceback (most recent call last):\n  File \"/tmp/tmpgzuf1q9o/verify_groth_native_hs_insertion_verify_static_half_clock_spectral_count.py\", line 21, in <module>\n    raise RuntimeError('original finite predicate failed at line 11')\nRuntimeError: original finite predicate failed at line 11\n",
+      "status": "PASS"
+    },
+    {
+      "tag": "wrong-lazy-quadratic-defect-factor",
+      "path": "computations/verification/verify_groth_native_hs_insertion_verify_hs_signed_insertion.py",
+      "original_sha256": "107a1f6d5ed0dd9f392b7a71b0baddf8f6a611b69972528f437097a597506077",
+      "mutant_sha256": "4d119deae3117605630db99d641e4c2fd9c69b7e740ae42541e66dd510a5ae91",
+      "old": "/ (4 * len(es))",
+      "new": "/ (2 * len(es))",
+      "expected_failure": "quadratic_defect",
+      "returncode": 1,
+      "output_tail": "tive_hs_insertion_verify_hs_signed_insertion.py\", line 62, in <module>\n    ck('quadratic_defect', np.trace(x.conj().T @ c @ x).real - sum((F2((e - np.eye(d * d)) @ x) for e in es)) / (2 * len(es)))\n  File \"/tmp/tmpsld9cq31/verify_groth_native_hs_insertion_verify_hs_signed_insertion.py\", line 20, in ck\n    raise RuntimeError((k, x))\nRuntimeError: ('quadratic_defect', np.float64(-8.99155122776081))\n",
+      "status": "PASS"
+    },
+    {
+      "tag": "wrong-chiral-energy-commutator-sign",
+      "path": "computations/verification/verify_groth_native_soft_chiral_block_verify_soft_core_and_short_block.py",
+      "original_sha256": "4fa08c4431f623c8a17266b6db63593f8f0c398f91f637b70c295af748f669fb",
+      "mutant_sha256": "1d23ee535de6a920079e828de815e4209325afd44b8840d42b9da796167b0d98",
+      "old": "+ np.trace(v.conj().T @ (1j * (a @ b - b @ a)) @ v).real",
+      "new": "- np.trace(v.conj().T @ (1j * (a @ b - b @ a)) @ v).real",
+      "expected_failure": "chiral_energy",
+      "returncode": 1,
+      "output_tail": "_soft_chiral_block_verify_soft_core_and_short_block.py\", line 85, in <module>\n    ck('chiral_energy', f2(a @ v) + f2(b @ v) - np.trace(v.conj().T @ (1j * (a @ b - b @ a)) @ v).real, 1e-08)\n  File \"/tmp/tmphv7jpsr_/verify_groth_native_soft_chiral_block_verify_soft_core_and_short_block.py\", line 14, in ck\n    raise RuntimeError((k, x))\nRuntimeError: ('chiral_energy', np.float64(10.645436075651439))\n",
+      "status": "PASS"
+    }
+  ]
+}

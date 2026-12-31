@@ -1,0 +1,18 @@
+import os,sys,subprocess,pathlib,tempfile,hashlib,json
+R=pathlib.Path('repo').resolve();q=json.load(open('next_meta_2617.json')); E=R/q['E'];D=R/'computations/verification';env={**os.environ,'OPENBLAS_NUM_THREADS':'1','OMP_NUM_THREADS':'1','PYTHONOPTIMIZE':'0','PYTHONPATH':str(D),'PYTHONDONTWRITEBYTECODE':'1'}
+mutants=[
+('wrong-native-deck-conjugation-sign','verify_groth_native_fast_holonomy_verify_native_deformed_weyl_holonomy.py','phase = Q(u * gl - gu * l, n)','phase = Q(gu * l - u * gl, n)','wrong ordinary deck conjugation sign'),
+('erase-true-periodic-midpoint','verify_groth_native_fast_holonomy_verify_periodic_center_scattering.py','Wmid = Tm(b, O) @ Sm(c, b) @ Tm(c, a).conj().T @ Sm(a, O).conj().T','Wmid = I','false exact leaf midpoint factorization'),
+('wrong-ordered-fixed-Weyl-scalar','verify_groth_native_fast_holonomy_verify_fast_holonomy_digit_access.py','e = norm(act - phase * rhs)','e = norm(act - phase.conjugate() * rhs)','exact relative-leaf order/phase'),
+('wrong-two-sided-Green-unstable-sign','verify_groth_native_true_log_survival_verify_spectral_log_separation.py','center -= lam ** (-j - 1) * Pu @ e[j + J]','center += lam ** (-j - 1) * Pu @ e[j + J]','original finite predicate failed at line 57'),
+('wrong-Schur-compression-defect','verify_groth_native_hs_insertion_verify_static_half_clock_spectral_count.py','(1 - abs(lam) ** 2)','(1 + abs(lam) ** 2)','original finite predicate failed at line 11'),
+('wrong-lazy-quadratic-defect-factor','verify_groth_native_hs_insertion_verify_hs_signed_insertion.py','/ (4 * len(es))','/ (2 * len(es))','quadratic_defect'),
+('wrong-chiral-energy-commutator-sign','verify_groth_native_soft_chiral_block_verify_soft_core_and_short_block.py','+ np.trace(v.conj().T @ (1j * (a @ b - b @ a)) @ v).real','- np.trace(v.conj().T @ (1j * (a @ b - b @ a)) @ v).real','chiral_energy')]
+
+rec=[]
+for tag,filename,before,after,diag in mutants:
+ p=D/filename;b=p.read_bytes();s=b.decode();assert s.count(before)==1,(filename,before);mut=s.replace(before,after);compile(mut,'<mutation>','exec')
+ with tempfile.TemporaryDirectory() as d:
+  pp=pathlib.Path(d)/filename;pp.write_text(mut); r=subprocess.run([sys.executable,str(pp)],cwd=R,env=env,capture_output=True,timeout=600)
+ txt=(r.stdout+r.stderr).decode(errors='replace');assert r.returncode!=0 and diag in txt and 'SyntaxError' not in txt and 'ModuleNotFoundError' not in txt and 'Verification requires assertions' not in txt, (tag,r.returncode,txt[-1500:]); rec.append(dict(tag=tag,path=p.relative_to(R).as_posix(),original_sha256=hashlib.sha256(b).hexdigest(),mutant_sha256=hashlib.sha256(mut.encode()).hexdigest(),old=before,new=after,expected_failure=diag,returncode=r.returncode,output_tail=txt[-400:],status='PASS'));print(tag,'counterexample detected',flush=True)
+(E/'adverse_replay.json').write_text(json.dumps(dict(scope='Fresh independently selected false scientific mutations rejected at substantive finite checks; these are finite guards only.',results=rec),ensure_ascii=False,indent=2)+'\n')

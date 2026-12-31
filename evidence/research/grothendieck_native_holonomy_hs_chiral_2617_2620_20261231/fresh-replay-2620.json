@@ -1,0 +1,82 @@
+[
+  {
+    "claim": "BGS-TRACE-2620",
+    "path": "computations/verification/verify_groth_native_soft_chiral_block_verify_soft_core_and_short_block.py",
+    "sha256": "4fa08c4431f623c8a17266b6db63593f8f0c398f91f637b70c295af748f669fb",
+    "mode": "positive-normal-verify_groth_native_soft_chiral_block_verify_soft_core_and_short_block",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"exact_symbol_sum\": \"7491/1000\",\n  \"checks\": {\n    \"projection_norm\": 2,\n    \"Sylvester_flux\": 40,\n    \"geometric_telescope\": 40,\n    \"geometric_bound\": 40,\n    \"chiral_kernel\": 20,\n    \"chiral_energy\": 20,\n    \"chiral_near_null\": 20,\n    \"short_block_term_bound\": 75,\n    \"short_block_trace_telescope\": 15,\n    \"short_block_total_bound\": 15\n  },\n  \"max_error_or_positive_violation\": {\n    \"projection_norm\": 0,\n    \"Sylvester_flux\": 0,\n    \"geometric_telescope\": 4.8035633801279206e-15,\n    \"geometric_bound\": 0,\n    \"chiral_kernel\": 4.650354720642529e-15,\n    \"chiral_energy\": 2.842170943040401e-14,\n    \"chiral_near_null\": 0,\n    \"short_block_term_bound\": 0,\n    \"short_block_trace_telescope\": 4.034117999026819e-16,\n    \"short_block_total_bound\": 0\n  },\n  \"scope\": \"exact rational symbol and synthetic finite algebra, flux and chiral index checks only; physical core proof depends on exact native holonomy and trajectory theorems\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2620",
+    "path": "computations/verification/verify_groth_native_soft_chiral_block_verify_soft_core_and_short_block.py",
+    "sha256": "4fa08c4431f623c8a17266b6db63593f8f0c398f91f637b70c295af748f669fb",
+    "mode": "positive-repeat-verify_groth_native_soft_chiral_block_verify_soft_core_and_short_block",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"exact_symbol_sum\": \"7491/1000\",\n  \"checks\": {\n    \"projection_norm\": 2,\n    \"Sylvester_flux\": 40,\n    \"geometric_telescope\": 40,\n    \"geometric_bound\": 40,\n    \"chiral_kernel\": 20,\n    \"chiral_energy\": 20,\n    \"chiral_near_null\": 20,\n    \"short_block_term_bound\": 75,\n    \"short_block_trace_telescope\": 15,\n    \"short_block_total_bound\": 15\n  },\n  \"max_error_or_positive_violation\": {\n    \"projection_norm\": 0,\n    \"Sylvester_flux\": 0,\n    \"geometric_telescope\": 4.8035633801279206e-15,\n    \"geometric_bound\": 0,\n    \"chiral_kernel\": 4.650354720642529e-15,\n    \"chiral_energy\": 2.842170943040401e-14,\n    \"chiral_near_null\": 0,\n    \"short_block_term_bound\": 0,\n    \"short_block_trace_telescope\": 4.034117999026819e-16,\n    \"short_block_total_bound\": 0\n  },\n  \"scope\": \"exact rational symbol and synthetic finite algebra, flux and chiral index checks only; physical core proof depends on exact native holonomy and trajectory theorems\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2620",
+    "path": "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-soft-chiral-block-1-verify_soft_core_and_short_block.py.txt",
+    "sha256": "f7be67b8cdf19f57c944e7e04e9672c0660811eff51b1d1dd75726b4b8a58193",
+    "mode": "original-normal-verify_groth_native_soft_chiral_block_verify_soft_core_and_short_block",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"exact_symbol_sum\": \"7491/1000\",\n  \"checks\": {\n    \"projection_norm\": 2,\n    \"Sylvester_flux\": 40,\n    \"geometric_telescope\": 40,\n    \"geometric_bound\": 40,\n    \"chiral_kernel\": 20,\n    \"chiral_energy\": 20,\n    \"chiral_near_null\": 20,\n    \"short_block_term_bound\": 75,\n    \"short_block_trace_telescope\": 15,\n    \"short_block_total_bound\": 15\n  },\n  \"max_error_or_positive_violation\": {\n    \"projection_norm\": 0,\n    \"Sylvester_flux\": 0,\n    \"geometric_telescope\": 4.8035633801279206e-15,\n    \"geometric_bound\": 0,\n    \"chiral_kernel\": 4.650354720642529e-15,\n    \"chiral_energy\": 2.842170943040401e-14,\n    \"chiral_near_null\": 0,\n    \"short_block_term_bound\": 0,\n    \"short_block_trace_telescope\": 4.034117999026819e-16,\n    \"short_block_total_bound\": 0\n  },\n  \"scope\": \"exact rational symbol and synthetic finite algebra, flux and chiral index checks only; physical core proof depends on exact native holonomy and trajectory theorems\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2620",
+    "path": "computations/verification/verify_groth_native_soft_chiral_block_verify_soft_core_and_short_block.py",
+    "sha256": "4fa08c4431f623c8a17266b6db63593f8f0c398f91f637b70c295af748f669fb",
+    "mode": "optimizer-refusal-verify_groth_native_soft_chiral_block_verify_soft_core_and_short_block-O",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_native_soft_chiral_block_verify_soft_core_and_short_block.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2620",
+    "path": "computations/verification/verify_groth_native_soft_chiral_block_verify_soft_core_and_short_block.py",
+    "sha256": "4fa08c4431f623c8a17266b6db63593f8f0c398f91f637b70c295af748f669fb",
+    "mode": "optimizer-refusal-verify_groth_native_soft_chiral_block_verify_soft_core_and_short_block-OO",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_native_soft_chiral_block_verify_soft_core_and_short_block.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2620",
+    "path": "computations/verification/verify_groth_native_soft_chiral_block_verify_soft_core_and_short_block.py",
+    "sha256": "4fa08c4431f623c8a17266b6db63593f8f0c398f91f637b70c295af748f669fb",
+    "mode": "optimizer-refusal-verify_groth_native_soft_chiral_block_verify_soft_core_and_short_block-env1",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_native_soft_chiral_block_verify_soft_core_and_short_block.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2620",
+    "path": "computations/verification/verify_groth_native_soft_chiral_block_verify_soft_core_and_short_block.py",
+    "sha256": "4fa08c4431f623c8a17266b6db63593f8f0c398f91f637b70c295af748f669fb",
+    "mode": "optimizer-refusal-verify_groth_native_soft_chiral_block_verify_soft_core_and_short_block-env2",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_native_soft_chiral_block_verify_soft_core_and_short_block.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2620",
+    "path": "formalization/Bgs/AntiSwapFluxFinite.lean",
+    "sha256": "183b844807f088a65d9773307ca70742b63bda84b6479030fce4b106da8ab816",
+    "mode": "lean-warning-error",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'Bgs.AntiSwapFluxFinite.parityImbalance' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.AntiSwapFluxFinite.apertureMargin' does not depend on any axioms\n'Bgs.AntiSwapFluxFinite.productArcMargin' does not depend on any axioms\n'Bgs.AntiSwapFluxFinite.shortBlockAlgebra' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.AntiSwapFluxFinite.geometricRecurrenceStep' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.AntiSwapFluxFinite.sylvesterScalar' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.AntiSwapFluxFinite.chiralCrossExpanded' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.AntiSwapFluxFinite.twoSquareGap' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "stderr": ""
+  }
+]

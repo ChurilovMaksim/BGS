@@ -1,0 +1,28 @@
+{
+  "exact_symbol_sum": "7491/1000",
+  "checks": {
+    "projection_norm": 2,
+    "Sylvester_flux": 40,
+    "geometric_telescope": 40,
+    "geometric_bound": 40,
+    "chiral_kernel": 20,
+    "chiral_energy": 20,
+    "chiral_near_null": 20,
+    "short_block_term_bound": 75,
+    "short_block_trace_telescope": 15,
+    "short_block_total_bound": 15
+  },
+  "max_error_or_positive_violation": {
+    "projection_norm": 0,
+    "Sylvester_flux": 0,
+    "geometric_telescope": 4.8035633801279206e-15,
+    "geometric_bound": 0,
+    "chiral_kernel": 4.650354720642529e-15,
+    "chiral_energy": 2.842170943040401e-14,
+    "chiral_near_null": 0,
+    "short_block_term_bound": 0,
+    "short_block_trace_telescope": 4.034117999026819e-16,
+    "short_block_total_bound": 0
+  },
+  "scope": "exact rational symbol and synthetic finite algebra, flux and chiral index checks only; physical core proof depends on exact native holonomy and trajectory theorems"
+}

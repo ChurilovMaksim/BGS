@@ -1,0 +1,63 @@
+# BGS-TRACE-2620: Actual deep soft core in sharp native aperture, opposite-sign flux, exact chiral index boundary and genuine growing short signed soft-block replacement
+
+Actual literal deep holonomy core positive R leaks into original mask or ± clock transports by O(η_N), one-step opposite sign Sylvester flux O(η_N(1+s^-1)), true separate soft transfer geometric one-sided endpoints without h-linear error. Exact anti-swap index d=N²−1 guarantees joint near-null scale sqrt(η_N) but does not imply those vectors survive K. Genuine short block L=R_P K R_P replaces ℓ consecutive dates inside original signed Tr(SK^h) with error O(ℓ^{5/2} N^{1-c_*}polylog), o(N) for ℓ≤N^{c_*/4}; central one-sided cutoff and ordered corner gain only at explicit scale, no all-date replacement. Original sign cancellation on index sector, full J2 and BGS remain open.
+
+## Exact direct proof and imported inputs
+
+Exact frozen independent analytic review, complete prior dependency binding and fresh numerical/Lean finite replay. No unheated full BGS result or inference from CI.
+
+- [native_true_soft_core_signed_flux_and_chiral_index_boundary.md](native_true_soft_core_signed_flux_and_chiral_index_boundary.md): SHA256 `ec90dc2f28680ff1f65212dca0fa6176caa8ce658877ca996169f061d1ac24d7`.
+- [native_short_soft_block_signed_insertion.md](native_short_soft_block_signed_insertion.md): SHA256 `3589ef89365aa94ab7b2076456c83d529b54a470c6a8c32529050589657011ac`.
+- [native_uniform_near_peripheral_holonomy_bounds_and_obstructions.md](native_uniform_near_peripheral_holonomy_bounds_and_obstructions.md): SHA256 `02ab96b101e432393373c0fd42b49faaa153877e418bb789b3508c0812906a9c`.
+- [native_sharp_one_copy_joint_holonomy_gap_and_bridge_coercivity.md](native_sharp_one_copy_joint_holonomy_gap_and_bridge_coercivity.md): SHA256 `4150295aac97d87ffdf74b678f1ef20f1ca4f9eaac979f17dda6246924df76b7`.
+- [native_proper_period_displacement_exact_cyclic_difference_fold.md](native_proper_period_displacement_exact_cyclic_difference_fold.md): SHA256 `ff7fc9d672d4e21096673effbd5335cf82576bd9dcdcc26df50184eb78e3223b`.
+- [native-arbitrary-mask-twist-gauge.md](native-arbitrary-mask-twist-gauge.md): SHA256 `c3bc6bec6e79d771c50ef27eaf8b562e96843412d083b9cba069f0a0a013c8ce`.
+- [native_auxiliary_algebraic_frequency_and_cyclotomic_conductor.md](native_auxiliary_algebraic_frequency_and_cyclotomic_conductor.md): SHA256 `2d4345e13e68d0d9cdf8e3a72a1aaa786164367b3bbec22faeb792d1473b3241`.
+- [native_broad_green_nonpair_period4_micro_avoiding_pseudospectrum.md](native_broad_green_nonpair_period4_micro_avoiding_pseudospectrum.md): SHA256 `c5f33d5d15231e91383c458d668253c55094cc8eb1374fbc52702763ba018eb2`.
+- [native_conditional_gcd_energy_and_four_slot_clock_cancellation.md](native_conditional_gcd_energy_and_four_slot_clock_cancellation.md): SHA256 `fe11f705ffe7708cbdcebed69b394d967099f0ddf14a9826dfe8815076f2cf93`.
+- [native_exact_quantum_modulus_pressure_zero_bloch_transfer.md](native_exact_quantum_modulus_pressure_zero_bloch_transfer.md): SHA256 `c39fd18d33c8f76f8a95fe570a56a329e1ada907193feaace8a1323a2b3633b4`.
+- [native_literal_heisenberg_uniform_deck_conditional_energy.md](native_literal_heisenberg_uniform_deck_conditional_energy.md): SHA256 `b9ecc0f81b7c027da68cc682d8b462efb9d989d64104d81a42081f8f5ac03713`.
+- [native_signed_incidence_atom_overlap_and_staggered_monitor_gap.md](native_signed_incidence_atom_overlap_and_staggered_monitor_gap.md): SHA256 `f8b338c06b9b1877713bd45d1f2bf69c5641ce0cd3f251601066d7e08ce6fb6b`.
+- [native_uniform_mixed_sign_affine_collective_calendar_gap.md](native_uniform_mixed_sign_affine_collective_calendar_gap.md): SHA256 `d2d9db47998736c67629ece79cba8c8b26252b2f7954035c17696a597b637e36`.
+- [native_w6_arithmetic_radical_and_retained_signed_cross_nonvanishing.md](native_w6_arithmetic_radical_and_retained_signed_cross_nonvanishing.md): SHA256 `3a090d1c930bae3eaa59b3803cb51b5e05eb9190aca82176c19d2477967c9aaa`.
+- [physical_native_bloch_higher_moment_floor.md](physical_native_bloch_higher_moment_floor.md): SHA256 `2b3ae67ba33a1c535529d2f0264a5de776aa1df2abbb42d39282c10312256c29`.
+- [physical_native_bloch_near_grid_energy.md](physical_native_bloch_near_grid_energy.md): SHA256 `1e382f618d53c5cd3f6558dfa3b65e9315e44885c4bc7d12736830bd0355c058`.
+- [native_prime_power_unique_center_and_signed_static_difference_seam.md](native_prime_power_unique_center_and_signed_static_difference_seam.md): SHA256 `06c18d17ff722a610c45f69202b10f7120bd38163ad6eb72d71a556edd683615`.
+- [physical_native_split_line_fejer_bridge.md](physical_native_split_line_fejer_bridge.md): SHA256 `a3a8c7e1fd1bf4ff862e5325c808c7eeea4cc15b0ded6f9d8b0186b79a3b5185`.
+- [native_joint_kick_bare_phase_stripe_uncertainty.md](native_joint_kick_bare_phase_stripe_uncertainty.md): SHA256 `8f60e0c5e9cf95e01687bc4685b9bc634eb78a78963ade96a6bb5004f5628220`.
+- [registration_trace_2617.md](registration_trace_2617.md): SHA256 `fc38bc4ccd187c2d4bf72e9ccadbb283bf5f69fa777c5b3085de8cf4f1a3969c`.
+- [native_exact_all_clock_deformed_weyl_holonomy_and_frame_growth.md](native_exact_all_clock_deformed_weyl_holonomy_and_frame_growth.md): SHA256 `ff4dcfdc7c8655ab6e7a71b1dc0fd1002903470a00ade957a8b2c767537bc73a`.
+- [native_uniform_all_periodic_center_scattering_trace_bridge.md](native_uniform_all_periodic_center_scattering_trace_bridge.md): SHA256 `1f0ac9b837d08a5a45713e1931ab80d7fb8454b1759ac8eb94052f25a104ed09`.
+- [native_fast_fixed_winding_holonomy_flatness_and_multiplicativity.md](native_fast_fixed_winding_holonomy_flatness_and_multiplicativity.md): SHA256 `81400a4538307d3de6fc3b711b7cc427568dc9987e0c028a533fdddb5bf51743`.
+- [native_scalar_free_dual_holonomy_coordinate_dictionary.md](native_scalar_free_dual_holonomy_coordinate_dictionary.md): SHA256 `6f79c90db72ce1d4a6fe386593fd81df8749b8d7029d3ef067fc03692763439f`.
+- [native_one_sided_boosted_digit_library_access.md](native_one_sided_boosted_digit_library_access.md): SHA256 `74d30afcc1b2d4a277622b7d8bc3913035fb04a6243f9fb828055dffdc1179d3`.
+- [fixed_kick_uniform_trace_bound.md](fixed_kick_uniform_trace_bound.md): SHA256 `6617622fa390938539a9cd4e86fce35d8949a55a6ddb5d9bb22ff63fdc51497b`.
+- [odd_trace_and_algebraic_rigidity.md](../spectral_research/proofs/research_continuation_2026_10_20/odd_trace_and_algebraic_rigidity.md): SHA256 `ec642c6527ba0de1a6cc916172962f7a16345872b36a7f7188cab0d61949d73f`.
+- [exact_amplitude.md](../spectral_research/proofs/research_continuation_2026_10_20/exact_amplitude.md): SHA256 `491b18729aca4a2d36fd26463fe8c573d67883abcc515e70a3ddb057f7cd6db8`.
+- [gaussian_cocycle_and_modulus.md](../spectral_research/proofs/research_continuation_2026_10_20/gaussian_cocycle_and_modulus.md): SHA256 `96822adf0d1511b736a6a758395a647e3da5e7610e63850d32f63dd5834548bb`.
+- [physical_native_corrected_prequantum_bridge.md](physical_native_corrected_prequantum_bridge.md): SHA256 `04603021ce98b993302c9eefa7ae7907b41869e7eaf74c185ab8796190892bd1`.
+- [native_dual_bloch_holonomy_cross_spectral_multiplicity.md](native_dual_bloch_holonomy_cross_spectral_multiplicity.md): SHA256 `c62bcc10be616fd8c8d184cdcddc1c8f9762719bee706d3ff374567f85edb177`.
+- [native-hard-monitor-logarithmic-pressure-rank-law.md](native-hard-monitor-logarithmic-pressure-rank-law.md): SHA256 `a6c99634ee1f3a48cfa1a6f5e97d0db8a487b52fe219d8dd5a498f5c671a3937`.
+- [native-hard-monitor-supercritical-collision-pressure-lower.md](native-hard-monitor-supercritical-collision-pressure-lower.md): SHA256 `ea92f26a0207f94dfee3b9f55c1719ca29e05770b0f09765c795accc1f02c55e`.
+- [native_holonomy_subcritical_multiplicativity_and_critical_curvature.md](native_holonomy_subcritical_multiplicativity_and_critical_curvature.md): SHA256 `533631ed85ce6a2fa07563ff4d5a025de32e19109c0fa73fb0eb29fe37e181b3`.
+- [native_half_density_winding_reciprocal_barrier.md](native_half_density_winding_reciprocal_barrier.md): SHA256 `2b1abbeed9d6bf24c03fab5addc7ba18ebb63a2ad1c5eca1d4cb5b5eb50037bd`.
+- [physical_affine_normalizer_partner_suppression_20261202.md](physical_affine_normalizer_partner_suppression_20261202.md): SHA256 `1f87701c1872c050f04209ee4e4b7dc63266ceef94ef5760ad3be3abf4752c3b`.
+- [physical_arithmetic_radical_suppression_20261204.md](physical_arithmetic_radical_suppression_20261204.md): SHA256 `b08ba877c0bc1fb1e6d3c64b006e2f1358e06b768225006bd2fa71059cee6c19`.
+- [weighted_periodic_equidistribution.md](weighted_periodic_equidistribution.md): SHA256 `fcd2a0e67ef02b74faf31d8712c89a81f13269eea6779c44ff06b7976475ed60`.
+- [registration_trace_2124.md](registration_trace_2124.md): SHA256 `60b77f6a3a630f4e2d34a0916206c6f4c1ee8c10f9b04a872cd3888d4a0896bc`.
+- [native_sharp_winding_rectangle_scalar_moment_ladder_and_superquadratic_packing.md](native_sharp_winding_rectangle_scalar_moment_ladder_and_superquadratic_packing.md): SHA256 `6b1d2c85f66e49deedc19b5398c23384b498343a503e745937c82c60ae71db43`.
+- [physical_local_holonomy_winding_high_moment_ladder.md](physical_local_holonomy_winding_high_moment_ladder.md): SHA256 `f6ebb98c3ced010c416a26c05b1a4e67351681dded08d28cd6fba6179833bd09`.
+- [physical_near_full_entropy_compatible_code_scalar_moment_ladder.md](physical_near_full_entropy_compatible_code_scalar_moment_ladder.md): SHA256 `d6c163927f9e69a914b082784ab7945402fdd352441e50ac10545191d7ca69a3`.
+- [registration_trace_2481.md](registration_trace_2481.md): SHA256 `12ec7c5479ac7f00472a8010955c75be45079b06a62deaa28eb49cc216b03991`.
+- [native_fixed_difference_prequantum_coherent_cross_echo_long_clock_decay.md](native_fixed_difference_prequantum_coherent_cross_echo_long_clock_decay.md): SHA256 `fcd09f39ff2a940509e89522c44faee4212ac285e9f2ddf8e7cea599b7824644`.
+- [native_fixed_difference_coherent_echo_logarithmic_uniform_long_clock_rate_locator_corrected.md](native_fixed_difference_coherent_echo_logarithmic_uniform_long_clock_rate_locator_corrected.md): SHA256 `9a71a313443248ba02a6cc7be83f4c3a9eb86251b02f94b713d3ffd56e57e2d5`.
+- [native_exact_positive_gaussian_relative_weyl_mark.md](native_exact_positive_gaussian_relative_weyl_mark.md): SHA256 `751d94876f99a5f2d421701659cd1f9fad9c39b139d8d371370693b869764274`.
+- [native_exact_signed_difference_level_coproduct_and_bell_erasure.md](native_exact_signed_difference_level_coproduct_and_bell_erasure.md): SHA256 `97c4e97d4dd7c8bd73b03f78105aca2b7c1117c684bab9a397dfef99516d8e68`.
+- [registration_trace_2618.md](registration_trace_2618.md): SHA256 `326a88f5a39938091e7486b659a4bb8eacbb32056379e5ddf9f445f8916ffd5f`.
+- [native_sharp_broad_nonlinear_difference_near_planck_survival.md](native_sharp_broad_nonlinear_difference_near_planck_survival.md): SHA256 `f6d0548502c2cee4d76df7591e910c24192c6a8f3a6a4b81637a09706c9712da`.
+- [native_exact_noncommutative_log_hyperbolic_survival.md](native_exact_noncommutative_log_hyperbolic_survival.md): SHA256 `1faef8b04609f7bf573f5454238bc1e52ed7d9016d377832f8db5c42824c70c2`.
+- [registration_trace_2619.md](registration_trace_2619.md): SHA256 `67e078bd9aabc3f6bb9c1597136df58154a495cbb0284880503d6c799beae123`.
+- [native_static_half_clock_spectral_minimum_and_rank_bound.md](native_static_half_clock_spectral_minimum_and_rank_bound.md): SHA256 `551c8cf6479d4f044fbf74c0d987dde1c445c5e07121c34974c34a3673a4a37b`.
+- [native_half_clock_true_hs_survival_and_signed_holonomy_insertion.md](native_half_clock_true_hs_survival_and_signed_holonomy_insertion.md): SHA256 `a16ca1207c1749fc5b0f81b291a307d0663044d1d89324a0ff2426f5f5d53496`.
+
+See the [independently reviewed packet](../../evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/README.md).

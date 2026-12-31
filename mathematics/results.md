@@ -1,5 +1,18 @@
 # Theorem families and their limits
 
+## 2026-12-31: Native exact holonomy access, true HS signed insertion and chiral index/short block
+
+**BGS-TRACE-2617 (proved):** [Exact native deformed Weyl and relative scattering transport, near-inverse-dimension fixed-winding multiplication and ordered polynomial mixed-sign digit access](../mathematics/fixed-map/registration_trace_2617.md). Exact literal scalar-free native deformed Weyl all-clock routing and ordinary frame obstruction, arbitrary-base leaf transport with uniform Lipschitz/tails and exact linear periodic-center balanced trace bridge (not identification with nonlinear physical roots or fixed fibre). Near-inverse-dimension fast fixed-label multiplication ε_N=O(polylog N N^-b_*), b_*>.99 via true homogeneous commutator propagation and common-date relative derivative, exact dual/deck coordinate dictionary. Common boost plus descending bounded-digit word gives every fixed polynomial-size genuine mixed-sign library on actual near-Floquet vector/true moving trajectories, including negative windings in identical factor order, not inverse growing label substitution. No paired design, full mixed gap, signed trace cancellation or J2.
+
+**BGS-TRACE-2618 (proved):** [Exact sharp native nonlinear broad difference localization and summed noncommutative real-logarithm hyperbolic defect over true Heisenberg trajectories](../mathematics/fixed-map/registration_trace_2618.md). Literal N=41^n true static/moving broad two-tape compression with genuine orthogonal loss. Exact reducing spectral separator and coherent intertwining first-exit control nonlinear physical differences to almost Planck on Heisenberg clocks, plus exact real-log recurrence without growing symbol floor under actual fast ε_N from TRACE2617. Summed fixed-axis squared defect ≤C(D+h(λ^-2J+ε_N²+N^-2b)), J∼log N achieves O(D)+o(1) forward/reverse, and actual ordered true mixed digit access transfers to full polynomial library. No claim of complementary mixed norm gap, complete signed half-clock deletion or J2.
+
+**BGS-TRACE-2619 (proved):** [Actual static half-clock spectral near-mode count, true Frobenius survival and no-cost signed insertion of the genuine mixed holonomy walk](../mathematics/fixed-map/registration_trace_2619.md). Literal N=41^n static true unmarked signed half-clock on all-traceless pair K, S. Actual Schur algebraic near-peripheral count O(N^{2-c_*}) with genuine correlated scalar moment ladder TRACE2124 and signed common boost; smooth-weight spectral minimum, no silent smooth tent substitution. True forward/reverse Frobenius squared survival O(N^{2-c_*}) by three-block trajectory contraction, independent of eigenvector conditioning. Signed insertion of B^m=(I+Re A)^m/2^m exact lazy true mixed holonomy walk costs O(m N^{1-c_*}polylog), hence o(N) per compact clock for m≤N^{c_*/2} and canonical normalized o(1). Inserted signed trace itself not evaluated; no o(N) absolute count or full native J2.
+
+**BGS-TRACE-2620 (proved):** [Actual deep soft core in sharp native aperture, opposite-sign flux, exact chiral index boundary and genuine growing short signed soft-block replacement](../mathematics/fixed-map/registration_trace_2620.md). Actual literal deep holonomy core positive R leaks into original mask or ± clock transports by O(η_N), one-step opposite sign Sylvester flux O(η_N(1+s^-1)), true separate soft transfer geometric one-sided endpoints without h-linear error. Exact anti-swap index d=N²−1 guarantees joint near-null scale sqrt(η_N) but does not imply those vectors survive K. Genuine short block L=R_P K R_P replaces ℓ consecutive dates inside original signed Tr(SK^h) with error O(ℓ^{5/2} N^{1-c_*}polylog), o(N) for ℓ≤N^{c_*/4}; central one-sided cutoff and ordered corner gain only at explicit scale, no all-date replacement. Original sign cancellation on index sector, full J2 and BGS remain open.
+
+Independent reviews: [evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231](../evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/README.md).
+
+
 ## 2026-12-31: Full arbitrary-density weak Lévy semigroup and joint relaxation, scalar dynamics and retrospective
 
 **BGS-TRACE-2614 (proved):** [Exact central cot-level microscopic Lévy flow, real-shift resolvent and pointwise scalar sine-mixture relaxation with extended raw low-band slope conservation](../mathematics/fixed-map/registration_trace_2614.md). Actual auxiliary finite central cot-level Lévy Markov flow constructed by symmetric truncation and compact-group characters. Unique dimension-first scalar one-ratio fixed-age evolution under exact real-shift resolvent, Abel/Cesaro large-age means and dimension-uniform broad entropy transport. Independent positive Gaussian real-shift with radial half derivative strengthens scalar relaxation to pointwise original component-density Sine-mixture including lost intensity and vacuum. Exact finite quadratic production yields extended raw low-band slope B(t)=B(0) for every fixed microscopic Lévy time (also dimension-first ηt(η)→0; bounded ηt preserves finiteness), even infinite B. No full weak law inferred from scalar ratios, no native initial B/density/stationarity, no pair UI or J2.
@@ -2124,7 +2137,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2553 registered claims: 2482 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2557 registered claims: 2486 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -2291,7 +2304,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (2443 claims)
+### TRACE family (2447 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -4738,5 +4751,9 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2614` | **PROVED** | Exact central cot-level microscopic Lévy flow, real-shift resolvent and pointwise scalar sine-mixture relaxation with extended raw low-band slope conservation |
 | `BGS-TRACE-2615` | **PROVED** | Full strongly weak-continuous fixed-microscopic Lévy semigroup on all stationary finite-mean laws and full late/joint sine-mixture relaxation via invariant escaped tags |
 | `BGS-TRACE-2616` | **PROVED** | Uniform time analyticity and one-ratio-only exact positive-time retrospective injectivity for the microscopic central Lévy flow |
+| `BGS-TRACE-2617` | **PROVED** | Exact native deformed Weyl and relative scattering transport, near-inverse-dimension fixed-winding multiplication and ordered polynomial mixed-sign digit access |
+| `BGS-TRACE-2618` | **PROVED** | Exact sharp native nonlinear broad difference localization and summed noncommutative real-logarithm hyperbolic defect over true Heisenberg trajectories |
+| `BGS-TRACE-2619` | **PROVED** | Actual static half-clock spectral near-mode count, true Frobenius survival and no-cost signed insertion of the genuine mixed holonomy walk |
+| `BGS-TRACE-2620` | **PROVED** | Actual deep soft core in sharp native aperture, opposite-sign flux, exact chiral index boundary and genuine growing short signed soft-block replacement |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

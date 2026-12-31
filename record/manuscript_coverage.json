@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "f96d0bccd829956ae70e650d23f0c03c57c78a15c99316ee1a6f3f6d4ef4973a",
+  "registry_sha256": "fdf063b52fbf1e437c6b84b7618a3264b47d768d227efce64320762d025576cb",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -150,6 +150,7 @@
     "manuscript/unified_sections/grothendieck_rankone_trotter_mixture_2609_2611.tex",
     "manuscript/unified_sections/grothendieck_levy_harmonic_compact_clocks_2612_2613.tex",
     "manuscript/unified_sections/grothendieck_full_levy_dynamics_2614_2616.tex",
+    "manuscript/unified_sections/grothendieck_native_holonomy_hs_chiral_2617_2620.tex",
     "manuscript/unified_sections/november_fixed_map_continuation.tex",
     "manuscript/unified_sections/fixed_map_symmetry_crossover_coercivity.tex",
     "manuscript/unified_sections/actual_path_theorems.tex",
@@ -217,15 +218,15 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 2553,
-    "claim_sources": 2312,
-    "claims_with_prose_locator": 2414,
+    "claims": 2557,
+    "claim_sources": 2316,
+    "claims_with_prose_locator": 2418,
     "claims_with_primary_source_breadcrumb": 747,
     "claims_with_editorial_locator": 56,
-    "claims_with_either_locator": 2553,
+    "claims_with_either_locator": 2557,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 3709,
-    "topic_paths_without_direct_registered_claim": 1408
+    "maintained_topic_paths": 3724,
+    "topic_paths_without_direct_registered_claim": 1419
   },
   "claims": [
     {
@@ -119392,6 +119393,252 @@
       ],
       "registered_boundary": "Uniform finite real-time analyticity of complete one-ratio scalar signed wedge at fixed separated positive radial margins, and exact dimension-first scalar flow injectivity: equality of all one-ratio data at one positive time implies equality of initial one-ratio data. Uses separate one-complex-variable margins and exact PDE/time analytic derivative bounds, not uniform total signed variation. Hence same-density Sine-mixture scalar statistics at a fixed positive time force them already at the original weak limit, conditional on that scalar premise. No full weak-law retrospective injectivity, higher correlations, pair UI or J2; no inference actual native positive-time statistics.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2617",
+      "state": "proved",
+      "title": "Exact native deformed Weyl and relative scattering transport, near-inverse-dimension fixed-winding multiplication and ordered polynomial mixed-sign digit access",
+      "source": "mathematics/fixed-map/registration_trace_2617.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_native_holonomy_hs_chiral_2617_2620.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_native_holonomy_hs_chiral_2617_2620.tex",
+          "line": 6
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-113",
+        "BGS-TRACE-765",
+        "BGS-TRACE-1253",
+        "BGS-TRACE-1290",
+        "BGS-TRACE-1551",
+        "BGS-TRACE-1820",
+        "BGS-TRACE-1921",
+        "BGS-TRACE-2124",
+        "BGS-TRACE-2481"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/MANIFEST.json",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/finite_replay.json",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/canonical_render.json",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/README.md",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/verifier_adaptations.json",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/adverse_replay.json",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-fast-holonomy-1-NativeDeformedWeylHolonomyFinite.lean.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-fast-holonomy-1-finite.json.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-fast-holonomy-1-guards.json.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-fast-holonomy-1-lean.log.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-fast-holonomy-1-manifest-working.json.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-fast-holonomy-1-manifest.json",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-fast-holonomy-1-native_exact_all_clock_deformed_weyl_holonomy_and_frame_growth.md.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-fast-holonomy-1-root_exact_deformed_weyl_holonomy_audit.md.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-fast-holonomy-1-verify_native_deformed_weyl_holonomy.py.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-fast-holonomy-2-PeriodicCenterRelativeTransportFinite.lean.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-fast-holonomy-2-PeriodicCenterRelativeTransportFinite.log.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-fast-holonomy-2-finite.json.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-fast-holonomy-2-independent_periodic_center_transport_audit.md.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-fast-holonomy-2-manifest.json",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-fast-holonomy-2-native_uniform_all_periodic_center_scattering_trace_bridge.md.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-fast-holonomy-2-periodic-fresh.json.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-fast-holonomy-2-verify_periodic_center_scattering.py.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-fast-holonomy-3-NativeFastHolonomyDigitAccessFinite.lean.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-fast-holonomy-3-finite.json.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-fast-holonomy-3-independent_combined_log_digit_audit.md.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-fast-holonomy-3-lean.log.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-fast-holonomy-3-manifest.json",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-fast-holonomy-3-manifest.json.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-fast-holonomy-3-native_fast_fixed_winding_holonomy_flatness_and_multiplicativity.md.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-fast-holonomy-3-native_one_sided_boosted_digit_library_access.md.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-fast-holonomy-3-native_scalar_free_dual_holonomy_coordinate_dictionary.md.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-fast-holonomy-3-root_fast_flatness_audit.md.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-fast-holonomy-3-verify_fast_holonomy_digit_access.py.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/reviews/native-fast-holonomy-independent_combined_log_digit_audit.md",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/reviews/native-fast-holonomy-independent_periodic_center_transport_audit.md",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/reviews/native-fast-holonomy-root_exact_deformed_weyl_holonomy_audit.md",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/reviews/native-fast-holonomy-root_fast_flatness_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_groth_native_fast_holonomy_verify_native_deformed_weyl_holonomy.py",
+        "computations/verification/verify_groth_native_fast_holonomy_verify_periodic_center_scattering.py",
+        "computations/verification/verify_groth_native_fast_holonomy_verify_fast_holonomy_digit_access.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeDeformedWeylHolonomyFinite.lean",
+        "formalization/Bgs/PeriodicCenterRelativeTransportFinite.lean",
+        "formalization/Bgs/NativeFastHolonomyDigitAccessFinite.lean"
+      ],
+      "registered_boundary": "Exact literal scalar-free native deformed Weyl all-clock routing and ordinary frame obstruction, arbitrary-base leaf transport with uniform Lipschitz/tails and exact linear periodic-center balanced trace bridge (not identification with nonlinear physical roots or fixed fibre). Near-inverse-dimension fast fixed-label multiplication ε_N=O(polylog N N^-b_*), b_*>.99 via true homogeneous commutator propagation and common-date relative derivative, exact dual/deck coordinate dictionary. Common boost plus descending bounded-digit word gives every fixed polynomial-size genuine mixed-sign library on actual near-Floquet vector/true moving trajectories, including negative windings in identical factor order, not inverse growing label substitution. No paired design, full mixed gap, signed trace cancellation or J2.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2618",
+      "state": "proved",
+      "title": "Exact sharp native nonlinear broad difference localization and summed noncommutative real-logarithm hyperbolic defect over true Heisenberg trajectories",
+      "source": "mathematics/fixed-map/registration_trace_2618.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_native_holonomy_hs_chiral_2617_2620.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_native_holonomy_hs_chiral_2617_2620.tex",
+          "line": 237
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1290",
+        "BGS-TRACE-1551",
+        "BGS-TRACE-1972",
+        "BGS-TRACE-1974",
+        "BGS-TRACE-2617"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/MANIFEST.json",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/finite_replay.json",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/canonical_render.json",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/README.md",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/verifier_adaptations.json",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/adverse_replay.json",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-true-log-survival-1-SpectralLogSurvivalFinite.lean.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-true-log-survival-1-SpectralLogSurvivalFinite.log.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-true-log-survival-1-independent_combined_log_digit_audit.md.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-true-log-survival-1-manifest.json",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-true-log-survival-1-manifest.json.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-true-log-survival-1-native_exact_noncommutative_log_hyperbolic_survival.md.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-true-log-survival-1-native_sharp_broad_nonlinear_difference_near_planck_survival.md.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-true-log-survival-1-root_first_exit_audit.md.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-true-log-survival-1-spectral-log-fresh.log.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-true-log-survival-1-verify_spectral_log_separation.py.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/reviews/native-true-log-survival-independent_combined_log_digit_audit.md",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/reviews/native-true-log-survival-root_first_exit_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_groth_native_true_log_survival_verify_spectral_log_separation.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/SpectralLogSurvivalFinite.lean"
+      ],
+      "registered_boundary": "Literal N=41^n true static/moving broad two-tape compression with genuine orthogonal loss. Exact reducing spectral separator and coherent intertwining first-exit control nonlinear physical differences to almost Planck on Heisenberg clocks, plus exact real-log recurrence without growing symbol floor under actual fast ε_N from TRACE2617. Summed fixed-axis squared defect ≤C(D+h(λ^-2J+ε_N²+N^-2b)), J∼log N achieves O(D)+o(1) forward/reverse, and actual ordered true mixed digit access transfers to full polynomial library. No claim of complementary mixed norm gap, complete signed half-clock deletion or J2.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2619",
+      "state": "proved",
+      "title": "Actual static half-clock spectral near-mode count, true Frobenius survival and no-cost signed insertion of the genuine mixed holonomy walk",
+      "source": "mathematics/fixed-map/registration_trace_2619.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_native_holonomy_hs_chiral_2617_2620.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_native_holonomy_hs_chiral_2617_2620.tex",
+          "line": 333
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1972",
+        "BGS-TRACE-1974",
+        "BGS-TRACE-2124",
+        "BGS-TRACE-2617",
+        "BGS-TRACE-2618"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/MANIFEST.json",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/finite_replay.json",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/canonical_render.json",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/README.md",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/verifier_adaptations.json",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/adverse_replay.json",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-hs-insertion-1-StaticHalfClockRankFinite.lean.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-hs-insertion-1-finite.json.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-hs-insertion-1-lean.log.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-hs-insertion-1-manifest.json",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-hs-insertion-1-manifest.json.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-hs-insertion-1-native_static_half_clock_spectral_minimum_and_rank_bound.md.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-hs-insertion-1-verify_static_half_clock_spectral_count.py.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-hs-insertion-2-HsSignedInsertionFinite.lean.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-hs-insertion-2-finite.json.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-hs-insertion-2-independent_static_rank_hs_core_and_short_block_audit.md.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-hs-insertion-2-lean.log.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-hs-insertion-2-manifest.json",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-hs-insertion-2-manifest.json.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-hs-insertion-2-native_half_clock_true_hs_survival_and_signed_holonomy_insertion.md.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-hs-insertion-2-verify_hs_signed_insertion.py.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/reviews/native-hs-insertion-independent_static_rank_hs_core_and_short_block_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_groth_native_hs_insertion_verify_static_half_clock_spectral_count.py",
+        "computations/verification/verify_groth_native_hs_insertion_verify_hs_signed_insertion.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/StaticHalfClockRankFinite.lean",
+        "formalization/Bgs/HsSignedInsertionFinite.lean"
+      ],
+      "registered_boundary": "Literal N=41^n static true unmarked signed half-clock on all-traceless pair K, S. Actual Schur algebraic near-peripheral count O(N^{2-c_*}) with genuine correlated scalar moment ladder TRACE2124 and signed common boost; smooth-weight spectral minimum, no silent smooth tent substitution. True forward/reverse Frobenius squared survival O(N^{2-c_*}) by three-block trajectory contraction, independent of eigenvector conditioning. Signed insertion of B^m=(I+Re A)^m/2^m exact lazy true mixed holonomy walk costs O(m N^{1-c_*}polylog), hence o(N) per compact clock for m≤N^{c_*/2} and canonical normalized o(1). Inserted signed trace itself not evaluated; no o(N) absolute count or full native J2.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2620",
+      "state": "proved",
+      "title": "Actual deep soft core in sharp native aperture, opposite-sign flux, exact chiral index boundary and genuine growing short signed soft-block replacement",
+      "source": "mathematics/fixed-map/registration_trace_2620.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_native_holonomy_hs_chiral_2617_2620.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_native_holonomy_hs_chiral_2617_2620.tex",
+          "line": 464
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1290",
+        "BGS-TRACE-1551",
+        "BGS-TRACE-1972",
+        "BGS-TRACE-1974",
+        "BGS-TRACE-2617",
+        "BGS-TRACE-2618",
+        "BGS-TRACE-2619"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/MANIFEST.json",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/finite_replay.json",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/canonical_render.json",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/README.md",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/verifier_adaptations.json",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/adverse_replay.json",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-soft-chiral-block-1-AntiSwapFluxFinite.lean.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-soft-chiral-block-1-finite.json.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-soft-chiral-block-1-independent_static_rank_hs_core_and_short_block_audit.md.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-soft-chiral-block-1-lean.log.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-soft-chiral-block-1-manifest.json",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-soft-chiral-block-1-manifest.json.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-soft-chiral-block-1-native_short_soft_block_signed_insertion.md.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-soft-chiral-block-1-native_true_soft_core_signed_flux_and_chiral_index_boundary.md.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/originals/native-soft-chiral-block-1-verify_soft_core_and_short_block.py.txt",
+        "evidence/research/grothendieck_native_holonomy_hs_chiral_2617_2620_20261231/reviews/native-soft-chiral-block-independent_static_rank_hs_core_and_short_block_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_groth_native_soft_chiral_block_verify_soft_core_and_short_block.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/AntiSwapFluxFinite.lean"
+      ],
+      "registered_boundary": "Actual literal deep holonomy core positive R leaks into original mask or ± clock transports by O(η_N), one-step opposite sign Sylvester flux O(η_N(1+s^-1)), true separate soft transfer geometric one-sided endpoints without h-linear error. Exact anti-swap index d=N²−1 guarantees joint near-null scale sqrt(η_N) but does not imply those vectors survive K. Genuine short block L=R_P K R_P replaces ℓ consecutive dates inside original signed Tr(SK^h) with error O(ℓ^{5/2} N^{1-c_*}polylog), o(N) for ℓ≤N^{c_*/4}; central one-sided cutoff and ordered corner gain only at explicit scale, no all-date replacement. Original sign cancellation on index sector, full J2 and BGS remain open.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -127426,6 +127673,13 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/native_exact_all_clock_deformed_weyl_holonomy_and_frame_growth.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_exact_all_clock_no_weyl_mark_deletion.md",
       "topics": [
         "fixed-map"
@@ -127497,6 +127751,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1429"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_exact_noncommutative_log_hyperbolic_survival.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_exact_occupation_positional_weighted_partition_volterra_contraction.md",
@@ -127816,6 +128077,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1050"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_fast_fixed_winding_holonomy_flatness_and_multiplicativity.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_filtered_colored_nonlinear_microscopic_cluster_anticrowding.md",
@@ -129367,6 +129635,13 @@
     },
     {
       "source": "mathematics/fixed-map/native_half_clock_sharp_adjacency_temporal_anchor_deletion.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_half_clock_true_hs_survival_and_signed_holonomy_insertion.md",
       "topics": [
         "fixed-map"
       ],
@@ -131298,6 +131573,13 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/native_one_sided_boosted_digit_library_access.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_one_step_displacement_marginal_l2_flatness.md",
       "topics": [
         "fixed-map"
@@ -132871,6 +133153,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_scalar_free_dual_holonomy_coordinate_dictionary.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_scalar_residue_phase_volume_prefactor.md",
       "topics": [
         "fixed-map"
@@ -133045,6 +133334,13 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/native_sharp_broad_nonlinear_difference_near_planck_survival.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_sharp_critical_all_impulse_cyclic_sewing_decoder.md",
       "topics": [
         "fixed-map"
@@ -133197,6 +133493,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-2039"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_short_soft_block_signed_insertion.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_short_trace_fejer_capacity_rigidity_and_mesoscopic_bragg.md",
@@ -133759,6 +134062,13 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/native_static_half_clock_spectral_minimum_and_rank_bound.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_static_microscopic_energy_permutation_pair_gap.md",
       "topics": [
         "fixed-map"
@@ -134298,6 +134608,13 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/native_true_soft_core_signed_flux_and_chiral_index_boundary.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_true_unitary_quenched_gabor_transport.md",
       "topics": [
         "fixed-map"
@@ -134696,6 +135013,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1407"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_uniform_all_periodic_center_scattering_trace_bridge.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_uniform_broad_trace_delay_and_static_microscopic_pencil.md",
@@ -147917,6 +148241,42 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-2616"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2617.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2617"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2618.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2618"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2619.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2619"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2620.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2620"
       ]
     },
     {

@@ -1,0 +1,49 @@
+[
+  {
+    "bad": "deck",
+    "returncode": 1,
+    "diagnostic": "RuntimeError: wrong ordinary deck conjugation sign"
+  },
+  {
+    "bad": "adjoint",
+    "returncode": 1,
+    "diagnostic": "RuntimeError: false all-clock holonomy routing"
+  },
+  {
+    "bad": "shift",
+    "returncode": 1,
+    "diagnostic": "RuntimeError: wrong actual fixed point shifted derivative"
+  },
+  {
+    "flags": [
+      "-O"
+    ],
+    "env": {},
+    "returncode": 1,
+    "diagnostic": "RuntimeError: Run without -O/-OO/PYTHONOPTIMIZE."
+  },
+  {
+    "flags": [
+      "-OO"
+    ],
+    "env": {},
+    "returncode": 1,
+    "diagnostic": "RuntimeError: Run without -O/-OO/PYTHONOPTIMIZE."
+  },
+  {
+    "flags": [],
+    "env": {
+      "PYTHONOPTIMIZE": "1"
+    },
+    "returncode": 1,
+    "diagnostic": "RuntimeError: Run without -O/-OO/PYTHONOPTIMIZE."
+  },
+  {
+    "flags": [],
+    "env": {
+      "PYTHONOPTIMIZE": "2"
+    },
+    "returncode": 1,
+    "diagnostic": "RuntimeError: Run without -O/-OO/PYTHONOPTIMIZE."
+  }
+]
