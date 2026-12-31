@@ -1,0 +1,228 @@
+% Exact fermionic Pauli saturation and Fisher variational proof; finite kernels only.
+\begingroup\sloppy\setlength{\emergencystretch}{5em}
+\newcommand{\GrothPauliSaturationDisplay}[2]{\par\begingroup\smallskip\noindent\makebox[\linewidth][c]{\sbox0{\(\displaystyle #1\)}\ifdim\wd0>.91\linewidth\resizebox{.91\linewidth}{!}{\usebox0}\else\usebox0\fi\hspace{.5em}#2}\par\smallskip\endgroup}
+
+% exact source f385cf0218b69ca89b66587b549e3a6c4741ef7abb284be3aea62802744fb4e7
+\noindent\textbf{BGS-TRACE-2621.} \BgsSource{mathematics/fixed-map/pauli_saturation_local_law.md}{Proof source.}\par
+\subsection{Local universality under vanishing fermionic excitation density}
+
+\textbf{Status:} general theorem, not an assertion of the native BGS eigenangle law. This extension of the near-saturation idea prompted by §§54--56 of the supplied cumulative research manuscript allows arbitrary correlated mixed fermionic states, particles outside the reference subspace, a noncommuting local probe, and no local occupation moments beyond the mean.
+
+\subsubsection{1. Dimension-free comparison of counting functionals}
+
+Let H be a separable complex Hilbert space, P a finite-rank orthogonal projection of rank d, Q=I\ensuremath{\mathord{-}}P, and \ensuremath{\rho} a density operator on the antisymmetric n-particle space. Its one-particle matrix \ensuremath{\gamma} is normalized by Tr \ensuremath{\gamma}=n and 0\ensuremath{\le}\ensuremath{\gamma}\ensuremath{\le}I. For any positive contraction T on H write
+
+L\ensuremath{\rho}(T) = Tr \ensuremath{\rho} \ensuremath{\wedge}\^{}n(I\ensuremath{\mathord{-}}T),\\
+LP(T) = det\_PH(I\_PH\ensuremath{\mathord{-}}PTP\textbar\_PH).
+
+Define the nonnegative local particle and hole costs
+
+a = Tr(\ensuremath{\gamma} Q T Q), b = Tr((P\ensuremath{\mathord{-}}P\ensuremath{\gamma}P)T).
+
+\textbf{Theorem 1.} For all such inputs,
+
+\textbar L\ensuremath{\rho}(T)\ensuremath{\mathord{-}}LP(T)\textbar{} \ensuremath{\le} 2\ensuremath{\surd}a+b. (1)
+
+There is no rank factor. More precisely, for T\textsubscript{0}=PTP,
+
+0 \ensuremath{\le} L\ensuremath{\rho}(T\textsubscript{0})\ensuremath{\mathord{-}}LP(T) \ensuremath{\le} b,\\
+\textbar L\ensuremath{\rho}(T)\ensuremath{\mathord{-}}L\ensuremath{\rho}(T\textsubscript{0})\textbar{} \ensuremath{\le} 2\ensuremath{\surd}a. (2)
+
+\paragraph{Remove external excitations without estimating higher moments}
+
+Regard \ensuremath{\rho} as supported in the antisymmetric subspace of H\^{}\{\ensuremath{\otimes}n\}. Put D\_t=P+tQ, K\_t=D\_t T D\_t, 0\ensuremath{\le}t\ensuremath{\le}1. Then 0\ensuremath{\le}K\_t\ensuremath{\le}I. The polynomial F(t)=Tr \ensuremath{\rho} (I\ensuremath{\mathord{-}}K\_t)\^{}\{\ensuremath{\otimes}n\} satisfies
+
+\ensuremath{\mathord{-}}F\textquotesingle(t) = \ensuremath{\sum}\_j Tr \ensuremath{\rho} (QT D\_t+D\_t T Q)\_j R\_j,\\
+R\_j = \ensuremath{\prod}\_\{i\ensuremath{\ne}j\}(I\ensuremath{\mathord{-}}K\_t)\_i.
+
+The subscript denotes the tensor slot; R\_j commutes with operators on j. Hilbert--Schmidt Cauchy--Schwarz for T\^{}\{1/2\}\_j Q\_j R\_j\^{}\{1/2\}\ensuremath{\rho}\^{}\{1/2\} and T\^{}\{1/2\}\_j D\_\{t,j\} R\_j\^{}\{1/2\}\ensuremath{\rho}\^{}\{1/2\}, also across j, yields
+
+\textbar F\textquotesingle(t)\textbar{} \ensuremath{\le} 2 {[}\ensuremath{\sum}\_j Tr \ensuremath{\rho} (QTQ)\_j R\_j{]}\^{}\{1/2\}\\
+{[}\ensuremath{\sum}\_j Tr \ensuremath{\rho} (K\_t)\_j R\_j{]}\^{}\{1/2\}.
+
+The first sum is \ensuremath{\le}a since 0\ensuremath{\le}R\_j\ensuremath{\le}I. The second is \ensuremath{\le}1 \textbf{as an operator inequality}: for fixed commuting slot contractions K\_\{t,j\}, the sum is the exactly-one-success term in the expansion of \ensuremath{\prod}\_j(K\_\{t,j\}+I\ensuremath{\mathord{-}}K\_\{t,j\})=I. Every term is nonnegative. Integration on {[}0,1{]} proves the second estimate of (2). The bound does not require the state to commute with P or with T, nor any local second moment.
+
+\paragraph{Remove internal holes by the Pauli principle}
+
+Diagonalize T\textsubscript{0} on PH, with eigenvalues t\_i\ensuremath{\in}{[}0,1{]} and \ensuremath{\lambda}\_i=1\ensuremath{\mathord{-}}t\_i, i=1,\ldots,d.~On QH the operator I\ensuremath{\mathord{-}}T\textsubscript{0} is identity. In the corresponding fermionic occupation basis on PH, each occupied subset J contributes \ensuremath{\prod}\_\{i\ensuremath{\in}J\}\ensuremath{\lambda}\_i; no assumption on diagonal form of \ensuremath{\rho} is needed because the observable is diagonal in this decomposition (the remaining Q factor acts as identity). Each subset is counted with its positive occupation probability, so
+
+0 \ensuremath{\le} \ensuremath{\prod}\_\{i\ensuremath{\in}J\}\ensuremath{\lambda}\_i\ensuremath{\mathord{-}}\ensuremath{\prod}\_\{i=1\}\^{}\{d\}\ensuremath{\lambda}\_i\\
+= \ensuremath{\prod}\_\{i\ensuremath{\in}J\}\ensuremath{\lambda}\_i(1\ensuremath{\mathord{-}}\ensuremath{\prod}\_\{i\ensuremath{\notin}J\}(1\ensuremath{\mathord{-}}t\_i)) \ensuremath{\le} \ensuremath{\sum}\_\{i\ensuremath{\notin}J\}t\_i.
+
+The expectation on the right is \ensuremath{\sum}\_i t\_i(1\ensuremath{\mathord{-}}\ensuremath{\langle}e\_i,\ensuremath{\gamma}e\_i\ensuremath{\rangle})=b. This proves (2) and (1). For n=0 the same argument works with empty products and the derivative sum zero. Infinite H is harmless: finite rank P, bounded operators, trace-class \ensuremath{\rho} and \ensuremath{\gamma}; the differentiated tensor expression is a finite polynomial in bounded operators.
+
+\subsubsection{2. Arbitrary correlated states near a filled Fourier sea}
+
+On the circle of length N, H=L\textsuperscript{2}(R/NZ,dx). Let P\_N project onto d\_N consecutive normalized plane waves e\^{}\{2\ensuremath{\pi}ikx/N\}/\ensuremath{\surd}N, with d\_N/N\ensuremath{\to}1, and let \ensuremath{\rho}\_N be ANY density on \ensuremath{\wedge}\^{}\{n\_N\}H with n\_N/N\ensuremath{\to}1. Define
+
+r\_out,N = Tr \ensuremath{\gamma}\_N Q\_N,\\
+r\_hole,N = d\_N\ensuremath{\mathord{-}}Tr \ensuremath{\gamma}\_N P\_N.
+
+These are nonnegative, and r\_hole\ensuremath{\mathord{-}}r\_out=d\_N\ensuremath{\mathord{-}}n\_N. Assume r\_out/N\ensuremath{\to}0 (equivalently r\_hole/N\ensuremath{\to}0). Measure positions in \ensuremath{\rho}\_N, translate by one independent uniform common origin X, and lift periodically to R. For every fixed f\ensuremath{\ge}0 continuous compactly supported, put v=1\ensuremath{\mathord{-}}e\^{}\{-f\}. For N exceeding the support diameter, its shifted periodic lift v\_X defines T\_X=M\_\{v\_X\}. Uniform translation gives exactly
+
+E\_X T\_X = N\^{}\{-1\}(\ensuremath{\int}\_R v) I,
+
+so Jensen applied to (1) yields
+
+\textbar E\_\{X,\ensuremath{\rho}\_N\} exp(\ensuremath{\mathord{-}}\ensuremath{\langle}f,\ensuremath{\xi}\_N\ensuremath{\rangle}) \ensuremath{\mathord{-}} LP\_N(M\_v)\textbar{}\\
+\ensuremath{\le} 2\ensuremath{\surd}{[}(r\_out,N/N)\ensuremath{\int}v{]} + (r\_hole,N/N)\ensuremath{\int}v. (3)
+
+The determinant is unchanged by translation because P\_N commutes with translations. The filled sea is a projection DPP. Its kernel after a harmless gauge multiplication is
+
+K\_N(x,y)=sin(\ensuremath{\pi} d\_N(x\ensuremath{\mathord{-}}y)/N)/(N sin(\ensuremath{\pi}(x\ensuremath{\mathord{-}}y)/N))\\
+\ensuremath{\to} sin(\ensuremath{\pi}(x\ensuremath{\mathord{-}}y))/(\ensuremath{\pi}(x\ensuremath{\mathord{-}}y))
+
+locally uniformly, including the diagonal, by d\_N/N\ensuremath{\to}1. The Fredholm expansion converges to the sine determinant by Hadamard, with term majorant (2\ensuremath{\int}v)\^{}k/k! for large N. Tightness uses the common-root intensity n\_N/N. Laplace functionals characterize the local law. \textbf{Therefore all these arbitrary states have weak Sine\textsubscript{2} limit.} No restriction on the dimension of QH, or the energy of the external particles.
+
+Equation (3) is a genuinely local comparison from one-body excitation density, despite arbitrary many-body entanglement. More generally (1) proves convergence to any projection determinantal limit whenever the two local costs vanish for the probes, including a nonuniform reference projection.
+
+\subsubsection{3. Strong moment version within a nearly filled hard band}
+
+If \ensuremath{\gamma}\_N Q\_N=0, positivity implies \ensuremath{\rho}\_N is supported in \ensuremath{\wedge}\^{}\{n\_N\}PH (since expectation of the positive outside number is zero). For bounded f\ensuremath{\ge}0 with compact support and z\ensuremath{\ge}0, T'=M\_\{e\^{}\{zf\}\ensuremath{\mathord{-}}1\}\ensuremath{\ge}0 and the position moment generating function is the expectation of \ensuremath{\wedge}\^{}\{n\_N\}(I+PT'P). Diagonalizing the compression as above, all products now have factors \ensuremath{\lambda}\_i\ensuremath{\ge}1. For each J,
+
+0 \ensuremath{\le} \ensuremath{\prod}\_\{i=1\}\^{}d \ensuremath{\lambda}\_i\ensuremath{\mathord{-}}\ensuremath{\prod}\_\{i\ensuremath{\in}J\}\ensuremath{\lambda}\_i\\
+\ensuremath{\le} \ensuremath{\prod}\_i \ensuremath{\lambda}\_i \ensuremath{\sum}\_\{i\ensuremath{\notin}J\}(\ensuremath{\lambda}\_i\ensuremath{\mathord{-}}1).
+
+Here \ensuremath{\prod}\_i \ensuremath{\lambda}\_i\ensuremath{\le}exp Tr(PT'P)=exp((d\_N/N)\ensuremath{\int}(e\^{}\{zf\}\ensuremath{\mathord{-}}1)) independently of N. After origin averaging the difference is bounded by that constant times (r\_hole/N)\ensuremath{\int}(e\^{}\{zf\}\ensuremath{\mathord{-}}1). In particular all fixed local counts admit bounded exponential moments of every linear order, uniformly in N, so all local mixed moments converge to Sine\textsubscript{2}; approximate interval indicators using the intensity and moment bounds. A positive external density is not required for failure of moments: o(N) arbitrarily concentrated external particles can create rare large clusters while preserving (3).
+
+\subsubsection{4. Native interface and limits of the claim}
+
+For a deterministic unitary matrix, its eigenangles with a common random origin are NOT automatically the position measurement of a near-filled Fourier sea. One must construct actual approximating fermionic states whose local Laplace functionals approach the deterministic spectrum AND whose excitation density is o(N), or prove equivalent local costs directly. The first requirement must be checked at the microscopic scale, not by global weak angle equidistribution. Narrow independent wavepackets can incur large external excitation density. Thus (3) supplies an explicit quantitative and model-independent mechanism of universality; no claim that its hypotheses already hold for the fixed BGS operator. The original signed J\textsubscript{2}/Half remain open. No uniform high-moment claim with external excitations alone.
+
+\subsubsection{5. Attribution and scope}
+
+The filled-sea DPP and its sine limit are classical; see F. D. Cunden et al., \emph{Free Fermions and the Classical Compact Groups}, J. Stat. Phys. (2019), doi:10.1007/s10955-018-2029-6, §2 (the projection DPP). The exterior-power expectation is standard. The compared quantity here is the explicit difference of counting Laplace functionals for a completely arbitrary correlated state, bounded only by the two one-body excitation costs. The key estimate is the noncommuting interpolation and exactly-one-hit operator inequality in §1. Priority of this particular bound is not asserted without a broader literature audit.
+
+\subsubsection{6. Sharp limitation of the external-particle exponent and certificates}
+
+The square-root scale in (1), without common-origin averaging or further assumptions, cannot be improved to O(a+b). Take n=d=1 in H=C\textsuperscript{2}, P=\textbar e\textsubscript{1}\ensuremath{\rangle}\ensuremath{\langle}e\textsubscript{1}\textbar, T=\textbar+\ensuremath{\rangle}\ensuremath{\langle}+\textbar{} with +=(e\textsubscript{1}+e\textsubscript{2})/\ensuremath{\surd}2, and \ensuremath{\psi}=\ensuremath{\surd}(1\ensuremath{\mathord{-}}\ensuremath{\varepsilon})e\textsubscript{1}+\ensuremath{\surd}\ensuremath{\varepsilon} e\textsubscript{2}. Then a=b=\ensuremath{\varepsilon}/2 and \textbar L\ensuremath{\rho}(T)\ensuremath{\mathord{-}}LP(T)\textbar=\ensuremath{\surd}(\ensuremath{\varepsilon}(1\ensuremath{\mathord{-}}\ensuremath{\varepsilon})). This is a genuine coherent cross term absent in a block-diagonal state.
+
+The independently designed finite replay check\_pauli\_saturation.py constructs compound matrices directly for arbitrary mixed and pure states at dimensions 2 through 7 (597 fixtures, including 273 simultaneously noncommuting state and probe cases). The hole, external and full comparison and centered finite-difference derivative estimates all passed; five adverse controls \ensuremath{\varepsilon}=10\textsuperscript{-}\textsuperscript{2},\ldots,10\textsuperscript{-}\textsuperscript{1}\textsuperscript{0} reject a linear bound by ratios 9.95 to 99999.99. Numerical margins at exact equalities are at floating-point roundoff. PauliSaturationFinite.lean proves six rational scalar witnesses, including the exactly-one-hit and union estimates by arbitrary-list induction; compiled by Lean 4.33.1 with only its three usual reported axioms (propext, Classical.choice, Quot.sound). This is not a formalization of the infinite-dimensional trace or of the local weak limit.
+
+
+% exact source c4bfdcf04ecfeff6cc442e1d446c4f66f06349e491d312de0fc58a1084427af2
+\noindent\textbf{Exact audited companion proof.} \BgsSource{mathematics/fixed-map/pauli_local_total_variation_and_fisher.md}{Proof source.}\par
+\subsection{Quantitative local total variation and Fisher saturation of the Fermi sea}
+
+This continues \nolinkurl{pauli_saturation_local_law.md}. It upgrades its comparison from Laplace functionals to local total variation for arbitrary mixed fermionic states, then gives a sharp kinetic variational criterion for general positive repulsive densities. No native BGS assumption is made. The independent general-relay worker derived and checked the TV upgrade; the reconciliation worker independently derived the optimal kinetic cost and ground-state transform.
+
+\subsubsection{1. Remove external particles in local total variation}
+
+Notation as in Theorem 1 of the companion, now H=L\textsuperscript{2}(M,dx) with M a standard Borel space, P of finite rank, and B a measurable bounded window. Set T=M\_\{1\_B\}, a=Tr \ensuremath{\gamma} Q T Q, c\textsubscript{0}=Tr \ensuremath{\gamma} P T P. Let \ensuremath{\xi} denote position measurement in \ensuremath{\rho} and \ensuremath{\xi}\_in that in the reduced fermionic state on PH after tracing out QH (allowing all particle numbers \ensuremath{\le}rank P). Then
+
+dTV(L(\ensuremath{\xi}\textbar B),L(\ensuremath{\xi}\_in\textbar B)) \ensuremath{\le} 2\ensuremath{\surd}(a c\textsubscript{0})+a. (TV1)
+
+Proof: fix finite disjoint partition B=\ensuremath{\sqcup}A\_l, T\_l=M\_\{1\_\{A\_l\}\}, T=\ensuremath{\sum}T\_l. For 0\ensuremath{\le}t\ensuremath{\le}1 define D\_t=P+tQ, local POVM E\_t(l)=D\_t T\_l D\_t for l\ensuremath{\ge}1 and E\_t(0)=I\ensuremath{\mathord{-}}D\_t T D\_t, where 0 is no detection. All effects are positive and sum I. For arbitrary labeled outcomes H:\{0,\ldots,m\}\^{}n\ensuremath{\to}{[}0,1{]},
+
+F\_H(t)=\ensuremath{\sum}\_y H(y)Tr \ensuremath{\rho} \ensuremath{\otimes}\_j E\_t(y\_j).
+
+Differentiate this polynomial. Each term, fixing slot j and remaining outcomes z, is
+
+\ensuremath{\sum}\_\{l\ensuremath{\ge}1\}(H(z,l)\ensuremath{\mathord{-}}H(z,0))Tr \ensuremath{\rho} (Q T\_lD\_t+D\_t T\_lQ)\_j R\_\{j,z\},\\
+R\_\{j,z\}=\ensuremath{\otimes}\_\{i\ensuremath{\ne}j\}E\_t(z\_i)\ensuremath{\ge}0.
+
+The scalar difference is bounded by one. Apply HS CS for T\_l\^{}\{1/2\} Q R\^{}\{1/2\}\ensuremath{\rho}\^{}\{1/2\} and T\_l\^{}\{1/2\} D\_t R\^{}\{1/2\}\ensuremath{\rho}\^{}\{1/2\} on slot j, followed by CS across j,l,z. Since \ensuremath{\sum}\_z R=I, \ensuremath{\sum}\_l T\_l=T and the one-body trace formula holds,
+
+\textbar F\textquotesingle\_H(t)\textbar{} \ensuremath{\le} 2\ensuremath{\surd}(a c\_t), c\_t=Tr\ensuremath{\gamma} D\_t T D\_t.
+
+By HS triangle \ensuremath{\surd}c\_t\ensuremath{\le}\ensuremath{\surd}c\textsubscript{0}+t\ensuremath{\surd}a. Integration gives (TV1) for every finite partition and every event. Refining partitions generate the Borel \ensuremath{\sigma}-algebra of B with isolated 0; density of the finite algebra in measure under the sum of endpoint laws gives the same bound for all measurable events. Mapping labeled outcomes to an unordered configuration decreases TV. At t=0 every nonzero effect is compressed by P, Q never registers. Under \ensuremath{\wedge}\^{}n H=\ensuremath{\oplus}\_m (\ensuremath{\wedge}\^{}m PH)\ensuremath{\otimes}(\ensuremath{\wedge}\^{}\{n\ensuremath{\mathord{-}}m\}QH), statistics are exactly those of the reduced particle-number-block-diagonal state on \ensuremath{\oplus}\_m\ensuremath{\wedge}\^{}m PH: verify first on products of generating variables for each finite partition, hence all its outcome probabilities. Its one-particle matrix is P\ensuremath{\gamma}P. This proves (TV1).
+
+\subsubsection{2. Compare the internal state with the full band in TV}
+
+Suppose the finite-rank P has bounded kernel diagonal K(x,x)\ensuremath{\le}\ensuremath{\beta} on B, with L=\textbar B\textbar\textless\ensuremath{\infty}. Define H\_h=P\ensuremath{\mathord{-}}P\ensuremath{\gamma}P\ensuremath{\ge}0 and b\_B=Tr H\_h M\_\{1\_B\}. Let \ensuremath{\xi}\_P be the filled-band projection DPP. Then
+
+dTV(L(\ensuremath{\xi}\_in\textbar B),L(\ensuremath{\xi}\_P\textbar B)) \ensuremath{\le} b\_B(1+2\ensuremath{\beta}L)e\^{}\{2\ensuremath{\beta}L\}. (TV2)
+
+Proof: let v\_j=P\ensuremath{\delta}\_\{x\_j\} denote the evaluation vector in PH (choose measurable representatives of a basis and work a.e.), V={[}v\textsubscript{1},\ldots,v\_k{]}, G=V*V. If the columns are linearly dependent, both kth factorial densities vanish at the tuple. Otherwise orthonormalize them. The CAR identity gives
+
+a*(v\textsubscript{1})\ldots a*(v\_k)a(v\_k)\ldots a(v\textsubscript{1}) = det G \ensuremath{\prod}\_\{i=1\}\^{}k n(u\_i),
+
+where \{u\_i\} is an orthonormal basis of span V and n(u\_i)=a*(u\_i)a(u\_i) are commuting projections. Thus the factorial density of any internal state is bounded above by det G, and the difference is bounded by a union bound of holes in the span:
+
+0 \ensuremath{\le} \ensuremath{\rho}\_\{k,P\}\ensuremath{\mathord{-}}\ensuremath{\rho}\_\{k,in\} \ensuremath{\le} det G Tr(H\_h \ensuremath{\Pi}\_spanV)\\
+= Tr(V*H\_h V adj G)\\
+\ensuremath{\le} k \ensuremath{\beta}\^{}\{k\ensuremath{\mathord{-}}1\} \ensuremath{\sum}\_j \ensuremath{\langle}v\_j,H\_h v\_j\ensuremath{\rangle}.
+
+Indeed adj G is PSD and each diagonal cofactor is \ensuremath{\le}\ensuremath{\beta}\^{}\{k\ensuremath{\mathord{-}}1\} by Hadamard, so its operator norm is at most k\ensuremath{\beta}\^{}\{k\ensuremath{\mathord{-}}1\}. The factorial density identity follows by the exterior-coordinate measurement formula, or by applying the annihilation operators to pure antisymmetric wavefunctions and then linearity for mixed states. Integrating over B\^{}k gives deficit \ensuremath{\le}k\textsuperscript{2} \ensuremath{\beta}\^{}\{k\ensuremath{\mathord{-}}1\} L\^{}\{k\ensuremath{\mathord{-}}1\} b\_B. Janossy densities (symmetric ordered convention with 1/k! in the law) obey
+
+j\_k = \ensuremath{\sum}\_\{q\ensuremath{\ge}0\} (\ensuremath{\mathord{-}}1)\^{}q/q! \ensuremath{\int}\_\{B\^{}q\} \ensuremath{\rho}\_\{k+q\}.
+
+This follows from finite inclusion-exclusion, since each internal state and full band has at most rank P positions; the sums are finite for each fixed rank. Using triangle and summing the integrated density deficits, with 1/2 in the TV formula, yields
+
+dTV \ensuremath{\le} 1/2 \ensuremath{\sum}\_\{k,q\ensuremath{\ge}0,k+q\ensuremath{\ge}1\} {[}(k+q)\^{}2 \ensuremath{\beta}\^{}\{k+q\ensuremath{\mathord{-}}1\}L\^{}\{k+q\ensuremath{\mathord{-}}1\}b\_B{]}/(k!q!)\\
+= b\_B(1+2\ensuremath{\beta}L)e\^{}\{2\ensuremath{\beta}L\}.
+
+This proves (TV2), including k=0 Janossy probability. If \ensuremath{\beta}=0 the local law of either state is empty; if L=0 all terms vanish. No eigenvector distribution, independence or Wick factorization assumption on the correlated internal state.
+
+\subsubsection{3. Common-origin circle and Sine\textsubscript{2} in local TV}
+
+On the length-N circle use d consecutive Fourier modes, \ensuremath{\beta}=d/N, and translate by one independent uniform common origin as before. Let r\_out=Tr\ensuremath{\gamma}Q, r\_hole=d\ensuremath{\mathord{-}}Tr\ensuremath{\gamma}P. Average (TV1),(TV2), use c\textsubscript{0}\ensuremath{\le}\ensuremath{\beta}L and E a=Lr\_out/N, E b\_B=Lr\_hole/N. By convexity of TV under mixing and Jensen,
+
+dTV(L(\ensuremath{\xi}\_N\textbar B),L(\ensuremath{\xi}\_P\textbar B))\\
+\ensuremath{\le} 2L\ensuremath{\surd}(\ensuremath{\beta} r\_out/N)+L r\_out/N\\
++ (Lr\_hole/N)(1+2\ensuremath{\beta}L)e\^{}\{2\ensuremath{\beta}L\}. (TV3)
+
+This is uniform in all measurable local events. If d/N,n/N\ensuremath{\to}1 and r\_out/N\ensuremath{\to}0, every compact window thus converges in TV to the local CUE\_N approximant. The CUE\_N projection kernel converges locally uniformly after gauge to Sine\textsubscript{2} and its factorial densities are bounded by (2)\^{}k for large N. Janossy expansion and dominated convergence over k yield convergence in TV of these approximants to Sine\textsubscript{2} on every bounded window (the same absolute exponential majorant as above). Hence \textbf{arbitrary many-body states of vanishing excitation density converge to Sine\textsubscript{2} in local total variation}, a strengthening of weak convergence. The statement does not give high moments for arbitrary external excitations.
+
+\subsubsection{4. Sharp spectral cost and a Fisher variational criterion}
+
+Let N=2M+1 be odd, n=d=N, and P span modes k=\ensuremath{\mathord{-}}M,\ldots,M. The Laplacian ground energy on the antisymmetric N-particle space is
+
+E\textsubscript{0}=(2\ensuremath{\pi}/N)\^{}2 \ensuremath{\sum}\_\{k=\ensuremath{\mathord{-}}M\}\^{}\{M\} k\textsuperscript{2} = \ensuremath{\pi}\textsuperscript{2}(N\ensuremath{\mathord{-}}1/N)/3.
+
+For any state \ensuremath{\rho} of finite kinetic energy E=Tr \ensuremath{\gamma}(\ensuremath{\mathord{-}}\ensuremath{\partial}\textsuperscript{2}), set r=Tr\ensuremath{\gamma}Q=Tr(P\ensuremath{\mathord{-}}P\ensuremath{\gamma}P). The occupation numbers 0\ensuremath{\le}\ensuremath{\langle}k,\ensuremath{\gamma}k\ensuremath{\rangle}\ensuremath{\le}1 and trace N imply by rearranging independently the holes and added particles nearest to the occupied band that the minimum energy excess at integer r is obtained by removing the outermost interior modes and filling the nearest exterior modes. The jth excitation costs
+
+(4\ensuremath{\pi}\textsuperscript{2}/N\textsuperscript{2}){[}(M+ceil(j/2))\textsuperscript{2}\ensuremath{\mathord{-}}(M\ensuremath{\mathord{-}}floor((j\ensuremath{\mathord{-}}1)/2))\textsuperscript{2}{]}\\
+= (4\ensuremath{\pi}\textsuperscript{2}/N)(2ceil(j/2)\ensuremath{\mathord{-}}1), 1\ensuremath{\le}j\ensuremath{\le}N.
+
+The equality includes the final interior zero mode. The optimal cost at integer r is therefore (2\ensuremath{\pi}\textsuperscript{2}/N)(r\textsuperscript{2}+(r mod 2)), and at fractional r it is the piecewise-linear interpolation (fractional occupations may be realized by mixtures of the corresponding determinants). The cost is always \ensuremath{\ge}2\ensuremath{\pi}\textsuperscript{2}r\textsuperscript{2}/N. Thus
+
+r/N \ensuremath{\le} \ensuremath{\surd}{[}(E\ensuremath{\mathord{-}}E\textsubscript{0})/(2\ensuremath{\pi}\textsuperscript{2}N){]}. (K)
+
+In particular (TV3) gives local TV convergence to Sine\textsubscript{2} whenever E\ensuremath{\mathord{-}}E\textsubscript{0}=o(N), with explicit bound to CUE\_N of order O\_L((excess/N)\^{}\{1/4\}+(excess/N)\^{}\{1/2\}). No a priori stationarity of the state is required, beyond choosing the same random origin.
+
+Consider now any symmetric probability density P\_N on the N-fold circle, \ensuremath{\surd}P\_N\ensuremath{\in}H\textsuperscript{1} and with zero Sobolev traces on the coincidence diagonals. Multiplication by \ensuremath{\sigma}=\ensuremath{\prod}\_\{i\textless j\}sign sin(\ensuremath{\pi}(x\_i\ensuremath{\mathord{-}}x\_j)/N) yields an antisymmetric periodic H\textsuperscript{1} wavefunction: \ensuremath{\sigma} is periodic in each coordinate for odd N; on each chamber it is constant, and the zero traces allow gluing without a surface derivative. The squared modulus is the original density, and kinetic energy is E=\ensuremath{\int}\textbar\ensuremath{\nabla}\ensuremath{\surd}P\_N\textbar\textsuperscript{2}=\ensuremath{\tfrac14} ordinary Fisher information. Thus Fisher per particle asymptotic to 4\ensuremath{\pi}\textsuperscript{2}/3 forces TV Sine\textsubscript{2} for every such family, independently of any determinantal or band hypothesis.
+
+This kinetic condition also equals \textbf{relative Fisher information} against circular unitary ensemble density q\_N=\textbar \ensuremath{\psi}\textsubscript{0}\textbar\textsuperscript{2}, where \ensuremath{\psi}\textsubscript{0} is the normalized filled-sea determinant chosen real up to constant phase. On particle chambers set b\_j=\ensuremath{\partial}\_j log\textbar \ensuremath{\psi}\textsubscript{0}\textbar=(\ensuremath{\pi}/N)\ensuremath{\sum}\_\{i\ensuremath{\ne}j\}cot(\ensuremath{\pi}(x\_j\ensuremath{\mathord{-}}x\_i)/N). The ground-state transform gives exactly
+
+E\ensuremath{\mathord{-}}E\textsubscript{0} = \ensuremath{\sum}\_j \ensuremath{\int} \textbar\ensuremath{\partial}\_j\ensuremath{\surd}P\_N\ensuremath{\mathord{-}}b\_j\ensuremath{\surd}P\_N\textbar\textsuperscript{2}\\
+= (1/4) I(P\_N \textbar\textbar{} q\_N). (F)
+
+For smooth compactly supported chamber functions this follows by integration by parts and the ground eigenfunction equation, or the identities cot\textsuperscript{2}=csc\textsuperscript{2}\ensuremath{\mathord{-}}1 and cot a cot b+cot b cot c+cot c cot a=1 when a+b+c=0. Extend to H\textsuperscript{1} zero traces by chamber H\textsuperscript{1}\textsubscript{0} approximation and the one-dimensional Hardy inequality in each coordinate between coincidence nodes (for fixed N), which controls cot times the approximating difference in L\textsuperscript{2}. The relative score is defined on P\_N\textgreater0 with the integral form on the left giving the zero convention. The exact ground-state transform and fermionic energy are classical; the dimension-free local TV consequence from normalized excess is the point here. The original deterministic common-origin law has singular full density, so (F) cannot be asserted for it directly. One potential native route is a bona fide Dyson microscopic heat density at a fixed positive time and a proof that its relative Fisher per particle vanishes. The previously independently audited positive-fixed-microtime retrospective theorem would then transfer weak Sine\textsubscript{2} to the original spectrum. This premise is OPEN for the fixed symbol.
+
+\paragraph{Pair uniform integrability from kinetic energy, not just TV}
+
+Let I be a fixed interval of length L\ensuremath{\le}N. Condition on the coordinates outside I and exactly m inside; restricted to I\^{}m the wavefunction is antisymmetric in those m variables and in the Neumann H\textsuperscript{1} form domain. The lowest m single-particle Neumann eigenvalues are (\ensuremath{\pi} j/L)\textsuperscript{2}, j=0,\ldots,m\ensuremath{\mathord{-}}1. By the Pauli variational bound, integrating this conditional sector and summing all sectors gives
+
+E \ensuremath{\sum}\_\{i:x\_i\ensuremath{\in}I\} local kinetic density \ensuremath{\ge} \ensuremath{\pi}\textsuperscript{2}/(6L\textsuperscript{2}) E{[}Z(Z\ensuremath{\mathord{-}}1)(2Z\ensuremath{\mathord{-}}1){]},
+
+where Z is the position count of I; the left side means the integral of the squared coordinate derivatives over the configurations with x\_i\ensuremath{\in}I. For mixed states use linearity and finite energy. Averaging the common origin, the left side is (L/N)E. Hence
+
+E\_X{[}Z(Z\ensuremath{\mathord{-}}1)(2Z\ensuremath{\mathord{-}}1){]} \ensuremath{\le} 6L\textsuperscript{3} E/(\ensuremath{\pi}\textsuperscript{2} N). (M3)
+
+When E=O(N) this is a uniform third-moment bound for each fixed-window count (use Z\textsuperscript{3} \ensuremath{\le} C{[}Z(Z\ensuremath{\mathord{-}}1)(2Z\ensuremath{\mathord{-}}1)+Z{]} and the common-root first moment). Therefore kinetic saturation implies not only local TV but all compact second factorial moment convergence/UI\textsubscript{2}. Arbitrary small outside excitation density alone lacks this consequence. To use it for the deterministic unheated model's J\textsubscript{2}, an actual comparison transferring its pair moments would still be needed.
+
+A sharper third-order result uses the excess itself. In the kinetic setting h=\ensuremath{\mathord{-}}\ensuremath{\partial}\textsuperscript{2} commutes with P and Q, and E\_Q=Tr\ensuremath{\gamma} QhQ=E\ensuremath{\mathord{-}}E\textsubscript{0}+Tr(P\ensuremath{\mathord{-}}P\ensuremath{\gamma}P)h\ensuremath{\le}E\ensuremath{\mathord{-}}E\textsubscript{0}+\ensuremath{\pi}\textsuperscript{2}r=o(N). The reduced Q Fock state has expected number r=o(N) and energy E\_Q=o(N). The previous Neumann estimate applies sectorwise, and averaging the common origin gives E (Z\_Q)\_l=o(1) for l=1,2,3 (for l=2 use Z(Z\ensuremath{\mathord{-}}1)\ensuremath{\le}Z(Z\ensuremath{\mathord{-}}1)(2Z\ensuremath{\mathord{-}}1)).
+
+For j\ensuremath{\le}3 the full j-point factorial amplitude is a(x\_j)\ldots a(x\_1)\ensuremath{\rho}\^{}\{1/2\}; expand a=a\_P+a\_Q. CAR permits moving P fields to the left of Q fields, and \textbar\textbar a\_P(x)\textbar\textbar\ensuremath{\le}\ensuremath{\surd}\ensuremath{\beta}. The integrated squared HS norm on I\^{}j with common origin of every term with l\ensuremath{\ge}1 Q fields is bounded by (L\ensuremath{\beta})\^{}\{j\ensuremath{\mathord{-}}l\} E (Z\_Q)\_l=o(1), by the reduced Q factorial formula. For full rigor take finite P+Q\_R plane-wave cutoffs: j-fold annihilation amplitudes are sqrt((n)\_j) times the corresponding tensor projection on the first j coordinates of the pure wavefunction. These converge in integrated L\textsuperscript{2} on the full circle; mixed states are dominated by n\^{}j for each fixed N. Each mixed word separately converges by placing fixed P or Q\_R projections on those slots; the Q moments are bounded uniformly in the cutoff since r\_R\ensuremath{\le}r and E\_QR\ensuremath{\le}E\_Q. The all-P term has uniformly bounded squared norm and is measured in the internal reduced state; its integrated factorial moments converge by the pointwise deficit bound of §2. Triangle in integrated L\textsuperscript{2} thus gives convergence of full factorial integrals up through j=3. In particular compact third moments converge and are uniformly integrable. The controlling mechanism is kinetic energy in the external fermions, not just their number.
+
+No higher fixed-order moments are implied. For a prescribed j\textgreater3 choose r=floor(N\^{}a) with 1/j\textless a\textless1/3, replace r outer sea modes by r orthonormal packet modes from a common contiguous exterior Fourier block of D\ensuremath{\approx}rN integers beginning at M+1. Use normalized Dirichlet packet centers y\_s=sN/D, s=0,\ldots,r\ensuremath{\mathord{-}}1. They are exactly orthogonal by the D-root Fourier sum, entirely outside P; all centers in a bounded interval, each has mass 1\ensuremath{\mathord{-}}O(1/r) in an enlarged fixed interval by the Dirichlet kernel tail. Their total kinetic cost is O(r\textsuperscript{3})=o(N) and removal can only decrease the energy. The resulting Slater DPP satisfies the kinetic saturation premise and the weak Sine\textsubscript{2} conclusion. On a set of common origins of length bounded below the expected local count is \ensuremath{\ge}c r; Jensen therefore gives jth local count moment \ensuremath{\ge}c' r\^{}j/N\ensuremath{\to}\ensuremath{\infty}. This also supplies a sharp limitation on the strong moment conclusion.
+
+\paragraph{Necessary obstacle: globally tiny perturbations cannot realize this state}
+
+The construction of a band-saturated law close to the deterministic spectrum is nontrivial. Let \ensuremath{\theta} be any deterministic N-tuple on the length-N circle, and E\_\ensuremath{\delta} the event that the measured N positions can be injectively matched to a common translate of \ensuremath{\theta} with displacements \ensuremath{\le}\ensuremath{\delta}. In the exact sector with k inside a Fourier projection P of rank d, r=N\ensuremath{\mathord{-}}k outside, write the normalized antisymmetrization of \ensuremath{\Phi}\ensuremath{\in}\ensuremath{\wedge}\^{}k P\ensuremath{\otimes}\ensuremath{\wedge}\^{}r Q as a sum over the binomial(N,r) subsets of outside slots. Pointwise CS bounds its squared modulus by the sum of the corresponding \textbar \ensuremath{\Phi}\textbar\textsuperscript{2}. For one term, fix external coordinates and the first inside coordinate x\textsubscript{1}. The remaining k\ensuremath{\mathord{-}}1 internal variables lie in \ensuremath{\wedge}\^{}\{k\ensuremath{\mathord{-}}1\}P and the evaluation inequality bounds their squared modulus by the conditional squared norm times \ensuremath{\beta}\^{}\{k\ensuremath{\mathord{-}}1\}/(k\ensuremath{\mathord{-}}1)!, \ensuremath{\beta}=d/N. After selecting injectively k entries of \ensuremath{\theta}, common translation matching forces the other k\ensuremath{\mathord{-}}1 coordinates within radius 2\ensuremath{\delta} of x\textsubscript{1}+\ensuremath{\theta}\_\{i\_j\}\ensuremath{\mathord{-}}\ensuremath{\theta}\_\{i\textsubscript{1}\}. Each box has volume (4\ensuremath{\delta})\^{}\{k\ensuremath{\mathord{-}}1\}. The unconstrained x\textsubscript{1} and external coordinates integrate the conditional norm to one. Union over (N)\_k injections, and the sum over outside slots, gives
+
+Pr(E\_\ensuremath{\delta} \textbar{} exact k sector) \ensuremath{\le} k binom(N,r)\^{}2 (4\ensuremath{\beta}\ensuremath{\delta})\^{}\{k\ensuremath{\mathord{-}}1\}.
+
+This estimate is uniform over all normalized vectors in that sector. For the projection \ensuremath{\Pi} onto k\ensuremath{\ge}\ensuremath{\varepsilon}N, summing sectors by CS gives \textbar\textbar1\_\{E\_\ensuremath{\delta}\}\ensuremath{\Pi}\textbar\textbar\textsuperscript{2} \ensuremath{\le} N\textsuperscript{2}4\^{}N(4\ensuremath{\beta}\ensuremath{\delta})\^{}\{\ensuremath{\varepsilon}N\ensuremath{\mathord{-}}1\} if 4\ensuremath{\beta}\ensuremath{\delta}\textless1. Hence for any mixed \ensuremath{\rho},
+
+sqrt(Pr\_\ensuremath{\rho}(E\_\ensuremath{\delta})) \ensuremath{\le} \textbar\textbar1\_\{E\_\ensuremath{\delta}\}\ensuremath{\Pi}\textbar\textbar{} + sqrt(Tr \ensuremath{\rho}(I\ensuremath{\mathord{-}}\ensuremath{\Pi})).
+
+For \ensuremath{\delta}\_N\ensuremath{\to}0 and \ensuremath{\beta} bounded this forces the outside fraction to be at least \ensuremath{\alpha}(1\ensuremath{\mathord{-}}\ensuremath{\varepsilon})\ensuremath{\mathord{-}}o(1) if Pr(E\_\ensuremath{\delta})\ensuremath{\ge}\ensuremath{\alpha}\textgreater0. More strongly choose a centered Fourier band \ensuremath{\beta}\textasciitilde c/\ensuremath{\delta} with fixed c so small that 4c\textless exp(\ensuremath{\mathord{-}}3/\ensuremath{\varepsilon}); then the high-inside sector is exponentially suppressed uniformly in \ensuremath{\delta}, even superexponentially small \ensuremath{\delta}. The outside energy per particle is at least a constant times \ensuremath{\alpha}/\ensuremath{\delta}\textsuperscript{2}. In particular no near-ground Fisher construction can approximate a fixed deterministic spectrum by globally shrinking labeled perturbations with positive probability, even if its common-origin local law is already Sine\textsubscript{2}. The native connection must be statistical on finite windows, not globally close matching. This is a quantitative obstruction, not a disproof of BGS.
+
+\subsubsection{5. Independent finite checks}
+
+External TV: seed 20261230, ambient m=2..6, n=1..min(3,m), rank d=1..m\ensuremath{\mathord{-}}1, 4 cases each, random complex P/\ensuremath{\rho}; random partition into coordinate outcomes and no-detection. Antisymmetric isometry explicitly by signed permutations, all outcome probabilities by tensor products and traces; 176 cases, max excess 0. Internal adjugate: seed 20261231, d=2\ldots7,n=1\ldots d,k=1\ldots d, 5 independent random complex V each column norm\textsuperscript{2} \ensuremath{\beta}=.7; random mixed state rank \ensuremath{\le}4. Factorial density via signed annihilation matrices, \ensuremath{\gamma} by single-mode annihilations, adj G by cofactors. 695 cases, 112 near-dependent V, max excess 2.94e\ensuremath{\mathord{-}}16 (roundoff). These are independently reported by the general-relay worker, not a local replay log. Root compound-matrix void inversion replay: 116 external/internal TV/adjugate fixtures, maximum roundoff discrepancy 1.34e\ensuremath{\mathord{-}}15; exact kinetic integer costs 3600 and fractional chords 32400 PASS. Reconciliation worker independently reports 6935 exact Slater configurations, 3500 rational fractional excitation envelopes, 1096 rational cotangent identities with wrong-sign controls, and 36 exact Fourier ground-state transform fixtures. Lean 4.33.1 PauliTVKineticFinite.lean: seven bounded scalar witnesses compiled; only propext, Classical.choice, Quot.sound. These certificates do not formalize infinite-dimensional CAR, POVM, Sobolev, or Sine convergence. Native BGS remains open.
+
+
+\endgroup

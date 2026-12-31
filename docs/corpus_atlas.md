@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**3724 maintained proof notes; 10 topic views; 2557 core claim IDs.**
+**3727 maintained proof notes; 10 topic views; 2558 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 2486 |
+| proved | 2487 |
 | refuted | 1 |
 | verification-pending | 4 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 3522 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 3525 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -2061,6 +2061,8 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Finite-time mass transport for backward circular Dyson overcrowding](../mathematics/fixed-map/palm_sharp_backward_heat.md) | Consult proof and full ledger |
 | [A strictly subcubic squared-logarithmic rank for the actual Parry future-word transfer](../mathematics/fixed-map/parry-word-time-tapered-strict-subcubic-corollary.md) | Consult proof and full ledger |
 | [Universal mask band and the full interval spectral type of native Brownian pair memory](../mathematics/fixed-map/partial_memory_universal_band_and_broken_stick_spectral_type.md) | Consult proof and full ledger |
+| [Quantitative local total variation and Fisher saturation of the Fermi sea](../mathematics/fixed-map/pauli_local_total_variation_and_fisher.md) | Consult proof and full ledger |
+| [Local universality under vanishing fermionic excitation density](../mathematics/fixed-map/pauli_saturation_local_law.md) | Consult proof and full ledger |
 | [The Pell linear response is an endpoint effect to all algebraic orders](../mathematics/fixed-map/pell_boundary_jets_and_parity.md) | Consult proof and full ledger |
 | [The actual centered marked contact saturates the clustering factor on short Pell returns](../mathematics/fixed-map/pell_centered_mark_contact.md) | `BGS-TRACE-379` (proved) |
 | [Coupling scale and signed action-velocity profile of the second Pell return](../mathematics/fixed-map/pell_coupling_band_20261130.md) | Consult proof and full ledger |
@@ -3449,6 +3451,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [BGS-TRACE-2618: Exact sharp native nonlinear broad difference localization and summed noncommutative real-logarithm hyperbolic defect over true Heisenberg trajectories](../mathematics/fixed-map/registration_trace_2618.md) | `BGS-TRACE-2618` (proved) |
 | [BGS-TRACE-2619: Actual static half-clock spectral near-mode count, true Frobenius survival and no-cost signed insertion of the genuine mixed holonomy walk](../mathematics/fixed-map/registration_trace_2619.md) | `BGS-TRACE-2619` (proved) |
 | [BGS-TRACE-2620: Actual deep soft core in sharp native aperture, opposite-sign flux, exact chiral index boundary and genuine growing short signed soft-block replacement](../mathematics/fixed-map/registration_trace_2620.md) | `BGS-TRACE-2620` (proved) |
+| [BGS-TRACE-2621: Dimension-free fermionic particle-hole comparison, local total-variation universality and sharp kinetic Fisher saturation](../mathematics/fixed-map/registration_trace_2621.md) | `BGS-TRACE-2621` (proved) |
 | [Finite-jet interpolation at the literal map: all prescribed short trace data can survive](../mathematics/fixed-map/relative_primitive_actions_preserve_native_jets_20261211.md) | `BGS-TRACE-493` (proved) |
 | [Residual-125 packets and uniform second-order splitting](../mathematics/fixed-map/residual125_uniform_splitting.md) | Consult proof and full ledger |
 | [Residual-25 affine-return discriminator](../mathematics/fixed-map/residual25_affine_dictionary.md) | Consult proof and full ledger |

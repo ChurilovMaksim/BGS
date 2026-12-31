@@ -1,5 +1,10 @@
 # Theorem families and their limits
 
+## 2026-12-31: General Pauli saturation mechanism
+
+**BGS-TRACE-2621 (proved at stated scope):** [Dimension-free fermionic particle-hole comparison, local total-variation universality and sharp kinetic Fisher saturation](../mathematics/fixed-map/registration_trace_2621.md). General arbitrary correlated mixed fermionic states: noncommuting local Laplace and total-variation comparison from only one-body outside-particle and internal-hole costs, near-filled plane-wave sea gives common-origin local Sine2 in total variation. Hard band gives all local moments. Sharp kinetic excitation cost and relative Fisher saturation imply weak/local-TV and compact pair and third moments; higher moments can fail by rare external packets. Globally shrinking matching of a deterministic spectrum cannot realize such a near-ground state. No construction for the frozen BGS spectral law or proof of J2/Half.
+
+
 ## 2026-12-31: Native exact holonomy access, true HS signed insertion and chiral index/short block
 
 **BGS-TRACE-2617 (proved):** [Exact native deformed Weyl and relative scattering transport, near-inverse-dimension fixed-winding multiplication and ordered polynomial mixed-sign digit access](../mathematics/fixed-map/registration_trace_2617.md). Exact literal scalar-free native deformed Weyl all-clock routing and ordinary frame obstruction, arbitrary-base leaf transport with uniform Lipschitz/tails and exact linear periodic-center balanced trace bridge (not identification with nonlinear physical roots or fixed fibre). Near-inverse-dimension fast fixed-label multiplication ε_N=O(polylog N N^-b_*), b_*>.99 via true homogeneous commutator propagation and common-date relative derivative, exact dual/deck coordinate dictionary. Common boost plus descending bounded-digit word gives every fixed polynomial-size genuine mixed-sign library on actual near-Floquet vector/true moving trajectories, including negative windings in identical factor order, not inverse growing label substitution. No paired design, full mixed gap, signed trace cancellation or J2.
@@ -2137,7 +2142,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2557 registered claims: 2486 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2558 registered claims: 2487 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -2304,7 +2309,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (2447 claims)
+### TRACE family (2448 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -4755,5 +4760,6 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2618` | **PROVED** | Exact sharp native nonlinear broad difference localization and summed noncommutative real-logarithm hyperbolic defect over true Heisenberg trajectories |
 | `BGS-TRACE-2619` | **PROVED** | Actual static half-clock spectral near-mode count, true Frobenius survival and no-cost signed insertion of the genuine mixed holonomy walk |
 | `BGS-TRACE-2620` | **PROVED** | Actual deep soft core in sharp native aperture, opposite-sign flux, exact chiral index boundary and genuine growing short signed soft-block replacement |
+| `BGS-TRACE-2621` | **PROVED** | Dimension-free fermionic particle-hole comparison, local total-variation universality and sharp kinetic Fisher saturation |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

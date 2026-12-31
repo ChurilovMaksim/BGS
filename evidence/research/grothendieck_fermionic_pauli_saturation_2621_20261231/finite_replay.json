@@ -1,0 +1,114 @@
+{
+  "scope": "Fresh exact original and maintained replays; repeated outputs match; optimizer refusals; bounded Lean warnings-as-errors. Finite, not analytic proof.",
+  "claim": "BGS-TRACE-2621",
+  "runs": [
+    {
+      "mode": "positive-normal",
+      "sha256": "4bf8df9ae6b1e1162bef8ada06ad667c4770ecc8f794299779b7c533b00dfa1b",
+      "path": "computations/verification/verify_groth_fermionic_pauli_saturation.py",
+      "returncode": 0,
+      "status": "PASS",
+      "stdout": "adverse eps 0.01 ratio to linear 9.949874371066203\nadverse eps 0.0001 ratio to linear 99.99499987499382\nadverse eps 1e-06 ratio to linear 999.999499999793\nadverse eps 1e-08 ratio to linear 9999.999950005556\nadverse eps 1e-10 ratio to linear 99999.99999510401\nPASS 597 arbitrary states, noncommuting 273\nmin margins external/hole/full/derivative -2.0719212804987567e-17 -3.0531133177191805e-16 -1.6653345369377348e-16 1.4576300439615055e-16\nTV PASS cases 116 min ext/int/adj -6.092284203127257e-16 -7.982313716588444e-16 -1.3322676295501894e-15\nkinetic exact PASS integer 3600 fractional 32400\n{'integer_Slater_enumeration': 6935, 'fractional_optimal_envelopes': 3500, 'exact_cotangent_identity': 1096, 'wrong_sign_rejected': 1096, 'exact_Fourier_Fisher_identity': 36}\n",
+      "stderr": ""
+    },
+    {
+      "mode": "positive-repeat",
+      "sha256": "4bf8df9ae6b1e1162bef8ada06ad667c4770ecc8f794299779b7c533b00dfa1b",
+      "path": "computations/verification/verify_groth_fermionic_pauli_saturation.py",
+      "returncode": 0,
+      "status": "PASS",
+      "stdout": "adverse eps 0.01 ratio to linear 9.949874371066203\nadverse eps 0.0001 ratio to linear 99.99499987499382\nadverse eps 1e-06 ratio to linear 999.999499999793\nadverse eps 1e-08 ratio to linear 9999.999950005556\nadverse eps 1e-10 ratio to linear 99999.99999510401\nPASS 597 arbitrary states, noncommuting 273\nmin margins external/hole/full/derivative -2.0719212804987567e-17 -3.0531133177191805e-16 -1.6653345369377348e-16 1.4576300439615055e-16\nTV PASS cases 116 min ext/int/adj -6.092284203127257e-16 -7.982313716588444e-16 -1.3322676295501894e-15\nkinetic exact PASS integer 3600 fractional 32400\n{'integer_Slater_enumeration': 6935, 'fractional_optimal_envelopes': 3500, 'exact_cotangent_identity': 1096, 'wrong_sign_rejected': 1096, 'exact_Fourier_Fisher_identity': 36}\n",
+      "stderr": ""
+    },
+    {
+      "mode": "original-tv-and-pauli",
+      "sha256": "835a4af914bff27aa621df88478bbe63c4be275dee88b4eedf9a2f8082bcdf9f",
+      "path": "check_pauli_tv_kinetic.py",
+      "returncode": 0,
+      "status": "PASS",
+      "stdout": "adverse eps 0.01 ratio to linear 9.949874371066203\nadverse eps 0.0001 ratio to linear 99.99499987499382\nadverse eps 1e-06 ratio to linear 999.999499999793\nadverse eps 1e-08 ratio to linear 9999.999950005556\nadverse eps 1e-10 ratio to linear 99999.99999510401\nPASS 597 arbitrary states, noncommuting 273\nmin margins external/hole/full/derivative -2.0719212804987567e-17 -3.0531133177191805e-16 -1.6653345369377348e-16 1.4576300439615055e-16\nTV PASS cases 116 min ext/int/adj -6.092284203127257e-16 -7.982313716588444e-16 -1.3322676295501894e-15\nkinetic exact PASS integer 3600 fractional 32400\n",
+      "stderr": ""
+    },
+    {
+      "mode": "original-exact-fisher",
+      "sha256": "c7235ff1f8767f6083004502fc2260b4b84f5dfe50f4eecd34aa77bc1b5cdd6e",
+      "path": "check_pauli_fisher_independent.py",
+      "returncode": 0,
+      "status": "PASS",
+      "stdout": "{'integer_Slater_enumeration': 6935, 'fractional_optimal_envelopes': 3500, 'exact_cotangent_identity': 1096, 'wrong_sign_rejected': 1096, 'exact_Fourier_Fisher_identity': 36}\n",
+      "stderr": ""
+    },
+    {
+      "mode": "optimizer-refusal--O",
+      "sha256": "4bf8df9ae6b1e1162bef8ada06ad667c4770ecc8f794299779b7c533b00dfa1b",
+      "path": "computations/verification/verify_groth_fermionic_pauli_saturation.py",
+      "returncode": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/2405303300ef/pauli-main-2621/computations/verification/verify_groth_fermionic_pauli_saturation.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "mode": "optimizer-refusal--OO",
+      "sha256": "4bf8df9ae6b1e1162bef8ada06ad667c4770ecc8f794299779b7c533b00dfa1b",
+      "path": "computations/verification/verify_groth_fermionic_pauli_saturation.py",
+      "returncode": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/2405303300ef/pauli-main-2621/computations/verification/verify_groth_fermionic_pauli_saturation.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "mode": "optimizer-refusal-env1",
+      "sha256": "4bf8df9ae6b1e1162bef8ada06ad667c4770ecc8f794299779b7c533b00dfa1b",
+      "path": "computations/verification/verify_groth_fermionic_pauli_saturation.py",
+      "returncode": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/2405303300ef/pauli-main-2621/computations/verification/verify_groth_fermionic_pauli_saturation.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "mode": "optimizer-refusal-env2",
+      "sha256": "4bf8df9ae6b1e1162bef8ada06ad667c4770ecc8f794299779b7c533b00dfa1b",
+      "path": "computations/verification/verify_groth_fermionic_pauli_saturation.py",
+      "returncode": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/2405303300ef/pauli-main-2621/computations/verification/verify_groth_fermionic_pauli_saturation.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "mode": "lean-warning-error",
+      "sha256": "5146834abcfe4d4735ac0a38bd92942ba23dd0fd9f9305c0044b75a14d20c524",
+      "path": "formalization/Bgs/PauliSaturationFinite.lean",
+      "returncode": 0,
+      "status": "PASS",
+      "stdout": "'Bgs.PauliSaturationFinite.stepDefect' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.PauliSaturationFinite.oneHitStep' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.PauliSaturationFinite.lossIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.PauliSaturationFinite.unionStep' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.PauliSaturationFinite.hitBounds' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.PauliSaturationFinite.lossBound' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "mode": "lean-warning-error",
+      "sha256": "f7bae2c08b99f48534a4d7b6fd74461f77bd776c33bb6f3116980b9850851f7a",
+      "path": "formalization/Bgs/PauliTVKineticFinite.lean",
+      "returncode": 0,
+      "status": "PASS",
+      "stdout": "'Bgs.PauliTVKineticFinite.oddShell' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.PauliTVKineticFinite.evenCost' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.PauliTVKineticFinite.oddCost' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.PauliTVKineticFinite.convexChord' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.PauliTVKineticFinite.chargeDifference' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.PauliTVKineticFinite.midpointIntegralAlgebra' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.PauliTVKineticFinite.shellInduction' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "mode": "adverse-coherent-linear-defect",
+      "sha256": "204511a82dd5b367d4664440916766b9a68bd28ddd8337d87fda5caf32c20d72",
+      "path": "coherent-linear-defect.py",
+      "returncode": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/2405303300ef/pauli-integration/tmp69bvet21/coherent-linear-defect.py\", line 99, in <module>\n    raise RuntimeError('original finite predicate failed at line 63')\nRuntimeError: original finite predicate failed at line 63\n"
+    },
+    {
+      "mode": "adverse-wrong-cot-sign",
+      "sha256": "bd3c060513d1e6690f649aab2e71514078d8b5ec967d7cbc3187bd151f38b705",
+      "path": "wrong-cot-sign.py",
+      "returncode": 1,
+      "status": "PASS",
+      "stdout": "adverse eps 0.01 ratio to linear 9.949874371066203\nadverse eps 0.0001 ratio to linear 99.99499987499382\nadverse eps 1e-06 ratio to linear 999.999499999793\nadverse eps 1e-08 ratio to linear 9999.999950005556\nadverse eps 1e-10 ratio to linear 99999.99999510401\nPASS 597 arbitrary states, noncommuting 273\nmin margins external/hole/full/derivative -2.0719212804987567e-17 -3.0531133177191805e-16 -1.6653345369377348e-16 1.4576300439615055e-16\nTV PASS cases 116 min ext/int/adj -6.092284203127257e-16 -7.982313716588444e-16 -1.3322676295501894e-15\nkinetic exact PASS integer 3600 fractional 32400\n",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/2405303300ef/pauli-integration/tmp69bvet21/wrong-cot-sign.py\", line 240, in <module>\n    raise RuntimeError('original finite predicate failed at line 168')\nRuntimeError: original finite predicate failed at line 168\n"
+    }
+  ]
+}

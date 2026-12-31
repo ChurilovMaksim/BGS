@@ -404,6 +404,7 @@ def audit_recent_frontier(claims: dict[str, dict]) -> None:
     groth_levy_compact_2613_numbers = None
     groth_full_levy_2616_numbers = None
     groth_native_hs_2620_numbers = None
+    groth_pauli_2621_numbers = None
     neumann_aperture_2565_numbers = None
     groth_fixed_echo_heat_numbers = None
     groth_retrospective_numbers = None
@@ -979,6 +980,12 @@ def audit_recent_frontier(claims: dict[str, dict]) -> None:
                 groth_native_hs_2620_numbers=winding_w6_anchors(ROOT,'manuscript/unified_sections/grothendieck_full_levy_dynamics_2614_2616.tex','manuscript/unified_sections/grothendieck_native_holonomy_hs_chiral_2617_2620.tex')
             if 'manuscript/unified_sections/grothendieck_native_holonomy_hs_chiral_2617_2620.tex' not in row['manuscript'] or i not in groth_native_hs_2620_numbers:
                 fail(f'{cid}: native holonomy HS chiral chapter lacks its own inline anchor')
+            continue
+        if i == 2621:
+            if groth_pauli_2621_numbers is None:
+                groth_pauli_2621_numbers=winding_w6_anchors(ROOT,'manuscript/unified_sections/grothendieck_native_holonomy_hs_chiral_2617_2620.tex','manuscript/unified_sections/grothendieck_fermionic_pauli_saturation_2621.tex')
+            if 'manuscript/unified_sections/grothendieck_fermionic_pauli_saturation_2621.tex' not in row['manuscript'] or i not in groth_pauli_2621_numbers:
+                fail(f'{cid}: fermionic Pauli saturation chapter lacks its own inline anchor')
             continue
         if i >= FRONTIER_START and (FRONTIER_TEX not in row["manuscript"] or i not in numbers):
             fail(f"{cid}: proved recent frontier claim lacks an inline manuscript anchor")

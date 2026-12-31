@@ -254,6 +254,7 @@ HILBERT_STANDALONE_CHECKS = frozenset({
 # Keep this explicit: other top-level programs may be library fragments or heavy
 # generators and must not enter default CI solely from lexical heuristics.
 REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
+    'verify_groth_fermionic_pauli_saturation',
     'verify_groth_native_fast_holonomy_verify_fast_holonomy_digit_access',
     'verify_groth_native_fast_holonomy_verify_native_deformed_weyl_holonomy',
     'verify_groth_native_fast_holonomy_verify_periodic_center_scattering',

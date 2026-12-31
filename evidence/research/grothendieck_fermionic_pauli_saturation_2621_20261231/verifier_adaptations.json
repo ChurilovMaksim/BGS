@@ -1,0 +1,24 @@
+{
+  "scope": "Exact original programs preserved; concatenate in original execution order, remove same-directory import already executed, convert assertions into explicit errors and refuse optimization. No mathematical predicate changed.",
+  "originals": [
+    "evidence/research/grothendieck_fermionic_pauli_saturation_2621_20261231/originals/check_pauli_saturation.py.txt",
+    "evidence/research/grothendieck_fermionic_pauli_saturation_2621_20261231/originals/check_pauli_tv_kinetic.py.txt",
+    "evidence/research/grothendieck_fermionic_pauli_saturation_2621_20261231/originals/check_pauli_fisher_independent.py.txt"
+  ],
+  "original_sha256": [
+    "0c4b15e4ecc681c4f3afad8313f7a46e8dea2b02fa4731d49c477287be260e66",
+    "835a4af914bff27aa621df88478bbe63c4be275dee88b4eedf9a2f8082bcdf9f",
+    "c7235ff1f8767f6083004502fc2260b4b84f5dfe50f4eecd34aa77bc1b5cdd6e"
+  ],
+  "removed_import": "from check_pauli_saturation import basis, compound, gamma, lap, unitary, real\n",
+  "combined_sha256": "cc8669a306bd9ce2128e2dbf4e0af41dff364f60c7b476710b8e6f941f5e626b",
+  "assert_count": 19,
+  "maintained": "computations/verification/verify_groth_fermionic_pauli_saturation.py",
+  "maintained_sha256": "4bf8df9ae6b1e1162bef8ada06ad667c4770ecc8f794299779b7c533b00dfa1b",
+  "tv_rng_namespace_rename": {
+    "old": "rng",
+    "new": "rng_tv",
+    "count": 4,
+    "reason": "Preserve original second-module private PRNG; imported unitary helper continues using first-module PRNG."
+  }
+}

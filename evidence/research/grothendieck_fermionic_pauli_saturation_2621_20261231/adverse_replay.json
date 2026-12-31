@@ -1,0 +1,27 @@
+{
+  "scope": "Independent wrong-inequality and sign mutations intentionally rejected",
+  "results": [
+    {
+      "name": "coherent-linear-defect",
+      "original_sha256": "4bf8df9ae6b1e1162bef8ada06ad667c4770ecc8f794299779b7c533b00dfa1b",
+      "mutant_sha256": "204511a82dd5b367d4664440916766b9a68bd28ddd8337d87fda5caf32c20d72",
+      "returncode": 1,
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/2405303300ef/pauli-integration/tmp69bvet21/coherent-linear-defect.py\", line 99, in <module>\n    raise RuntimeError('original finite predicate failed at line 63')\nRuntimeError: original finite predicate failed at line 63\n",
+      "change": {
+        "old": "abs(f - target) <= 2 * np.sqrt(a) + b",
+        "new": "abs(f - target) <= a + b"
+      }
+    },
+    {
+      "name": "wrong-cot-sign",
+      "original_sha256": "4bf8df9ae6b1e1162bef8ada06ad667c4770ecc8f794299779b7c533b00dfa1b",
+      "mutant_sha256": "bd3c060513d1e6690f649aab2e71514078d8b5ec967d7cbc3187bd151f38b705",
+      "returncode": 1,
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/2405303300ef/pauli-integration/tmp69bvet21/wrong-cot-sign.py\", line 240, in <module>\n    raise RuntimeError('original finite predicate failed at line 168')\nRuntimeError: original finite predicate failed at line 168\n",
+      "change": {
+        "old": "L == I - constant",
+        "new": "L == I + constant"
+      }
+    }
+  ]
+}

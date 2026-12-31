@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "5d6f91cb41f4f7be6e6b6717893392f5f3f4e6f9",
+  "source_blob_sha": "29969622ed7eed806a5ba1475bf9ea85d9551aea",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -103751,6 +103751,59 @@
         "evidence": 16,
         "verifiers": 1,
         "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261231"
+    },
+    {
+      "id": "BGS-TRACE-2621",
+      "title": "Dimension-free fermionic particle-hole comparison, local total-variation universality and sharp kinetic Fisher saturation",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "General arbitrary correlated mixed fermionic states: noncommuting local Laplace and total-variation comparison from only one-body outside-particle and internal-hole costs, near-filled plane-wave sea gives common-origin local Sine2 in total variation. Hard band gives all local moments. Sharp kinetic excitation cost and relative Fisher saturation imply weak/local-TV and compact pair and third moments; higher moments can fail by rare external packets. Globally shrinking matching of a deterministic spectrum cannot realize such a near-ground state. No construction for the frozen BGS spectral law or proof of J2/Half.",
+      "evidence": [
+        "evidence/research/grothendieck_fermionic_pauli_saturation_2621_20261231/MANIFEST.json",
+        "evidence/research/grothendieck_fermionic_pauli_saturation_2621_20261231/finite_replay.json",
+        "evidence/research/grothendieck_fermionic_pauli_saturation_2621_20261231/canonical_render.json",
+        "evidence/research/grothendieck_fermionic_pauli_saturation_2621_20261231/README.md",
+        "evidence/research/grothendieck_fermionic_pauli_saturation_2621_20261231/verifier_adaptations.json",
+        "evidence/research/grothendieck_fermionic_pauli_saturation_2621_20261231/adverse_replay.json",
+        "evidence/research/grothendieck_fermionic_pauli_saturation_2621_20261231/strict-pdf.json",
+        "evidence/research/grothendieck_fermionic_pauli_saturation_2621_20261231/originals/PauliSaturationFinite.log.txt",
+        "evidence/research/grothendieck_fermionic_pauli_saturation_2621_20261231/originals/PauliSaturationFinite_initial_failure.log.txt",
+        "evidence/research/grothendieck_fermionic_pauli_saturation_2621_20261231/originals/PauliSaturationFinite_second_failure.log.txt",
+        "evidence/research/grothendieck_fermionic_pauli_saturation_2621_20261231/originals/PauliTVKineticFinite.log.txt",
+        "evidence/research/grothendieck_fermionic_pauli_saturation_2621_20261231/originals/check_pauli_fisher_independent.log.txt",
+        "evidence/research/grothendieck_fermionic_pauli_saturation_2621_20261231/originals/check_pauli_fisher_independent.py.txt",
+        "evidence/research/grothendieck_fermionic_pauli_saturation_2621_20261231/originals/check_pauli_saturation.log.txt",
+        "evidence/research/grothendieck_fermionic_pauli_saturation_2621_20261231/originals/check_pauli_saturation.py.txt",
+        "evidence/research/grothendieck_fermionic_pauli_saturation_2621_20261231/originals/check_pauli_tv_kinetic.log.txt",
+        "evidence/research/grothendieck_fermionic_pauli_saturation_2621_20261231/originals/check_pauli_tv_kinetic.py.txt",
+        "evidence/research/grothendieck_fermionic_pauli_saturation_2621_20261231/originals/independent_audit.md.txt",
+        "evidence/research/grothendieck_fermionic_pauli_saturation_2621_20261231/reviews/independent_tv_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_groth_fermionic_pauli_saturation.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/PauliSaturationFinite.lean",
+        "formalization/Bgs/PauliTVKineticFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 19,
+        "verifiers": 1,
+        "formalization": 2
       },
       "methods": [
         "analytic_proof",
