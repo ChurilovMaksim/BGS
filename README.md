@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2553 registered claims; latest TRACE: BGS-TRACE-2616.**
-Proved at stated scope: 2482; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**2557 registered claims; latest TRACE: BGS-TRACE-2620.**
+Proved at stated scope: 2486; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,10 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-2620](mathematics/fixed-map/registration_trace_2620.md) | Actual deep soft core in sharp native aperture, opposite-sign flux, exact chiral index boundary and genuine growing short signed soft-block replacement | proved |
+| [BGS-TRACE-2619](mathematics/fixed-map/registration_trace_2619.md) | Actual static half-clock spectral near-mode count, true Frobenius survival and no-cost signed insertion of the genuine mixed holonomy walk | proved |
+| [BGS-TRACE-2618](mathematics/fixed-map/registration_trace_2618.md) | Exact sharp native nonlinear broad difference localization and summed noncommutative real-logarithm hyperbolic defect over true Heisenberg trajectories | proved |
+| [BGS-TRACE-2617](mathematics/fixed-map/registration_trace_2617.md) | Exact native deformed Weyl and relative scattering transport, near-inverse-dimension fixed-winding multiplication and ordered polynomial mixed-sign digit access | proved |
 | [BGS-TRACE-2616](mathematics/fixed-map/registration_trace_2616.md) | Uniform time analyticity and one-ratio-only exact positive-time retrospective injectivity for the microscopic central Lévy flow | proved |
 | [BGS-TRACE-2615](mathematics/fixed-map/registration_trace_2615.md) | Full strongly weak-continuous fixed-microscopic Lévy semigroup on all stationary finite-mean laws and full late/joint sine-mixture relaxation via invariant escaped tags | proved |
 | [BGS-TRACE-2614](mathematics/fixed-map/registration_trace_2614.md) | Exact central cot-level microscopic Lévy flow, real-shift resolvent and pointwise scalar sine-mixture relaxation with extended raw low-band slope conservation | proved |
@@ -140,10 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-2607](mathematics/fixed-map/registration_trace_2607.md) | Full large fixed microscopic circular Dyson heat relaxation to Sine2 at unit component density | proved |
 | [BGS-TRACE-2606](mathematics/fixed-map/registration_trace_2606.md) | Rooted fixed microscopic Dyson heat preserves every initial intensity and propagates same-order count uniform integrability | proved |
 | [BGS-TRACE-2605](mathematics/fixed-map/registration_trace_2605.md) | Sharp zero-frequency compressibility separates ergodic density mixing from every hidden local-pair diffraction defect | proved |
-| [BGS-TRACE-2604](mathematics/fixed-map/registration_trace_2604.md) | Full native sharp broad difference escape with three genuine legs and every affine proper-period signed stratum of coindex at least three | proved |
-| [BGS-TRACE-2603](mathematics/fixed-map/registration_trace_2603.md) | Coherent signed Euler-core memory contraction and exact support-dependent full ratio deletion across a common memory cut | proved |
-| [BGS-TRACE-2602](mathematics/fixed-map/registration_trace_2602.md) | Weighted native Gabor complete Eulerian graph deletion of small branches and spatially spread giant high-excess components | proved |
-| [BGS-TRACE-2601](mathematics/fixed-map/registration_trace_2601.md) | Uniform actual primitive-zeta analytic multiplier stability transfers the complete fixed-positive microscopic heat compact-band pair energy | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

@@ -1800,3 +1800,10 @@ import Bgs.GaugeFreeLowBandConservationFinite
 import Bgs.UniformLevyGradientFinite
 import Bgs.EscapedTagFinite
 import Bgs.ScalarRetrospectionFinite
+import Bgs.NativeDeformedWeylHolonomyFinite
+import Bgs.PeriodicCenterRelativeTransportFinite
+import Bgs.NativeFastHolonomyDigitAccessFinite
+import Bgs.SpectralLogSurvivalFinite
+import Bgs.StaticHalfClockRankFinite
+import Bgs.HsSignedInsertionFinite
+import Bgs.AntiSwapFluxFinite
