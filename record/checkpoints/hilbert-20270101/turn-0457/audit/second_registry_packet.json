@@ -1,0 +1,1017 @@
+{
+  "base_commit": "fb4f43a1a324682ea655facf25b8ae63b36e4c19",
+  "base_tree": "8200181f6f54cc40e346b4e73cfaa6808f9c7287",
+  "date": "2027-01-01",
+  "title": "Global circular relaxation, exact native currents, and true derived Lie obstructions",
+  "entries": [
+    {
+      "id": "BGS-TRACE-2640",
+      "title": "Optimal deterministic-source circular heat global total variation scale and exact clock rates",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2640.md",
+      "dependencies": [
+        "BGS-TRACE-2634",
+        "BGS-TRACE-2635"
+      ],
+      "dependency_scope": "Exact scoped analytic proofs and finite replay kernels, with registered and named raw checkpoint antecedents; no native unheated spectral conclusion imported.",
+      "external_dependencies": [
+        "EXT-DIACONIS-SHAHSHAHANI-1994-UNITARY-TRACE",
+        "EXT-CEPA-LEPINGLE-2001-CIRCULAR-STRONG"
+      ],
+      "evidence": [
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/MANIFEST.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/README.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/independent_global_tv_heat_review.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/root/global_tv_clock_replay.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/global_tv_heat_independent_replay.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/root/verify_global_tv_clock_threshold.py",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/verify_global_tv_heat_independent.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_global_tv_clock_threshold.py",
+        "computations/verification/verify_global_tv_heat_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/GlobalTvClockFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/hilbert_global_heat_current_lie_2640_2657.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/general_deterministic_circular_heat_global_tv_threshold.md"
+      ],
+      "boundary": "Global unrotated or adaptively rotated deterministic-source full TV requires microscopic t/N to diverge; equally spaced clock suffices, with sharp unrotated and independently uniformly rotated exponential rates. No weak native universality obstruction.",
+      "review": "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/independent_global_tv_heat_review.md",
+      "disposition": "1 January 2027. Global unrotated or adaptively rotated deterministic-source full TV requires microscopic t/N to diverge; equally spaced clock suffices, with sharp unrotated and independently uniformly rotated exponential rates. No weak native universality obstruction. Actual-main and hosted exact checks remain separate.",
+      "inventory": {
+        "methods": [
+          "analytic_proof",
+          "finite_control",
+          "independent_review",
+          "lean_formalization"
+        ],
+        "spof": "unformalized_analytic_chain",
+        "other_weaknesses": [
+          "scoped_not_full_bgs",
+          "partial_lean_finite_steps_only"
+        ],
+        "risk_reassessment": "SCOPED_REVIEW_20270101"
+      },
+      "topic": "fixed-map"
+    },
+    {
+      "id": "BGS-TRACE-2641",
+      "title": "Actual all-odd one-step mesoscopic heat specific Fisher saturation and random statistic convergence",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2641.md",
+      "dependencies": [
+        "BGS-FM-007",
+        "BGS-FLOW-014",
+        "BGS-TRACE-2621",
+        "BGS-TRACE-2635",
+        "BGS-TRACE-2639",
+        "BGS-TRACE-2488"
+      ],
+      "dependency_scope": "Exact scoped analytic proofs and finite replay kernels, with registered and named raw checkpoint antecedents; no native unheated spectral conclusion imported.",
+      "external_dependencies": [
+        "EXT-ERDOS-TURAN-1948-DISCREPANCY",
+        "EXT-SOSH-2000",
+        "EXT-LEVY-MAIDA-2011-NORMALIZED-UNITARY-BROWNIAN"
+      ],
+      "evidence": [
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/MANIFEST.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/README.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/signed/audits/independent_prefix_fisher_and_hook.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/fundamental/native_mesoscopic_pin_replay.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/fundamental/native_mesoscopic_pin_lean.log",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/fundamental/native_three_heat_replay.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/signed/audits/independent_prefix_fisher_and_hook.py",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/signed/audits/independent_prefix_fisher_and_hook.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/fundamental/verify_native_mesoscopic_prefix_and_pin.py",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/fundamental/verify_native_three_dyson_fisher.py",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/prior_scope_credit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_mesoscopic_prefix_and_pin.py",
+        "computations/verification/verify_native_three_dyson_fisher.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeMesoscopicPrefixAndPinFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/hilbert_global_heat_current_lie_2640_2657.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/actual_one_step_mesoscopic_fisher_relaxation_sharp_from_prefix.md"
+      ],
+      "boundary": "New scope: literal all-odd native map at physical times t log N→∞ has global specific Fisher vanishing and sampled canonical heated statistic L1→8/3. Prior native_full_sine_above_inverse_log_vanishing_heat.md already proves tower local Sine clock and mean, TRACE2488 prior first trace identity. No primacy claim for these, no actual necessity or unheated law.",
+      "review": "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/signed/audits/independent_prefix_fisher_and_hook.md",
+      "disposition": "1 January 2027. New scope: literal all-odd native map at physical times t log N→∞ has global specific Fisher vanishing and sampled canonical heated statistic L1→8/3. Prior native_full_sine_above_inverse_log_vanishing_heat.md already proves tower local Sine clock and mean, TRACE2488 prior first trace identity. No primacy claim for these, no actual necessity or unheated law. Actual-main and hosted exact checks remain separate.",
+      "inventory": {
+        "methods": [
+          "analytic_proof",
+          "finite_control",
+          "independent_review",
+          "lean_formalization"
+        ],
+        "spof": "unformalized_analytic_chain",
+        "other_weaknesses": [
+          "scoped_not_full_bgs",
+          "partial_lean_finite_steps_only"
+        ],
+        "risk_reassessment": "SCOPED_REVIEW_20270101"
+      },
+      "topic": "fixed-map"
+    },
+    {
+      "id": "BGS-TRACE-2642",
+      "title": "Full specific Fisher obstruction for finite prefix-silent combs across divisibility scales",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2642.md",
+      "dependencies": [
+        "BGS-TRACE-2641",
+        "BGS-TRACE-2488"
+      ],
+      "dependency_scope": "Exact scoped analytic proofs and finite replay kernels, with registered and named raw checkpoint antecedents; no native unheated spectral conclusion imported.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/MANIFEST.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/README.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/signed/audits/independent_prefix_fisher_and_hook.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/fundamental/native_mesoscopic_pin_replay.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/fundamental/native_mesoscopic_pin_lean.log",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/fundamental/native_three_heat_replay.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/signed/audits/independent_prefix_fisher_and_hook.py",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/signed/audits/independent_prefix_fisher_and_hook.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/fundamental/verify_native_mesoscopic_prefix_and_pin.py",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/fundamental/verify_native_three_dyson_fisher.py",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/prior_scope_credit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_mesoscopic_prefix_and_pin.py",
+        "computations/verification/verify_native_three_dyson_fisher.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeMesoscopicPrefixAndPinFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/hilbert_global_heat_current_lie_2640_2657.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/first_nonzero_trace_exact_finite_dyson_damping.md"
+      ],
+      "boundary": "Novel scope is global full Fisher per particle obstruction in genuine and uniform-root finite heat across divisors k≤N. Character hook proof of scalar first nonzero trace is an alternative derivation of already registered TRACE2488, not a new scalar identity.",
+      "review": "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/signed/audits/independent_prefix_fisher_and_hook.md",
+      "disposition": "1 January 2027. Novel scope is global full Fisher per particle obstruction in genuine and uniform-root finite heat across divisors k≤N. Character hook proof of scalar first nonzero trace is an alternative derivation of already registered TRACE2488, not a new scalar identity. Actual-main and hosted exact checks remain separate.",
+      "inventory": {
+        "methods": [
+          "analytic_proof",
+          "finite_control",
+          "independent_review",
+          "lean_formalization"
+        ],
+        "spof": "unformalized_analytic_chain",
+        "other_weaknesses": [
+          "scoped_not_full_bgs",
+          "partial_lean_finite_steps_only"
+        ],
+        "risk_reassessment": "SCOPED_REVIEW_20270101"
+      },
+      "topic": "fixed-map"
+    },
+    {
+      "id": "BGS-TRACE-2643",
+      "title": "Exact native complex trace prefix and determinant do not enforce earlier weak heat universality",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2643.md",
+      "dependencies": [
+        "BGS-TRACE-2641",
+        "BGS-TRACE-2642",
+        "BGS-TRACE-2634"
+      ],
+      "dependency_scope": "Exact scoped analytic proofs and finite replay kernels, with registered and named raw checkpoint antecedents; no native unheated spectral conclusion imported.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/MANIFEST.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/README.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/signed/audits/independent_exact_prefix_obstruction.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/fundamental/exact_native_prefix_replay.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/fundamental/exact_native_prefix_lean.log",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/signed/audits/independent_exact_prefix_obstruction.py",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/signed/audits/independent_exact_prefix_obstruction.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/fundamental/verify_exact_native_prefix_adversarial.py",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/prior_scope_credit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_exact_native_prefix_adversarial.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/ExactNativePrefixFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/hilbert_global_heat_current_lie_2640_2657.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/actual_exact_native_trace_prefix_cannot_give_faster_weak_heat.md"
+      ],
+      "boundary": "Simple nonnative comparators match literal exact finite complex trace prefix and determinant, retain macroscopic Fourier modes at shorter heat; weak unit Sine2 excludes all normalized modes up to fixed Heisenberg multiple, even adaptive. Not actual one-step lower bound.",
+      "review": "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/signed/audits/independent_exact_prefix_obstruction.md",
+      "disposition": "1 January 2027. Simple nonnative comparators match literal exact finite complex trace prefix and determinant, retain macroscopic Fourier modes at shorter heat; weak unit Sine2 excludes all normalized modes up to fixed Heisenberg multiple, even adaptive. Not actual one-step lower bound. Actual-main and hosted exact checks remain separate.",
+      "inventory": {
+        "methods": [
+          "analytic_proof",
+          "finite_control",
+          "independent_review",
+          "lean_formalization"
+        ],
+        "spof": "unformalized_analytic_chain",
+        "other_weaknesses": [
+          "scoped_not_full_bgs",
+          "partial_lean_finite_steps_only"
+        ],
+        "risk_reassessment": "SCOPED_REVIEW_20270101"
+      },
+      "topic": "fixed-map"
+    },
+    {
+      "id": "BGS-TRACE-2644",
+      "title": "Native canonical signed Half failure forces phase scattering excess on every microscopic arc",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2644.md",
+      "dependencies": [
+        "BGS-TRACE-1972",
+        "BGS-TRACE-1974",
+        "BGS-TRACE-2637"
+      ],
+      "dependency_scope": "Exact scoped analytic proofs and finite replay kernels, with registered and named raw checkpoint antecedents; no native unheated spectral conclusion imported.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/MANIFEST.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/README.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/root/independent_scattering_zero_angle_review.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/signed/signed_canonical_scattering_replay.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/signed/lean_escape_replay.txt",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/root/independent_scattering_zero_angle_audit.py",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/root/independent_scattering_zero_angle_replay.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/signed/verify_signed_canonical_scattering.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_signed_canonical_scattering.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeHalfEscapeResponseFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/hilbert_global_heat_current_lie_2640_2657.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_half_scattering_phase_excess_on_every_microscopic_arc.md"
+      ],
+      "boundary": "Exact native positivity and true signed half-sector inverse force scattering response on microscopic arcs under a positive Half failure hypothesis; cannot estimate actual Half or unmarked F2.",
+      "review": "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/root/independent_scattering_zero_angle_review.md",
+      "disposition": "1 January 2027. Exact native positivity and true signed half-sector inverse force scattering response on microscopic arcs under a positive Half failure hypothesis; cannot estimate actual Half or unmarked F2. Actual-main and hosted exact checks remain separate.",
+      "inventory": {
+        "methods": [
+          "analytic_proof",
+          "finite_control",
+          "independent_review",
+          "lean_formalization"
+        ],
+        "spof": "unformalized_analytic_chain",
+        "other_weaknesses": [
+          "scoped_not_full_bgs",
+          "partial_lean_finite_steps_only"
+        ],
+        "risk_reassessment": "SCOPED_REVIEW_20270101"
+      },
+      "topic": "fixed-map"
+    },
+    {
+      "id": "BGS-TRACE-2645",
+      "title": "Exact native zero-angle delay escape plateau of the signed canonical response",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2645.md",
+      "dependencies": [
+        "BGS-TRACE-2644",
+        "BGS-TRACE-2637"
+      ],
+      "dependency_scope": "Exact scoped analytic proofs and finite replay kernels, with registered and named raw checkpoint antecedents; no native unheated spectral conclusion imported.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/MANIFEST.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/README.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/root/independent_scattering_zero_angle_review.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/signed/signed_canonical_scattering_replay.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/signed/lean_escape_replay.txt",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/root/independent_scattering_zero_angle_audit.py",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/root/independent_scattering_zero_angle_replay.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/signed/verify_signed_canonical_scattering.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_signed_canonical_scattering.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeHalfEscapeResponseFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/hilbert_global_heat_current_lie_2640_2657.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_half_exact_zero_angle_delay_escape_plateau.md"
+      ],
+      "boundary": "Signed actual central response plateau/escape at zero angle with delay, conditional upon signed native signal premises; no Half or J2 evaluation.",
+      "review": "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/root/independent_scattering_zero_angle_review.md",
+      "disposition": "1 January 2027. Signed actual central response plateau/escape at zero angle with delay, conditional upon signed native signal premises; no Half or J2 evaluation. Actual-main and hosted exact checks remain separate.",
+      "inventory": {
+        "methods": [
+          "analytic_proof",
+          "finite_control",
+          "independent_review",
+          "lean_formalization"
+        ],
+        "spof": "unformalized_analytic_chain",
+        "other_weaknesses": [
+          "scoped_not_full_bgs",
+          "partial_lean_finite_steps_only"
+        ],
+        "risk_reassessment": "SCOPED_REVIEW_20270101"
+      },
+      "topic": "fixed-map"
+    },
+    {
+      "id": "BGS-TRACE-2646",
+      "title": "Actual all-base rare Wilson curvature covariance effective-rank growth and rank ceiling",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2646.md",
+      "dependencies": [
+        "BGS-TRACE-2625",
+        "BGS-TRACE-2636"
+      ],
+      "dependency_scope": "Exact scoped analytic proofs and finite replay kernels, with registered and named raw checkpoint antecedents; no native unheated spectral conclusion imported.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/MANIFEST.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/README.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/independent_rare_rank_native.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/spectral/lie_dispersion_finite.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/spectral/verify_lie_dispersion.py",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/sources/turn-0150/native_logarithmic_trace_norm_actual_rectangle_graph_coarea.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/sources/turn-0150/native_true_antiroot_product_high_principal_angle_heisenberg_transfer.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/sources/turn-0130/native_rare_curvature_forced_separated_spectral_transition.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_lie_dispersion.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/LieDispersionFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/hilbert_global_heat_current_lie_2640_2657.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/rare_rank.md"
+      ],
+      "boundary": "Literal all-base trace ratio with real curvature and first-design orbit yields effective rank ≥c N^ε/log²N and frame rank O(N^(2−ε)log²N) at native defect. Does not reach d_eff≫N or o(N) survivors; raw fixed marker prerequisites retained.",
+      "review": "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/independent_rare_rank_native.md",
+      "disposition": "1 January 2027. Literal all-base trace ratio with real curvature and first-design orbit yields effective rank ≥c N^ε/log²N and frame rank O(N^(2−ε)log²N) at native defect. Does not reach d_eff≫N or o(N) survivors; raw fixed marker prerequisites retained. Actual-main and hosted exact checks remain separate.",
+      "inventory": {
+        "methods": [
+          "analytic_proof",
+          "finite_control",
+          "independent_review",
+          "lean_formalization"
+        ],
+        "spof": "unformalized_analytic_chain",
+        "other_weaknesses": [
+          "scoped_not_full_bgs",
+          "partial_lean_finite_steps_only"
+        ],
+        "risk_reassessment": "SCOPED_REVIEW_20270101"
+      },
+      "topic": "fixed-map"
+    },
+    {
+      "id": "BGS-TRACE-2647",
+      "title": "Actual operator-valued Wilson rectangle structural trace and logarithmic absolute Bott charges",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2647.md",
+      "dependencies": [
+        "BGS-TRACE-2646",
+        "BGS-TRACE-2625"
+      ],
+      "dependency_scope": "Exact scoped analytic proofs and finite replay kernels, with registered and named raw checkpoint antecedents; no native unheated spectral conclusion imported.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/MANIFEST.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/README.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/independent_operator_bott_review.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/geometry/relative_rectangle_charge_replay.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/geometry/RelativeRectangleBottChargeFinite.log",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/geometry/relative_rectangle_manifest.sha256",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/relative_bott_independent_replay.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/geometry/verify_relative_rectangle_charge.py",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/verify_relative_bott_independent.py",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/sources/turn-0150/native_logarithmic_trace_norm_actual_rectangle_graph_coarea.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/sources/turn-0150/native_true_antiroot_product_high_principal_angle_heisenberg_transfer.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/sources/turn-0130/native_rare_curvature_forced_separated_spectral_transition.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_relative_rectangle_charge.py",
+        "computations/verification/verify_relative_bott_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/RelativeRectangleBottChargeFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/hilbert_global_heat_current_lie_2640_2657.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_operator_valued_rectangle_Bott_charge.md"
+      ],
+      "boundary": "Full exact basic-pair commutant conditional correlation and total absolute signed integer Bott charge O(log N); at least one defining irreducible dimension ≥cN^(1−η). No identification with approximate horizontal frames.",
+      "review": "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/independent_operator_bott_review.md",
+      "disposition": "1 January 2027. Full exact basic-pair commutant conditional correlation and total absolute signed integer Bott charge O(log N); at least one defining irreducible dimension ≥cN^(1−η). No identification with approximate horizontal frames. Actual-main and hosted exact checks remain separate.",
+      "inventory": {
+        "methods": [
+          "analytic_proof",
+          "finite_control",
+          "independent_review",
+          "lean_formalization"
+        ],
+        "spof": "unformalized_analytic_chain",
+        "other_weaknesses": [
+          "scoped_not_full_bgs",
+          "partial_lean_finite_steps_only"
+        ],
+        "risk_reassessment": "SCOPED_REVIEW_20270101"
+      },
+      "topic": "fixed-map"
+    },
+    {
+      "id": "BGS-TRACE-2648",
+      "title": "Actual two-copy transverse structural Fourier curvature currents",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2648.md",
+      "dependencies": [
+        "BGS-TRACE-2647"
+      ],
+      "dependency_scope": "Exact scoped analytic proofs and finite replay kernels, with registered and named raw checkpoint antecedents; no native unheated spectral conclusion imported.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/MANIFEST.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/README.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/fundamental/peer/independent_two_copy_curvature_current.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/geometry/transverse_current_replay.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/geometry/TransverseStructuralWardFinite.log",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/geometry/transverse_ward_manifest.sha256",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/fundamental/peer/verify_critical_and_two_copy.py",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/fundamental/peer/critical_and_two_copy_replay.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/geometry/verify_transverse_current.py",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/sources/turn-0150/native_logarithmic_trace_norm_actual_rectangle_graph_coarea.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/sources/turn-0150/native_true_antiroot_product_high_principal_angle_heisenberg_transfer.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/sources/turn-0130/native_rare_curvature_forced_separated_spectral_transition.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_transverse_current.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/TransverseStructuralWardFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/hilbert_global_heat_current_lie_2640_2657.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_two_copy_transverse_structural_current.md"
+      ],
+      "boundary": "Actual two-copy commutant conditional current at transverse structural frequencies, no near-state Ward or full survivor rank closure.",
+      "review": "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/fundamental/peer/independent_two_copy_curvature_current.md",
+      "disposition": "1 January 2027. Actual two-copy commutant conditional current at transverse structural frequencies, no near-state Ward or full survivor rank closure. Actual-main and hosted exact checks remain separate.",
+      "inventory": {
+        "methods": [
+          "analytic_proof",
+          "finite_control",
+          "independent_review",
+          "lean_formalization"
+        ],
+        "spof": "unformalized_analytic_chain",
+        "other_weaknesses": [
+          "scoped_not_full_bgs",
+          "partial_lean_finite_steps_only"
+        ],
+        "risk_reassessment": "SCOPED_REVIEW_20270101"
+      },
+      "topic": "fixed-map"
+    },
+    {
+      "id": "BGS-TRACE-2649",
+      "title": "Actual two-copy Fejer curvature current anti-concentration and sharp Bell offset distribution",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2649.md",
+      "dependencies": [
+        "BGS-TRACE-2647",
+        "BGS-TRACE-2648"
+      ],
+      "dependency_scope": "Exact scoped analytic proofs and finite replay kernels, with registered and named raw checkpoint antecedents; no native unheated spectral conclusion imported.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/MANIFEST.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/README.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/independent_two_copy_cells_review.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/geometry/native_Bell_cells_replay.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/geometry/BellFejerCellOffsetFinite.log",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/geometry/bell_cells_manifest.sha256",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/geometry/verify_native_Bell_cells.py",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/sources/turn-0150/native_logarithmic_trace_norm_actual_rectangle_graph_coarea.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/sources/turn-0150/native_true_antiroot_product_high_principal_angle_heisenberg_transfer.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/sources/turn-0130/native_rare_curvature_forced_separated_spectral_transition.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_Bell_cells.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/BellFejerCellOffsetFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/hilbert_global_heat_current_lie_2640_2657.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_two_copy_current_cells_and_Bell_sharpness.md"
+      ],
+      "boundary": "Native positive coherent cell weighted signed current bound and selected actual Bell array, flat-marginal power-sharp support and explicit ℓ¹ offset product law. Not eigenphase spacing or general near horizontals.",
+      "review": "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/independent_two_copy_cells_review.md",
+      "disposition": "1 January 2027. Native positive coherent cell weighted signed current bound and selected actual Bell array, flat-marginal power-sharp support and explicit ℓ¹ offset product law. Not eigenphase spacing or general near horizontals. Actual-main and hosted exact checks remain separate.",
+      "inventory": {
+        "methods": [
+          "analytic_proof",
+          "finite_control",
+          "independent_review",
+          "lean_formalization"
+        ],
+        "spof": "unformalized_analytic_chain",
+        "other_weaknesses": [
+          "scoped_not_full_bgs",
+          "partial_lean_finite_steps_only"
+        ],
+        "risk_reassessment": "SCOPED_REVIEW_20270101"
+      },
+      "topic": "fixed-map"
+    },
+    {
+      "id": "BGS-TRACE-2650",
+      "title": "Uniform native subpower Lie dispersion for arbitrary traceless Hermitian observables",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2650.md",
+      "dependencies": [
+        "BGS-TRACE-2636",
+        "BGS-TRACE-2646"
+      ],
+      "dependency_scope": "Exact scoped analytic proofs and finite replay kernels, with registered and named raw checkpoint antecedents; no native unheated spectral conclusion imported.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/MANIFEST.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/README.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/independent_lie_tomography_review.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/holonomy/independent_spectral_lie_and_tangent_review.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/spectral/lie_dispersion_finite.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/holonomy/spectral_lie_peer.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/holonomy/verify_spectral_lie_peer.py",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/spectral/verify_lie_dispersion.py",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/sources/turn-0150/native_logarithmic_trace_norm_actual_rectangle_graph_coarea.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/sources/turn-0150/native_true_antiroot_product_high_principal_angle_heisenberg_transfer.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/sources/turn-0130/native_rare_curvature_forced_separated_spectral_transition.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_lie_dispersion.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/LieDispersionFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/hilbert_global_heat_current_lie_2640_2657.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/full_lie_dispersion.md"
+      ],
+      "boundary": "Random-sign homogenization and actual balanced-cut shear on all true bases yield common subpower quadratic commutator dispersion for arbitrary Hermitians. Not uncontrolled temporal decorrelation or covariance-rank growth beyond N.",
+      "review": "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/independent_lie_tomography_review.md",
+      "disposition": "1 January 2027. Random-sign homogenization and actual balanced-cut shear on all true bases yield common subpower quadratic commutator dispersion for arbitrary Hermitians. Not uncontrolled temporal decorrelation or covariance-rank growth beyond N. Actual-main and hosted exact checks remain separate.",
+      "inventory": {
+        "methods": [
+          "analytic_proof",
+          "finite_control",
+          "independent_review",
+          "lean_formalization"
+        ],
+        "spof": "unformalized_analytic_chain",
+        "other_weaknesses": [
+          "scoped_not_full_bgs",
+          "partial_lean_finite_steps_only"
+        ],
+        "risk_reassessment": "SCOPED_REVIEW_20270101"
+      },
+      "topic": "fixed-map"
+    },
+    {
+      "id": "BGS-TRACE-2651",
+      "title": "Universal complex native tangent uncertainty and near-linear exact port dictionary",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2651.md",
+      "dependencies": [
+        "BGS-TRACE-2650",
+        "BGS-TRACE-2636"
+      ],
+      "dependency_scope": "Exact scoped analytic proofs and finite replay kernels, with registered and named raw checkpoint antecedents; no native unheated spectral conclusion imported.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/MANIFEST.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/README.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/independent_lie_tomography_review.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/independent_tangent_port_geometry_review.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/spectral/tangent_tomography_finite.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/tangent_tomography_independent_replay.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/spectral/verify_tangent_tomography.py",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/verify_tangent_tomography_independent.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_tangent_tomography.py",
+        "computations/verification/verify_tangent_tomography_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePortCountermodelFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/hilbert_global_heat_current_lie_2640_2657.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/uniform_tangent_tomography.md",
+        "mathematics/fixed-map/tangent_port_geometry.md"
+      ],
+      "boundary": "Uniform complex state uncertainty, N^(1+o(1)) stable sampled tangent inversion, ≤2N−2 exact ray dictionary and arbitrary flag overlap gap. Selected control ports, no state-dependent choice of physical echo or native F2 estimate.",
+      "review": "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/independent_lie_tomography_review.md",
+      "disposition": "1 January 2027. Uniform complex state uncertainty, N^(1+o(1)) stable sampled tangent inversion, ≤2N−2 exact ray dictionary and arbitrary flag overlap gap. Selected control ports, no state-dependent choice of physical echo or native F2 estimate. Actual-main and hosted exact checks remain separate.",
+      "inventory": {
+        "methods": [
+          "analytic_proof",
+          "finite_control",
+          "independent_review",
+          "lean_formalization"
+        ],
+        "spof": "unformalized_analytic_chain",
+        "other_weaknesses": [
+          "scoped_not_full_bgs",
+          "partial_lean_finite_steps_only"
+        ],
+        "risk_reassessment": "SCOPED_REVIEW_20270101"
+      },
+      "topic": "fixed-map"
+    },
+    {
+      "id": "BGS-TRACE-2652",
+      "title": "Growing-depth normalized native derived curvature fields with polynomial evaluation budget",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2652.md",
+      "dependencies": [
+        "BGS-TRACE-2650",
+        "BGS-TRACE-2646"
+      ],
+      "dependency_scope": "Exact scoped analytic proofs and finite replay kernels, with registered and named raw checkpoint antecedents; no native unheated spectral conclusion imported.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/MANIFEST.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/README.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/independent_growing_lie_countermodel_review.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/spectral/growing_derived_finite.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/spectral/verify_growing_derived.py",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/sources/turn-0150/native_logarithmic_trace_norm_actual_rectangle_graph_coarea.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/sources/turn-0150/native_true_antiroot_product_high_principal_angle_heisenberg_transfer.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/sources/turn-0130/native_rare_curvature_forced_separated_spectral_transition.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_growing_derived.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/GrowingWardBudgetFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/hilbert_global_heat_current_lie_2640_2657.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/growing_derived_curvature.md"
+      ],
+      "boundary": "Actual derived Lie fields to increasing depths, uniform subpower cap and true integrated Ward via scalar energy normalization and conditional signed concentration. No rank or covariance dimension conclusion; Tropp historical context only, proof uses direct scalar-dominated GT.",
+      "review": "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/independent_growing_lie_countermodel_review.md",
+      "disposition": "1 January 2027. Actual derived Lie fields to increasing depths, uniform subpower cap and true integrated Ward via scalar energy normalization and conditional signed concentration. No rank or covariance dimension conclusion; Tropp historical context only, proof uses direct scalar-dominated GT. Actual-main and hosted exact checks remain separate.",
+      "inventory": {
+        "methods": [
+          "analytic_proof",
+          "finite_control",
+          "independent_review",
+          "lean_formalization"
+        ],
+        "spof": "unformalized_analytic_chain",
+        "other_weaknesses": [
+          "scoped_not_full_bgs",
+          "partial_lean_finite_steps_only"
+        ],
+        "risk_reassessment": "SCOPED_REVIEW_20270101"
+      },
+      "topic": "fixed-map"
+    },
+    {
+      "id": "BGS-TRACE-2653",
+      "title": "Prime-power tensor comparison shows strong observable uncertainty and rare commutator marker cannot alone exclude extensive fixed space",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2653.md",
+      "dependencies": [
+        "BGS-TRACE-2650",
+        "BGS-TRACE-2651",
+        "BGS-TRACE-2652"
+      ],
+      "dependency_scope": "Exact scoped analytic proofs and finite replay kernels, with registered and named raw checkpoint antecedents; no native unheated spectral conclusion imported.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/MANIFEST.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/README.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/independent_growing_lie_countermodel_review.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/spectral/tensor_countermodel_finite.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/spectral/verify_tensor_countermodel.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_tensor_countermodel.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePortCountermodelFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/hilbert_global_heat_current_lie_2640_2657.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/extensive_native_scale_countermodel.md"
+      ],
+      "boundary": "Explicit nonnative 41-power compact product comparator has stronger variance/dispersion and rare actual small commutator log but >N^1.6 exact degree-two invariants. Fails native Bott ±1 and structural geometry; not counterexample to BGS.",
+      "review": "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/independent_growing_lie_countermodel_review.md",
+      "disposition": "1 January 2027. Explicit nonnative 41-power compact product comparator has stronger variance/dispersion and rare actual small commutator log but >N^1.6 exact degree-two invariants. Fails native Bott ±1 and structural geometry; not counterexample to BGS. Actual-main and hosted exact checks remain separate.",
+      "inventory": {
+        "methods": [
+          "analytic_proof",
+          "finite_control",
+          "independent_review",
+          "lean_formalization"
+        ],
+        "spof": "unformalized_analytic_chain",
+        "other_weaknesses": [
+          "scoped_not_full_bgs",
+          "partial_lean_finite_steps_only"
+        ],
+        "risk_reassessment": "SCOPED_REVIEW_20270101"
+      },
+      "topic": "fixed-map"
+    },
+    {
+      "id": "BGS-TRACE-2654",
+      "title": "Native quadratic cut dispersion, two-share decoding obstruction and one-reader PPT witness",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2654.md",
+      "dependencies": [
+        "BGS-TRACE-2636",
+        "BGS-TRACE-2650"
+      ],
+      "dependency_scope": "Exact scoped analytic proofs and finite replay kernels, with registered and named raw checkpoint antecedents; no native unheated spectral conclusion imported.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/MANIFEST.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/README.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/spectral/audit_holonomy.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/spectral/audit_holonomy_ppt.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/holonomy/cut_orbit_two_share_finite.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/holonomy/cut_partial_transpose_finite.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/holonomy/MANIFEST.sha256",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/holonomy/TwoShareCutFinite.log",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/spectral/audit_cut_readout.py",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/spectral/audit_cut_readout.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/spectral/audit_ppt.py",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/spectral/audit_ppt.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/holonomy/verify_cut_orbit_two_share.py",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/holonomy/verify_cut_partial_transpose.py",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/sources/turn-0150/native_logarithmic_trace_norm_actual_rectangle_graph_coarea.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/sources/turn-0150/native_true_antiroot_product_high_principal_angle_heisenberg_transfer.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/sources/turn-0130/native_rare_curvature_forced_separated_spectral_transition.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_cut_orbit_two_share.py",
+        "computations/verification/verify_cut_partial_transpose.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/TwoShareCutFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/hilbert_global_heat_current_lie_2640_2657.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_quadratic_cut_orbit_incompatibility_and_two_share_readout.md"
+      ],
+      "boundary": "Actual cut-independent control-word dispersion, two disjoint noisy readouts and one-reader negativity/PPT separation, under genuine local invariance; no unrestricted near-rank bound.",
+      "review": "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/spectral/audit_holonomy.md",
+      "disposition": "1 January 2027. Actual cut-independent control-word dispersion, two disjoint noisy readouts and one-reader negativity/PPT separation, under genuine local invariance; no unrestricted near-rank bound. Actual-main and hosted exact checks remain separate.",
+      "inventory": {
+        "methods": [
+          "analytic_proof",
+          "finite_control",
+          "independent_review",
+          "lean_formalization"
+        ],
+        "spof": "unformalized_analytic_chain",
+        "other_weaknesses": [
+          "scoped_not_full_bgs",
+          "partial_lean_finite_steps_only"
+        ],
+        "risk_reassessment": "SCOPED_REVIEW_20270101"
+      },
+      "topic": "fixed-map"
+    },
+    {
+      "id": "BGS-TRACE-2655",
+      "title": "Native linear cut-readout and adaptive recorded entropy against delayed quantum side information",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2655.md",
+      "dependencies": [
+        "BGS-TRACE-2654",
+        "BGS-TRACE-2650"
+      ],
+      "dependency_scope": "Exact scoped analytic proofs and finite replay kernels, with registered and named raw checkpoint antecedents; no native unheated spectral conclusion imported.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/MANIFEST.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/README.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/spectral/audit_linear_readouts.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/spectral/audit_ordered_pair.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/independent_delayed_reader_review.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/holonomy/linear_cut_record_finite.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/holonomy/LinearCutRecordFinite.log",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/delayed_reader_independent_replay.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/holonomy/verify_linear_cut_record.py",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/verify_delayed_reader_independent.py",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/sources/turn-0150/native_logarithmic_trace_norm_actual_rectangle_graph_coarea.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/sources/turn-0150/native_true_antiroot_product_high_principal_angle_heisenberg_transfer.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/sources/turn-0130/native_rare_curvature_forced_separated_spectral_transition.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_linear_cut_record.py",
+        "computations/verification/verify_delayed_reader_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/LinearCutRecordFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/hilbert_global_heat_current_lie_2640_2657.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_linear_cut_readout_entropy_amplification.md"
+      ],
+      "boundary": "Actual rare-cut linear readout plus controlled fresh-word private trajectory entropy with initial finite physical-register quantum reader, no outcome leakage, explicit coherent-equality counterinstrument and partial dephasing tolerance. Not uncontrolled native echo.",
+      "review": "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/spectral/audit_linear_readouts.md",
+      "disposition": "1 January 2027. Actual rare-cut linear readout plus controlled fresh-word private trajectory entropy with initial finite physical-register quantum reader, no outcome leakage, explicit coherent-equality counterinstrument and partial dephasing tolerance. Not uncontrolled native echo. Actual-main and hosted exact checks remain separate.",
+      "inventory": {
+        "methods": [
+          "analytic_proof",
+          "finite_control",
+          "independent_review",
+          "lean_formalization"
+        ],
+        "spof": "unformalized_analytic_chain",
+        "other_weaknesses": [
+          "scoped_not_full_bgs",
+          "partial_lean_finite_steps_only"
+        ],
+        "risk_reassessment": "SCOPED_REVIEW_20270101"
+      },
+      "topic": "fixed-map"
+    },
+    {
+      "id": "BGS-TRACE-2656",
+      "title": "True signed Wilson curvature cannot admit monotone or sharply locked pair records",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2656.md",
+      "dependencies": [
+        "BGS-TRACE-2646",
+        "BGS-TRACE-2650",
+        "BGS-TRACE-2655"
+      ],
+      "dependency_scope": "Exact scoped analytic proofs and finite replay kernels, with registered and named raw checkpoint antecedents; no native unheated spectral conclusion imported.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/MANIFEST.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/README.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/spectral/audit_ordered_pair.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/holonomy/curvature_branching_finite.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/holonomy/CurvaturePairBranchFinite.log",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/spectral/audit_ordered_pair.py",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/spectral/audit_ordered_pair.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/holonomy/verify_curvature_branching.py",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/sources/turn-0150/native_logarithmic_trace_norm_actual_rectangle_graph_coarea.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/sources/turn-0150/native_true_antiroot_product_high_principal_angle_heisenberg_transfer.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/sources/turn-0130/native_rare_curvature_forced_separated_spectral_transition.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_curvature_branching.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/CurvaturePairBranchFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/hilbert_global_heat_current_lie_2640_2657.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_signed_curvature_ordered_pair_rigidity.md"
+      ],
+      "boundary": "In genuine candidate common-horizontal frame arbitrary bounded two-reader Hermitian obstruction rules out tight monotone pair prediction and sharp quiet rare-edge locking; not general rank or signed Half proof.",
+      "review": "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/spectral/audit_ordered_pair.md",
+      "disposition": "1 January 2027. In genuine candidate common-horizontal frame arbitrary bounded two-reader Hermitian obstruction rules out tight monotone pair prediction and sharp quiet rare-edge locking; not general rank or signed Half proof. Actual-main and hosted exact checks remain separate.",
+      "inventory": {
+        "methods": [
+          "analytic_proof",
+          "finite_control",
+          "independent_review",
+          "lean_formalization"
+        ],
+        "spof": "unformalized_analytic_chain",
+        "other_weaknesses": [
+          "scoped_not_full_bgs",
+          "partial_lean_finite_steps_only"
+        ],
+        "risk_reassessment": "SCOPED_REVIEW_20270101"
+      },
+      "topic": "fixed-map"
+    },
+    {
+      "id": "BGS-TRACE-2657",
+      "title": "Occupied native curvature pair-sum branching versus vertical branching",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2657.md",
+      "dependencies": [
+        "BGS-TRACE-2656"
+      ],
+      "dependency_scope": "Exact scoped analytic proofs and finite replay kernels, with registered and named raw checkpoint antecedents; no native unheated spectral conclusion imported.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/MANIFEST.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/README.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/independent_occupied_pair_branch_review.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/holonomy/curvature_branching_finite.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/holonomy/CurvaturePairBranchFinite.log",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/holonomy/verify_curvature_branching.py",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/sources/turn-0150/native_logarithmic_trace_norm_actual_rectangle_graph_coarea.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/sources/turn-0150/native_true_antiroot_product_high_principal_angle_heisenberg_transfer.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/sources/turn-0130/native_rare_curvature_forced_separated_spectral_transition.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_curvature_branching.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/CurvaturePairBranchFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/hilbert_global_heat_current_lie_2640_2657.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_occupied_curvature_pair_sum_branching.md"
+      ],
+      "boundary": "True conditional spectral pairs in a putative native frame have occupied polynomially weighted vertical or compensating pair-sum branches at comparison widths N^(-2/5+θ); no simultaneous branching necessity, no closure of coherent survivor rank.",
+      "review": "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/independent_occupied_pair_branch_review.md",
+      "disposition": "1 January 2027. True conditional spectral pairs in a putative native frame have occupied polynomially weighted vertical or compensating pair-sum branches at comparison widths N^(-2/5+θ); no simultaneous branching necessity, no closure of coherent survivor rank. Actual-main and hosted exact checks remain separate.",
+      "inventory": {
+        "methods": [
+          "analytic_proof",
+          "finite_control",
+          "independent_review",
+          "lean_formalization"
+        ],
+        "spof": "unformalized_analytic_chain",
+        "other_weaknesses": [
+          "scoped_not_full_bgs",
+          "partial_lean_finite_steps_only"
+        ],
+        "risk_reassessment": "SCOPED_REVIEW_20270101"
+      },
+      "topic": "fixed-map"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "scope": "proposed new external source records only, not modifications to main registry; integration assigns final graph impacts and canonical paths",
+  "review_date_EKT": "2027-01-01",
+  "compact_proof_hashes": ["4eec01eaaf303a5e127ac2628c563983b40ed0cefb660775de26eba36924f096", "2299d7f8fc672f740a71077fb7f63964d1db8c911519ed393983859718295304"],
+  "records": [
+    {
+      "id": "EXT-ANISIMOV-2011-BALANCED-WEYL",
+      "authors": ["Artem Anisimov"],
+      "title": "On stability of diagonal actions and tensor invariants",
+      "identifier": "arXiv:1101.0053v2",
+      "pinned_version": "arXiv v2, 7 January 2011; 12 pages, 221930 bytes; SHA256 88751bc5da1581633c72e894b89bc4f8ed722cd2c40b9474924344905f44bf46.",
+      "locator": "Theorems 1 (table of invariant tensor-power lengths) and 2 (equivalence with zero-sum Weyl collections), printed pp. 2–3, zero-based PDF pp. 1–2; Definition 2 on printed p. 2.",
+      "mapping": "For the simply connected compact simple cover, use its complexification in characteristic zero and lift the irreducible representation. At any torus element choose a common representation weight by its true multiplicity, then apply the balanced Weyl collection, producing identical eigenvalue marginals with product one. Length is v for type A_(v-1), some length at most four for the other simple types. Descend only for actual group elements from the cover, not arbitrary scalar multiples. No Haar mixing, quantitative dynamics, or physical invariant-rank bound follows directly from this source.",
+      "dependency_role": "Balanced eigenvalue coupling lengths on connected simple Lie factors.",
+      "source_url": "https://arxiv.org/pdf/1101.0053v2",
+      "metadata_landing": "https://arxiv.org/abs/1101.0053v2",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "EXT-GURALNICK-TIEP-2012-FINITE-DEVIATION",
+      "authors": ["Robert M. Guralnick", "Pham Huu Tiep"],
+      "title": "A problem of Kollár and Larsen on finite linear groups and crepant resolutions",
+      "identifier": "DOI:10.4171/JEMS/313",
+      "pinned_version": "J. Eur. Math. Soc. 14 (2012), no. 3, 605–657; directly checked arXiv:1009.2535v1, submitted 13 September 2010, 55 pages, 652412 bytes, PDF SHA256 06688fb2c16c1b0b3bfc10789d0d58037ab66f7a71780b01a7e508bd79afe738.",
+      "locator": "Theorem 1.1 and §5.8, proof of Corollary 1.2, printed pp. 51–52 (zero-based PDF pp. 50–51), especially normal-irreducibility dichotomy and use of cases (ii),(iii). The squared d2/trace identity is Lemma 2.11(iii).",
+      "mapping": "Use only for finite determinant-one lifts of irreducible primitive tensor-indecomposable images. Take normal closure of a noncentral element of squared projective deviation 2(d−|Tr g|), and its conjugates/inverses as generators; central alternative in §5.8 cannot occur. Under d>max(4C²/63,40C), C=max(4,2(d−|Tr g|)), §5.8's proof with this normal subgroup forces the deleted alternating module/normalizer alternative. Do not apply Corollary 1.2 by silently dropping its central alternative, nor apply Th.1.1 to all generators without the normal-closure argument. Relevance is finite-spectrum pairing; no native mixing or BGS universality is imported.",
+      "dependency_role": "Noncentral projectively small primitive finite-group alternative at normalized HS accuracy.",
+      "source_url": "https://arxiv.org/pdf/1009.2535v1",
+      "metadata_landing": "https://ems.press/journals/jems/articles/4396",
+      "checked_on": "2027-01-01"
+    }
+  ],
+  "independent_primary_receipt": "fundamental/peer/independent_compact_model_review.md (5134fb8c...) and fundamental/peer/independent_optimal_compact_threshold.md (4da3536c...)"
+}
