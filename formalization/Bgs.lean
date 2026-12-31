@@ -1780,3 +1780,6 @@ import Bgs.PrimitiveSubordinationMultiplierFinite
 import Bgs.GaborGraphMergeFinite
 import Bgs.EulerCoreMemoryFinite
 import Bgs.CommonMemoryCutFinite
+import Bgs.NativeBroadAffineProperPeriodFinite
+import Bgs.PhysicalZeroFrequencyDefectFinite
+import Bgs.ForwardPoissonIntensityFinite

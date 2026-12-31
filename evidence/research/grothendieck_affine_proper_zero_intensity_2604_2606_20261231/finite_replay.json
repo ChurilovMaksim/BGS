@@ -1,0 +1,327 @@
+{
+  "scope": "Fresh maintained and original numerical replay, repeated bytes and exact optimizer refusal, actual bounded Lean checks. No analytic proof inferred. Original source-specific runs use same environment for exact equality.",
+  "runs": [
+    {
+      "claim": "BGS-TRACE-2604",
+      "path": "computations/verification/verify_groth_affine_proper_verify_native_broad_affine_proper_period_independent.py",
+      "sha256": "13674a76a02ddfd7bfb913186e155ac1261eccf0ae3423fba209c4221062dfb6",
+      "mode": "positive-normal-verify_groth_affine_proper_verify_native_broad_affine_proper_period_independent",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "{\"status\": \"PASS\", \"affine_cases\": 480, \"selected\": 240, \"unselected\": 240, \"wrong_missing_reference_carry_detected\": 240, \"max_each_step_reference_carry\": 3, \"row_column_cases\": 48, \"max_word_expansion_error\": 9.06026125685469e-17, \"impulse_stack_cases\": 72, \"max_impulse_bound_ratio\": 0.7273073117784162, \"scope\": \"Independent exact rational affine winding and real periodic fold tests; generic finite tensor loss-control arithmetic, not a physical asymptotic simulation.\"}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2604",
+      "path": "computations/verification/verify_groth_affine_proper_verify_native_broad_affine_proper_period_independent.py",
+      "sha256": "13674a76a02ddfd7bfb913186e155ac1261eccf0ae3423fba209c4221062dfb6",
+      "mode": "positive-repeat-verify_groth_affine_proper_verify_native_broad_affine_proper_period_independent",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "{\"status\": \"PASS\", \"affine_cases\": 480, \"selected\": 240, \"unselected\": 240, \"wrong_missing_reference_carry_detected\": 240, \"max_each_step_reference_carry\": 3, \"row_column_cases\": 48, \"max_word_expansion_error\": 9.06026125685469e-17, \"impulse_stack_cases\": 72, \"max_impulse_bound_ratio\": 0.7273073117784162, \"scope\": \"Independent exact rational affine winding and real periodic fold tests; generic finite tensor loss-control arithmetic, not a physical asymptotic simulation.\"}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2604",
+      "path": "evidence/research/grothendieck_affine_proper_zero_intensity_2604_2606_20261231/originals/affine-proper-1-verify_native_broad_affine_proper_period_independent.py.txt",
+      "sha256": "a2ecd33fb5c611cba9f888f0c07d0712c6647c39cd5635d73be48f3b1281ff6a",
+      "mode": "original-normal-verify_groth_affine_proper_verify_native_broad_affine_proper_period_independent",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "{\"status\": \"PASS\", \"affine_cases\": 480, \"selected\": 240, \"unselected\": 240, \"wrong_missing_reference_carry_detected\": 240, \"max_each_step_reference_carry\": 3, \"row_column_cases\": 48, \"max_word_expansion_error\": 9.06026125685469e-17, \"impulse_stack_cases\": 72, \"max_impulse_bound_ratio\": 0.7273073117784162, \"scope\": \"Independent exact rational affine winding and real periodic fold tests; generic finite tensor loss-control arithmetic, not a physical asymptotic simulation.\"}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2604",
+      "path": "computations/verification/verify_groth_affine_proper_verify_native_broad_affine_proper_period_independent.py",
+      "sha256": "13674a76a02ddfd7bfb913186e155ac1261eccf0ae3423fba209c4221062dfb6",
+      "mode": "optimizer-refusal-verify_groth_affine_proper_verify_native_broad_affine_proper_period_independent-O",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_affine_proper_verify_native_broad_affine_proper_period_independent.py\", line 5, in <module>\n    raise RuntimeError('run without optimization')\nRuntimeError: run without optimization\n"
+    },
+    {
+      "claim": "BGS-TRACE-2604",
+      "path": "computations/verification/verify_groth_affine_proper_verify_native_broad_affine_proper_period_independent.py",
+      "sha256": "13674a76a02ddfd7bfb913186e155ac1261eccf0ae3423fba209c4221062dfb6",
+      "mode": "optimizer-refusal-verify_groth_affine_proper_verify_native_broad_affine_proper_period_independent-OO",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_affine_proper_verify_native_broad_affine_proper_period_independent.py\", line 5, in <module>\n    raise RuntimeError('run without optimization')\nRuntimeError: run without optimization\n"
+    },
+    {
+      "claim": "BGS-TRACE-2604",
+      "path": "computations/verification/verify_groth_affine_proper_verify_native_broad_affine_proper_period_independent.py",
+      "sha256": "13674a76a02ddfd7bfb913186e155ac1261eccf0ae3423fba209c4221062dfb6",
+      "mode": "optimizer-refusal-verify_groth_affine_proper_verify_native_broad_affine_proper_period_independent-env1",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_affine_proper_verify_native_broad_affine_proper_period_independent.py\", line 5, in <module>\n    raise RuntimeError('run without optimization')\nRuntimeError: run without optimization\n"
+    },
+    {
+      "claim": "BGS-TRACE-2604",
+      "path": "computations/verification/verify_groth_affine_proper_verify_native_broad_affine_proper_period_independent.py",
+      "sha256": "13674a76a02ddfd7bfb913186e155ac1261eccf0ae3423fba209c4221062dfb6",
+      "mode": "optimizer-refusal-verify_groth_affine_proper_verify_native_broad_affine_proper_period_independent-env2",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_affine_proper_verify_native_broad_affine_proper_period_independent.py\", line 5, in <module>\n    raise RuntimeError('run without optimization')\nRuntimeError: run without optimization\n"
+    },
+    {
+      "claim": "BGS-TRACE-2604",
+      "path": "formalization/Bgs/NativeBroadAffineProperPeriodFinite.lean",
+      "sha256": "f0efea6dae052b7de878de8856f4e38b747551948b4a69ef2d5fe086dbde0cb1",
+      "mode": "lean-warning-error",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "'Bgs.NativeBroadAffineProperPeriodFinite.affineCenterCorrection' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeBroadAffineProperPeriodFinite.differenceRecurrence' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeBroadAffineProperPeriodFinite.commonSeamShift' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeBroadAffineProperPeriodFinite.tensorTelescopingCount' does not depend on any axioms\n'Bgs.NativeBroadAffineProperPeriodFinite.apertureSlack' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeBroadAffineProperPeriodFinite.halfPeriodOnly' depends on axioms: [propext, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2605",
+      "path": "computations/verification/verify_groth_zero_budget_verify_physical_zero_frequency_defect.py",
+      "sha256": "384509d4d9ad81a8187291e8781620cc5a3dbaf303c13cc5c209743c02dd9c90",
+      "mode": "positive-normal-verify_groth_zero_budget_verify_physical_zero_frequency_defect",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "{\"cyclic_finite_fourier_observations\": 456, \"exact_mixing_variances\": 79, \"exact_smoothing_variances\": 16, \"finite_compensated_cluster_sizes\": 5, \"positive_defect_gram_tests\": 237, \"rare_mass_and_seams\": 24}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2605",
+      "path": "computations/verification/verify_groth_zero_budget_verify_physical_zero_frequency_defect.py",
+      "sha256": "384509d4d9ad81a8187291e8781620cc5a3dbaf303c13cc5c209743c02dd9c90",
+      "mode": "positive-repeat-verify_groth_zero_budget_verify_physical_zero_frequency_defect",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "{\"cyclic_finite_fourier_observations\": 456, \"exact_mixing_variances\": 79, \"exact_smoothing_variances\": 16, \"finite_compensated_cluster_sizes\": 5, \"positive_defect_gram_tests\": 237, \"rare_mass_and_seams\": 24}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2605",
+      "path": "evidence/research/grothendieck_affine_proper_zero_intensity_2604_2606_20261231/originals/zero-budget-1-verify_physical_zero_frequency_defect.py.txt",
+      "sha256": "5f317d27d4308716532546ae1d2cf4cb365b4f3b7df2fefac1079cb2daec4865",
+      "mode": "original-normal-verify_groth_zero_budget_verify_physical_zero_frequency_defect",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "{\"cyclic_finite_fourier_observations\": 456, \"exact_mixing_variances\": 79, \"exact_smoothing_variances\": 16, \"finite_compensated_cluster_sizes\": 5, \"positive_defect_gram_tests\": 237, \"rare_mass_and_seams\": 24}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2605",
+      "path": "computations/verification/verify_groth_zero_budget_verify_physical_zero_frequency_defect.py",
+      "sha256": "384509d4d9ad81a8187291e8781620cc5a3dbaf303c13cc5c209743c02dd9c90",
+      "mode": "optimizer-refusal-verify_groth_zero_budget_verify_physical_zero_frequency_defect-O",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_zero_budget_verify_physical_zero_frequency_defect.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2605",
+      "path": "computations/verification/verify_groth_zero_budget_verify_physical_zero_frequency_defect.py",
+      "sha256": "384509d4d9ad81a8187291e8781620cc5a3dbaf303c13cc5c209743c02dd9c90",
+      "mode": "optimizer-refusal-verify_groth_zero_budget_verify_physical_zero_frequency_defect-OO",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_zero_budget_verify_physical_zero_frequency_defect.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2605",
+      "path": "computations/verification/verify_groth_zero_budget_verify_physical_zero_frequency_defect.py",
+      "sha256": "384509d4d9ad81a8187291e8781620cc5a3dbaf303c13cc5c209743c02dd9c90",
+      "mode": "optimizer-refusal-verify_groth_zero_budget_verify_physical_zero_frequency_defect-env1",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_zero_budget_verify_physical_zero_frequency_defect.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2605",
+      "path": "computations/verification/verify_groth_zero_budget_verify_physical_zero_frequency_defect.py",
+      "sha256": "384509d4d9ad81a8187291e8781620cc5a3dbaf303c13cc5c209743c02dd9c90",
+      "mode": "optimizer-refusal-verify_groth_zero_budget_verify_physical_zero_frequency_defect-env2",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_zero_budget_verify_physical_zero_frequency_defect.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2605",
+      "path": "computations/verification/verify_groth_zero_budget_verify_independent_low_edge_and_zero_frequency.py",
+      "sha256": "3b675d00ce0e667a957dc0f34b4df5236e2baae74ad9398e21684275c02f7c7f",
+      "mode": "positive-normal-verify_groth_zero_budget_verify_independent_low_edge_and_zero_frequency",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "{\"benchmarks\": [\"5/56\", \"18/5\", \"983/280\"], \"exact_direct_piece_checks\": 69, \"labelled_pair_identity_cases\": 60, \"max_pair_err\": 7.105427357601002e-15, \"minimum_level\": 32, \"minimum_lower\": 4.615631367075767, \"native_32_certificates\": 32, \"zero_frequency_variance_checks\": 180}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2605",
+      "path": "computations/verification/verify_groth_zero_budget_verify_independent_low_edge_and_zero_frequency.py",
+      "sha256": "3b675d00ce0e667a957dc0f34b4df5236e2baae74ad9398e21684275c02f7c7f",
+      "mode": "positive-repeat-verify_groth_zero_budget_verify_independent_low_edge_and_zero_frequency",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "{\"benchmarks\": [\"5/56\", \"18/5\", \"983/280\"], \"exact_direct_piece_checks\": 69, \"labelled_pair_identity_cases\": 60, \"max_pair_err\": 7.105427357601002e-15, \"minimum_level\": 32, \"minimum_lower\": 4.615631367075767, \"native_32_certificates\": 32, \"zero_frequency_variance_checks\": 180}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2605",
+      "path": "evidence/research/grothendieck_affine_proper_zero_intensity_2604_2606_20261231/originals/zero-budget-1-verify_independent_low_edge_and_zero_frequency.py.txt",
+      "sha256": "e83dccf8c3056377a42922159a26c3439b2d085ae4ada8d93aecb62aeb739035",
+      "mode": "original-normal-verify_groth_zero_budget_verify_independent_low_edge_and_zero_frequency",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "{\"benchmarks\": [\"5/56\", \"18/5\", \"983/280\"], \"exact_direct_piece_checks\": 69, \"labelled_pair_identity_cases\": 60, \"max_pair_err\": 7.105427357601002e-15, \"minimum_level\": 32, \"minimum_lower\": 4.615631367075767, \"native_32_certificates\": 32, \"zero_frequency_variance_checks\": 180}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2605",
+      "path": "computations/verification/verify_groth_zero_budget_verify_independent_low_edge_and_zero_frequency.py",
+      "sha256": "3b675d00ce0e667a957dc0f34b4df5236e2baae74ad9398e21684275c02f7c7f",
+      "mode": "optimizer-refusal-verify_groth_zero_budget_verify_independent_low_edge_and_zero_frequency-O",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_zero_budget_verify_independent_low_edge_and_zero_frequency.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2605",
+      "path": "computations/verification/verify_groth_zero_budget_verify_independent_low_edge_and_zero_frequency.py",
+      "sha256": "3b675d00ce0e667a957dc0f34b4df5236e2baae74ad9398e21684275c02f7c7f",
+      "mode": "optimizer-refusal-verify_groth_zero_budget_verify_independent_low_edge_and_zero_frequency-OO",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_zero_budget_verify_independent_low_edge_and_zero_frequency.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2605",
+      "path": "computations/verification/verify_groth_zero_budget_verify_independent_low_edge_and_zero_frequency.py",
+      "sha256": "3b675d00ce0e667a957dc0f34b4df5236e2baae74ad9398e21684275c02f7c7f",
+      "mode": "optimizer-refusal-verify_groth_zero_budget_verify_independent_low_edge_and_zero_frequency-env1",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_zero_budget_verify_independent_low_edge_and_zero_frequency.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2605",
+      "path": "computations/verification/verify_groth_zero_budget_verify_independent_low_edge_and_zero_frequency.py",
+      "sha256": "3b675d00ce0e667a957dc0f34b4df5236e2baae74ad9398e21684275c02f7c7f",
+      "mode": "optimizer-refusal-verify_groth_zero_budget_verify_independent_low_edge_and_zero_frequency-env2",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_zero_budget_verify_independent_low_edge_and_zero_frequency.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2605",
+      "path": "formalization/Bgs/PhysicalZeroFrequencyDefectFinite.lean",
+      "sha256": "76986aa5e46893cbe2424c5983b9493bc8389404b5f11245d8299ecd2606fdcc",
+      "mode": "lean-warning-error",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2605",
+      "path": "formalization/Bgs/PhysicalZeroFrequencyDefectFinite.lean",
+      "sha256": "76986aa5e46893cbe2424c5983b9493bc8389404b5f11245d8299ecd2606fdcc",
+      "mode": "lean-axiom-probe",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "'Bgs.PhysicalZeroFrequencyDefectFinite.centered_square' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.PhysicalZeroFrequencyDefectFinite.variance_total' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.PhysicalZeroFrequencyDefectFinite.positive_missing' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.PhysicalZeroFrequencyDefectFinite.hidden_budget' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.PhysicalZeroFrequencyDefectFinite.square_prefix_value' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.PhysicalZeroFrequencyDefectFinite.two_sided_normalization' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.PhysicalZeroFrequencyDefectFinite.zero_offdiag_mode' depends on axioms: [propext, Quot.sound]\n'Bgs.PhysicalZeroFrequencyDefectFinite.spectral_defect_upper' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.PhysicalZeroFrequencyDefectFinite.triangular_test' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.PhysicalZeroFrequencyDefectFinite.cluster_square' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.PhysicalZeroFrequencyDefectFinite.one_copy_baseline' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.PhysicalZeroFrequencyDefectFinite.even_defect_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "exact_appended_probe": "#print axioms Bgs.PhysicalZeroFrequencyDefectFinite.centered_square\n#print axioms Bgs.PhysicalZeroFrequencyDefectFinite.variance_total\n#print axioms Bgs.PhysicalZeroFrequencyDefectFinite.positive_missing\n#print axioms Bgs.PhysicalZeroFrequencyDefectFinite.hidden_budget\n#print axioms Bgs.PhysicalZeroFrequencyDefectFinite.square_prefix_value\n#print axioms Bgs.PhysicalZeroFrequencyDefectFinite.two_sided_normalization\n#print axioms Bgs.PhysicalZeroFrequencyDefectFinite.zero_offdiag_mode\n#print axioms Bgs.PhysicalZeroFrequencyDefectFinite.spectral_defect_upper\n#print axioms Bgs.PhysicalZeroFrequencyDefectFinite.triangular_test\n#print axioms Bgs.PhysicalZeroFrequencyDefectFinite.cluster_square\n#print axioms Bgs.PhysicalZeroFrequencyDefectFinite.one_copy_baseline\n#print axioms Bgs.PhysicalZeroFrequencyDefectFinite.even_defect_spectrum\n",
+      "probe_sha256": "f6e42489dfefc588716c844c86471bb0cc75b560d4bc1e95021cca58f42ec5f3"
+    },
+    {
+      "claim": "BGS-TRACE-2606",
+      "path": "computations/verification/verify_groth_forward_intensity_verify_forward_heat_intensity_ui_independent.py",
+      "sha256": "676d72b0bcb4ec511e4a4d1ef69223f378d9019f937edac4be7ed32ebfac121e",
+      "mode": "positive-normal-verify_groth_forward_intensity_verify_forward_heat_intensity_ui_independent",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "{\"status\": \"PASS\", \"convex_entropy_cases\": 144, \"maximum_normalized_entropy_error\": 9.569953386212685e-15, \"wrong_entropy_factor_detected\": 8253518.00995186, \"radial_Jensen_cases\": 144, \"finite_gaussian_scaling_cases\": 100, \"maximum_scaling_error\": 1.0658141036401503e-14, \"cyclic_motif_edit_cases\": 162, \"scope\": \"Finite entropy drift and scaling controls, not full stochastic convergence or native input UI.\"}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2606",
+      "path": "computations/verification/verify_groth_forward_intensity_verify_forward_heat_intensity_ui_independent.py",
+      "sha256": "676d72b0bcb4ec511e4a4d1ef69223f378d9019f937edac4be7ed32ebfac121e",
+      "mode": "positive-repeat-verify_groth_forward_intensity_verify_forward_heat_intensity_ui_independent",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "{\"status\": \"PASS\", \"convex_entropy_cases\": 144, \"maximum_normalized_entropy_error\": 9.569953386212685e-15, \"wrong_entropy_factor_detected\": 8253518.00995186, \"radial_Jensen_cases\": 144, \"finite_gaussian_scaling_cases\": 100, \"maximum_scaling_error\": 1.0658141036401503e-14, \"cyclic_motif_edit_cases\": 162, \"scope\": \"Finite entropy drift and scaling controls, not full stochastic convergence or native input UI.\"}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2606",
+      "path": "evidence/research/grothendieck_affine_proper_zero_intensity_2604_2606_20261231/originals/forward-intensity-1-verify_forward_heat_intensity_ui_independent.py.txt",
+      "sha256": "870139ca67f2e8ecd54dcdc4f93b736ed6583085d5207afe627501d34ac0ae9b",
+      "mode": "original-normal-verify_groth_forward_intensity_verify_forward_heat_intensity_ui_independent",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "{\"status\": \"PASS\", \"convex_entropy_cases\": 144, \"maximum_normalized_entropy_error\": 9.569953386212685e-15, \"wrong_entropy_factor_detected\": 8253518.00995186, \"radial_Jensen_cases\": 144, \"finite_gaussian_scaling_cases\": 100, \"maximum_scaling_error\": 1.0658141036401503e-14, \"cyclic_motif_edit_cases\": 162, \"scope\": \"Finite entropy drift and scaling controls, not full stochastic convergence or native input UI.\"}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2606",
+      "path": "computations/verification/verify_groth_forward_intensity_verify_forward_heat_intensity_ui_independent.py",
+      "sha256": "676d72b0bcb4ec511e4a4d1ef69223f378d9019f937edac4be7ed32ebfac121e",
+      "mode": "optimizer-refusal-verify_groth_forward_intensity_verify_forward_heat_intensity_ui_independent-O",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_forward_intensity_verify_forward_heat_intensity_ui_independent.py\", line 4, in <module>\n    raise RuntimeError('run without optimization')\nRuntimeError: run without optimization\n"
+    },
+    {
+      "claim": "BGS-TRACE-2606",
+      "path": "computations/verification/verify_groth_forward_intensity_verify_forward_heat_intensity_ui_independent.py",
+      "sha256": "676d72b0bcb4ec511e4a4d1ef69223f378d9019f937edac4be7ed32ebfac121e",
+      "mode": "optimizer-refusal-verify_groth_forward_intensity_verify_forward_heat_intensity_ui_independent-OO",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_forward_intensity_verify_forward_heat_intensity_ui_independent.py\", line 4, in <module>\n    raise RuntimeError('run without optimization')\nRuntimeError: run without optimization\n"
+    },
+    {
+      "claim": "BGS-TRACE-2606",
+      "path": "computations/verification/verify_groth_forward_intensity_verify_forward_heat_intensity_ui_independent.py",
+      "sha256": "676d72b0bcb4ec511e4a4d1ef69223f378d9019f937edac4be7ed32ebfac121e",
+      "mode": "optimizer-refusal-verify_groth_forward_intensity_verify_forward_heat_intensity_ui_independent-env1",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_forward_intensity_verify_forward_heat_intensity_ui_independent.py\", line 4, in <module>\n    raise RuntimeError('run without optimization')\nRuntimeError: run without optimization\n"
+    },
+    {
+      "claim": "BGS-TRACE-2606",
+      "path": "computations/verification/verify_groth_forward_intensity_verify_forward_heat_intensity_ui_independent.py",
+      "sha256": "676d72b0bcb4ec511e4a4d1ef69223f378d9019f937edac4be7ed32ebfac121e",
+      "mode": "optimizer-refusal-verify_groth_forward_intensity_verify_forward_heat_intensity_ui_independent-env2",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_groth_forward_intensity_verify_forward_heat_intensity_ui_independent.py\", line 4, in <module>\n    raise RuntimeError('run without optimization')\nRuntimeError: run without optimization\n"
+    },
+    {
+      "claim": "BGS-TRACE-2606",
+      "path": "formalization/Bgs/ForwardPoissonIntensityFinite.lean",
+      "sha256": "6594ae07e890bddae37d519efbe8edfd1587385aa51b985075ad57b06b7b0dc4",
+      "mode": "lean-warning-error",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "'Bgs.ForwardPoissonIntensityFinite.entropySquareDerivative' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.ForwardPoissonIntensityFinite.entropyCubicDerivative' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.ForwardPoissonIntensityFinite.tailCutoffSquareBound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.ForwardPoissonIntensityFinite.intensityWeightScaling' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.ForwardPoissonIntensityFinite.intensityMixtureTwo' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.ForwardPoissonIntensityFinite.changedLabelsUnionBound' does not depend on any axioms\n",
+      "stderr": ""
+    }
+  ]
+}

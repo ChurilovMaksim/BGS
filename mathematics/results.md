@@ -1,5 +1,16 @@
 # Theorem families and their limits
 
+## 2026-12-31: Recovered affine proper-period selection, zero-frequency compressibility, forward intensity
+
+**BGS-TRACE-2604 (proved):** [Full native sharp broad difference escape with three genuine legs and every affine proper-period signed stratum of coindex at least three](../mathematics/fixed-map/registration_trace_2604.md). Literal N=41^n, original sharp fixed-width difference projector, three or more Weyl tapes and at least one traceless leg, exact comparison first-edge orbit. Complete native signed affine displacement cosets of every coindex k>=3 negligible with uniform exp(-c m/(log^3 N log log N)); proper dynamical period exact strata and distinct-primitive excision included. At odd m every nonzero proper-period displacement is deleted as a signed sum; at even m genuine half-period and full-period remain. Not absolute per-displacement suppression at bounded coindex, no unrestricted full-period estimate or canonical J2.
+
+**BGS-TRACE-2605 (proved):** [Sharp zero-frequency compressibility separates ergodic density mixing from every hidden local-pair diffraction defect](../mathematics/fixed-map/registration_trace_2605.md). Arbitrary deterministic finite lists with one uniform origin. If finite dimension-first zero-frequency budget B, full unit intensity in every ergodic component and every hidden stationary pair defect is finite positive positive-definite with total mass <=B. B=0 rules out such pair defects and supplies square-count UI (no general converse from absence of a defect, no general sine assertion). Under the separately OPEN bounded marked Ward limits, finite B forces weak unit Sine2, B=0 is equivalent to weak unit Sine2 with square-count UI and sufficient for canonical V=8/3, J2=-4/3; sharp conditional canonical excess <=(8/3)B with nonnative comparison arrays. Actual native B and Ward limits not evaluated.
+
+**BGS-TRACE-2606 (proved):** [Rooted fixed microscopic Dyson heat preserves every initial intensity and propagates same-order count uniform integrability](../mathematics/fixed-map/registration_trace_2606.md). General deterministic or random finite circular spectra at a uniform root. For every p>0, same-order count-power UI propagates uniformly over bounded microscopic times via exact convex Poisson drift. Every realizable stationary rooted law, including intensity-loss limits, retains exactly its original intensity under the rooted fixed-microscopic heat semigroup; individual ergodic components of intensity above one handled by exact Gaussian spatial/time scaling, and component mixture by bounded Laplace limit. No claim of component ergodicity preservation, recovery of lost intensity, new native initial UI/intensity, or original native Sine2/J2.
+
+Independent reviews: [evidence/research/grothendieck_affine_proper_zero_intensity_2604_2606_20261231](../evidence/research/grothendieck_affine_proper_zero_intensity_2604_2606_20261231/README.md).
+
+
 ## 2026-12-31: Recovered pointwise heat, native primitive coefficients and coherent graph completion
 
 **BGS-TRACE-2600 (proved):** [Intensity-preserving weak initial spectra determine every pointwise positive microscopic heat pair energy with the critical low-clock weight](../mathematics/fixed-map/registration_trace_2600.md). General deterministic or random finite initial circular spectra with common uniform origins and intensity-preserving stationary weak limit. At every fixed positive microscopic time compact band pair energy with weight O(u) at zero determined by weak limit, without second count UI. The exact low-clock variance criterion identifies the extra broad subordinate variance condition for nonvanishing-zero weights, with vanishing original broad second variance sufficient. Conditional on weak Sine (before heat or one fixed positive age), all fixed-positive-age pair bands equal CUE; no native premise or unheated J2.
@@ -2073,7 +2084,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2540 registered claims: 2469 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2543 registered claims: 2472 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -2240,7 +2251,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (2430 claims)
+### TRACE family (2433 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -4674,5 +4685,8 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2601` | **PROVED** | Uniform actual primitive-zeta analytic multiplier stability transfers the complete fixed-positive microscopic heat compact-band pair energy |
 | `BGS-TRACE-2602` | **PROVED** | Weighted native Gabor complete Eulerian graph deletion of small branches and spatially spread giant high-excess components |
 | `BGS-TRACE-2603` | **PROVED** | Coherent signed Euler-core memory contraction and exact support-dependent full ratio deletion across a common memory cut |
+| `BGS-TRACE-2604` | **PROVED** | Full native sharp broad difference escape with three genuine legs and every affine proper-period signed stratum of coindex at least three |
+| `BGS-TRACE-2605` | **PROVED** | Sharp zero-frequency compressibility separates ergodic density mixing from every hidden local-pair diffraction defect |
+| `BGS-TRACE-2606` | **PROVED** | Rooted fixed microscopic Dyson heat preserves every initial intensity and propagates same-order count uniform integrability |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
