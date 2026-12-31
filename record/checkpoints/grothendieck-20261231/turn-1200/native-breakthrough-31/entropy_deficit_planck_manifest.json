@@ -1,0 +1,17 @@
+{
+  "scope": "native shortened-clock near-Planck instrument; not global scalar capture or Sine2",
+  "analytic_audits": [
+    "root",
+    "micro_heat_31",
+    "integrate_31"
+  ],
+  "finite": "45 Planck + 5 entropy rational controls PASS",
+  "lean": "4 bounded guards PASS, two standard axiom sets and two axiom-free; not formalization of full argument",
+  "files": {
+    "native_entropy_deficit_near_planck_localization_instrument.md": "498fa8f0bd8d7bcd6d975ea43b8d2b3d529924eec7831cf303a4c3b8103c137a",
+    "verify_entropy_deficit_near_planck_instrument.py": "62b4ad74d260cd61676ace01005a6153093c373df1593e444e96feed706ed0c3",
+    "verify_entropy_deficit_near_planck_instrument.log": "0c5dac082974ac9bb3daa22f44dda429c7cc39ba96c40c6e937fdba78ffba26e",
+    "EntropyDeficitPlanckFinite.lean": "40ef2a6513679fb6cbd7cf528a9bb2e2604a7326413e148799da363a6617599c",
+    "EntropyDeficitPlanckFinite.log": "2a0515c77236d3331cd7c16328fca3e2bbd3b6d18890f2b27312b37cdbcfc151"
+  }
+}

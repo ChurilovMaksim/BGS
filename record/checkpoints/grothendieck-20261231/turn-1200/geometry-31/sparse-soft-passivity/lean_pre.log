@@ -1,0 +1,12 @@
+geometry-31/sparse-soft-passivity/VariableDamperFinite.lean:11:28: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  b ≥ 0
+  a ≥ 0
+  2*a - b ≥ 1
+where
+ a := ↑n * ↑k
+ b := ↑n * ↑(2 * k)
+'Bgs.VariableDamperFinite.decrementIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bgs.VariableDamperFinite.scalarDefectCancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bgs.VariableDamperFinite.rankCostPower' depends on axioms: [sorryAx]
+'Bgs.VariableDamperFinite.weightedSlotCount' depends on axioms: [propext, Classical.choice, Quot.sound]
