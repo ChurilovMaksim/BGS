@@ -1,0 +1,2 @@
+# Candidate and frontier at 04:39 EKB
+#720 remote exact fb4f43a1/tree8200181f verified via independent public git fetch. Still foreign #719 stacked, no merge. Fresh stacked workflow 53056330272 queued, manuscript53056330260 running at 04:37. Monitor created for own exact checks and future ancestry, not for foreign merges. Google Hub updated 04:37. Last archive b243e9d8. This checkpoint supersedes earlier source drafts with verified recent variants; all broad covariance, signed original Half/J2 and native unheated Sine2 open. New work continues.
