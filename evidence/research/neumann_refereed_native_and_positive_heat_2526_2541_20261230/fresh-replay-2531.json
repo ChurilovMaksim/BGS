@@ -1,0 +1,82 @@
+[
+  {
+    "claim": "BGS-TRACE-2531",
+    "mode": "maintained",
+    "source_name": "verify_fixed_strength_static_echo.py",
+    "source_sha256": "0775fe8514caa2a6c47d9ed8b96a95da7505565349b88e2a008ba60f848c5794",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"checks\": {\n    \"Poisson_full_geometric_alias\": 12,\n    \"Wegner_divided_difference_including_ties\": 12,\n    \"actual_finite_Weyl_each_crossing_phase\": 124,\n    \"centered_H_exact\": 12,\n    \"exact_tiny_h_chord_precision\": 144,\n    \"exact_unpinched_overlap_two_strengths\": 144,\n    \"nonGaussian_nonWigner_real_m4_exact\": 1,\n    \"periodized_centered_fourth\": 6,\n    \"periodized_centered_variance\": 6,\n    \"skew_crossing_positive_denominator\": 1069\n  },\n  \"exact_even_moments\": [\n    \"1/2\",\n    \"7/10\",\n    \"433/280\",\n    \"1509479423/329590800\",\n    \"158659605940126452841/9417945684842735040\"\n  ],\n  \"seed\": 625414,\n  \"status\": \"PASS\",\n  \"total\": 1530\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2531",
+    "mode": "maintained-repeat",
+    "source_name": "verify_fixed_strength_static_echo.py",
+    "source_sha256": "0775fe8514caa2a6c47d9ed8b96a95da7505565349b88e2a008ba60f848c5794",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"checks\": {\n    \"Poisson_full_geometric_alias\": 12,\n    \"Wegner_divided_difference_including_ties\": 12,\n    \"actual_finite_Weyl_each_crossing_phase\": 124,\n    \"centered_H_exact\": 12,\n    \"exact_tiny_h_chord_precision\": 144,\n    \"exact_unpinched_overlap_two_strengths\": 144,\n    \"nonGaussian_nonWigner_real_m4_exact\": 1,\n    \"periodized_centered_fourth\": 6,\n    \"periodized_centered_variance\": 6,\n    \"skew_crossing_positive_denominator\": 1069\n  },\n  \"exact_even_moments\": [\n    \"1/2\",\n    \"7/10\",\n    \"433/280\",\n    \"1509479423/329590800\",\n    \"158659605940126452841/9417945684842735040\"\n  ],\n  \"seed\": 625414,\n  \"status\": \"PASS\",\n  \"total\": 1530\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2531",
+    "mode": "original",
+    "source_name": "verify_fixed_strength_static_echo.py",
+    "source_sha256": "eba676ec74c686fe198926dba86ba49538b844b7e82979e81c2ef964055edd37",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"checks\": {\n    \"Poisson_full_geometric_alias\": 12,\n    \"Wegner_divided_difference_including_ties\": 12,\n    \"actual_finite_Weyl_each_crossing_phase\": 124,\n    \"centered_H_exact\": 12,\n    \"exact_tiny_h_chord_precision\": 144,\n    \"exact_unpinched_overlap_two_strengths\": 144,\n    \"nonGaussian_nonWigner_real_m4_exact\": 1,\n    \"periodized_centered_fourth\": 6,\n    \"periodized_centered_variance\": 6,\n    \"skew_crossing_positive_denominator\": 1069\n  },\n  \"exact_even_moments\": [\n    \"1/2\",\n    \"7/10\",\n    \"433/280\",\n    \"1509479423/329590800\",\n    \"158659605940126452841/9417945684842735040\"\n  ],\n  \"seed\": 625414,\n  \"status\": \"PASS\",\n  \"total\": 1530\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2531",
+    "mode": "optimizer-refusal-O",
+    "source_name": "verify_fixed_strength_static_echo.py",
+    "source_sha256": "0775fe8514caa2a6c47d9ed8b96a95da7505565349b88e2a008ba60f848c5794",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration/computations/verification/verify_fixed_strength_static_echo.py\", line 2, in <module>\n    raise RuntimeError('normal verification required; optimized Python rejected')\nRuntimeError: normal verification required; optimized Python rejected\n"
+  },
+  {
+    "claim": "BGS-TRACE-2531",
+    "mode": "optimizer-refusal-OO",
+    "source_name": "verify_fixed_strength_static_echo.py",
+    "source_sha256": "0775fe8514caa2a6c47d9ed8b96a95da7505565349b88e2a008ba60f848c5794",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration/computations/verification/verify_fixed_strength_static_echo.py\", line 2, in <module>\n    raise RuntimeError('normal verification required; optimized Python rejected')\nRuntimeError: normal verification required; optimized Python rejected\n"
+  },
+  {
+    "claim": "BGS-TRACE-2531",
+    "mode": "optimizer-refusal-env1",
+    "source_name": "verify_fixed_strength_static_echo.py",
+    "source_sha256": "0775fe8514caa2a6c47d9ed8b96a95da7505565349b88e2a008ba60f848c5794",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration/computations/verification/verify_fixed_strength_static_echo.py\", line 2, in <module>\n    raise RuntimeError('normal verification required; optimized Python rejected')\nRuntimeError: normal verification required; optimized Python rejected\n"
+  },
+  {
+    "claim": "BGS-TRACE-2531",
+    "mode": "optimizer-refusal-env2",
+    "source_name": "verify_fixed_strength_static_echo.py",
+    "source_sha256": "0775fe8514caa2a6c47d9ed8b96a95da7505565349b88e2a008ba60f848c5794",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration/computations/verification/verify_fixed_strength_static_echo.py\", line 2, in <module>\n    raise RuntimeError('normal verification required; optimized Python rejected')\nRuntimeError: normal verification required; optimized Python rejected\n"
+  },
+  {
+    "claim": "BGS-TRACE-2531",
+    "mode": "lean",
+    "source_name": "NativeFixedStrengthPlanckEchoFinite.lean",
+    "source_sha256": "612d75d9c85aac5e5bb311f0050aecaefc52a31920bdb5a560a87d3e5bc4fd62",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'Bgs.NativeFixedStrengthPlanckEchoFinite.crossingFourth' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFixedStrengthPlanckEchoFinite.varianceMoment' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFixedStrengthPlanckEchoFinite.fourthTaylor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFixedStrengthPlanckEchoFinite.crossingDeterminant' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFixedStrengthPlanckEchoFinite.zeroDateCovariance' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFixedStrengthPlanckEchoFinite.weightedTraceRemoval' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeFixedStrengthPlanckEchoFinite.fixedTangent' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFixedStrengthPlanckEchoFinite.chronologicalPhaseProduct' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeFixedStrengthPlanckEchoFinite.characteristicSign' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFixedStrengthPlanckEchoFinite.chordNormalization' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFixedStrengthPlanckEchoFinite.squareRankMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "stderr": ""
+  }
+]

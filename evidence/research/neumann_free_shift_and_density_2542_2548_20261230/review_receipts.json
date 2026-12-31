@@ -1,0 +1,242 @@
+{
+  "scope": "Reviewed frozen source versions; actual independently authored finite replay; not full mechanical proof or original BGS selection.",
+  "rows": [
+    {
+      "id": "BGS-TRACE-2542",
+      "scope": "For the original configuration and genuine circular Brownian evolution in the stated time regime, convergence at a common uniform origin is precisely equivalent to initial density flatness at the stated mesoscopic scales. This is not a claim that the original density is flat or that the unheated deterministic spectrum is Sine.",
+      "signed_source_reviews": [
+        {
+          "path": "frontier/audit_origin_contour_iff.md",
+          "sha256": "f15edd0830d4c9e5fe2e0224d21d1a05306d53a412f4353703dd9b99d11a2c9b"
+        },
+        {
+          "path": "root-audit/native_full_common_origin_sine_iff_initial_mesoscopic_density_audit.md",
+          "sha256": "672f9a9f027393e32ed49d537ef710ac02e790e9fb7b28b8f1e9e4908ca2bcb7"
+        }
+      ],
+      "original_proof_sha256": [
+        "222a623201e420ed34ff147ab189c056ea4265507758b3451dbc500dd4a5bd66"
+      ],
+      "independent_runs": [
+        {
+          "program": "root-audit/verify_rare_origin_global_saddle_independent.py",
+          "sha256": "9c16ecb17a420acc459b90eb541c336ac64ed1ff051d4c488e8953c14d58c1ce",
+          "exit": 0,
+          "status": "PASS",
+          "stdout": "{\n  \"source\": \"222a623201e420ed34ff147ab189c056ea4265507758b3451dbc500dd4a5bd66\",\n  \"finite_source_cases\": 75,\n  \"good_origin_saddles\": 960,\n  \"unwrapped_action_checks\": 393600,\n  \"min_action_to_required_gaussian_ratio\": 1.993434563885997,\n  \"max_relative_potential_remainder\": 0.011669885379959924,\n  \"max_stationary_slope\": 0.018027860332137102,\n  \"result\": \"PASS\"\n}\n",
+          "stderr": ""
+        },
+        {
+          "program": "frontier/audit_origin_contour_iff.py",
+          "sha256": "9926852c4f9f943b071e18744c88e6eca3f576923903a96836753d31b8023051",
+          "exit": 0,
+          "status": "PASS",
+          "stdout": "{\n  \"controls\": {\n    \"after_wide_smoothing_recovers_density\": 4,\n    \"backwards_heat_displaced_real_line\": 120,\n    \"confluent_comb_true_unfolded_Poisson\": 120,\n    \"discarding_imaginary_part_fails\": 41,\n    \"divergent_age_alone_not_uniform_density\": 8,\n    \"exact_two_complex_contours_plus_crossing_residue\": 120,\n    \"heat_Poisson_actual_nodes\": 12,\n    \"omitting_pole_is_false\": 45,\n    \"rare_clusters_one_scale_absolute_error\": 24,\n    \"reversing_crossing_sign_is_false\": 45,\n    \"signed_half_fields_recover_complex_not_real\": 45\n  },\n  \"numerical_max_errors\": {\n    \"backwards_heat_displaced_real_line\": 1.5100665727558131e-15,\n    \"confluent_comb_true_unfolded_Poisson\": 6.52455867111712e-10,\n    \"exact_two_complex_contours_plus_crossing_residue\": 1.730417126850039e-14,\n    \"heat_Poisson_actual_nodes\": 1.831026719408895e-15,\n    \"rare_clusters_one_scale_absolute_error\": 1.4304211148896684e-09,\n    \"signed_half_fields_recover_complex_not_real\": 1.3788683915077173e-15\n  },\n  \"scope\": \"finite actual alternating residue signs, full Herglotz comparison and quantifiable clustered arrays; no finite test proves local universality\",\n  \"total\": 584\n}\n",
+          "stderr": ""
+        }
+      ]
+    },
+    {
+      "id": "BGS-TRACE-2543",
+      "scope": "All clocks in both original finite statistics are included for levels 25 through 29. The closed interval of early tower levels is not an asymptotic counterexample. Full heated gap-count upper bounds hold at a time averaged over the given interval, not necessarily at its endpoint.",
+      "signed_source_reviews": [
+        {
+          "path": "frontier/audit_missing_raw_pressure.md",
+          "sha256": "9f816d10afd56f0308ff9792c865ca3b51d6fe4b8e1ce853a7da6f63d2969051"
+        },
+        {
+          "path": "root-audit/native_missing_literal_complete_raw_prefix_and_true_diffusive_pressure_audit.md",
+          "sha256": "dcd87a450438913f987c48bd1e7f3bb4044d1a16fef3c4aeb25285d18a358689"
+        }
+      ],
+      "original_proof_sha256": [
+        "84f1c482cb54008c4950b74725c46dc609aa70594a81551c4562f94692c01642"
+      ],
+      "independent_runs": [
+        {
+          "program": "frontier/audit_missing_raw_pressure.py",
+          "sha256": "e1594e7ad6022dc048b2e206f6221b4d69f4b0202f110af8ee911023098df076",
+          "exit": 0,
+          "status": "PASS",
+          "stdout": "{\n  \"closed-five-level-replay\": [\n    [\n      25,\n      \"13.338930599091544806309267797\",\n      \"21.740141044813714982923212079\",\n      8.521259686453064e-27,\n      3.487149028323434e-26\n    ],\n    [\n      26,\n      \"13.338930599091544806309267797\",\n      \"21.740141044813714982923212079\",\n      5.464657808876681e-26,\n      2.3210846248214715e-25\n    ],\n    [\n      27,\n      \"13.338930599091544806309267797\",\n      \"21.740141044813714982923212079\",\n      6.986735593162273e-25,\n      3.156571532363278e-24\n    ],\n    [\n      28,\n      \"13.338930599091544806309267797\",\n      \"21.740141044813714982923212079\",\n      2.4041016350879556e-20,\n      1.153255018420605e-19\n    ],\n    [\n      29,\n      \"13.338930599091544806309267797\",\n      \"21.740141044813714982923212079\",\n      1.6592109084740324e-15,\n      8.228282714708283e-15\n    ]\n  ],\n  \"counts\": {\n    \"complete-heat-pressure\": 2,\n    \"early-all-level-single-gauge\": 24,\n    \"exact-all-pair-Abel-log\": 936,\n    \"finite-full-hypotheses\": 5,\n    \"genuine-full-two-test-enclosure\": 5,\n    \"independent-piecewise-Faulhaber\": 725,\n    \"shifted-positive-block\": 1248,\n    \"transport-claimed-margin\": 5,\n    \"unheated-lower-in-radians\": 2\n  },\n  \"scope\": \"independent divisor and analytic-error propagation, genuinely complete finite tests, positive-heat vs time-zero separation\",\n  \"source\": \"84f1c482cb54008c4950b74725c46dc609aa70594a81551c4562f94692c01642\"\n}\n",
+          "stderr": ""
+        }
+      ]
+    },
+    {
+      "id": "BGS-TRACE-2544",
+      "scope": "The sparse-charge estimate and nonlinear loss apply to the specified nonstationary narrow bands of the native map with the same-index spectator. They do not prove a gap in the stationary sector or the unrestricted unheated two-point law.",
+      "signed_source_reviews": [
+        {
+          "path": "operator-signatures/independent/audit_signature_erasure.md",
+          "sha256": "407bf4334caf807445d84f988df12e2cff3d0c3d5e6371a30662f4315a67881e"
+        },
+        {
+          "path": "operator-signatures/independent/native_coherent_nonstationary_charge_spectators_and_nonlinear_erasure_audit.md",
+          "sha256": "2c177d79537fdce59edc78758ee980b6d94e91609ef5133653804204e7fe3319"
+        }
+      ],
+      "original_proof_sha256": [
+        "ef87da9af89df80de26b651c3c5678c8bfd5e78d6779786fd4a0d92ce667e539"
+      ],
+      "independent_runs": [
+        {
+          "program": "frontier/audit_signature_erasure.py",
+          "sha256": "2aefffe1e75ecc5e5ae2c4fa0e6c9840a609ae95087b03462090b9a3ee6dc625",
+          "exit": 0,
+          "status": "PASS",
+          "stdout": "{\n  \"counts\": {\n    \"Gabor-classical-mutual-information\": 6,\n    \"coherent-cross-swapped-Laue-bounds\": 576,\n    \"exact-nonlinear-four-POVM-Fourier-contraction\": 36,\n    \"four-orientation-unambiguous-tie-break\": 13640,\n    \"free-common-spectator-not-independent\": 13640,\n    \"full-Gabor-joint-normalization\": 12,\n    \"heavy-light-rank-vs-diffuse\": 192,\n    \"label-to-joint-positive-two-blur-exact\": 12,\n    \"no-spectator-fixed-multisets\": 8162,\n    \"rank-control-of-conditional-Gabor-readout\": 6,\n    \"raw-unsmoothed-chord-not-the-POVM\": 12,\n    \"wrong-unconjugated-incoming-witness\": 36\n  },\n  \"residuals\": {\n    \"signed_four_endpoint_err\": 3.184528986116163e-17,\n    \"two-independent-ambiguities-convolution\": 3.608224830031759e-16\n  },\n  \"scope\": \"independent finite structural tests; does not establish a finite-dimensional universal leakage margin\",\n  \"source\": \"ef87da9af89df80de26b651c3c5678c8bfd5e78d6779786fd4a0d92ce667e539\"\n}\n",
+          "stderr": ""
+        }
+      ]
+    },
+    {
+      "id": "BGS-TRACE-2545",
+      "scope": "The fourth-order mixed trace of the original propagator and one frozen observable is evaluated over translated long clock windows. This is not a claim about a fixed clock or the unmarked eigenvalue spacing process.",
+      "signed_source_reviews": [
+        {
+          "path": "root-audit/native_true_frozen_planck_heisenberg_window_fourth_order_freeness_audit.md",
+          "sha256": "e4646dcfe514165c529e5c81d22d2205f86c4f67feab9fbb3414e421c92e5f73"
+        },
+        {
+          "path": "frontier/audit_frozen_fourth.md",
+          "sha256": "27e26169ac20affdfe80da6f3b5797a3c5d4370dff96777508d991df9cc17131"
+        },
+        {
+          "path": "operator-external-audits/audit_native_otoc_free_fourth_independent.md",
+          "sha256": "36f1de9eeb9f0a8f40d8a55b1b3d7854d632863e9fa06d4b1007cc2a58e6dc7b"
+        }
+      ],
+      "original_proof_sha256": [
+        "06a448b2279b739ec5efa0dc3cce5c7e32042ee1557c4b86bb2396df5626df29"
+      ],
+      "independent_runs": [
+        {
+          "program": "frontier/audit_frozen_fourth.py",
+          "sha256": "c2d2ce6614138bb84f8e1d19fb9522df62895bd16db9b4eacca966c18e5ad1b5",
+          "exit": 0,
+          "status": "PASS",
+          "stdout": "{\n  \"counts\": {\n    \"actual-tangent-gaussian-anisotropy\": 5,\n    \"explicit-degree-four-signed-cubature\": 36,\n    \"genuine-same-field-directions\": 35328,\n    \"independent-dates-wrong-contraction\": 25,\n    \"negative-centered-convolution-scalar\": 3,\n    \"positive-spectral-F-vs-direct-norm\": 36,\n    \"same-date-fourth-has-all-pairings\": 9,\n    \"shift-after-sampling-true-pair-majorant\": 90,\n    \"true-commutator-real-trace\": 108\n  },\n  \"residuals\": {\n    \"F-positivity-correlation\": 1.942890293094024e-16,\n    \"direct-quartic-vs-three-Wick\": 2.2204603594052336e-16\n  },\n  \"scope\": \"fully deterministic independent true Hermitian Gabor quartic and positive-measure finite algebra, not a proof of long-time asymptotics\",\n  \"source\": \"06a448b2279b739ec5efa0dc3cce5c7e32042ee1557c4b86bb2396df5626df29\"\n}\n",
+          "stderr": ""
+        },
+        {
+          "program": "operator-external-audits/verify_native_otoc_free_fourth_independent.py",
+          "sha256": "fd3800dea1662aafbc35a946f69403013636b90a990ca58fe16b3081e1dda28b",
+          "exit": 0,
+          "status": "PASS",
+          "stdout": "{\n  \"counts\": {\n    \"M\\u00b2 not F_m but bounded\": 35,\n    \"complete dense Gaussian cubature vs all 3 Wick\": 7,\n    \"exact finite removed scalar in opposite contraction\": 35,\n    \"opposite Wick index actual exact dense basis\": 35,\n    \"physical EHHm covariance\": 35,\n    \"positive shifted Weyl autocorrelation vs exact F_m\": 35,\n    \"real finite commutator sign and factor2\": 7,\n    \"rotated reciprocal Gaussian determinant profile\": 49,\n    \"zero-clock consecutive gives 2sigma4\": 5\n  },\n  \"max_errors\": {\n    \"M\\u00b2 not F_m but bounded\": 0,\n    \"complete dense Gaussian cubature vs all 3 Wick\": 1.1102232176958314e-16,\n    \"exact finite removed scalar in opposite contraction\": 3.3306690738754696e-16,\n    \"opposite Wick index actual exact dense basis\": 1.1102230274630242e-16,\n    \"physical EHHm covariance\": 9.805855017505252e-16,\n    \"positive shifted Weyl autocorrelation vs exact F_m\": 1.4573480142138437e-16,\n    \"real finite commutator sign and factor2\": 2.237099394658017e-14,\n    \"rotated reciprocal Gaussian determinant profile\": 1.5612511283791264e-16,\n    \"zero-clock consecutive gives 2sigma4\": 5.551115123125783e-16\n  },\n  \"negative_controls\": {\n    \"negative centered multiplier\": 5,\n    \"square cannot replace norm\": 30,\n    \"wrong symmetric aperture output\": 42\n  },\n  \"scope\": \"finite algebra and independent exact real Gaussian cubature; not a new long-time asymptotic proof\"\n}\n",
+          "stderr": ""
+        }
+      ]
+    },
+    {
+      "id": "BGS-TRACE-2546",
+      "scope": "All four fixed spectral functions can be polynomials or bounded and continuous almost everywhere for the limiting law. The conclusion averages translated long windows and includes sharp projectors; the four-block argument by itself does not establish full freeness or unmarked local spacing.",
+      "signed_source_reviews": [
+        {
+          "path": "root-audit/native_four_nonlinear_spectral_blocks_audit.md",
+          "sha256": "a0afcc3b8eef5e944156e1677812cccf504f757a87d9a4ae12c543a697ebeb8f"
+        },
+        {
+          "path": "operator-external-audits/audit_four_nonlinear_spectral_blocks_independent.md",
+          "sha256": "fd239a699260f649331d8d3eccefe2f4fb5a628596c65b5c3a215f1b4fb6c1bb"
+        }
+      ],
+      "original_proof_sha256": [
+        "7be9738ebcf15d141f7aaf4fe1e2fb9a736755ec3c779a9ea5d8d90f944c3ce8"
+      ],
+      "independent_runs": [
+        {
+          "program": "root-audit/verify_four_nonlinear_spectral_blocks_independent.py",
+          "sha256": "83cde725525afa99908c8e699838c46914d7244d71f32dc1662e7f6222cce86f",
+          "exit": 0,
+          "status": "PASS",
+          "stdout": "{\n  \"controls\": {\n    \"adjacent_pair_rearrangement\": 280,\n    \"adverse_wrong_phase\": 252,\n    \"complex_filter_autocorrelation\": 280,\n    \"connected_weyl_rearrangement\": 280,\n    \"integer_tree_recovery\": 960,\n    \"opposite_pair_rearrangement\": 280\n  },\n  \"result\": \"PASS\",\n  \"source_sha256\": \"7be9738ebcf15d141f7aaf4fe1e2fb9a736755ec3c779a9ea5d8d90f944c3ce8\"\n}\n",
+          "stderr": ""
+        }
+      ]
+    },
+    {
+      "id": "BGS-TRACE-2547",
+      "scope": "All fixed mixed star moments of the original propagator power and frozen native field are controlled in translated long-window averages. This is a joint marked noncommutative law, not a guarantee at a single date, a local unmarked spacing theorem, or a priority claim.",
+      "signed_source_reviews": [
+        {
+          "path": "root-audit/native_free_bernoulli_shift_and_haar_propagator_audit.md",
+          "sha256": "19047e292623b23f1dd5b439ac0342697f4d62194a351e985a3c06d2b90d38f3"
+        },
+        {
+          "path": "operator-external-audits/audit_native_affine_free_shift_independent.md",
+          "sha256": "317a753d53bcf18c6222ebae5609f13b7b1c907fd62615292ca4825c05ed674a"
+        },
+        {
+          "path": "frontier/audit_free_shift.md",
+          "sha256": "4bbcb3acb40e13f82f3560ff65bc0b334373b5672e8f68d8c1141ef4157069bb"
+        }
+      ],
+      "original_proof_sha256": [
+        "ab222a076cecfe282120334c1c44cd0ed246901a3367a308ffa1d062f97e7843"
+      ],
+      "independent_runs": [
+        {
+          "program": "root-audit/verify_free_bernoulli_shift_independent.py",
+          "sha256": "cb79fcaddfa5e56351c16ec4dc36ecd7ef1c0b515a629fcf8165b1b1eb8cd548",
+          "exit": 0,
+          "status": "PASS",
+          "stdout": "{\n  \"controls\": {\n    \"half_projector_exact\": 125,\n    \"mixed_aperture_exact_fourier\": 125,\n    \"mixed_cauchy\": 125,\n    \"outside_tail_negative\": 125,\n    \"purity_gram\": 125,\n    \"rank_aperture_bound\": 125,\n    \"remote_trace_identity\": 125\n  },\n  \"max_mixed_fourier_error\": 2.331520625160138e-15,\n  \"result\": \"PASS\",\n  \"source_sha256\": \"ab222a076cecfe282120334c1c44cd0ed246901a3367a308ffa1d062f97e7843\"\n}\n",
+          "stderr": ""
+        },
+        {
+          "program": "operator-external-audits/verify_native_all_even_freeness_independent.py",
+          "sha256": "2126a6b42336cb9de23e38d2e4a28d6ea0d584d8fbd70a025f8ebcfa4753f7bd",
+          "exit": 0,
+          "status": "PASS",
+          "stdout": "{\n  \"counts\": {\n    \"Schwartz multiplier retained-tail bound for complex weights\": 10,\n    \"common arbitrary right unitary cancels\": 10,\n    \"compensated component sum zero\": 1742,\n    \"complete individual Gram sign and common tail\": 10,\n    \"consecutive mixed free labels\": 116,\n    \"endpoint removal all arc parities / reflected calendar\": 70,\n    \"mixed double smoothing purity actual opposite differences\": 10,\n    \"no change in later interior tail\": 1742,\n    \"odd terminal conjugate requires extra V\": 16962,\n    \"rank cutoff times mixed purity via HS\": 10,\n    \"separate compensators outside arc\": 18483,\n    \"unique independent interior components\": 18483\n  },\n  \"max_errors\": {\n    \"Schwartz multiplier retained-tail bound for complex weights\": 0,\n    \"common arbitrary right unitary cancels\": 8.881964033218877e-16,\n    \"compensated component sum zero\": 0,\n    \"complete individual Gram sign and common tail\": 1.7763568394002505e-15,\n    \"consecutive mixed free labels\": 0,\n    \"endpoint removal all arc parities / reflected calendar\": 1.0710424936134174e-16,\n    \"mixed double smoothing purity actual opposite differences\": 6.938893903907228e-17,\n    \"no change in later interior tail\": 0,\n    \"rank cutoff times mixed purity via HS\": 0,\n    \"separate compensators outside arc\": 0,\n    \"unique independent interior components\": 0\n  },\n  \"minimal_pair_parities\": {\n    \"(10, 1, 1)\": 16168,\n    \"(10, 2, 0)\": 1446,\n    \"(10, 3, 1)\": 97,\n    \"(10, 4, 0)\": 10,\n    \"(10, 5, 1)\": 1,\n    \"(2, 1, 1)\": 1,\n    \"(4, 1, 1)\": 3,\n    \"(4, 2, 0)\": 1,\n    \"(6, 1, 1)\": 36,\n    \"(6, 2, 0)\": 4,\n    \"(6, 3, 1)\": 1,\n    \"(8, 1, 1)\": 649,\n    \"(8, 2, 0)\": 59,\n    \"(8, 3, 1)\": 6,\n    \"(8, 4, 0)\": 1\n  },\n  \"negative_controls\": {\n    \"arbitrary nonminimal pair loses independence\": 17414,\n    \"dependent inverse tail collapses Gram to rank-one\": 10,\n    \"odd-parity bare tail is wrong\": 40\n  },\n  \"scope\": \"finite graph / cyclic Weyl contracts, not actual long-time native asymptotic\"\n}\n",
+          "stderr": ""
+        },
+        {
+          "program": "operator-external-audits/verify_native_affine_free_shift_independent.py",
+          "sha256": "ddf508c46b7be98da706765517b736c4adef01bd0a88fc2baf680a3e77530351",
+          "exit": 0,
+          "status": "PASS",
+          "stdout": "{\n  \"counts\": {\n    \"actual remote involution bridge\": 240,\n    \"affine Gram uses relative time and signed differences\": 144,\n    \"all-color cyclic free variable weighted equality\": 240,\n    \"full dihedral angle empirical projection law\": 7,\n    \"mixed Gaussian Fourier explicit conjugations\": 48,\n    \"mixed equal-ended positive Cauchy\": 48,\n    \"odd cycles minimal interval independent\": 3599,\n    \"odd cyclic compensation injective\": 3599,\n    \"one interior different endpoints mixed A W B* orientation\": 48,\n    \"positive even Gaussian symplectic weights\": 4,\n    \"remote average HS Cauchy\": 48,\n    \"remote odd reflection trace all signed finite modes\": 287,\n    \"true half-space angle intertwining\": 7\n  },\n  \"max_errors\": {\n    \"actual remote involution bridge\": 9.405287132908993e-14,\n    \"affine Gram uses relative time and signed differences\": 2.0539125955565396e-15,\n    \"all-color cyclic free variable weighted equality\": 1.1775693440128312e-16,\n    \"full dihedral angle empirical projection law\": 4.440892098500626e-16,\n    \"mixed Gaussian Fourier explicit conjugations\": 1.6653912037165107e-15,\n    \"mixed equal-ended positive Cauchy\": 0,\n    \"odd cycles minimal interval independent\": 0,\n    \"odd cyclic compensation injective\": 0,\n    \"one interior different endpoints mixed A W B* orientation\": 4.7756732503834566e-15,\n    \"positive even Gaussian symplectic weights\": 1.5419764230904951e-16,\n    \"remote average HS Cauchy\": 0,\n    \"remote odd reflection trace all signed finite modes\": 0,\n    \"true half-space angle intertwining\": 0\n  },\n  \"negative_controls\": {\n    \"not true for arbitrary non-PD multiplier\": 48,\n    \"wrong remote shift sign fails\": 240\n  },\n  \"scope\": \"finite affine clocks, mixed apertures, cyclic graph and finite dihedral trace controls only\"\n}\n",
+          "stderr": ""
+        },
+        {
+          "program": "frontier/audit_free_shift.py",
+          "sha256": "810d226231a6f8f8e26715574b9cb1feeaf0544110608d113cdb29cfb450db9f",
+          "exit": 0,
+          "status": "PASS",
+          "stdout": "{\n  \"controls\": {\n    \"adapting-tail-to-selected-labels-can-destroy-purity\": 36,\n    \"aperture-rank-must-be-operator-space\": 108,\n    \"endpoint-dependent-only-on-same-component\": 57045,\n    \"exact-free-product-half-arc-moments\": 26,\n    \"minimal-cyclic-arc-component-separation\": 57045,\n    \"mixed-planck-gaussian-CS\": 36,\n    \"positive-actual-symplectic-Gaussian-dual\": 3,\n    \"remote-balanced-terms-orthogonal-exactly\": 456,\n    \"sharp-N-scaling-and-two-fresh-Gram\": 36,\n    \"true-zero-in-tail-after-two-fresh-labels\": 6137\n  },\n  \"residual\": {\n    \"independent-operator-Gram-purity\": 1.3877787807814457e-16,\n    \"positive-Fourier-bilinear-identity\": 6.816085108607083e-16\n  },\n  \"scope\": \"adversarial finite exact/computational checks; not verification of the full asymptotic Egorov or BGS\",\n  \"source\": \"ab222a076cecfe282120334c1c44cd0ed246901a3367a308ffa1d062f97e7843\"\n}\n",
+          "stderr": ""
+        }
+      ]
+    },
+    {
+      "id": "BGS-TRACE-2548",
+      "scope": "Pressure gives an unheated all-origin upper density envelope, not unit intensity. For positive genuine circular heat with qt above four by a fixed margin, the local Sine law uses its endogenous spatial density. No original fixed-strength unmarked local law follows.",
+      "signed_source_reviews": [
+        {
+          "path": "frontier/critical/independent_critical_pressure_sine_audit.md",
+          "sha256": "33a3b1f571957b11c9dcabbcdddcaf3f7098dda47747bb160699059f6af83d3a"
+        },
+        {
+          "path": "root-audit/native_pressure_critical_all_angle_sine_audit.md",
+          "sha256": "cf5fd214404d8880b7ac245d76d1512b8d04310e8048d526e05b7fa1183a7997"
+        }
+      ],
+      "original_proof_sha256": [
+        "20ea1617cf11ad09002fc0fb4101b272eaf61f417c809e7a6c68a1b62983062c"
+      ],
+      "independent_runs": [
+        {
+          "program": "spectral62/independent_critical_pressure_sine.py",
+          "sha256": "0d48c784228d67c6bcb9bcf88454fed4fac61673c1362160f0e5f9a091799ea8",
+          "exit": 0,
+          "status": "PASS",
+          "stdout": "{\n  \"counts\": {\n    \"angular_Jacobian\": 50,\n    \"curved_action_derivative\": 50,\n    \"exact_l1_step_loss\": 135,\n    \"exact_reconstructed_Schur_parameter\": 135,\n    \"global_curve_minimum\": 4850,\n    \"midpoint_exact_threshold\": 25,\n    \"no_positive_midpoint_below_four\": 900,\n    \"positive_differentiable_profile\": 50,\n    \"profile_unit_integral\": 25,\n    \"shape_positive_root\": 50,\n    \"tooth_exact_threshold\": 25,\n    \"total_Schur_cost\": 15,\n    \"vertical_true_stationary_max\": 350\n  },\n  \"numerical_max_errors\": {\n    \"angular_Jacobian\": 4.440892098500626e-16,\n    \"curved_action_derivative\": 2.4068660081866255e-05,\n    \"midpoint_exact_threshold\": 1.1102230246251565e-16,\n    \"profile_unit_integral\": 2.220446049250313e-16,\n    \"shape_positive_root\": 8.881784197001252e-16,\n    \"tooth_exact_threshold\": 4.440892098500626e-16\n  },\n  \"scope\": \"independent small exact rational Schur walks and genuine finite-spectrum curved saddle diagnostics, not the native asymptotic proof\",\n  \"total\": 6660\n}\n",
+          "stderr": ""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "scope": "Fresh exact independent finite constituents, not an analytic proof.",
+  "runs": [
+    {
+      "script_name": "audit_true_quenched_factorial_hierarchy.py",
+      "exact_frozen_sha256": "680b601d8fe5e2ca381acbc9cf300d7d896dec9d1e19d553a7682f1b48945d80",
+      "stdout": "{\n  \"checks\": {\n    \"independent_noise_would_fail\": 12,\n    \"noncommuting_same_noise_mixed_Wick\": 12,\n    \"not_automatically_reducing_exterior\": 24,\n    \"single_common_origin_seam_hard_labels\": 21,\n    \"true_distinct_label_exterior_unequal_resolvents\": 36,\n    \"unrestricted_trace_adverse\": 24\n  },\n  \"seed\": 692351,\n  \"status\": \"PASS\",\n  \"total\": 129\n}\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "script_name": "mixed_determinant_contact_check.py",
+      "exact_frozen_sha256": "6f6b9c24578d2209e35c8d75d0abb711307525c349d083737ee76ad80c1078bf",
+      "stdout": "{\n  \"antithetic_even_ratio_range\": [\n    3.9999721677154523,\n    4.001180108853424\n  ],\n  \"count\": 369,\n  \"linear_ratio_range\": [\n    1.9857637747644195,\n    2.000057632590634\n  ],\n  \"max_relative_cycle_error\": 8.791826330775114e-14,\n  \"scope\": \"Finite witness only: mixed determinant coefficient vs distinct-label Poisson sums.\\nUses the actual odd-level bare quadratic chirp and periodically wrapped Gaussian Gabor frame.\\nNonzero noise is a shared static field. No fixed-strength limiting or Gaussian-tail claims.\",\n  \"tests\": {\n    \"antithetic_path_even_second_order\": 24,\n    \"independent_exact_frechet_vs_richardson\": 24,\n    \"noncommuting_gabor_direction\": 3,\n    \"ordinary_intensities_wrong\": 93,\n    \"physical_trace_cycle_distinct_label\": 123,\n    \"tight_original_gaussian_frame\": 3,\n    \"true_bare_unitarity\": 3,\n    \"true_matrix_exponential_unitarity\": 96\n  }\n}\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "script_name": "independent_centered_diffusion.py",
+      "exact_frozen_sha256": "822225020fc83a52e29c3b7a1b305ab69c69a9f0a4f58826c1529d27f506d433",
+      "stdout": "{\n  \"checks\": {\n    \"all-exact-odd-torus-ambiguity-relative-images\": 5,\n    \"color-horizontal-quadratic-variation-is-scalar\": 5,\n    \"cot-drift-phase-curvature-sign-and-factor\": 27,\n    \"fixed-dimension-local-Vandermonde-contact-order\": 21,\n    \"free-anchor-vs-independent-origin-power\": 21,\n    \"no-even-seam-extrapolation-relative-floor\": 285,\n    \"no-invisible-scalar-velocity-direction\": 3,\n    \"non-Hermitian-averaged-channel-Weyl-twirl\": 5,\n    \"offplusdiagonal-row-normalization\": 3,\n    \"qmin-scale\": 5,\n    \"true-adjoint-generator-each-Weyl-character\": 285,\n    \"wrong-uniform-offdiag-or-relative-wise-floor-falsified\": 3\n  },\n  \"construction\": \"direct finite theta+Gram Gaussian and double-commutator, cyclic cot phases and Haar contact polynomial\",\n  \"max_errors\": {\n    \"all-exact-odd-torus-ambiguity-relative-images\": 1.0547118733938987e-15,\n    \"color-horizontal-quadratic-variation-is-scalar\": 8.881785746690439e-16,\n    \"cot-drift-phase-curvature-sign-and-factor\": 1.8480909607970948e-07,\n    \"fixed-dimension-local-Vandermonde-contact-order\": 2.5762760325620526e-06,\n    \"no-invisible-scalar-velocity-direction\": 4.781331580661075e-16,\n    \"non-Hermitian-averaged-channel-Weyl-twirl\": 2.2560077137716267e-16,\n    \"offplusdiagonal-row-normalization\": 4.440892098500626e-16,\n    \"true-adjoint-generator-each-Weyl-character\": 1.2501488233258872e-16\n  },\n  \"status\": \"PASS\",\n  \"total\": 668\n}\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "script_name": "audit_exponential_rate.py",
+      "exact_frozen_sha256": "1b87744ee780c9b1287d0b58fc51711f0d3b56b4281859976b27eefe06aa6830",
+      "stdout": "{\n  \"counts\": {\n    \"strip_positive\": 16,\n    \"independent_shifted_strip_fourier\": 112,\n    \"wrong_unshifted_multiplier\": 63,\n    \"exponential_maj_nonnormal\": 240,\n    \"two_F_trace_insertion\": 80,\n    \"reciprocal_strip_shallow_deep\": 240,\n    \"first_last_all_subsets\": 120\n  },\n  \"error\": {\n    \"independent_shifted_strip_fourier\": 7.123746037507317e-13,\n    \"two_F_trace_insertion\": 3.552713678800501e-15,\n    \"reciprocal_strip_shallow_deep\": 1.1580429779916289e-14,\n    \"first_last_all_subsets\": 1.1934897514720433e-15\n  },\n  \"scope\": \"finite standalone diagnostics; no claimed native angular asymptotic from numerics\"\n}\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "script_name": "audit_signed_flat.py",
+      "exact_frozen_sha256": "d976ee29204b18f5bc2fa7246aa55bccc55d67aca623e962851385735c74f528",
+      "stdout": "{\n  \"counts\": {\n    \"analytic_literal_Hessian_coefficient\": 1,\n    \"linearized_literal_negative_interval\": 1,\n    \"all_positive_partition_cyclic_determinant\": 126,\n    \"arbitrary_centers_uniform_positive_cone\": 126,\n    \"signed_all_complete_subsets\": 21,\n    \"hierarchy_derivative_orders\": 20\n  },\n  \"errors\": {\n    \"analytic_literal_Hessian_coefficient\": 6.406665904585923e-145,\n    \"all_positive_partition_cyclic_determinant\": 4.234612660525272e-12,\n    \"signed_all_complete_subsets\": 0.0\n  },\n  \"scope\": \"stable actual Hamiltonian sign and independent complex trace ingredients; not an asymptotic proof from numerical propagation\"\n}\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "script_name": "audit_exterior_heat.py",
+      "exact_frozen_sha256": "4b3c60e627ca6ca7ba8fa9d981b52b1e018f238d6aab4801aaff8eb675ca206e",
+      "stdout": "{\n  \"counts\": {\n    \"exterior_pointwise_reference\": 640,\n    \"prefix_including_origin_cancels\": 640,\n    \"dropping_b0_fails\": 640,\n    \"true_partial_mass_and_winding\": 48,\n    \"positive_actual_heat_canonical_upper\": 48,\n    \"raw_prefix_reference_identity\": 48\n  },\n  \"errors\": {\n    \"exterior_pointwise_reference\": 2.9430957006186815e-71,\n    \"prefix_including_origin_cancels\": 6.338975355178699e-71,\n    \"raw_prefix_reference_identity\": 1.98977323509376e-74\n  },\n  \"scope\": \"Blaschke/Green transfer and matched reference exact finite controls; not a computation of the W6 monodromies\"\n}\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "script_name": "independent_four_mode_control.py",
+      "exact_frozen_sha256": "3bf35a160b42b33aefa4312bbc97b235331fd7ef4e6b19f0c3a20d281c85b0b3",
+      "stdout": "{\"checks\": {\"explicit_edge_filter_and_l1\": 5, \"finite_fiber_Haar_domination\": 4096, \"normalized_Gershgorin\": 30, \"resolved_cyclic_gap\": 30, \"sampling_frame_lower\": 30, \"telescoping_original_vector_not_transported\": 254, \"true_diagonal_HS\": 5}, \"largest_Gram_row_error\": 0.006498761206352329, \"max_explicit_reconstruction_error\": 4.33671879742482e-14, \"scaled_minimum_gap\": 20.964342653304175, \"scope\": \"independent geometric numerical control with explicitly recomputed sampling and exact rational telescope/fibre stress tests; not a universal proof\", \"total\": 4450}\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "script_name": "independent_critical_cluster.py",
+      "exact_frozen_sha256": "69f6e1d982c9c8198b63586d6e4d526e394ca8ec94e809dc1244dd0490f9346e",
+      "stdout": "{\n  \"checks\": {\n    \"actual-covariance-compression-restriction\": 80,\n    \"constructed-true-small-spectral-arc\": 40,\n    \"fixed-principal-eigenangles-across-seam-negative\": 20,\n    \"intermediate-before-endpoint-thermal-floor\": 80,\n    \"linear-rank-noncentral-eigenvalue-not-one-direction\": 80,\n    \"minmax-exact-real-index\": 9,\n    \"no-all-traceless-eigenmodes-sharpness\": 4,\n    \"past-duality-endpoint-extrapolation\": 80,\n    \"remove-exactly-leading-r-minus-two-real-directions\": 9,\n    \"scalar-compression-is-not-invariance\": 45,\n    \"scalar-subtraction-rank-factor\": 80,\n    \"self-dual-thermal-rank-including-noncommuting-projector\": 80,\n    \"separated-position-sharpness-worsens-with-dimension\": 1,\n    \"trace-alone-negative\": 52,\n    \"true-critical-covariance-trace-not-thermal-proxy\": 80,\n    \"unknown-center-eliminated-via-true-log\": 40,\n    \"witness-rank-two-scalar-vs-full-invariance\": 45\n  },\n  \"max_errors\": {\n    \"actual-covariance-compression-restriction\": 1.3877787807814457e-16,\n    \"minmax-exact-real-index\": 3.2751579226442118e-15,\n    \"remove-exactly-leading-r-minus-two-real-directions\": 1.1102230246251565e-16,\n    \"scalar-subtraction-rank-factor\": 2.1316282072803006e-14,\n    \"self-dual-thermal-rank-including-noncommuting-projector\": 2.4868995751603507e-14,\n    \"true-critical-covariance-trace-not-thermal-proxy\": 1.4210854715202004e-14,\n    \"witness-rank-two-scalar-vs-full-invariance\": 3.6697895886126867e-16\n  },\n  \"min_M2_over_A\": 0.1380128906767275,\n  \"min_N_lambda_r_minus_1\": 0.4009969767136254,\n  \"separated_doublet_second_ratios\": [\n    0.33676985076191407,\n    0.01463328604733601,\n    0.000504863433850408,\n    1.9957874250561466e-05,\n    8.354973315896662e-07,\n    1.5545383829251316e-09,\n    2.9420847853310115e-12\n  ],\n  \"status\": \"PASS\",\n  \"total\": 825\n}\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "script_name": "independent_native_planck_affine.py",
+      "exact_frozen_sha256": "8c2d030738df37938b564ceeb47f88fc9aef9d3e1bf015c15ced7e2e23331584",
+      "stdout": "{\"checks\": {\"affine_coset_real_Weyl\": 1681, \"bare_zero_atom_layer\": 2, \"exact_early_action\": 24, \"exact_last_action\": 1, \"native_final_bounds\": 25, \"physical_seed_normalizations\": 2, \"true_bare_Fejer_to_orbit_atom\": 1, \"two_shore_symplectic_Fourier\": 2}, \"details\": {\"24\": {\"action\": 0.0007276400406626068, \"bare_bound\": 9.18, \"majorant\": 9.18355851800595}, \"25\": {\"action\": 1.2231629083538422, \"bare_bound\": 8.901, \"majorant\": 10.585219981049066}, \"bare_1681\": 8.796582189335629, \"bare_41\": 8.600000000000003}, \"scope\": \"exact final constants plus direct finite two-shore Gaussian FFT, all affine line cosets at 41; not a native tower simulation\", \"total\": 1738}\n",
+      "stderr": "",
+      "exit": 0
+    }
+  ]
+}

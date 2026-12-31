@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2454 registered claims; latest TRACE: BGS-TRACE-2517.**
-Proved at stated scope: 2383; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**2502 registered claims; latest TRACE: BGS-TRACE-2565.**
+Proved at stated scope: 2431; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,22 +128,22 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
-| [BGS-TRACE-2517](mathematics/fixed-map/registration_trace_2517.md) | Joint late-time law of centered native Planck response and simultaneous small-ball exclusion | proved |
-| [BGS-TRACE-2516](mathematics/fixed-map/registration_trace_2516.md) | Quantitative full damped resonance depth and angular discrepancy at logarithmic clocks | proved |
-| [BGS-TRACE-2515](mathematics/fixed-map/registration_trace_2515.md) | Colored Planck-noise cluster splitting and failure of original marked-resonance invariance | proved |
-| [BGS-TRACE-2514](mathematics/fixed-map/registration_trace_2514.md) | Simultaneous native finite-tower excess on one genuine unitary Brownian path | proved |
-| [BGS-TRACE-2513](mathematics/fixed-map/registration_trace_2513.md) | Entire native unequal-level thermal aperture spectrum and all-channel oscillator compression | proved |
-| [BGS-TRACE-2512](mathematics/fixed-map/registration_trace_2512.md) | General subcubic Weyl-aperture normalized resonance law and natural absorption clock | proved |
-| [BGS-TRACE-2511](mathematics/fixed-map/registration_trace_2511.md) | Ungauged physical subspacing resolvent stability for static native real-unitary noise | proved |
-| [BGS-TRACE-2510](mathematics/fixed-map/registration_trace_2510.md) | Sparse signed Dyson deletion and stationary extended-Sine comparators carrying arbitrary initial diffraction excess | proved |
-| [BGS-TRACE-2509](mathematics/fixed-map/registration_trace_2509.md) | Certified finite tower canonical excess at genuine clock-independent microscopic Dyson time | proved |
-| [BGS-TRACE-2508](mathematics/fixed-map/registration_trace_2508.md) | Native Planck-contact resonance angular dissipation and radial delocalization | proved |
-| [BGS-TRACE-2507](mathematics/fixed-map/registration_trace_2507.md) | Native centered Planck contact: Weyl tangent energy, finite Heisenberg packing and recurring late bands | proved |
-| [BGS-TRACE-2506](mathematics/fixed-map/registration_trace_2506.md) | Conditional real-noise preservation of the unbounded native canonical statistic from source crowding | proved |
-| [BGS-TRACE-2505](mathematics/fixed-map/registration_trace_2505.md) | Deterministic diffraction defect cone with local uniform agreement at every positive Dyson time | proved |
-| [BGS-TRACE-2504](mathematics/fixed-map/registration_trace_2504.md) | Effective center transport and simultaneous native critical-code escape at a fixed clock | proved |
-| [BGS-TRACE-2503](mathematics/fixed-map/registration_trace_2503.md) | Subharmonic order and quantitative finite Blaschke crystallization from a bounded off-shell detector | proved |
-| [BGS-TRACE-2502](mathematics/fixed-map/registration_trace_2502.md) | Adaptive off-shell realization of fixed-height determinant data by the complete unitary heat second moment | proved |
+| [BGS-TRACE-2565](mathematics/fixed-map/registration_trace_2565.md) | Sharp two-generator Egorov accuracy at the Planck threshold and free propagation | proved |
+| [BGS-TRACE-2564](mathematics/fixed-map/registration_trace_2564.md) | The positive aperture criterion for arbitrary fixed symplectic dimension | proved |
+| [BGS-TRACE-2563](mathematics/fixed-map/registration_trace_2563.md) | Coherent all-permutation Planck pairing spans and sparse edge cylinders escape the closed balanced map | proved |
+| [BGS-TRACE-2562](mathematics/fixed-map/registration_trace_2562.md) | Exact weighted unmarked Floquet cocycle and arithmetic-sector collapse on literal levels 33 through 45 | proved |
+| [BGS-TRACE-2561](mathematics/fixed-map/registration_trace_2561.md) | The measurable tangent-metric obstruction to Planck free propagation and nonlinear twist classification | proved |
+| [BGS-TRACE-2560](mathematics/fixed-map/registration_trace_2560.md) | Original pressure-void crystallization and two-scale microscopic hitting | proved |
+| [BGS-TRACE-2559](mathematics/fixed-map/registration_trace_2559.md) | All-rank escape from a dense moving Weyl core and an arbitrary polynomial sparse dictionary | proved |
+| [BGS-TRACE-2558](mathematics/fixed-map/registration_trace_2558.md) | Zero-atom and normalized Hilbert–Schmidt stability of the full affine marked free law | proved |
+| [BGS-TRACE-2557](mathematics/fixed-map/registration_trace_2557.md) | Exact unmarked arithmetic-sector crossover under varying native coupling | proved |
+| [BGS-TRACE-2556](mathematics/fixed-map/registration_trace_2556.md) | Optimal short-time positive Planck certificates and the native signed periodic-root correction | proved |
+| [BGS-TRACE-2555](mathematics/fixed-map/registration_trace_2555.md) | Opposite signs of the genuine radical and nonradical full-primitive sectors through level 32 | proved |
+| [BGS-TRACE-2554](mathematics/fixed-map/registration_trace_2554.md) | Infinite-order toral metaplectics have affine free scrambling; an integrable shear has arithmetic microscopic spectrum | proved |
+| [BGS-TRACE-2553](mathematics/fixed-map/registration_trace_2553.md) | One positive two-ended aperture return characterizes joint free Haar propagation of the frozen Planck mark | proved |
+| [BGS-TRACE-2552](mathematics/fixed-map/registration_trace_2552.md) | True unmarked distinct full-primitive signed interference through the first thirty-two literal tower levels | proved |
+| [BGS-TRACE-2551](mathematics/fixed-map/registration_trace_2551.md) | Complete once-counted same-primitive Gabor occupation at every Gaussian order | proved |
+| [BGS-TRACE-2550](mathematics/fixed-map/registration_trace_2550.md) | Full conditional Sine density mixture for long microscopic Dyson times after the thermodynamic limit | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

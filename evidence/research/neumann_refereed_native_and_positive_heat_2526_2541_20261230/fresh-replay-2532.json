@@ -1,0 +1,82 @@
+[
+  {
+    "claim": "BGS-TRACE-2532",
+    "mode": "maintained",
+    "source_name": "verify_unpinched_classical_correction.py",
+    "source_sha256": "f73f5211ff5679bb78516564e680f8f91aa671ebbce191bb18927e461111c962",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"actual_low_N_Wick\": {\n    \"3\": {\n      \"full_finite_quartics\": [\n        0.0,\n        0.0079481337,\n        0.0476888021,\n        0.124593099,\n        0.2440321181\n      ],\n      \"m4\": 0.19075520833333368,\n      \"variance\": 0.29166666666666696\n    },\n    \"5\": {\n      \"full_finite_quartics\": [\n        0.0,\n        0.0096474115,\n        0.0500279429,\n        0.1235683921,\n        0.2437240886\n      ],\n      \"m4\": 0.23153787532388398,\n      \"variance\": 0.3061728395061727\n    }\n  },\n  \"checks\": {\n    \"actual_all_column_covariance_contraction\": 12,\n    \"actual_annular_two_sided_difference_at_each_date\": 6,\n    \"actual_summed_Wick_quadratic_all_correlated_dates\": 8,\n    \"arbitrary_classical_sequence_second_difference\": 207,\n    \"full_correlated_Gaussian_Laplace_not_product_columns\": 48,\n    \"full_unpinched_optimal_width_from_both_spectral_bases\": 144,\n    \"native_Wick_DC_sixth_order_safe\": 2,\n    \"signed_density_vs_atom_DC\": 207,\n    \"tracefree_real_native_axes\": 4,\n    \"true_dispersion_lower_on_small_op_event\": 468,\n    \"two_independent_spectral_draws_chord_identity\": 468,\n    \"zero_clock_two_sided_turn\": 207\n  },\n  \"source_sha256\": \"4681de759a240acd74ea2d74345fa439c5750daba8e1a83345f4c965b39ca734\",\n  \"status\": \"PASS\",\n  \"total\": 1781\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2532",
+    "mode": "maintained-repeat",
+    "source_name": "verify_unpinched_classical_correction.py",
+    "source_sha256": "f73f5211ff5679bb78516564e680f8f91aa671ebbce191bb18927e461111c962",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"actual_low_N_Wick\": {\n    \"3\": {\n      \"full_finite_quartics\": [\n        0.0,\n        0.0079481337,\n        0.0476888021,\n        0.124593099,\n        0.2440321181\n      ],\n      \"m4\": 0.19075520833333368,\n      \"variance\": 0.29166666666666696\n    },\n    \"5\": {\n      \"full_finite_quartics\": [\n        0.0,\n        0.0096474115,\n        0.0500279429,\n        0.1235683921,\n        0.2437240886\n      ],\n      \"m4\": 0.23153787532388398,\n      \"variance\": 0.3061728395061727\n    }\n  },\n  \"checks\": {\n    \"actual_all_column_covariance_contraction\": 12,\n    \"actual_annular_two_sided_difference_at_each_date\": 6,\n    \"actual_summed_Wick_quadratic_all_correlated_dates\": 8,\n    \"arbitrary_classical_sequence_second_difference\": 207,\n    \"full_correlated_Gaussian_Laplace_not_product_columns\": 48,\n    \"full_unpinched_optimal_width_from_both_spectral_bases\": 144,\n    \"native_Wick_DC_sixth_order_safe\": 2,\n    \"signed_density_vs_atom_DC\": 207,\n    \"tracefree_real_native_axes\": 4,\n    \"true_dispersion_lower_on_small_op_event\": 468,\n    \"two_independent_spectral_draws_chord_identity\": 468,\n    \"zero_clock_two_sided_turn\": 207\n  },\n  \"source_sha256\": \"4681de759a240acd74ea2d74345fa439c5750daba8e1a83345f4c965b39ca734\",\n  \"status\": \"PASS\",\n  \"total\": 1781\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2532",
+    "mode": "original",
+    "source_name": "verify_unpinched_classical_correction.py",
+    "source_sha256": "f5676eadae36216bcb5329e16cab5172d6fe3ff0286088194a149f6fec6240bf",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"actual_low_N_Wick\": {\n    \"3\": {\n      \"full_finite_quartics\": [\n        0.0,\n        0.0079481337,\n        0.0476888021,\n        0.124593099,\n        0.2440321181\n      ],\n      \"m4\": 0.19075520833333368,\n      \"variance\": 0.29166666666666696\n    },\n    \"5\": {\n      \"full_finite_quartics\": [\n        0.0,\n        0.0096474115,\n        0.0500279429,\n        0.1235683921,\n        0.2437240886\n      ],\n      \"m4\": 0.23153787532388398,\n      \"variance\": 0.3061728395061727\n    }\n  },\n  \"checks\": {\n    \"actual_all_column_covariance_contraction\": 12,\n    \"actual_annular_two_sided_difference_at_each_date\": 6,\n    \"actual_summed_Wick_quadratic_all_correlated_dates\": 8,\n    \"arbitrary_classical_sequence_second_difference\": 207,\n    \"full_correlated_Gaussian_Laplace_not_product_columns\": 48,\n    \"full_unpinched_optimal_width_from_both_spectral_bases\": 144,\n    \"native_Wick_DC_sixth_order_safe\": 2,\n    \"signed_density_vs_atom_DC\": 207,\n    \"tracefree_real_native_axes\": 4,\n    \"true_dispersion_lower_on_small_op_event\": 468,\n    \"two_independent_spectral_draws_chord_identity\": 468,\n    \"zero_clock_two_sided_turn\": 207\n  },\n  \"source_sha256\": \"4681de759a240acd74ea2d74345fa439c5750daba8e1a83345f4c965b39ca734\",\n  \"status\": \"PASS\",\n  \"total\": 1781\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2532",
+    "mode": "optimizer-refusal-O",
+    "source_name": "verify_unpinched_classical_correction.py",
+    "source_sha256": "f73f5211ff5679bb78516564e680f8f91aa671ebbce191bb18927e461111c962",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration/computations/verification/verify_unpinched_classical_correction.py\", line 2, in <module>\n    raise RuntimeError('normal verification required; optimized Python rejected')\nRuntimeError: normal verification required; optimized Python rejected\n"
+  },
+  {
+    "claim": "BGS-TRACE-2532",
+    "mode": "optimizer-refusal-OO",
+    "source_name": "verify_unpinched_classical_correction.py",
+    "source_sha256": "f73f5211ff5679bb78516564e680f8f91aa671ebbce191bb18927e461111c962",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration/computations/verification/verify_unpinched_classical_correction.py\", line 2, in <module>\n    raise RuntimeError('normal verification required; optimized Python rejected')\nRuntimeError: normal verification required; optimized Python rejected\n"
+  },
+  {
+    "claim": "BGS-TRACE-2532",
+    "mode": "optimizer-refusal-env1",
+    "source_name": "verify_unpinched_classical_correction.py",
+    "source_sha256": "f73f5211ff5679bb78516564e680f8f91aa671ebbce191bb18927e461111c962",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration/computations/verification/verify_unpinched_classical_correction.py\", line 2, in <module>\n    raise RuntimeError('normal verification required; optimized Python rejected')\nRuntimeError: normal verification required; optimized Python rejected\n"
+  },
+  {
+    "claim": "BGS-TRACE-2532",
+    "mode": "optimizer-refusal-env2",
+    "source_name": "verify_unpinched_classical_correction.py",
+    "source_sha256": "f73f5211ff5679bb78516564e680f8f91aa671ebbce191bb18927e461111c962",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration/computations/verification/verify_unpinched_classical_correction.py\", line 2, in <module>\n    raise RuntimeError('normal verification required; optimized Python rejected')\nRuntimeError: normal verification required; optimized Python rejected\n"
+  },
+  {
+    "claim": "BGS-TRACE-2532",
+    "mode": "lean",
+    "source_name": "NativeUnpinchedClassicalCorrectionFinite.lean",
+    "source_sha256": "8f2f0b4a0ea5d6cf8da00b18d5e4fb19b32e8afb5a26cb39e70f1de4a3907e83",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'Bgs.NativeUnpinchedClassicalCorrectionFinite.fourth_curve_second' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeUnpinchedClassicalCorrectionFinite.fourth_curve_zero' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeUnpinchedClassicalCorrectionFinite.fourth_curve_one' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeUnpinchedClassicalCorrectionFinite.boundary_coefficient' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeUnpinchedClassicalCorrectionFinite.signed_density_atom' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeUnpinchedClassicalCorrectionFinite.triangular_kernel_second' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeUnpinchedClassicalCorrectionFinite.isolated_lag' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeUnpinchedClassicalCorrectionFinite.weighted_two_draw_variance' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeUnpinchedClassicalCorrectionFinite.chord_width' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeUnpinchedClassicalCorrectionFinite.quadratic_zero_clock' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeUnpinchedClassicalCorrectionFinite.true_lag_center' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+    "stderr": ""
+  }
+]

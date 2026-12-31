@@ -1,5 +1,13 @@
 # BGS research brief
 
+Seventeen independently reviewed results distinguish original finite primitive sectors, conditional positive-time Sine mixtures, closed-map operator escape and marked Planck free propagation. The original fixed-strength unmarked microscopic limit remains open.
+
+Seven independently reviewed claims separate the translated-window joint free law of the original propagator and one frozen field from local unmarked spacing, and positive Brownian bulk from initial density flatness. The original fixed-strength unmarked BGS problem remains open.
+
+Sixteen independently reviewed claims separate the full Sine2 law at positive vanishing Brownian time from the actual unheated BGS limit, the true finite native tower from shrinking-coupling asymptotics, and marked echoes, filters and dissipative dynamics from original unmarked statistics. The literal fixed-strength unmarked limit remains open.
+
+Eight independently reviewed physical and comparison results: quenched factorial transfer, centered diffusion, resonance depth, signed short clocks and heat, polynomial four-mode control, rank-linear critical splitting and finite-tower affine Planck bounds. Quantitative native operator and finite-level laws are separated from auxiliary heat and unmarked BGS, which remains open.
+
 Independently reviewed unequal-level native thermal spectrum, finite common-path heat transport, colored noise, and separate native damped and late-time responses. Source hypotheses are individual; none supplies the unmarked fixed-time Sine2 law.
 
 Five independently reviewed results on native damped resonances, genuine finite Brownian time, signed Dyson deletion, mixed resolvent stability and general Weyl apertures. Finite native, asymptotic native operator-level and deterministic comparison statements are kept distinct; literal BGS remains open.

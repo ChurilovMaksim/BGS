@@ -1,0 +1,479 @@
+{
+  "scope": "Reviewed frozen source versions; actual independently authored finite replay; not full mechanical proof or original BGS selection.",
+  "rows": [
+    {
+      "id": "BGS-TRACE-2526",
+      "scope": "Every sufficiently large native dimension and every stated radius up to a fixed fraction of dimension obey the original translated logarithmic-window Weyl tail estimate. It is not a two-level eigenphase law.",
+      "signed_source_reviews": [
+        {
+          "path": "operator-observe/independent/audit_macroscopic_unmeasured.md",
+          "sha256": "5dfe3f05bf8bf34b33f4aeca76c6efdb2aa1090eaebdaca12f60c7731cac3781"
+        },
+        {
+          "path": "operator-observe/independent/native_macroscopic_unmeasured_weyl_observability_audit.md",
+          "sha256": "c2717ff5c6c6b828bbcb2b3734497d55f10df20fb08f21e3aada10f967c68e59"
+        }
+      ],
+      "original_proof_sha256": [
+        "1199cc1072edd91d568c5948cd9b5f310efb959908bb0b5650cd1c3a37f06503"
+      ],
+      "independent_runs": [
+        {
+          "program": "frontier/audit_macroscopic_unmeasured.py",
+          "sha256": "f355dd9911ff2dc4162943a9f15fcde3d5af62d5ba0ce9ffbb7a259bec0f691c",
+          "exit": 0,
+          "status": "PASS",
+          "stdout": "{\n  \"allgrid_success\": 83,\n  \"counts\": {\n    \"cyclic_exact_unmeasured_charge_occupation\": 12090,\n    \"exact_negative_window_residue_tiling\": 96,\n    \"generator_true_form_schur_bound\": 9,\n    \"individual_rejected_vector_duality\": 1800,\n    \"modular_skew_two_axis_true_commutator\": 3,\n    \"noncommuting_rotation_and_fixed_radius_negative\": 1,\n    \"nonvacuous_all_traceless_grid_leak\": 83,\n    \"scalar_bell_exception_is_necessary\": 96,\n    \"shrinking_radius_through_true_folded_heatfree_kick\": 18,\n    \"squared_monitored_budget\": 120,\n    \"unmeasured_bound_dimension_rank_dates_free\": 120,\n    \"weighted_permutation_projector_removal_all_states\": 96\n  },\n  \"fixed_radius_counterexamples\": 17,\n  \"max_union_sharpness\": 0.8903152374420736,\n  \"min_bare_cycle_exterior_fraction\": 0.2,\n  \"noncommuting_configurations\": 120,\n  \"source_sha256\": \"1199cc1072edd91d568c5948cd9b5f310efb959908bb0b5650cd1c3a37f06503\",\n  \"status\": \"PASS\",\n  \"total\": 14532\n}\n",
+          "stderr": ""
+        }
+      ]
+    },
+    {
+      "id": "BGS-TRACE-2527",
+      "scope": "The actual annealed product shares each date’s kick between the two legs and resamples between dates. Its half-time has order log N plus inverse intensity; the all-later trace plateau is not a static spectral assertion.",
+      "signed_source_reviews": [
+        {
+          "path": "operator-heat-final/independent/audit_gabor_heat.md",
+          "sha256": "28513e038af2633e98e48c79797373386147ee46323e032007e70cf04021ef62"
+        },
+        {
+          "path": "operator-heat-final/independent/audit_gabor_heat_sharp.md",
+          "sha256": "f47f65f77f37cfce9ddad72399e07278575e1fea553d6581460a96d5593cbc0f"
+        },
+        {
+          "path": "operator-heat-final/independent/native_optimal_gabor_temporal_heat_relaxation_audit.md",
+          "sha256": "9d1f7e7e49ce66e8479359a4a210cafe3348cc1e9f5206231213e1cbd01d0f8d"
+        }
+      ],
+      "original_proof_sha256": [
+        "9600c4c1c303a9f37a30b5de6fb284a03a112b441dc8074fd673382bae353a06",
+        "61f01915fca39a37a23b0fdf947f3a8bd2c7d9303909b9d303bf53cdfb69a71f"
+      ],
+      "independent_runs": [
+        {
+          "program": "operator-heat-final/independent/audit_gabor_heat.py",
+          "sha256": "6a11a0065ffa46e5d174feff86d5ca3688f84a44cbb6c27174eb7ed3e6218813",
+          "exit": 0,
+          "status": "PASS",
+          "stdout": "{\n  \"counts\": {\n    \"true_Choi_Weyl_normalization\": 3,\n    \"probability_mass\": 3,\n    \"real_Brownian_scalar_compensator\": 3,\n    \"double_commutator_not_one_shore\": 3,\n    \"two_sided_defect_factorization\": 9,\n    \"probabilistic_no_jump_lower\": 36,\n    \"left_adjoint_telescope\": 36,\n    \"right_true_pre_damping_telescope\": 36,\n    \"one_Cauchy_no_date_factor\": 36\n  },\n  \"errors\": {\n    \"true_Choi_Weyl_normalization\": 6.106228021010342e-16,\n    \"probability_mass\": 6.661338147750939e-16,\n    \"real_Brownian_scalar_compensator\": 6.66148147430592e-16,\n    \"double_commutator_not_one_shore\": 8.049217717296632e-16,\n    \"two_sided_defect_factorization\": 1.3322676295501878e-15,\n    \"left_adjoint_telescope\": 1.9984014443252818e-15,\n    \"right_true_pre_damping_telescope\": 2.4667767828390197e-15\n  },\n  \"scope\": \"clean finite true coherent field map, CP/Brownian identity, generic U temporal propagation, no static spectrum inference\"\n}\n",
+          "stderr": ""
+        },
+        {
+          "program": "operator-heat-final/independent/audit_gabor_heat_sharp.py",
+          "sha256": "0ce8dc0d3720a69c36fb9c343e85b7f5fb172ce1cd5eddb602081aa8d107d9d8",
+          "exit": 0,
+          "status": "PASS",
+          "stdout": "{\n  \"status\": \"pass\",\n  \"counts\": {\n    \"complete_words\": 29568,\n    \"physical_expectations\": 24,\n    \"unconditioned_endpoint_means\": 24,\n    \"good_conditioning_wrong\": 24,\n    \"good_gap_telescopes\": 17112,\n    \"complete_error_splits\": 24,\n    \"defect_orbit_checks\": 756\n  },\n  \"max_errors_or_adverse_effect\": {\n    \"physical\": 2.3735297327785233e-15,\n    \"endpoint\": 2.6521647606817293e-16,\n    \"defect_ratio\": 0.433762085878477,\n    \"good_marginal_gap\": 0.14600091099296386\n  },\n  \"scope\": \"independent finite tests of proof algebra; no finite control is a fixed-tau limit or proof of native spectral input\"\n}\n",
+          "stderr": ""
+        }
+      ]
+    },
+    {
+      "id": "BGS-TRACE-2528",
+      "scope": "The unmeasured native trajectory of the specified nonflat operator escapes arbitrary translated Weyl balls in the stated windows, including adaptive centers. This is not a two-level eigenphase statistic.",
+      "signed_source_reviews": [
+        {
+          "path": "operator-moving/independent/independent_native_nonflat_moving_audit.md",
+          "sha256": "c7f22d3a287731b0dfd0eed06e44113ec84b93c9983e2e6b547ff129b2e76c9e"
+        },
+        {
+          "path": "operator-moving/independent/native_arbitrarily_moving_weyl_observability_audit.md",
+          "sha256": "3011c9ac986907b47644152afc3dd0846e2071f71b7f029f344658350da8fd7b"
+        }
+      ],
+      "original_proof_sha256": [
+        "72cd2dc3097c3062fa12a8eb91d61bf7f316c32aa1b5aa555807541254180fcc"
+      ],
+      "independent_runs": [
+        {
+          "program": "signed_giant62/independent_native_nonflat_moving.py",
+          "sha256": "2c831b918615486a7c879fa12fbe6b3d93fa0fd3a7d0ba4181860e741589c328",
+          "exit": 0,
+          "status": "PASS",
+          "stdout": "{\n  \"checks\": {\n    \"actual-rank-one-cross-ambiguity-eigenoperator-coefficients\": 36,\n    \"exact-center-independent-nonlinear-difference\": 144,\n    \"exact-plateau-not-sharp-mask\": 12,\n    \"finite-Fejer-entrywise-positive-conjugation-mixture\": 12,\n    \"nonflat-purity-partial-isometry-normalization\": 48,\n    \"sharp-Weyl-cut-not-op-contraction\": 12,\n    \"true-Weyl-left-recenter-including-seam\": 144,\n    \"true-noncommuting-product-Weyl-difference-support\": 144,\n    \"two-norms-control-smooth-plateau\": 144,\n    \"unweighted-nonlinear-operator-bound-all-chosen-centres\": 144\n  },\n  \"finite_scope\": \"all finite transform/product steps; native dynamical observability 1199cc10 remains analytic input\",\n  \"max_errors\": {\n    \"actual-rank-one-cross-ambiguity-eigenoperator-coefficients\": 3.903127820947816e-18,\n    \"exact-center-independent-nonlinear-difference\": 8.881784197001252e-16,\n    \"nonflat-purity-partial-isometry-normalization\": 9.992007221626409e-16,\n    \"true-Weyl-left-recenter-including-seam\": 3.660266534311063e-16\n  },\n  \"status\": \"PASS\",\n  \"total\": 840\n}\n",
+          "stderr": ""
+        }
+      ]
+    },
+    {
+      "id": "BGS-TRACE-2529",
+      "scope": "At a common prescribed positive Brownian age the compact-band pair observable obeys a one-sided upper bound and uniform time modulus. The radial Jacobian identity is separately recovered rather than attributed to TRACE2491. No two-sided unheated limit follows.",
+      "signed_source_reviews": [
+        {
+          "path": "frontier/audit_common_stieltjes.md",
+          "sha256": "fa577f19b61d82cadd3b89cd2d69c8224e024263368736b4e0bd6fe65a73857c"
+        },
+        {
+          "path": "root-audit/native_common_time_uniform_regularization_stieltjes_audit.md",
+          "sha256": "b9e6951070ea5c80fd2bcab28f72e9f80d70f7a24bb224a3cd094973375805de"
+        }
+      ],
+      "original_proof_sha256": [
+        "7b52779341081ed1b7d6d7e387919aeab8e76f2d203182e8d921e7de01a7d927"
+      ],
+      "independent_runs": [
+        {
+          "program": "root-audit/verify_stieltjes_radial_common_age_independent.py",
+          "sha256": "d840386d9852b4638233ba22d629a87e2a8bb179f026889cb12f12bde6df6240",
+          "exit": 0,
+          "status": "PASS",
+          "stdout": "{\n  \"source\": \"7b52779341081ed1b7d6d7e387919aeab8e76f2d203182e8d921e7de01a7d927\",\n  \"pointwise_root_checks\": 25488,\n  \"angle_mean_cases\": 48,\n  \"direct_cauchy_coefficient_identity_cases\": 12,\n  \"max_root_ratio\": 0.2189917981672955,\n  \"max_convex_chord_ratio\": 0.9741989428521943,\n  \"max_I_mass_ratio\": 0.35290616331482766,\n  \"max_Laplace_modulus_ratio\": 0.021388260935828827,\n  \"max_direct_identity_abs_error\": 1.0443035325380379e-15,\n  \"result\": \"PASS\"\n}\n",
+          "stderr": ""
+        },
+        {
+          "program": "frontier/audit_common_stieltjes.py",
+          "sha256": "a2a825e180f3853a6700ba76e65b05a66d3d3dac7fb1bacc396938ec6366dc3d",
+          "exit": 0,
+          "status": "PASS",
+          "stdout": "{\n  \"checks\": {\n    \"actual_Bernstein_uniform_and_three_power_coefficients\": 15,\n    \"actual_all_mode_Laplace_identity\": 108,\n    \"actual_clock_specific_integral_to_mass_one\": 18,\n    \"all_angle_stieltjes_concave_inverse\": 324,\n    \"area_modulus_at_true_normalization\": 324,\n    \"exact_finite_moving_Blaschke_Green_survival\": 54,\n    \"genuine_small_time_modulus_numeric\": 9,\n    \"integrated_angular_root_no_uniform_intensity\": 108,\n    \"pointwise_moving_root_Holder\": 324,\n    \"pointwise_x_need_not_be_b_plus_k\": 1,\n    \"separate_parameter_monotonicity\": 324\n  },\n  \"max_pointwise_ratio\": 0.39134369064885177,\n  \"source_sha256\": \"7b52779341081ed1b7d6d7e387919aeab8e76f2d203182e8d921e7de01a7d927\",\n  \"status\": \"PASS\",\n  \"strict_nonconstant_angles\": 84,\n  \"total\": 1609\n}\n",
+          "stderr": ""
+        }
+      ]
+    },
+    {
+      "id": "BGS-TRACE-2530",
+      "scope": "All unordered distinct labels enter the actual unpinched diffusion bound averaged over a positive time interval, with explicit evaluations on the specified finite native tower. There is no deterministic endpoint assertion or result for the unheated infinite spectrum.",
+      "signed_source_reviews": [
+        {
+          "path": "frontier/audit_unpinched_softlog.md",
+          "sha256": "378c0fb380db12d2fa627d857fca5c9212ebe0803a698009d25594caf78f9c69"
+        },
+        {
+          "path": "root-audit/native_unpinched_planck_soft_log_full_pair_diffusion_audit.md",
+          "sha256": "9956bf07802a9e7660ddbbbaa7e0e9fe599c8d58c06541619fc0d4b220710d82"
+        }
+      ],
+      "original_proof_sha256": [
+        "d1755369f7257d860ad133d05a516146687db5fab15331190118e19547f0e189"
+      ],
+      "independent_runs": [
+        {
+          "program": "frontier/audit_unpinched_softlog.py",
+          "sha256": "b0837e0a48b4715bdd9ad755f9f057e3df836208d7246a13f9c865d26a293623",
+          "exit": 0,
+          "status": "PASS",
+          "stdout": "{\n  \"status\": \"PASS\",\n  \"checks\": {\n    \"exact_rational_cyclic_triples\": 7580,\n    \"native_Weyl_covariance_rows\": 225,\n    \"full_real_direction_D_and_offdiagonal\": 173,\n    \"smooth_entire_matrix_generator_inequality\": 45,\n    \"group_finite_difference_vs_true_angular_generator\": 30,\n    \"subtracted_cotangent_rate\": 1800,\n    \"unsubtracted_local_pole_negative\": 398,\n    \"exact_collision_extension\": 15,\n    \"native_exact_bare_energy\": 25\n  },\n  \"worst\": {\n    \"covariance\": 2.7755575615628914e-16,\n    \"group_generator_relative\": 2.8140812616818214e-05\n  },\n  \"scope\": \"independent real matrix-direction and finite source arithmetic; no inference that the endpoint equals time average\"\n}\n",
+          "stderr": ""
+        }
+      ]
+    },
+    {
+      "id": "BGS-TRACE-2531",
+      "scope": "The profile concerns a fixed-strength quenched two-spectrum eigenbasis overlap. The covariance tail, not Liu’s optimal dimension theorem, is used here. It does not establish unweighted eigenphase spacing.",
+      "signed_source_reviews": [
+        {
+          "path": "frontier/audit_echo_chords.md",
+          "sha256": "1a9edae8650ff45ee6754e23faa725d4aec75db975ce7afc1b9f0393a8d49226"
+        },
+        {
+          "path": "root-audit/native_fixed_strength_static_planck_echo_audit.md",
+          "sha256": "5ee991881cb970276f698b3e66add7081536698a72e64a6536b159cc9755ddb7"
+        }
+      ],
+      "original_proof_sha256": [
+        "311592331f1035a974b6b0fd2804815eda4745c9063cab688724cc57ac0958a8"
+      ],
+      "independent_runs": [
+        {
+          "program": "frontier/audit_echo_chords.py",
+          "sha256": "89152b573866cb482b65490bd47aa8ce387842003a50e68f982518f463f015aa",
+          "exit": 0,
+          "status": "PASS",
+          "stdout": "{\n  \"status\": \"pass\",\n  \"counts\": {\n    \"real_wick_pairings\": 38,\n    \"symplectic_wick_pairings\": 38,\n    \"sampled_oriented_words\": 1040,\n    \"wrong_orientations_detected\": 589,\n    \"chord_formula_moments\": 1069,\n    \"spectral_Fourier\": 125,\n    \"static_nested\": 125,\n    \"incorrect_refresh_detected\": 30,\n    \"normalized_chord\": 100,\n    \"arbitrarily_tiny_Dh\": 25\n  },\n  \"max_errors\": {\n    \"real_wick\": 1.1102230246251565e-16,\n    \"word_phases\": 2.2050397880629427e-15,\n    \"cross_spectrum\": 6.0804973024638364e-15,\n    \"nested\": 4.662937870452273e-15,\n    \"chord\": 2.666445792512423e-10,\n    \"tiny\": 3.3306690763837653e-16\n  },\n  \"gaussian_determinant_moments\": {\n    \"2\": 0.5,\n    \"4\": 0.7,\n    \"6\": 1.5464285714285715,\n    \"8\": 4.579859094974734,\n    \"10\": 16.846519532967196\n  },\n  \"scope\": \"Hermitian same-frame finite tests with actual Gaussian seed and bare cat comparators; not an asymptotic proof, independent fresh fields are used only as negative controls\"\n}\n",
+          "stderr": ""
+        }
+      ]
+    },
+    {
+      "id": "BGS-TRACE-2532",
+      "scope": "The first classical correction is an annealed fixed-clock coefficient of a marked two-spectrum overlap, using the existing native weighted periodic theorem. It is not the unmarked Heisenberg-time form factor.",
+      "signed_source_reviews": [
+        {
+          "path": "operator-external-audits/audit_frontier_static_subprincipal.md",
+          "sha256": "dafff530e0293dfdc2603a49ab69fd85fdfbd7758d33d709b45ec5f30a357752"
+        }
+      ],
+      "original_proof_sha256": [
+        "4681de759a240acd74ea2d74345fa439c5750daba8e1a83345f4c965b39ca734"
+      ],
+      "independent_runs": [
+        {
+          "program": "operator-external-audits/audit_frontier_static_subprincipal.py",
+          "sha256": "4aee2d78eb59a3faf49348d767ac2812537e10c37d70215d1e51ccf04a36fb96",
+          "exit": 0,
+          "status": "PASS",
+          "stdout": "{\n  \"status\": \"PASS\",\n  \"counts\": {\n    \"wick\": 6,\n    \"difference\": 21,\n    \"dc\": 5,\n    \"direct_pauli\": 10,\n    \"wrong_chron\": 18,\n    \"all_weyl\": 56\n  },\n  \"native_weyl_wick\": [\n    {\n      \"n\": 41,\n      \"sigma\": 0.4756097560975614,\n      \"quartic\": 0.02619224667856439,\n      \"twisted\": 0.17620464009518175\n    },\n    {\n      \"n\": 67,\n      \"sigma\": 0.48507462686567177,\n      \"quartic\": 0.0273288408702755,\n      \"twisted\": 0.18529739362887063\n    },\n    {\n      \"n\": 81,\n      \"sigma\": 0.4876543209876543,\n      \"quartic\": 0.027642508763907937,\n      \"twisted\": 0.18780673677793017\n    },\n    {\n      \"n\": 123,\n      \"sigma\": 0.49186991869918617,\n      \"quartic\": 0.02815866878180968,\n      \"twisted\": 0.1919360169211442\n    },\n    {\n      \"n\": 201,\n      \"sigma\": 0.4950248756218907,\n      \"quartic\": 0.028547870102225207,\n      \"twisted\": 0.1950496274844683\n    },\n    {\n      \"n\": 321,\n      \"sigma\": 0.49688473520249177,\n      \"quartic\": 0.028778471676322966,\n      \"twisted\": 0.19689444007725046\n    }\n  ],\n  \"scope\": \"Finite and bare controls; limiting quartic Wick law uses independent closed fixed-date comparison.\"\n}\n",
+          "stderr": ""
+        }
+      ]
+    },
+    {
+      "id": "BGS-TRACE-2533",
+      "scope": "The stationary triangular filter and separately designed capped perturbation have different hypotheses. Cluster and finite-tower pair bounds do not supply dimension-uniform repulsion for the unfiltered original unitary.",
+      "signed_source_reviews": [
+        {
+          "path": "frontier/audit_filtered_nonlinear.md",
+          "sha256": "041d271185cd38efe1026239a2dc1b290a5d61918c42e7ac232243df2baeeb90"
+        },
+        {
+          "path": "frontier/audit_unmarked_erosion.md",
+          "sha256": "7eae923708071a26fba28f2c12f99616dc3506024cfeb643fde84412824e9f4e"
+        }
+      ],
+      "original_proof_sha256": [
+        "b8bc869063007839fc811735922a425a004fdd4639d09deac34f767705f49166",
+        "3d0a267803cb8f8cd7d5f5a1dbff7c246a74d3186bf230fad1a75282078088e2"
+      ],
+      "independent_runs": [
+        {
+          "program": "frontier/audit_filtered_nonlinear.py",
+          "sha256": "35a8e3b27a4a1222320bd2db2b62cff0b9958c1e0188c997b86aa0663769a397",
+          "exit": 0,
+          "status": "PASS",
+          "stdout": "{\n  \"counts\": {\n    \"true_filter_Fourier\": 20,\n    \"actual_global_invariant_blocks\": 192,\n    \"pathwise_traceless_cov_floor\": 192,\n    \"true_angle_lifts_zero_sum\": 192,\n    \"noncommutative_inverse_angle_HS\": 192,\n    \"true_all_cluster_inverse_bound\": 192,\n    \"bounded_perturbation_no_cross_components\": 96,\n    \"nonatom_radial_density_derivative\": 300\n  },\n  \"errors\": {\n    \"true_filter_Fourier\": 1.3877787807814457e-17,\n    \"actual_global_invariant_blocks\": 0.0,\n    \"true_angle_lifts_zero_sum\": 9.992007221626409e-16,\n    \"nonatom_radial_density_derivative\": 9.815204204954853e-11\n  },\n  \"scope\": \"finite nonlinear block perturbations vs exact comparison controls, not original unfiltered spacings\"\n}\n",
+          "stderr": ""
+        },
+        {
+          "program": "frontier/audit_unmarked_erosion.py",
+          "sha256": "78917712084cefad8920f9f9c6e9ea0c356a2ac8c1478a5a96a53d6cdde0ff46",
+          "exit": 0,
+          "status": "PASS",
+          "stdout": "{\n  \"counts\": {\n    \"exact_native_multiplicity_layers\": 25,\n    \"native_exact_component_wide_cut\": 25,\n    \"native_initial_exact_complete_pair_count\": 23,\n    \"exact_native_lost_pair_fraction\": 23,\n    \"worst_actual_centered_thermal_tail\": 1,\n    \"Gaussian_constants\": 1,\n    \"uncapped_failure_each\": 1,\n    \"single_direction_finite_failure\": 1,\n    \"true_bounded_per_label\": 360,\n    \"all_unordered_pairs_inc_cross\": 270,\n    \"unbounded_cross_block_negative\": 90,\n    \"noncommuting_covariance_minmax\": 200\n  },\n  \"scope\": \"independent full unmarked pair comparisons and exact finite native arithmetic; stress matrices are not literal eigenvectors at inaccessible levels\"\n}\n",
+          "stderr": ""
+        }
+      ]
+    },
+    {
+      "id": "BGS-TRACE-2534",
+      "scope": "Under D_N/t_N tending to zero and Nt_N tending to infinity the full positive-time circular Brownian local spectrum tends to Sine2 uniformly in observation angle. The native deduction requires t_N log N tending to infinity; it gives no result at t=0 or for the unheated deterministic spectrum.",
+      "signed_source_reviews": [
+        {
+          "path": "frontier/audit_uniform_dyson_heat.md",
+          "sha256": "d3860e04602af3d4262fa72367ff30156b9bd2f4022d71c44b52fdd81878277a"
+        },
+        {
+          "path": "root-audit/native_full_sine_above_inverse_log_vanishing_heat_audit.md",
+          "sha256": "45a3783f88464048598228bd9313e6c37951574e8eb3c01e4ff861aff8b5ec31"
+        }
+      ],
+      "original_proof_sha256": [
+        "9cf92810ad782cd685a473095e084551a51b855a79dc178ebe0db313315bd7ba"
+      ],
+      "independent_runs": [
+        {
+          "program": "frontier/audit_uniform_dyson_heat.py",
+          "sha256": "b946850b44cbe728f5f278d01c344cc2598f4cb0217828b0e30add57bcc9e668",
+          "exit": 0,
+          "status": "PASS",
+          "stdout": "{\n  \"status\": \"PASS\",\n  \"checks\": {\n    \"true_complex_strip\": 540,\n    \"unsubtracted_vertical_loss\": 780,\n    \"direct_true_saddles\": 60,\n    \"stationary_reflected_U18\": 180,\n    \"comb_Casimir_vs_radial_coefficient\": 96,\n    \"uniform_intensity_sharpness\": 96\n  },\n  \"errors\": {\n    \"independent_hook_diff\": 4.440892098500626e-16\n  },\n  \"scope\": \"independent controls for true complex potential, stationary-reference replacement and exact repeated comb; no large-N simulation of Sine or original-map conclusion\"\n}\n",
+          "stderr": ""
+        }
+      ]
+    },
+    {
+      "id": "BGS-TRACE-2535",
+      "scope": "At fixed native coupling the microscopic Planck cap is verified through tower level 27 and the exact tiny unordered pair count through 26. The every-tooth asymptotic is in a separate shrinking-coupling corridor, not an infinite fixed-coupling assertion.",
+      "signed_source_reviews": [
+        {
+          "path": "frontier/riesz/independent_native_riesz_rigidity_audit.md",
+          "sha256": "a1e87566aa658c789e2286a10bf09c21a13d95b641bb00041663cb7d882a221c"
+        }
+      ],
+      "original_proof_sha256": [
+        "cee7446d4b6e4ae266631020d0ce3ebd0cce3160fb381fbc752e5df61230cdf3"
+      ],
+      "independent_runs": [
+        {
+          "program": "frontier/riesz/independent_native_riesz_rigidity.py",
+          "sha256": "e037dfebd4164ddb9198b889195096e0e3cbe9aaa4d667993247c520e6f81030",
+          "exit": 0,
+          "status": "PASS",
+          "stdout": "{\n  \"arc_cap\": 27,\n  \"charge_rank\": 40,\n  \"coupled_harmonic_matrix_blocks\": 108,\n  \"endpoint_disjoint_radii\": 54,\n  \"exact_valuation_layer\": 4,\n  \"full_energy\": 7,\n  \"log_T_bound\": 27,\n  \"noncommuting_B_projector\": 40,\n  \"power_bound\": 27,\n  \"quartic_bound\": 27,\n  \"root_fiber\": 435175,\n  \"spectator_no_dimension\": 160,\n  \"two_shore_sandwich\": 160\n}\n",
+          "stderr": ""
+        }
+      ]
+    },
+    {
+      "id": "BGS-TRACE-2536",
+      "scope": "Every quasistationary density in the stated defect budget obeys the frame estimate after polynomially many translated balls are removed, with a separate moving-log-calendar version. These results do not extend to an unmarked native spectral limit.",
+      "signed_source_reviews": [
+        {
+          "path": "operator-multiball/independent/audit_multiball.md",
+          "sha256": "61e7cc563540378e114efb06c634b62126e372390e3a3ef76fc21a84f33f2753"
+        },
+        {
+          "path": "operator-multiball/independent/native_robust_weyl_frame_polynomial_erasure_and_quasistationary_audit.md",
+          "sha256": "baace6ddfcc79ca89484aac1ec7b4152e092d4a9a93fbe695442269c46af5187"
+        }
+      ],
+      "original_proof_sha256": [
+        "2af4bb07b830142b7868defd80768800e8c5529eb9881a36f562e9fc1c4c4189"
+      ],
+      "independent_runs": [
+        {
+          "program": "operator-multiball/independent/audit_multiball.py",
+          "sha256": "e2ee55bbbb2dd655fb89678499d23718bc780f4c6a69a8282e3b3c0e206a7b6b",
+          "exit": 0,
+          "status": "PASS",
+          "stdout": "{\n  \"status\": \"PASS\",\n  \"checks\": {\n    \"true_ambiguity_convolution_labels\": 4291,\n    \"unsmoothed_raw_not_Husimi_negative\": 35,\n    \"true_symplectic_character\": 4291,\n    \"adaptive_moving_date_bounds\": 210,\n    \"joint_union_before_mixed_density\": 35,\n    \"joint_word_POVM_shift\": 1872,\n    \"genuine_multidate_Fano\": 300\n  },\n  \"errors\": {\n    \"convolution\": 2.0816681711721685e-17\n  },\n  \"scope\": \"finite actual Gaussian frame and independent algebraic/Fano checks; not a derivation of the asymptotic native entropic uncertainty input\"\n}\n",
+          "stderr": ""
+        }
+      ]
+    },
+    {
+      "id": "BGS-TRACE-2537",
+      "scope": "For the stated native narrow phase band, low smooth Choi rank is incompatible with concentration on the specified translated chord library. This is not a classification of arbitrary high-entanglement charges or a spectral spacing result.",
+      "signed_source_reviews": [
+        {
+          "path": "operator-entanglement/independent/audit_choi_entanglement.md",
+          "sha256": "026425e14d3a1258c708cc4ec86ffd45f24045fc931734af1fa5e3a9098b9ab6"
+        },
+        {
+          "path": "operator-entanglement/independent/native_low_entanglement_charge_forces_polynomial_chord_erasure_escape_audit.md",
+          "sha256": "30c70b970533295ce189f4b5a8b9682247d600dc913b3576981abbd45ea1351c"
+        }
+      ],
+      "original_proof_sha256": [
+        "5e7f6f0cf6fafd7fb5c79a674a33233aba834b4bc32467f4d5ca38864d51199d"
+      ],
+      "independent_runs": [
+        {
+          "program": "frontier/audit_choi_entanglement.py",
+          "sha256": "410458e2c5e87969277e74a4cb63c7577f3ad767ef64651d641ed86b1868fef3",
+          "exit": 0,
+          "status": "PASS",
+          "stdout": "{\n  \"checks\": {\n    \"actual_marginals_trace_and_rank\": 12,\n    \"all_right_outcomes_common_rank_dominating_word_law\": 48,\n    \"assuming_independent_Choi_shores_false\": 1,\n    \"conditional_entropy_no_right_alphabet_loss\": 32,\n    \"date_is_revealed_only_once\": 48,\n    \"full_correlated_Choi_measure_difference_equals_smoothed_Weyl\": 12,\n    \"mutual_information_continuity_rank_trim\": 32,\n    \"pure_trace_distance_survives_measurement\": 32\n  },\n  \"status\": \"PASS\",\n  \"total\": 217,\n  \"wrong_marginal_product\": 7\n}\n",
+          "stderr": ""
+        },
+        {
+          "program": "root-audit/verify_choi_weyl_entropy_independent.py",
+          "sha256": "6dd8b6d78841222dc32f647dc74d3053c36784cf22aeac6edff5cec09bad861c",
+          "exit": 0,
+          "status": "PASS",
+          "stdout": "{\n  \"source\": \"5e7f6f0cf6fafd7fb5c79a674a33233aba834b4bc32467f4d5ca38864d51199d\",\n  \"cases\": 152,\n  \"controls\": 44416,\n  \"max_difference_abs_error\": 1.1102230246251565e-16,\n  \"max_marginal_abs_error\": 1.8041124150158794e-16,\n  \"max_conditional_domination_ratio\": 1.000000000000006,\n  \"max_information_log_rank_ratio\": 0.10421991905348317,\n  \"max_smooth_continuity_ratio\": 0.03801116401677239,\n  \"result\": \"PASS\"\n}\n",
+          "stderr": ""
+        }
+      ]
+    },
+    {
+      "id": "BGS-TRACE-2538",
+      "scope": "The entire marked core holds in the explicit sublogarithmic inverse-scale corridor. The shared field is retained across schedules; the statement is not the microscopic h squared equals lambda over N endpoint or the unweighted native level process.",
+      "signed_source_reviews": [
+        {
+          "path": "frontier/audit_echo_core.md",
+          "sha256": "5f2b37a8b1e461dde42d7a78223f743eab39162354d23b5778ce964e59c2eca1"
+        },
+        {
+          "path": "root-audit/native_shrinking_full_cauchy_core_via_uniform_same_field_echo_audit.md",
+          "sha256": "89f554fd53faa58f24447f9825a01d2677b569429c8c2892a0b6922b9db73e9b"
+        }
+      ],
+      "original_proof_sha256": [
+        "00e9f275d4893799c11c7e9eac2667f56341e33f1f17a3da9f84d0deec194bcc"
+      ],
+      "independent_runs": [
+        {
+          "program": "frontier/audit_echo_core.py",
+          "sha256": "be7d429a9ba2d00c6a73fdc7f40fc0a6639707ce357b15235fc48242dcae89f7",
+          "exit": 0,
+          "status": "PASS",
+          "stdout": "{\n  \"status\": \"PASS\",\n  \"checks\": {\n    \"date_chronology_after_arbitrary_deletion_and_repeat\": 87372,\n    \"exact_centered_same_field_cat_pairings\": 60,\n    \"periodic_grid_covering_thickenings\": 300,\n    \"arbitrary_fractional_clock_chord_rounding\": 108\n  },\n  \"scope\": \"independent finite controls on chain, true two-field trace at bare cat, and phase-lift rounding; no extra assertion at microscopic h\",\n  \"negative_controls\": {\n    \"n41_fifth_recurrence\": 0.4756097561\n  }\n}\n",
+          "stderr": ""
+        }
+      ]
+    },
+    {
+      "id": "BGS-TRACE-2539",
+      "scope": "The first-chaos iid occupation and distinct static off-commutant shear use different covariances. The signed distinct-primitive conclusion uses actual native dates but does not evaluate the unmarked zero-impulse two-point term.",
+      "signed_source_reviews": [
+        {
+          "path": "frontier/audit_single_impulse_gabor.md",
+          "sha256": "768129a6adb4c012df2a8b5f92851f0176320eb9cc0a4bc2d50beae3639883ae"
+        },
+        {
+          "path": "root-audit/native_true_gabor_occupation_single_impulse_and_negative_distinct_primitive_shear_audit.md",
+          "sha256": "6cf0a28abd3e65563212aa7267be7fb6e8724098dedd42e85e45e251c500236c"
+        },
+        {
+          "path": "operator-external-audits/audit_true_static_shear_independent.md",
+          "sha256": "980f223ebd0814d3e0ac374c39efb87fb48c6d7959eebc65944d0010776b2049"
+        }
+      ],
+      "original_proof_sha256": [
+        "c09649ff379b2d74660c2f64e23600f3d839d8d8790085892e40d280e4de330f"
+      ],
+      "independent_runs": [
+        {
+          "program": "operator-external-audits/check_true_static_shear_independent.py",
+          "sha256": "2696f55d57c228f3102db3e8388e079d3e6456051455406479e44386de816c23",
+          "exit": 0,
+          "status": "PASS",
+          "stdout": "{\n  \"count\": {\n    \"Weyl orbit sum/N includes scalar\": 5,\n    \"cyclic full rotations / positive orbit\": 410,\n    \"generator Hermitian\": 10,\n    \"negative distinct equals minus same\": 1,\n    \"off zero tangent coboundary\": 10,\n    \"once-counted same plus fully signed distinct\": 10,\n    \"per-orbit CS\": 410,\n    \"physical all signed tangent zero\": 60,\n    \"projected covariance trace norm vs rank\": 10,\n    \"scalar frame variance\": 5,\n    \"zero tangent signed split\": 1\n  },\n  \"max_abs_error_or_violation\": {\n    \"Weyl orbit sum/N includes scalar\": 1.6653345369377348e-15,\n    \"cyclic full rotations / positive orbit\": 4.4938668397781776e-14,\n    \"generator Hermitian\": 8.437926796704519e-15,\n    \"negative distinct equals minus same\": 0,\n    \"off zero tangent coboundary\": 2.745581096542328e-14,\n    \"once-counted same plus fully signed distinct\": 2.091837814077735e-11,\n    \"per-orbit CS\": 0,\n    \"physical all signed tangent zero\": 1.0825813120491578e-14,\n    \"projected covariance trace norm vs rank\": 0,\n    \"scalar frame variance\": 6.661338147750939e-16,\n    \"zero tangent signed split\": 0\n  },\n  \"scope\": \"finite controls only; no approximate native W6 substitution\",\n  \"source\": \"c09649ff379b2d74660c2f64e23600f3d839d8d8790085892e40d280e4de330f\"\n}\n",
+          "stderr": ""
+        },
+        {
+          "program": "frontier/audit_single_impulse_gabor.py",
+          "sha256": "02965115ba348bf793c14da09bc955911cacbaa730002359880b4a4b5c73e2f0",
+          "exit": 0,
+          "status": "PASS",
+          "stdout": "{\n  \"checks\": {\n    \"all_centered_return_Weyl_coefficients_vs_same_plane\": 27765,\n    \"explicit_character_comb_norm\": 45,\n    \"once_counted_orbit_reroots_prior_to_squaring\": 12,\n    \"orthogonal_scalar_removal_discrete_Moyal\": 4,\n    \"real_diagonal_transpose_does_not_change_gaussian_mean\": 12,\n    \"same_distinct_exact_with_complex_cross_terms\": 12,\n    \"same_static_off_commutant_all_trace_tangents_true\": 48,\n    \"simple_spectrum_rank_bound_scope\": 8,\n    \"true_iid_coefficient_covariance_incl_scalar\": 4,\n    \"twisted_frame_exact_tight_resolution\": 9,\n    \"untwisted_periodic_gauge_is_false_adverse\": 1\n  },\n  \"max_scaled_image_error\": 0.1966617581315501,\n  \"status\": \"PASS\",\n  \"total\": 27920,\n  \"wrong_untwisted_gauge_witnesses\": 30\n}\n",
+          "stderr": ""
+        }
+      ]
+    },
+    {
+      "id": "BGS-TRACE-2540",
+      "scope": "The long microscopic heat equation relates the genuine drifted pair observable to the mesoscopic density of the initial configuration at one common origin. A law at growing positive Brownian age does not identify the unheated pair limit.",
+      "signed_source_reviews": [
+        {
+          "path": "frontier/audit_heat_equation_of_state.md",
+          "sha256": "938fc14f2cd451bacc30daeb64783ab242a85389660468975fd356cfe08abd5d"
+        },
+        {
+          "path": "root-audit/native_mesoscopic_dyson_pair_equation_of_state_audit.md",
+          "sha256": "2f9739f674c00799d61c0443fd2b808039b292b2e9d1541e45904b045ee2b843"
+        }
+      ],
+      "original_proof_sha256": [
+        "18c0084a4cc656165c7cc7623a10ec674dfb367667a6fcf1be9f874066fb7edd"
+      ],
+      "independent_runs": [
+        {
+          "program": "frontier/audit_heat_equation_of_state.py",
+          "sha256": "ab9e66bf0de602df9c2d4797646eb372e002df9ce92aa0f8943e1cff7963fadd",
+          "exit": 0,
+          "status": "PASS",
+          "stdout": "{\n  \"status\": \"PASS\",\n  \"checks\": {\n    \"true_inner_Parseval_vs_common_origin_integral\": 72,\n    \"frozen_density_L1_height_bound\": 72,\n    \"extraneous_constant_mode_negative\": 72,\n    \"dimension_free_clipped_monotonicity\": 108,\n    \"smaller_radius_signed_filter\": 36,\n    \"backward_kernel_is_not_Markov\": 24,\n    \"noncommuting_broadening_schedule\": 3,\n    \"entire_canonical_deficit\": 6,\n    \"canonical_saturation_nonconstant_I_negative\": 2\n  },\n  \"errors\": {\n    \"direct_symmetric_Laplace\": 4.440892098500626e-16,\n    \"signed_deconvolution\": 5.329070518200751e-15\n  },\n  \"noncommuting_example\": [\n    [\n      100,\n      0.178865281846379,\n      0.9999993633802253\n    ],\n    [\n      10000,\n      0.01800515000005598,\n      0.9999999999993634\n    ],\n    [\n      100000000,\n      0.00018579899887352744,\n      1.0\n    ]\n  ],\n  \"scope\": \"finite deterministic rational-inner coefficients vs same-origin true Cauchy shapes, signed inversion and bad joint limits; no microscopic unheated conclusion\"\n}\n",
+          "stderr": ""
+        }
+      ]
+    },
+    {
+      "id": "BGS-TRACE-2541",
+      "scope": "Individual marked profiles are obtained for density-one eigenstates locally in the stated windows and averaged over the specified arcs. The theorem does not cover every individual vector, the microscopic endpoint or unweighted BGS statistics.",
+      "signed_source_reviews": [
+        {
+          "path": "spectral62/independent_native_planck_echo_rows_audit.md",
+          "sha256": "7b0d0ba22d3c35286202400584ada7f2691f8c6ad68f0f5b0bab92adc90cbabe"
+        },
+        {
+          "path": "root-audit/native_static_planck_local_eigenstate_profile_and_joint_sharp_projectors_audit.md",
+          "sha256": "6473f02288ec9f796fdebc61d1d68ba9c5c34fb11d7a64ff07e4c33e9c72cb75"
+        }
+      ],
+      "original_proof_sha256": [
+        "b169589b618c8726a0401e4ade6928d174789910dc0177ca72f31edcd53fa162"
+      ],
+      "independent_runs": [
+        {
+          "program": "spectral62/independent_native_planck_echo_rows.py",
+          "sha256": "90a3f562616a41508fac70dfdc302652508fc09cbff792a48254a7f4bbf210aa",
+          "exit": 0,
+          "status": "PASS",
+          "stdout": "{\n  \"counts\": {\n    \"arbitrary_arc_row_Bessel\": 288,\n    \"common_factor_before_integral\": 768,\n    \"cyclic_reverse_trace\": 768,\n    \"exact_sliding_difference_counts\": 690,\n    \"fixed_row_any_slide\": 192,\n    \"full_ordered_schedule\": 192,\n    \"grouped_Fejer_positive\": 16,\n    \"joint_signed_moments\": 192\n  },\n  \"numerical_max_errors\": {\n    \"common_factor_before_integral\": 4.895142527860245e-15,\n    \"cyclic_reverse_trace\": 1.115995057783314e-14,\n    \"fixed_row_any_slide\": 9.336440972175736e-15,\n    \"full_ordered_schedule\": 4.5060730373226034e-15,\n    \"joint_signed_moments\": 2.0542501356324064e-14\n  },\n  \"total\": 3106\n}\n",
+          "stderr": ""
+        }
+      ]
+    }
+  ]
+}

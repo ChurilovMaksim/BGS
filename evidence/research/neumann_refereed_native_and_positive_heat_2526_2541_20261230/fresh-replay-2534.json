@@ -1,0 +1,82 @@
+[
+  {
+    "claim": "BGS-TRACE-2534",
+    "mode": "maintained",
+    "source_name": "verify_native_full_sine_above_inverse_log.py",
+    "source_sha256": "deea165026b9d19c695dd4ce63efe3d5baa34c1dffd98141b9475f9484c805cb",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"counts\": {\n    \"arbitrary_repeat_confluence\": 1715,\n    \"central_monotone_scaled_loss\": 65,\n    \"complex_strip_full_not_real_only\": 180,\n    \"direct_action_derivative\": 96,\n    \"exact_all_arc_discrepancy\": 1715,\n    \"independent_full_heat_character_witness\": 84,\n    \"positive_obstruction_survives\": 84,\n    \"repeated_comb_witness\": 1,\n    \"true_mesh_vertical_action\": 192,\n    \"upper_vertical_scaled_loss\": 4225\n  },\n  \"numerical_max_errors\": {\n    \"finite_difference_action\": 8.3008266926754e-11\n  },\n  \"scope\": \"bounded exact algebra and finite Fourier/action controls, not a proof of steepest descent or of an asymptotic local law\",\n  \"total\": 8357\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2534",
+    "mode": "maintained-repeat",
+    "source_name": "verify_native_full_sine_above_inverse_log.py",
+    "source_sha256": "deea165026b9d19c695dd4ce63efe3d5baa34c1dffd98141b9475f9484c805cb",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"counts\": {\n    \"arbitrary_repeat_confluence\": 1715,\n    \"central_monotone_scaled_loss\": 65,\n    \"complex_strip_full_not_real_only\": 180,\n    \"direct_action_derivative\": 96,\n    \"exact_all_arc_discrepancy\": 1715,\n    \"independent_full_heat_character_witness\": 84,\n    \"positive_obstruction_survives\": 84,\n    \"repeated_comb_witness\": 1,\n    \"true_mesh_vertical_action\": 192,\n    \"upper_vertical_scaled_loss\": 4225\n  },\n  \"numerical_max_errors\": {\n    \"finite_difference_action\": 8.3008266926754e-11\n  },\n  \"scope\": \"bounded exact algebra and finite Fourier/action controls, not a proof of steepest descent or of an asymptotic local law\",\n  \"total\": 8357\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2534",
+    "mode": "original",
+    "source_name": "verify_native_full_sine_above_inverse_log.py",
+    "source_sha256": "dd8b37d7875d58da9a5e985e0110702212df0524b07338afdbfffa672914ecad",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"counts\": {\n    \"arbitrary_repeat_confluence\": 1715,\n    \"central_monotone_scaled_loss\": 65,\n    \"complex_strip_full_not_real_only\": 180,\n    \"direct_action_derivative\": 96,\n    \"exact_all_arc_discrepancy\": 1715,\n    \"independent_full_heat_character_witness\": 84,\n    \"positive_obstruction_survives\": 84,\n    \"repeated_comb_witness\": 1,\n    \"true_mesh_vertical_action\": 192,\n    \"upper_vertical_scaled_loss\": 4225\n  },\n  \"numerical_max_errors\": {\n    \"finite_difference_action\": 8.3008266926754e-11\n  },\n  \"scope\": \"bounded exact algebra and finite Fourier/action controls, not a proof of steepest descent or of an asymptotic local law\",\n  \"total\": 8357\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2534",
+    "mode": "optimizer-refusal-O",
+    "source_name": "verify_native_full_sine_above_inverse_log.py",
+    "source_sha256": "deea165026b9d19c695dd4ce63efe3d5baa34c1dffd98141b9475f9484c805cb",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration/computations/verification/verify_native_full_sine_above_inverse_log.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2534",
+    "mode": "optimizer-refusal-OO",
+    "source_name": "verify_native_full_sine_above_inverse_log.py",
+    "source_sha256": "deea165026b9d19c695dd4ce63efe3d5baa34c1dffd98141b9475f9484c805cb",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration/computations/verification/verify_native_full_sine_above_inverse_log.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2534",
+    "mode": "optimizer-refusal-env1",
+    "source_name": "verify_native_full_sine_above_inverse_log.py",
+    "source_sha256": "deea165026b9d19c695dd4ce63efe3d5baa34c1dffd98141b9475f9484c805cb",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration/computations/verification/verify_native_full_sine_above_inverse_log.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2534",
+    "mode": "optimizer-refusal-env2",
+    "source_name": "verify_native_full_sine_above_inverse_log.py",
+    "source_sha256": "deea165026b9d19c695dd4ce63efe3d5baa34c1dffd98141b9475f9484c805cb",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration/computations/verification/verify_native_full_sine_above_inverse_log.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2534",
+    "mode": "lean",
+    "source_name": "NativeArcDiscrepancyHeatFinite.lean",
+    "source_sha256": "bef1bd7339a4d035c25e836710efe9e6f78b1b694e6c411ec5067ed28cf2183c",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'Bgs.ArcDiscrepancyHeat.finite_stieltjes_by_parts' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.ArcDiscrepancyHeat.closed_discrepancy_dual' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.ArcDiscrepancyHeat.discrete_arc_variation_bound' depends on axioms: [propext, Quot.sound]\n'Bgs.ArcDiscrepancyHeat.discrete_signed_measure_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.ArcDiscrepancyHeat.square_lower_quarter' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.ArcDiscrepancyHeat.saddle_strip_cleared' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.ArcDiscrepancyHeat.central_strip_cleared' depends on axioms: [propext, Quot.sound]\n'Bgs.ArcDiscrepancyHeat.confluence_widening' depends on axioms: [propext, Quot.sound]\n'Bgs.ArcDiscrepancyHeat.factorial_two' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.ArcDiscrepancyHeat.factorial_three' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.ArcDiscrepancyHeat.odd_comb_support_guard' depends on axioms: [propext]\n'Bgs.ArcDiscrepancyHeat.sharp_strict_threshold' does not depend on any axioms\n",
+    "stderr": ""
+  }
+]

@@ -1,0 +1,100 @@
+[
+  {
+    "claim": "BGS-TRACE-2535",
+    "mode": "maintained",
+    "source_name": "verify_planck_riesz_rigidity.py",
+    "source_sha256": "4206291938815ea1ac70a237439d1cc1dadf6d123b6a339ab78e2555d07cce40",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"status\": \"PASS\",\n  \"checks\": {\n    \"exact_sums_in_native_orbit_energy\": 42050,\n    \"exact_period_layer_pairs\": 3,\n    \"native_precise_endpoints\": 27,\n    \"all_rank_square_normalizations\": 27,\n    \"two_weighted_resolvent_bounds\": 360,\n    \"simultaneous_riesz_ranks_and_marks\": 30,\n    \"native_true_Weyl_S4\": 5,\n    \"omit_second_shore_negative\": 4\n  },\n  \"endpoint_outward\": [\n    {\n      \"n\": 25,\n      \"delta2_upper\": 7.299700449438202e-05,\n      \"Dmass_upper\": 9.181347852745677,\n      \"delta1_small_radius_upper\": 0.7561557579564949,\n      \"x1\": 4e-06\n    },\n    {\n      \"n\": 26,\n      \"delta2_upper\": 7.299700449438202e-05,\n      \"Dmass_upper\": 9.181347852745677,\n      \"delta1_small_radius_upper\": 0.7561557579564949,\n      \"x1\": 4e-06\n    },\n    {\n      \"n\": 27,\n      \"delta2_upper\": 0.04846274157303371,\n      \"Dmass_upper\": 9.812767286548375,\n      \"delta1_small_radius_upper\": 0.5141229418221734,\n      \"x1\": 0.004\n    }\n  ],\n  \"native_energy\": {\n    \"p1_energy_over_T2\": 1.8,\n    \"p2_energy_over_T2\": 9.8\n  },\n  \"scope\": \"exact p=41 native arithmetic and rational finite physical endpoints; dense complex Riesz controls on noncommuting synthetic matrices explicitly not native large-level diagonalizations\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2535",
+    "mode": "maintained-repeat",
+    "source_name": "verify_planck_riesz_rigidity.py",
+    "source_sha256": "4206291938815ea1ac70a237439d1cc1dadf6d123b6a339ab78e2555d07cce40",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"status\": \"PASS\",\n  \"checks\": {\n    \"exact_sums_in_native_orbit_energy\": 42050,\n    \"exact_period_layer_pairs\": 3,\n    \"native_precise_endpoints\": 27,\n    \"all_rank_square_normalizations\": 27,\n    \"two_weighted_resolvent_bounds\": 360,\n    \"simultaneous_riesz_ranks_and_marks\": 30,\n    \"native_true_Weyl_S4\": 5,\n    \"omit_second_shore_negative\": 4\n  },\n  \"endpoint_outward\": [\n    {\n      \"n\": 25,\n      \"delta2_upper\": 7.299700449438202e-05,\n      \"Dmass_upper\": 9.181347852745677,\n      \"delta1_small_radius_upper\": 0.7561557579564949,\n      \"x1\": 4e-06\n    },\n    {\n      \"n\": 26,\n      \"delta2_upper\": 7.299700449438202e-05,\n      \"Dmass_upper\": 9.181347852745677,\n      \"delta1_small_radius_upper\": 0.7561557579564949,\n      \"x1\": 4e-06\n    },\n    {\n      \"n\": 27,\n      \"delta2_upper\": 0.04846274157303371,\n      \"Dmass_upper\": 9.812767286548375,\n      \"delta1_small_radius_upper\": 0.5141229418221734,\n      \"x1\": 0.004\n    }\n  ],\n  \"native_energy\": {\n    \"p1_energy_over_T2\": 1.8,\n    \"p2_energy_over_T2\": 9.8\n  },\n  \"scope\": \"exact p=41 native arithmetic and rational finite physical endpoints; dense complex Riesz controls on noncommuting synthetic matrices explicitly not native large-level diagonalizations\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2535",
+    "mode": "original",
+    "source_name": "verify_planck_riesz_rigidity.py",
+    "source_sha256": "47216f1359c1ffb38678f85e8442b912fef8c703dcf7d573c7591f97e9eb54a6",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"status\": \"PASS\",\n  \"checks\": {\n    \"exact_sums_in_native_orbit_energy\": 42050,\n    \"exact_period_layer_pairs\": 3,\n    \"native_precise_endpoints\": 27,\n    \"all_rank_square_normalizations\": 27,\n    \"two_weighted_resolvent_bounds\": 360,\n    \"simultaneous_riesz_ranks_and_marks\": 30,\n    \"native_true_Weyl_S4\": 5,\n    \"omit_second_shore_negative\": 4\n  },\n  \"endpoint_outward\": [\n    {\n      \"n\": 25,\n      \"delta2_upper\": 7.299700449438202e-05,\n      \"Dmass_upper\": 9.181347852745677,\n      \"delta1_small_radius_upper\": 0.7561557579564949,\n      \"x1\": 4e-06\n    },\n    {\n      \"n\": 26,\n      \"delta2_upper\": 7.299700449438202e-05,\n      \"Dmass_upper\": 9.181347852745677,\n      \"delta1_small_radius_upper\": 0.7561557579564949,\n      \"x1\": 4e-06\n    },\n    {\n      \"n\": 27,\n      \"delta2_upper\": 0.04846274157303371,\n      \"Dmass_upper\": 9.812767286548375,\n      \"delta1_small_radius_upper\": 0.5141229418221734,\n      \"x1\": 0.004\n    }\n  ],\n  \"native_energy\": {\n    \"p1_energy_over_T2\": 1.8,\n    \"p2_energy_over_T2\": 9.8\n  },\n  \"scope\": \"exact p=41 native arithmetic and rational finite physical endpoints; dense complex Riesz controls on noncommuting synthetic matrices explicitly not native large-level diagonalizations\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2535",
+    "mode": "optimizer-refusal-O",
+    "source_name": "verify_planck_riesz_rigidity.py",
+    "source_sha256": "4206291938815ea1ac70a237439d1cc1dadf6d123b6a339ab78e2555d07cce40",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration/computations/verification/verify_planck_riesz_rigidity.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2535",
+    "mode": "optimizer-refusal-OO",
+    "source_name": "verify_planck_riesz_rigidity.py",
+    "source_sha256": "4206291938815ea1ac70a237439d1cc1dadf6d123b6a339ab78e2555d07cce40",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration/computations/verification/verify_planck_riesz_rigidity.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2535",
+    "mode": "optimizer-refusal-env1",
+    "source_name": "verify_planck_riesz_rigidity.py",
+    "source_sha256": "4206291938815ea1ac70a237439d1cc1dadf6d123b6a339ab78e2555d07cce40",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration/computations/verification/verify_planck_riesz_rigidity.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2535",
+    "mode": "optimizer-refusal-env2",
+    "source_name": "verify_planck_riesz_rigidity.py",
+    "source_sha256": "4206291938815ea1ac70a237439d1cc1dadf6d123b6a339ab78e2555d07cce40",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration/computations/verification/verify_planck_riesz_rigidity.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2535",
+    "mode": "lean",
+    "source_name": "PlanckRieszRigidityFinite.lean",
+    "source_sha256": "7ee89a1d59099842283780c2c14676e0792e54185c9a1ee0ebe8669c9938723f",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2535",
+    "mode": "lean-axiom-probe",
+    "source_name": "PlanckRieszRigidityFinite.lean",
+    "source_sha256": "7ee89a1d59099842283780c2c14676e0792e54185c9a1ee0ebe8669c9938723f",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'Bgs.PlanckRieszRigidityFinite.band_abs_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.PlanckRieszRigidityFinite.factored_neumann' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.PlanckRieszRigidityFinite.level27_guard' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.PlanckRieszRigidityFinite.trace_weight_budget' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.PlanckRieszRigidityFinite.weighted_bilinear_cauchy' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "stderr": "",
+    "declarations": [
+      "Bgs.PlanckRieszRigidityFinite.band_abs_transfer",
+      "Bgs.PlanckRieszRigidityFinite.factored_neumann",
+      "Bgs.PlanckRieszRigidityFinite.level27_guard",
+      "Bgs.PlanckRieszRigidityFinite.trace_weight_budget",
+      "Bgs.PlanckRieszRigidityFinite.weighted_bilinear_cauchy"
+    ],
+    "appended_probe_sha256": "9e8de24d8084c826b234dee09cedb98046a0181ac913ed2099ae9d0d150f2ef0"
+  }
+]

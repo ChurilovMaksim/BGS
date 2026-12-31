@@ -1,0 +1,83 @@
+[
+  {
+    "claim": "BGS-TRACE-2518",
+    "path": "computations/verification/verify_native_factorial_subspacing.py",
+    "sha256": "de8642623833efa4ba41a88a2cf9483ac18632139e8cd192c10006b1c02f827f",
+    "mode": "positive-normal-factorial-1-verify_native_factorial_subspacing",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"checks\": {\n    \"arbitrarily-translated-unit-box-holder\": 135,\n    \"different-resolvents-need-not-preserve-alternator\": 36,\n    \"distinct-target-label-trace-via-perturbed-operator-source-wedge\": 72,\n    \"length-N-circular-Poisson-has-unit-mass\": 18,\n    \"ordinary-density-product-not-factorial\": 48,\n    \"same-order-falling-factorial-controls-unbounded-source-count\": 27,\n    \"shared-origin-hard-window-boundary-transversality\": 54,\n    \"true-alternator-source-basis\": 18,\n    \"true-fields-shared-not-independent-permutation\": 24,\n    \"unequal-window-orthogonal-source-weights\": 184,\n    \"uniform-periodic-Cauchy-tail\": 18\n  },\n  \"construction\": \"direct actual static noncommuting matrices plus all target label permutations, independent hard-window origin integration\",\n  \"max_errors\": {\n    \"distinct-target-label-trace-via-perturbed-operator-source-wedge\": 5.729816621169448e-10,\n    \"length-N-circular-Poisson-has-unit-mass\": 1.7985612998927536e-14,\n    \"true-alternator-source-basis\": 1.3322676295501878e-15,\n    \"unequal-window-orthogonal-source-weights\": 6.984919309616089e-10\n  },\n  \"status\": \"PASS\",\n  \"total\": 634\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2518",
+    "path": "computations/verification/verify_native_factorial_subspacing.py",
+    "sha256": "de8642623833efa4ba41a88a2cf9483ac18632139e8cd192c10006b1c02f827f",
+    "mode": "positive-repeat-factorial-1-verify_native_factorial_subspacing",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"checks\": {\n    \"arbitrarily-translated-unit-box-holder\": 135,\n    \"different-resolvents-need-not-preserve-alternator\": 36,\n    \"distinct-target-label-trace-via-perturbed-operator-source-wedge\": 72,\n    \"length-N-circular-Poisson-has-unit-mass\": 18,\n    \"ordinary-density-product-not-factorial\": 48,\n    \"same-order-falling-factorial-controls-unbounded-source-count\": 27,\n    \"shared-origin-hard-window-boundary-transversality\": 54,\n    \"true-alternator-source-basis\": 18,\n    \"true-fields-shared-not-independent-permutation\": 24,\n    \"unequal-window-orthogonal-source-weights\": 184,\n    \"uniform-periodic-Cauchy-tail\": 18\n  },\n  \"construction\": \"direct actual static noncommuting matrices plus all target label permutations, independent hard-window origin integration\",\n  \"max_errors\": {\n    \"distinct-target-label-trace-via-perturbed-operator-source-wedge\": 5.729816621169448e-10,\n    \"length-N-circular-Poisson-has-unit-mass\": 1.7985612998927536e-14,\n    \"true-alternator-source-basis\": 1.3322676295501878e-15,\n    \"unequal-window-orthogonal-source-weights\": 6.984919309616089e-10\n  },\n  \"status\": \"PASS\",\n  \"total\": 634\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2518",
+    "path": "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/factorial-1-verify_native_factorial_subspacing-original-verify_native_factorial_subspacing.py.txt",
+    "sha256": "2eee8e7f31e93d1aceba6a164f8d5d943f7501d6376beb9ee113fdf5cf94f17f",
+    "mode": "original-normal-factorial-1-verify_native_factorial_subspacing",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"checks\": {\n    \"arbitrarily-translated-unit-box-holder\": 135,\n    \"different-resolvents-need-not-preserve-alternator\": 36,\n    \"distinct-target-label-trace-via-perturbed-operator-source-wedge\": 72,\n    \"length-N-circular-Poisson-has-unit-mass\": 18,\n    \"ordinary-density-product-not-factorial\": 48,\n    \"same-order-falling-factorial-controls-unbounded-source-count\": 27,\n    \"shared-origin-hard-window-boundary-transversality\": 54,\n    \"true-alternator-source-basis\": 18,\n    \"true-fields-shared-not-independent-permutation\": 24,\n    \"unequal-window-orthogonal-source-weights\": 184,\n    \"uniform-periodic-Cauchy-tail\": 18\n  },\n  \"construction\": \"direct actual static noncommuting matrices plus all target label permutations, independent hard-window origin integration\",\n  \"max_errors\": {\n    \"distinct-target-label-trace-via-perturbed-operator-source-wedge\": 5.729816621169448e-10,\n    \"length-N-circular-Poisson-has-unit-mass\": 1.7985612998927536e-14,\n    \"true-alternator-source-basis\": 1.3322676295501878e-15,\n    \"unequal-window-orthogonal-source-weights\": 6.984919309616089e-10\n  },\n  \"status\": \"PASS\",\n  \"total\": 634\n}\n",
+    "stderr": "",
+    "executed_original_sha256": "2eee8e7f31e93d1aceba6a164f8d5d943f7501d6376beb9ee113fdf5cf94f17f"
+  },
+  {
+    "claim": "BGS-TRACE-2518",
+    "path": "computations/verification/verify_native_factorial_subspacing.py",
+    "sha256": "de8642623833efa4ba41a88a2cf9483ac18632139e8cd192c10006b1c02f827f",
+    "mode": "optimizer-refusal-factorial-1-verify_native_factorial_subspacing-O",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_factorial_subspacing.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2518",
+    "path": "computations/verification/verify_native_factorial_subspacing.py",
+    "sha256": "de8642623833efa4ba41a88a2cf9483ac18632139e8cd192c10006b1c02f827f",
+    "mode": "optimizer-refusal-factorial-1-verify_native_factorial_subspacing-OO",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_factorial_subspacing.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2518",
+    "path": "computations/verification/verify_native_factorial_subspacing.py",
+    "sha256": "de8642623833efa4ba41a88a2cf9483ac18632139e8cd192c10006b1c02f827f",
+    "mode": "optimizer-refusal-factorial-1-verify_native_factorial_subspacing-env1",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_factorial_subspacing.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2518",
+    "path": "computations/verification/verify_native_factorial_subspacing.py",
+    "sha256": "de8642623833efa4ba41a88a2cf9483ac18632139e8cd192c10006b1c02f827f",
+    "mode": "optimizer-refusal-factorial-1-verify_native_factorial_subspacing-env2",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_factorial_subspacing.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2518",
+    "path": "formalization/Bgs/TrueQuenchedFactorialHierarchyFinite.lean",
+    "sha256": "901aa263919e56ecc591a6625eed97b70c003306a569458b6076abe3a50fb43d",
+    "mode": "lean",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'Bgs.TrueQuenchedFactorialHierarchyFinite.twoSlotsNoRepeats' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.TrueQuenchedFactorialHierarchyFinite.threeLabelsNoRepeats' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.TrueQuenchedFactorialHierarchyFinite.factorialMomentThree' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.TrueQuenchedFactorialHierarchyFinite.twoFactorExpansion' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.TrueQuenchedFactorialHierarchyFinite.threeFactorExpansion' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.TrueQuenchedFactorialHierarchyFinite.twoSlotSignedAntisym' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.TrueQuenchedFactorialHierarchyFinite.rationalNormMeanBias' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.TrueQuenchedFactorialHierarchyFinite.cyclicSameOrderShift' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.TrueQuenchedFactorialHierarchyFinite.fallingTripleAtSeven' does not depend on any axioms\n",
+    "stderr": ""
+  }
+]

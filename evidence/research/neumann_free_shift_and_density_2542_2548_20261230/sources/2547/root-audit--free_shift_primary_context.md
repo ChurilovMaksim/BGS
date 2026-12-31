@@ -1,0 +1,9 @@
+# Contextual priority and scope check for ab222a076cecfe282120334c1c44cd0ed246901a3367a308ffa1d062f97e7843
+
+Checked primary literature 2026-12-30; this is a contextual note, not a new external theorem dependency or a claim of exhaustive priority.
+
+* Nicolás Gómez Brucks, Ignacio García-Mata, Diego A. Wisniacki, *Higher Order OTOCs in Chaotic Quantum Maps: Ruelle-Pollicott Resonances and Asymptotic Freeness*, arXiv:2610.34615v1 (25 October 2026), https://arxiv.org/abs/2610.34615. Their abstract describes numerical investigations of higher-order OTOCs of quantum maps, intermediate-time decay rates, coarse-graining and long-time free cumulants. This directly motivates comparison; do not claim invention of asymptotic freeness as a quantum-chaos diagnostic.
+* Hugo A. Camargo, Yichao Fu, Viktor Jahnke, Kuntal Pal, Keun-Young Kim, *Quantum Signatures of Chaos from Free Probability*, arXiv:2503.20338v4, https://arxiv.org/abs/2503.20338, JHEP 2025, 138. They propose characterizing quantum chaos through time-evolved observable asymptotic freeness and investigate many-body examples. Our mechanism is a rigorous specific closed quantized map with a frozen Planck mark and all fixed moments on arbitrary translated long calendars; it is not the first proposal of the paradigm.
+* Internal distinct antecedents BGS-TRACE-993 and BGS-FM-029 concern fixed-word free Haar limits of literal/bare maps and their kicks; their stated scope explicitly does not identify Heisenberg-time cancellation or microscopic statistics. The new proof concerns actual time-propagator U^m coupled to one explicitly distributed Planck observable, affine clocks and mathematical erasure of all centered Wick components via mixed Weyl aperture and Gram purity.
+
+No claim of solving BGS, unweighted microscopic spectral statistics, norm freeness, deterministic arbitrary-observable freeness, or all-time individual clocks is warranted.

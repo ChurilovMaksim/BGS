@@ -1,0 +1,72 @@
+{
+  "schema": "bgs-native-midpoint-erratum-v1",
+  "base_commit": "e056f51b6351b408551af0054054996b0107843c",
+  "base_tree": "8ff09853f5ab37fc0b92f69d55f6b89c73103a05",
+  "raw_source_commit": "250c1b5546664ea991c5779a7cdd0b8d26c95647",
+  "raw_source_prefix": "record/checkpoints/neumann-20261230/provisional-native-midpoint-retest/signed_giant62/",
+  "corrected_claims": [
+    "BGS-TRACE-2557",
+    "BGS-TRACE-2562"
+  ],
+  "not_admitted": "Other source-only proofs, any total signed spectral limit, and the original unheated BGS conjecture.",
+  "audit": "record/audits/err146_raw_modular_midpoint_gauge_20261231.md",
+  "chapter": "manuscript/unified_sections/dirac_raw_midpoint_gauge_erratum.tex",
+  "lean": {
+    "path": "formalization/Bgs/RawMidpointGaugeCorrectionFinite.lean",
+    "version": "4.33.1",
+    "public_theorems": 12,
+    "scope": "Integer phase identities, all-odd folded mode-weight law, finite examples and normalization. Fourier orthogonality and the full physical operator proof are not formalized."
+  },
+  "per_program": {
+    "independent_cubic_compensated_poisson.py": {
+      "original_sha256": "d833fd89bc9f4cab2bcc52d9baa06550769b9236f578445d153784c2f9ef5966",
+      "corrected_source_sha256": "be12205e4f892565003232fe18461f03d63465f6eef7ae15f6a72851134c6fff",
+      "controls": 15265
+    },
+    "independent_moving_gauge_birthday_wave.py": {
+      "original_sha256": "6f84e79801eef25e769b29ddc76bccda2f7146836d627c15e7e824a9c06e0f4f",
+      "corrected_source_sha256": "8a2abf05c3b4b4676f6d814beb797e569b63901e1cc2ca35a3af2e11aa2e2095",
+      "controls": 834
+    },
+    "verify_exact_weighted_radical.py": {
+      "original_sha256": "b65f5c4aabc3450149e4a28f14cb1289c907606a219078248a96dc0135f169dc",
+      "corrected_source_sha256": "386a7d9c0832a5587f06a9be68b3f294e1c7a5d1c32897d2bc9232c67f3846ad",
+      "controls": 5810
+    },
+    "verify_native_radical_critical_crossover.py": {
+      "original_sha256": "b53d08d5c34a46549c6b8af907de6242b93adbd5c713653f2c27796060882fce",
+      "corrected_source_sha256": "a2b226b9fc1ae90dd5a773b4d3628eb5d2652a9356fa31ddce1d16dd4b350056",
+      "controls": 3977
+    },
+    "verify_phase_resolved_w6_state.py": {
+      "original_sha256": "fbc1308a1980d6f7b627b26c1fbcc6293e02ab1edaec8f9cc38b8a51384ddcea",
+      "corrected_source_sha256": "8ccb568697e8ddd69f8e221cd73663cee07e80820313e03907d188fcb726e8df",
+      "controls": 16241
+    }
+  },
+  "commands": [
+    "python computations/verification/verify_native_raw_midpoint_correction.py",
+    "python computations/maintenance/tests/test_dirac_midpoint_gauge_correction.py",
+    "cd formalization && lean Bgs/RawMidpointGaugeCorrectionFinite.lean"
+  ],
+  "sha256": {
+    "computations/maintenance/tests/test_dirac_midpoint_gauge_correction.py": "27b5627c17c546686d3e021cdbf12aa5030d3663a01b83efb20019532c9cdf1f",
+    "computations/verification/verify_native_raw_midpoint_correction.py": "65ba4590abf0445629438820616ede0cce5e78c72e3c99ec8603d117e4c97359",
+    "evidence/research/dirac_modular_midpoint_gauge_erratum_20261231/README.md": "27989d336e0265d13cfa4143ace28826294164a70ad605f775aa0b4f5a366280",
+    "evidence/research/dirac_modular_midpoint_gauge_erratum_20261231/active_replay.json": "10f84050866d6ab2ae4645bc416c09d1f8d2476f7d3ad6f8604d2acad3cd0f74",
+    "evidence/research/dirac_modular_midpoint_gauge_erratum_20261231/lean4331.log": "ef7bdd9549c551eb2fc0cb205ff44421a9ea6f62759c9efeac54553aa85fb8b0",
+    "evidence/research/dirac_modular_midpoint_gauge_erratum_20261231/originals/independent_cubic_compensated_poisson.py.txt": "d833fd89bc9f4cab2bcc52d9baa06550769b9236f578445d153784c2f9ef5966",
+    "evidence/research/dirac_modular_midpoint_gauge_erratum_20261231/originals/independent_moving_gauge_birthday_wave.py.txt": "6f84e79801eef25e769b29ddc76bccda2f7146836d627c15e7e824a9c06e0f4f",
+    "evidence/research/dirac_modular_midpoint_gauge_erratum_20261231/originals/native_coherent_w6_midpoint_gauge_addendum_and_retest.md": "eb386d790550d78cef6abe7a6e63bf23f2cb11d336bc2bc04bb9dac85e70d2f4",
+    "evidence/research/dirac_modular_midpoint_gauge_erratum_20261231/originals/native_midpoint_gauge_and_original_replays.json": "e194fafb7a411ed823979a3c301dfed10c1e1aa69d6abd58ac19f026ba457109",
+    "evidence/research/dirac_modular_midpoint_gauge_erratum_20261231/originals/verify_native_midpoint_gauge_and_original_replays.py.txt": "696bca17acbbe80070e9099e5d43976c5af2b1c8350b9e925132c63ed5c35de4",
+    "evidence/research/dirac_modular_midpoint_gauge_erratum_20261231/originals/verify_phase_resolved_w6_state.py.txt": "fbc1308a1980d6f7b627b26c1fbcc6293e02ab1edaec8f9cc38b8a51384ddcea",
+    "evidence/research/neumann_aperture_rigidity_and_native_primitive_2549_2565_20261231/originals/2557-verify_native_radical_critical_crossover-verify_native_radical_critical_crossover.py.txt": "b53d08d5c34a46549c6b8af907de6242b93adbd5c713653f2c27796060882fce",
+    "evidence/research/neumann_aperture_rigidity_and_native_primitive_2549_2565_20261231/originals/2562-verify_exact_weighted_radical-verify_exact_weighted_radical.py.txt": "b65f5c4aabc3450149e4a28f14cb1289c907606a219078248a96dc0135f169dc",
+    "evidence/research/neumann_aperture_rigidity_and_native_primitive_2549_2565_20261231/sources/2562/signed_giant62--directed_weighted_radical_level33.py.txt": "51f232e98630f3a0a29d24a4ca59b34a5e5cc4bd4e3dbbb5424f46a2f52083dd",
+    "formalization/Bgs/RawMidpointGaugeCorrectionFinite.lean": "dbc70131c415712a878f1cec32c41e4e32f12d6c75a0bdfe35a5def0832493f4",
+    "manuscript/unified_sections/dirac_raw_midpoint_gauge_erratum.tex": "6020fa23f51dd7e0c72ce6c83e4eb835c8be3d38f8e46303f0b483a48ef7ff27",
+    "mathematics/fixed-map/fixed_model_symmetry_theorem.md": "2a1997cddef8099eeadc4195f192cbaa5ba72ff6a773513a10274321f7c8eb50",
+    "record/audits/err146_raw_modular_midpoint_gauge_20261231.md": "f4e60faab0eddadbd2082e746a732dbc5713456d3053c2ef412573005d0670c1"
+  }
+}

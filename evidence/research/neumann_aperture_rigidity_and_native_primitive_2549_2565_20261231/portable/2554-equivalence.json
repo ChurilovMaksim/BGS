@@ -1,0 +1,52 @@
+{
+  "checks": 1146,
+  "every_valid_stdout_matches_historical": {
+    "both_verified": "884b3a7ce4bd19fc0c00be9795746deea9d2f8737f0c12f6e902b3762d0899b3",
+    "historical_raw": "884b3a7ce4bd19fc0c00be9795746deea9d2f8737f0c12f6e902b3762d0899b3",
+    "maintained_alone": "884b3a7ce4bd19fc0c00be9795746deea9d2f8737f0c12f6e902b3762d0899b3",
+    "portable_raw": "884b3a7ce4bd19fc0c00be9795746deea9d2f8737f0c12f6e902b3762d0899b3"
+  },
+  "guard_receipts": {
+    "-O": [
+      1,
+      "RuntimeError: normal verification required; optimized Python rejected"
+    ],
+    "-OO": [
+      1,
+      "RuntimeError: normal verification required; optimized Python rejected"
+    ],
+    "both_missing": [
+      1,
+      "AssertionError: exact_source_hash"
+    ],
+    "both_paths_wrong": [
+      1,
+      "AssertionError: exact_source_hash"
+    ],
+    "broken_adjacent_symlink_cannot_mask_drift": [
+      1,
+      "AssertionError: exact_source_hash"
+    ],
+    "correct_adjacent_wrong_maintained": [
+      1,
+      "AssertionError: exact_source_hash"
+    ],
+    "env_guard": [
+      1,
+      "RuntimeError: normal verification required; optimized Python rejected"
+    ],
+    "wrong_adjacent_correct_maintained": [
+      1,
+      "AssertionError: exact_source_hash"
+    ],
+    "wrong_maintained_only": [
+      1,
+      "AssertionError: exact_source_hash"
+    ]
+  },
+  "original_source_SHA256": "aede675ae4a026b32db729ccd8bb55a17d02f90aac29422cd8f42ebb52c265ea",
+  "original_verifier_SHA256": "201120095034efea76218334b2776fd79cb270e1364d2c5654fb8aa147c51f71",
+  "portable_verifier_SHA256": "588dc8607d81e43d2e56fc5d3d17d2f2451ded9c68c33f3f79ff00e432e68162",
+  "scientific_body_and_all_guards_byte_identical_outside_single_source_locator": true,
+  "superseded_portable_v1_SHA256": "ef9310a7052b1c600ce753f2da0aa20beafb078ecc9236b95e90e15579369323"
+}

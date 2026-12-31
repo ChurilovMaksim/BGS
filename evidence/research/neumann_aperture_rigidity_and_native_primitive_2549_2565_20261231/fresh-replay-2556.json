@@ -1,0 +1,102 @@
+[
+  {
+    "claim": "BGS-TRACE-2556",
+    "mode": "original",
+    "source_name": "verify_optimal_planck_arc.py",
+    "source_sha256": "e4c6018733d0542136d856a90c54152b46ec15439ec6ed81ad58b6dd932ad349",
+    "exit": 0,
+    "stdout": "{\n  \"checks\": {\n    \"actual-arc-polynomial-majorant\": 660,\n    \"any-excess-point-weight-indefinite\": 660,\n    \"exact-point-Christoffel-quadratic\": 660,\n    \"explicit-second-order-Bell-and-classical-correction\": 60,\n    \"extremal-residual-boundary-atoms\": 660,\n    \"genuine-Bell-two-copy-positive-weight\": 8,\n    \"positive-realization-with-all-complex-moments\": 660,\n    \"residual-PSD-rank-loss\": 660\n  },\n  \"maxima\": {\n    \"residual-atomic-realization\": 1.083577673542543e-13\n  },\n  \"scope\": \"finite true Gabor spectral mark, extremal Toeplitz measures and perturbation algebra; no microscopic unheated bound\",\n  \"source\": \"9d6232d5c4b308bf23469255982e3344445a45c62431c5db456eea7d2b4b6aee\"\n}\n",
+    "stderr": "",
+    "status": "PASS"
+  },
+  {
+    "claim": "BGS-TRACE-2556",
+    "mode": "maintained",
+    "source_name": "verify_optimal_planck_arc.py",
+    "source_sha256": "0c18fe97e7b8abf8838e95fa21ddf243e85cce5dda120840e998a2217ed477a8",
+    "exit": 0,
+    "stdout": "{\n  \"checks\": {\n    \"actual-arc-polynomial-majorant\": 660,\n    \"any-excess-point-weight-indefinite\": 660,\n    \"exact-point-Christoffel-quadratic\": 660,\n    \"explicit-second-order-Bell-and-classical-correction\": 60,\n    \"extremal-residual-boundary-atoms\": 660,\n    \"genuine-Bell-two-copy-positive-weight\": 8,\n    \"positive-realization-with-all-complex-moments\": 660,\n    \"residual-PSD-rank-loss\": 660\n  },\n  \"maxima\": {\n    \"residual-atomic-realization\": 1.083577673542543e-13\n  },\n  \"scope\": \"finite true Gabor spectral mark, extremal Toeplitz measures and perturbation algebra; no microscopic unheated bound\",\n  \"source\": \"9d6232d5c4b308bf23469255982e3344445a45c62431c5db456eea7d2b4b6aee\"\n}\n",
+    "stderr": "",
+    "status": "PASS"
+  },
+  {
+    "claim": "BGS-TRACE-2556",
+    "mode": "maintained-repeat",
+    "source_name": "verify_optimal_planck_arc.py",
+    "source_sha256": "0c18fe97e7b8abf8838e95fa21ddf243e85cce5dda120840e998a2217ed477a8",
+    "exit": 0,
+    "stdout": "{\n  \"checks\": {\n    \"actual-arc-polynomial-majorant\": 660,\n    \"any-excess-point-weight-indefinite\": 660,\n    \"exact-point-Christoffel-quadratic\": 660,\n    \"explicit-second-order-Bell-and-classical-correction\": 60,\n    \"extremal-residual-boundary-atoms\": 660,\n    \"genuine-Bell-two-copy-positive-weight\": 8,\n    \"positive-realization-with-all-complex-moments\": 660,\n    \"residual-PSD-rank-loss\": 660\n  },\n  \"maxima\": {\n    \"residual-atomic-realization\": 1.083577673542543e-13\n  },\n  \"scope\": \"finite true Gabor spectral mark, extremal Toeplitz measures and perturbation algebra; no microscopic unheated bound\",\n  \"source\": \"9d6232d5c4b308bf23469255982e3344445a45c62431c5db456eea7d2b4b6aee\"\n}\n",
+    "stderr": "",
+    "status": "PASS"
+  },
+  {
+    "claim": "BGS-TRACE-2556",
+    "mode": "optimizer-refusal-O",
+    "source_name": "verify_optimal_planck_arc.py",
+    "source_sha256": "0c18fe97e7b8abf8838e95fa21ddf243e85cce5dda120840e998a2217ed477a8",
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration-2565/computations/verification/verify_optimal_planck_arc.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+    "status": "PASS"
+  },
+  {
+    "claim": "BGS-TRACE-2556",
+    "mode": "optimizer-refusal-OO",
+    "source_name": "verify_optimal_planck_arc.py",
+    "source_sha256": "0c18fe97e7b8abf8838e95fa21ddf243e85cce5dda120840e998a2217ed477a8",
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration-2565/computations/verification/verify_optimal_planck_arc.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+    "status": "PASS"
+  },
+  {
+    "claim": "BGS-TRACE-2556",
+    "mode": "optimizer-refusal-env1",
+    "source_name": "verify_optimal_planck_arc.py",
+    "source_sha256": "0c18fe97e7b8abf8838e95fa21ddf243e85cce5dda120840e998a2217ed477a8",
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration-2565/computations/verification/verify_optimal_planck_arc.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+    "status": "PASS"
+  },
+  {
+    "claim": "BGS-TRACE-2556",
+    "mode": "optimizer-refusal-env2",
+    "source_name": "verify_optimal_planck_arc.py",
+    "source_sha256": "0c18fe97e7b8abf8838e95fa21ddf243e85cce5dda120840e998a2217ed477a8",
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration-2565/computations/verification/verify_optimal_planck_arc.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+    "status": "PASS"
+  },
+  {
+    "claim": "BGS-TRACE-2556",
+    "mode": "lean",
+    "source_name": "NativePositivePlanckFinite.lean",
+    "source_sha256": "39eef97378eda952934c46db8751bff0611e50ea259ecb1166fe981f6f0a31d7",
+    "exit": 0,
+    "stdout": "",
+    "stderr": "",
+    "status": "PASS"
+  },
+  {
+    "claim": "BGS-TRACE-2556",
+    "mode": "lean-axiom-probe",
+    "source_name": "NativePositivePlanckFinite.lean",
+    "source_sha256": "39eef97378eda952934c46db8751bff0611e50ea259ecb1166fe981f6f0a31d7",
+    "exit": 0,
+    "stdout": "'Bgs.NativePositivePlanckFinite.excess_indefinite' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePositivePlanckFinite.point_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePositivePlanckFinite.rank_one_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePositivePlanckFinite.reciprocal_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePositivePlanckFinite.square_completion' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePositivePlanckFinite.squared_dirichlet' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePositivePlanckFinite.toeplitz_edge' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "stderr": "",
+    "appended_probe_sha256": "1f87f7baea7808e420357d3abaec741a1810983812905b854b88264612e95288",
+    "declarations": [
+      "Bgs.NativePositivePlanckFinite.excess_indefinite",
+      "Bgs.NativePositivePlanckFinite.point_minimum",
+      "Bgs.NativePositivePlanckFinite.rank_one_boundary",
+      "Bgs.NativePositivePlanckFinite.reciprocal_expansion",
+      "Bgs.NativePositivePlanckFinite.square_completion",
+      "Bgs.NativePositivePlanckFinite.squared_dirichlet",
+      "Bgs.NativePositivePlanckFinite.toeplitz_edge"
+    ],
+    "status": "PASS"
+  }
+]

@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/shared/neumann-20261230/root-criterion-dim/verify_all_symplectic_dimensions.py", line 7, in <module>
+    if "--negative" in sys.argv:need(False,"intentional negative")
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/shared/neumann-20261230/root-criterion-dim/verify_all_symplectic_dimensions.py", line 6, in need
+    if not bool(p):raise RuntimeError(label)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: intentional negative

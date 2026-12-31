@@ -1,0 +1,105 @@
+[
+  {
+    "claim": "BGS-TRACE-2537",
+    "mode": "maintained",
+    "source_name": "verify_native_choi_entanglement_erasure.py",
+    "source_sha256": "c3f23cc37b3c6ab371697eb5c75d8f65707cb333ff76ecc60cba461af3978480",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"counts\": {\n    \"continuity\": 15,\n    \"date_cost\": 15,\n    \"entropy_rank\": 45,\n    \"fft_difference\": 20,\n    \"flat_obstruction\": 5,\n    \"marginal\": 40,\n    \"mi\": 20,\n    \"normalized_chord\": 20,\n    \"rank_domination\": 279808,\n    \"smooth_rank\": 15,\n    \"true_joint\": 1596436,\n    \"wrong_factorization\": 15\n  },\n  \"finite_smooth_ranks\": [\n    {\n      \"information\": 0.0,\n      \"n\": 5,\n      \"r\": 1,\n      \"smoothed_tv\": 0.010935479266458825\n    },\n    {\n      \"information\": 0.12344155709379034,\n      \"n\": 5,\n      \"r\": 2,\n      \"smoothed_tv\": 0.010062425703866968\n    },\n    {\n      \"information\": 0.2165198381880309,\n      \"n\": 5,\n      \"r\": 4,\n      \"smoothed_tv\": 0.008544215367979061\n    },\n    {\n      \"information\": 8.881784197001252e-16,\n      \"n\": 9,\n      \"r\": 1,\n      \"smoothed_tv\": 0.00739620070511265\n    },\n    {\n      \"information\": 0.06547504240807278,\n      \"n\": 9,\n      \"r\": 2,\n      \"smoothed_tv\": 0.00820582039039812\n    },\n    {\n      \"information\": 0.12984156521089218,\n      \"n\": 9,\n      \"r\": 4,\n      \"smoothed_tv\": 0.008101238630752053\n    },\n    {\n      \"information\": 1.7763568394002505e-15,\n      \"n\": 13,\n      \"r\": 1,\n      \"smoothed_tv\": 0.006139077495882092\n    },\n    {\n      \"information\": 0.05438837530903484,\n      \"n\": 13,\n      \"r\": 2,\n      \"smoothed_tv\": 0.006556588717462659\n    },\n    {\n      \"information\": 0.08800029302520507,\n      \"n\": 13,\n      \"r\": 4,\n      \"smoothed_tv\": 0.007128843773027094\n    },\n    {\n      \"information\": 0.0,\n      \"n\": 17,\n      \"r\": 1,\n      \"smoothed_tv\": 0.005402225620684592\n    },\n    {\n      \"information\": 0.03573194688235404,\n      \"n\": 17,\n      \"r\": 2,\n      \"smoothed_tv\": 0.005471348182830147\n    },\n    {\n      \"information\": 0.06033874917566173,\n      \"n\": 17,\n      \"r\": 4,\n      \"smoothed_tv\": 0.005877286442944284\n    },\n    {\n      \"information\": 0.0,\n      \"n\": 23,\n      \"r\": 1,\n      \"smoothed_tv\": 0.00442023130468812\n    },\n    {\n      \"information\": 0.024290476269934302,\n      \"n\": 23,\n      \"r\": 2,\n      \"smoothed_tv\": 0.004576052683137622\n    },\n    {\n      \"information\": 0.04278995836772381,\n      \"n\": 23,\n      \"r\": 4,\n      \"smoothed_tv\": 0.0050096900455747625\n    }\n  ],\n  \"max_errors\": {\n    \"joint\": 3.2612801348363973e-16,\n    \"rank\": 2.1510571102112408e-16,\n    \"trace\": 0.0\n  },\n  \"scope\": \"Exact periodized Gabor Choi difference and finite information checks; full-rank flat counterexample and approximate truncations. Asymptotic soft-word lower bound is analytical, not inferred from controls.\",\n  \"status\": \"PASS\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2537",
+    "mode": "maintained-repeat",
+    "source_name": "verify_native_choi_entanglement_erasure.py",
+    "source_sha256": "c3f23cc37b3c6ab371697eb5c75d8f65707cb333ff76ecc60cba461af3978480",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"counts\": {\n    \"continuity\": 15,\n    \"date_cost\": 15,\n    \"entropy_rank\": 45,\n    \"fft_difference\": 20,\n    \"flat_obstruction\": 5,\n    \"marginal\": 40,\n    \"mi\": 20,\n    \"normalized_chord\": 20,\n    \"rank_domination\": 279808,\n    \"smooth_rank\": 15,\n    \"true_joint\": 1596436,\n    \"wrong_factorization\": 15\n  },\n  \"finite_smooth_ranks\": [\n    {\n      \"information\": 0.0,\n      \"n\": 5,\n      \"r\": 1,\n      \"smoothed_tv\": 0.010935479266458825\n    },\n    {\n      \"information\": 0.12344155709379034,\n      \"n\": 5,\n      \"r\": 2,\n      \"smoothed_tv\": 0.010062425703866968\n    },\n    {\n      \"information\": 0.2165198381880309,\n      \"n\": 5,\n      \"r\": 4,\n      \"smoothed_tv\": 0.008544215367979061\n    },\n    {\n      \"information\": 8.881784197001252e-16,\n      \"n\": 9,\n      \"r\": 1,\n      \"smoothed_tv\": 0.00739620070511265\n    },\n    {\n      \"information\": 0.06547504240807278,\n      \"n\": 9,\n      \"r\": 2,\n      \"smoothed_tv\": 0.00820582039039812\n    },\n    {\n      \"information\": 0.12984156521089218,\n      \"n\": 9,\n      \"r\": 4,\n      \"smoothed_tv\": 0.008101238630752053\n    },\n    {\n      \"information\": 1.7763568394002505e-15,\n      \"n\": 13,\n      \"r\": 1,\n      \"smoothed_tv\": 0.006139077495882092\n    },\n    {\n      \"information\": 0.05438837530903484,\n      \"n\": 13,\n      \"r\": 2,\n      \"smoothed_tv\": 0.006556588717462659\n    },\n    {\n      \"information\": 0.08800029302520507,\n      \"n\": 13,\n      \"r\": 4,\n      \"smoothed_tv\": 0.007128843773027094\n    },\n    {\n      \"information\": 0.0,\n      \"n\": 17,\n      \"r\": 1,\n      \"smoothed_tv\": 0.005402225620684592\n    },\n    {\n      \"information\": 0.03573194688235404,\n      \"n\": 17,\n      \"r\": 2,\n      \"smoothed_tv\": 0.005471348182830147\n    },\n    {\n      \"information\": 0.06033874917566173,\n      \"n\": 17,\n      \"r\": 4,\n      \"smoothed_tv\": 0.005877286442944284\n    },\n    {\n      \"information\": 0.0,\n      \"n\": 23,\n      \"r\": 1,\n      \"smoothed_tv\": 0.00442023130468812\n    },\n    {\n      \"information\": 0.024290476269934302,\n      \"n\": 23,\n      \"r\": 2,\n      \"smoothed_tv\": 0.004576052683137622\n    },\n    {\n      \"information\": 0.04278995836772381,\n      \"n\": 23,\n      \"r\": 4,\n      \"smoothed_tv\": 0.0050096900455747625\n    }\n  ],\n  \"max_errors\": {\n    \"joint\": 3.2612801348363973e-16,\n    \"rank\": 2.1510571102112408e-16,\n    \"trace\": 0.0\n  },\n  \"scope\": \"Exact periodized Gabor Choi difference and finite information checks; full-rank flat counterexample and approximate truncations. Asymptotic soft-word lower bound is analytical, not inferred from controls.\",\n  \"status\": \"PASS\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2537",
+    "mode": "original",
+    "source_name": "verify_native_choi_entanglement_erasure.py",
+    "source_sha256": "c3f23cc37b3c6ab371697eb5c75d8f65707cb333ff76ecc60cba461af3978480",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"counts\": {\n    \"continuity\": 15,\n    \"date_cost\": 15,\n    \"entropy_rank\": 45,\n    \"fft_difference\": 20,\n    \"flat_obstruction\": 5,\n    \"marginal\": 40,\n    \"mi\": 20,\n    \"normalized_chord\": 20,\n    \"rank_domination\": 279808,\n    \"smooth_rank\": 15,\n    \"true_joint\": 1596436,\n    \"wrong_factorization\": 15\n  },\n  \"finite_smooth_ranks\": [\n    {\n      \"information\": 0.0,\n      \"n\": 5,\n      \"r\": 1,\n      \"smoothed_tv\": 0.010935479266458825\n    },\n    {\n      \"information\": 0.12344155709379034,\n      \"n\": 5,\n      \"r\": 2,\n      \"smoothed_tv\": 0.010062425703866968\n    },\n    {\n      \"information\": 0.2165198381880309,\n      \"n\": 5,\n      \"r\": 4,\n      \"smoothed_tv\": 0.008544215367979061\n    },\n    {\n      \"information\": 8.881784197001252e-16,\n      \"n\": 9,\n      \"r\": 1,\n      \"smoothed_tv\": 0.00739620070511265\n    },\n    {\n      \"information\": 0.06547504240807278,\n      \"n\": 9,\n      \"r\": 2,\n      \"smoothed_tv\": 0.00820582039039812\n    },\n    {\n      \"information\": 0.12984156521089218,\n      \"n\": 9,\n      \"r\": 4,\n      \"smoothed_tv\": 0.008101238630752053\n    },\n    {\n      \"information\": 1.7763568394002505e-15,\n      \"n\": 13,\n      \"r\": 1,\n      \"smoothed_tv\": 0.006139077495882092\n    },\n    {\n      \"information\": 0.05438837530903484,\n      \"n\": 13,\n      \"r\": 2,\n      \"smoothed_tv\": 0.006556588717462659\n    },\n    {\n      \"information\": 0.08800029302520507,\n      \"n\": 13,\n      \"r\": 4,\n      \"smoothed_tv\": 0.007128843773027094\n    },\n    {\n      \"information\": 0.0,\n      \"n\": 17,\n      \"r\": 1,\n      \"smoothed_tv\": 0.005402225620684592\n    },\n    {\n      \"information\": 0.03573194688235404,\n      \"n\": 17,\n      \"r\": 2,\n      \"smoothed_tv\": 0.005471348182830147\n    },\n    {\n      \"information\": 0.06033874917566173,\n      \"n\": 17,\n      \"r\": 4,\n      \"smoothed_tv\": 0.005877286442944284\n    },\n    {\n      \"information\": 0.0,\n      \"n\": 23,\n      \"r\": 1,\n      \"smoothed_tv\": 0.00442023130468812\n    },\n    {\n      \"information\": 0.024290476269934302,\n      \"n\": 23,\n      \"r\": 2,\n      \"smoothed_tv\": 0.004576052683137622\n    },\n    {\n      \"information\": 0.04278995836772381,\n      \"n\": 23,\n      \"r\": 4,\n      \"smoothed_tv\": 0.0050096900455747625\n    }\n  ],\n  \"max_errors\": {\n    \"joint\": 3.2612801348363973e-16,\n    \"rank\": 2.1510571102112408e-16,\n    \"trace\": 0.0\n  },\n  \"scope\": \"Exact periodized Gabor Choi difference and finite information checks; full-rank flat counterexample and approximate truncations. Asymptotic soft-word lower bound is analytical, not inferred from controls.\",\n  \"status\": \"PASS\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2537",
+    "mode": "optimizer-refusal-O",
+    "source_name": "verify_native_choi_entanglement_erasure.py",
+    "source_sha256": "c3f23cc37b3c6ab371697eb5c75d8f65707cb333ff76ecc60cba461af3978480",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration/computations/verification/verify_native_choi_entanglement_erasure.py\", line 4, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2537",
+    "mode": "optimizer-refusal-OO",
+    "source_name": "verify_native_choi_entanglement_erasure.py",
+    "source_sha256": "c3f23cc37b3c6ab371697eb5c75d8f65707cb333ff76ecc60cba461af3978480",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration/computations/verification/verify_native_choi_entanglement_erasure.py\", line 4, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2537",
+    "mode": "optimizer-refusal-env1",
+    "source_name": "verify_native_choi_entanglement_erasure.py",
+    "source_sha256": "c3f23cc37b3c6ab371697eb5c75d8f65707cb333ff76ecc60cba461af3978480",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration/computations/verification/verify_native_choi_entanglement_erasure.py\", line 4, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2537",
+    "mode": "optimizer-refusal-env2",
+    "source_name": "verify_native_choi_entanglement_erasure.py",
+    "source_sha256": "c3f23cc37b3c6ab371697eb5c75d8f65707cb333ff76ecc60cba461af3978480",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration/computations/verification/verify_native_choi_entanglement_erasure.py\", line 4, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2537",
+    "mode": "lean",
+    "source_name": "NativeChoiLowEntanglementErasureFinite.lean",
+    "source_sha256": "f1cf866c69a764c191407fc5eb086566978882ae0ed5e008f4c743d546b746ed",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2537",
+    "mode": "lean-axiom-probe",
+    "source_name": "NativeChoiLowEntanglementErasureFinite.lean",
+    "source_sha256": "f1cf866c69a764c191407fc5eb086566978882ae0ed5e008f4c743d546b746ed",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'BGS.NativeChoiLowEntanglementErasureFinite.conditionalCommonPart' depends on axioms: [propext, Quot.sound]\n'BGS.NativeChoiLowEntanglementErasureFinite.coordinateDifference' depends on axioms: [propext, Quot.sound]\n'BGS.NativeChoiLowEntanglementErasureFinite.finiteDateCount' does not depend on any axioms\n'BGS.NativeChoiLowEntanglementErasureFinite.fourCostAbsorb' depends on axioms: [propext, Quot.sound]\n'BGS.NativeChoiLowEntanglementErasureFinite.fullRankExclusion' does not depend on any axioms\n'BGS.NativeChoiLowEntanglementErasureFinite.jointDraw' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BGS.NativeChoiLowEntanglementErasureFinite.phaseErrorSlack' depends on axioms: [propext, Quot.sound]\n'BGS.NativeChoiLowEntanglementErasureFinite.secondShoreCost' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BGS.NativeChoiLowEntanglementErasureFinite.tripleBudget' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BGS.NativeChoiLowEntanglementErasureFinite.twoMargins' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "stderr": "",
+    "declarations": [
+      "BGS.NativeChoiLowEntanglementErasureFinite.conditionalCommonPart",
+      "BGS.NativeChoiLowEntanglementErasureFinite.coordinateDifference",
+      "BGS.NativeChoiLowEntanglementErasureFinite.finiteDateCount",
+      "BGS.NativeChoiLowEntanglementErasureFinite.fourCostAbsorb",
+      "BGS.NativeChoiLowEntanglementErasureFinite.fullRankExclusion",
+      "BGS.NativeChoiLowEntanglementErasureFinite.jointDraw",
+      "BGS.NativeChoiLowEntanglementErasureFinite.phaseErrorSlack",
+      "BGS.NativeChoiLowEntanglementErasureFinite.secondShoreCost",
+      "BGS.NativeChoiLowEntanglementErasureFinite.tripleBudget",
+      "BGS.NativeChoiLowEntanglementErasureFinite.twoMargins"
+    ],
+    "appended_probe_sha256": "36dda5241fedace1be4e6d0adeecf7872f7c6adaf6709b21fbcfff93e4f99d39"
+  }
+]
