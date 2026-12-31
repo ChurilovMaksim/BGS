@@ -1,0 +1,341 @@
+{
+  "base_commit": "6aca669f87ae18768b347bf3029326de4ae4c1c5",
+  "base_tree": "615d7d55087574fed49b63ec2a6118daadfa94fa",
+  "date": "2027-01-01",
+  "title": "Orbital rate-distortion, local fermion kinetic rigidity and true signed frame tests",
+  "reserved_ids": [
+    "BGS-TRACE-2630",
+    "BGS-TRACE-2631",
+    "BGS-TRACE-2632",
+    "BGS-TRACE-2633"
+  ],
+  "entries": [
+    {
+      "id": "BGS-TRACE-2634",
+      "title": "Orbital CUE transport small balls and two-sided fixed-code and Shannon rate-distortion",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2634.md",
+      "dependencies": [],
+      "dependency_scope": "Exact scoped analytic proofs and bounded replay kernels; no native full BGS conclusion imported.",
+      "external_dependencies": [
+        "EXT-LYONS-2014-DPP-NA",
+        "EXT-MECKES-MECKES-2013-UNITARY-CONCENTRATION",
+        "EXT-CEPA-LEPINGLE-2001-CIRCULAR-STRONG"
+      ],
+      "evidence": [
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/MANIFEST.json",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/README.md",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/root/cue_transport_replay.json",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/root/lean.log",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/audit/independent_cue_transport_review.md",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/audit/independent_cue_transport_audit.py",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/audit/independent_cue_transport_replay.json",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/audit/independent_constructive_encoder_controls.py",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/audit/independent_constructive_encoder_replay.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_hilbert_cue_transport_small_balls.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/CueTransportSmallBallFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/hilbert_rate_distortion_erasure_2634_2639.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/general_cue_transport_small_balls_and_code_entropy.md",
+        "mathematics/fixed-map/cue_rate_distortion_constructive_converse.md"
+      ],
+      "boundary": "General density-one CUE orbital W1 small balls and sharp-order exp(-Theta(D²)) coding and mutual-information rate; specific entropy obstruction at fixed microscopic transport budgets. No weak Sine2 obstruction.",
+      "review": "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/audit/independent_cue_transport_review.md",
+      "disposition": "1 January 2027. General density-one CUE orbital W1 small balls and sharp-order exp(-Theta(D²)) coding and mutual-information rate; specific entropy obstruction at fixed microscopic transport budgets. No weak Sine2 obstruction. Hosted exact checks and final predecessor reconciliation remain separate.",
+      "inventory": {
+        "methods": [
+          "analytic_proof",
+          "finite_control",
+          "independent_review",
+          "lean_formalization"
+        ],
+        "spof": "unformalized_analytic_chain",
+        "other_weaknesses": [
+          "scoped_not_full_bgs",
+          "partial_lean_finite_steps_only"
+        ],
+        "risk_reassessment": "SCOPED_REVIEW_20270101"
+      },
+      "topic": "fixed-map"
+    },
+    {
+      "id": "BGS-TRACE-2635",
+      "title": "Replica transport rules out full fixed-age microscopic Fisher saturation from deterministic spectra",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2635.md",
+      "dependencies": [
+        "BGS-TRACE-2621",
+        "BGS-TRACE-2634"
+      ],
+      "dependency_scope": "Exact scoped analytic proofs and bounded replay kernels; no native full BGS conclusion imported.",
+      "external_dependencies": [
+        "EXT-CEPA-LEPINGLE-2001-CIRCULAR-STRONG",
+        "EXT-LEVY-MAIDA-2011-NORMALIZED-UNITARY-BROWNIAN"
+      ],
+      "evidence": [
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/MANIFEST.json",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/README.md",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/fundamental/replica_janossy_lean.log",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/fundamental/replica_janossy_replay.json",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/signed/audits/independent_replica_fisher.md",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/signed/audits/independent_replica_fisher.json",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/signed/audits/independent_replica_fisher.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_hilbert_replica_janossy_transport.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/ReplicaJanossyTransportFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/hilbert_rate_distortion_erasure_2634_2639.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/replica_transport_excludes_fixed_age_fisher_saturation.md"
+      ],
+      "boundary": "Finite true Dyson law from arbitrary deterministic source, common rotation and low-information mixtures cannot have vanishing global Fisher per particle at fixed microscopic age. Native weak universality not excluded.",
+      "review": "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/signed/audits/independent_replica_fisher.md",
+      "disposition": "1 January 2027. Finite true Dyson law from arbitrary deterministic source, common rotation and low-information mixtures cannot have vanishing global Fisher per particle at fixed microscopic age. Native weak universality not excluded. Hosted exact checks and final predecessor reconciliation remain separate.",
+      "inventory": {
+        "methods": [
+          "analytic_proof",
+          "finite_control",
+          "independent_review",
+          "lean_formalization"
+        ],
+        "spof": "unformalized_analytic_chain",
+        "other_weaknesses": [
+          "scoped_not_full_bgs",
+          "partial_lean_finite_steps_only"
+        ],
+        "risk_reassessment": "SCOPED_REVIEW_20270101"
+      },
+      "topic": "fixed-map"
+    },
+    {
+      "id": "BGS-TRACE-2636",
+      "title": "One-leg erasure cap and arbitrary near-horizontal frame covariance rank bound",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2636.md",
+      "dependencies": [
+        "BGS-TRACE-2623",
+        "BGS-TRACE-2625"
+      ],
+      "dependency_scope": "Exact scoped analytic proofs and bounded replay kernels; no native full BGS conclusion imported.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/MANIFEST.json",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/README.md",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/spectral/schmidt_cap_finite.json",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/audit/independent_schmidt_cap_review.md",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/audit/independent_schmidt_cap_audit.py",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/audit/independent_schmidt_cap_replay.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_hilbert_schmidt_cap.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/SchmidtFrameCapFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/hilbert_rate_distortion_erasure_2634_2639.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/schmidt_cap.md",
+        "mathematics/fixed-map/all_base_design.md",
+        "mathematics/fixed-map/sharpness.md"
+      ],
+      "boundary": "General actual one-copy design and average frame Ward yield r <= (9+o(1))N²/d_eff without matrix units, lambda_max or multiplicity assumptions; all-base design companion and sharp model. Observed native d_eff>N remains open.",
+      "review": "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/audit/independent_schmidt_cap_review.md",
+      "disposition": "1 January 2027. General actual one-copy design and average frame Ward yield r <= (9+o(1))N²/d_eff without matrix units, lambda_max or multiplicity assumptions; all-base design companion and sharp model. Observed native d_eff>N remains open. Hosted exact checks and final predecessor reconciliation remain separate.",
+      "inventory": {
+        "methods": [
+          "analytic_proof",
+          "finite_control",
+          "independent_review",
+          "lean_formalization"
+        ],
+        "spof": "unformalized_analytic_chain",
+        "other_weaknesses": [
+          "scoped_not_full_bgs",
+          "partial_lean_finite_steps_only"
+        ],
+        "risk_reassessment": "SCOPED_REVIEW_20270101"
+      },
+      "topic": "fixed-map"
+    },
+    {
+      "id": "BGS-TRACE-2637",
+      "title": "Literal canonical signed Half Tauberian box and common pinned-clock obstruction",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2637.md",
+      "dependencies": [
+        "BGS-TRACE-1972",
+        "BGS-TRACE-1974"
+      ],
+      "dependency_scope": "Exact scoped analytic proofs and bounded replay kernels; no native full BGS conclusion imported.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/MANIFEST.json",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/README.md",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/signed/lean_replay.txt",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/root/independent_signed_box_review.md",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/root/independent_signed_box_replay.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_hilbert_signed_box.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/CanonicalHalfSignedBoxFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/hilbert_rate_distortion_erasure_2634_2639.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_canonical_half_signed_microscopic_box_and_pinned_clock.md"
+      ],
+      "boundary": "Actual nonnegative full subgroup pedestal makes literal kinked Half failure force signed order-N discrepancy in a logN/N polar rectangle at +1 and extensive true +1 quasimodes. Neither discrepancy absence nor Half or full J2 is established.",
+      "review": "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/root/independent_signed_box_review.md",
+      "disposition": "1 January 2027. Actual nonnegative full subgroup pedestal makes literal kinked Half failure force signed order-N discrepancy in a logN/N polar rectangle at +1 and extensive true +1 quasimodes. Neither discrepancy absence nor Half or full J2 is established. Hosted exact checks and final predecessor reconciliation remain separate.",
+      "inventory": {
+        "methods": [
+          "analytic_proof",
+          "finite_control",
+          "independent_review",
+          "lean_formalization"
+        ],
+        "spof": "unformalized_analytic_chain",
+        "other_weaknesses": [
+          "scoped_not_full_bgs",
+          "partial_lean_finite_steps_only"
+        ],
+        "risk_reassessment": "SCOPED_REVIEW_20270101"
+      },
+      "topic": "fixed-map"
+    },
+    {
+      "id": "BGS-TRACE-2638",
+      "title": "Whole-bin labelled backward moment transport with loss 2p-1",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2638.md",
+      "dependencies": [
+        "BGS-TRACE-2490"
+      ],
+      "dependency_scope": "Exact scoped analytic proofs and bounded replay kernels; no native full BGS conclusion imported.",
+      "external_dependencies": [
+        "EXT-CEPA-LEPINGLE-2001-CIRCULAR-STRONG"
+      ],
+      "evidence": [
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/MANIFEST.json",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/README.md",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/fundamental/replica_janossy_lean.log",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/fundamental/replica_janossy_replay.json",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/signed/audits/independent_replica_fisher.md",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/signed/audits/independent_replica_fisher.json",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/signed/audits/independent_replica_fisher.py",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/signed/audits/independent_janossy_backward.md",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/signed/audits/independent_janossy_backward.py",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/signed/audits/independent_janossy_backward.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_hilbert_replica_janossy_transport.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/ReplicaJanossyTransportFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/hilbert_rate_distortion_erasure_2634_2639.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/whole_bin_replica_free_backward_moment_transport.md"
+      ],
+      "boundary": "General actual finite circular Dyson backward high-count tail transfer, disjoint label provenance, heated (2p-1) UI implies raw p UI. No heated moment bound inferred.",
+      "review": "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/signed/audits/independent_janossy_backward.md",
+      "disposition": "1 January 2027. General actual finite circular Dyson backward high-count tail transfer, disjoint label provenance, heated (2p-1) UI implies raw p UI. No heated moment bound inferred. Hosted exact checks and final predecessor reconciliation remain separate.",
+      "inventory": {
+        "methods": [
+          "analytic_proof",
+          "finite_control",
+          "independent_review",
+          "lean_formalization"
+        ],
+        "spof": "unformalized_analytic_chain",
+        "other_weaknesses": [
+          "scoped_not_full_bgs",
+          "partial_lean_finite_steps_only"
+        ],
+        "risk_reassessment": "SCOPED_REVIEW_20270101"
+      },
+      "topic": "fixed-map"
+    },
+    {
+      "id": "BGS-TRACE-2639",
+      "title": "Stationary Janossy Neumann kinetic minimum characterizes Sine2 and one marginal heat criterion",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2639.md",
+      "dependencies": [
+        "BGS-TRACE-2490",
+        "BGS-TRACE-2621",
+        "BGS-TRACE-2635",
+        "BGS-TRACE-2638"
+      ],
+      "dependency_scope": "Exact scoped analytic proofs and bounded replay kernels; no native full BGS conclusion imported.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/MANIFEST.json",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/README.md",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/fundamental/replica_janossy_lean.log",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/fundamental/replica_janossy_replay.json",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/signed/audits/independent_replica_fisher.md",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/signed/audits/independent_replica_fisher.json",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/signed/audits/independent_replica_fisher.py",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/signed/audits/independent_janossy_backward.md",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/signed/audits/independent_janossy_backward.py",
+        "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/signed/audits/independent_janossy_backward.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_hilbert_replica_janossy_transport.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/ReplicaJanossyTransportFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/hilbert_rate_distortion_erasure_2634_2639.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/neumann_janossy_specific_fisher_universality.md"
+      ],
+      "boundary": "General local box kinetic sharp density and equality characterization; a true marginal saturation estimate would imply weak native Sine2 plus heated cubic and raw quadratic UI, canonical 8/3 and signed -4/3. Native marginal estimate remains open.",
+      "review": "evidence/research/hilbert_rate_distortion_erasure_2634_2639_20270101/signed/audits/independent_janossy_backward.md",
+      "disposition": "1 January 2027. General local box kinetic sharp density and equality characterization; a true marginal saturation estimate would imply weak native Sine2 plus heated cubic and raw quadratic UI, canonical 8/3 and signed -4/3. Native marginal estimate remains open. Hosted exact checks and final predecessor reconciliation remain separate.",
+      "inventory": {
+        "methods": [
+          "analytic_proof",
+          "finite_control",
+          "independent_review",
+          "lean_formalization"
+        ],
+        "spof": "unformalized_analytic_chain",
+        "other_weaknesses": [
+          "scoped_not_full_bgs",
+          "partial_lean_finite_steps_only"
+        ],
+        "risk_reassessment": "SCOPED_REVIEW_20270101"
+      },
+      "topic": "fixed-map"
+    }
+  ]
+}
