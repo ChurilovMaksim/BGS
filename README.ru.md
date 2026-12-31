@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2566 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2629.**
-Доказано в заявленном объёме: 2495; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**2572 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2639.**
+Доказано в заявленном объёме: 2501; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,12 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-2639](mathematics/fixed-map/registration_trace_2639.md) | Stationary Janossy Neumann kinetic minimum characterizes Sine2 and one marginal heat criterion | proved |
+| [BGS-TRACE-2638](mathematics/fixed-map/registration_trace_2638.md) | Whole-bin labelled backward moment transport with loss 2p-1 | proved |
+| [BGS-TRACE-2637](mathematics/fixed-map/registration_trace_2637.md) | Literal canonical signed Half Tauberian box and common pinned-clock obstruction | proved |
+| [BGS-TRACE-2636](mathematics/fixed-map/registration_trace_2636.md) | One-leg erasure cap and arbitrary near-horizontal frame covariance rank bound | proved |
+| [BGS-TRACE-2635](mathematics/fixed-map/registration_trace_2635.md) | Replica transport rules out full fixed-age microscopic Fisher saturation from deterministic spectra | proved |
+| [BGS-TRACE-2634](mathematics/fixed-map/registration_trace_2634.md) | Orbital CUE transport small balls and two-sided fixed-code and Shannon rate-distortion | proved |
 | [BGS-TRACE-2629](mathematics/fixed-map/registration_trace_2629.md) | Actual sharp monitored matched-unoriented dephasing gap and sparse dates | proved |
 | [BGS-TRACE-2628](mathematics/fixed-map/registration_trace_2628.md) | Actual cyclic center-Kraus matched-unoriented parity sector | proved |
 | [BGS-TRACE-2627](mathematics/fixed-map/registration_trace_2627.md) | Polynomial native relative-character transfer block envelope | proved |
@@ -138,12 +144,6 @@ $$
 | [BGS-TRACE-2622](mathematics/fixed-map/registration_trace_2622.md) | Stationary-pole sign recovery for projected unitary contact renewal with dimension-free microscopic gap rounding | proved |
 | [BGS-TRACE-2621](mathematics/fixed-map/registration_trace_2621.md) | Dimension-free fermionic particle-hole comparison, local total-variation universality and sharp kinetic Fisher saturation | proved |
 | [BGS-TRACE-2620](mathematics/fixed-map/registration_trace_2620.md) | Actual deep soft core in sharp native aperture, opposite-sign flux, exact chiral index boundary and genuine growing short signed soft-block replacement | proved |
-| [BGS-TRACE-2619](mathematics/fixed-map/registration_trace_2619.md) | Actual static half-clock spectral near-mode count, true Frobenius survival and no-cost signed insertion of the genuine mixed holonomy walk | proved |
-| [BGS-TRACE-2618](mathematics/fixed-map/registration_trace_2618.md) | Exact sharp native nonlinear broad difference localization and summed noncommutative real-logarithm hyperbolic defect over true Heisenberg trajectories | proved |
-| [BGS-TRACE-2617](mathematics/fixed-map/registration_trace_2617.md) | Exact native deformed Weyl and relative scattering transport, near-inverse-dimension fixed-winding multiplication and ordered polynomial mixed-sign digit access | proved |
-| [BGS-TRACE-2616](mathematics/fixed-map/registration_trace_2616.md) | Uniform time analyticity and one-ratio-only exact positive-time retrospective injectivity for the microscopic central Lévy flow | proved |
-| [BGS-TRACE-2615](mathematics/fixed-map/registration_trace_2615.md) | Full strongly weak-continuous fixed-microscopic Lévy semigroup on all stationary finite-mean laws and full late/joint sine-mixture relaxation via invariant escaped tags | proved |
-| [BGS-TRACE-2614](mathematics/fixed-map/registration_trace_2614.md) | Exact central cot-level microscopic Lévy flow, real-shift resolvent and pointwise scalar sine-mixture relaxation with extended raw low-band slope conservation | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

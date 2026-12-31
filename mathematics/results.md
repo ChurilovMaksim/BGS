@@ -2167,7 +2167,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2566 registered claims: 2495 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2572 registered claims: 2501 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -2334,7 +2334,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (2456 claims)
+### TRACE family (2462 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -4794,5 +4794,11 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2627` | **PROVED** | Polynomial native relative-character transfer block envelope |
 | `BGS-TRACE-2628` | **PROVED** | Actual cyclic center-Kraus matched-unoriented parity sector |
 | `BGS-TRACE-2629` | **PROVED** | Actual sharp monitored matched-unoriented dephasing gap and sparse dates |
+| `BGS-TRACE-2634` | **PROVED** | Orbital CUE transport small balls and two-sided fixed-code and Shannon rate-distortion |
+| `BGS-TRACE-2635` | **PROVED** | Replica transport rules out full fixed-age microscopic Fisher saturation from deterministic spectra |
+| `BGS-TRACE-2636` | **PROVED** | One-leg erasure cap and arbitrary near-horizontal frame covariance rank bound |
+| `BGS-TRACE-2637` | **PROVED** | Literal canonical signed Half Tauberian box and common pinned-clock obstruction |
+| `BGS-TRACE-2638` | **PROVED** | Whole-bin labelled backward moment transport with loss 2p-1 |
+| `BGS-TRACE-2639` | **PROVED** | Stationary Janossy Neumann kinetic minimum characterizes Sine2 and one marginal heat criterion |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
