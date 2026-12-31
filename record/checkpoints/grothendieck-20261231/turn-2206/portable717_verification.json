@@ -1,0 +1,124 @@
+{
+  "status": "PASS",
+  "architectures": [
+    {
+      "status": "PASS",
+      "arch": "haswell",
+      "artifact_id": 18345845526,
+      "artifact_sha256": "735558dbf8b937a2d4d23b05d31e2ca9facb8119c6937fdea257a6aebbdb0e23",
+      "source_count": 70,
+      "artifact_files": 44,
+      "tasks": {
+        "echo": {
+          "scientific": "1af1744e165e7f0a3b8fc066ab39581f6000c5883882db593d619dbcf1e201af",
+          "source": "b7377f0c368c7d9fea7c41eeea78b5815fd2e1fe2b2a5e0f6d4597d1b460a4fd",
+          "expected": "f7ef02b66f20392430f03362590339f8d2797df5033c03500c87c46a8df79bd9",
+          "actual": "f7ef02b66f20392430f03362590339f8d2797df5033c03500c87c46a8df79bd9"
+        },
+        "centering": {
+          "scientific": "ad5df54b29713bc076ebdc11e690398be23ba920e86222c9008f9b06863e2403",
+          "source": "44b0afc0181d2090dda2cc6b9b007b0bcb16b869948ebe47b32979057a7c8f1d",
+          "expected": "b6f20ae45b8a62bb1df7c8a9134536e8ae23a221595f0426d619040b4bcd60f1",
+          "actual": "d1c75e81401ad0cebc0426b97b61da67b6d9d318383cf3997aeecc58a092af59"
+        },
+        "rounding": {
+          "scientific": "785d6f72c01aa8218e66fafd9f08b0af7417283c48c884bee2c5c9f4c6c93a1a",
+          "source": "61e0cded2dd304dd876b4c72033db0c922e344e145ce45b2ec311dfbde86f6c5",
+          "expected": "53c1e4df13309d046e211cee460bc73464d08f114ad2c06efd943a9a5e50cc63",
+          "actual": "f4c4fa714ea6a47ce8cc90a8e2471760efcf0cbb8fdd57cc4ea918b05b4868ed"
+        },
+        "actual_one_pinch": {
+          "scientific": "101a59e6ec4e3c946ccca89b523dcc1f2aaac0fc831b32cfc135dbf001ca7dac",
+          "source": "da8cc8f11f955e26c7c7996e7dca34bf5d5c7ed148866e81b315a3d48e5c313c",
+          "expected": "b8c0d149119923a3bb330d9194188a35c27bf805afbc15960cae9f7901f0341f",
+          "actual": "918263f7995ef6c6eaa926a5c531898429a31c553531fa4d3142218bb4b9358a"
+        },
+        "hook_bridge": {
+          "scientific": "d4406db8b54f04ce2c4defff0ef6a7bb0ea993b5e5c5bbdef58201f38a371d23",
+          "source": "77d07faa6de52a0ea8539f32d7951d9d23c3256b095f132bafbc0c9da74e7863",
+          "expected": "b0441b56e8414034cbdbb207f017f77767776fb24d76a67261ea44ea4bcbb2bb",
+          "actual": "56463848b8c8d84e80ee39ae6b79d9f70afeb358f36d7e398706e261fecf52a6"
+        },
+        "hook_downstream": {
+          "scientific": "3afd5337da2f765140f9aea800933c7eaaae9e9c864384abe37cf1152e294207",
+          "source": "e3232fd9b6f006892e6254bfb1d0c74291e4ea5166c12cc7e3e8525c85910dfb",
+          "expected": "10d96c5dff633d03a1f3984db9bd896ce0c62b3ef7e45b081971ecea7eb849e3",
+          "actual": "169be983509fad48fe2a9258c88e84b5b15d729fa8bdce909f3ad1664d10a9ca"
+        },
+        "ward_covariance": {
+          "scientific": "26ba84a6c6f3716edd0fd385577dec335c498aa6890a1b2fcf4ed283e57ee064",
+          "source": "e490069bab34844eac812d00ee43f3fc51ce17fc311d182cb5556302816d397c",
+          "expected": "fe0565457e0f18173e9fa787070d532a44d3ebd1b149925a92c4b592f8b927f9",
+          "actual": "fe0565457e0f18173e9fa787070d532a44d3ebd1b149925a92c4b592f8b927f9"
+        },
+        "ward_permutations": {
+          "scientific": "500e67be3a4c5ac65bb994e83222a5808224f603b8ed65cf6dca6b274e091193",
+          "source": "8fffdf145579f6f7edb3998403ee0d6a0b7616f1cbc49bed2a46de6413234a95",
+          "expected": "225c1d15889ea85576bc949dde241b0aabbdff017c03c9861b05663ebf327ff7",
+          "actual": "225c1d15889ea85576bc949dde241b0aabbdff017c03c9861b05663ebf327ff7"
+        }
+      },
+      "manifest_sha256": "70f7da39d3d8e305a2b7f2598aca5a79fce891c4e90b02651e5de5be4d56a782"
+    },
+    {
+      "status": "PASS",
+      "arch": "zen3",
+      "artifact_id": 18345131612,
+      "artifact_sha256": "5e495e2fa02b960874032f2f984a39bf9c01de2ad589b00211bbf1667bac4fb3",
+      "source_count": 70,
+      "artifact_files": 44,
+      "tasks": {
+        "echo": {
+          "scientific": "1af1744e165e7f0a3b8fc066ab39581f6000c5883882db593d619dbcf1e201af",
+          "source": "b7377f0c368c7d9fea7c41eeea78b5815fd2e1fe2b2a5e0f6d4597d1b460a4fd",
+          "expected": "f7ef02b66f20392430f03362590339f8d2797df5033c03500c87c46a8df79bd9",
+          "actual": "f7ef02b66f20392430f03362590339f8d2797df5033c03500c87c46a8df79bd9"
+        },
+        "centering": {
+          "scientific": "ad5df54b29713bc076ebdc11e690398be23ba920e86222c9008f9b06863e2403",
+          "source": "44b0afc0181d2090dda2cc6b9b007b0bcb16b869948ebe47b32979057a7c8f1d",
+          "expected": "b6f20ae45b8a62bb1df7c8a9134536e8ae23a221595f0426d619040b4bcd60f1",
+          "actual": "d1c75e81401ad0cebc0426b97b61da67b6d9d318383cf3997aeecc58a092af59"
+        },
+        "rounding": {
+          "scientific": "785d6f72c01aa8218e66fafd9f08b0af7417283c48c884bee2c5c9f4c6c93a1a",
+          "source": "61e0cded2dd304dd876b4c72033db0c922e344e145ce45b2ec311dfbde86f6c5",
+          "expected": "53c1e4df13309d046e211cee460bc73464d08f114ad2c06efd943a9a5e50cc63",
+          "actual": "503d7516eb523d1701f92223cdc455a4178519a09738597e9dfb60464ac6650c"
+        },
+        "actual_one_pinch": {
+          "scientific": "101a59e6ec4e3c946ccca89b523dcc1f2aaac0fc831b32cfc135dbf001ca7dac",
+          "source": "da8cc8f11f955e26c7c7996e7dca34bf5d5c7ed148866e81b315a3d48e5c313c",
+          "expected": "b8c0d149119923a3bb330d9194188a35c27bf805afbc15960cae9f7901f0341f",
+          "actual": "45f0464814812f47c1a9435eac520267427c76b2655f0d09fe556b9ecd595030"
+        },
+        "hook_bridge": {
+          "scientific": "d4406db8b54f04ce2c4defff0ef6a7bb0ea993b5e5c5bbdef58201f38a371d23",
+          "source": "77d07faa6de52a0ea8539f32d7951d9d23c3256b095f132bafbc0c9da74e7863",
+          "expected": "b0441b56e8414034cbdbb207f017f77767776fb24d76a67261ea44ea4bcbb2bb",
+          "actual": "15c5bf20569c29ce995f5fb1906f493495510f86816dc43acf57b02c79593ee7"
+        },
+        "hook_downstream": {
+          "scientific": "3afd5337da2f765140f9aea800933c7eaaae9e9c864384abe37cf1152e294207",
+          "source": "e3232fd9b6f006892e6254bfb1d0c74291e4ea5166c12cc7e3e8525c85910dfb",
+          "expected": "10d96c5dff633d03a1f3984db9bd896ce0c62b3ef7e45b081971ecea7eb849e3",
+          "actual": "aeb07f985fcf1224615efef289fd5140a76edea247843850ab64877d297cd31c"
+        },
+        "ward_covariance": {
+          "scientific": "26ba84a6c6f3716edd0fd385577dec335c498aa6890a1b2fcf4ed283e57ee064",
+          "source": "e490069bab34844eac812d00ee43f3fc51ce17fc311d182cb5556302816d397c",
+          "expected": "fe0565457e0f18173e9fa787070d532a44d3ebd1b149925a92c4b592f8b927f9",
+          "actual": "fe0565457e0f18173e9fa787070d532a44d3ebd1b149925a92c4b592f8b927f9"
+        },
+        "ward_permutations": {
+          "scientific": "500e67be3a4c5ac65bb994e83222a5808224f603b8ed65cf6dca6b274e091193",
+          "source": "8fffdf145579f6f7edb3998403ee0d6a0b7616f1cbc49bed2a46de6413234a95",
+          "expected": "225c1d15889ea85576bc949dde241b0aabbdff017c03c9861b05663ebf327ff7",
+          "actual": "225c1d15889ea85576bc949dde241b0aabbdff017c03c9861b05663ebf327ff7"
+        }
+      },
+      "manifest_sha256": "9a61a55fb8399510673da9cfa53a4e5fee690840605b58a21a32b0413eebd7fc"
+    }
+  ],
+  "comparison": "All eight actual normalized scientific digests, source and expected digests match; disclosed raw float/provenance differences passed the original sealed portable comparator."
+}
