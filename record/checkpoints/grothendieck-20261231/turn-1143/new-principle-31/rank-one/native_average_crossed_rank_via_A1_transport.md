@@ -1,0 +1,34 @@
+# Actual average-holonomy crossed rank exclusion via a single A1 transported readout window
+
+**Native companion.** The polynomial crossed-rank theorem adcae042 and elementary min-entropy/sequential decoder 6f831066 can be applied under **averaged broad holonomy defect**, without a common-clock quasimode or uniform winding-by-winding error. This uses the genuine all-base stable A1 identity to extract one common transported readout window from a shift-averaged error. In particular it applies to any unit vector in the high-eigenvalue range of the actual lazy walk B=(I+Re A)/2 from the signed HS insertion, as soon as its gap from 1 is polynomially small. It does not bound the signed inserted trace or imply a full mixed norm gap.
+
+Retain the actual broad nearcritical integer box Q_R (R=N^(1+tiny), with the fixed inflation making the one-copy HS contraction ≤1/2), E_l=Ad H_l⊗Ad H_-l on the four physical endpoints, crossed F_l=H_l⊗overline(H_-l). Let X be any unit four-factor vector satisfying
+ E_(l in Q_R) inf_(|c|=1)||E_l X−c X||²≤N^-a                  (1)
+for some fixed a>0. Then the opposite-sign crossed marginal largest eigenvalues are O(N^-κ) for some fixed κ(a)>0 (map-dependent). No common clock observation is required. More generally the direct rank version applies to a projection P on the crossed physical pair with averaged squared off-block operator norm ≤N^-a under F_l and F_l*, giving rank≥c N^ν for a fixed ν(a)>0.
+
+Proof. Reduction of (1) to the marginal ρ gives ||F_lρF_l*−ρ||_1≤2δ_l for δ_l the projective vector defect. If λmax(ρ)≥N^-κ, spectral threshold gap ≥c N^-2κ and rank r≤4N^κ as in adcae042 give
+ η_l:=||(I−P)F_l P||+||(I−P)F_l*P||≤C N^(5κ/2) δ_l.
+Hence E η_l²≤C N^(5κ−a); choose κ<a/10 initially. For the direct projection hypothesis use its given averaged η, no threshold needed. Write σ=P/r. For each l, ||F_lσF_l*−σ||_1≤Cη_l by rank≤2r and projection norm. By average and Cauchy, each physical marginal of σ has one-copy mean defect ≤C (E η_l²)^1/2. Iterate the actual one-copy HS channel gap O(logN) times as in adcae042, giving both physical marginals trace-flat to polynomial accuracy. This step uses the full broad box, not the selected translate below.
+
+Choose the finite readout list I_N={k=L^j e_i: |j|≤β log_λ N,i=1,2}, with β>0 as in the actual strong coherent frame/min-entropy proof. Each |k|≪R. For c uniform on the half-size inner box, the average of
+ η_c²+∑_(k∈I_N)η_(c+k)²
+is at most C(1+|I_N|) E_(l∈Q_R)η_l², by translated counting and the fixed outer/inner cardinal ratio. Thus there is a SINGLE c for which every η_c,η_(c+k) is bounded by the square root of that summed upper bound, still polynomially small. For unitaries F,G the off-block norm of their product relative to P is at most the sum of those of the factors, by inserting I=P+(I−P). Hence each F_(c+k) F_c* and its adjoint have polynomial leakage for P uniformly k in I_N.
+
+Use the actual exact stable-side A1 identity (scalar-free source SHA74d30afc and all-base paired extension):
+ H_(c+k)(0)=ω S(s_c,0) H_k(s_c) S(s_c,0)* H_c(0),
+and likewise −c,−k at the opposite base. Consequently
+ F_(c+k)F_c* = scalar·T_c (H_k(s_c)⊗overline(H_-k(−s_c))) T_c*,
+with the SAME product unitary T_c=S(s_c,0)⊗overline(S(−s_c,0)) for all k. Conjugate P by T_c*, retaining rank and marginal trace-flatness (each physical marginal is only unitarily conjugated). This yields polynomial leakage for the entire actual readout list at the same opposite bases s_c,−s_c.
+
+Round s_c=z+x with integer z and bounded real x. Exact deck covariance moves H_k(s_c) to H_k(x) by G_z conjugation modulo scalar, and H_-k(−s_c) similarly by G_−z. Again conjugate P by the corresponding product unitary, common to every readout k. The growing-displacement version of true base flatness, equation (10) of SHA81400a45 as audited and explicitly recorded in SHAfa1f6cbed §1, gives for bounded x
+ ||H_k(x)−H_k(0)||≤C(1+|k|)(1+log N)^2 N^-b,
+and similarly negative label/base. Indeed the stable and unstable relative base comparisons are linear in their displacement before the common optimized cutoff, and the deck factor is unchanged. For β< b−1/2 as chosen in the readout theorem this is polynomially small. Therefore the resulting single crossed projection P' at zero base has polynomially small leakage for every k in I_N, rank r unchanged, and physical marginals still trace-flat by product conjugation. None of these transports replaced true negative winding by inverse.
+
+We now require only these two properties of P' for the actual coherent rank cancellation in adcae042 §2 and the uniform center-word min-entropy and sequential decoder in 6f831066. The latter uses both signed j and the actual nonreflection/Gibbs marginals. Its dimension bound gives r≥c N^ν for some fixed ν>0. When extracting from (1), choose κ sufficiently small that κ< a/10 and κ<ν, using the fixed leakage/marginal exponent furnished uniformly for κ<a/10 (for example ≤N^-a/4 before harmless logarithms). This contradicts r≤4N^κ. The complementary crossed purity follows by Schmidt decomposition of pure X. The direct projection version is immediate without contradiction.
+
+For the actual lazy walk B=(I+Re A)/2, A=mean_l E_l, the exact identity mean_l ||(E_l−I)X||²=4<(I−B)X,X>. Thus every unit X supported in the spectral window B≥1−N^-a satisfies (1) up to harmless constants. The present theorem controls the crossed purities of all such vectors uniformly; it neither bounds their number nor their signed parity imbalance. In particular, writing P_high for the spectral projection B≥1−N^-a, the conclusion is uniform for ALL unit vectors in its range. Across either crossed bipartition, every unit product vector u⊗v therefore obeys
+ ||P_high(u⊗v)|| = sup_{X in ran P_high,||X||=1} |<X,u⊗v>| ≤ C N^-κ/2,
+by the largest Schmidt coefficient bound. More generally a Frobenius-unit vector of crossed Schmidt rank at most s obeys ||P_high Y||≤C sqrt(s) N^-κ/2, by its Schmidt decomposition and Cauchy on the coefficients. This gives a true operator-norm overlap suppression of all fixed or sufficiently low crossed-rank physical markers, not merely a statement about one selected eigenvector. It does not by itself control a sum of N^4 coherent frame diagonal terms or the signed full trace. 
+The existing true HS insertion permits insertion of powers B^m, but the still necessary signed evaluation is not inferred from that insertion and this rank lower bound.
+
+**Dependencies/scope:** actual A1 stable-side exact identity and signed digit companion SHA74d30afc, deck covariance SHA ff4dcfdc, growing base flatness SHA81400a45 and SHAfa1f6cbed §1; entropy readout theorem adcae042 and min-entropy companion 6f831066. The new shift-averaged extraction stays in one common transported pair of bases. No independent variation of the two opposite bases is presumed. No actual covariance ratio, trace-prefactor removal, BGS or J2 closure.

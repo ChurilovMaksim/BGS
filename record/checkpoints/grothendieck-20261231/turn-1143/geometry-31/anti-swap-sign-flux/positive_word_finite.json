@@ -1,0 +1,37 @@
+{
+  "checks": {
+    "ambient_leakage": 60,
+    "two_crossing_expansion": 60,
+    "two_crossing_bound": 60,
+    "power_two_crossing": 300,
+    "offblock_power": 300,
+    "Fourier_probability_sum": 1,
+    "g_at_one": 1,
+    "g_nonnegative": 1,
+    "g_maximum": 1,
+    "g_support": 1,
+    "g_quadratic": 1,
+    "word_mass": 2,
+    "word_swap_positive_trace": 2
+  },
+  "max_error_or_positive_violation": {
+    "ambient_leakage": 0,
+    "two_crossing_expansion": 3.306550751485747e-16,
+    "two_crossing_bound": 0,
+    "power_two_crossing": 0,
+    "offblock_power": 0,
+    "Fourier_probability_sum": 1.1102230246251565e-16,
+    "g_at_one": 0,
+    "g_nonnegative": 2.220446049250313e-16,
+    "g_maximum": 0,
+    "g_support": 2.220446049250313e-16,
+    "g_quadratic": 0,
+    "word_mass": 3.1530333899354446e-14,
+    "word_swap_positive_trace": 4.662999948123483e-15
+  },
+  "quadratic_halving_ratios_range": [
+    3.997663067589546,
+    3.999911035556426
+  ],
+  "scope": "finite algebra and calibrated bump FFT; exact autocorrelation proof is analytic; positive word finite synthetic law, no native stationarity or signed full residual"
+}

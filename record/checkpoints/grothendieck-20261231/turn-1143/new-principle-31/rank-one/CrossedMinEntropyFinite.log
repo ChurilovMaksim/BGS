@@ -1,0 +1,19 @@
+../../new-principle-31/rank-one/CrossedMinEntropyFinite.lean:6:33: warning: Variable name `hs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+../../new-principle-31/rank-one/CrossedMinEntropyFinite.lean:30:2: error: linarith failed to find a contradiction
+a b c delta : ℝ
+h : delta ≤ a + b + c
+hc : c ≤ delta / 4
+ha : a ≤ max a b
+hb : b ≤ max a b
+a✝ : max a b < delta / 4
+⊢ False
+failed
+'CrossedMinEntropyFinite.success_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrossedMinEntropyFinite.dimension_atom_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrossedMinEntropyFinite.mismatch_forces_deviation' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'CrossedMinEntropyFinite.rank_from_success' depends on axioms: [propext, Classical.choice, Quot.sound]
