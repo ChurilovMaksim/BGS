@@ -1,0 +1,53 @@
+\section{Correction: the physical midpoint dictionary in the finite W6 tests}
+\label{sec:dirac-raw-midpoint-correction}
+For BGS-TRACE-2557 and BGS-TRACE-2562 the following convention is
+mandatory in the finite complex-amplitude tests. In odd dimension $N\ge3$,
+let $d=(k,\ell)$ and retain the integer labels until the phases have been
+formed. The raw operator $R_d=T_N(\ell,k)$ shifts by $\ell$ and multiplies
+at $j$ by $\exp(2\pi i k(j+2^{-1}\ell)/N)$. The ordinary midpoint
+operator $W_d$ uses $j+\ell/2$ instead. Hence, putting
+$\epsilon(d)=(-1)^{k\ell}$ and using $2^{-1}=(N+1)/2\bmod N$,
+\[
+ R_d=\epsilon(d)W_d,\qquad
+ A_N=\sum_d a_d^{\rm raw}R_d=\sum_d\epsilon(d)a_d^{\rm raw}W_d.
+\]
+If $e=(a,b)$ and $\omega(d,e)=kb-\ell a$, the usual plane product has
+phase $\exp(-\pi i\omega(d,e)/N)$. The corresponding raw product has the
+additional factor $\epsilon(d)\epsilon(e)\epsilon(d+e)=(-1)^{\omega(d,e)}$.
+The bare frequency flight $d\mapsto(3k+2\ell,4k+3\ell)$ is the identity
+modulo two and preserves $\epsilon$. The diagonal sign on the coefficient
+space commutes with this flight and the diagonal weights. Along a word
+all internal basis signs telescope, including on the cyclic seam, and the
+factor on each external letter is canceled by the converted coefficient.
+The same holds for a conjugate word and for their product. In particular
+orbit sums acquire a common sign on each orbit: the squared orbit weights
+and the generator-norm bounds in these results do not change.
+
+\paragraph{An exact adverse check.}
+For the deliberately mismatched generator $A_{\rm bad}=\sum_d a_d^{\rm raw}W_d$,
+\[
+ N^{-1}\|A_N-A_{\rm bad}\|_{\rm HS}^2=
+ \begin{cases}0,&N=3,\\3/10000,&N=7,\\1/5000,&N\ge5\text{ odd},\ N\ne7.\end{cases}
+\]
+Only the frequencies with both coordinates odd survive in the difference,
+with coefficient $2a^{\rm raw}_{k,\ell}$ in the raw basis. In the original
+symbol the odd Fourier weights of $4(1-\cos(14\pi q))(1+\cos(2\pi q))$ are
+$R_{-7}=R_7=-2$ and $R_{-1}=R_1=2$. Thus
+$a^{\rm raw}_{k,\ell}=R_k(-3-4i\ell)/4000$ on these four frequencies and
+$\ell=\pm1$. The shifts are distinct, and orthogonality of modulation
+characters gives the squared norm as $4\cdot2\cdot25/4000^2$ times
+$\sum_{c\bmod N}(\sum_{k\equiv c}R_k)^2$. The positive differences are
+$2,6,8,14$. For odd $N\ne3,7$ all four classes are distinct and the sum is
+$16$. At $3$ the classes cancel in pairs; at $7$ the two negative weights
+merge and the sum is $24$. This proves the claimed formula, in particular
+at every $41^n$, $n\ge1$.
+
+Five historical finite programs mixed the dictionaries in certain
+nonzero-kick fixtures. Those fixtures are comparator evidence only. The
+five complete programs were replayed with the required coefficient and
+their original assertions; ERR-146 preserves the original and corrected
+receipts separately. Independent finite tests compare the rational formula
+with direct position-space evaluation of the analytic symbol. The bounded
+Lean kernel certifies the phase arithmetic and folded weights at every odd dimension;
+it does not certify the full spectral dynamics. The fixed-strength
+unmarked BGS and signed-limit questions remain open.

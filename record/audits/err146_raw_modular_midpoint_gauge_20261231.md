@@ -1,0 +1,25 @@
+# ERR-146: which finite Weyl tests check the physical kick?
+
+**Affected use.** The raw and ordinary midpoint dictionaries in [BGS-FM-001, §1](../../mathematics/fixed-map/fixed_model_symmetry_theorem.md) describe the same matrix only when *both* the basis and the coefficients change. Some nonzero-kick fixtures in the frozen numerical evidence for [TRACE2557](../../mathematics/fixed-map/registration_trace_2557.md) and [TRACE2562](../../mathematics/fixed-map/registration_trace_2562.md) used raw coefficients with ordinary-plane multiplication. Three additional programs in the unregistered successor material did likewise. The affected old numerical fixtures test a comparator. They are retained but are not evidence that the actual physical complex phase was tested. This is a finite-evidence correction, not a change of map or a spectral assertion about the comparator.
+
+## Exact repair and why signed words need it
+
+Let the odd dimension be \(N\ge3\), and write \(d=(k,\ell)\) with integer (not prematurely reduced) representatives. Acting on a vector at \(j\), the modular operator \(R_d=T_N(\ell,k)\) shifts by \(\ell\) with multiplier \(e_N(k[j+2^{-1}\ell])\); the ordinary midpoint operator \(W_d\) shifts by the same amount with multiplier \(\exp(2\pi i k(j+\ell/2)/N)\). Since \(2^{-1}=(N+1)/2\bmod N\),
+\[
+ R_d=\epsilon(d)W_d,\qquad \epsilon(d)=(-1)^{k\ell},\qquad
+ A_N=\sum_d a^{\rm raw}_d R_d=\sum_d \epsilon(d)a^{\rm raw}_d W_d.
+\]
+For \(e=(a,b)\) put \(\omega(d,e)=kb-\ell a\). Ordinary midpoint multiplication in this convention has phase \(\exp(-\pi i\omega(d,e)/N)\). The extra raw factor is \(\epsilon(d)\epsilon(e)\epsilon(d+e)=(-1)^{\omega(d,e)}\). Bare transport \(d\mapsto(3k+2\ell,4k+3\ell)\) preserves \(\epsilon\) because it is the identity modulo two. Conjugation of the lifted coefficient space by the diagonal sign \(E_d\mapsto\epsilon(d)E_d\) thus commutes with the bare flight and diagonal weights. In each chronological word adjacent basis signs cancel, including across a cyclic seam; every external raw letter contributes its sign, precisely compensated by converting its coefficient. The argument applies on both shores (the signs are real), before any sum over letters. Thus the abstract trace identities are unchanged when read consistently, not when a one-sided rephasing is made. Orbit sums gain their common orbit sign; absolute generator norms and the squared orbit sums in the cited quadratic bounds are unchanged. This establishes no decay of the unrestricted signed remainder. The phase-explicit later proofs must carry the [original gauge addendum](../../evidence/research/dirac_modular_midpoint_gauge_erratum_20261231/originals/native_coherent_w6_midpoint_gauge_addendum_and_retest.md), not a silent redefinition of their symbols.
+
+## Exact adverse witness, including alias dimensions
+
+Let \(A_{\rm bad}=\sum_d a^{\rm raw}_d W_d\), deliberately changing only the basis. In the actual physical position space,
+\[
+ {1\over N}\|A_N-A_{\rm bad}\|_{\rm HS}^2=
+ \begin{cases}0&N=3,\\3/10000&N=7,\\1/5000&N\ge5\text{ odd},\ N\ne7.\end{cases}
+\]
+Indeed only modes with \(k,\ell\) both odd contribute to \(A_N-A_{\rm bad}\), with coefficient \(2a^{\rm raw}_{k,\ell}\) in the *raw* basis. Expanding \(r(q)=(1-\cos(14\pi q))(1+\cos(2\pi q))\) in the frozen symbol gives \(a^{\rm raw}_{k,\ell}=R_k(-3-4i\ell)/4000\) for \(\ell=\pm1\), with odd-mode weights \(R_{-7}=R_7=-2\), \(R_{-1}=R_1=2\), and no other odd modes. The two shifts \(\ell\bmod N\) are distinct. At each shift the normalized squared Hilbert--Schmidt norm groups \(k\) by residue before squaring: different shifts have disjoint matrix support, different modulation residues are orthogonal by the finite geometric sum, and congruent raw modes coincide. Equivalently multiply \(4\cdot2\cdot25/4000^2\) by \(\sum_{c\bmod N}(\sum_{k\equiv c}R_k)^2\). The nonzero differences between the four frequencies have absolute values \(2,6,8,14\). If none is divisible by \(N\) the sum is \(16\). At \(N=3\) the classes cancel in pairs; at \(N=7\) the two negative weights merge and the sum is \(24\). The formula follows, in particular on **every** \(N=41^n\), \(n\ge1\). It diagnoses the generator tested, not a displacement or a lower bound for eigenangles of the propagated system.
+
+## Check boundary
+
+The [new evidence index](../../evidence/research/dirac_modular_midpoint_gauge_erratum_20261231/README.md) records the exact five-program corrected replay; the [maintained checker](../../computations/verification/verify_native_raw_midpoint_correction.py) additionally compares the rational formula against an independent position-space calculation directly from \(r\). The [Lean kernel](../../formalization/Bgs/RawMidpointGaugeCorrectionFinite.lean) checks integer phase arithmetic, the exact folded weight law at every odd dimension and its normalization factors, **not** the all-dimensions matrix proof or an asymptotic trace law. The analytical and finite-level scope of the registered claims is unchanged; neither their full primitive complement nor unheated BGS is obtained here.

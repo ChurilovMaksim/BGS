@@ -1,5 +1,9 @@
 # Claim ledger
 
+## 2026-12-31: ERR-146, physical midpoint test correction
+
+For **BGS-TRACE-2557** and **BGS-TRACE-2562**, the historical mixed-midpoint nonzero-kick fixtures tested a comparator, not the physical generator. Use the [corrected physical replays and scope](audits/err146_raw_modular_midpoint_gauge_20261231.md). Neither claim changes state; this is not an admission of later source-only successors.
+
 ## 2026-12-31: Native primitive interference, observation geometry and free-propagation criteria
 
 **BGS-TRACE-2549 (proved):** [Geometric concentration forces Ky Fan mass delocalization at every physical endpoint](../mathematics/fixed-map/registration_trace_2549.md). At fixed balanced degree the stated geometric concentration forces every endpoint marginal to lose polynomial-rank mass. It is not a classification of the full unmarked Heisenberg spectrum.

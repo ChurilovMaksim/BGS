@@ -1742,3 +1742,5 @@ import Bgs.WeightedRadicalFinite
 import Bgs.NativePermutationEdgeSpanFinite
 import Bgs.PlanckAllSymplecticDimensionsFinite
 import Bgs.SharpIntrinsicPlanckEgorovFinite
+
+import Bgs.RawMidpointGaugeCorrectionFinite
