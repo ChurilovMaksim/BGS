@@ -254,6 +254,10 @@ HILBERT_STANDALONE_CHECKS = frozenset({
 # Keep this explicit: other top-level programs may be library fragments or heavy
 # generators and must not enter default CI solely from lexical heuristics.
 REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
+    'verify_groth_affine_proper_verify_native_broad_affine_proper_period_independent',
+    'verify_groth_forward_intensity_verify_forward_heat_intensity_ui_independent',
+    'verify_groth_zero_budget_verify_independent_low_edge_and_zero_frequency',
+    'verify_groth_zero_budget_verify_physical_zero_frequency_defect',
     'verify_groth_pointwise_independent_jacobian',
     'verify_groth_memory_cut_replay_core_finite',
     'verify_groth_memory_cut_replay_cut_completion',

@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2540 registered claims; latest TRACE: BGS-TRACE-2603.**
-Proved at stated scope: 2469; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**2543 registered claims; latest TRACE: BGS-TRACE-2606.**
+Proved at stated scope: 2472; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,9 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-2606](mathematics/fixed-map/registration_trace_2606.md) | Rooted fixed microscopic Dyson heat preserves every initial intensity and propagates same-order count uniform integrability | proved |
+| [BGS-TRACE-2605](mathematics/fixed-map/registration_trace_2605.md) | Sharp zero-frequency compressibility separates ergodic density mixing from every hidden local-pair diffraction defect | proved |
+| [BGS-TRACE-2604](mathematics/fixed-map/registration_trace_2604.md) | Full native sharp broad difference escape with three genuine legs and every affine proper-period signed stratum of coindex at least three | proved |
 | [BGS-TRACE-2603](mathematics/fixed-map/registration_trace_2603.md) | Coherent signed Euler-core memory contraction and exact support-dependent full ratio deletion across a common memory cut | proved |
 | [BGS-TRACE-2602](mathematics/fixed-map/registration_trace_2602.md) | Weighted native Gabor complete Eulerian graph deletion of small branches and spatially spread giant high-excess components | proved |
 | [BGS-TRACE-2601](mathematics/fixed-map/registration_trace_2601.md) | Uniform actual primitive-zeta analytic multiplier stability transfers the complete fixed-positive microscopic heat compact-band pair energy | proved |
@@ -141,9 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-2593](mathematics/fixed-map/registration_trace_2593.md) | Actual full previously proved short trace horizon excludes earlier pressure-cell extremality and pins population | proved |
 | [BGS-TRACE-2592](mathematics/fixed-map/registration_trace_2592.md) | Short trace Fejer pin rigidity and mesoscopic Bragg concentration | proved |
 | [BGS-TRACE-2591](mathematics/fixed-map/registration_trace_2591.md) | Sharp geometrical cluster capacity for the unheated positive pin | proved |
-| [BGS-TRACE-2590](mathematics/fixed-map/registration_trace_2590.md) | Native sorted spectral cycle block approximation and canonical winding restrictions | proved |
-| [BGS-TRACE-2589](mathematics/fixed-map/registration_trace_2589.md) | Actual continuous moving-band signed seam deletion without a common code partition | proved |
-| [BGS-TRACE-2588](mathematics/fixed-map/registration_trace_2588.md) | Causal adaptive switching of actual signed anchor readouts without alphabet entropy | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

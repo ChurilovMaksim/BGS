@@ -398,6 +398,7 @@ def audit_recent_frontier(claims: dict[str, dict]) -> None:
     dirac_signed_2584_numbers = None
     dirac_geo_2599_numbers = None
     groth_heat_memory_2603_numbers = None
+    groth_affine_zero_2606_numbers = None
     neumann_aperture_2565_numbers = None
     groth_fixed_echo_heat_numbers = None
     groth_retrospective_numbers = None
@@ -937,6 +938,12 @@ def audit_recent_frontier(claims: dict[str, dict]) -> None:
                 groth_heat_memory_2603_numbers=winding_w6_anchors(ROOT,'manuscript/unified_sections/dirac_signed_geometry_and_positive_budget_2585_2599.tex','manuscript/unified_sections/grothendieck_pointwise_heat_and_memory_cut_2600_2603.tex')
             if 'manuscript/unified_sections/grothendieck_pointwise_heat_and_memory_cut_2600_2603.tex' not in row['manuscript'] or i not in groth_heat_memory_2603_numbers:
                 fail(f'{cid}: pointwise heat and common memory chapter lacks its own inline anchor')
+            continue
+        if 2604 <= i <= 2606:
+            if groth_affine_zero_2606_numbers is None:
+                groth_affine_zero_2606_numbers=winding_w6_anchors(ROOT,'manuscript/unified_sections/grothendieck_pointwise_heat_and_memory_cut_2600_2603.tex','manuscript/unified_sections/grothendieck_affine_proper_zero_intensity_2604_2606.tex')
+            if 'manuscript/unified_sections/grothendieck_affine_proper_zero_intensity_2604_2606.tex' not in row['manuscript'] or i not in groth_affine_zero_2606_numbers:
+                fail(f'{cid}: affine proper period, zero-frequency and forward intensity chapter lacks its own inline anchor')
             continue
         if i >= FRONTIER_START and (FRONTIER_TEX not in row["manuscript"] or i not in numbers):
             fail(f"{cid}: proved recent frontier claim lacks an inline manuscript anchor")
