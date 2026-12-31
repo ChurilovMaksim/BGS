@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/shared/neumann-20261230/root-criterion/verify_planck_aperture_characterization.py", line 6, in <module>
+    if "--negative" in sys.argv: need(False,"intentional failed control")
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/shared/neumann-20261230/root-criterion/verify_planck_aperture_characterization.py", line 5, in need
+    if not bool(test): raise RuntimeError(label)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: intentional failed control

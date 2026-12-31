@@ -1,0 +1,59 @@
+#!/usr/bin/env python3
+"""Independent full Hilbert-Weyl matrix audit plus unequal, nonquadratic dual Fourier bodies."""
+import numpy as np
+from fractions import Fraction as Q
+import itertools,json
+from collections import Counter
+C=Counter();E={}
+def ck(x,k):
+ if not x:raise ArithmeticError(k)
+ C[k]+=1
+def near(x,y,k,tol=3e-11):
+ er=float(np.max(abs(np.asarray(x)-np.asarray(y))));E[k]=max(E.get(k,0.),er);ck(er<tol*(1+np.max(abs(np.asarray(y)))),k)
+def mat(a,b,c,d):return np.array([[Q(a),Q(b)],[Q(c),Q(d)]],object)
+def inv(M):
+ a,b=M[0];c,d=M[1];t=a*d-b*c;return mat(d,-b,-c,a)/t
+rot=[mat(1,0,0,1),mat(0,-1,1,0),mat(Q(3,5),Q(-4,5),Q(4,5),Q(3,5))]
+# Product independent Cauchy tails have divergent physical second moments; Fourier-half level is a diamond.
+nodes=[np.array([Q(i,9),Q(j,9)],object) for i in range(-9,10) for j in range(-9,10) if abs(i)+2*abs(j)<=9]
+B=sum((np.outer(x,x) for x in nodes),mat(0,0,0,0))
+for a,b,c,d in itertools.product([-3,1,4],repeat=4):
+ A=mat(1,a,b,1+a*b);Y=mat(1,c,d,1+c*d);P,R=inv(A).T,inv(Y).T
+ for O in rot:
+  D=Y@O@inv(A);Gx=P@B@P.T
+  # The target body is the correctly rotated diamond, not an invariant physical covariance.
+  Z=R@O;Gy=Z@B@Z.T
+  ck(np.array_equal(D.T@Gy@D,Gx),'full_dual_level_nonisotropic_invariant_tensor')
+  ck(np.array_equal(inv(D).T@P,Z),'contragredient_covariance_of_dual_cutoff')
+  ck(D[0,0]*D[1,1]-D[0,1]*D[1,0]==1,'area_preservation')
+  A2=D.T@D; ck((1+A2[0,0])*(1+A2[1,1])-A2[0,1]*A2[1,0]==2+sum(i*i for i in D.flat),'exact_Gaussian_Frobenius_heat_for_nonnormal_cocycle')
+pi=np.pi
+def V(x):
+ c=np.cos(2*pi*x)
+ return (np.maximum(c,0)**2.5+np.sin(2*pi*x+.43)/3)/(2*pi)**2
+for N in (5,9,13,17):
+ labels=list(itertools.product(range(N),repeat=2));j=np.arange(N)
+ W=np.zeros((N*N,N,N),complex)
+ for t,(a,b) in enumerate(labels): W[t,(j+a)%N,j]=np.exp(2j*pi*b*j/N)
+ flat=W.reshape(N*N,N*N);grid=np.arange(N)
+ phi=np.exp(-pi*(grid[:,None]+N*np.arange(-7,8))**2/(2*N)).sum(1)
+ ww=np.outer(phi,phi).ravel()
+ phihat=np.exp(-2j*pi*np.outer(j,j)/N)@phi/N
+ for m in (-5,-1,0,1,3):
+  u=np.exp(2j*pi*N*m*V(j/N));cov=W*u[None,:,None]*u.conj()[None,None,:]
+  coeff=flat.conj()@cov.reshape(N*N,N*N).T/N
+  dense=ww@(abs(coeff)**2)@ww/N
+  exact=0j
+  for a,h in labels:
+   lam=np.exp(2j*pi*N*m*(V(j/N)-V((j+a)/N)))
+   exact+=phi[a]**2*abs(phihat[h])**2*np.mean(np.roll(lam,-h)*lam.conj())
+  near(dense,exact,'actual_dense_noncommuting_Weyl_matrix_vs_mixed_difference')
+  near(np.sum(abs(coeff)**2,axis=0),np.ones(N*N),'every_dense_conjugation_column_normalized')
+  for a in range(N):
+   bad=[i for i,(v,x) in enumerate(labels) if v!=a]
+   near(np.max(abs(coeff[bad,a*N:(a+1)*N])),0,'genuine_quantum_twist_preserves_displacement')
+# Vacuum need not follow from zero exponents and orbitwise metric may be absent despite bounded determinant.
+for m in range(1,301):
+ M=mat(1,m,0,1);pr=2/np.sqrt(2+float(sum(x*x for x in M.flat)))
+ near(pr,1/np.sqrt(1+m*m/4),'explicit_shear_tangent_return_not_rotation')
+print(json.dumps({'exact':'d3280d8f14cf03f3869897003780e2ac61a54898004917aaf8df51fb1500be01','counts':dict(sorted(C.items())),'total':sum(C.values()),'numerical_max_errors':E},sort_keys=True,indent=2))

@@ -1,0 +1,83 @@
+[
+  {
+    "claim": "BGS-TRACE-2519",
+    "path": "computations/verification/verify_planck_phase_diffusion.py",
+    "sha256": "66fe1288d59dfa8b604ac8ae9cbba912b43caa30bffdd86f38e295c6b18dbeec",
+    "mode": "positive-normal-diffusion-1-verify_planck_phase_diffusion",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"checks\": {\n    \"actual_diffusive_symbol\": 622,\n    \"adjoint_generator_exact\": 164,\n    \"adverse_wrong_cot\": 16,\n    \"all_repulsion_row\": 16,\n    \"cat_coherences_far_shifts_only\": 2,\n    \"determinant_tangent_quotient\": 16,\n    \"elliptic_min_scale\": 6,\n    \"fixed_arc_vandermonde_homogeneity\": 5,\n    \"free_anchor_vandermonde_homogeneity\": 5,\n    \"frozen_offdiagonal_covariance\": 16,\n    \"gamma_nonnegative_and_scalar_only\": 622,\n    \"gaussian_norm_laplace\": 16,\n    \"image_dominance_both_sides\": 622,\n    \"moving_true_bracket\": 16,\n    \"physical_covariance_two_sided\": 164,\n    \"physical_tracefree\": 4,\n    \"positive_repulsion_constants\": 5,\n    \"quotient_speed_lower\": 16,\n    \"strict_nonzero\": 622,\n    \"true_cot_sign_second_derivative\": 16,\n    \"true_simple_eigen_velocity\": 16,\n    \"unfolded_theta_all_signed_weyls\": 622,\n    \"variance_operator\": 4,\n    \"wrong_uniform_neighbour_witness\": 2\n  },\n  \"seed\": 85671,\n  \"status\": \"PASS\",\n  \"total\": 3615\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2519",
+    "path": "computations/verification/verify_planck_phase_diffusion.py",
+    "sha256": "66fe1288d59dfa8b604ac8ae9cbba912b43caa30bffdd86f38e295c6b18dbeec",
+    "mode": "positive-repeat-diffusion-1-verify_planck_phase_diffusion",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"checks\": {\n    \"actual_diffusive_symbol\": 622,\n    \"adjoint_generator_exact\": 164,\n    \"adverse_wrong_cot\": 16,\n    \"all_repulsion_row\": 16,\n    \"cat_coherences_far_shifts_only\": 2,\n    \"determinant_tangent_quotient\": 16,\n    \"elliptic_min_scale\": 6,\n    \"fixed_arc_vandermonde_homogeneity\": 5,\n    \"free_anchor_vandermonde_homogeneity\": 5,\n    \"frozen_offdiagonal_covariance\": 16,\n    \"gamma_nonnegative_and_scalar_only\": 622,\n    \"gaussian_norm_laplace\": 16,\n    \"image_dominance_both_sides\": 622,\n    \"moving_true_bracket\": 16,\n    \"physical_covariance_two_sided\": 164,\n    \"physical_tracefree\": 4,\n    \"positive_repulsion_constants\": 5,\n    \"quotient_speed_lower\": 16,\n    \"strict_nonzero\": 622,\n    \"true_cot_sign_second_derivative\": 16,\n    \"true_simple_eigen_velocity\": 16,\n    \"unfolded_theta_all_signed_weyls\": 622,\n    \"variance_operator\": 4,\n    \"wrong_uniform_neighbour_witness\": 2\n  },\n  \"seed\": 85671,\n  \"status\": \"PASS\",\n  \"total\": 3615\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2519",
+    "path": "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/diffusion-1-verify_planck_phase_diffusion-original-verify_planck_phase_diffusion.py.txt",
+    "sha256": "388eea5a78c3ded41f530a930621be4f36bc37eb02a5a876be4320fab6253024",
+    "mode": "original-normal-diffusion-1-verify_planck_phase_diffusion",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"checks\": {\n    \"actual_diffusive_symbol\": 622,\n    \"adjoint_generator_exact\": 164,\n    \"adverse_wrong_cot\": 16,\n    \"all_repulsion_row\": 16,\n    \"cat_coherences_far_shifts_only\": 2,\n    \"determinant_tangent_quotient\": 16,\n    \"elliptic_min_scale\": 6,\n    \"fixed_arc_vandermonde_homogeneity\": 5,\n    \"free_anchor_vandermonde_homogeneity\": 5,\n    \"frozen_offdiagonal_covariance\": 16,\n    \"gamma_nonnegative_and_scalar_only\": 622,\n    \"gaussian_norm_laplace\": 16,\n    \"image_dominance_both_sides\": 622,\n    \"moving_true_bracket\": 16,\n    \"physical_covariance_two_sided\": 164,\n    \"physical_tracefree\": 4,\n    \"positive_repulsion_constants\": 5,\n    \"quotient_speed_lower\": 16,\n    \"strict_nonzero\": 622,\n    \"true_cot_sign_second_derivative\": 16,\n    \"true_simple_eigen_velocity\": 16,\n    \"unfolded_theta_all_signed_weyls\": 622,\n    \"variance_operator\": 4,\n    \"wrong_uniform_neighbour_witness\": 2\n  },\n  \"seed\": 85671,\n  \"status\": \"PASS\",\n  \"total\": 3615\n}\n",
+    "stderr": "",
+    "executed_original_sha256": "f9e4ff0cc7eede479ee130c014ea3815db15561f10a7e63b2b94dfa74d4f08ed"
+  },
+  {
+    "claim": "BGS-TRACE-2519",
+    "path": "computations/verification/verify_planck_phase_diffusion.py",
+    "sha256": "66fe1288d59dfa8b604ac8ae9cbba912b43caa30bffdd86f38e295c6b18dbeec",
+    "mode": "optimizer-refusal-diffusion-1-verify_planck_phase_diffusion-O",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_planck_phase_diffusion.py\", line 3, in <module>\n    raise RuntimeError('verification needs normal Python; -O and -OO are rejected')\nRuntimeError: verification needs normal Python; -O and -OO are rejected\n"
+  },
+  {
+    "claim": "BGS-TRACE-2519",
+    "path": "computations/verification/verify_planck_phase_diffusion.py",
+    "sha256": "66fe1288d59dfa8b604ac8ae9cbba912b43caa30bffdd86f38e295c6b18dbeec",
+    "mode": "optimizer-refusal-diffusion-1-verify_planck_phase_diffusion-OO",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_planck_phase_diffusion.py\", line 3, in <module>\n    raise RuntimeError('verification needs normal Python; -O and -OO are rejected')\nRuntimeError: verification needs normal Python; -O and -OO are rejected\n"
+  },
+  {
+    "claim": "BGS-TRACE-2519",
+    "path": "computations/verification/verify_planck_phase_diffusion.py",
+    "sha256": "66fe1288d59dfa8b604ac8ae9cbba912b43caa30bffdd86f38e295c6b18dbeec",
+    "mode": "optimizer-refusal-diffusion-1-verify_planck_phase_diffusion-env1",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_planck_phase_diffusion.py\", line 3, in <module>\n    raise RuntimeError('verification needs normal Python; -O and -OO are rejected')\nRuntimeError: verification needs normal Python; -O and -OO are rejected\n"
+  },
+  {
+    "claim": "BGS-TRACE-2519",
+    "path": "computations/verification/verify_planck_phase_diffusion.py",
+    "sha256": "66fe1288d59dfa8b604ac8ae9cbba912b43caa30bffdd86f38e295c6b18dbeec",
+    "mode": "optimizer-refusal-diffusion-1-verify_planck_phase_diffusion-env2",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_planck_phase_diffusion.py\", line 3, in <module>\n    raise RuntimeError('verification needs normal Python; -O and -OO are rejected')\nRuntimeError: verification needs normal Python; -O and -OO are rejected\n"
+  },
+  {
+    "claim": "BGS-TRACE-2519",
+    "path": "formalization/Bgs/NativePlanckPhaseDiffusionFinite.lean",
+    "sha256": "95efb6c0fcba39e2c19a2dea6da1ab01eb327d521ee1f51505dc164530761064",
+    "mode": "lean",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'Bgs.NativePlanckPhaseDiffusionFinite.rowSplit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePlanckPhaseDiffusionFinite.thetaRemainder' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePlanckPhaseDiffusionFinite.centralSign' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePlanckPhaseDiffusionFinite.determinantNoise' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePlanckPhaseDiffusionFinite.commutatorDeficit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePlanckPhaseDiffusionFinite.bracketUnfolding' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePlanckPhaseDiffusionFinite.scalarChannelRemoval' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePlanckPhaseDiffusionFinite.quotientTriangleLower' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePlanckPhaseDiffusionFinite.varianceQuotient' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePlanckPhaseDiffusionFinite.windowExponent' depends on axioms: [propext, Quot.sound]\n'Bgs.NativePlanckPhaseDiffusionFinite.anchoredExponent' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePlanckPhaseDiffusionFinite.mobilityEscape' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePlanckPhaseDiffusionFinite.meshBeatsPair' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "stderr": ""
+  }
+]

@@ -1,0 +1,51 @@
+"""Additional independent controls: fresh wrong candidate computations in temporary replicas.
+Every mathematical test expression, guard and original file is checked unchanged. No promotion or CI substitution.
+"""
+from pathlib import Path
+import hashlib,json
+R=next(p for p in Path(__file__).resolve().parents if (p/'record/claims.json').is_file());E='evidence/research/neumann_free_shift_and_density_2542_2548_20261230'
+sha=lambda p: hashlib.sha256(Path(p).read_bytes()).hexdigest()
+import subprocess,sys,ast,tempfile,os
+Z=R/E;A=json.loads((Z/'verifier_adaptations.json').read_bytes())['adaptations']
+faults={
+2542:('for _ in range(50):Z=alpha+.5j*t*F(Z)','for _ in range(50):Z=alpha+.5*t*F(Z)','discard imaginary unit in candidate saddle iteration'),
+2543:('def W(t): return max(Q(0),4-16*abs(t-Q(3,2)))**2','def W(t): return max(Q(0),4-16*abs(t-Q(3,2)))**1','supply a linear rather than squared candidate clock weight'),
+2544:('return min((p0,q,h[1-p0]) for','return min((p0,q,h[p0]) for','return wrong outgoing spectator coordinate from the candidate reconstruction, not from its test'),
+2545:('    q[0, 0] = 0','    q[0, 0] = 1','put spurious untapered DC mass in the model covariance'),
+2546:('def tau(x):return np.trace(x,axis1=-2,axis2=-1)/N','def tau(x):return np.trace(x,axis1=-2,axis2=-1)/(N+1)','supply incorrectly normalized candidate trace'),
+2547:('def kernel(A,B):return (A@W@B.conj().T).reshape(-1,N*N)@flat.conj().T/np.sqrt(N)','def kernel(A,B):return (A@W@B.conj().T).reshape(-1,N*N)@flat.conj().T/np.sqrt(N+1)','misnormalize temporary candidate Weyl transition kernel'),
+2548:('f=np.zeros(n,dtype=complex); f[0]=1/p[0]','f=np.zeros(n,dtype=complex); f[0]=0','wrong constant coefficient in candidate reciprocal power series')}
+def conditions(s):
+ t=ast.parse(s);c=[]
+ for x in ast.walk(t):
+  if isinstance(x,ast.Assert):c.append(ast.dump(x))
+  if isinstance(x,ast.If) and any(isinstance(v,ast.Raise) for v in x.body):c.append(ast.dump(x))
+  if isinstance(x,ast.Call) and getattr(x.func,'id','') in ('C','ck','ok','near','check','require'):c.append(ast.dump(x))
+ return c
+env={**os.environ,'PYTHONDONTWRITEBYTECODE':'1','PYTHONOPTIMIZE':'0','OMP_NUM_THREADS':'1','OPENBLAS_NUM_THREADS':'1'};h=lambda b:hashlib.sha256(b).hexdigest();rows=[]
+for x in A:
+ n=int(x['tag'].split('-')[0]);p=R/x['maintained'];orig=p.read_text();f=sha(p);assert f==x['maintained_sha256'];before,after,why=faults[n];assert orig.count(before)==1 and after not in orig;s=orig.replace(before,after);assert conditions(s)==conditions(orig) and conditions(s),(n,'a test expression changed')
+ with tempfile.TemporaryDirectory() as td:
+  t=Path(td);tmp=t/x['maintained'];tmp.parent.mkdir(parents=True,exist_ok=True)
+  for ad in x['changes']:
+   if ad['kind'] in ('canonical_frozen_binary_path','canonical_frozen_proof_locator'):
+    proof=t/ad['proof'];proof.parent.mkdir(parents=True,exist_ok=True);proof.write_bytes((R/ad['proof']).read_bytes());assert sha(proof)==ad['sha256']
+  tmp.write_text(orig);z=subprocess.run([sys.executable,str(tmp)],cwd=t,capture_output=True,env=env,timeout=420);assert z.returncode==0,(n,'positive replica failed',z.stderr.decode()[-800:]);ref=h(z.stdout)
+  tmp.write_text(s);z=subprocess.run([sys.executable,str(tmp)],cwd=t,capture_output=True,env=env,timeout=420);author_fault_exit=z.returncode;extra=None
+  if n==2546:
+   # The homogeneous graph identities alone can miss a uniform scaling of the named normalized trace.
+   # Record that outcome even if an independent absolute scalar identity detects it.
+   probe="import runpy,sys,numpy as np;v=runpy.run_path(sys.argv[1]);n=v['N'];t=v['tau'](np.eye(n));print('independent tau(I)=',t);"+ "exec(\"if abs(t-1)>1e-12: raise ArithmeticError('independent normalized identity tau(I)=1')\")"
+   refpath=t/'honest-replica'/x['maintained'];refpath.parent.mkdir(parents=True,exist_ok=True);refpath.write_text(orig)
+   for ch in x['changes']:
+    if ch['kind'] in ('canonical_frozen_binary_path','canonical_frozen_proof_locator'):
+     q=t/'honest-replica'/ch['proof'];q.parent.mkdir(parents=True,exist_ok=True);q.write_bytes((R/ch['proof']).read_bytes())
+   clean=subprocess.run([sys.executable,'-c',probe,str(refpath)],cwd=t,capture_output=True,env=env,timeout=420);assert clean.returncode==0,(n,'honest normalization failure',clean.stderr[-600:])
+   z=subprocess.run([sys.executable,'-c',probe,str(tmp)],cwd=t,capture_output=True,env=env,timeout=420);assert b'independent normalized identity tau(I)=1' in z.stderr
+   extra=dict(scope='Independent absolute normalization, in addition to original graph equalities; unmodified author tests alone did not catch homogeneity.',probe=probe,positive_exit=clean.returncode,corrupted_exit=z.returncode,original_checks_on_fault_exit=author_fault_exit)
+  stderr=z.stderr.decode().replace(td,'<independent-temporary-replica>');assert z.returncode!=0 and 'FileNotFoundError' not in stderr and ('AssertionError:' in stderr or 'ArithmeticError:' in stderr or 'RuntimeError:' in stderr),(n,'no demonstrated mathematical rejection',stderr[-900:]);assert sha(p)==f
+  rows.append(dict(claim='BGS-TRACE-'+str(n),mode='supplemental-temporary-candidate-implementation-fault',source_sha256=f,mutant_sha256=h(s.encode()),fault=why,before=before,after=after,original_checks_on_fault_exit=author_fault_exit,additional_absolute_identity=extra,unchanged_check_expressions=len(conditions(s)),checker_ast_sha256=h(json.dumps(conditions(s)).encode()),positive_replica_stdout_sha256=ref,exit=z.returncode,status='PASS',stderr=stderr[-1400:]))
+  print(n,why,'rejected:',stderr.splitlines()[-1],flush=True)
+d=dict(scope='Additional genuine candidate-implementation faults in temporary replicas, strictly unchanged assertion/guard/candidate-test expressions and unchanged original files. No mandatory check altered or superseded. The separate unchanged real-input 2544 control (144 valid, 432 wrong) and generic selector diagnostic remain recorded.',runs=rows)
+assert len(rows)==len(faults)==7
+print(json.dumps(d,ensure_ascii=False,indent=2))

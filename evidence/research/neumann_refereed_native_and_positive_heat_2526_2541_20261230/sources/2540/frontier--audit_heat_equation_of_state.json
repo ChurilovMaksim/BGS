@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "checks": {
+    "true_inner_Parseval_vs_common_origin_integral": 72,
+    "frozen_density_L1_height_bound": 72,
+    "extraneous_constant_mode_negative": 72,
+    "dimension_free_clipped_monotonicity": 108,
+    "smaller_radius_signed_filter": 36,
+    "backward_kernel_is_not_Markov": 24,
+    "noncommuting_broadening_schedule": 3,
+    "entire_canonical_deficit": 6,
+    "canonical_saturation_nonconstant_I_negative": 2
+  },
+  "errors": {
+    "direct_symmetric_Laplace": 4.440892098500626e-16,
+    "signed_deconvolution": 5.329070518200751e-15
+  },
+  "noncommuting_example": [
+    [
+      100,
+      0.178865281846379,
+      0.9999993633802253
+    ],
+    [
+      10000,
+      0.01800515000005598,
+      0.9999999999993634
+    ],
+    [
+      100000000,
+      0.00018579899887352744,
+      1.0
+    ]
+  ],
+  "scope": "finite deterministic rational-inner coefficients vs same-origin true Cauchy shapes, signed inversion and bad joint limits; no microscopic unheated conclusion"
+}

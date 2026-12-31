@@ -1,0 +1,95 @@
+{
+  "analytic_reviews": [
+    "root-audit/native_full_common_origin_sine_iff_initial_mesoscopic_density_audit.md",
+    "frontier/audit_origin_contour_iff.md"
+  ],
+  "author_finite": {
+    "counts": {
+      "actual_complex_stationary": 24,
+      "centering_no_zero_frequency": 15,
+      "global_all_windings_horizontal_gaussian": 16464,
+      "half_power_controls_complex_not_real": 20,
+      "half_power_positive_mass": 20,
+      "near_far_periodic_log_actual": 5496,
+      "normalized_group_carre_bound": 12,
+      "positive_band_root_Parseval": 15,
+      "real_saddle_derivative": 24,
+      "remote_global_strip_really_fails": 2,
+      "true_central_reference": 120,
+      "uniform_per_eigenangle_gradient": 144
+    },
+    "numerical_max_errors": {
+      "actual_complex_stationary": 4.2265657636700944e-16,
+      "centering_no_zero_frequency": 2.2957645362614077e-16,
+      "half_power_positive_mass": 1.1102230246251565e-16,
+      "positive_band_root_Parseval": 9.71445146547012e-16,
+      "real_saddle_derivative": 1.0308696713097476e-12
+    },
+    "scope": "finite quantitative contour, Fourier, positive-harmonic and normalized gradient diagnostics; not a proof of the weak point-process equivalence",
+    "total": 22356
+  },
+  "contextual_prior_art": [
+    "Kieburg-Li-Zhang-Forrester arXiv:2012.11993; inherited core kernel",
+    "Landon-Sosoe-Yau arXiv:1609.09011; contextual Hermitian DBM",
+    "Duits-Johansson arXiv:1312.4295; contextual mesoscopic DBM"
+  ],
+  "direct_project_inputs": [
+    "BGS-FLOW-014 (exact circular finite saddle and Fredholm)",
+    "BGS-TRACE-2529 (uniform compact-band heat upper)",
+    "9cf92810 (local relative vertical saddle; native inverse-log result)",
+    "BGS-TRACE-2540 (single-band density rigidity, smaller-width transfer, all-slow component criterion)"
+  ],
+  "formal_scope": "12 warning-free bounded Lean kernels, including arbitrary finite covering mass/radius budget, Herglotz half-power algebra, stationary Gaussian canceling and winding remainder. Independently recompiled after reset with pinned 4.33.1, identical stdout. Does not formalize probability, complex heat kernel, or functional equivalence.",
+  "independent_finite": [
+    {
+      "finite_source_cases": 75,
+      "good_origin_saddles": 960,
+      "max_relative_potential_remainder": 0.011669885379959924,
+      "max_stationary_slope": 0.018027860332137102,
+      "min_action_to_required_gaussian_ratio": 1.993434563885997,
+      "result": "PASS",
+      "source": "222a623201e420ed34ff147ab189c056ea4265507758b3451dbc500dd4a5bd66",
+      "unwrapped_action_checks": 393600
+    },
+    {
+      "controls": {
+        "after_wide_smoothing_recovers_density": 4,
+        "backwards_heat_displaced_real_line": 120,
+        "confluent_comb_true_unfolded_Poisson": 120,
+        "discarding_imaginary_part_fails": 41,
+        "divergent_age_alone_not_uniform_density": 8,
+        "exact_two_complex_contours_plus_crossing_residue": 120,
+        "heat_Poisson_actual_nodes": 12,
+        "omitting_pole_is_false": 45,
+        "rare_clusters_one_scale_absolute_error": 24,
+        "reversing_crossing_sign_is_false": 45,
+        "signed_half_fields_recover_complex_not_real": 45
+      },
+      "numerical_max_errors": {
+        "backwards_heat_displaced_real_line": 1.5100665727558131e-15,
+        "confluent_comb_true_unfolded_Poisson": 6.52455867111712e-10,
+        "exact_two_complex_contours_plus_crossing_residue": 1.730417126850039e-14,
+        "heat_Poisson_actual_nodes": 1.831026719408895e-15,
+        "rare_clusters_one_scale_absolute_error": 1.4304211148896684e-09,
+        "signed_half_fields_recover_complex_not_real": 1.3788683915077173e-15
+      },
+      "scope": "finite actual alternating residue signs, full Herglotz comparison and quantifiable clustered arrays; no finite test proves local universality",
+      "total": 584
+    }
+  ],
+  "new_imported_external_contracts": [],
+  "scope": "Every deterministic odd-dimensional array, large microscopic ages Nt to infinity with normalized t<=1: full annealed rooted weak Sine iff one literal unheated mesoscopic Poisson density tends to one in L1. Angle-averaged conditional test, samplewise-in-probability strengthening only when t tends to zero, and original unit component density iff all slow schedules. No arbitrary fixed-angle, unbounded count moment, fixed microtime or unheated Sine conclusion.",
+  "sha256": {
+    "frontier/audit_origin_contour_iff.json": "6e1d9e3af4c589b8f5a6393281159af3044fb7720b2711bd04d3fe0a412ce430",
+    "frontier/audit_origin_contour_iff.md": "f15edd0830d4c9e5fe2e0224d21d1a05306d53a412f4353703dd9b99d11a2c9b",
+    "frontier/audit_origin_contour_iff.py": "9926852c4f9f943b071e18744c88e6eca3f576923903a96836753d31b8023051",
+    "root-audit/native_full_common_origin_sine_iff_initial_mesoscopic_density_audit.md": "672f9a9f027393e32ed49d537ef710ac02e790e9fb7b28b8f1e9e4908ca2bcb7",
+    "root-audit/rare_origin_global_saddle_independent.json": "ae054845eef442f517a36ab3ec5ebd29136063aeb5778b52689f47426016b79c",
+    "root-audit/verify_rare_origin_global_saddle_independent.py": "9c16ecb17a420acc459b90eb541c336ac64ed1ff051d4c488e8953c14d58c1ce",
+    "spectral62/NativeOriginSineDensityIffFinite.lean": "b004ece1430b14932e4de01a2c3f5ab002fd241c7de40d8821d6bb4bd7327459",
+    "spectral62/native_full_common_origin_sine_iff_initial_mesoscopic_density.md": "222a623201e420ed34ff147ab189c056ea4265507758b3451dbc500dd4a5bd66",
+    "spectral62/native_origin_sine_density_iff_lean_replay.txt": "8e28632c5b9de3bf25bf30579f5541f1d8b7e3f12f019b0c6d8a30a6ddaa321f",
+    "spectral62/native_origin_sine_density_iff_replay.json": "7ebd7a4f7970ef4791f3f94ce8342d79c60dec98547c8b755764f6ba8eac7050",
+    "spectral62/verify_native_origin_sine_density_iff.py": "175d3ba35e133fc87d5330665ac6cfdbeae6ac8e708d97613c6843fe4d9a5f01"
+  }
+}

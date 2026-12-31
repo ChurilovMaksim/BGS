@@ -39,6 +39,8 @@ archive snapshot.
 
 ## Editorial and implementation corrections
 
+**ERR-146 (31 December 2026).** Some nonzero-kick fixtures used raw modular coefficients with ordinary midpoint multiplication. The old outputs remain historical comparator evidence only. The [exact correction and independent adverse witness](audits/err146_raw_modular_midpoint_gauge_20261231.md) and five complete corrected replays govern physical-phase evidence for TRACE2557 and TRACE2562; their analytical bounds are unchanged.
+
 During the 2026-09-03 audit, an intermediate note had the inverse pair-key
 formula with the wrong sign. The correct inverse is
 

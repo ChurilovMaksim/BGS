@@ -1,0 +1,82 @@
+[
+  {
+    "claim": "BGS-TRACE-2529",
+    "mode": "maintained",
+    "source_name": "verify_native_common_time_stieltjes.py",
+    "source_sha256": "695b45721f97784e55bf1cdce12e06267e09abdd043c26586e7a60357dc6f559",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\"checks\": {\"Bernstein_power_coefficients\": 250, \"Bernstein_total_l1\": 20, \"Stieltjes_second_derivative_sign\": 1575, \"coordinatewise_root_monotonicity\": 270, \"independent_frozen_Lagrange_series_vs_radial_root\": 16, \"inverse_convex_root_secant\": 270, \"reciprocal_secant_concavity\": 1575, \"uniform_one_sided_root_Holder\": 270}, \"max_radial_recovery_error\": 3.9311135999104392e-53, \"scope\": \"exact Stieltjes, rational root enclosures, polynomial constants; independently evaluated finite Lagrange/radial transfer (not an asymptotic proof)\", \"total\": 4246}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2529",
+    "mode": "maintained-repeat",
+    "source_name": "verify_native_common_time_stieltjes.py",
+    "source_sha256": "695b45721f97784e55bf1cdce12e06267e09abdd043c26586e7a60357dc6f559",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\"checks\": {\"Bernstein_power_coefficients\": 250, \"Bernstein_total_l1\": 20, \"Stieltjes_second_derivative_sign\": 1575, \"coordinatewise_root_monotonicity\": 270, \"independent_frozen_Lagrange_series_vs_radial_root\": 16, \"inverse_convex_root_secant\": 270, \"reciprocal_secant_concavity\": 1575, \"uniform_one_sided_root_Holder\": 270}, \"max_radial_recovery_error\": 3.9311135999104392e-53, \"scope\": \"exact Stieltjes, rational root enclosures, polynomial constants; independently evaluated finite Lagrange/radial transfer (not an asymptotic proof)\", \"total\": 4246}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2529",
+    "mode": "original",
+    "source_name": "verify_native_common_time_stieltjes.py",
+    "source_sha256": "323c7470fe93e3de3ace4f8be55eff363b27fe221597791fdaa9ada0f19dbf86",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\"checks\": {\"Bernstein_power_coefficients\": 250, \"Bernstein_total_l1\": 20, \"Stieltjes_second_derivative_sign\": 1575, \"coordinatewise_root_monotonicity\": 270, \"independent_frozen_Lagrange_series_vs_radial_root\": 16, \"inverse_convex_root_secant\": 270, \"reciprocal_secant_concavity\": 1575, \"uniform_one_sided_root_Holder\": 270}, \"max_radial_recovery_error\": 3.9311135999104392e-53, \"scope\": \"exact Stieltjes, rational root enclosures, polynomial constants; independently evaluated finite Lagrange/radial transfer (not an asymptotic proof)\", \"total\": 4246}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2529",
+    "mode": "optimizer-refusal-O",
+    "source_name": "verify_native_common_time_stieltjes.py",
+    "source_sha256": "695b45721f97784e55bf1cdce12e06267e09abdd043c26586e7a60357dc6f559",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration/computations/verification/verify_native_common_time_stieltjes.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2529",
+    "mode": "optimizer-refusal-OO",
+    "source_name": "verify_native_common_time_stieltjes.py",
+    "source_sha256": "695b45721f97784e55bf1cdce12e06267e09abdd043c26586e7a60357dc6f559",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration/computations/verification/verify_native_common_time_stieltjes.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2529",
+    "mode": "optimizer-refusal-env1",
+    "source_name": "verify_native_common_time_stieltjes.py",
+    "source_sha256": "695b45721f97784e55bf1cdce12e06267e09abdd043c26586e7a60357dc6f559",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration/computations/verification/verify_native_common_time_stieltjes.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2529",
+    "mode": "optimizer-refusal-env2",
+    "source_name": "verify_native_common_time_stieltjes.py",
+    "source_sha256": "695b45721f97784e55bf1cdce12e06267e09abdd043c26586e7a60357dc6f559",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration/computations/verification/verify_native_common_time_stieltjes.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2529",
+    "mode": "lean",
+    "source_name": "NativeCommonTimeStieltjesFinite.lean",
+    "source_sha256": "af9d929d035dabb1ba8959983a8d7043ef85be4c85ac2b99715e66293900af05",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'Bgs.CommonTimeStieltjes.row_expand' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.CommonTimeStieltjes.square_nonnegative' depends on axioms: [propext]\n'Bgs.CommonTimeStieltjes.row_nonnegative' depends on axioms: [propext]\n'Bgs.CommonTimeStieltjes.determinant_increment' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.CommonTimeStieltjes.finite_stieltjes_cauchy' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.CommonTimeStieltjes.square_difference_order' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.CommonTimeStieltjes.jacobian_cleared' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.CommonTimeStieltjes.derivative_mass_budget' depends on axioms: [propext, Quot.sound]\n'Bgs.CommonTimeStieltjes.local_to_global_split' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.CommonTimeStieltjes.time_averaging_positive' depends on axioms: [propext, Quot.sound]\n'Bgs.CommonTimeStieltjes.rate_exponent_balance' does not depend on any axioms\n'Bgs.CommonTimeStieltjes.inverse_power_budget' does not depend on any axioms\n'Bgs.CommonTimeStieltjes.tent_signed_fraction' depends on axioms: [propext, Quot.sound]\n",
+    "stderr": ""
+  }
+]

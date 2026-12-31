@@ -1,0 +1,82 @@
+[
+  {
+    "claim": "BGS-TRACE-2545",
+    "mode": "original",
+    "source_name": "verify_true_frozen_planck_scrambling.py",
+    "source_sha256": "5568570d3282b61ca83c56c51b71c181c4d38540591cbc817ace3b68e01326d1",
+    "exit": 0,
+    "stdout": "{\n  \"bare_direct_crossing_and_tangent\": [\n    [\n      41,\n      0,\n      0.17620464,\n      0.2\n    ],\n    [\n      41,\n      1,\n      0.053127791,\n      0.076923077\n    ],\n    [\n      41,\n      2,\n      -0.006653494,\n      0.01385552\n    ],\n    [\n      41,\n      3,\n      -0.006653494,\n      0.002380784\n    ],\n    [\n      41,\n      5,\n      0.17620464,\n      7.0087e-05\n    ],\n    [\n      83,\n      0,\n      0.188096966,\n      0.2\n    ],\n    [\n      83,\n      1,\n      0.065020043,\n      0.076923077\n    ],\n    [\n      83,\n      2,\n      0.002050479,\n      0.01385552\n    ],\n    [\n      83,\n      3,\n      -0.002308019,\n      0.002380784\n    ],\n    [\n      83,\n      5,\n      -0.002801022,\n      7.0087e-05\n    ],\n    [\n      167,\n      0,\n      0.194047832,\n      0.2\n    ],\n    [\n      167,\n      1,\n      0.070970909,\n      0.076923077\n    ],\n    [\n      167,\n      2,\n      0.00790347,\n      0.01385552\n    ],\n    [\n      167,\n      3,\n      -0.001871225,\n      0.002380784\n    ],\n    [\n      167,\n      5,\n      -0.000822941,\n      7.0087e-05\n    ],\n    [\n      307,\n      0,\n      0.196753281,\n      0.2\n    ],\n    [\n      307,\n      1,\n      0.073676358,\n      0.076923077\n    ],\n    [\n      307,\n      2,\n      0.010608801,\n      0.01385552\n    ],\n    [\n      307,\n      3,\n      -0.000647945,\n      0.002380784\n    ],\n    [\n      307,\n      5,\n      0.000255887,\n      7.0087e-05\n    ],\n    [\n      673,\n      0,\n      0.198516324,\n      0.2\n    ],\n    [\n      673,\n      1,\n      0.075439401,\n      0.076923077\n    ],\n    [\n      673,\n      2,\n      0.012371843,\n      0.01385552\n    ],\n    [\n      673,\n      3,\n      0.000898534,\n      0.002380784\n    ],\n    [\n      673,\n      5,\n      -0.000429835,\n      7.0087e-05\n    ]\n  ],\n  \"checks\": {\n    \"bare_true_short_profile_with_known_dc_error\": 10,\n    \"complex_two_block_cross_spectral_variation\": 48,\n    \"exact_frozen_Wick_M_before_temporal_average\": 56,\n    \"false_interchange_Wick_directions_detected\": 1,\n    \"false_pointwise_all_clock_Q_recurrence\": 1,\n    \"first_moment_shifted_Fejer_actual_nonnegative_sequence\": 72,\n    \"full_three_pair_true_real_Wick_orientation\": 56,\n    \"genuine_signed_theta_covariance\": 4,\n    \"physical_q_b_and_removed_dc_Poisson_bound\": 5,\n    \"physical_weight_autocorrelation_majorant\": 5,\n    \"positive_spectral_measure_F_reconstructed_and_gauge\": 56,\n    \"same_date_both_true_cross_contractions_survive\": 8,\n    \"scalar_omission_changes_actual_contraction\": 56,\n    \"square_shifted_Fejer_actual_complex_signed_measure\": 72,\n    \"unequal_covariance_tangent_determinant\": 6\n  },\n  \"source_sha256\": \"06a448b2279b739ec5efa0dc3cce5c7e32042ee1557c4b86bb2396df5626df29\",\n  \"status\": \"PASS\",\n  \"total\": 456,\n  \"wrong_interchange_witnesses\": 47\n}\n",
+    "stderr": "",
+    "status": "PASS"
+  },
+  {
+    "claim": "BGS-TRACE-2545",
+    "mode": "maintained",
+    "source_name": "verify_true_frozen_planck_scrambling.py",
+    "source_sha256": "acf608e0af67ee0374b71a70aa1b7039e9c5013694150aa3f3900bc8f4c428b4",
+    "exit": 0,
+    "stdout": "{\n  \"bare_direct_crossing_and_tangent\": [\n    [\n      41,\n      0,\n      0.17620464,\n      0.2\n    ],\n    [\n      41,\n      1,\n      0.053127791,\n      0.076923077\n    ],\n    [\n      41,\n      2,\n      -0.006653494,\n      0.01385552\n    ],\n    [\n      41,\n      3,\n      -0.006653494,\n      0.002380784\n    ],\n    [\n      41,\n      5,\n      0.17620464,\n      7.0087e-05\n    ],\n    [\n      83,\n      0,\n      0.188096966,\n      0.2\n    ],\n    [\n      83,\n      1,\n      0.065020043,\n      0.076923077\n    ],\n    [\n      83,\n      2,\n      0.002050479,\n      0.01385552\n    ],\n    [\n      83,\n      3,\n      -0.002308019,\n      0.002380784\n    ],\n    [\n      83,\n      5,\n      -0.002801022,\n      7.0087e-05\n    ],\n    [\n      167,\n      0,\n      0.194047832,\n      0.2\n    ],\n    [\n      167,\n      1,\n      0.070970909,\n      0.076923077\n    ],\n    [\n      167,\n      2,\n      0.00790347,\n      0.01385552\n    ],\n    [\n      167,\n      3,\n      -0.001871225,\n      0.002380784\n    ],\n    [\n      167,\n      5,\n      -0.000822941,\n      7.0087e-05\n    ],\n    [\n      307,\n      0,\n      0.196753281,\n      0.2\n    ],\n    [\n      307,\n      1,\n      0.073676358,\n      0.076923077\n    ],\n    [\n      307,\n      2,\n      0.010608801,\n      0.01385552\n    ],\n    [\n      307,\n      3,\n      -0.000647945,\n      0.002380784\n    ],\n    [\n      307,\n      5,\n      0.000255887,\n      7.0087e-05\n    ],\n    [\n      673,\n      0,\n      0.198516324,\n      0.2\n    ],\n    [\n      673,\n      1,\n      0.075439401,\n      0.076923077\n    ],\n    [\n      673,\n      2,\n      0.012371843,\n      0.01385552\n    ],\n    [\n      673,\n      3,\n      0.000898534,\n      0.002380784\n    ],\n    [\n      673,\n      5,\n      -0.000429835,\n      7.0087e-05\n    ]\n  ],\n  \"checks\": {\n    \"bare_true_short_profile_with_known_dc_error\": 10,\n    \"complex_two_block_cross_spectral_variation\": 48,\n    \"exact_frozen_Wick_M_before_temporal_average\": 56,\n    \"false_interchange_Wick_directions_detected\": 1,\n    \"false_pointwise_all_clock_Q_recurrence\": 1,\n    \"first_moment_shifted_Fejer_actual_nonnegative_sequence\": 72,\n    \"full_three_pair_true_real_Wick_orientation\": 56,\n    \"genuine_signed_theta_covariance\": 4,\n    \"physical_q_b_and_removed_dc_Poisson_bound\": 5,\n    \"physical_weight_autocorrelation_majorant\": 5,\n    \"positive_spectral_measure_F_reconstructed_and_gauge\": 56,\n    \"same_date_both_true_cross_contractions_survive\": 8,\n    \"scalar_omission_changes_actual_contraction\": 56,\n    \"square_shifted_Fejer_actual_complex_signed_measure\": 72,\n    \"unequal_covariance_tangent_determinant\": 6\n  },\n  \"source_sha256\": \"06a448b2279b739ec5efa0dc3cce5c7e32042ee1557c4b86bb2396df5626df29\",\n  \"status\": \"PASS\",\n  \"total\": 456,\n  \"wrong_interchange_witnesses\": 47\n}\n",
+    "stderr": "",
+    "status": "PASS"
+  },
+  {
+    "claim": "BGS-TRACE-2545",
+    "mode": "maintained-repeat",
+    "source_name": "verify_true_frozen_planck_scrambling.py",
+    "source_sha256": "acf608e0af67ee0374b71a70aa1b7039e9c5013694150aa3f3900bc8f4c428b4",
+    "exit": 0,
+    "stdout": "{\n  \"bare_direct_crossing_and_tangent\": [\n    [\n      41,\n      0,\n      0.17620464,\n      0.2\n    ],\n    [\n      41,\n      1,\n      0.053127791,\n      0.076923077\n    ],\n    [\n      41,\n      2,\n      -0.006653494,\n      0.01385552\n    ],\n    [\n      41,\n      3,\n      -0.006653494,\n      0.002380784\n    ],\n    [\n      41,\n      5,\n      0.17620464,\n      7.0087e-05\n    ],\n    [\n      83,\n      0,\n      0.188096966,\n      0.2\n    ],\n    [\n      83,\n      1,\n      0.065020043,\n      0.076923077\n    ],\n    [\n      83,\n      2,\n      0.002050479,\n      0.01385552\n    ],\n    [\n      83,\n      3,\n      -0.002308019,\n      0.002380784\n    ],\n    [\n      83,\n      5,\n      -0.002801022,\n      7.0087e-05\n    ],\n    [\n      167,\n      0,\n      0.194047832,\n      0.2\n    ],\n    [\n      167,\n      1,\n      0.070970909,\n      0.076923077\n    ],\n    [\n      167,\n      2,\n      0.00790347,\n      0.01385552\n    ],\n    [\n      167,\n      3,\n      -0.001871225,\n      0.002380784\n    ],\n    [\n      167,\n      5,\n      -0.000822941,\n      7.0087e-05\n    ],\n    [\n      307,\n      0,\n      0.196753281,\n      0.2\n    ],\n    [\n      307,\n      1,\n      0.073676358,\n      0.076923077\n    ],\n    [\n      307,\n      2,\n      0.010608801,\n      0.01385552\n    ],\n    [\n      307,\n      3,\n      -0.000647945,\n      0.002380784\n    ],\n    [\n      307,\n      5,\n      0.000255887,\n      7.0087e-05\n    ],\n    [\n      673,\n      0,\n      0.198516324,\n      0.2\n    ],\n    [\n      673,\n      1,\n      0.075439401,\n      0.076923077\n    ],\n    [\n      673,\n      2,\n      0.012371843,\n      0.01385552\n    ],\n    [\n      673,\n      3,\n      0.000898534,\n      0.002380784\n    ],\n    [\n      673,\n      5,\n      -0.000429835,\n      7.0087e-05\n    ]\n  ],\n  \"checks\": {\n    \"bare_true_short_profile_with_known_dc_error\": 10,\n    \"complex_two_block_cross_spectral_variation\": 48,\n    \"exact_frozen_Wick_M_before_temporal_average\": 56,\n    \"false_interchange_Wick_directions_detected\": 1,\n    \"false_pointwise_all_clock_Q_recurrence\": 1,\n    \"first_moment_shifted_Fejer_actual_nonnegative_sequence\": 72,\n    \"full_three_pair_true_real_Wick_orientation\": 56,\n    \"genuine_signed_theta_covariance\": 4,\n    \"physical_q_b_and_removed_dc_Poisson_bound\": 5,\n    \"physical_weight_autocorrelation_majorant\": 5,\n    \"positive_spectral_measure_F_reconstructed_and_gauge\": 56,\n    \"same_date_both_true_cross_contractions_survive\": 8,\n    \"scalar_omission_changes_actual_contraction\": 56,\n    \"square_shifted_Fejer_actual_complex_signed_measure\": 72,\n    \"unequal_covariance_tangent_determinant\": 6\n  },\n  \"source_sha256\": \"06a448b2279b739ec5efa0dc3cce5c7e32042ee1557c4b86bb2396df5626df29\",\n  \"status\": \"PASS\",\n  \"total\": 456,\n  \"wrong_interchange_witnesses\": 47\n}\n",
+    "stderr": "",
+    "status": "PASS"
+  },
+  {
+    "claim": "BGS-TRACE-2545",
+    "mode": "optimizer-refusal-O",
+    "source_name": "verify_true_frozen_planck_scrambling.py",
+    "source_sha256": "acf608e0af67ee0374b71a70aa1b7039e9c5013694150aa3f3900bc8f4c428b4",
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration-2548/computations/verification/verify_true_frozen_planck_scrambling.py\", line 2, in <module>\n    raise RuntimeError('normal verification required; optimized Python rejected')\nRuntimeError: normal verification required; optimized Python rejected\n",
+    "status": "PASS"
+  },
+  {
+    "claim": "BGS-TRACE-2545",
+    "mode": "optimizer-refusal-OO",
+    "source_name": "verify_true_frozen_planck_scrambling.py",
+    "source_sha256": "acf608e0af67ee0374b71a70aa1b7039e9c5013694150aa3f3900bc8f4c428b4",
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration-2548/computations/verification/verify_true_frozen_planck_scrambling.py\", line 2, in <module>\n    raise RuntimeError('normal verification required; optimized Python rejected')\nRuntimeError: normal verification required; optimized Python rejected\n",
+    "status": "PASS"
+  },
+  {
+    "claim": "BGS-TRACE-2545",
+    "mode": "optimizer-refusal-env1",
+    "source_name": "verify_true_frozen_planck_scrambling.py",
+    "source_sha256": "acf608e0af67ee0374b71a70aa1b7039e9c5013694150aa3f3900bc8f4c428b4",
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration-2548/computations/verification/verify_true_frozen_planck_scrambling.py\", line 2, in <module>\n    raise RuntimeError('normal verification required; optimized Python rejected')\nRuntimeError: normal verification required; optimized Python rejected\n",
+    "status": "PASS"
+  },
+  {
+    "claim": "BGS-TRACE-2545",
+    "mode": "optimizer-refusal-env2",
+    "source_name": "verify_true_frozen_planck_scrambling.py",
+    "source_sha256": "acf608e0af67ee0374b71a70aa1b7039e9c5013694150aa3f3900bc8f4c428b4",
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration-2548/computations/verification/verify_true_frozen_planck_scrambling.py\", line 2, in <module>\n    raise RuntimeError('normal verification required; optimized Python rejected')\nRuntimeError: normal verification required; optimized Python rejected\n",
+    "status": "PASS"
+  },
+  {
+    "claim": "BGS-TRACE-2545",
+    "mode": "lean",
+    "source_name": "NativeTrueFrozenPlanckScramblingFinite.lean",
+    "source_sha256": "eef944e42a2a50f76e246a11d2b3de40c383312f3947e37d9ffa7a3020b6553a",
+    "exit": 0,
+    "stdout": "'Bgs.NativeTrueFrozenPlanckScramblingFinite.fourth_single_time' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeTrueFrozenPlanckScramblingFinite.fourth_long_commutator' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeTrueFrozenPlanckScramblingFinite.actual_half_commutator' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeTrueFrozenPlanckScramblingFinite.gaussian_unequal_aperture_det' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeTrueFrozenPlanckScramblingFinite.fft_dc_removal' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeTrueFrozenPlanckScramblingFinite.dc_correction_linear' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeTrueFrozenPlanckScramblingFinite.real_complex_Wick_bound' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeTrueFrozenPlanckScramblingFinite.square_fejer_majorization' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeTrueFrozenPlanckScramblingFinite.positive_cross_spectral_domination' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeTrueFrozenPlanckScramblingFinite.conjugate_signed_winding' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeTrueFrozenPlanckScramblingFinite.short_corr_budget' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeTrueFrozenPlanckScramblingFinite.positive_trace_constant' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+    "stderr": "",
+    "status": "PASS"
+  }
+]

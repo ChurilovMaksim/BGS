@@ -1,0 +1,540 @@
+{
+  "scope": "Reviewed frozen source versions; actual independently authored finite replay; not full mechanical proof or original BGS selection.",
+  "rows": [
+    {
+      "id": "BGS-TRACE-2549",
+      "scope": "At fixed balanced degree the stated geometric concentration forces every endpoint marginal to lose polynomial-rank mass. It is not a classification of the full unmarked Heisenberg spectrum.",
+      "signed_source_reviews": [
+        {
+          "path": "operator-kyfan/independent/audit_kyfan_spectators.md",
+          "sha256": "1cb1a7e547759d419d09a27bfeb09e4914c051d4280c4691ac8eaccd3610c7c6"
+        },
+        {
+          "path": "operator-kyfan/independent/native_kyfan_endpoint_independent_audit.md",
+          "sha256": "5855f66e367711ce928fa463f938a5c5c1fa77757e40d3419775815916220c18"
+        }
+      ],
+      "original_proof_sha256": [
+        "597a4c059267922daf2b03ee1ef9f08e8173b47b24bd9ba09737283347d98068"
+      ],
+      "independent_runs": [
+        {
+          "program": "root-audit/verify_kyfan_endpoint_independent.py",
+          "sha256": "24f97868577ac17ca04676819ca15a0efe8bbfa4b34dcbd191401d9e860c5660",
+          "exit": 0,
+          "status": "PASS",
+          "stdout": "{\n  \"controls\": {\n    \"adverse_ungapped_cross\": 1,\n    \"coherent_cross_term\": 1020,\n    \"covariance_and_defect\": 1320,\n    \"head_mass_and_attenuation\": 1020,\n    \"noncommuting_soft_resolvents\": 1320\n  },\n  \"max_ratio\": {\n    \"cross\": 0.059153218226472466,\n    \"resolvent\": 0.5000000029260887\n  },\n  \"result\": \"PASS\",\n  \"source_sha256\": \"597a4c059267922daf2b03ee1ef9f08e8173b47b24bd9ba09737283347d98068\"\n}\n",
+          "stderr": ""
+        },
+        {
+          "program": "frontier/audit_kyfan_spectators.py",
+          "sha256": "129a5358d581c6f76968e7cfa490ec7e92c728bfa61aaa18d60b25a059c9b2b4",
+          "exit": 0,
+          "status": "PASS",
+          "stdout": "{\n  \"counts\": {\n    \"2_over_L_stationarity\": 120,\n    \"I_word_spectator_dimension_not_spectator_outcome_count\": 40,\n    \"actual_complex_bipartite_interference_uses_small_eigenvalue\": 40,\n    \"conditional_law_supported_inside_true_head\": 40,\n    \"noncommuting_soft_head_uniform_trace_norm\": 160,\n    \"orthogonality_does_not_remove_nondiagonal_spectator\": 40,\n    \"purified_marginal_actual\": 40,\n    \"sharp_cutoff_uniform_trace_Lipschitz_negative\": 3,\n    \"soft_filter_reduced_state\": 40,\n    \"soft_to_sharp_vector_squared_loss\": 40,\n    \"true_time_telescope_endpoints\": 120\n  },\n  \"numerical_max_errors\": {\n    \"purified_marginal_actual\": 7.773658503491704e-16,\n    \"soft_filter_reduced_state\": 5.003707553108401e-16,\n    \"true_time_telescope_endpoints\": 7.244417918960238e-17\n  },\n  \"scope\": \"independent true complex finite purification and trace-ideal tests; not an entropy theorem\",\n  \"total\": 683\n}\n",
+          "stderr": ""
+        }
+      ]
+    },
+    {
+      "id": "BGS-TRACE-2550",
+      "scope": "At a common origin, the full heated local process conditioned by the initial law is the Sine mixture with its invariant-component intensity, in the stated iterated order of limits. No simultaneous-time rate or identification of the original unheated density follows.",
+      "signed_source_reviews": [
+        {
+          "path": "frontier/audit_iterated_mixture.md",
+          "sha256": "097a3e4c54883d50b86d5257fccb984aca3ed6ad29903fe5e04bfac61567d656"
+        },
+        {
+          "path": "root-audit/native_iterated_conditional_sine_density_mixture_audit.md",
+          "sha256": "1203aa2ad23d39cf984970ddea7909f74b010d13642ee77223490d1c9883bd2b"
+        }
+      ],
+      "original_proof_sha256": [
+        "4bf6f546f1bbd0592086d4d100e90bc79455750be0290eb7866737d7dab11641"
+      ],
+      "independent_runs": [
+        {
+          "program": "frontier/audit_iterated_mixture.py",
+          "sha256": "7c3c8e1f4c8c1094a4d3a7f17b6707e584d2a9faa9af0838d33024b49e206097",
+          "exit": 0,
+          "status": "PASS",
+          "stdout": "{\n  \"controls\": {\n    \"abelian-real-gauge-visible-entries-cancels-in-DPP\": 288,\n    \"actual-nontrivial-Brownian-pair-positivity\": 288,\n    \"density-distinguished\": 1,\n    \"exact-synthetic-division\": 300,\n    \"finite-DPP-pair-vs-two-point-factor-expansion\": 288,\n    \"finite-gauge-sign-seen\": 1,\n    \"positive-component-saturates-Fatou-cap\": 350,\n    \"replacing-fixed-age-equality-by-at-most-one-is-insufficient\": 350,\n    \"true-heat-Hermitian-gauge-real-diagonal\": 48,\n    \"true-heat-forward-backward-all-cardinal-orthogonality\": 13400,\n    \"uniform-moving-shift-Cauchy-on-randomly-rooted-periodic-lattice\": 2304,\n    \"wrong-unit-density-distinguished\": 25,\n    \"wrong-zero-drift-distinguished\": 114\n  },\n  \"maxima\": {\n    \"finite-nonunit-sine-two-by-two-error\": 0.5659162851135184,\n    \"max-finite-drifting-current\": 0.5132428565743613,\n    \"scaled-one-body-drifted-kernel-error\": 0.40501010281275557\n  },\n  \"scope\": \"independent synthetic-division finite arbitrary-start Dyson kernels, translation and vacuum adversaries; not an asymptotic proof or native density verification\",\n  \"selected_first_last_cases\": [\n    [\n      17,\n      8.0,\n      0.36,\n      1.388985,\n      0.051152,\n      0.19693\n    ],\n    [\n      17,\n      8.0,\n      1.48,\n      1.048342,\n      0.346604,\n      0.31991\n    ],\n    [\n      17,\n      8.0,\n      2.97,\n      0.754819,\n      0.080442,\n      0.40501\n    ],\n    [\n      17,\n      13.0,\n      0.36,\n      1.276129,\n      0.035043,\n      0.166558\n    ],\n    [\n      61,\n      8.0,\n      3.33,\n      1.382197,\n      -0.202444,\n      0.197867\n    ],\n    [\n      61,\n      13.0,\n      0.72,\n      0.719891,\n      -0.024249,\n      0.259446\n    ],\n    [\n      61,\n      13.0,\n      1.84,\n      0.840982,\n      -0.282859,\n      0.207478\n    ],\n    [\n      61,\n      13.0,\n      3.33,\n      1.348755,\n      -0.182767,\n      0.128551\n    ]\n  ],\n  \"source\": \"4bf6f546f1bbd0592086d4d100e90bc79455750be0290eb7866737d7dab11641\"\n}\n",
+          "stderr": ""
+        }
+      ]
+    },
+    {
+      "id": "BGS-TRACE-2551",
+      "scope": "This uses the same genuine Gaussian field at every dated multiplier and controls the actual once-counted primitive response. It is not a signed microscopic cancellation estimate for the original unmarked map.",
+      "signed_source_reviews": [
+        {
+          "path": "operator-external-audits/audit_complete_original_gabor_occupation_independent.md",
+          "sha256": "625e44bf4005046112458005877afe39fa7edd106212d6126ba4b6aaebeec961"
+        },
+        {
+          "path": "root-audit/native_allchaos_occupation_audit.md",
+          "sha256": "eeef21d5f4a4afedec1520a056b02f84bb4e6c551a180d434d0035d008841afd"
+        }
+      ],
+      "original_proof_sha256": [
+        "0e4e8c3557146100fab5f6aebb697c64ffdaf234214a50b2f5582fd338a52ca3"
+      ],
+      "independent_runs": [
+        {
+          "program": "operator-external-audits/verify_complete_occupation_independent.py",
+          "sha256": "e3236602328f267201c899c7d033c281c0f3aeadf7ed24d70b2801a1bc48b7b8",
+          "exit": 0,
+          "status": "PASS",
+          "stdout": "{\n  \"count\": 243995,\n  \"negative\": {\n    \"dropping_return_count_is_wrong\": 40,\n    \"operator_norm_does_not_control_diagonal_sum\": 540,\n    \"right_mark_wrong_time_order_at_varying_fibre\": 12\n  },\n  \"peak\": {\n    \"all_date_center_character_raw_complex_trace\": 2.5579538487363607e-12,\n    \"literal_unitary_realizes_hyperbolic_flight\": 2.1012187587457893e-15,\n    \"normalized_verified_fibre_count\": 2.1116990611906176e-13\n  },\n  \"scope\": \"finite torsion cover independently tested via ordinary matrix return fibres; cyclic cluster counts and trace-class related kernels, not asymptotic evidence\",\n  \"signed\": \"0e4e8c3557146100fab5f6aebb697c64ffdaf234214a50b2f5582fd338a52ca3\",\n  \"status\": \"PASS\",\n  \"tested\": {\n    \"adverse_occur\": 1,\n    \"all_activity_upper_bound_without_number_of_words\": 15,\n    \"all_date_center_character_raw_complex_trace\": 160,\n    \"column_nuclear_upper_valid_for_nonorthogonal_images\": 540,\n    \"full_inverse_calendar\": 55252,\n    \"literal_unitary_realizes_hyperbolic_flight\": 92,\n    \"many_actives_when_no_long_blank\": 8189,\n    \"normalized_verified_fibre_count\": 160,\n    \"short_increments_per_cluster\": 124334,\n    \"unique_cyclic_cluster_encoding\": 55252\n  }\n}\n",
+          "stderr": ""
+        }
+      ]
+    },
+    {
+      "id": "BGS-TRACE-2552",
+      "scope": "The signed full-primitive, distinct-orbit contribution is evaluated on all first 32 literal levels. It is neither the complete triangular statistic nor a fixed-positive infinite-tower plateau.",
+      "signed_source_reviews": [
+        {
+          "path": "root-audit/native_unmarked_primitive_plateau_audit.md",
+          "sha256": "8deccba312f54308f1e55ce97365c212ff587174fdc29a416f87e44b3ce8a22b"
+        },
+        {
+          "path": "spectral62/independent_full_primitive_unmarked_audit.md",
+          "sha256": "c2142b94210dcd506d600b4b1c4df33fde0a2b2c99f6c694e3d011fc55812875"
+        }
+      ],
+      "original_proof_sha256": [
+        "c55e864cb613119853978ec318f20ee713098cce37d24e3bb4e489bc91bc3390"
+      ],
+      "independent_runs": [
+        {
+          "program": "spectral62/independent_full_primitive_unmarked.py",
+          "sha256": "b6fde51251b6c1a6f7b8e9dc2b2ae6decdcc18adeaeb1f10f061169cd4b1d647",
+          "exit": 0,
+          "status": "PASS",
+          "stdout": "{\n  \"counts\": {\n    \"directed_signed_threshold\": 1,\n    \"discrete_envelope_decreasing\": 2,\n    \"exact_tent_center_first_moment\": 119,\n    \"exact_tent_weight_budget\": 119,\n    \"exact_unreduced_affine_plane_character\": 4032,\n    \"exhaustive_tent_pair_count_both_halves\": 88,\n    \"exponential_directed_bound\": 1,\n    \"four_resonance_weights\": 1,\n    \"fully_rational_exponential_threshold\": 2,\n    \"plane_shift_solves_two_sided_conjugation\": 4032,\n    \"propagate_two_sided_actual_interval\": 10,\n    \"reduced_affine_character_invariant_under_full_clock\": 4032,\n    \"restricted_polarization_mod_one\": 672,\n    \"shift_preserves_return_character\": 8064\n  },\n  \"scope\": \"independent finite affine return and literal rational tests, not asymptotic evidence\",\n  \"source\": \"c55e864cb613119853978ec318f20ee713098cce37d24e3bb4e489bc91bc3390\",\n  \"total\": 21175\n}\n",
+          "stderr": ""
+        }
+      ]
+    },
+    {
+      "id": "BGS-TRACE-2553",
+      "scope": "For arbitrary deterministic unitaries in the stated odd torus spaces, one positive aperture condition characterizes the mixed free law in translated clock averages. This is not a single-clock conclusion or an identification of native unmarked spacing.",
+      "signed_source_reviews": [
+        {
+          "path": "frontier/audit_single_planck_criterion.md",
+          "sha256": "99e3d16e85b82ed5e70d952824d924b0856d74587bf092a1db5863848e525e82"
+        },
+        {
+          "path": "operator-external-audits/audit_two_ended_universal_free_criterion_independent.md",
+          "sha256": "8a9039fb6c6ebaf9b27725b93f728709c35714e1fbd8121d8cbfdc4b923584a6"
+        }
+      ],
+      "original_proof_sha256": [
+        "28a12f7aa4aff0b9ae47a1b6041efd217a0fb3ea023933f4f8cf9170a0cd5b55"
+      ],
+      "independent_runs": [
+        {
+          "program": "frontier/audit_single_planck_criterion.py",
+          "sha256": "a1a0ac235f65c0bc5b614d7a5e869ff40a6c5962d9f8c551dfed916b08cece13",
+          "exit": 0,
+          "status": "PASS",
+          "stdout": "{\n  \"counts\": {\n    \"actual_square_root_covariance_superoperator_on_Weyls\": 164,\n    \"arbitrary_lifted_translation_calendar\": 45,\n    \"false_replica_for_same_field_detected\": 24,\n    \"genuine_real_frame_covariance_positive\": 4,\n    \"left_convolution_gaussian_identity_all_shifts\": 24,\n    \"quartic_one_fifth_has_correct_finite_DC_error\": 5,\n    \"real_signed_A_control_nonempty\": 1,\n    \"signed_A_not_a_positive_measure\": 2,\n    \"signed_single_test_true_b_coefficients\": 24,\n    \"single_field_fourth_exchange_terms\": 24,\n    \"translation_BD_error_abs_mean\": 15,\n    \"true_higher_order_smoothing_square_F\": 24,\n    \"true_positive_aperture_shear_free_translation_is_one\": 5,\n    \"true_single_return_dominates_entire_low_ball\": 24,\n    \"two_independent_replicas_vs_actual_field_square_root\": 24\n  },\n  \"numerical_max_errors\": {\n    \"actual_square_root_covariance_superoperator_on_Weyls\": 1.0737363796383211e-15,\n    \"left_convolution_gaussian_identity_all_shifts\": 8.881784197001252e-16,\n    \"signed_single_test_true_b_coefficients\": 4.440892297031294e-16,\n    \"single_field_fourth_exchange_terms\": 4.8572838097764386e-17,\n    \"true_higher_order_smoothing_square_F\": 3.608224830031759e-16,\n    \"true_positive_aperture_shear_free_translation_is_one\": 4.1522341120980855e-14,\n    \"two_independent_replicas_vs_actual_field_square_root\": 4.1633364121275653e-16\n  },\n  \"scope\": \"independent real frame Gaussian contractions and adaptive/translation criterion controls only\",\n  \"total\": 409,\n  \"translation\": [\n    [\n      41,\n      123,\n      0.11056410262911213,\n      0.17620464009518172\n    ],\n    [\n      83,\n      249,\n      0.0805111366572914,\n      0.18809696617796487\n    ],\n    [\n      169,\n      507,\n      0.05749473284637199,\n      0.19411785301635096\n    ],\n    [\n      337,\n      1011,\n      0.04021255251324019,\n      0.19704144616928876\n    ],\n    [\n      509,\n      1527,\n      0.03259786917731548,\n      0.19803922325450363\n    ]\n  ]\n}\n",
+          "stderr": ""
+        },
+        {
+          "program": "operator-external-audits/verify_positive_planck_and_free_criterion_independent.py",
+          "sha256": "ba35dff1fcc2d76e15ea996397c766c6e9e1d625d2a45dd3b3e14fd56b45d745",
+          "exit": 0,
+          "status": "PASS",
+          "stdout": "{\n  \"counts\": {\n    \"PD_gaussian_cauchy\": 60,\n    \"actual_bell_rank_one_vs_scalar\": 760,\n    \"actual_unheated_shear_multiplicities\": 3250,\n    \"adverse_sets_nonempty\": 1,\n    \"arbitrary_two_end_positive_cauchy\": 60,\n    \"complete_gcd_period\": 14,\n    \"complex_Gram_point_optimizer_cost\": 380,\n    \"exact_signed_weyl_contraction\": 60,\n    \"genuine_Planck_mass_bound_weighted\": 180,\n    \"independent_replica_crossed_Wick\": 60,\n    \"maximal_atom_boundary_PSD\": 380,\n    \"multiplicity_and_gap_counter\": 14,\n    \"point_overweight_is_impossible\": 380,\n    \"raw_shear_absolute_trace_gcd\": 140,\n    \"residual_measure_reproduces_ALL_complex_moments\": 2584,\n    \"shear_fixed_time_limit\": 56,\n    \"singular_toeplitz_unitary_extension\": 380,\n    \"translated_axis_never_scrambles_two_ended\": 60,\n    \"trial_arc_floor\": 3040,\n    \"two_ended_to_one_ended_exact\": 60\n  },\n  \"max_errors\": {\n    \"complete_gcd_period\": 8.881784197001252e-16,\n    \"complex_Gram_point_optimizer_cost\": 1.6720294065675731e-15,\n    \"exact_signed_weyl_contraction\": 2.0816681711721685e-17,\n    \"independent_replica_crossed_Wick\": 3.2096391008422974e-17,\n    \"raw_shear_absolute_trace_gcd\": 6.661338147750939e-15,\n    \"residual_measure_reproduces_ALL_complex_moments\": 3.558714916723261e-13,\n    \"shear_fixed_time_limit\": 0,\n    \"singular_toeplitz_unitary_extension\": 8.179052630732603e-14,\n    \"translated_axis_never_scrambles_two_ended\": 2.220446049250313e-16,\n    \"two_ended_to_one_ended_exact\": 4.440892098500626e-16\n  },\n  \"negative\": {\n    \"discarding_signed_modes_changes_replica\": 60,\n    \"opposite_phase_point_fails\": 285,\n    \"uniform_atom_shift_false\": 418\n  },\n  \"signed\": {\n    \"classification\": \"aede675ae4a026b32db729ccd8bb55a17d02f90aac29422cd8f42ebb52c265ea\",\n    \"criterion\": \"28a12f7aa4aff0b9ae47a1b6041efd217a0fb3ea023933f4f8cf9170a0cd5b55\",\n    \"positive\": \"9d6232d5c4b308bf23469255982e3344445a45c62431c5db456eea7d2b4b6aee\"\n  },\n  \"status\": \"PASS\",\n  \"total\": 11919\n}\n",
+          "stderr": ""
+        }
+      ]
+    },
+    {
+      "id": "BGS-TRACE-2554",
+      "scope": "The classification is for fixed integral toral metaplectics with the stated Gaussian mark. The explicit integrable shear satisfies the marked law without Sine unmarked spacing; the original nonlinear native map is not that comparator.",
+      "signed_source_reviews": [
+        {
+          "path": "operator-external-audits/audit_metaplectic_classification_independent.md",
+          "sha256": "35d5d73f146690d4a4b07634c788f9556881452d1392f8d7be1ac1ba06742057"
+        },
+        {
+          "path": "root-audit/metaplectic_free_shift_classification_audit.md",
+          "sha256": "fef2fa33a5b1b371a4576d1a3efbf3d8b970644b07121ba1010ff8b0af905382"
+        }
+      ],
+      "original_proof_sha256": [
+        "aede675ae4a026b32db729ccd8bb55a17d02f90aac29422cd8f42ebb52c265ea"
+      ],
+      "independent_runs": [
+        {
+          "program": "operator-external-audits/verify_positive_planck_and_free_criterion_independent.py",
+          "sha256": "ba35dff1fcc2d76e15ea996397c766c6e9e1d625d2a45dd3b3e14fd56b45d745",
+          "exit": 0,
+          "status": "PASS",
+          "stdout": "{\n  \"counts\": {\n    \"PD_gaussian_cauchy\": 60,\n    \"actual_bell_rank_one_vs_scalar\": 760,\n    \"actual_unheated_shear_multiplicities\": 3250,\n    \"adverse_sets_nonempty\": 1,\n    \"arbitrary_two_end_positive_cauchy\": 60,\n    \"complete_gcd_period\": 14,\n    \"complex_Gram_point_optimizer_cost\": 380,\n    \"exact_signed_weyl_contraction\": 60,\n    \"genuine_Planck_mass_bound_weighted\": 180,\n    \"independent_replica_crossed_Wick\": 60,\n    \"maximal_atom_boundary_PSD\": 380,\n    \"multiplicity_and_gap_counter\": 14,\n    \"point_overweight_is_impossible\": 380,\n    \"raw_shear_absolute_trace_gcd\": 140,\n    \"residual_measure_reproduces_ALL_complex_moments\": 2584,\n    \"shear_fixed_time_limit\": 56,\n    \"singular_toeplitz_unitary_extension\": 380,\n    \"translated_axis_never_scrambles_two_ended\": 60,\n    \"trial_arc_floor\": 3040,\n    \"two_ended_to_one_ended_exact\": 60\n  },\n  \"max_errors\": {\n    \"complete_gcd_period\": 8.881784197001252e-16,\n    \"complex_Gram_point_optimizer_cost\": 1.6720294065675731e-15,\n    \"exact_signed_weyl_contraction\": 2.0816681711721685e-17,\n    \"independent_replica_crossed_Wick\": 3.2096391008422974e-17,\n    \"raw_shear_absolute_trace_gcd\": 6.661338147750939e-15,\n    \"residual_measure_reproduces_ALL_complex_moments\": 3.558714916723261e-13,\n    \"shear_fixed_time_limit\": 0,\n    \"singular_toeplitz_unitary_extension\": 8.179052630732603e-14,\n    \"translated_axis_never_scrambles_two_ended\": 2.220446049250313e-16,\n    \"two_ended_to_one_ended_exact\": 4.440892098500626e-16\n  },\n  \"negative\": {\n    \"discarding_signed_modes_changes_replica\": 60,\n    \"opposite_phase_point_fails\": 285,\n    \"uniform_atom_shift_false\": 418\n  },\n  \"signed\": {\n    \"classification\": \"aede675ae4a026b32db729ccd8bb55a17d02f90aac29422cd8f42ebb52c265ea\",\n    \"criterion\": \"28a12f7aa4aff0b9ae47a1b6041efd217a0fb3ea023933f4f8cf9170a0cd5b55\",\n    \"positive\": \"9d6232d5c4b308bf23469255982e3344445a45c62431c5db456eea7d2b4b6aee\"\n  },\n  \"status\": \"PASS\",\n  \"total\": 11919\n}\n",
+          "stderr": ""
+        }
+      ]
+    },
+    {
+      "id": "BGS-TRACE-2555",
+      "scope": "The two components have opposite signs for both full primitive shores on the first 32 literal levels only. No fixed-positive asymptotic sign or universal microscopic spacing law follows.",
+      "signed_source_reviews": [
+        {
+          "path": "root-audit/native_unmarked_radical_negative_outside_audit.md",
+          "sha256": "ee3427bad8438d82a92d56090a8e86019d889a97aa35e277578c03e04c2db6ef"
+        },
+        {
+          "path": "spectral62/independent_radical_negative_unmarked_audit.md",
+          "sha256": "35841718a41a92c008b3d950a6a1f6e7162dc431a3c4c52fb2e00e67d29b5cc5"
+        }
+      ],
+      "original_proof_sha256": [
+        "f45cdc7cf52636f1d11962f9f1a25e1e776e6d6278a85fdcc233fb6478a816bb"
+      ],
+      "independent_runs": [
+        {
+          "program": "spectral62/independent_radical_negative_unmarked.py",
+          "sha256": "f48904f5aa25eb53e775774f014d15818405523d94283bee1dcc21188f05c7dd",
+          "exit": 0,
+          "status": "PASS",
+          "stdout": "{\n  \"counts\": {\n    \"all_32_taylor_operator_mixed_remainder\": 32,\n    \"empty_calendar_keeps_single_vacuum\": 21,\n    \"exact_full_bare_nested_sum\": 32,\n    \"full_noncommutative_direct_power_vs_all_calendars\": 21,\n    \"full_two_sided_bare_exact_all_final_eight\": 8,\n    \"large_displacement_circle_tail\": 1,\n    \"literal_transport_to_raw_all_first24\": 24,\n    \"n32_negative_both_sign_enclosure\": 1,\n    \"noncommutative_individual_vacuum_calendar_factorization\": 7100,\n    \"small_displacement_circle_tail\": 1,\n    \"tight_radical_interval\": 5,\n    \"whole_tower_radical_numeric_endpoint\": 32\n  },\n  \"max_errors\": {\n    \"empty_calendar_keeps_single_vacuum\": 0.0,\n    \"full_noncommutative_direct_power_vs_all_calendars\": 8.881785986358173e-15,\n    \"noncommutative_individual_vacuum_calendar_factorization\": 7.576092996970438e-21\n  },\n  \"source\": \"f45cdc7cf52636f1d11962f9f1a25e1e776e6d6278a85fdcc233fb6478a816bb\",\n  \"total\": 7278\n}\n",
+          "stderr": ""
+        }
+      ]
+    },
+    {
+      "id": "BGS-TRACE-2556",
+      "scope": "The sharp leading scale is a limitation of positive certificates, not a lower bound for the actual native arc mass. The signed subleading return is physical, without evaluating the original invariant density.",
+      "signed_source_reviews": [
+        {
+          "path": "frontier/positive/audit_optimal_planck_arc_independent.md",
+          "sha256": "a9c6a6005bc85b120c74f725a29ea642f050a5ae9fcd1ea4aee54768eb2809fc"
+        },
+        {
+          "path": "root-audit/native_optimal_positive_planck_arc_audit.md",
+          "sha256": "fbeedf42ebc640a9d51aa83f7828a9c06270daadebd5ae2b0127307dc0b42c3c"
+        }
+      ],
+      "original_proof_sha256": [
+        "9d6232d5c4b308bf23469255982e3344445a45c62431c5db456eea7d2b4b6aee"
+      ],
+      "independent_runs": [
+        {
+          "program": "operator-external-audits/verify_positive_planck_and_free_criterion_independent.py",
+          "sha256": "ba35dff1fcc2d76e15ea996397c766c6e9e1d625d2a45dd3b3e14fd56b45d745",
+          "exit": 0,
+          "status": "PASS",
+          "stdout": "{\n  \"counts\": {\n    \"PD_gaussian_cauchy\": 60,\n    \"actual_bell_rank_one_vs_scalar\": 760,\n    \"actual_unheated_shear_multiplicities\": 3250,\n    \"adverse_sets_nonempty\": 1,\n    \"arbitrary_two_end_positive_cauchy\": 60,\n    \"complete_gcd_period\": 14,\n    \"complex_Gram_point_optimizer_cost\": 380,\n    \"exact_signed_weyl_contraction\": 60,\n    \"genuine_Planck_mass_bound_weighted\": 180,\n    \"independent_replica_crossed_Wick\": 60,\n    \"maximal_atom_boundary_PSD\": 380,\n    \"multiplicity_and_gap_counter\": 14,\n    \"point_overweight_is_impossible\": 380,\n    \"raw_shear_absolute_trace_gcd\": 140,\n    \"residual_measure_reproduces_ALL_complex_moments\": 2584,\n    \"shear_fixed_time_limit\": 56,\n    \"singular_toeplitz_unitary_extension\": 380,\n    \"translated_axis_never_scrambles_two_ended\": 60,\n    \"trial_arc_floor\": 3040,\n    \"two_ended_to_one_ended_exact\": 60\n  },\n  \"max_errors\": {\n    \"complete_gcd_period\": 8.881784197001252e-16,\n    \"complex_Gram_point_optimizer_cost\": 1.6720294065675731e-15,\n    \"exact_signed_weyl_contraction\": 2.0816681711721685e-17,\n    \"independent_replica_crossed_Wick\": 3.2096391008422974e-17,\n    \"raw_shear_absolute_trace_gcd\": 6.661338147750939e-15,\n    \"residual_measure_reproduces_ALL_complex_moments\": 3.558714916723261e-13,\n    \"shear_fixed_time_limit\": 0,\n    \"singular_toeplitz_unitary_extension\": 8.179052630732603e-14,\n    \"translated_axis_never_scrambles_two_ended\": 2.220446049250313e-16,\n    \"two_ended_to_one_ended_exact\": 4.440892098500626e-16\n  },\n  \"negative\": {\n    \"discarding_signed_modes_changes_replica\": 60,\n    \"opposite_phase_point_fails\": 285,\n    \"uniform_atom_shift_false\": 418\n  },\n  \"signed\": {\n    \"classification\": \"aede675ae4a026b32db729ccd8bb55a17d02f90aac29422cd8f42ebb52c265ea\",\n    \"criterion\": \"28a12f7aa4aff0b9ae47a1b6041efd217a0fb3ea023933f4f8cf9170a0cd5b55\",\n    \"positive\": \"9d6232d5c4b308bf23469255982e3344445a45c62431c5db456eea7d2b4b6aee\"\n  },\n  \"status\": \"PASS\",\n  \"total\": 11919\n}\n",
+          "stderr": ""
+        }
+      ]
+    },
+    {
+      "id": "BGS-TRACE-2557",
+      "scope": "The arithmetic-sector transition is in the specified varying-coupling regime. The statement does not give the total fixed-positive-coupling microscopic limit.",
+      "signed_source_reviews": [
+        {
+          "path": "operator-external-audits/audit_unmarked_radical_critical_crossover_independent.md",
+          "sha256": "feb4e43696ad5de5ff023d33271feeea8b2fe6ac043076475220c47cdbbf1596"
+        },
+        {
+          "path": "root-audit/native_unmarked_radical_critical_crossover_audit.md",
+          "sha256": "1a63addda7093b24357da6179c726b8ab993a49815918c8808f85f2ac2df418b"
+        }
+      ],
+      "original_proof_sha256": [
+        "358497db1bc99e0c7e3f81264ecbffac63c9c78a11b978fb3da0bdaace9352b1"
+      ],
+      "independent_runs": [
+        {
+          "program": "operator-external-audits/verify_unmarked_radical_and_tangent_independent.py",
+          "sha256": "017a93af0bf2e4777812415e04e56cf2e6616e4f5dfc6ffcf91f5a7671ea81dc",
+          "exit": 0,
+          "status": "PASS",
+          "stdout": "{\n  \"counts\": {\n    \"Gaussian_fixed_clock_tangent_norm\": 90,\n    \"all_adverse_witnessed\": 1,\n    \"chronological_true_character_closure\": 35,\n    \"diagonal_integer_energy\": 1,\n    \"exact_undeformed_radical_all_layers\": 1,\n    \"finite_32_modes_centered\": 1,\n    \"full_counts_rational_quasipolynomial\": 30,\n    \"full_radical_average_exact_variance\": 120,\n    \"genuine_raw_label_period_full\": 150,\n    \"quotient_full_second_action_vs_lifted_orbit_weights\": 35,\n    \"raw_Fourier_table_from_position_function\": 1849,\n    \"true_center_lag_integral_reality\": 18,\n    \"true_nonlinear_twist_Egorov_without_formal_tangent_limit\": 18,\n    \"true_signed_orbital_energy\": 1,\n    \"unbounded_metric_tangent_coboundary_fibre_identity\": 90\n  },\n  \"max_errors\": {\n    \"Gaussian_fixed_clock_tangent_norm\": 2.220446049250313e-16,\n    \"diagonal_integer_energy\": 0,\n    \"full_radical_average_exact_variance\": 2.7755575615628914e-17,\n    \"quotient_full_second_action_vs_lifted_orbit_weights\": 2.3590018827235326e-12,\n    \"raw_Fourier_table_from_position_function\": 1.7594930668507054e-12,\n    \"true_nonlinear_twist_Egorov_without_formal_tangent_limit\": 3.330688271384567e-16,\n    \"true_signed_orbital_energy\": 0,\n    \"unbounded_metric_tangent_coboundary_fibre_identity\": 5.684359888498605e-14\n  },\n  \"negative\": {\n    \"all_radicals_not_pointwise_mean\": 31,\n    \"opposite_calendar_Gram_detected\": 26,\n    \"wrong_single_difference_instead_of_rectangle\": 18\n  },\n  \"signed\": {\n    \"radical\": \"358497db1bc99e0c7e3f81264ecbffac63c9c78a11b978fb3da0bdaace9352b1\",\n    \"tangent\": \"d3280d8f14cf03f3869897003780e2ac61a54898004917aaf8df51fb1500be01\"\n  },\n  \"status\": \"PASS\",\n  \"total\": 2440\n}\n",
+          "stderr": ""
+        }
+      ]
+    },
+    {
+      "id": "BGS-TRACE-2558",
+      "scope": "Normalized Hilbert–Schmidt perturbations preserve the stated empirical marked tracial law, but do not determine the unheated local density. No universality assertion for microscopic unmarked observations is made.",
+      "signed_source_reviews": [
+        {
+          "path": "frontier/stability/audit_aperture_tracial_stability.md",
+          "sha256": "5ada0c40ad641f09d1105f3c05276930bdda2103baa3230c026bd210bcbfef0d"
+        },
+        {
+          "path": "frontier/stability/native_free_shift_hs_stability_audit.md",
+          "sha256": "69428efbffaa34e0cad9b886fa807538ee86c7c931caf1e7c5019b048191b69d"
+        },
+        {
+          "path": "root-audit/native_free_shift_hs_stability_audit.md",
+          "sha256": "69428efbffaa34e0cad9b886fa807538ee86c7c931caf1e7c5019b048191b69d"
+        }
+      ],
+      "original_proof_sha256": [
+        "d326133e11d94156f2bb089388bef6611053e96a446f215662bb7898911e0231"
+      ],
+      "independent_runs": [
+        {
+          "program": "frontier/audit_aperture_tracial_stability.py",
+          "sha256": "c1bab42aee73f9674519fd8e2b59d26f0f930a06667a2b8c3c56502a8764f609",
+          "exit": 0,
+          "status": "PASS",
+          "stdout": "{\n  \"counts\": {\n    \"exact_common_scalar_insensitivity\": 90,\n    \"explicit_sandwich_bound_central_scalar_gauge\": 90,\n    \"positive_Fejer_extracts_shifted_arc_near_any_center\": 60,\n    \"rank_one_far_in_op_small_in_normalized_HS\": 15,\n    \"sorted_angular_transport_under_real_ties\": 4,\n    \"true_rounded_collision_floor_all_offsets\": 12,\n    \"true_shifted_positive_origin_arc_bound\": 300\n  },\n  \"max_errors\": {\n    \"exact_common_scalar_insensitivity\": 2.220446049250313e-16,\n    \"sorted_angular_transport_under_real_ties\": 0.2836953365968964\n  },\n  \"scope\": \"independent actual finite open/closed group and positive arc samples: no long-time norm approximation\",\n  \"total\": 571\n}\n",
+          "stderr": ""
+        }
+      ]
+    },
+    {
+      "id": "BGS-TRACE-2559",
+      "scope": "A fixed fraction escapes the shared dense core plus the allowed moving dictionary at the stated observation date, for the original closed system at every rank. The result is not microscopic BGS selection.",
+      "signed_source_reviews": [
+        {
+          "path": "frontier/audit_broad_dictionary.md",
+          "sha256": "c30e07604feffd4f491ff2128c26d8dcaee9cdf9ebcb3946c20b01e189fbc89f"
+        },
+        {
+          "path": "operator-native-dictionary/independent/audit_broad_dictionary.md",
+          "sha256": "c30e07604feffd4f491ff2128c26d8dcaee9cdf9ebcb3946c20b01e189fbc89f"
+        },
+        {
+          "path": "operator-native-dictionary/independent/native_moving_weyl_dictionary_audit.md",
+          "sha256": "8ac0d64364b496778ae13337744bc893835290aff21a160462067a5b48a2b80a"
+        },
+        {
+          "path": "root-audit/native_moving_weyl_dictionary_audit.md",
+          "sha256": "8ac0d64364b496778ae13337744bc893835290aff21a160462067a5b48a2b80a"
+        }
+      ],
+      "original_proof_sha256": [
+        "555649711bffb1d21032e30e518a5e339a2c20d158805dbf362f9a3749240cc6"
+      ],
+      "independent_runs": [
+        {
+          "program": "frontier/audit_broad_dictionary.py",
+          "sha256": "d0dec2b3a315e8f8840a6b20ca4e205111c82eef3825a95e99edbd9220460828",
+          "exit": 0,
+          "status": "PASS",
+          "stdout": "{\n  \"controls\": {\n    \"adaptive-synthesis-Schur-operator-bound\": 20,\n    \"full-quasimode-direct-sum-bound\": 20,\n    \"full-scalar-defect-exact\": 20,\n    \"full-tensor-core-and-one-scalar-lower-inequalities\": 510,\n    \"physical-ordered-one-frame-vs-independent-trace\": 1188,\n    \"true-two-frame-Choi-convolution\": 1188,\n    \"wrong-time-order-or-index-swap-fails\": 906\n  },\n  \"maxima\": {\n    \"ordered-identity\": 4.441504957399527e-16\n  },\n  \"scope\": \"finite quantitative input identities and adverse chronological/gauge controls; not a numerical asymptotic fixed-coupling high-chord rate\",\n  \"source\": \"555649711bffb1d21032e30e518a5e339a2c20d158805dbf362f9a3749240cc6\"\n}\n",
+          "stderr": ""
+        }
+      ]
+    },
+    {
+      "id": "BGS-TRACE-2560",
+      "scope": "The unheated pressure void forces the stated rigid tooth geometry and two-scale hitting alternatives. These inverse implications neither assert that maximal gaps occur nor force the microscopic law to be Sine.",
+      "signed_source_reviews": [
+        {
+          "path": "frontier/audit_pressure_void.md",
+          "sha256": "a43696d643ad94075a6ea620fcb6d5a4efae6e2a8f358ece5523e45abe81f20e"
+        },
+        {
+          "path": "frontier/audit_unheated_pressure_void.md",
+          "sha256": "07d33a949e87269b3a42f34728904cf12ed5a9f3f27eb502ea1464b3bb8aca2d"
+        },
+        {
+          "path": "root-audit/native_pressure_void_crystallization_audit.md",
+          "sha256": "87f67cec84d4dde18a4c4f0cf75df3d6a6dcfc85ae6630f7081df12eec762951"
+        }
+      ],
+      "original_proof_sha256": [
+        "02e07866a04828fede86d748903d5be9cfe1503fac0a6ad4efa936d03afbd623"
+      ],
+      "independent_runs": [
+        {
+          "program": "frontier/audit_unheated_pressure_void.py",
+          "sha256": "e1dc05bd79bc2bc1b4bdeec0e772ce6053d8cb67e6630facd0e15288be53bcc8",
+          "exit": 0,
+          "status": "PASS",
+          "stdout": "{\n  \"counts\": {\n    \"Clark_total_mass_leading_Schur_zero\": 3,\n    \"actual_nonunit_prefix_tail_dominated_by_deficit\": 9,\n    \"anchored_microscopic_hitting_not_pair_fraction\": 27,\n    \"boundary_orientation\": 3,\n    \"clamp_deficit_Harnack_modulus_not_phase_independence\": 9,\n    \"cyclic_all_exact_gap_bound\": 3,\n    \"literal_Clark_single_pole_reconstruction\": 135,\n    \"local_small_angular_derivative_using_actual_gap\": 9,\n    \"off_axis_inner_control_at_a_near_maximal_gap\": 135,\n    \"positive_distinct_label_micro_pair_lower_across_disjoint_teeth\": 27,\n    \"roots_count_distinct_only\": 3,\n    \"scaled_periodic_unfolding_Poisson_mass_normalization\": 81,\n    \"true_closed_disk_height_lower\": 135\n  },\n  \"numerical_max_errors\": {\n    \"Clark_total_mass_leading_Schur_zero\": 2.4424906541753444e-15,\n    \"literal_Clark_single_pole_reconstruction\": 6.664596210838065e-12,\n    \"scaled_periodic_unfolding_Poisson_mass_normalization\": 3.6289996393237877e-13\n  },\n  \"scope\": \"Blaschke/Clark root residue, actual genuine equal-atom clock and pair vs hit checks; no claim that native maximum gaps saturate\",\n  \"total\": 579\n}\n",
+          "stderr": ""
+        },
+        {
+          "program": "frontier/audit_pressure_void.py",
+          "sha256": "72b15eec9088062ff3c2f42510c6f846f1c2b097be2e05110e63b267a1b187ef",
+          "exit": 0,
+          "status": "PASS",
+          "stdout": "{\n  \"controls\": {\n    \"actual-ordered-distinct-close-pair-labels\": 36,\n    \"boundary-Julia-in-correct-direction\": 1500,\n    \"exact-anchored-true-micro-hit-union-and-at-most-two-teeth\": 36,\n    \"false-include-self-fails\": 36,\n    \"full-Clark-weights-total-one\": 12,\n    \"harmonic-clamp-controls-interior-Schur-loss\": 36,\n    \"positive-residual-whole-premapped-true-gap\": 210,\n    \"random-fitted-phase-cannot-be-fixed\": 18,\n    \"single-clamp-explicit-mean-nonnegative\": 36,\n    \"true-finite-radius-atomic-Herglotz\": 240,\n    \"true-subharmonic-dominance\": 144\n  },\n  \"maxima\": {\n    \"true-Clark-finite-recovery\": 4.933680529484229e-10\n  },\n  \"scope\": \"independent weighted finite Clark and true equal-label splittings, not a demonstration of native gap saturation\",\n  \"source\": \"02e07866a04828fede86d748903d5be9cfe1503fac0a6ad4efa936d03afbd623\"\n}\n",
+          "stderr": ""
+        }
+      ]
+    },
+    {
+      "id": "BGS-TRACE-2561",
+      "scope": "The general tangent-metric equivalence requires the explicitly stated fixed-lag tangent correspondence. The smooth nonlinear twist application is unconditional in its class; neither statement selects unmarked microscopic spacing.",
+      "signed_source_reviews": [
+        {
+          "path": "operator-external-audits/audit_measurable_tangent_metric_and_raw_twists_independent.md",
+          "sha256": "f2ed5d35f1577dc6bbcbd36ec44af4d05160abb4b0b3aaecd9a13e8e2414760e"
+        },
+        {
+          "path": "root-audit/planck_tangent_metric_classification_audit.md",
+          "sha256": "f21a6a7a8abcf308a0ccea9b2bf9b9939343380abaa55db333702d329037077e"
+        },
+        {
+          "path": "spectral62/independent_tangent_metric_quantum_twist_audit.md",
+          "sha256": "4a3f947b0d8bea1b9449882e0edbe9f140965e4225a5c122df300d8df9f96116"
+        }
+      ],
+      "original_proof_sha256": [
+        "d3280d8f14cf03f3869897003780e2ac61a54898004917aaf8df51fb1500be01"
+      ],
+      "independent_runs": [
+        {
+          "program": "spectral62/independent_tangent_metric_quantum_twist.py",
+          "sha256": "fb0c5ecf236426bea103d10f0f0d083c385531fff404d44698831a39a10946de",
+          "exit": 0,
+          "status": "PASS",
+          "stdout": "{\n  \"counts\": {\n    \"actual_dense_noncommuting_Weyl_matrix_vs_mixed_difference\": 20,\n    \"area_preservation\": 243,\n    \"contragredient_covariance_of_dual_cutoff\": 243,\n    \"every_dense_conjugation_column_normalized\": 20,\n    \"exact_Gaussian_Frobenius_heat_for_nonnormal_cocycle\": 243,\n    \"explicit_shear_tangent_return_not_rotation\": 300,\n    \"full_dual_level_nonisotropic_invariant_tensor\": 243,\n    \"genuine_quantum_twist_preserves_displacement\": 220\n  },\n  \"exact\": \"d3280d8f14cf03f3869897003780e2ac61a54898004917aaf8df51fb1500be01\",\n  \"numerical_max_errors\": {\n    \"actual_dense_noncommuting_Weyl_matrix_vs_mixed_difference\": 1.9984014443252818e-15,\n    \"every_dense_conjugation_column_normalized\": 3.4416913763379853e-15,\n    \"explicit_shear_tangent_return_not_rotation\": 0.0,\n    \"genuine_quantum_twist_preserves_displacement\": 0.0\n  },\n  \"total\": 1532\n}\n",
+          "stderr": ""
+        },
+        {
+          "program": "operator-external-audits/verify_unmarked_radical_and_tangent_independent.py",
+          "sha256": "017a93af0bf2e4777812415e04e56cf2e6616e4f5dfc6ffcf91f5a7671ea81dc",
+          "exit": 0,
+          "status": "PASS",
+          "stdout": "{\n  \"counts\": {\n    \"Gaussian_fixed_clock_tangent_norm\": 90,\n    \"all_adverse_witnessed\": 1,\n    \"chronological_true_character_closure\": 35,\n    \"diagonal_integer_energy\": 1,\n    \"exact_undeformed_radical_all_layers\": 1,\n    \"finite_32_modes_centered\": 1,\n    \"full_counts_rational_quasipolynomial\": 30,\n    \"full_radical_average_exact_variance\": 120,\n    \"genuine_raw_label_period_full\": 150,\n    \"quotient_full_second_action_vs_lifted_orbit_weights\": 35,\n    \"raw_Fourier_table_from_position_function\": 1849,\n    \"true_center_lag_integral_reality\": 18,\n    \"true_nonlinear_twist_Egorov_without_formal_tangent_limit\": 18,\n    \"true_signed_orbital_energy\": 1,\n    \"unbounded_metric_tangent_coboundary_fibre_identity\": 90\n  },\n  \"max_errors\": {\n    \"Gaussian_fixed_clock_tangent_norm\": 2.220446049250313e-16,\n    \"diagonal_integer_energy\": 0,\n    \"full_radical_average_exact_variance\": 2.7755575615628914e-17,\n    \"quotient_full_second_action_vs_lifted_orbit_weights\": 2.3590018827235326e-12,\n    \"raw_Fourier_table_from_position_function\": 1.7594930668507054e-12,\n    \"true_nonlinear_twist_Egorov_without_formal_tangent_limit\": 3.330688271384567e-16,\n    \"true_signed_orbital_energy\": 0,\n    \"unbounded_metric_tangent_coboundary_fibre_identity\": 5.684359888498605e-14\n  },\n  \"negative\": {\n    \"all_radicals_not_pointwise_mean\": 31,\n    \"opposite_calendar_Gram_detected\": 26,\n    \"wrong_single_difference_instead_of_rectangle\": 18\n  },\n  \"signed\": {\n    \"radical\": \"358497db1bc99e0c7e3f81264ecbffac63c9c78a11b978fb3da0bdaace9352b1\",\n    \"tangent\": \"d3280d8f14cf03f3869897003780e2ac61a54898004917aaf8df51fb1500be01\"\n  },\n  \"status\": \"PASS\",\n  \"total\": 2440\n}\n",
+          "stderr": ""
+        }
+      ]
+    },
+    {
+      "id": "BGS-TRACE-2562",
+      "scope": "The actual radical contribution is enclosed at level 33 and below the specified tolerance at levels 34 through 45. This is a finite-sector result rather than the infinite-tower or total triangular statistic.",
+      "signed_source_reviews": [
+        {
+          "path": "root-audit/native_weighted_radical_literal_collapse_audit.md",
+          "sha256": "fc1b238faf0ad9a93cbc4306bc31287e0ca8bbfa62dd64970ba429b95b69efa9"
+        },
+        {
+          "path": "spectral62/independent_full_radical_floquet_audit.md",
+          "sha256": "3d0a6eebe1de31272a2ad6446515db8ef3606e7bfc739410d6c0d63d6e130205"
+        }
+      ],
+      "original_proof_sha256": [
+        "88a31de5e64f1d120c4814b7531f18ce74fed993aaccb612de70a10eed78b48f"
+      ],
+      "independent_runs": [
+        {
+          "program": "signed_giant62/directed_weighted_radical_level33.py",
+          "sha256": "51f232e98630f3a0a29d24a4ca59b34a5e5cc4bd4e3dbbb5424f46a2f52083dd",
+          "exit": 0,
+          "status": "PASS",
+          "stdout": "target: lo,hi 16.335230846480383598305737236579958844284575621415286236369829354 16.335230846480383598305737236579999227347821118734710600047602319\nlo,hi broadened 16.335230846480383598222757364347086589906223677772507104260009406 16.335230846480383598388717108812871481726173062377489732157422267 8.2979872232872254378351943642779132109819947984378819122612409190E-20\n",
+          "stderr": ""
+        },
+        {
+          "program": "spectral62/independent_full_radical_floquet.py",
+          "sha256": "667fd9f75cfe629ce2f9fc494db3220001807482f8e4086e5808d26f8e203f20",
+          "exit": 0,
+          "status": "PASS",
+          "stdout": "{\n  \"counts\": {\n    \"all_large_literal_full_sector_cost\": 12,\n    \"complex_tail_Cauchy_constant\": 1,\n    \"conductor_inclusion_exclusion_leaves_positive_moment\": 23,\n    \"direct_full_level33_round_outside_R\": 1,\n    \"entire_moving_graph_contraction\": 1,\n    \"exact_33_Taylor_bounds_complete_layer_sum\": 1,\n    \"holomorphic_periodic_Floquet_line_full_monodromy\": 192,\n    \"incorrect_future_lags_destroy_quadratic\": 3,\n    \"independent_Bernoulli_power_sum\": 150,\n    \"independent_contour_extract_signed_quadratic_all_past_dates\": 3,\n    \"signed_uniform_exponent_margin\": 1\n  },\n  \"numerical_max_errors\": {\n    \"holomorphic_periodic_Floquet_line_full_monodromy\": 2.6645374386008784e-15,\n    \"independent_contour_extract_signed_quadratic_all_past_dates\": 8.295848916298503e-12\n  },\n  \"source\": \"88a31de5e64f1d120c4814b7531f18ce74fed993aaccb612de70a10eed78b48f\",\n  \"total\": 388\n}\n",
+          "stderr": ""
+        },
+        {
+          "program": "root-audit/verify_weighted_radical_transition_independent.py",
+          "sha256": "9f9b177bbc061f7a9fdb4639a69716f3fc1d12c9320e4def77b645e89115cf87",
+          "exit": 0,
+          "status": "PASS",
+          "stdout": "{\n  \"falling_difference_small_controls\": 14,\n  \"literal_levels_checked\": 12,\n  \"moment_orders\": 23,\n  \"n33_error_used\": \"8.30e-20\",\n  \"n33_lower_polynomial\": \"16.33523084648038359830573723657995884428457562141528624\",\n  \"n33_upper_polynomial\": \"16.33523084648038359830573723657999922734782111873471060\",\n  \"result\": \"PASS\",\n  \"source_sha256\": \"88a31de5e64f1d120c4814b7531f18ce74fed993aaccb612de70a10eed78b48f\"\n}\n",
+          "stderr": ""
+        }
+      ]
+    },
+    {
+      "id": "BGS-TRACE-2563",
+      "scope": "At fixed balanced degree the true dynamics cannot be confined to the stated coherent pairing span plus polynomial sparse edge cylinders. It does not evaluate the signed unweighted Heisenberg-time limit.",
+      "signed_source_reviews": [
+        {
+          "path": "operator-pairing-envelope/independent/audit_balanced_envelope.md",
+          "sha256": "f5debb9a2266b50be0fba42b1c0b37af6c0430b41a2326e11b2f49622c509bf7"
+        },
+        {
+          "path": "operator-pairing-envelope/independent/native_all_pairing_span_and_cylinders_audit.md",
+          "sha256": "08f85a4a60730790b30fd61919497682c2ffab71556bae48d29369eb97f54e4e"
+        }
+      ],
+      "original_proof_sha256": [
+        "b49cdee991a1f92b334cc58d3d785a96d57fe224dc3cfda064a2687d98f36e04"
+      ],
+      "independent_runs": [
+        {
+          "program": "frontier/audit_balanced_envelope.py",
+          "sha256": "09c9a9339f60db5c699af509954d71ba3c5c2cb9de8254232d4b2ca4e3abaa77",
+          "exit": 0,
+          "status": "PASS",
+          "stdout": "{\n  \"counts\": {\n    \"all_different_date_cross_Gram_no_horizon_factor\": 12,\n    \"commuting_true_overlap\": 4,\n    \"different_date_partial_Bell_cross_overlap\": 64,\n    \"every_cross_block_scaled_unitary\": 240,\n    \"exact_commutation_not_angle_small\": 4,\n    \"literal_unshared_spectator_orthogonal_synthesis\": 64,\n    \"near_commuting_in_place_of_exact_commuting_is_false\": 4,\n    \"noncommuting_but_small\": 4,\n    \"nonorthogonal_stationary_permutation_lines_genuine\": 36,\n    \"remove_own_stationary_before_cross_Gram\": 72,\n    \"single_distinct_date_equals_one_over_N\": 16,\n    \"spanning_projection_lower_GAM_with_genuine_intersections\": 4,\n    \"true_crossed_matching_tensor_core_outside_w_sigma\": 36,\n    \"two_combined_core_Gram_one_plus_delta_not_sum\": 12\n  },\n  \"max_errors\": {\n    \"every_cross_block_scaled_unitary\": 2.1072341767319178e-16,\n    \"exact_commutation_not_angle_small\": 0,\n    \"literal_unshared_spectator_orthogonal_synthesis\": 3.55272074622349e-15,\n    \"noncommuting_but_small\": 0,\n    \"nonorthogonal_stationary_permutation_lines_genuine\": 7.105427357601002e-15,\n    \"remove_own_stationary_before_cross_Gram\": 1.4155343563970746e-15,\n    \"single_distinct_date_equals_one_over_N\": 3.885780586188048e-16\n  },\n  \"scope\": \"actual finite crossed tensor masks including arbitrary independent propagation dates; no numerical substitute for native analytic oscillatory bound\",\n  \"total\": 572\n}\n",
+          "stderr": ""
+        }
+      ]
+    },
+    {
+      "id": "BGS-TRACE-2564",
+      "scope": "For each fixed symplectic dimension the actual product Gaussian comb has the single-return free criterion with dimension-correct scaling. No simultaneous growing dimension or unconditional tangent law for general quantizations is claimed.",
+      "signed_source_reviews": [
+        {
+          "path": "frontier/audit_discrete_product_aperture.md",
+          "sha256": "ab8f395754a6e65d62cb86c4a358db930cca77242d5c98e0394d814a8bf58300"
+        }
+      ],
+      "original_proof_sha256": [
+        "96a67c94924f18064a88d1ccb2d985dd617851c988fafa7bf0d0df1634126bff"
+      ],
+      "independent_runs": [
+        {
+          "program": "frontier/audit_discrete_product_aperture.py",
+          "sha256": "65c157858289fa60e771f1355a7d53c1205ede01e92fd62515282f91a4fe4d88",
+          "exit": 0,
+          "status": "PASS",
+          "stdout": "{\n  \"counts\": {\n    \"Hessian_rank_loss_is_not_Hessian_zero\": 100,\n    \"actual_product_frame_tight\": 4,\n    \"crossing_is_not_a_single_determinant_power\": 16,\n    \"finite_compression_floor_with_finite_b0_exact\": 29,\n    \"full_dimensional_tangent_shear_normalizer\": 125,\n    \"genuine_rank_compressed_field_variance\": 29,\n    \"literal_real_field_covariance_vs_Weyl_sum\": 4,\n    \"native_multidimensional_second_with_separate_finite_DC\": 20,\n    \"single_overall_scalar_removed\": 4,\n    \"true_tensor_Wick_crossing_to_negative_determinant_power\": 20,\n    \"unnormalized_HS_rank_scaling\": 4,\n    \"zeroing_each_coordinate_separately_is_false\": 3\n  },\n  \"max_errors\": {\n    \"actual_product_frame_tight\": 1.1102230246251565e-15,\n    \"full_dimensional_tangent_shear_normalizer\": 5.551115123125783e-16,\n    \"genuine_rank_compressed_field_variance\": 6.217248937900877e-15,\n    \"literal_real_field_covariance_vs_Weyl_sum\": 7.632834309591471e-16,\n    \"native_multidimensional_second_with_separate_finite_DC\": 7.560618797697316e-14,\n    \"single_overall_scalar_removed\": 4.618527782440651e-14,\n    \"true_tensor_Wick_crossing_to_negative_determinant_power\": 5.568323580007473e-12,\n    \"unnormalized_HS_rank_scaling\": 3.552713678800501e-15\n  },\n  \"scope\": \"actual product frame at finite odd levels; large-level one-site first two even moments, positive-rank compression and rank-deficient Hessian\",\n  \"total\": 358\n}\n",
+          "stderr": ""
+        }
+      ]
+    },
+    {
+      "id": "BGS-TRACE-2565",
+      "scope": "For a given unitary sequence and fixed smooth symplectic map the generator-scale criterion implies the claimed Planck-scale law; a matching counterexample bounds its reach. This is not a general unmarked microscopic universality theorem.",
+      "signed_source_reviews": [
+        {
+          "path": "operator-external-audits/audit_sharp_generator_egorov_independent.md",
+          "sha256": "97be6bb59375365e4bfd901ad569462c044bbb3051ff7bbfaaa6b31598cc84d1"
+        },
+        {
+          "path": "root-audit/sharp_generator_egorov_planck_threshold_audit.md",
+          "sha256": "31738096a42bd91798c22bea79bd247fb681cc00fa7339cfa781688107660134"
+        },
+        {
+          "path": "spectral62/independent_critical_planck_corrugation_audit.md",
+          "sha256": "1f78e71ce69be0f6e2ebeeafcb5a0447e9571d333982eae0fba5323a5d46f202"
+        }
+      ],
+      "original_proof_sha256": [
+        "9911a50209b93f3bbf955c224d86039effef79eb3e7f18fc46271866e28056ca"
+      ],
+      "independent_runs": [
+        {
+          "program": "spectral62/independent_critical_planck_corrugation.py",
+          "sha256": "090acdaed673122769f69779ac21af04c2b0347309bc802c5adff6495f57448d",
+          "exit": 0,
+          "status": "PASS",
+          "stdout": "{\n  \"counts\": {\n    \"closed_Gaussian_trigonometric_moment\": 24,\n    \"exact_nonprimitive_discrete_pushforward_Bessel_alias\": 120,\n    \"exact_square_finite_pressure_limit_via_Bessel_not_FFT\": 15,\n    \"fast_grid_order_even_at_high_gcd\": 10,\n    \"full_dense_fast_twist_spectrum_not_only_symbol\": 9,\n    \"high_gcd_square_matches_final_precision\": 3,\n    \"non_square_mesh_fast_wavelength_error\": 3,\n    \"nonzero_generator_scaled_HS_at_threshold\": 9,\n    \"seam_safe_true_four_finite_fast_differences\": 120\n  },\n  \"numerical_max_errors\": {\n    \"closed_Gaussian_trigonometric_moment\": 5.551115123125783e-17,\n    \"exact_nonprimitive_discrete_pushforward_Bessel_alias\": 2.0807427796300308e-15,\n    \"exact_square_finite_pressure_limit_via_Bessel_not_FFT\": 4.906272285110092e-07,\n    \"full_dense_fast_twist_spectrum_not_only_symbol\": 1.665334585270963e-15,\n    \"high_gcd_square_matches_final_precision\": 1.6653345369377348e-16,\n    \"non_square_mesh_fast_wavelength_error\": 0.007999415861486614,\n    \"nonzero_generator_scaled_HS_at_threshold\": 0.04772466629908889,\n    \"seam_safe_true_four_finite_fast_differences\": 4.510281037539698e-16\n  },\n  \"source\": \"9911a50209b93f3bbf955c224d86039effef79eb3e7f18fc46271866e28056ca\",\n  \"total\": 313\n}\n",
+          "stderr": ""
+        },
+        {
+          "program": "operator-external-audits/verify_full_w6_charge_palm_and_sharp_egorov_independent.py",
+          "sha256": "0ec5a3b4cfb1f2fd106f524f95715ea870ba2bc363a0306389659c03d9c5371c",
+          "exit": 0,
+          "status": "PASS",
+          "stdout": "{\n  \"counts\": {\n    \"adaptive_basis_is_physical_even_with_degeneracy\": 30,\n    \"adaptive_worst_eigenbasis_completes_pinching_HS\": 30,\n    \"adversarial_postselected_label_Palm_pushforward\": 30,\n    \"critical_generator_identity_Egorov_present_but_not_little_o\": 21,\n    \"critical_true_rectangle_with_all_finite_grid_aliases\": 189,\n    \"fine_grid_true_oscillatory_rectangle_vs_arcsine\": 135,\n    \"independent_full_Poisson_chip_updates_vs_all_character_exponents\": 35,\n    \"nonlinear_symplectic_shear_asymmetric_Moyal_true_phase\": 672,\n    \"operator_full_fourier_algebra_not_scalar_max\": 420,\n    \"physical_original_adjoint_lag_not_power_of_main_clock\": 450,\n    \"positive_auxiliary_kernel_inequality_all_adaptive_centers\": 150,\n    \"traceideal_module_fourier_bound\": 35,\n    \"unitary_vs_averaged_chirp_full_charge\": 35,\n    \"vertical_remote_group_coordinate_kills_full_centered_horizontal_word\": 1600\n  },\n  \"max_errors\": {\n    \"adaptive_basis_is_physical_even_with_degeneracy\": 2.427357616009479e-15,\n    \"adaptive_worst_eigenbasis_completes_pinching_HS\": 6.245004513516506e-17,\n    \"critical_true_rectangle_with_all_finite_grid_aliases\": 8.62319393214973e-16,\n    \"fine_grid_true_oscillatory_rectangle_vs_arcsine\": 1.296547769920408e-15,\n    \"independent_full_Poisson_chip_updates_vs_all_character_exponents\": 9.799842909627225e-15,\n    \"operator_full_fourier_algebra_not_scalar_max\": 4.854207716468958e-13,\n    \"physical_original_adjoint_lag_not_power_of_main_clock\": 3.182874869364278e-16,\n    \"unitary_vs_averaged_chirp_full_charge\": 5.553359409658777e-17\n  },\n  \"negative\": {\n    \"coarse_identity_Egorov_not_yet_continuum_arcsine\": 25,\n    \"not_Haar_in_every_individual_state\": 30,\n    \"omitting_bare_chirp_changes_full_charge\": 35,\n    \"one_finite_difference_is_not_the_Planck_rectangle\": 171,\n    \"wrapped_Um_band_is_not_original_band\": 30,\n    \"wrong_nonlinear_generator_phase_exceeds_correct_remainder\": 628,\n    \"wrong_order_operator_Wiener\": 420\n  },\n  \"scope\": \"Each section addresses a separate claim: full winding Wiener normalization, true pinching and two-clock Palm projector, actual nonlinear Weyl phase and threshold rectangle. Independent controls not empirical asymptotic proof.\",\n  \"sources\": {\n    \"palm\": \"14c2b105c265282eca1e93575e6d5182093f43ea97a2c7f91e4f9ab626c09479\",\n    \"sharp_Egorov\": \"9911a50209b93f3bbf955c224d86039effef79eb3e7f18fc46271866e28056ca\",\n    \"w6\": \"6abe5f998712e5de5a18158d1284f127fcc8cc18573b92a16169a74d89c5e968\"\n  },\n  \"status\": \"PASS\",\n  \"total\": 3832\n}\n",
+          "stderr": ""
+        }
+      ]
+    }
+  ]
+}

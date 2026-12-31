@@ -1,0 +1,162 @@
+[
+  {
+    "claim": "BGS-TRACE-2533",
+    "mode": "maintained",
+    "source_name": "verify_colored_true_nonlinear_clusters.py",
+    "source_sha256": "081f9fc7015dbe3af5089205c1ddc12636eea0178c18de8ec8288fa6990571a4",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"checks\": {\n    \"actual-output-arc-controls-affine-centered-block\": 720,\n    \"all-full-physical-unprojected-filtered-eigenphases\": 270,\n    \"bounded-designed-ensemble-no-new-cross-component-gaps\": 1710,\n    \"convex-physical-infinite-time-filter-tail\": 3,\n    \"exact-time-filter-decouples-all-offcomponent-entries\": 3,\n    \"noncentral-all-shared-fields-survive-within-microblock\": 8,\n    \"noncommuting-matrix-log-inverse-in-HS\": 720,\n    \"radial-no-atom-lower-slope-even-at-zero\": 126,\n    \"wrong-only-block-scalar-shifts-cannot-regularize\": 7,\n    \"zero-sum-principal-eigenphase-lifts\": 720\n  },\n  \"construction\": \"joint colored physical Gaussian directions, direct covariance filter, full matrix eigenspectra, bounded and unbounded ensembles\",\n  \"max_errors\": {\n    \"all-full-physical-unprojected-filtered-eigenphases\": 4.403262646735393e-15,\n    \"exact-time-filter-decouples-all-offcomponent-entries\": 0.0,\n    \"wrong-only-block-scalar-shifts-cannot-regularize\": 2.498001805406602e-16,\n    \"zero-sum-principal-eigenphase-lifts\": 1.033895191682177e-15\n  },\n  \"status\": \"PASS\",\n  \"total\": 4287\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2533",
+    "mode": "maintained-repeat",
+    "source_name": "verify_colored_true_nonlinear_clusters.py",
+    "source_sha256": "081f9fc7015dbe3af5089205c1ddc12636eea0178c18de8ec8288fa6990571a4",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"checks\": {\n    \"actual-output-arc-controls-affine-centered-block\": 720,\n    \"all-full-physical-unprojected-filtered-eigenphases\": 270,\n    \"bounded-designed-ensemble-no-new-cross-component-gaps\": 1710,\n    \"convex-physical-infinite-time-filter-tail\": 3,\n    \"exact-time-filter-decouples-all-offcomponent-entries\": 3,\n    \"noncentral-all-shared-fields-survive-within-microblock\": 8,\n    \"noncommuting-matrix-log-inverse-in-HS\": 720,\n    \"radial-no-atom-lower-slope-even-at-zero\": 126,\n    \"wrong-only-block-scalar-shifts-cannot-regularize\": 7,\n    \"zero-sum-principal-eigenphase-lifts\": 720\n  },\n  \"construction\": \"joint colored physical Gaussian directions, direct covariance filter, full matrix eigenspectra, bounded and unbounded ensembles\",\n  \"max_errors\": {\n    \"all-full-physical-unprojected-filtered-eigenphases\": 4.403262646735393e-15,\n    \"exact-time-filter-decouples-all-offcomponent-entries\": 0.0,\n    \"wrong-only-block-scalar-shifts-cannot-regularize\": 2.498001805406602e-16,\n    \"zero-sum-principal-eigenphase-lifts\": 1.033895191682177e-15\n  },\n  \"status\": \"PASS\",\n  \"total\": 4287\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2533",
+    "mode": "original",
+    "source_name": "verify_colored_true_nonlinear_clusters.py",
+    "source_sha256": "14a850992d5bf231d1e630a06923e61e0bf0bfd0053025c8a6c2d98f5bd36be0",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"checks\": {\n    \"actual-output-arc-controls-affine-centered-block\": 720,\n    \"all-full-physical-unprojected-filtered-eigenphases\": 270,\n    \"bounded-designed-ensemble-no-new-cross-component-gaps\": 1710,\n    \"convex-physical-infinite-time-filter-tail\": 3,\n    \"exact-time-filter-decouples-all-offcomponent-entries\": 3,\n    \"noncentral-all-shared-fields-survive-within-microblock\": 8,\n    \"noncommuting-matrix-log-inverse-in-HS\": 720,\n    \"radial-no-atom-lower-slope-even-at-zero\": 126,\n    \"wrong-only-block-scalar-shifts-cannot-regularize\": 7,\n    \"zero-sum-principal-eigenphase-lifts\": 720\n  },\n  \"construction\": \"joint colored physical Gaussian directions, direct covariance filter, full matrix eigenspectra, bounded and unbounded ensembles\",\n  \"max_errors\": {\n    \"all-full-physical-unprojected-filtered-eigenphases\": 4.403262646735393e-15,\n    \"exact-time-filter-decouples-all-offcomponent-entries\": 0.0,\n    \"wrong-only-block-scalar-shifts-cannot-regularize\": 2.498001805406602e-16,\n    \"zero-sum-principal-eigenphase-lifts\": 1.033895191682177e-15\n  },\n  \"status\": \"PASS\",\n  \"total\": 4287\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2533",
+    "mode": "optimizer-refusal-O",
+    "source_name": "verify_colored_true_nonlinear_clusters.py",
+    "source_sha256": "081f9fc7015dbe3af5089205c1ddc12636eea0178c18de8ec8288fa6990571a4",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration/computations/verification/verify_colored_true_nonlinear_clusters.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2533",
+    "mode": "optimizer-refusal-OO",
+    "source_name": "verify_colored_true_nonlinear_clusters.py",
+    "source_sha256": "081f9fc7015dbe3af5089205c1ddc12636eea0178c18de8ec8288fa6990571a4",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration/computations/verification/verify_colored_true_nonlinear_clusters.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2533",
+    "mode": "optimizer-refusal-env1",
+    "source_name": "verify_colored_true_nonlinear_clusters.py",
+    "source_sha256": "081f9fc7015dbe3af5089205c1ddc12636eea0178c18de8ec8288fa6990571a4",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration/computations/verification/verify_colored_true_nonlinear_clusters.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2533",
+    "mode": "optimizer-refusal-env2",
+    "source_name": "verify_colored_true_nonlinear_clusters.py",
+    "source_sha256": "081f9fc7015dbe3af5089205c1ddc12636eea0178c18de8ec8288fa6990571a4",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration/computations/verification/verify_colored_true_nonlinear_clusters.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2533",
+    "mode": "maintained",
+    "source_name": "verify_critical_filtered_literal_unmarked.py",
+    "source_sha256": "e129c6368e15025956232c0094c6a75fc49c7765f43aba165ea8e23a1674aeff",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"checks\": {\n    \"actual-bare-multiplicity-all-tower-orders\": 150,\n    \"actual-bare-tooth-whole-combined-unmarked-count-illustration\": 32,\n    \"actual-n1-bare-tooth-dimensions-from-intertwiner\": 1,\n    \"all-ordered-covariance-modes-survive-noncommuting-Schur\": 17,\n    \"bounded-width-target-leaves-room\": 23,\n    \"capped-true-block-operator-one-step-Weyl-no-commutative-substitution\": 51,\n    \"complete-global-loss-constant\": 23,\n    \"direct-enumeration-true-bare-teeth-and-central-singleton\": 3,\n    \"direct-normalized-Gabor-overlap-not-continuum-substitution\": 24,\n    \"finite-bare-physical-Weil-first-generator\": 1,\n    \"finite-bare-physical-Weil-second-generator\": 1,\n    \"finite-bare-split-Weil-intertwiner-unitary\": 1,\n    \"more-than-two-cutoffs-implies-r-minus-one-distinct-long-pairs\": 254,\n    \"native-position-frame-global-bounded-uncrossed-intervention\": 32,\n    \"one-outlier-sharp-edge-loss-counterexample\": 48,\n    \"shared-origin-lift-microscopic-nonwrap\": 51,\n    \"strict-triangle-endpoint-guard\": 17,\n    \"theta-tail-explicit-all-finite-level-lower\": 560,\n    \"true-angular-budget-separates-30-over-N-spectral-filter\": 25,\n    \"true-constant-field-removed\": 32,\n    \"true-stationary-colored-Hermitian-kick\": 32,\n    \"uncapped-window-tail-and-coordinate-majorants\": 25\n  },\n  \"finite_scope\": \"large literal levels certified by exact inequalities and arithmetic; direct n=1 matrix uses actual bare linear map, not double-precision claims on 1e-80 kick\",\n  \"max_errors\": {\n    \"finite-bare-physical-Weil-first-generator\": 2.6238195782497344e-15,\n    \"finite-bare-physical-Weil-second-generator\": 2.779475271687179e-15,\n    \"finite-bare-split-Weil-intertwiner-unitary\": 2.6465877374090754e-15,\n    \"true-constant-field-removed\": 1.7210238186299835e-15,\n    \"true-stationary-colored-Hermitian-kick\": 3.920475055707584e-16\n  },\n  \"status\": \"PASS\",\n  \"total\": 1403\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2533",
+    "mode": "maintained-repeat",
+    "source_name": "verify_critical_filtered_literal_unmarked.py",
+    "source_sha256": "e129c6368e15025956232c0094c6a75fc49c7765f43aba165ea8e23a1674aeff",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"checks\": {\n    \"actual-bare-multiplicity-all-tower-orders\": 150,\n    \"actual-bare-tooth-whole-combined-unmarked-count-illustration\": 32,\n    \"actual-n1-bare-tooth-dimensions-from-intertwiner\": 1,\n    \"all-ordered-covariance-modes-survive-noncommuting-Schur\": 17,\n    \"bounded-width-target-leaves-room\": 23,\n    \"capped-true-block-operator-one-step-Weyl-no-commutative-substitution\": 51,\n    \"complete-global-loss-constant\": 23,\n    \"direct-enumeration-true-bare-teeth-and-central-singleton\": 3,\n    \"direct-normalized-Gabor-overlap-not-continuum-substitution\": 24,\n    \"finite-bare-physical-Weil-first-generator\": 1,\n    \"finite-bare-physical-Weil-second-generator\": 1,\n    \"finite-bare-split-Weil-intertwiner-unitary\": 1,\n    \"more-than-two-cutoffs-implies-r-minus-one-distinct-long-pairs\": 254,\n    \"native-position-frame-global-bounded-uncrossed-intervention\": 32,\n    \"one-outlier-sharp-edge-loss-counterexample\": 48,\n    \"shared-origin-lift-microscopic-nonwrap\": 51,\n    \"strict-triangle-endpoint-guard\": 17,\n    \"theta-tail-explicit-all-finite-level-lower\": 560,\n    \"true-angular-budget-separates-30-over-N-spectral-filter\": 25,\n    \"true-constant-field-removed\": 32,\n    \"true-stationary-colored-Hermitian-kick\": 32,\n    \"uncapped-window-tail-and-coordinate-majorants\": 25\n  },\n  \"finite_scope\": \"large literal levels certified by exact inequalities and arithmetic; direct n=1 matrix uses actual bare linear map, not double-precision claims on 1e-80 kick\",\n  \"max_errors\": {\n    \"finite-bare-physical-Weil-first-generator\": 2.6238195782497344e-15,\n    \"finite-bare-physical-Weil-second-generator\": 2.779475271687179e-15,\n    \"finite-bare-split-Weil-intertwiner-unitary\": 2.6465877374090754e-15,\n    \"true-constant-field-removed\": 1.7210238186299835e-15,\n    \"true-stationary-colored-Hermitian-kick\": 3.920475055707584e-16\n  },\n  \"status\": \"PASS\",\n  \"total\": 1403\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2533",
+    "mode": "original",
+    "source_name": "verify_critical_filtered_literal_unmarked.py",
+    "source_sha256": "c8096d3ef7c28e89ece8b6c7d210e43f06a0c80af16f580a7418ac6b0af8bb9e",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"checks\": {\n    \"actual-bare-multiplicity-all-tower-orders\": 150,\n    \"actual-bare-tooth-whole-combined-unmarked-count-illustration\": 32,\n    \"actual-n1-bare-tooth-dimensions-from-intertwiner\": 1,\n    \"all-ordered-covariance-modes-survive-noncommuting-Schur\": 17,\n    \"bounded-width-target-leaves-room\": 23,\n    \"capped-true-block-operator-one-step-Weyl-no-commutative-substitution\": 51,\n    \"complete-global-loss-constant\": 23,\n    \"direct-enumeration-true-bare-teeth-and-central-singleton\": 3,\n    \"direct-normalized-Gabor-overlap-not-continuum-substitution\": 24,\n    \"finite-bare-physical-Weil-first-generator\": 1,\n    \"finite-bare-physical-Weil-second-generator\": 1,\n    \"finite-bare-split-Weil-intertwiner-unitary\": 1,\n    \"more-than-two-cutoffs-implies-r-minus-one-distinct-long-pairs\": 254,\n    \"native-position-frame-global-bounded-uncrossed-intervention\": 32,\n    \"one-outlier-sharp-edge-loss-counterexample\": 48,\n    \"shared-origin-lift-microscopic-nonwrap\": 51,\n    \"strict-triangle-endpoint-guard\": 17,\n    \"theta-tail-explicit-all-finite-level-lower\": 560,\n    \"true-angular-budget-separates-30-over-N-spectral-filter\": 25,\n    \"true-constant-field-removed\": 32,\n    \"true-stationary-colored-Hermitian-kick\": 32,\n    \"uncapped-window-tail-and-coordinate-majorants\": 25\n  },\n  \"finite_scope\": \"large literal levels certified by exact inequalities and arithmetic; direct n=1 matrix uses actual bare linear map, not double-precision claims on 1e-80 kick\",\n  \"max_errors\": {\n    \"finite-bare-physical-Weil-first-generator\": 2.6238195782497344e-15,\n    \"finite-bare-physical-Weil-second-generator\": 2.779475271687179e-15,\n    \"finite-bare-split-Weil-intertwiner-unitary\": 2.6465877374090754e-15,\n    \"true-constant-field-removed\": 1.7210238186299835e-15,\n    \"true-stationary-colored-Hermitian-kick\": 3.920475055707584e-16\n  },\n  \"status\": \"PASS\",\n  \"total\": 1403\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2533",
+    "mode": "optimizer-refusal-O",
+    "source_name": "verify_critical_filtered_literal_unmarked.py",
+    "source_sha256": "e129c6368e15025956232c0094c6a75fc49c7765f43aba165ea8e23a1674aeff",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration/computations/verification/verify_critical_filtered_literal_unmarked.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2533",
+    "mode": "optimizer-refusal-OO",
+    "source_name": "verify_critical_filtered_literal_unmarked.py",
+    "source_sha256": "e129c6368e15025956232c0094c6a75fc49c7765f43aba165ea8e23a1674aeff",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration/computations/verification/verify_critical_filtered_literal_unmarked.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2533",
+    "mode": "optimizer-refusal-env1",
+    "source_name": "verify_critical_filtered_literal_unmarked.py",
+    "source_sha256": "e129c6368e15025956232c0094c6a75fc49c7765f43aba165ea8e23a1674aeff",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration/computations/verification/verify_critical_filtered_literal_unmarked.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2533",
+    "mode": "optimizer-refusal-env2",
+    "source_name": "verify_critical_filtered_literal_unmarked.py",
+    "source_sha256": "e129c6368e15025956232c0094c6a75fc49c7765f43aba165ea8e23a1674aeff",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration/computations/verification/verify_critical_filtered_literal_unmarked.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2533",
+    "mode": "lean",
+    "source_name": "FilteredColoredNonlinearClusterFinite.lean",
+    "source_sha256": "e0ebe6eaf46328e435d5f6b26d344a93620235a7e2b56560a354a1a109f462f5",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'Bgs.FilteredColoredNonlinearClusterFinite.quarterRetained' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.FilteredColoredNonlinearClusterFinite.twoCenterVariance' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.FilteredColoredNonlinearClusterFinite.boundedSeparation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.FilteredColoredNonlinearClusterFinite.zeroSumMeanCentered' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.FilteredColoredNonlinearClusterFinite.physicalUnitaryChords' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.FilteredColoredNonlinearClusterFinite.radialDensityLowerCleared' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.FilteredColoredNonlinearClusterFinite.trueMatchingVariance' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.FilteredColoredNonlinearClusterFinite.doubletOffdiagCovariance' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.FilteredColoredNonlinearClusterFinite.clusterGraphFloor' depends on axioms: [propext, Quot.sound]\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2533",
+    "mode": "lean",
+    "source_name": "CriticalFilteredLiteralUnmarkedFinite.lean",
+    "source_sha256": "5f046cd253de7e9f0ea217c07aebf09b8155fde2e432781a9a8cb4bba976ee1b",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'Bgs.CriticalFilteredLiteralUnmarkedFinite.noCross' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.CriticalFilteredLiteralUnmarkedFinite.twoEnds' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.CriticalFilteredLiteralUnmarkedFinite.compactInverse' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.CriticalFilteredLiteralUnmarkedFinite.literalDiameterBudget' does not depend on any axioms\n'Bgs.CriticalFilteredLiteralUnmarkedFinite.literalComponentsThrough25' does not depend on any axioms\n'Bgs.CriticalFilteredLiteralUnmarkedFinite.rationalCapTarget' does not depend on any axioms\n'Bgs.CriticalFilteredLiteralUnmarkedFinite.covarianceArithmetic' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.CriticalFilteredLiteralUnmarkedFinite.completeRemainder' depends on axioms: [propext, Quot.sound]\n'Bgs.CriticalFilteredLiteralUnmarkedFinite.totalOrderedFromSquares' depends on axioms: [propext, Quot.sound]\n'Bgs.CriticalFilteredLiteralUnmarkedFinite.markovFailureClear' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.CriticalFilteredLiteralUnmarkedFinite.countGuardFinite' does not depend on any axioms\n",
+    "stderr": ""
+  }
+]

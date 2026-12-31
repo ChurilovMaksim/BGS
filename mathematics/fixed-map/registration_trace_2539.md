@@ -1,0 +1,36 @@
+# BGS-TRACE-2539: Native Gabor occupation at one W6 impulse and signed isospectral off-commutant shear
+
+The first-chaos iid occupation and distinct static off-commutant shear use different covariances. The signed distinct-primitive conclusion uses actual native dates but does not evaluate the unmarked zero-impulse two-point term.
+
+## Exact direct proof and imported inputs
+
+- [native_true_gabor_occupation_single_impulse_and_negative_distinct_primitive_shear.md](native_true_gabor_occupation_single_impulse_and_negative_distinct_primitive_shear.md): SHA256 `c09649ff379b2d74660c2f64e23600f3d839d8d8790085892e40d280e4de330f`.
+- [physical_native_weyl_deck_eighty_percent.md](physical_native_weyl_deck_eighty_percent.md): SHA256 `1a41c651d22c4f1c4bd05931bf6815543fe64d94469ef60451c1204abd7ed792`.
+- [exact_amplitude.md](../spectral_research/proofs/research_continuation_2026_10_20/exact_amplitude.md): SHA256 `491b18729aca4a2d36fd26463fe8c573d67883abcc515e70a3ddb057f7cd6db8`.
+- [odd_trace_and_algebraic_rigidity.md](../spectral_research/proofs/research_continuation_2026_10_20/odd_trace_and_algebraic_rigidity.md): SHA256 `ec642c6527ba0de1a6cc916172962f7a16345872b36a7f7188cab0d61949d73f`.
+- [physical_dense_winding_mass_and_sign_20261202.md](physical_dense_winding_mass_and_sign_20261202.md): SHA256 `280af5ce7a10bb15028231eadf4d57152bd58adf95b593767fdee8ba1972f78c`.
+- [physical_uniform_twist_full_primitive_shadow_20261206.md](physical_uniform_twist_full_primitive_shadow_20261206.md): SHA256 `ed829b4b6b47197eb08b2f7fca55ddb51b96547432eed0eccbb54c0687650014`.
+- [fixed_model_symmetry_theorem.md](fixed_model_symmetry_theorem.md): SHA256 `2a1997cddef8099eeadc4195f192cbaa5ba72ff6a773513a10274321f7c8eb50`.
+- [fixed_time_wavepacket_trace_bound.md](fixed_time_wavepacket_trace_bound.md): SHA256 `51685bfcbce66e121257bdf921c601431ad0d9d4a7551898a47896f1556adc3c`.
+- [physical_native_raw_macroscopic_chord.md](physical_native_raw_macroscopic_chord.md): SHA256 `d0f9dd2136e461bd86aa6ca3a2d2c9fa23c434e54737e3973a3b255f9bed9e16`.
+- [physical_primitive_diagonal_phase_modulus_joint_20261208.md](physical_primitive_diagonal_phase_modulus_joint_20261208.md): SHA256 `7310988e622304dd985a4b3a34e87a22a69143586b23a72f7424ba53b84c23c8`.
+- [physical_native_raw_quantum_local_difference.md](physical_native_raw_quantum_local_difference.md): SHA256 `cefb4d329b6677a39987623a5c59f53e3a6dfb0f8784e0a3c58e5bee5b06449a`.
+- [native_projective_phase_independence.md](native_projective_phase_independence.md): SHA256 `bd2ddbae6da70c65db1963b0e94b0e99eeac995d9a1704747c917a1af0e5bc73`.
+- [gaussian_cocycle_and_modulus.md](../spectral_research/proofs/research_continuation_2026_10_20/gaussian_cocycle_and_modulus.md): SHA256 `96822adf0d1511b736a6a758395a647e3da5e7610e63850d32f63dd5834548bb`.
+- [native_dense_occupation_quenched_complex_echo.md](native_dense_occupation_quenched_complex_echo.md): SHA256 `86f9895692af0b37cd8bafdde1d84092a20b6380f3afe5b7dea6e479a52fbb83`.
+- [native_short_coherent_return_strict_leaf_loop_contraction.md](native_short_coherent_return_strict_leaf_loop_contraction.md): SHA256 `db24ff50e2dcf5820da0cc2f58b8657123608d51f116ca28e4eab476cf0ae366`.
+- [native_asynchronous_any_contact_erasure.md](native_asynchronous_any_contact_erasure.md): SHA256 `9890da4f6352a40379df326386f23fc14b9162be919faa04a6bf831b836ea903`.
+- [native_unpinched_planck_soft_log_full_pair_diffusion.md](native_unpinched_planck_soft_log_full_pair_diffusion.md): SHA256 `d1755369f7257d860ad133d05a516146687db5fab15331190118e19547f0e189`.
+- [pell_microscopic_window.md](pell_microscopic_window.md): SHA256 `55513cb5b1ad7acfeb31a0ca661ed1ef6b3f53072690197e8bfb15357ba159a1`.
+- [physical_native_41_cayley_spectral_barriers.md](physical_native_41_cayley_spectral_barriers.md): SHA256 `7d13f95f71d972a9b452d58effeb813f984a7be72e5abd5fcd331915099cb7e6`.
+- [native_joint_kick_bare_phase_stripe_uncertainty.md](native_joint_kick_bare_phase_stripe_uncertainty.md): SHA256 `8f60e0c5e9cf95e01687bc4685b9bc634eb78a78963ade96a6bb5004f5628220`.
+- [native_finite_transport_refinement_through32.md](native_finite_transport_refinement_through32.md): SHA256 `d09f11706ebe879783a8f87c8b0623b0c28921f8963f70ca0c4333144f6ede58`.
+- [native_finite_raw_two_sided_through32.md](native_finite_raw_two_sided_through32.md): SHA256 `582c5a223192fa5ffcf92c270aa183d08e879482e974a10cb6a293c3d7a2baf0`.
+- [native_finite_raw_occupied_upper_through32.md](native_finite_raw_occupied_upper_through32.md): SHA256 `e7691843655af1b7d2a1686ada4fcb5dfc5f45c0f82cc8ba3e2052b34b7784cf`.
+- [native_finite_raw_mixed_upper_through32.md](native_finite_raw_mixed_upper_through32.md): SHA256 `df85ba4c9c4986dadf77098828a5fea2f4e7800c3910218d082d1dee08085016`.
+- [native_planck_phase_velocity_noise_diffusion_and_exact_channel.md](native_planck_phase_velocity_noise_diffusion_and_exact_channel.md): SHA256 `0dbb27fc8a79ecf40a0f2eb0b5f45ea10cdde1153d75daf8c25c6688c5fff548`.
+- [native_centered_planck_weyl_packing_and_true_phase_variance.md](native_centered_planck_weyl_packing_and_true_phase_variance.md): SHA256 `ecaddfeeffd99f72e11cb2d01eafe66573a30e29f98f6c0e3950bb8686a5e9e0`.
+- [native_planck_contact_unavoidable_scalar_and_centered_gram.md](native_planck_contact_unavoidable_scalar_and_centered_gram.md): SHA256 `742b48b7941d5b9484e6667272c5086574592c0355cdbc354924a3af9f1ad499`.
+- [native_high_clock_exact_two_particle_hole_heat_and_cross_covariance.md](native_high_clock_exact_two_particle_hole_heat_and_cross_covariance.md): SHA256 `eb166df9a855452df96880c9f0d6f44cf7034d42c5ea93a978f9162ab616e812`.
+
+[Scoped independent review and exact artifacts](../../evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/README.md).

@@ -1,0 +1,82 @@
+[
+  {
+    "claim": "BGS-TRACE-2543",
+    "mode": "original",
+    "source_name": "verify_missing_literal_raw_pressure.py",
+    "source_sha256": "fa55f8a3fb36d16d9e3fc893ff78d8a69d9e7690ff3bcc4e4c1fa877302b983b",
+    "exit": 0,
+    "stdout": "{\n  \"checks\": {\n    \"actual-time-200-over-N\": 1,\n    \"actual-time-one-over-N\": 1,\n    \"complete-literal-full-raw-interval\": 5,\n    \"complete-positive-pressure-vs-prefix\": 992,\n    \"complete-real-paired-kernel-errors\": 5,\n    \"direct-full-harmonic-interval\": 5,\n    \"exact-full-squared-tent-bare\": 5,\n    \"explicit-small-tent-vs-Faulhaber\": 576,\n    \"full-clock-bare-modulus-sums\": 5,\n    \"harmonic-global-row-constant\": 5,\n    \"harmonic-local-row-constant\": 5,\n    \"literal-unheated-pair-mass\": 2,\n    \"one-exact-bare-coboundary\": 24,\n    \"rational-log-majorant\": 2,\n    \"strict-fixed-seam-descent\": 80,\n    \"translated-positive-Fejer-physical-spectrum\": 1240,\n    \"true-arithmetic-mode-ceiling\": 5,\n    \"true-complete-raw-kernel-heights\": 15,\n    \"two-gauge-true-grid-distance\": 5,\n    \"uniform-cut-and-small-skew\": 5\n  },\n  \"levels\": [\n    {\n      \"E\": 1.5787127029546775e-31,\n      \"delta\": 1.0773621987978886e-21,\n      \"gamma\": 6.7658346082028825e-21,\n      \"level\": 25,\n      \"p_direct_hi\": 13.338930599091546,\n      \"p_direct_lo\": 13.338930599091507,\n      \"prefix_error\": 8.52125968648965e-27,\n      \"raw_bare_exact_numerator_digits\": 163,\n      \"raw_error\": 3.4871490283384056e-26\n    },\n    {\n      \"E\": 1.0109614964225451e-30,\n      \"delta\": 2.828378443021763e-19,\n      \"gamma\": 1.77622166221608e-18,\n      \"level\": 26,\n      \"p_direct_hi\": 13.338930599091546,\n      \"p_direct_lo\": 13.338930599091507,\n      \"prefix_error\": 5.464658061389875e-26,\n      \"raw_bare_exact_numerator_digits\": 170,\n      \"raw_error\": 2.321084732074598e-25\n    },\n    {\n      \"E\": 1.2823637817509822e-29,\n      \"delta\": 7.425288010063232e-17,\n      \"gamma\": 4.663080870319508e-16,\n      \"level\": 27,\n      \"p_direct_hi\": 13.338930599091546,\n      \"p_direct_lo\": 13.338930599091507,\n      \"prefix_error\": 6.988478450661781e-25,\n      \"raw_bare_exact_numerator_digits\": 176,\n      \"raw_error\": 3.157338757990295e-24\n    },\n    {\n      \"E\": 4.377529260141653e-25,\n      \"delta\": 1.9493467067242316e-14,\n      \"gamma\": 1.2241897318159447e-13,\n      \"level\": 28,\n      \"p_direct_hi\": 13.338930599091546,\n      \"p_direct_lo\": 13.338930599091507,\n      \"prefix_error\": 2.4053045607334587e-20,\n      \"raw_bare_exact_numerator_digits\": 182,\n      \"raw_error\": 1.15380311403846e-19\n    },\n    {\n      \"E\": 3.0169041765409475e-20,\n      \"delta\": 5.1175827569577195e-12,\n      \"gamma\": 3.2138419666329084e-11,\n      \"level\": 29,\n      \"p_direct_hi\": 13.338930599091547,\n      \"p_direct_lo\": 13.338930599091507,\n      \"prefix_error\": 1.6600411697623194e-15,\n      \"raw_bare_exact_numerator_digits\": 189,\n      \"raw_error\": 8.232193372619224e-15\n    }\n  ],\n  \"status\": \"PASS\",\n  \"total\": 2983\n}\n",
+    "stderr": "",
+    "status": "PASS"
+  },
+  {
+    "claim": "BGS-TRACE-2543",
+    "mode": "maintained",
+    "source_name": "verify_missing_literal_raw_pressure.py",
+    "source_sha256": "580d68240440af9557efb139cd6475fcc181f7dfa0ae96c40f5eb49e4a6cc01f",
+    "exit": 0,
+    "stdout": "{\n  \"checks\": {\n    \"actual-time-200-over-N\": 1,\n    \"actual-time-one-over-N\": 1,\n    \"complete-literal-full-raw-interval\": 5,\n    \"complete-positive-pressure-vs-prefix\": 992,\n    \"complete-real-paired-kernel-errors\": 5,\n    \"direct-full-harmonic-interval\": 5,\n    \"exact-full-squared-tent-bare\": 5,\n    \"explicit-small-tent-vs-Faulhaber\": 576,\n    \"full-clock-bare-modulus-sums\": 5,\n    \"harmonic-global-row-constant\": 5,\n    \"harmonic-local-row-constant\": 5,\n    \"literal-unheated-pair-mass\": 2,\n    \"one-exact-bare-coboundary\": 24,\n    \"rational-log-majorant\": 2,\n    \"strict-fixed-seam-descent\": 80,\n    \"translated-positive-Fejer-physical-spectrum\": 1240,\n    \"true-arithmetic-mode-ceiling\": 5,\n    \"true-complete-raw-kernel-heights\": 15,\n    \"two-gauge-true-grid-distance\": 5,\n    \"uniform-cut-and-small-skew\": 5\n  },\n  \"levels\": [\n    {\n      \"E\": 1.5787127029546775e-31,\n      \"delta\": 1.0773621987978886e-21,\n      \"gamma\": 6.7658346082028825e-21,\n      \"level\": 25,\n      \"p_direct_hi\": 13.338930599091546,\n      \"p_direct_lo\": 13.338930599091507,\n      \"prefix_error\": 8.52125968648965e-27,\n      \"raw_bare_exact_numerator_digits\": 163,\n      \"raw_error\": 3.4871490283384056e-26\n    },\n    {\n      \"E\": 1.0109614964225451e-30,\n      \"delta\": 2.828378443021763e-19,\n      \"gamma\": 1.77622166221608e-18,\n      \"level\": 26,\n      \"p_direct_hi\": 13.338930599091546,\n      \"p_direct_lo\": 13.338930599091507,\n      \"prefix_error\": 5.464658061389875e-26,\n      \"raw_bare_exact_numerator_digits\": 170,\n      \"raw_error\": 2.321084732074598e-25\n    },\n    {\n      \"E\": 1.2823637817509822e-29,\n      \"delta\": 7.425288010063232e-17,\n      \"gamma\": 4.663080870319508e-16,\n      \"level\": 27,\n      \"p_direct_hi\": 13.338930599091546,\n      \"p_direct_lo\": 13.338930599091507,\n      \"prefix_error\": 6.988478450661781e-25,\n      \"raw_bare_exact_numerator_digits\": 176,\n      \"raw_error\": 3.157338757990295e-24\n    },\n    {\n      \"E\": 4.377529260141653e-25,\n      \"delta\": 1.9493467067242316e-14,\n      \"gamma\": 1.2241897318159447e-13,\n      \"level\": 28,\n      \"p_direct_hi\": 13.338930599091546,\n      \"p_direct_lo\": 13.338930599091507,\n      \"prefix_error\": 2.4053045607334587e-20,\n      \"raw_bare_exact_numerator_digits\": 182,\n      \"raw_error\": 1.15380311403846e-19\n    },\n    {\n      \"E\": 3.0169041765409475e-20,\n      \"delta\": 5.1175827569577195e-12,\n      \"gamma\": 3.2138419666329084e-11,\n      \"level\": 29,\n      \"p_direct_hi\": 13.338930599091547,\n      \"p_direct_lo\": 13.338930599091507,\n      \"prefix_error\": 1.6600411697623194e-15,\n      \"raw_bare_exact_numerator_digits\": 189,\n      \"raw_error\": 8.232193372619224e-15\n    }\n  ],\n  \"status\": \"PASS\",\n  \"total\": 2983\n}\n",
+    "stderr": "",
+    "status": "PASS"
+  },
+  {
+    "claim": "BGS-TRACE-2543",
+    "mode": "maintained-repeat",
+    "source_name": "verify_missing_literal_raw_pressure.py",
+    "source_sha256": "580d68240440af9557efb139cd6475fcc181f7dfa0ae96c40f5eb49e4a6cc01f",
+    "exit": 0,
+    "stdout": "{\n  \"checks\": {\n    \"actual-time-200-over-N\": 1,\n    \"actual-time-one-over-N\": 1,\n    \"complete-literal-full-raw-interval\": 5,\n    \"complete-positive-pressure-vs-prefix\": 992,\n    \"complete-real-paired-kernel-errors\": 5,\n    \"direct-full-harmonic-interval\": 5,\n    \"exact-full-squared-tent-bare\": 5,\n    \"explicit-small-tent-vs-Faulhaber\": 576,\n    \"full-clock-bare-modulus-sums\": 5,\n    \"harmonic-global-row-constant\": 5,\n    \"harmonic-local-row-constant\": 5,\n    \"literal-unheated-pair-mass\": 2,\n    \"one-exact-bare-coboundary\": 24,\n    \"rational-log-majorant\": 2,\n    \"strict-fixed-seam-descent\": 80,\n    \"translated-positive-Fejer-physical-spectrum\": 1240,\n    \"true-arithmetic-mode-ceiling\": 5,\n    \"true-complete-raw-kernel-heights\": 15,\n    \"two-gauge-true-grid-distance\": 5,\n    \"uniform-cut-and-small-skew\": 5\n  },\n  \"levels\": [\n    {\n      \"E\": 1.5787127029546775e-31,\n      \"delta\": 1.0773621987978886e-21,\n      \"gamma\": 6.7658346082028825e-21,\n      \"level\": 25,\n      \"p_direct_hi\": 13.338930599091546,\n      \"p_direct_lo\": 13.338930599091507,\n      \"prefix_error\": 8.52125968648965e-27,\n      \"raw_bare_exact_numerator_digits\": 163,\n      \"raw_error\": 3.4871490283384056e-26\n    },\n    {\n      \"E\": 1.0109614964225451e-30,\n      \"delta\": 2.828378443021763e-19,\n      \"gamma\": 1.77622166221608e-18,\n      \"level\": 26,\n      \"p_direct_hi\": 13.338930599091546,\n      \"p_direct_lo\": 13.338930599091507,\n      \"prefix_error\": 5.464658061389875e-26,\n      \"raw_bare_exact_numerator_digits\": 170,\n      \"raw_error\": 2.321084732074598e-25\n    },\n    {\n      \"E\": 1.2823637817509822e-29,\n      \"delta\": 7.425288010063232e-17,\n      \"gamma\": 4.663080870319508e-16,\n      \"level\": 27,\n      \"p_direct_hi\": 13.338930599091546,\n      \"p_direct_lo\": 13.338930599091507,\n      \"prefix_error\": 6.988478450661781e-25,\n      \"raw_bare_exact_numerator_digits\": 176,\n      \"raw_error\": 3.157338757990295e-24\n    },\n    {\n      \"E\": 4.377529260141653e-25,\n      \"delta\": 1.9493467067242316e-14,\n      \"gamma\": 1.2241897318159447e-13,\n      \"level\": 28,\n      \"p_direct_hi\": 13.338930599091546,\n      \"p_direct_lo\": 13.338930599091507,\n      \"prefix_error\": 2.4053045607334587e-20,\n      \"raw_bare_exact_numerator_digits\": 182,\n      \"raw_error\": 1.15380311403846e-19\n    },\n    {\n      \"E\": 3.0169041765409475e-20,\n      \"delta\": 5.1175827569577195e-12,\n      \"gamma\": 3.2138419666329084e-11,\n      \"level\": 29,\n      \"p_direct_hi\": 13.338930599091547,\n      \"p_direct_lo\": 13.338930599091507,\n      \"prefix_error\": 1.6600411697623194e-15,\n      \"raw_bare_exact_numerator_digits\": 189,\n      \"raw_error\": 8.232193372619224e-15\n    }\n  ],\n  \"status\": \"PASS\",\n  \"total\": 2983\n}\n",
+    "stderr": "",
+    "status": "PASS"
+  },
+  {
+    "claim": "BGS-TRACE-2543",
+    "mode": "optimizer-refusal-O",
+    "source_name": "verify_missing_literal_raw_pressure.py",
+    "source_sha256": "580d68240440af9557efb139cd6475fcc181f7dfa0ae96c40f5eb49e4a6cc01f",
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration-2548/computations/verification/verify_missing_literal_raw_pressure.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+    "status": "PASS"
+  },
+  {
+    "claim": "BGS-TRACE-2543",
+    "mode": "optimizer-refusal-OO",
+    "source_name": "verify_missing_literal_raw_pressure.py",
+    "source_sha256": "580d68240440af9557efb139cd6475fcc181f7dfa0ae96c40f5eb49e4a6cc01f",
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration-2548/computations/verification/verify_missing_literal_raw_pressure.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+    "status": "PASS"
+  },
+  {
+    "claim": "BGS-TRACE-2543",
+    "mode": "optimizer-refusal-env1",
+    "source_name": "verify_missing_literal_raw_pressure.py",
+    "source_sha256": "580d68240440af9557efb139cd6475fcc181f7dfa0ae96c40f5eb49e4a6cc01f",
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration-2548/computations/verification/verify_missing_literal_raw_pressure.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+    "status": "PASS"
+  },
+  {
+    "claim": "BGS-TRACE-2543",
+    "mode": "optimizer-refusal-env2",
+    "source_name": "verify_missing_literal_raw_pressure.py",
+    "source_sha256": "580d68240440af9557efb139cd6475fcc181f7dfa0ae96c40f5eb49e4a6cc01f",
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration-2548/computations/verification/verify_missing_literal_raw_pressure.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+    "status": "PASS"
+  },
+  {
+    "claim": "BGS-TRACE-2543",
+    "mode": "lean",
+    "source_name": "MissingLiteralRawPressureFinite.lean",
+    "source_sha256": "3194b93313e22bfc4d86e9ef067e3b3570d715c8832527975a1eaee0c36c2e7f",
+    "exit": 0,
+    "stdout": "'Bgs.MissingLiteralRawPressureFinite.window1' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.MissingLiteralRawPressureFinite.window2' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.MissingLiteralRawPressureFinite.positiveBlock' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.MissingLiteralRawPressureFinite.chargeEight' does not depend on any axioms\n'Bgs.MissingLiteralRawPressureFinite.endpointExposure' does not depend on any axioms\n'Bgs.MissingLiteralRawPressureFinite.allSame' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.MissingLiteralRawPressureFinite.prefixUpper' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.MissingLiteralRawPressureFinite.prefixWide' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.MissingLiteralRawPressureFinite.heatAtNatural' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.MissingLiteralRawPressureFinite.heatAtWide' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.MissingLiteralRawPressureFinite.trueThin' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.MissingLiteralRawPressureFinite.trueWide' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.MissingLiteralRawPressureFinite.zeroMode' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "stderr": "",
+    "status": "PASS"
+  }
+]
