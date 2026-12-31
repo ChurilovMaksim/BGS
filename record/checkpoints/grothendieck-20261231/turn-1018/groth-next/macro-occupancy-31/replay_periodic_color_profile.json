@@ -1,0 +1,59 @@
+{
+  "checks": {
+    "Weyl_alias_exact": 70,
+    "complete_partition": 6,
+    "complex_mask_contraction": 60,
+    "multinomial_exact": 2989,
+    "pooled_shore_multinomial_exact": 837,
+    "scalar_comparison_bound": 60,
+    "scalar_mass_exact": 35,
+    "separate_shore_multinomial_exact": 3049,
+    "wrong_dual_mark_zero": 53,
+    "wrong_residue_move_rejected": 2,
+    "zero_mean_no_inverse": 60
+  },
+  "finite_relative_tightness": [
+    {
+      "L": 1.0,
+      "N": 9,
+      "d": 3,
+      "relative_op_error": 0.6692488428822119
+    },
+    {
+      "L": 1.6666666666666667,
+      "N": 15,
+      "d": 3,
+      "relative_op_error": 0.20327054074904544
+    },
+    {
+      "L": 3.0,
+      "N": 27,
+      "d": 3,
+      "relative_op_error": 0.035610392531910035
+    },
+    {
+      "L": 5.0,
+      "N": 45,
+      "d": 3,
+      "relative_op_error": 0.0015522100088905613
+    },
+    {
+      "L": 9.0,
+      "N": 81,
+      "d": 3,
+      "relative_op_error": 2.899786909133246e-06
+    },
+    {
+      "L": 3.0,
+      "N": 75,
+      "d": 5,
+      "relative_op_error": 0.0356103925319128
+    }
+  ],
+  "maximum_error": {
+    "Weyl_alias_exact": 3.360342606095341e-14,
+    "complete_partition": 1.4822819385019065e-14,
+    "wrong_dual_mark_zero": 4.633947962740797e-16
+  },
+  "scope": "finite odd divisor controls and exact multinomial counts; asymptotic tower proof analytic"
+}

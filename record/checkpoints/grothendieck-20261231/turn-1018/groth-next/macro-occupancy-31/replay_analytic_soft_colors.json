@@ -1,0 +1,47 @@
+{
+  "checks": {
+    "coherent_harmonic_suppression": 12,
+    "positive_partition": 20,
+    "sampled_alias_bound": 20,
+    "sampled_parseval": 20,
+    "shear_frequency_line": 20
+  },
+  "finite_warped_color_bounds": [
+    {
+      "L": 5.0,
+      "N": 45,
+      "d": 3,
+      "max_Fourier_l1_ambiguity_bound": 0.0009784302313353079,
+      "s": 2
+    },
+    {
+      "L": 9.0,
+      "N": 81,
+      "d": 3,
+      "max_Fourier_l1_ambiguity_bound": 2.095283441203637e-06,
+      "s": 2
+    },
+    {
+      "L": 5.0,
+      "N": 405,
+      "d": 9,
+      "max_Fourier_l1_ambiguity_bound": 0.0012850323965934128,
+      "s": 2
+    },
+    {
+      "L": 9.0,
+      "N": 729,
+      "d": 9,
+      "max_Fourier_l1_ambiguity_bound": 2.8197954939998633e-06,
+      "s": 2
+    },
+    {
+      "L": 11.0,
+      "N": 891,
+      "d": 9,
+      "max_Fourier_l1_ambiguity_bound": 1.2173190952884016e-07,
+      "s": 2
+    }
+  ],
+  "scope": "calibrated fixed analytic shear and sampled Gaussian alias controls, not finite literal dynamics validation or asymptotic proof"
+}
