@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2502 registered claims; latest TRACE: BGS-TRACE-2565.**
-Proved at stated scope: 2431; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**2512 registered claims; latest TRACE: BGS-TRACE-2575.**
+Proved at stated scope: 2441; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,22 +128,22 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-2575](mathematics/fixed-map/registration_trace_2575.md) | Universal common-origin circular Dyson bulk at every joint diverging microscopic age | proved |
+| [BGS-TRACE-2574](mathematics/fixed-map/registration_trace_2574.md) | Phase-calibrated coherent approximation of the full W6 winding vector in every measurement basis | proved |
+| [BGS-TRACE-2573](mathematics/fixed-map/registration_trace_2573.md) | Unheated spectral pinching and total-variation Palm demarking of the frozen field | proved |
+| [BGS-TRACE-2572](mathematics/fixed-map/registration_trace_2572.md) | Sharp birthday threshold for the complete shortest dated W6 excitation list | proved |
+| [BGS-TRACE-2571](mathematics/fixed-map/registration_trace_2571.md) | Cubic-compensated Poisson approximation for the true W6 net charge and its dated list | proved |
+| [BGS-TRACE-2570](mathematics/fixed-map/registration_trace_2570.md) | Authentic unmarked far-frequency minus-four sector through literal level 48 | proved |
+| [BGS-TRACE-2569](mathematics/fixed-map/registration_trace_2569.md) | Pathwise density conservation and separated-calendar conditional mixing for circular Dyson flow | proved |
+| [BGS-TRACE-2568](mathematics/fixed-map/registration_trace_2568.md) | Strong-pressure sampling frame, cluster rigidity and occupancy exclusion on the unheated map | proved |
+| [BGS-TRACE-2567](mathematics/fixed-map/registration_trace_2567.md) | Total variation law of the complete chirp-removed W6 net-charge history | proved |
+| [BGS-TRACE-2566](mathematics/fixed-map/registration_trace_2566.md) | Complete conductor erasure and flat coherent interference on every nonradical displacement coset | proved |
 | [BGS-TRACE-2565](mathematics/fixed-map/registration_trace_2565.md) | Sharp two-generator Egorov accuracy at the Planck threshold and free propagation | proved |
 | [BGS-TRACE-2564](mathematics/fixed-map/registration_trace_2564.md) | The positive aperture criterion for arbitrary fixed symplectic dimension | proved |
 | [BGS-TRACE-2563](mathematics/fixed-map/registration_trace_2563.md) | Coherent all-permutation Planck pairing spans and sparse edge cylinders escape the closed balanced map | proved |
 | [BGS-TRACE-2562](mathematics/fixed-map/registration_trace_2562.md) | Exact weighted unmarked Floquet cocycle and arithmetic-sector collapse on literal levels 33 through 45 | proved |
 | [BGS-TRACE-2561](mathematics/fixed-map/registration_trace_2561.md) | The measurable tangent-metric obstruction to Planck free propagation and nonlinear twist classification | proved |
 | [BGS-TRACE-2560](mathematics/fixed-map/registration_trace_2560.md) | Original pressure-void crystallization and two-scale microscopic hitting | proved |
-| [BGS-TRACE-2559](mathematics/fixed-map/registration_trace_2559.md) | All-rank escape from a dense moving Weyl core and an arbitrary polynomial sparse dictionary | proved |
-| [BGS-TRACE-2558](mathematics/fixed-map/registration_trace_2558.md) | Zero-atom and normalized Hilbert–Schmidt stability of the full affine marked free law | proved |
-| [BGS-TRACE-2557](mathematics/fixed-map/registration_trace_2557.md) | Exact unmarked arithmetic-sector crossover under varying native coupling | proved |
-| [BGS-TRACE-2556](mathematics/fixed-map/registration_trace_2556.md) | Optimal short-time positive Planck certificates and the native signed periodic-root correction | proved |
-| [BGS-TRACE-2555](mathematics/fixed-map/registration_trace_2555.md) | Opposite signs of the genuine radical and nonradical full-primitive sectors through level 32 | proved |
-| [BGS-TRACE-2554](mathematics/fixed-map/registration_trace_2554.md) | Infinite-order toral metaplectics have affine free scrambling; an integrable shear has arithmetic microscopic spectrum | proved |
-| [BGS-TRACE-2553](mathematics/fixed-map/registration_trace_2553.md) | One positive two-ended aperture return characterizes joint free Haar propagation of the frozen Planck mark | proved |
-| [BGS-TRACE-2552](mathematics/fixed-map/registration_trace_2552.md) | True unmarked distinct full-primitive signed interference through the first thirty-two literal tower levels | proved |
-| [BGS-TRACE-2551](mathematics/fixed-map/registration_trace_2551.md) | Complete once-counted same-primitive Gabor occupation at every Gaussian order | proved |
-| [BGS-TRACE-2550](mathematics/fixed-map/registration_trace_2550.md) | Full conditional Sine density mixture for long microscopic Dyson times after the thermodynamic limit | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

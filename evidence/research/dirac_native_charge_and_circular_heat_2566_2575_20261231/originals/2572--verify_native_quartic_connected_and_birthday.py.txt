@@ -1,0 +1,139 @@
+if not __debug__: raise RuntimeError("Run without -O/-OO/PYTHONOPTIMIZE.")
+from fractions import Fraction as F
+from decimal import Decimal as D,getcontext
+from collections import Counter
+import itertools,math,pathlib,hashlib,json,numpy as np
+from scipy import sparse
+src=next(pathlib.Path(__file__).parent.glob('native_*md'));sha=hashlib.sha256(src.read_bytes()).hexdigest()
+if sha!='ec3cbfd8a54f68f952f6e1e1cb18b62f92ae32ac2779f275085a7877ec95a21e':raise RuntimeError('source drift')
+counts=Counter();neg=Counter();eps={}
+def ck(k,y):
+ if not y:raise AssertionError(k)
+ counts[k]+=1
+def err(k,x,tol=3e-8):
+ eps[k]=max(eps.get(k,0),float(x));ck(k,x<tol)
+def adv(k,y):
+ if y:neg[k]+=1
+def T(d):
+ x,y=d;return 3*x+2*y,4*x+3*y
+def power(d,k):
+ for _ in range(k):d=T(d)
+ return d
+def phase(p,x):return p[0]*x[1]-p[1]*x[0]
+def den(dates):
+ return math.prod(math.factorial(len(list(gg))) for _,gg in itertools.groupby(dates))
+R={0:4,-1:2,1:2,-6:-1,6:-1,-7:-2,7:-2,-8:-1,8:-1}
+w={};raw={}
+for x,y in itertools.product(range(-10,11),range(-1,2)):
+ k=R.get(x,0);a,b=( (2000*(abs(x)==7)+100*k-400*(x==0),5*(R.get(x+1,0)-R.get(x-1,0))) if y==0 else (-3*k,-4*y*k))
+ if a or b:w[x,y]=2*(abs(a)+abs(b));raw[x,y]=complex(a,b)/4000
+G=[{power(x,n):v for x,v in w.items()} for n in range(16)]
+B=[sum(a*w.get((-x,-y),0) for (x,y),a in G[n].items())//(2 if n==0 else 1) for n in range(5)]
+hard=sum(F(e+f+1,2)*v*z for e,v in enumerate(B) for f,z in enumerate(B))
+ck('raw_physical_pair_range',B==[13258056,1568,0,0,0]);ck('exact_hard_core_pair_budget',hard==87929605401120)
+total=F(0);nn=0;sh=0
+for h,j,l in itertools.product(range(6),repeat=3):
+ subtotal=0;nmatch=0;dl=den((0,h,h+j,h+j+l))
+ for (xa,ya),a in G[h].items():
+  for (xb,yb),b in w.items():
+   z=xa+xb,ya+yb
+   if z==(0,0) and j>0:continue
+   p,q=power(z,j)
+   for (xc,yc),c in w.items():
+    u,v=power((p+xc,q+yc),l);d=w.get((-u,-v),0)
+    if d:subtotal+=a*b*c*d;nmatch+=1
+ total+=F(subtotal,dl);nn+=nmatch;sh+=(nmatch>0)
+ ck('factorial_nonnegative_gap_budget',0<=subtotal and dl in (1,2,4,6,24))
+ck('exact_connected_four_raw_budget',total==F(159057267802136,3) and nn==12910 and sh==15)
+ck('full_quartic_cost',F(total+hard,4000**4)==F(52855760500687,96000000000000))
+# Independent within this author packet: DIRECT noncommuting two-sided matrix trace before excursion enumeration
+# for a nontrivial subset of actual raw modes, with 4 nonzero primitive charges and 2 actual same-date Weyl phases.
+a={p:raw[p] for p in ((1,0),(-1,0),(0,1),(0,-1),(1,1),(-1,-1))}
+a={p:z*15 for p,z in a.items()} # amplify homogeneously for distinguishable sign/gauge tests
+r=lambda v:abs(v[0])+abs(v[1])/math.sqrt(2)
+states=[(x,y) for x in range(-18,19) for y in range(-25,26) if r((x,y))<=17]
+idx={z:j for j,z in enumerate(states)};n=len(idx);eye=sparse.eye(n,dtype=complex,format='csr')
+def from_entries(items):
+ z=list(items)
+ if not z:return sparse.csr_matrix((n,n),dtype=complex)
+ i,j,v=zip(*z);return sparse.csr_matrix((v,(i,j)),shape=(n,n))
+S=from_entries((idx[T(p)],j,1) for p,j in idx.items() if T(p) in idx)
+global_l1=sum(abs(v) for v in a.values())
+def run(N,q,m,v0):
+ # Mod q: v propagates contragredient to the true T before a dated letter is paired.
+ v=v0;vs=[]
+ while not vs or v!=v0:
+  vs.append(v);v=((3*v[0]-4*v[1])%q,(-2*v[0]+3*v[1])%q)
+ ck('test_relative_character_closes_true_calendar',m%len(vs)==0)
+ period=len(vs);zeta={(t,p):np.exp(2j*np.pi*((p[0]*v[0]+p[1]*v[1])%q)/q) for t,v in enumerate(vs) for p in a}
+ unitphase={i:np.exp(1j*np.pi*i/N) for i in range(-60,61)}
+ def kw(t,x,p):
+  j=phase(p,x);e=unitphase.get(j)
+  if e is None:e=np.exp(1j*np.pi*j/N)
+  return 1j*a[p]*(e-zeta[t%period,p]*np.conj(e))
+ jets=[]
+ for t in range(period):
+  k=from_entries((idx[(p[0]+x[0],p[1]+x[1])],i,kw(t,x,p)) for x,i in idx.items() for p in a if (p[0]+x[0],p[1]+x[1]) in idx)
+  f=[S]
+  for d in range(1,5):f.append((k@f[-1])*(1/d))
+  jets.append(f)
+ terms=[eye]+[sparse.csr_matrix((n,n),dtype=complex) for _ in range(4)]
+ for t in range(m):
+  terms=[sum((jets[t%period][j]@terms[h-j] for j in range(h+1)),sparse.csr_matrix((n,n),dtype=complex)) for h in range(5)]
+ tr=[M.diagonal().sum() for M in terms]
+ # local excursive evaluation uses independent small word lists, no matrix trace cached above
+ sym=[{} for _ in range(period)]; con=[0j]*period
+ for t in range(period):
+  for h in range(5):
+   x=0j
+   for p in a:
+    pp=power(p,h);r0=(-pp[0],-pp[1])
+    if r0 in a:x+=kw(t,(0,0),p)*kw(t+h,pp,r0)/(2 if h==0 else 1)
+   sym[t][h]=x
+  for h,j,l in itertools.product(range(6),repeat=3):
+   dl=den((0,h,h+j,h+j+l));t1=t+h;t2=t1+j;t3=t2+l
+   for p in a:
+    x=power(p,h);wp=kw(t,(0,0),p)
+    for q0 in a:
+     z=x[0]+q0[0],x[1]+q0[1]
+     if j and z==(0,0):continue
+     y=power(z,j);wpq=wp*kw(t1,x,q0)
+     for c in a:
+      z2=power((y[0]+c[0],y[1]+c[1]),l);d=(-z2[0],-z2[1])
+      if d in a:con[t]+=wpq*kw(t2,y,c)*kw(t3,z2,d)/dl
+ c2=sum(sum(sym[t%period].values()) for t in range(m))
+ block=.5*sum(sym[t%period][h]*sym[(t+dt)%period][j] for t in range(m)
+     for h,j in itertools.product(range(5),repeat=2) for dt in range(-j,h+1))
+ z4=sum(con[t%period] for t in range(m))-block
+ err('direct_true_two_shore_trace_order_0',abs(tr[0]-1));err('direct_true_two_shore_trace_order_1',abs(tr[1]))
+ err('order_2_exact_placements',abs(tr[2]-c2));err('complete_order4_connected_trace_subtraction',abs(tr[4]-tr[2]**2/2-z4))
+ adv('omitting_intersecting_intervals_is_false',abs(tr[4]-tr[2]*tr[2]/2-sum(con[t%period] for t in range(m)))>1e-5)
+ adv('uncentered_fourth_trace_not_cumulant',abs(tr[4]-z4)>1e-5)
+ ck('independent_full_direct_generators_noncommute',any(abs(kw(0,(1,0),p)-kw(0,(0,0),p))>1.e-6 for p in a))
+for z in ((9,3,116,(1,0)),(11,3,120,(1,1)),(17,5,120,(2,1)),(21,5,120,(1,4)),(41,7,129,(1,3))):
+ run(*z)
+# Independent exhaustive tiny multinomial cells, Bessel/Poisson probability of a same-date opposite pair.
+from scipy.special import gammaln
+for t in range(17):
+ for c in (.0004,.04,.2):
+  lam0=(t+1)*c;x=np.arange(80)
+  P=np.exp(-lam0+x*np.log(lam0)-gammaln(x+1))
+  err('forbidden_opposition_pair_independent_exact_cell',abs(P[1:].sum()**2-(1-math.exp(-lam0))**2))
+  for m in (3,7,13,35):
+   pk=-math.expm1(m*math.log1p(-(1-math.exp(-lam0))**2))
+   ck('explicit_forbidden_lower_exponential',pk+2e-15>=-math.expm1(-m*(lam0/(1+lam0))**2))
+   adv('single_mark_event_is_not_opposite_pair',abs(pk+(math.expm1(-m*lam0)))>1e-5)
+getcontext().prec=85;nu=D('0.41269925');table={}
+for n0 in (37,38,39,40,41,42,45):
+ N=41**n0;s=D(N)*D(10)**-80;m0=D(5)*N/4;m1=D(7)*N/4;X=m1*s**4;a0=D('.2025')*s*s
+ tail=(-m0*(a0/(1+a0))**2).exp()
+ zz=D('.551')*X+D('.16')*200**5*X*s+D('1e-80')
+ if zz<1:
+  u=(zz/(1-zz)+D('2e-100'))/(2*(1-D('1e-100')))+(D('.0131')*X).sqrt()+36*nu*s*s+D('80.5')*nu*nu*X
+ else:u=D(1)
+ if n0==39:ck('literal_39_full_history',u<D('.00035') and m0*nu*s**2>D('2.56e28'))
+ if n0==38:ck('literal_38_full_history',u<D('2.5e-8'))
+ if n0>=40:ck('literal_40_plus_opposite_pair',tail<D('9.5e-9'))
+ table[str(n0)]={'TV_upper':str(u),'TV_complement_upper_from_opposite':str(tail),'mean_floor':str(m0*nu*s*s)}
+if min(neg.values())<3 or len(neg)!=3:raise AssertionError(neg)
+print(json.dumps({'status':'PASS','source':sha,'counts':counts,'negative':neg,'max_errors':eps,'total':sum(counts.values()),'native_ordered_completions':nn,'fourth_connected_norm_fraction':str(F(total+hard,4000**4)),'literal':table,'scope':'complete raw four-letter enumeration + separate finite physical tracial derivatives on a 6-mode two-sided subfield, exhaustive forbidden pairs and directed transition; not a numerical proof of all orders.'},indent=2,sort_keys=True))

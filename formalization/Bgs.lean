@@ -1744,3 +1744,14 @@ import Bgs.PlanckAllSymplecticDimensionsFinite
 import Bgs.SharpIntrinsicPlanckEgorovFinite
 
 import Bgs.RawMidpointGaugeCorrectionFinite
+import Bgs.CompleteConductorCosetsFinite
+import Bgs.TrueFullNetChargePoissonFinite
+import Bgs.NativeCriticalPressureFrame
+import Bgs.NativePathwiseDensityCalendarFinite
+import Bgs.ForcedUnmarkedNegativeFourFinite
+import Bgs.NativeCubicCompensatedChargeFinite
+import Bgs.NativeSharpBirthdayQuarticFinite
+import Bgs.UnheatedSpectralPinchingAndPalmFinite
+import Bgs.PhaseResolvedCoherentNativeFinite
+import Bgs.UniversalJointDysonFreeSineFinite
+import Bgs.RawSixModeQuarticGaugeFinite

@@ -1,0 +1,43 @@
+#!/usr/bin/env python3
+"""Independent physical odd-order sentinel for the six scaled modes in TRACE2572.
+The normalized trace is for this exact diagnostic, not the full map or its spectrum.
+"""
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
+from collections import Counter
+from fractions import Fraction as Q
+from itertools import product
+import json
+from math import cos,pi
+import numpy as np
+
+C=Counter()
+def ck(ok,label):
+    if not ok: raise ArithmeticError(label)
+    C[label]+=1
+
+# Independent small triad. Read directly from the raw symbol, not the old
+# quartic check's R table. Coefficients here include its factor fifteen.
+K=((1,0),(0,1),(1,1)); n0=4000; numer=((200,-20),(-12,-16),(-6,-8)); w={}
+for d,(a,b) in zip(K,numer):
+    w[d]=complex(a,b)*15/n0; w[(-d[0],-d[1])]=complex(a,-b)*15/n0
+triad_re=Q(15**3,4000**3)*(200*((-12)*(-6)+(-16)*(-8))-(-20)*((-16)*(-6)-(-12)*(-8)))
+ck(12*triad_re==Q(81,3200),'rational oriented cubic coefficient')
+ck(Q(2*30**2*(6**2+8**2),4000**2)==Q(9,800),'rational one-sided generator error')
+for m in (2,3,4,5):
+    for ds in product(w,repeat=m):
+        # The same result for flowed labels T^h d: T is identity modulo 2.
+        if sum(d[0] for d in ds)%2 or sum(d[1] for d in ds)%2: continue
+        p=sum(abs(k*l) for k,l in ds)%2
+        ck(p==m%2,'cyclic parity at even and odd length')
+for n in list(range(3,70,2))+[81,123]:
+    j=np.arange(n); I=np.eye(n,dtype=complex); D=0j*I; U=0j*I
+    for (k,l),a in w.items():
+        D+=a*np.exp(1j*pi*((k*(2*j+l))%(2*n))/n)[:,None]*I[(j+l)%n]
+        U+=a*np.exp(2j*pi*(k*((j+((n+1)//2)*l)%n)%n)/n)[:,None]*I[(j+l)%n]
+    need=float(Q(81,3200))*cos(pi/n); x=np.trace(D@D@D)/n;y=np.trace(U@U@U)/n
+    if n>=5:  # N=3 admits additional cubic congruences, excluded by the statement.
+        ck(abs(x-need)<2e-15 and abs(y+need)<2e-15,'signed modular versus midpoint cubic traces')
+        ck(abs(x-y)>0.03,'wrong agreement of cubic physical traces rejected')
+    ck(abs(np.linalg.norm(U-D)**2/n-float(Q(9,800)))<2e-14,'squared physical generator error')
+print(json.dumps({'status':'PASS','checks':dict(C),'scope':'six-mode scaled diagnostic; not the complete spectral observable'},indent=2,sort_keys=True))

@@ -1,0 +1,77 @@
+#!/usr/bin/env python3
+"""Independent checks of the physical q_L seam and the two-sided rank-one argument.
+The latter finite checks are deliberately synthetic, not a simulator of the physical transfer.
+"""
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
+from collections import Counter
+from fractions import Fraction
+from itertools import product
+import json
+from math import ceil,cos,exp,log,pi,sqrt
+import numpy as np
+from scipy.linalg import expm
+
+def need(ok, what):
+    if not ok: raise ArithmeticError(what)
+    counts[what]+=1
+
+counts=Counter(); one_sided=0; replayed=0
+rng=np.random.default_rng(430712197)
+for n in (5,7,9,13,17,41):
+    j=np.arange(n); E=np.eye(n,dtype=complex); i2=(n+1)//2
+    def basis(k,l,raw):
+        x=E[(j+l)%n]
+        if raw: return np.exp(2j*pi*(k*((j+i2*l)%n)%n)/n)[:,None]*x
+        return np.exp(1j*pi*((k*(2*j+l))%(2*n))/n)[:,None]*x
+    # Frozen symbol, not a table copied from the original five checks.
+    raw={}
+    for k in range(-9,10):
+        q=np.arange(128)/128
+        r=(1-np.cos(14*pi*q))*(1+np.cos(2*pi*q))
+        for l in (-1,0,1):
+            v=(np.cos(14*pi*q)+r/10+r*np.sin(2*pi*q)/100-1/10) if not l else r*complex(-3,-4*l)/1000
+            a=np.mean(v*np.exp(-2j*pi*k*q));
+            if abs(a)>1e-12:raw[k,l]=a
+    A=sum(a*basis(*d,True) for d,a in raw.items());Am=sum((-1)**(d[0]*d[1]%2)*a*basis(*d,False) for d,a in raw.items());bad=sum(a*basis(*d,False) for d,a in raw.items());
+    need(np.linalg.norm(A-Am)<3e-13,'physical Fourier table in both gauges')
+    # Genuine frozen one-step metaplectic, three physical complex kick strengths,
+    # with a calibrated independent bare word on the right, no phase fitting.
+    x=j[:,None];y=j[None,:]; M=np.exp(2j*pi*((-pow(8,-1,n)*(3*x*x-2*x*y+3*y*y))%n)/n)/sqrt(n)
+    for s in (.05,-.3,1.1):
+        U=expm(1j*s*A)@M; V=expm(1j*s*Am)@M; wrong=expm(1j*s*bad)@M
+        for m in (1,2,4):
+            for _ in range(10):
+                ds=[[(1,1),(3,-1),(0,1),(-7,1),(1,0),(-2,1)][int(rng.integers(6))] for t in range(m)]
+                sig=(-1)**(sum(k*l for k,l in ds)%2);Br=E.copy();Bm=E.copy()
+                for d in ds:Br=basis(*d,True)@M@Br; Bm=basis(*d,False)@M@Bm
+                rr=np.trace(np.linalg.matrix_power(U,m)@Br.conj().T);rm=np.trace(np.linalg.matrix_power(V,m)@Bm.conj().T);rb=np.trace(np.linalg.matrix_power(wrong,m)@Bm.conj().T)
+                need(abs(rr-sig*rm)<2e-10,'signed finite native chronology and reference word');replayed+=1
+                if abs(rr-sig*rb)>1e-8:one_sided+=1
+need(one_sided>replayed//4,'reject the physical one-sided generator in marked traces')
+# Test the analytic rank-one mechanism on nonnormal matrices without using
+# the spectral projector construction or making a physical asymptotic inference.
+for _ in range(90):
+    J=np.array([[1.0,0,0],[0,.4,.18],[0,0,.2]],complex)
+    v=np.array([.0,.07+.03j,-.05j]); w=np.array([.0,-.08j,.07+.02j]);H=np.zeros((3,3),complex);H[1:,0]=v[1:];H[0,1:]=w[1:]
+    R=rng.normal(size=(3,3))+1j*rng.normal(size=(3,3));R[0,0]=0;S=J[1:,1:];line=np.linalg.inv(np.eye(2)-S)
+    # Standard eigenbasis, separately finite differenced; no fitter for either edge.
+    def proj(t):
+        ev,vec=np.linalg.eig(J+t*H); idx=np.argmax(abs(ev));return vec[:,idx:idx+1]@np.linalg.inv(vec)[idx:idx+1,:],ev[idx]
+    t=1e-4;P,z=proj(t);Pneg,_=proj(-t);first=(np.trace(P@R)-np.trace(Pneg@R))/(2*t)
+    expected=(w[1:]@line@R[1:,0])+(R[0,1:]@line@v[1:]);need(abs(first-expected)<1e-8,'two-sided derivative of calibrated scalar')
+    F=J+t*H; seq=[R,rng.normal(size=(3,3))+1j*rng.normal(size=(3,3))]; g=[28,33];acc=np.eye(3)
+    for X,p in zip(seq,g):acc=X@np.linalg.matrix_power(F/z,p)@acc
+    v0=np.trace(acc);v1=np.prod([np.trace(P@X) for X in seq]); need(abs(v0-v1)<1e-8,'gapped nonnormal calibrated trace factorization')
+    need(abs(first-(w[1:]@line@R[1:,0]))>1e-7,'discarding one derivative block fails')
+# Fully rational outward budgets; no floating exponential, log or square root
+# is evaluated. For 33..35, 120 < log(N+2) < 160 (coarse integer bounds).
+for n,tv,cap in [(33,Fraction(3,10**21),Fraction(2,10**10)),(34,Fraction(6,10**15),Fraction(3,10**7)),(35,Fraction(15,10**9),Fraction(5,10**4))]:
+    N=41**n; s=Fraction(N,10**80); nu=Fraction(6603188,4000**2); clock=Fraction(7*N,4)
+    K=ceil(6*nu*clock*s*s+160); gap=4000*(K+1)*160+1
+    pbad=2*Fraction(46,100)**121+Fraction(K*K*(2*gap+1),1)/Fraction(5*N,4)
+    x=832000*clock*s**3+2*10**9*K*s; y=832000*clock*s**3; eps=Fraction(1,N*N)
+    need(x<1 and gap<N and (1+eps)*(pbad+tv)>0,'outward small-parameter domains')
+    rest=cap-(x/(1-x)+Fraction(1,N**5)/(1-y))-eps-pbad
+    need(rest>0 and rest*rest>(1+eps)*(pbad+tv),'all-clock literal Hilbert distance upper')
+print(json.dumps({'status':'PASS','checks':dict(counts),'wrong_one_sided_marked_traces':one_sided,'native_marked_traces':replayed,'scope':'Signed finite physical matrix convention, and separately synthetic nonnormal rank-one kernel (not a full physical transfer proof).'},indent=2,sort_keys=True))
