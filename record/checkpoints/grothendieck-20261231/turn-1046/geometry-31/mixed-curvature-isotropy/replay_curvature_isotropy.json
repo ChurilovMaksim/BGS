@@ -1,0 +1,33 @@
+{
+  "checks": {
+    "Bell_reshuffle": 3,
+    "all_traceless_flags": 3,
+    "crossed_invariant": 3,
+    "curvature_purity_lower_bound": 24,
+    "isotropic_HS_covariance": 3
+  },
+  "crossed_fixture": [
+    {
+      "N": 2,
+      "crossed_purity_HS": 0.7637626158259736,
+      "same_sign_purity_HS": 0.7637626158259736
+    },
+    {
+      "N": 3,
+      "crossed_purity_HS": 0.8897565210026092,
+      "same_sign_purity_HS": 0.40824829046386285
+    },
+    {
+      "N": 4,
+      "crossed_purity_HS": 0.9376388786023466,
+      "same_sign_purity_HS": 0.28136571693556883
+    }
+  ],
+  "maximum_errors": {
+    "Bell_reshuffle": 4.479753343713803e-16,
+    "all_traceless_flags": 7.601177430610147e-17,
+    "crossed_invariant": 1.9999876860825875e-16,
+    "isotropic_HS_covariance": 2.2117554247121401e-16
+  },
+  "scope": "finite isotropic fixture and conditional bound, NOT actual curvature covariance evidence; crossed invariant requires independent inner-gap exclusion"
+}
