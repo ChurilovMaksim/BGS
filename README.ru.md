@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2562 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2625.**
-Доказано в заявленном объёме: 2491; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**2566 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2629.**
+Доказано в заявленном объёме: 2495; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,10 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-2629](mathematics/fixed-map/registration_trace_2629.md) | Actual sharp monitored matched-unoriented dephasing gap and sparse dates | proved |
+| [BGS-TRACE-2628](mathematics/fixed-map/registration_trace_2628.md) | Actual cyclic center-Kraus matched-unoriented parity sector | proved |
+| [BGS-TRACE-2627](mathematics/fixed-map/registration_trace_2627.md) | Polynomial native relative-character transfer block envelope | proved |
+| [BGS-TRACE-2626](mathematics/fixed-map/registration_trace_2626.md) | Actual global adjoint Weyl IPR power and center Kraus purity | proved |
 | [BGS-TRACE-2625](mathematics/fixed-map/registration_trace_2625.md) | Exact true signed similarity metric and every-date bilateral native holonomy/curvature deflation | proved |
 | [BGS-TRACE-2624](mathematics/fixed-map/registration_trace_2624.md) | Uniform microscopic heat comparison under relative anisotropic Hermitian covariance by root-averaged Laplace tests and central Casimir | proved |
 | [BGS-TRACE-2623](mathematics/fixed-map/registration_trace_2623.md) | Entropy-shifted orthogonal quantum Koopman normal form, exact effective frame rank and sparse structural transitions | proved |
@@ -140,10 +144,6 @@ $$
 | [BGS-TRACE-2616](mathematics/fixed-map/registration_trace_2616.md) | Uniform time analyticity and one-ratio-only exact positive-time retrospective injectivity for the microscopic central Lévy flow | proved |
 | [BGS-TRACE-2615](mathematics/fixed-map/registration_trace_2615.md) | Full strongly weak-continuous fixed-microscopic Lévy semigroup on all stationary finite-mean laws and full late/joint sine-mixture relaxation via invariant escaped tags | proved |
 | [BGS-TRACE-2614](mathematics/fixed-map/registration_trace_2614.md) | Exact central cot-level microscopic Lévy flow, real-shift resolvent and pointwise scalar sine-mixture relaxation with extended raw low-band slope conservation | proved |
-| [BGS-TRACE-2613](mathematics/fixed-map/registration_trace_2613.md) | Exact signed compact complementary-clock localization of the complete microscopic Lévy equation for every original finite spectrum | proved |
-| [BGS-TRACE-2612](mathematics/fixed-map/registration_trace_2612.md) | Gauge-free cot-level generator on arbitrary realizable rooted laws and exact complete two-hole harmonic mean stationary scalar and pair characterization | proved |
-| [BGS-TRACE-2611](mathematics/fixed-map/registration_trace_2611.md) | Stationarity under a single commuting finite phase probability mixture accumulating at identity forces the full unit-density weak Sine2 law | proved |
-| [BGS-TRACE-2610](mathematics/fixed-map/registration_trace_2610.md) | Uniform compact-gauge rank-one Trotter comparison and a new conditional full Sine2 characterization, with exact stationary pair and thinning consequences | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

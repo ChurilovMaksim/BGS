@@ -407,6 +407,7 @@ def audit_recent_frontier(claims: dict[str, dict]) -> None:
     groth_pauli_2621_numbers = None
     groth_pole_entropy_2622_numbers = None
     groth_heat_metric_2624_numbers = None
+    groth_kraus_parity_2626_numbers = None
     neumann_aperture_2565_numbers = None
     groth_fixed_echo_heat_numbers = None
     groth_retrospective_numbers = None
@@ -1000,6 +1001,12 @@ def audit_recent_frontier(claims: dict[str, dict]) -> None:
                 groth_heat_metric_2624_numbers=winding_w6_anchors(ROOT,'manuscript/unified_sections/grothendieck_stationary_pole_entropy_2622_2623.tex','manuscript/unified_sections/grothendieck_anisotropic_heat_true_metric_2624_2625.tex')
             if 'manuscript/unified_sections/grothendieck_anisotropic_heat_true_metric_2624_2625.tex' not in row['manuscript'] or i not in groth_heat_metric_2624_numbers:
                 fail(f'{cid}: anisotropic heat / true metric chapter lacks its own inline anchor')
+            continue
+        if i in (2626, 2627, 2628, 2629):
+            if groth_kraus_parity_2626_numbers is None:
+                groth_kraus_parity_2626_numbers=winding_w6_anchors(ROOT,'manuscript/unified_sections/grothendieck_anisotropic_heat_true_metric_2624_2625.tex','manuscript/unified_sections/grothendieck_native_kraus_parity_2626_2629.tex')
+            if 'manuscript/unified_sections/grothendieck_native_kraus_parity_2626_2629.tex' not in row['manuscript'] or i not in groth_kraus_parity_2626_numbers:
+                fail(f'{cid}: native Kraus parity chapter lacks its own inline anchor')
             continue
         if i >= FRONTIER_START and (FRONTIER_TEX not in row["manuscript"] or i not in numbers):
             fail(f"{cid}: proved recent frontier claim lacks an inline manuscript anchor")

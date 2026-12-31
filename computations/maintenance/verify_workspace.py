@@ -254,6 +254,7 @@ HILBERT_STANDALONE_CHECKS = frozenset({
 # Keep this explicit: other top-level programs may be library fragments or heavy
 # generators and must not enter default CI solely from lexical heuristics.
 REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
+    'verify_groth_native_kraus_parity',
     'verify_groth_true_metric_neutral_heat',
     'verify_groth_stationary_pole_entropy_pvm',
     'verify_groth_fermionic_pauli_saturation',

@@ -1,0 +1,27 @@
+{
+  "scope": "Wrong relative cross phase and literal cubic component intentionally rejected",
+  "results": [
+    {
+      "name": "wrong-relative-cross-phase",
+      "original_sha256": "52787ca1a87399d029dcda47d176d4a44339746dcb926e26778ddcae8b5e1f84",
+      "mutant_sha256": "378d2481b77ba0af7cfd4ae65f85c0ffd09549dbcb9593a5b6781145265d32c9",
+      "returncode": 1,
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/2405303300ef/kraus-integration/tmpbhjafyoj/wrong-relative-cross-phase.py\", line 69, in <module>\n    require(err<2e-11,'exact relative cross block')\n  File \"/workspace/scratch/2405303300ef/kraus-integration/tmpbhjafyoj/wrong-relative-cross-phase.py\", line 7, in require\n    if not c: raise RuntimeError(label)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: exact relative cross block\n",
+      "change": {
+        "old": "eps(g,r)/n",
+        "new": "-eps(g,r)/n"
+      }
+    },
+    {
+      "name": "wrong-displacement-coefficient",
+      "original_sha256": "52787ca1a87399d029dcda47d176d4a44339746dcb926e26778ddcae8b5e1f84",
+      "mutant_sha256": "7b6edb5a2a167e8a5fb29b6f481dd26243fd69a1ca278bbfdf6c7600cdb2d636",
+      "returncode": 1,
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/2405303300ef/kraus-integration/tmpbhjafyoj/wrong-displacement-coefficient.py\", line 127, in <module>\n    require(sp.simplify(value-target)==0,'literal cubic displacement determinant')\n  File \"/workspace/scratch/2405303300ef/kraus-integration/tmpbhjafyoj/wrong-displacement-coefficient.py\", line 7, in require\n    if not c: raise RuntimeError(label)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: literal cubic displacement determinant\n",
+      "change": {
+        "old": "-147*I/32000000",
+        "new": "147*I/32000000"
+      }
+    }
+  ]
+}

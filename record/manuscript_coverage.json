@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "5a418eb508423445ca8233785d18fb352179341e2f87005c5005508087b26261",
+  "registry_sha256": "6e17afb6f0996d1b9ff562f65539b0cf6fcb0499dd465384f1f29224b0a221c5",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -154,6 +154,7 @@
     "manuscript/unified_sections/grothendieck_fermionic_pauli_saturation_2621.tex",
     "manuscript/unified_sections/grothendieck_stationary_pole_entropy_2622_2623.tex",
     "manuscript/unified_sections/grothendieck_anisotropic_heat_true_metric_2624_2625.tex",
+    "manuscript/unified_sections/grothendieck_native_kraus_parity_2626_2629.tex",
     "manuscript/unified_sections/november_fixed_map_continuation.tex",
     "manuscript/unified_sections/fixed_map_symmetry_crossover_coercivity.tex",
     "manuscript/unified_sections/actual_path_theorems.tex",
@@ -221,15 +222,15 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 2562,
-    "claim_sources": 2321,
-    "claims_with_prose_locator": 2423,
+    "claims": 2566,
+    "claim_sources": 2325,
+    "claims_with_prose_locator": 2427,
     "claims_with_primary_source_breadcrumb": 747,
     "claims_with_editorial_locator": 56,
-    "claims_with_either_locator": 2562,
+    "claims_with_either_locator": 2566,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 3736,
-    "topic_paths_without_direct_registered_claim": 1426
+    "maintained_topic_paths": 3744,
+    "topic_paths_without_direct_registered_claim": 1430
   },
   "claims": [
     {
@@ -119874,6 +119875,183 @@
       ],
       "registered_boundary": "General discounted all-horizon observability-to-Lyapunov algebra applied to the literal compressive native K; true local-log metric and all-H broad penalty, exact signed similarity, bilateral factors and Schatten heat bound. Normalized curvature and conjugate penalty at alpha in (eta,1/2) has diverging true cumulative strength N^(1−2alpha)/polylog, removing previous insertion exponent restriction. No o(N) collective heat trace, signed parity gain, J2/Half/Sine2.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2626",
+      "state": "proved",
+      "title": "Actual global adjoint Weyl IPR power and center Kraus purity",
+      "source": "mathematics/fixed-map/registration_trace_2626.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_native_kraus_parity_2626_2629.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_native_kraus_parity_2626_2629.tex",
+          "line": 6
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1027",
+        "BGS-TRACE-1035"
+      ],
+      "external_dependencies": [
+        "EXT-VDD-MILLER-1996-OMINIMAL-UNIFORM-FIBERS"
+      ],
+      "evidence": [
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/MANIFEST.json",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/finite_replay.json",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/canonical_render.json",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/README.md",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/verifier_adaptations.json",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/adverse_replay.json",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/strict-pdf.json",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/originals/KrausParityFinite.log.txt",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/originals/check_kraus_parity_native.log.txt",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/originals/check_kraus_parity_native.py.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_groth_native_kraus_parity.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/KrausParityFinite.lean"
+      ],
+      "registered_boundary": "Literal analytic small-time WKB, invariant rails, true joint Hessian projection density and discrete fourth-moment shear give global adjoint Weyl entry fourth sum O(N^(1-d)) and actual center Kraus Gamma=O(N^(-1-d)); not individual coefficient IPR alone. No complete signed Half.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2627",
+      "state": "proved",
+      "title": "Polynomial native relative-character transfer block envelope",
+      "source": "mathematics/fixed-map/registration_trace_2627.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_native_kraus_parity_2626_2629.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_native_kraus_parity_2626_2629.tex",
+          "line": 91
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2049",
+        "BGS-TRACE-2052"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/MANIFEST.json",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/finite_replay.json",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/canonical_render.json",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/README.md",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/verifier_adaptations.json",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/adverse_replay.json",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/strict-pdf.json",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/originals/KrausParityFinite.log.txt",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/originals/check_kraus_parity_native.log.txt",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/originals/check_kraus_parity_native.py.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_groth_native_kraus_parity.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/KrausParityFinite.lean"
+      ],
+      "registered_boundary": "Actual two independent complex displacement Fourier columns, macro chord and sublinear scaled Egorov establish polynomial block envelope in centered 2a and inverse on the tower; no broad or cross-calendar full signed trace.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2628",
+      "state": "proved",
+      "title": "Actual cyclic center-Kraus matched-unoriented parity sector",
+      "source": "mathematics/fixed-map/registration_trace_2628.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_native_kraus_parity_2626_2629.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_native_kraus_parity_2626_2629.tex",
+          "line": 171
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1027",
+        "BGS-TRACE-1079",
+        "BGS-TRACE-2052",
+        "BGS-TRACE-2626",
+        "BGS-TRACE-2627"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/MANIFEST.json",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/finite_replay.json",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/canonical_render.json",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/README.md",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/verifier_adaptations.json",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/adverse_replay.json",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/strict-pdf.json",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/originals/KrausParityFinite.log.txt",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/originals/check_kraus_parity_native.log.txt",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/originals/check_kraus_parity_native.py.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_groth_native_kraus_parity.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/KrausParityFinite.lean"
+      ],
+      "registered_boundary": "Actual cyclic trace-Kraus weights, exact run Fourier and short-active cluster control give selected uncompressed positive matched-unoriented sector 2 cosh(m/N) on 41 tower. The earlier conditional stages are preserved, final Section 6 resolves short runs. Coherent cross d≠±e and original sharp signed trace remain open.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2629",
+      "state": "proved",
+      "title": "Actual sharp monitored matched-unoriented dephasing gap and sparse dates",
+      "source": "mathematics/fixed-map/registration_trace_2629.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_native_kraus_parity_2626_2629.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_native_kraus_parity_2626_2629.tex",
+          "line": 280
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1027",
+        "BGS-TRACE-1974",
+        "BGS-TRACE-2052",
+        "BGS-TRACE-2626",
+        "BGS-TRACE-2627",
+        "BGS-TRACE-2628"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/MANIFEST.json",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/finite_replay.json",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/canonical_render.json",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/README.md",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/verifier_adaptations.json",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/adverse_replay.json",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/strict-pdf.json",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/originals/KrausParityFinite.log.txt",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/originals/check_kraus_parity_native.log.txt",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/originals/check_kraus_parity_native.py.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_groth_native_kraus_parity.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/KrausParityFinite.lean"
+      ],
+      "registered_boundary": "Exact sharp original aperture retained: selected L_P=E_P+F_P−Z_P signed trace tends1; arbitrary ≥C logN marked dates, all others original K, also tend1; interpolation epsilon N/logN→infinity. Full unmarked original K, signed cross and J2/Sine2 OPEN.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -129658,6 +129836,13 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/native_global_adjoint_weyl_ipr_power_and_center_kraus_purity.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_global_band_single_probe_fluctuation_classification.md",
       "topics": [
         "fixed-map"
@@ -132010,6 +132195,13 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/native_parity_boolean_relative_kraus_long_run_bridge.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_partial_memory_exact_chaos_spectrum.md",
       "topics": [
         "fixed-map"
@@ -132313,6 +132505,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1276"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_polynomial_relative_character_block_envelope.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_polynomial_slope_space_time_poisson.md",
@@ -133628,6 +133827,13 @@
     },
     {
       "source": "mathematics/fixed-map/native_sharp_hard_bare_register_resolution.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_sharp_monitored_matched_unoriented_dephasing_gap.md",
       "topics": [
         "fixed-map"
       ],
@@ -148606,6 +148812,42 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-2625"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2626.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2626"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2627.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2627"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2628.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2628"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2629.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2629"
       ]
     },
     {

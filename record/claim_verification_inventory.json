@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "cbdb3af108f29e760e310714fc8f65d43938d343",
+  "source_blob_sha": "c81abc6b1f600967dae7d5cae0979b1d46bed284",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -103978,6 +103978,178 @@
       ],
       "receipt_counts": {
         "evidence": 11,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261231"
+    },
+    {
+      "id": "BGS-TRACE-2626",
+      "title": "Actual global adjoint Weyl IPR power and center Kraus purity",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Literal analytic small-time WKB, invariant rails, true joint Hessian projection density and discrete fourth-moment shear give global adjoint Weyl entry fourth sum O(N^(1-d)) and actual center Kraus Gamma=O(N^(-1-d)); not individual coefficient IPR alone. No complete signed Half.",
+      "evidence": [
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/MANIFEST.json",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/finite_replay.json",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/canonical_render.json",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/README.md",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/verifier_adaptations.json",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/adverse_replay.json",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/strict-pdf.json",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/originals/KrausParityFinite.log.txt",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/originals/check_kraus_parity_native.log.txt",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/originals/check_kraus_parity_native.py.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_groth_native_kraus_parity.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/KrausParityFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 10,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261231"
+    },
+    {
+      "id": "BGS-TRACE-2627",
+      "title": "Polynomial native relative-character transfer block envelope",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Actual two independent complex displacement Fourier columns, macro chord and sublinear scaled Egorov establish polynomial block envelope in centered 2a and inverse on the tower; no broad or cross-calendar full signed trace.",
+      "evidence": [
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/MANIFEST.json",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/finite_replay.json",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/canonical_render.json",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/README.md",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/verifier_adaptations.json",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/adverse_replay.json",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/strict-pdf.json",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/originals/KrausParityFinite.log.txt",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/originals/check_kraus_parity_native.log.txt",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/originals/check_kraus_parity_native.py.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_groth_native_kraus_parity.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/KrausParityFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 10,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261231"
+    },
+    {
+      "id": "BGS-TRACE-2628",
+      "title": "Actual cyclic center-Kraus matched-unoriented parity sector",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Actual cyclic trace-Kraus weights, exact run Fourier and short-active cluster control give selected uncompressed positive matched-unoriented sector 2 cosh(m/N) on 41 tower. The earlier conditional stages are preserved, final Section 6 resolves short runs. Coherent cross d≠±e and original sharp signed trace remain open.",
+      "evidence": [
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/MANIFEST.json",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/finite_replay.json",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/canonical_render.json",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/README.md",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/verifier_adaptations.json",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/adverse_replay.json",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/strict-pdf.json",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/originals/KrausParityFinite.log.txt",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/originals/check_kraus_parity_native.log.txt",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/originals/check_kraus_parity_native.py.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_groth_native_kraus_parity.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/KrausParityFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 10,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261231"
+    },
+    {
+      "id": "BGS-TRACE-2629",
+      "title": "Actual sharp monitored matched-unoriented dephasing gap and sparse dates",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Exact sharp original aperture retained: selected L_P=E_P+F_P−Z_P signed trace tends1; arbitrary ≥C logN marked dates, all others original K, also tend1; interpolation epsilon N/logN→infinity. Full unmarked original K, signed cross and J2/Sine2 OPEN.",
+      "evidence": [
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/MANIFEST.json",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/finite_replay.json",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/canonical_render.json",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/README.md",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/verifier_adaptations.json",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/adverse_replay.json",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/strict-pdf.json",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/originals/KrausParityFinite.log.txt",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/originals/check_kraus_parity_native.log.txt",
+        "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/originals/check_kraus_parity_native.py.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_groth_native_kraus_parity.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/KrausParityFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 10,
         "verifiers": 1,
         "formalization": 1
       },

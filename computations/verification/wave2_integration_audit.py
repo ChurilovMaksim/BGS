@@ -178,6 +178,7 @@ def check_external_epoch(root, epoch):
     allowed.add('EXT-FAURE-TSUJII-2013-FIXED-MODE')
     allowed.add('EXT-LIU-2026-COMMON-RANK-TWO-SCALAR-COMPRESSION')
     allowed.add('EXT-DHLM-2021-SINE-BETA-CANONICAL-DLR')
+    allowed.add('EXT-VDD-MILLER-1996-OMINIMAL-UNIFORM-FIBERS')
     allowed.add('EXT-KATORI-TANEMURA-2009-EXTENDED-SINE-KERNEL')
     allowed.add('EXT-BORODIN-2009-EYNARD-MEHTA-MEASURE')
     allowed.add('EXT-BORODIN-RAINS-2005-EYNARD-MEHTA-FINITE')
@@ -195,6 +196,10 @@ def check_external_epoch(root, epoch):
         rec={name:value for name,value in active[key].items() if name!='metadata_audit'}
         raw=json.dumps(rec,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode('utf-8')
         require(hashlib.sha256(raw).hexdigest()==wanted,'newly admitted secular-law contract differs: '+key)
+    # New restricted-analytic uniform fiber contract: exact mathematical fields pinned.
+    rec={name:value for name,value in active['EXT-VDD-MILLER-1996-OMINIMAL-UNIFORM-FIBERS'].items() if name!='metadata_audit'}
+    raw=json.dumps(rec,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode('utf-8')
+    require(hashlib.sha256(raw).hexdigest()=='e43ddaa9aba919fb50c023f9b5ce8f81484f817f3979028cc91261020807148e','newly admitted uniform fiber contract differs: EXT-VDD-MILLER-1996-OMINIMAL-UNIFORM-FIBERS')
     # Pin the complete newly admitted theorem application contracts, not only their IDs.
     # The mutable cache pointer is provenance, as for the historical contracts.
     for key, wanted in {

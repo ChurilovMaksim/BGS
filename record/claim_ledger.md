@@ -1,5 +1,16 @@
 # Claim ledger
 
+## 2026-12-31: Native adjoint Weyl fourth moment and true parity sector
+
+**BGS-TRACE-2626 (proved at stated scope):** [Actual global adjoint Weyl IPR power and center Kraus purity](../mathematics/fixed-map/registration_trace_2626.md). Literal analytic small-time WKB, invariant rails, true joint Hessian projection density and discrete fourth-moment shear give global adjoint Weyl entry fourth sum O(N^(1-d)) and actual center Kraus Gamma=O(N^(-1-d)); not individual coefficient IPR alone. No complete signed Half.
+
+**BGS-TRACE-2627 (proved at stated scope):** [Polynomial native relative-character transfer block envelope](../mathematics/fixed-map/registration_trace_2627.md). Actual two independent complex displacement Fourier columns, macro chord and sublinear scaled Egorov establish polynomial block envelope in centered 2a and inverse on the tower; no broad or cross-calendar full signed trace.
+
+**BGS-TRACE-2628 (proved at stated scope):** [Actual cyclic center-Kraus matched-unoriented parity sector](../mathematics/fixed-map/registration_trace_2628.md). Actual cyclic trace-Kraus weights, exact run Fourier and short-active cluster control give selected uncompressed positive matched-unoriented sector 2 cosh(m/N) on 41 tower. The earlier conditional stages are preserved, final Section 6 resolves short runs. Coherent cross d≠±e and original sharp signed trace remain open.
+
+**BGS-TRACE-2629 (proved at stated scope):** [Actual sharp monitored matched-unoriented dephasing gap and sparse dates](../mathematics/fixed-map/registration_trace_2629.md). Exact sharp original aperture retained: selected L_P=E_P+F_P−Z_P signed trace tends1; arbitrary ≥C logN marked dates, all others original K, also tend1; interpolation epsilon N/logN→infinity. Full unmarked original K, signed cross and J2/Sine2 OPEN.
+
+
 ## 2026-12-31: Anisotropic microscopic heat and true signed metric
 
 **BGS-TRACE-2624 (proved at stated scope):** [Uniform microscopic heat comparison under relative anisotropic Hermitian covariance by root-averaged Laplace tests and central Casimir](../mathematics/fixed-map/registration_trace_2624.md). General finite unitary microscopic heat comparison: fixed relative constant covariance delta=o(1/log N), or integrated deterministic schedule analogue, gives same limiting weak common-origin Laplace/positive ratio laws, no count UI or eigenangle simplicity. No actual stationary or heated Sine2 premise inferred; traceless quotient suffices.
