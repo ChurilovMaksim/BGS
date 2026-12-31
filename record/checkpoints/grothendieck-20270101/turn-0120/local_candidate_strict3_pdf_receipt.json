@@ -1,0 +1,48 @@
+{
+  "scope": "local strict PDF build, source rehash; no hosted verification or proof claim",
+  "status": "PASS",
+  "pages": 6703,
+  "pdf_sha256": "3006a6bad815bb69e59b6d7f9d9ca77e26217349163a8acc3b960ff556adc95d",
+  "source_count": 219,
+  "sources_unchanged": true,
+  "manifest_sha256": "ee04ca94335affd071ac3682292408fc8ee10e7bfd79cfedb8993e7f7b083aba",
+  "passes": [
+    {
+      "command": [
+        "/usr/bin/pdflatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-output-directory=/workspace/scratch/2405303300ef/holonomy-integration/strict3",
+        "BGS_unified.tex"
+      ],
+      "returncode": 0,
+      "log": "pass-1.log",
+      "sha256": "0d9848f274865c5def4ec152bfc52dd16acacfcc5a5b2c09da26c9e6f9c6f894"
+    },
+    {
+      "command": [
+        "/usr/bin/pdflatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-output-directory=/workspace/scratch/2405303300ef/holonomy-integration/strict3",
+        "BGS_unified.tex"
+      ],
+      "returncode": 0,
+      "log": "pass-2.log",
+      "sha256": "e06c937b0add1a3d7b27807644415420f61f9ff19f642d1b7e4b4cf7e6811d0e"
+    },
+    {
+      "command": [
+        "/usr/bin/pdflatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-output-directory=/workspace/scratch/2405303300ef/holonomy-integration/strict3",
+        "BGS_unified.tex"
+      ],
+      "returncode": 0,
+      "log": "pass-3.log",
+      "sha256": "19c45571a74eee1d4e45f66e9dc9981f25da04323dedb698c39ee84b5f56e2a4"
+    }
+  ],
+  "initial_failure": "Unsupported combining accent in presentation corrected through renderer literal glyph mapping; exact original source and math AST unchanged. Added blank lines around exact headings only; final strict build fresh."
+}
