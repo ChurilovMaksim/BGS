@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2557 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2620.**
-Доказано в заявленном объёме: 2486; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**2558 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2621.**
+Доказано в заявленном объёме: 2487; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,7 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-2621](mathematics/fixed-map/registration_trace_2621.md) | Dimension-free fermionic particle-hole comparison, local total-variation universality and sharp kinetic Fisher saturation | proved |
 | [BGS-TRACE-2620](mathematics/fixed-map/registration_trace_2620.md) | Actual deep soft core in sharp native aperture, opposite-sign flux, exact chiral index boundary and genuine growing short signed soft-block replacement | proved |
 | [BGS-TRACE-2619](mathematics/fixed-map/registration_trace_2619.md) | Actual static half-clock spectral near-mode count, true Frobenius survival and no-cost signed insertion of the genuine mixed holonomy walk | proved |
 | [BGS-TRACE-2618](mathematics/fixed-map/registration_trace_2618.md) | Exact sharp native nonlinear broad difference localization and summed noncommutative real-logarithm hyperbolic defect over true Heisenberg trajectories | proved |
@@ -143,7 +144,6 @@ $$
 | [BGS-TRACE-2608](mathematics/fixed-map/registration_trace_2608.md) | Exact preservation of the complete ergodic-intensity distribution and full large-fixed microscopic Dyson relaxation to the corresponding sine mixture | proved |
 | [BGS-TRACE-2607](mathematics/fixed-map/registration_trace_2607.md) | Full large fixed microscopic circular Dyson heat relaxation to Sine2 at unit component density | proved |
 | [BGS-TRACE-2606](mathematics/fixed-map/registration_trace_2606.md) | Rooted fixed microscopic Dyson heat preserves every initial intensity and propagates same-order count uniform integrability | proved |
-| [BGS-TRACE-2605](mathematics/fixed-map/registration_trace_2605.md) | Sharp zero-frequency compressibility separates ergodic density mixing from every hidden local-pair diffraction defect | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

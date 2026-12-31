@@ -1807,3 +1807,5 @@ import Bgs.SpectralLogSurvivalFinite
 import Bgs.StaticHalfClockRankFinite
 import Bgs.HsSignedInsertionFinite
 import Bgs.AntiSwapFluxFinite
+import Bgs.PauliSaturationFinite
+import Bgs.PauliTVKineticFinite

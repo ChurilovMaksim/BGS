@@ -1,5 +1,7 @@
 # BGS research brief
 
+General arbitrary correlated mixed fermionic states: noncommuting local Laplace and total-variation comparison from only one-body outside-particle and internal-hole costs, near-filled plane-wave sea gives common-origin local Sine2 in total variation. Hard band gives all local moments. Sharp kinetic excitation cost and relative Fisher saturation imply weak/local-TV and compact pair and third moments; higher moments can fail by rare external packets. Globally shrinking matching of a deterministic spectrum cannot realize such a near-ground state. No construction for the frozen BGS spectral law or proof of J2/Half.
+
 Four independently reviewed coherent native half-clock prerequisite and insertion results: exact relative holonomy/fast winding access, broad nonlinear first-exit and true log survival, true static HS signed insertion, and actual soft core/chiral index/short-block replacement. Literal original signed central residual and all-odd microscopic Sine2 and J2 remain open.
 
 Three independently reviewed universal auxiliary Lévy dynamics results: exact scalar real-shift resolvent/pointwise relaxation and raw slope invariance, full weak arbitrary-density semigroup and late/joint sine-mixture characterization, and exact scalar-only retrospective injectivity. Actual literal all-odd unperturbed microscopic Sine2 and J2 remain open.
