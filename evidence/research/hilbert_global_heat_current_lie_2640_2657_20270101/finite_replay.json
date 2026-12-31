@@ -1,0 +1,585 @@
+{
+  "scope": "independent local execution of maintained finite verifiers and bounded Lean modules; not native asymptotic formalization or hosted CI",
+  "python": 20,
+  "lean": 13,
+  "results": [
+    {
+      "kind": "python",
+      "path": "computations/verification/verify_curvature_branching.py",
+      "source_sha256": "898328c0c9f91be2f5d0c51043aa49e483088b1c5b9b9bad5d8440b7b61105c2",
+      "exit": 0,
+      "stdout_sha256": "eef528e02cd2bc75bc9856ce9613539955884bca75472614631a31198df4f534",
+      "seconds": 1.3407808510000905,
+      "optimized": [
+        {
+          "flag": "-O",
+          "exit": 1,
+          "sha256": "fd1fab1c8cc1ae40dc16331cce0dd6ba8149d70b1ccca85cc602762a1c4a7655"
+        },
+        {
+          "flag": "-OO",
+          "exit": 1,
+          "sha256": "fd1fab1c8cc1ae40dc16331cce0dd6ba8149d70b1ccca85cc602762a1c4a7655"
+        }
+      ],
+      "expected_sha256": "eef528e02cd2bc75bc9856ce9613539955884bca75472614631a31198df4f534",
+      "comparison": "byte_exact",
+      "status": "PASS"
+    },
+    {
+      "kind": "python",
+      "path": "computations/verification/verify_cut_orbit_two_share.py",
+      "source_sha256": "928b2e46ce62c18c8773793a7cd3c1c8dd98a09f77bb8931fb78729d4120fb21",
+      "exit": 0,
+      "stdout_sha256": "745fb800879b44e055067eb9096abf098c60f8893eebf2ef8ddbbfe814762b8a",
+      "seconds": 1.029349278999689,
+      "optimized": [
+        {
+          "flag": "-O",
+          "exit": 1,
+          "sha256": "a0fcc72cdc10ebd59d91c28f982f2634e868e69049f6a4c3d834a9818b4b7d34"
+        },
+        {
+          "flag": "-OO",
+          "exit": 1,
+          "sha256": "a0fcc72cdc10ebd59d91c28f982f2634e868e69049f6a4c3d834a9818b4b7d34"
+        }
+      ],
+      "expected_sha256": "745fb800879b44e055067eb9096abf098c60f8893eebf2ef8ddbbfe814762b8a",
+      "comparison": "byte_exact",
+      "status": "PASS"
+    },
+    {
+      "kind": "python",
+      "path": "computations/verification/verify_cut_partial_transpose.py",
+      "source_sha256": "d6c2110b698191efba82ea2e750abeba4b0c5f4a2cd826bf15a99ada428cf7fa",
+      "exit": 0,
+      "stdout_sha256": "aea13f9df643edbfadc5a78fb82688fb5cea5b76077733954b96cd739f2aa8ee",
+      "seconds": 1.4225668540002516,
+      "optimized": [
+        {
+          "flag": "-O",
+          "exit": 1,
+          "sha256": "37949caf19a7fcad97782d3eb943067345ab3eaa323870a26928b7bcfa60a6f9"
+        },
+        {
+          "flag": "-OO",
+          "exit": 1,
+          "sha256": "37949caf19a7fcad97782d3eb943067345ab3eaa323870a26928b7bcfa60a6f9"
+        }
+      ],
+      "expected_sha256": "aea13f9df643edbfadc5a78fb82688fb5cea5b76077733954b96cd739f2aa8ee",
+      "comparison": "byte_exact",
+      "status": "PASS"
+    },
+    {
+      "kind": "python",
+      "path": "computations/verification/verify_delayed_reader_independent.py",
+      "source_sha256": "87f405c39e879a9e6baba65c14b39fb6c6d90feca1554f0babf0dd93abc85dce",
+      "exit": 0,
+      "stdout_sha256": "fa4714e1ea2729244490672032af730a1877726167a0be8d975e857d30d190c9",
+      "seconds": 6.2179261779992885,
+      "optimized": [
+        {
+          "flag": "-O",
+          "exit": 1,
+          "sha256": "40a73c367cc05409db18d1d346bdb2d0237a3a87538458311d72adcf590cc7ae"
+        },
+        {
+          "flag": "-OO",
+          "exit": 1,
+          "sha256": "40a73c367cc05409db18d1d346bdb2d0237a3a87538458311d72adcf590cc7ae"
+        }
+      ],
+      "expected_sha256": "fa4714e1ea2729244490672032af730a1877726167a0be8d975e857d30d190c9",
+      "comparison": "byte_exact",
+      "status": "PASS"
+    },
+    {
+      "kind": "python",
+      "path": "computations/verification/verify_exact_native_prefix_adversarial.py",
+      "source_sha256": "f7544e06b49d981c137cfe68aff26c5edde752850c992afe59769a15cb70ea79",
+      "exit": 0,
+      "stdout_sha256": "be2c568f3d2d0399e85670e6ab438f405870cb4613b0c4a45f479fb01cd17a09",
+      "seconds": 1.870694719000312,
+      "optimized": [
+        {
+          "flag": "-O",
+          "exit": 1,
+          "sha256": "bdd6d1c2b4c3cb4d65fb993c13ee63c27ad32fa9902236b3e7600cb893d71dac"
+        },
+        {
+          "flag": "-OO",
+          "exit": 1,
+          "sha256": "bdd6d1c2b4c3cb4d65fb993c13ee63c27ad32fa9902236b3e7600cb893d71dac"
+        }
+      ],
+      "expected_sha256": "be2c568f3d2d0399e85670e6ab438f405870cb4613b0c4a45f479fb01cd17a09",
+      "comparison": "byte_exact",
+      "status": "PASS"
+    },
+    {
+      "kind": "python",
+      "path": "computations/verification/verify_global_tv_clock_threshold.py",
+      "source_sha256": "2bfc3cb655571da34909b0350d1ffe8fb3d8f15aa905f2fa18f2aaf0248ec1d8",
+      "exit": 0,
+      "stdout_sha256": "dc74bb210625b23a27d1fbd13f896db51a62d09004a22739c0266987bb2ce235",
+      "seconds": 0.7163664640002025,
+      "optimized": [
+        {
+          "flag": "-O",
+          "exit": 1,
+          "sha256": "fb8e874d2a4f3438209feabbf1937cbc144ddeb03cf0ee2d176a5e5b59241146"
+        },
+        {
+          "flag": "-OO",
+          "exit": 1,
+          "sha256": "fb8e874d2a4f3438209feabbf1937cbc144ddeb03cf0ee2d176a5e5b59241146"
+        }
+      ],
+      "expected_sha256": "dc74bb210625b23a27d1fbd13f896db51a62d09004a22739c0266987bb2ce235",
+      "comparison": "byte_exact",
+      "status": "PASS"
+    },
+    {
+      "kind": "python",
+      "path": "computations/verification/verify_global_tv_heat_independent.py",
+      "source_sha256": "edea8250d3345ff2fe0b57271be44fe1729d4f8267de413e5661958f4b0c1159",
+      "exit": 0,
+      "stdout_sha256": "87f43c845a39917b45df6303e415488049d5a120d340f2f5841c6ea15e44f509",
+      "seconds": 10.909633014000065,
+      "optimized": [
+        {
+          "flag": "-O",
+          "exit": 1,
+          "sha256": "78781c7cad6bc8fadb65b5ef40b6589f517c44cb5a6b6668df0f93d4b6c72b93"
+        },
+        {
+          "flag": "-OO",
+          "exit": 1,
+          "sha256": "78781c7cad6bc8fadb65b5ef40b6589f517c44cb5a6b6668df0f93d4b6c72b93"
+        }
+      ],
+      "expected_sha256": "87f43c845a39917b45df6303e415488049d5a120d340f2f5841c6ea15e44f509",
+      "comparison": "byte_exact",
+      "status": "PASS"
+    },
+    {
+      "kind": "python",
+      "path": "computations/verification/verify_growing_derived.py",
+      "source_sha256": "82bfa9d520643413d676abb74ebde47e832b8bebdfa258673f0590ea82708127",
+      "exit": 0,
+      "stdout_sha256": "9885ee28ef3f4630232f081ab0dc142e02a395c8a9d5ac447557fbbf9fec22c1",
+      "seconds": 0.27877706900017074,
+      "optimized": [
+        {
+          "flag": "-O",
+          "exit": 1,
+          "sha256": "008befeb6f336ee84948a6ef21dd99a6ea04c1d9767f5a900527227635ab3f1c"
+        },
+        {
+          "flag": "-OO",
+          "exit": 1,
+          "sha256": "008befeb6f336ee84948a6ef21dd99a6ea04c1d9767f5a900527227635ab3f1c"
+        }
+      ],
+      "expected_sha256": "9885ee28ef3f4630232f081ab0dc142e02a395c8a9d5ac447557fbbf9fec22c1",
+      "comparison": "byte_exact",
+      "status": "PASS"
+    },
+    {
+      "kind": "python",
+      "path": "computations/verification/verify_lie_dispersion.py",
+      "source_sha256": "0bace92beb908af41dc69131d657f44f51ce4498688bb2ff1a81b7d0fedab492",
+      "exit": 0,
+      "stdout_sha256": "ed66cc1730470f8331f231fd7dc0244f385245c87a39aa49efda1daf9ef3302b",
+      "seconds": 1.5905112890004602,
+      "optimized": [
+        {
+          "flag": "-O",
+          "exit": 1,
+          "sha256": "c41792cca8e4fa0856e5e59913e0ff9abe93d110af90c62b9c662322d9f321f5"
+        },
+        {
+          "flag": "-OO",
+          "exit": 1,
+          "sha256": "c41792cca8e4fa0856e5e59913e0ff9abe93d110af90c62b9c662322d9f321f5"
+        }
+      ],
+      "expected_sha256": "ed66cc1730470f8331f231fd7dc0244f385245c87a39aa49efda1daf9ef3302b",
+      "comparison": "byte_exact",
+      "status": "PASS"
+    },
+    {
+      "kind": "python",
+      "path": "computations/verification/verify_linear_cut_record.py",
+      "source_sha256": "2318ff60e15920bdc4e661b14544c9e0ac2771d1a3bbccd63b2498287cdada3f",
+      "exit": 0,
+      "stdout_sha256": "c101755ec35de6ffaf1f3df29cc8ff8c596bf748bb4e927898d5e49b9a8d65aa",
+      "seconds": 1.4290405609999652,
+      "optimized": [
+        {
+          "flag": "-O",
+          "exit": 1,
+          "sha256": "1bd124efc41037208652136658d99325219d1300ba3426be5de233ace31139e9"
+        },
+        {
+          "flag": "-OO",
+          "exit": 1,
+          "sha256": "1bd124efc41037208652136658d99325219d1300ba3426be5de233ace31139e9"
+        }
+      ],
+      "expected_sha256": "c101755ec35de6ffaf1f3df29cc8ff8c596bf748bb4e927898d5e49b9a8d65aa",
+      "comparison": "byte_exact",
+      "status": "PASS"
+    },
+    {
+      "kind": "python",
+      "path": "computations/verification/verify_native_Bell_cells.py",
+      "source_sha256": "71dd3dffb0c987b8e840a3bf65ef0e19476df3df11d965f2d63ceab5634a1272",
+      "exit": 0,
+      "stdout_sha256": "599a46a39fa3cbcd0a866fb66b5fbb52fc259a69fe4ce1346b61e89c454a7c32",
+      "seconds": 0.4767723160002788,
+      "optimized": [
+        {
+          "flag": "-O",
+          "exit": 1,
+          "sha256": "cd710f8af2ca7f8bc48c084de134e988447b2339bc058e710f1f38104a7e7fbc"
+        },
+        {
+          "flag": "-OO",
+          "exit": 1,
+          "sha256": "cd710f8af2ca7f8bc48c084de134e988447b2339bc058e710f1f38104a7e7fbc"
+        }
+      ],
+      "expected_sha256": "599a46a39fa3cbcd0a866fb66b5fbb52fc259a69fe4ce1346b61e89c454a7c32",
+      "comparison": "byte_exact",
+      "status": "PASS"
+    },
+    {
+      "kind": "python",
+      "path": "computations/verification/verify_native_mesoscopic_prefix_and_pin.py",
+      "source_sha256": "8f73ec6daa1623b13a3b5107ba1c07782fbee85569ec2720b7a1f048c9d24c79",
+      "exit": 0,
+      "stdout_sha256": "52fd608908759ec9e1fcf6912e46fb366c04c306dd18bfd2555e997ed771e717",
+      "seconds": 7.091897405000054,
+      "optimized": [
+        {
+          "flag": "-O",
+          "exit": 1,
+          "sha256": "6d8c253d5668eb8c2997fd1a087a85811cc3fd1879faa79b7b285e52fdb974f7"
+        },
+        {
+          "flag": "-OO",
+          "exit": 1,
+          "sha256": "6d8c253d5668eb8c2997fd1a087a85811cc3fd1879faa79b7b285e52fdb974f7"
+        }
+      ],
+      "expected_sha256": "52fd608908759ec9e1fcf6912e46fb366c04c306dd18bfd2555e997ed771e717",
+      "comparison": "byte_exact",
+      "status": "PASS"
+    },
+    {
+      "kind": "python",
+      "path": "computations/verification/verify_native_three_dyson_fisher.py",
+      "source_sha256": "64bf22f1a46a228e0be14b738a777586613c3990e29e50ddfdcb3b8f27da1793",
+      "exit": 0,
+      "stdout_sha256": "95423abdcd48407d1c3a50cd9ce033b62423758308217797468eb2a713163ebb",
+      "seconds": 0.49708133500007534,
+      "optimized": [
+        {
+          "flag": "-O",
+          "exit": 1,
+          "sha256": "bcab73c3c03b5568743b1a363d1fbf5adaa23f071f8ad72785b9aaff7e6073d7"
+        },
+        {
+          "flag": "-OO",
+          "exit": 1,
+          "sha256": "bcab73c3c03b5568743b1a363d1fbf5adaa23f071f8ad72785b9aaff7e6073d7"
+        }
+      ],
+      "expected_sha256": "95423abdcd48407d1c3a50cd9ce033b62423758308217797468eb2a713163ebb",
+      "comparison": "byte_exact",
+      "status": "PASS"
+    },
+    {
+      "kind": "python",
+      "path": "computations/verification/verify_relative_bott_independent.py",
+      "source_sha256": "2886d146f5f66068a76d8ae9789ef4b7211f5ed24fca64af35ce878c7c1cf73c",
+      "exit": 0,
+      "stdout_sha256": "8c900764ae7e1e2af4491b579ecfc5d0f31bad6622bebe26cea94cdd085a89d6",
+      "seconds": 1.0274402699997154,
+      "optimized": [
+        {
+          "flag": "-O",
+          "exit": 1,
+          "sha256": "3a2787d2845e2410cb91af653e74ebaf284d839c7b4acf766a6591203d3fda4d"
+        },
+        {
+          "flag": "-OO",
+          "exit": 1,
+          "sha256": "3a2787d2845e2410cb91af653e74ebaf284d839c7b4acf766a6591203d3fda4d"
+        }
+      ],
+      "expected_sha256": "8c900764ae7e1e2af4491b579ecfc5d0f31bad6622bebe26cea94cdd085a89d6",
+      "comparison": "byte_exact",
+      "status": "PASS"
+    },
+    {
+      "kind": "python",
+      "path": "computations/verification/verify_relative_rectangle_charge.py",
+      "source_sha256": "0368e73c816769860c103d92322b7c37d1349dd3086873ee8490d89313c01221",
+      "exit": 0,
+      "stdout_sha256": "361932ccc3cc10a2668942f80ad485ccf60fadf86c64c38cc387e1ef6e04d189",
+      "seconds": 3.802619916000367,
+      "optimized": [
+        {
+          "flag": "-O",
+          "exit": 1,
+          "sha256": "bde032698a8b98e62a5f41c324a93b7fa6ad29bbdf8ca9dd1a362fa364a09df5"
+        },
+        {
+          "flag": "-OO",
+          "exit": 1,
+          "sha256": "bde032698a8b98e62a5f41c324a93b7fa6ad29bbdf8ca9dd1a362fa364a09df5"
+        }
+      ],
+      "expected_sha256": "361932ccc3cc10a2668942f80ad485ccf60fadf86c64c38cc387e1ef6e04d189",
+      "comparison": "byte_exact",
+      "status": "PASS"
+    },
+    {
+      "kind": "python",
+      "path": "computations/verification/verify_signed_canonical_scattering.py",
+      "source_sha256": "3969bcdcd03206a7b7d7a0a43510a5a73cb092888b5a68f4078681a518f56334",
+      "exit": 0,
+      "stdout_sha256": "f7eb59933f2711d9e461eeb93369279f78715bd0c88168921a1a07d57c3bb773",
+      "seconds": 3.6725323270002264,
+      "optimized": [
+        {
+          "flag": "-O",
+          "exit": 1,
+          "sha256": "dfd771cc880717ee8405cc494036e49d37ad035f6a517d57ff3977c2d90ebb4f"
+        },
+        {
+          "flag": "-OO",
+          "exit": 1,
+          "sha256": "dfd771cc880717ee8405cc494036e49d37ad035f6a517d57ff3977c2d90ebb4f"
+        }
+      ],
+      "expected_sha256": "f7eb59933f2711d9e461eeb93369279f78715bd0c88168921a1a07d57c3bb773",
+      "comparison": "byte_exact",
+      "status": "PASS"
+    },
+    {
+      "kind": "python",
+      "path": "computations/verification/verify_tangent_tomography.py",
+      "source_sha256": "fb001a256e7cb3b452199a4cd92f71a2958e9ebc22e429d286661c094f404daf",
+      "exit": 0,
+      "stdout_sha256": "4fcc0c0d05a12502d7538220923b34a2ef02422133c1d88f8cc466921ce1ab65",
+      "seconds": 0.32600387999991653,
+      "optimized": [
+        {
+          "flag": "-O",
+          "exit": 1,
+          "sha256": "38e4a94dd540132e78156c759595fcdb81ca092322d63168898d8fe0d9f6e35d"
+        },
+        {
+          "flag": "-OO",
+          "exit": 1,
+          "sha256": "38e4a94dd540132e78156c759595fcdb81ca092322d63168898d8fe0d9f6e35d"
+        }
+      ],
+      "expected_sha256": "4fcc0c0d05a12502d7538220923b34a2ef02422133c1d88f8cc466921ce1ab65",
+      "comparison": "byte_exact",
+      "status": "PASS"
+    },
+    {
+      "kind": "python",
+      "path": "computations/verification/verify_tangent_tomography_independent.py",
+      "source_sha256": "9a4478277573b6c5c14b293b6f3230832802b4290b2167474bc3af97ed0d2e9d",
+      "exit": 0,
+      "stdout_sha256": "5e7256699984c5c9b2487c515da2fe44ffeef1c4b5c67ef87a358711a67b7066",
+      "seconds": 0.8212076319996413,
+      "optimized": [
+        {
+          "flag": "-O",
+          "exit": 1,
+          "sha256": "590bc200f948ac88156c7e561ea221af65adfafa4e4516616ec8e413e26599cc"
+        },
+        {
+          "flag": "-OO",
+          "exit": 1,
+          "sha256": "590bc200f948ac88156c7e561ea221af65adfafa4e4516616ec8e413e26599cc"
+        }
+      ],
+      "expected_sha256": "5e7256699984c5c9b2487c515da2fe44ffeef1c4b5c67ef87a358711a67b7066",
+      "comparison": "byte_exact",
+      "status": "PASS"
+    },
+    {
+      "kind": "python",
+      "path": "computations/verification/verify_tensor_countermodel.py",
+      "source_sha256": "8ea54d62df7fd88753f7d57e77822bbcb711bf982d039e0f8cf3fb7fab22375b",
+      "exit": 0,
+      "stdout_sha256": "08a449c38c02d53e189b419e8b598aabc946082239fd1a05e139dc08971cb394",
+      "seconds": 0.9939120929993805,
+      "optimized": [
+        {
+          "flag": "-O",
+          "exit": 1,
+          "sha256": "c8013187b603fc40240a90e7976fc7d3fedc0522fc3438842f74106e3e284f8c"
+        },
+        {
+          "flag": "-OO",
+          "exit": 1,
+          "sha256": "c8013187b603fc40240a90e7976fc7d3fedc0522fc3438842f74106e3e284f8c"
+        }
+      ],
+      "expected_sha256": "08a449c38c02d53e189b419e8b598aabc946082239fd1a05e139dc08971cb394",
+      "comparison": "byte_exact",
+      "status": "PASS"
+    },
+    {
+      "kind": "python",
+      "path": "computations/verification/verify_transverse_current.py",
+      "source_sha256": "177556076d042e544ec14e64a8dfdb8389dc17fc950098ecef6c554c4654adc6",
+      "exit": 0,
+      "stdout_sha256": "e0e79ee0d9e0ee2c2efe0d4de141e8e54c65d45faa7426c1269ccd9de6688137",
+      "seconds": 6.578997548999723,
+      "optimized": [
+        {
+          "flag": "-O",
+          "exit": 1,
+          "sha256": "9426eee8c7c73a4627244580c746857f1b0f9bd2d1f045c03b074ec45e24b872"
+        },
+        {
+          "flag": "-OO",
+          "exit": 1,
+          "sha256": "9426eee8c7c73a4627244580c746857f1b0f9bd2d1f045c03b074ec45e24b872"
+        }
+      ],
+      "expected_sha256": "e0e79ee0d9e0ee2c2efe0d4de141e8e54c65d45faa7426c1269ccd9de6688137",
+      "comparison": "byte_exact",
+      "status": "PASS"
+    },
+    {
+      "kind": "lean",
+      "path": "formalization/Bgs/BellFejerCellOffsetFinite.lean",
+      "source_sha256": "f5f574f17a2f39a96f66787a990118c3cd8279a08ea0cbe41827d787389d6491",
+      "exit": 0,
+      "log_sha256": "58f8165354551f800a02ba4fed7025bdb5984d70376637bdeb6173d362b3f685",
+      "seconds": 2.5227791510005773,
+      "status": "PASS"
+    },
+    {
+      "kind": "lean",
+      "path": "formalization/Bgs/CurvaturePairBranchFinite.lean",
+      "source_sha256": "e4031d70b420234292de7c6f02cdb4c33142f900e0bab368791560b0f97edf21",
+      "exit": 0,
+      "log_sha256": "8deba2ac84b3fc12c842663f61d10d8a67ccfaa6f04f3b6c622160f733cca7f3",
+      "seconds": 2.656201861000227,
+      "status": "PASS"
+    },
+    {
+      "kind": "lean",
+      "path": "formalization/Bgs/ExactNativePrefixFinite.lean",
+      "source_sha256": "fb0c72844896bdd052549259f8c36844d8353e2dc6088b08a0825303bffd0223",
+      "exit": 0,
+      "log_sha256": "6c0f44860ddbf4053e66da6675592315553a7988c71c667f40d90aa1b9349963",
+      "seconds": 2.338532717999442,
+      "status": "PASS"
+    },
+    {
+      "kind": "lean",
+      "path": "formalization/Bgs/GlobalTvClockFinite.lean",
+      "source_sha256": "928f1829bf67327cdbf4511942e2027cedf4efc0512d8e8063cafe25e638da9c",
+      "exit": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.7619932339994193,
+      "status": "PASS"
+    },
+    {
+      "kind": "lean",
+      "path": "formalization/Bgs/GrowingWardBudgetFinite.lean",
+      "source_sha256": "5d6358e66e6292153ce6c032f26350c146cb70a9d3d5108e2e3e0f597828dfd2",
+      "exit": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 1.0727286350002032,
+      "status": "PASS"
+    },
+    {
+      "kind": "lean",
+      "path": "formalization/Bgs/LieDispersionFinite.lean",
+      "source_sha256": "7721c1023f3d3ff00dda9def6bc93396806c3361b54e736ce80a0ce1e0b3d05c",
+      "exit": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 2.7110747749993607,
+      "status": "PASS"
+    },
+    {
+      "kind": "lean",
+      "path": "formalization/Bgs/LinearCutRecordFinite.lean",
+      "source_sha256": "9c1feb5f4489485beffa17bc8ea5ffc170cf7abe81785abc82e8cabc3d755f00",
+      "exit": 0,
+      "log_sha256": "fa094f7f03b54cf1ca86239f43efee81c6f33449c3ccb6176a30f95fe5fc3fb3",
+      "seconds": 0.9106661989999338,
+      "status": "PASS"
+    },
+    {
+      "kind": "lean",
+      "path": "formalization/Bgs/NativeHalfEscapeResponseFinite.lean",
+      "source_sha256": "df7d12a365f19e417dfb04db4f8ae3b32697c541bf277cabdb9fd707a22c3667",
+      "exit": 0,
+      "log_sha256": "00da75e55f219f00dde30b4264d7f44687a2c3dcf28ac8264b1901333800ea4e",
+      "seconds": 2.4850408080001216,
+      "status": "PASS"
+    },
+    {
+      "kind": "lean",
+      "path": "formalization/Bgs/NativeMesoscopicPrefixAndPinFinite.lean",
+      "source_sha256": "78e2fdb8cce668a5825dc1689938582972063936e9e7212c9437f5858fac6f99",
+      "exit": 0,
+      "log_sha256": "e6925655bd1d864bf7c4a91c8e89796baff77cae6a35db454144b24e0d003f6e",
+      "seconds": 2.240858737999588,
+      "status": "PASS"
+    },
+    {
+      "kind": "lean",
+      "path": "formalization/Bgs/NativePortCountermodelFinite.lean",
+      "source_sha256": "fad7fe5d0738170fc87ad52058f5fec1372225add3eed9afc98ed03a06a783db",
+      "exit": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 7.787560763000329,
+      "status": "PASS"
+    },
+    {
+      "kind": "lean",
+      "path": "formalization/Bgs/RelativeRectangleBottChargeFinite.lean",
+      "source_sha256": "ed50eeed6d2b80400417feab7d6cd4c0e944d4a079b7e2fbe091be4d040e0dde",
+      "exit": 0,
+      "log_sha256": "962abce026fadb8635890e7422d4ba8e45c9389d7b96106179a16145d15d9342",
+      "seconds": 1.9692521930001021,
+      "status": "PASS"
+    },
+    {
+      "kind": "lean",
+      "path": "formalization/Bgs/TransverseStructuralWardFinite.lean",
+      "source_sha256": "f158dad3098a07e26b52d556498b0b6106903184261577b64672693e3997888f",
+      "exit": 0,
+      "log_sha256": "b06303478f5ae067fe6a32e4bb3b5e32b966d065bdc72b1790e2e367ca8c6965",
+      "seconds": 1.8966245239998898,
+      "status": "PASS"
+    },
+    {
+      "kind": "lean",
+      "path": "formalization/Bgs/TwoShareCutFinite.lean",
+      "source_sha256": "0752db6dd8e6dfc972a13e11ab10ab69b797a501e44e5858547d5828b31eefc0",
+      "exit": 0,
+      "log_sha256": "af84c565f9da28f1c6f6e330a39fbdaf63bb04fe39622a1675cb18d6d733b20d",
+      "seconds": 5.321905103000063,
+      "status": "PASS"
+    }
+  ],
+  "status": "PASS"
+}

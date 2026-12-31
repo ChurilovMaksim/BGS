@@ -1,0 +1,3 @@
+# Prior scope and precise new results
+
+The maintained native_full_sine_above_inverse_log_vanishing_heat.md already proves tower local Sine₂ and all count moments with uniform-angle heat at t log N→∞ and the canonical mean. TRACE2488 gives a prior exact first-nonzero trace formula, recovered by the new hook argument. TRACE2641 is scoped to all-odd global specific Fisher and the sampled heated statistic L1 law, and TRACE2642 to the full-specific-Fisher obstruction through all divisors k≤N. TRACE2643 proves the distinct exact native complex-prefix/determinant adversarial conclusion. No priority claim for the previously registered local heating or scalar trace identity.

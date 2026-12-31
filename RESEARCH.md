@@ -1,5 +1,43 @@
 # BGS research brief
 
+## 2027-01-01: Global circular relaxation, exact native currents, and true derived Lie obstructions
+
+**BGS-TRACE-2640 (proved):** [Optimal deterministic-source circular heat global total variation scale and exact clock rates](mathematics/fixed-map/registration_trace_2640.md). Global unrotated or adaptively rotated deterministic-source full TV requires microscopic t/N to diverge; equally spaced clock suffices, with sharp unrotated and independently uniformly rotated exponential rates. No weak native universality obstruction.
+
+**BGS-TRACE-2641 (proved):** [Actual all-odd one-step mesoscopic heat specific Fisher saturation and random statistic convergence](mathematics/fixed-map/registration_trace_2641.md). New scope: literal all-odd native map at physical times t log N→∞ has global specific Fisher vanishing and sampled canonical heated statistic L1→8/3. Prior native_full_sine_above_inverse_log_vanishing_heat.md already proves tower local Sine clock and mean, TRACE2488 prior first trace identity. No primacy claim for these, no actual necessity or unheated law.
+
+**BGS-TRACE-2642 (proved):** [Full specific Fisher obstruction for finite prefix-silent combs across divisibility scales](mathematics/fixed-map/registration_trace_2642.md). Novel scope is global full Fisher per particle obstruction in genuine and uniform-root finite heat across divisors k≤N. Character hook proof of scalar first nonzero trace is an alternative derivation of already registered TRACE2488, not a new scalar identity.
+
+**BGS-TRACE-2643 (proved):** [Exact native complex trace prefix and determinant do not enforce earlier weak heat universality](mathematics/fixed-map/registration_trace_2643.md). Simple nonnative comparators match literal exact finite complex trace prefix and determinant, retain macroscopic Fourier modes at shorter heat; weak unit Sine2 excludes all normalized modes up to fixed Heisenberg multiple, even adaptive. Not actual one-step lower bound.
+
+**BGS-TRACE-2644 (proved):** [Native canonical signed Half failure forces phase scattering excess on every microscopic arc](mathematics/fixed-map/registration_trace_2644.md). Exact native positivity and true signed half-sector inverse force scattering response on microscopic arcs under a positive Half failure hypothesis; cannot estimate actual Half or unmarked F2.
+
+**BGS-TRACE-2645 (proved):** [Exact native zero-angle delay escape plateau of the signed canonical response](mathematics/fixed-map/registration_trace_2645.md). Signed actual central response plateau/escape at zero angle with delay, conditional upon signed native signal premises; no Half or J2 evaluation.
+
+**BGS-TRACE-2646 (proved):** [Actual all-base rare Wilson curvature covariance effective-rank growth and rank ceiling](mathematics/fixed-map/registration_trace_2646.md). Literal all-base trace ratio with real curvature and first-design orbit yields effective rank ≥c N^ε/log²N and frame rank O(N^(2−ε)log²N) at native defect. Does not reach d_eff≫N or o(N) survivors; raw fixed marker prerequisites retained.
+
+**BGS-TRACE-2647 (proved):** [Actual operator-valued Wilson rectangle structural trace and logarithmic absolute Bott charges](mathematics/fixed-map/registration_trace_2647.md). Full exact basic-pair commutant conditional correlation and total absolute signed integer Bott charge O(log N); at least one defining irreducible dimension ≥cN^(1−η). No identification with approximate horizontal frames.
+
+**BGS-TRACE-2648 (proved):** [Actual two-copy transverse structural Fourier curvature currents](mathematics/fixed-map/registration_trace_2648.md). Actual two-copy commutant conditional current at transverse structural frequencies, no near-state Ward or full survivor rank closure.
+
+**BGS-TRACE-2649 (proved):** [Actual two-copy Fejer curvature current anti-concentration and sharp Bell offset distribution](mathematics/fixed-map/registration_trace_2649.md). Native positive coherent cell weighted signed current bound and selected actual Bell array, flat-marginal power-sharp support and explicit ℓ¹ offset product law. Not eigenphase spacing or general near horizontals.
+
+**BGS-TRACE-2650 (proved):** [Uniform native subpower Lie dispersion for arbitrary traceless Hermitian observables](mathematics/fixed-map/registration_trace_2650.md). Random-sign homogenization and actual balanced-cut shear on all true bases yield common subpower quadratic commutator dispersion for arbitrary Hermitians. Not uncontrolled temporal decorrelation or covariance-rank growth beyond N.
+
+**BGS-TRACE-2651 (proved):** [Universal complex native tangent uncertainty and near-linear exact port dictionary](mathematics/fixed-map/registration_trace_2651.md). Uniform complex state uncertainty, N^(1+o(1)) stable sampled tangent inversion, ≤2N−2 exact ray dictionary and arbitrary flag overlap gap. Selected control ports, no state-dependent choice of physical echo or native F2 estimate.
+
+**BGS-TRACE-2652 (proved):** [Growing-depth normalized native derived curvature fields with polynomial evaluation budget](mathematics/fixed-map/registration_trace_2652.md). Actual derived Lie fields to increasing depths, uniform subpower cap and true integrated Ward via scalar energy normalization and conditional signed concentration. No rank or covariance dimension conclusion; Tropp historical context only, proof uses direct scalar-dominated GT.
+
+**BGS-TRACE-2653 (proved):** [Prime-power tensor comparison shows strong observable uncertainty and rare commutator marker cannot alone exclude extensive fixed space](mathematics/fixed-map/registration_trace_2653.md). Explicit nonnative 41-power compact product comparator has stronger variance/dispersion and rare actual small commutator log but >N^1.6 exact degree-two invariants. Fails native Bott ±1 and structural geometry; not counterexample to BGS.
+
+**BGS-TRACE-2654 (proved):** [Native quadratic cut dispersion, two-share decoding obstruction and one-reader PPT witness](mathematics/fixed-map/registration_trace_2654.md). Actual cut-independent control-word dispersion, two disjoint noisy readouts and one-reader negativity/PPT separation, under genuine local invariance; no unrestricted near-rank bound.
+
+**BGS-TRACE-2655 (proved):** [Native linear cut-readout and adaptive recorded entropy against delayed quantum side information](mathematics/fixed-map/registration_trace_2655.md). Actual rare-cut linear readout plus controlled fresh-word private trajectory entropy with initial finite physical-register quantum reader, no outcome leakage, explicit coherent-equality counterinstrument and partial dephasing tolerance. Not uncontrolled native echo.
+
+**BGS-TRACE-2656 (proved):** [True signed Wilson curvature cannot admit monotone or sharply locked pair records](mathematics/fixed-map/registration_trace_2656.md). In genuine candidate common-horizontal frame arbitrary bounded two-reader Hermitian obstruction rules out tight monotone pair prediction and sharp quiet rare-edge locking; not general rank or signed Half proof.
+
+**BGS-TRACE-2657 (proved):** [Occupied native curvature pair-sum branching versus vertical branching](mathematics/fixed-map/registration_trace_2657.md). True conditional spectral pairs in a putative native frame have occupied polynomially weighted vertical or compensating pair-sum branches at comparison widths N^(-2/5+θ); no simultaneous branching necessity, no closure of coherent survivor rank.
+
 ## 2027-01-01: Orbital rate-distortion, local fermion kinetic rigidity and true signed frame tests
 
 **BGS-TRACE-2634 (proved):** [Orbital CUE transport small balls and two-sided fixed-code and Shannon rate-distortion](mathematics/fixed-map/registration_trace_2634.md). General density-one CUE orbital W1 small balls and sharp-order exp(-Theta(D²)) coding and mutual-information rate; specific entropy obstruction at fixed microscopic transport budgets. No weak Sine2 obstruction.

@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "2fb4bfbe1674036d285039298152d1910d0b4f23dd6817824834a961e4d6b123",
+  "registry_sha256": "4faad7702abfcbbae02ad109210d126adad92ae4c71a3e59ffb3521808bb01a8",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -156,6 +156,7 @@
     "manuscript/unified_sections/grothendieck_anisotropic_heat_true_metric_2624_2625.tex",
     "manuscript/unified_sections/grothendieck_native_kraus_parity_2626_2629.tex",
     "manuscript/unified_sections/hilbert_rate_distortion_erasure_2634_2639.tex",
+    "manuscript/unified_sections/hilbert_global_heat_current_lie_2640_2657.tex",
     "manuscript/unified_sections/november_fixed_map_continuation.tex",
     "manuscript/unified_sections/fixed_map_symmetry_crossover_coercivity.tex",
     "manuscript/unified_sections/actual_path_theorems.tex",
@@ -223,15 +224,15 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 2572,
-    "claim_sources": 2331,
-    "claims_with_prose_locator": 2433,
+    "claims": 2590,
+    "claim_sources": 2349,
+    "claims_with_prose_locator": 2451,
     "claims_with_primary_source_breadcrumb": 747,
     "claims_with_editorial_locator": 56,
-    "claims_with_either_locator": 2572,
+    "claims_with_either_locator": 2590,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 3759,
-    "topic_paths_without_direct_registered_claim": 1439
+    "maintained_topic_paths": 3796,
+    "topic_paths_without_direct_registered_claim": 1458
   },
   "claims": [
     {
@@ -120311,6 +120312,784 @@
       ],
       "registered_boundary": "General local box kinetic sharp density and equality characterization; a true marginal saturation estimate would imply weak native Sine2 plus heated cubic and raw quadratic UI, canonical 8/3 and signed -4/3. Native marginal estimate remains open.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2640",
+      "state": "proved",
+      "title": "Optimal deterministic-source circular heat global total variation scale and exact clock rates",
+      "source": "mathematics/fixed-map/registration_trace_2640.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/hilbert_global_heat_current_lie_2640_2657.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/hilbert_global_heat_current_lie_2640_2657.tex",
+          "line": 7
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2634",
+        "BGS-TRACE-2635"
+      ],
+      "external_dependencies": [
+        "EXT-DIACONIS-SHAHSHAHANI-1994-UNITARY-TRACE",
+        "EXT-CEPA-LEPINGLE-2001-CIRCULAR-STRONG"
+      ],
+      "evidence": [
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/MANIFEST.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/README.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/independent_global_tv_heat_review.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/root/global_tv_clock_replay.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/global_tv_heat_independent_replay.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/root/verify_global_tv_clock_threshold.py",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/verify_global_tv_heat_independent.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_global_tv_clock_threshold.py",
+        "computations/verification/verify_global_tv_heat_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/GlobalTvClockFinite.lean"
+      ],
+      "registered_boundary": "Global unrotated or adaptively rotated deterministic-source full TV requires microscopic t/N to diverge; equally spaced clock suffices, with sharp unrotated and independently uniformly rotated exponential rates. No weak native universality obstruction.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2641",
+      "state": "proved",
+      "title": "Actual all-odd one-step mesoscopic heat specific Fisher saturation and random statistic convergence",
+      "source": "mathematics/fixed-map/registration_trace_2641.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/hilbert_global_heat_current_lie_2640_2657.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/hilbert_global_heat_current_lie_2640_2657.tex",
+          "line": 81
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FM-007",
+        "BGS-FLOW-014",
+        "BGS-TRACE-2621",
+        "BGS-TRACE-2635",
+        "BGS-TRACE-2639",
+        "BGS-TRACE-2488"
+      ],
+      "external_dependencies": [
+        "EXT-ERDOS-TURAN-1948-DISCREPANCY",
+        "EXT-SOSH-2000",
+        "EXT-LEVY-MAIDA-2011-NORMALIZED-UNITARY-BROWNIAN"
+      ],
+      "evidence": [
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/MANIFEST.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/README.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/signed/audits/independent_prefix_fisher_and_hook.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/fundamental/native_mesoscopic_pin_replay.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/fundamental/native_mesoscopic_pin_lean.log",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/fundamental/native_three_heat_replay.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/signed/audits/independent_prefix_fisher_and_hook.py",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/signed/audits/independent_prefix_fisher_and_hook.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/fundamental/verify_native_mesoscopic_prefix_and_pin.py",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/fundamental/verify_native_three_dyson_fisher.py",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/prior_scope_credit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_mesoscopic_prefix_and_pin.py",
+        "computations/verification/verify_native_three_dyson_fisher.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeMesoscopicPrefixAndPinFinite.lean"
+      ],
+      "registered_boundary": "New scope: literal all-odd native map at physical times t log N→∞ has global specific Fisher vanishing and sampled canonical heated statistic L1→8/3. Prior native_full_sine_above_inverse_log_vanishing_heat.md already proves tower local Sine clock and mean, TRACE2488 prior first trace identity. No primacy claim for these, no actual necessity or unheated law.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2642",
+      "state": "proved",
+      "title": "Full specific Fisher obstruction for finite prefix-silent combs across divisibility scales",
+      "source": "mathematics/fixed-map/registration_trace_2642.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/hilbert_global_heat_current_lie_2640_2657.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/hilbert_global_heat_current_lie_2640_2657.tex",
+          "line": 133
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2641",
+        "BGS-TRACE-2488"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/MANIFEST.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/README.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/signed/audits/independent_prefix_fisher_and_hook.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/fundamental/native_mesoscopic_pin_replay.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/fundamental/native_mesoscopic_pin_lean.log",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/fundamental/native_three_heat_replay.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/signed/audits/independent_prefix_fisher_and_hook.py",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/signed/audits/independent_prefix_fisher_and_hook.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/fundamental/verify_native_mesoscopic_prefix_and_pin.py",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/fundamental/verify_native_three_dyson_fisher.py",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/prior_scope_credit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_mesoscopic_prefix_and_pin.py",
+        "computations/verification/verify_native_three_dyson_fisher.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeMesoscopicPrefixAndPinFinite.lean"
+      ],
+      "registered_boundary": "Novel scope is global full Fisher per particle obstruction in genuine and uniform-root finite heat across divisors k≤N. Character hook proof of scalar first nonzero trace is an alternative derivation of already registered TRACE2488, not a new scalar identity.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2643",
+      "state": "proved",
+      "title": "Exact native complex trace prefix and determinant do not enforce earlier weak heat universality",
+      "source": "mathematics/fixed-map/registration_trace_2643.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/hilbert_global_heat_current_lie_2640_2657.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/hilbert_global_heat_current_lie_2640_2657.tex",
+          "line": 150
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2641",
+        "BGS-TRACE-2642",
+        "BGS-TRACE-2634"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/MANIFEST.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/README.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/signed/audits/independent_exact_prefix_obstruction.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/fundamental/exact_native_prefix_replay.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/fundamental/exact_native_prefix_lean.log",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/signed/audits/independent_exact_prefix_obstruction.py",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/signed/audits/independent_exact_prefix_obstruction.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/fundamental/verify_exact_native_prefix_adversarial.py",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/prior_scope_credit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_exact_native_prefix_adversarial.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/ExactNativePrefixFinite.lean"
+      ],
+      "registered_boundary": "Simple nonnative comparators match literal exact finite complex trace prefix and determinant, retain macroscopic Fourier modes at shorter heat; weak unit Sine2 excludes all normalized modes up to fixed Heisenberg multiple, even adaptive. Not actual one-step lower bound.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2644",
+      "state": "proved",
+      "title": "Native canonical signed Half failure forces phase scattering excess on every microscopic arc",
+      "source": "mathematics/fixed-map/registration_trace_2644.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/hilbert_global_heat_current_lie_2640_2657.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/hilbert_global_heat_current_lie_2640_2657.tex",
+          "line": 207
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1972",
+        "BGS-TRACE-1974",
+        "BGS-TRACE-2637"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/MANIFEST.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/README.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/root/independent_scattering_zero_angle_review.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/signed/signed_canonical_scattering_replay.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/signed/lean_escape_replay.txt",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/root/independent_scattering_zero_angle_audit.py",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/root/independent_scattering_zero_angle_replay.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/signed/verify_signed_canonical_scattering.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_signed_canonical_scattering.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeHalfEscapeResponseFinite.lean"
+      ],
+      "registered_boundary": "Exact native positivity and true signed half-sector inverse force scattering response on microscopic arcs under a positive Half failure hypothesis; cannot estimate actual Half or unmarked F2.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2645",
+      "state": "proved",
+      "title": "Exact native zero-angle delay escape plateau of the signed canonical response",
+      "source": "mathematics/fixed-map/registration_trace_2645.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/hilbert_global_heat_current_lie_2640_2657.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/hilbert_global_heat_current_lie_2640_2657.tex",
+          "line": 273
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2644",
+        "BGS-TRACE-2637"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/MANIFEST.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/README.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/root/independent_scattering_zero_angle_review.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/signed/signed_canonical_scattering_replay.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/signed/lean_escape_replay.txt",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/root/independent_scattering_zero_angle_audit.py",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/root/independent_scattering_zero_angle_replay.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/signed/verify_signed_canonical_scattering.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_signed_canonical_scattering.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeHalfEscapeResponseFinite.lean"
+      ],
+      "registered_boundary": "Signed actual central response plateau/escape at zero angle with delay, conditional upon signed native signal premises; no Half or J2 evaluation.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2646",
+      "state": "proved",
+      "title": "Actual all-base rare Wilson curvature covariance effective-rank growth and rank ceiling",
+      "source": "mathematics/fixed-map/registration_trace_2646.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/hilbert_global_heat_current_lie_2640_2657.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/hilbert_global_heat_current_lie_2640_2657.tex",
+          "line": 309
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2625",
+        "BGS-TRACE-2636"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/MANIFEST.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/README.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/independent_rare_rank_native.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/spectral/lie_dispersion_finite.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/spectral/verify_lie_dispersion.py",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/sources/turn-0150/native_logarithmic_trace_norm_actual_rectangle_graph_coarea.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/sources/turn-0150/native_true_antiroot_product_high_principal_angle_heisenberg_transfer.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/sources/turn-0130/native_rare_curvature_forced_separated_spectral_transition.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_lie_dispersion.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/LieDispersionFinite.lean"
+      ],
+      "registered_boundary": "Literal all-base trace ratio with real curvature and first-design orbit yields effective rank ≥c N^ε/log²N and frame rank O(N^(2−ε)log²N) at native defect. Does not reach d_eff≫N or o(N) survivors; raw fixed marker prerequisites retained.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2647",
+      "state": "proved",
+      "title": "Actual operator-valued Wilson rectangle structural trace and logarithmic absolute Bott charges",
+      "source": "mathematics/fixed-map/registration_trace_2647.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/hilbert_global_heat_current_lie_2640_2657.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/hilbert_global_heat_current_lie_2640_2657.tex",
+          "line": 340
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2646",
+        "BGS-TRACE-2625"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/MANIFEST.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/README.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/independent_operator_bott_review.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/geometry/relative_rectangle_charge_replay.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/geometry/RelativeRectangleBottChargeFinite.log",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/geometry/relative_rectangle_manifest.sha256",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/relative_bott_independent_replay.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/geometry/verify_relative_rectangle_charge.py",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/verify_relative_bott_independent.py",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/sources/turn-0150/native_logarithmic_trace_norm_actual_rectangle_graph_coarea.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/sources/turn-0150/native_true_antiroot_product_high_principal_angle_heisenberg_transfer.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/sources/turn-0130/native_rare_curvature_forced_separated_spectral_transition.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_relative_rectangle_charge.py",
+        "computations/verification/verify_relative_bott_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/RelativeRectangleBottChargeFinite.lean"
+      ],
+      "registered_boundary": "Full exact basic-pair commutant conditional correlation and total absolute signed integer Bott charge O(log N); at least one defining irreducible dimension ≥cN^(1−η). No identification with approximate horizontal frames.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2648",
+      "state": "proved",
+      "title": "Actual two-copy transverse structural Fourier curvature currents",
+      "source": "mathematics/fixed-map/registration_trace_2648.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/hilbert_global_heat_current_lie_2640_2657.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/hilbert_global_heat_current_lie_2640_2657.tex",
+          "line": 411
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2647"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/MANIFEST.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/README.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/fundamental/peer/independent_two_copy_curvature_current.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/geometry/transverse_current_replay.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/geometry/TransverseStructuralWardFinite.log",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/geometry/transverse_ward_manifest.sha256",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/fundamental/peer/verify_critical_and_two_copy.py",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/fundamental/peer/critical_and_two_copy_replay.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/geometry/verify_transverse_current.py",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/sources/turn-0150/native_logarithmic_trace_norm_actual_rectangle_graph_coarea.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/sources/turn-0150/native_true_antiroot_product_high_principal_angle_heisenberg_transfer.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/sources/turn-0130/native_rare_curvature_forced_separated_spectral_transition.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_transverse_current.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/TransverseStructuralWardFinite.lean"
+      ],
+      "registered_boundary": "Actual two-copy commutant conditional current at transverse structural frequencies, no near-state Ward or full survivor rank closure.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2649",
+      "state": "proved",
+      "title": "Actual two-copy Fejer curvature current anti-concentration and sharp Bell offset distribution",
+      "source": "mathematics/fixed-map/registration_trace_2649.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/hilbert_global_heat_current_lie_2640_2657.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/hilbert_global_heat_current_lie_2640_2657.tex",
+          "line": 454
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2647",
+        "BGS-TRACE-2648"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/MANIFEST.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/README.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/independent_two_copy_cells_review.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/geometry/native_Bell_cells_replay.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/geometry/BellFejerCellOffsetFinite.log",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/geometry/bell_cells_manifest.sha256",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/geometry/verify_native_Bell_cells.py",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/sources/turn-0150/native_logarithmic_trace_norm_actual_rectangle_graph_coarea.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/sources/turn-0150/native_true_antiroot_product_high_principal_angle_heisenberg_transfer.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/sources/turn-0130/native_rare_curvature_forced_separated_spectral_transition.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_Bell_cells.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/BellFejerCellOffsetFinite.lean"
+      ],
+      "registered_boundary": "Native positive coherent cell weighted signed current bound and selected actual Bell array, flat-marginal power-sharp support and explicit ℓ¹ offset product law. Not eigenphase spacing or general near horizontals.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2650",
+      "state": "proved",
+      "title": "Uniform native subpower Lie dispersion for arbitrary traceless Hermitian observables",
+      "source": "mathematics/fixed-map/registration_trace_2650.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/hilbert_global_heat_current_lie_2640_2657.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/hilbert_global_heat_current_lie_2640_2657.tex",
+          "line": 517
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2636",
+        "BGS-TRACE-2646"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/MANIFEST.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/README.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/independent_lie_tomography_review.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/holonomy/independent_spectral_lie_and_tangent_review.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/spectral/lie_dispersion_finite.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/holonomy/spectral_lie_peer.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/holonomy/verify_spectral_lie_peer.py",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/spectral/verify_lie_dispersion.py",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/sources/turn-0150/native_logarithmic_trace_norm_actual_rectangle_graph_coarea.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/sources/turn-0150/native_true_antiroot_product_high_principal_angle_heisenberg_transfer.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/sources/turn-0130/native_rare_curvature_forced_separated_spectral_transition.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_lie_dispersion.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/LieDispersionFinite.lean"
+      ],
+      "registered_boundary": "Random-sign homogenization and actual balanced-cut shear on all true bases yield common subpower quadratic commutator dispersion for arbitrary Hermitians. Not uncontrolled temporal decorrelation or covariance-rank growth beyond N.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2651",
+      "state": "proved",
+      "title": "Universal complex native tangent uncertainty and near-linear exact port dictionary",
+      "source": "mathematics/fixed-map/registration_trace_2651.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/hilbert_global_heat_current_lie_2640_2657.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/hilbert_global_heat_current_lie_2640_2657.tex",
+          "line": 554
+        },
+        {
+          "tex": "unified_sections/hilbert_global_heat_current_lie_2640_2657.tex",
+          "line": 589
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2650",
+        "BGS-TRACE-2636"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/MANIFEST.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/README.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/independent_lie_tomography_review.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/independent_tangent_port_geometry_review.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/spectral/tangent_tomography_finite.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/tangent_tomography_independent_replay.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/spectral/verify_tangent_tomography.py",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/verify_tangent_tomography_independent.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_tangent_tomography.py",
+        "computations/verification/verify_tangent_tomography_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePortCountermodelFinite.lean"
+      ],
+      "registered_boundary": "Uniform complex state uncertainty, N^(1+o(1)) stable sampled tangent inversion, ≤2N−2 exact ray dictionary and arbitrary flag overlap gap. Selected control ports, no state-dependent choice of physical echo or native F2 estimate.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2652",
+      "state": "proved",
+      "title": "Growing-depth normalized native derived curvature fields with polynomial evaluation budget",
+      "source": "mathematics/fixed-map/registration_trace_2652.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/hilbert_global_heat_current_lie_2640_2657.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/hilbert_global_heat_current_lie_2640_2657.tex",
+          "line": 606
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2650",
+        "BGS-TRACE-2646"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/MANIFEST.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/README.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/independent_growing_lie_countermodel_review.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/spectral/growing_derived_finite.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/spectral/verify_growing_derived.py",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/sources/turn-0150/native_logarithmic_trace_norm_actual_rectangle_graph_coarea.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/sources/turn-0150/native_true_antiroot_product_high_principal_angle_heisenberg_transfer.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/sources/turn-0130/native_rare_curvature_forced_separated_spectral_transition.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_growing_derived.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/GrowingWardBudgetFinite.lean"
+      ],
+      "registered_boundary": "Actual derived Lie fields to increasing depths, uniform subpower cap and true integrated Ward via scalar energy normalization and conditional signed concentration. No rank or covariance dimension conclusion; Tropp historical context only, proof uses direct scalar-dominated GT.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2653",
+      "state": "proved",
+      "title": "Prime-power tensor comparison shows strong observable uncertainty and rare commutator marker cannot alone exclude extensive fixed space",
+      "source": "mathematics/fixed-map/registration_trace_2653.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/hilbert_global_heat_current_lie_2640_2657.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/hilbert_global_heat_current_lie_2640_2657.tex",
+          "line": 649
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2650",
+        "BGS-TRACE-2651",
+        "BGS-TRACE-2652"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/MANIFEST.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/README.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/independent_growing_lie_countermodel_review.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/spectral/tensor_countermodel_finite.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/spectral/verify_tensor_countermodel.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_tensor_countermodel.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePortCountermodelFinite.lean"
+      ],
+      "registered_boundary": "Explicit nonnative 41-power compact product comparator has stronger variance/dispersion and rare actual small commutator log but >N^1.6 exact degree-two invariants. Fails native Bott ±1 and structural geometry; not counterexample to BGS.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2654",
+      "state": "proved",
+      "title": "Native quadratic cut dispersion, two-share decoding obstruction and one-reader PPT witness",
+      "source": "mathematics/fixed-map/registration_trace_2654.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/hilbert_global_heat_current_lie_2640_2657.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/hilbert_global_heat_current_lie_2640_2657.tex",
+          "line": 713
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2636",
+        "BGS-TRACE-2650"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/MANIFEST.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/README.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/spectral/audit_holonomy.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/spectral/audit_holonomy_ppt.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/holonomy/cut_orbit_two_share_finite.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/holonomy/cut_partial_transpose_finite.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/holonomy/MANIFEST.sha256",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/holonomy/TwoShareCutFinite.log",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/spectral/audit_cut_readout.py",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/spectral/audit_cut_readout.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/spectral/audit_ppt.py",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/spectral/audit_ppt.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/holonomy/verify_cut_orbit_two_share.py",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/holonomy/verify_cut_partial_transpose.py",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/sources/turn-0150/native_logarithmic_trace_norm_actual_rectangle_graph_coarea.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/sources/turn-0150/native_true_antiroot_product_high_principal_angle_heisenberg_transfer.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/sources/turn-0130/native_rare_curvature_forced_separated_spectral_transition.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_cut_orbit_two_share.py",
+        "computations/verification/verify_cut_partial_transpose.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/TwoShareCutFinite.lean"
+      ],
+      "registered_boundary": "Actual cut-independent control-word dispersion, two disjoint noisy readouts and one-reader negativity/PPT separation, under genuine local invariance; no unrestricted near-rank bound.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2655",
+      "state": "proved",
+      "title": "Native linear cut-readout and adaptive recorded entropy against delayed quantum side information",
+      "source": "mathematics/fixed-map/registration_trace_2655.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/hilbert_global_heat_current_lie_2640_2657.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/hilbert_global_heat_current_lie_2640_2657.tex",
+          "line": 856
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2654",
+        "BGS-TRACE-2650"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/MANIFEST.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/README.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/spectral/audit_linear_readouts.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/spectral/audit_ordered_pair.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/independent_delayed_reader_review.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/holonomy/linear_cut_record_finite.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/holonomy/LinearCutRecordFinite.log",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/delayed_reader_independent_replay.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/holonomy/verify_linear_cut_record.py",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/verify_delayed_reader_independent.py",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/sources/turn-0150/native_logarithmic_trace_norm_actual_rectangle_graph_coarea.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/sources/turn-0150/native_true_antiroot_product_high_principal_angle_heisenberg_transfer.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/sources/turn-0130/native_rare_curvature_forced_separated_spectral_transition.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_linear_cut_record.py",
+        "computations/verification/verify_delayed_reader_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/LinearCutRecordFinite.lean"
+      ],
+      "registered_boundary": "Actual rare-cut linear readout plus controlled fresh-word private trajectory entropy with initial finite physical-register quantum reader, no outcome leakage, explicit coherent-equality counterinstrument and partial dephasing tolerance. Not uncontrolled native echo.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2656",
+      "state": "proved",
+      "title": "True signed Wilson curvature cannot admit monotone or sharply locked pair records",
+      "source": "mathematics/fixed-map/registration_trace_2656.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/hilbert_global_heat_current_lie_2640_2657.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/hilbert_global_heat_current_lie_2640_2657.tex",
+          "line": 950
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2646",
+        "BGS-TRACE-2650",
+        "BGS-TRACE-2655"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/MANIFEST.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/README.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/spectral/audit_ordered_pair.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/holonomy/curvature_branching_finite.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/holonomy/CurvaturePairBranchFinite.log",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/spectral/audit_ordered_pair.py",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/spectral/audit_ordered_pair.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/holonomy/verify_curvature_branching.py",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/sources/turn-0150/native_logarithmic_trace_norm_actual_rectangle_graph_coarea.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/sources/turn-0150/native_true_antiroot_product_high_principal_angle_heisenberg_transfer.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/sources/turn-0130/native_rare_curvature_forced_separated_spectral_transition.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_curvature_branching.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/CurvaturePairBranchFinite.lean"
+      ],
+      "registered_boundary": "In genuine candidate common-horizontal frame arbitrary bounded two-reader Hermitian obstruction rules out tight monotone pair prediction and sharp quiet rare-edge locking; not general rank or signed Half proof.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2657",
+      "state": "proved",
+      "title": "Occupied native curvature pair-sum branching versus vertical branching",
+      "source": "mathematics/fixed-map/registration_trace_2657.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/hilbert_global_heat_current_lie_2640_2657.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/hilbert_global_heat_current_lie_2640_2657.tex",
+          "line": 1019
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2656"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/MANIFEST.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/README.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/independent_occupied_pair_branch_review.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/holonomy/curvature_branching_finite.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/holonomy/CurvaturePairBranchFinite.log",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/holonomy/verify_curvature_branching.py",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/sources/turn-0150/native_logarithmic_trace_norm_actual_rectangle_graph_coarea.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/sources/turn-0150/native_true_antiroot_product_high_principal_angle_heisenberg_transfer.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/sources/turn-0130/native_rare_curvature_forced_separated_spectral_transition.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_curvature_branching.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/CurvaturePairBranchFinite.lean"
+      ],
+      "registered_boundary": "True conditional spectral pairs in a putative native frame have occupied polynomially weighted vertical or compensating pair-sum branches at comparison widths N^(-2/5+θ); no simultaneous branching necessity, no closure of coherent survivor rank.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -120658,6 +121437,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/actual_exact_native_trace_prefix_cannot_give_faster_weak_heat.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/actual_first_seven_commutant.md",
       "topics": [
         "fixed-map"
@@ -120708,6 +121494,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-024"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/actual_one_step_mesoscopic_fisher_relaxation_sharp_from_prefix.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/actual_raw_clock_network_gcd_cancellation.md",
@@ -122311,6 +123104,13 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/extensive_native_scale_countermodel.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/factorial_ordered_diagonal.md",
       "topics": [
         "fixed-map",
@@ -122512,6 +123312,13 @@
     },
     {
       "source": "mathematics/fixed-map/finite_shift_log_arc_cancellation.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/first_nonzero_trace_exact_finite_dyson_damping.md",
       "topics": [
         "fixed-map"
       ],
@@ -123048,6 +123855,13 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/full_lie_dispersion.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/full_ratio_one_shore_cauchy_frame_and_gauged_heat_control.md",
       "topics": [
         "fixed-map"
@@ -123171,6 +123985,13 @@
     },
     {
       "source": "mathematics/fixed-map/general_cue_transport_small_balls_and_code_entropy.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/general_deterministic_circular_heat_global_tv_threshold.md",
       "topics": [
         "fixed-map"
       ],
@@ -123311,6 +124132,13 @@
       "claims_with_this_primary_source": [
         "BGS-FLOW-020"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/growing_derived_curvature.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/haar_port_appendix.md",
@@ -130406,6 +131234,20 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_half_exact_zero_angle_delay_escape_plateau.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_half_scattering_phase_excess_on_every_microscopic_arc.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_hamiltonian_ellipticity_two_hop_frame.md",
       "topics": [
         "fixed-map"
@@ -131233,6 +132075,13 @@
     },
     {
       "source": "mathematics/fixed-map/native_liftable_force_monodromy_peripheral_spectrum.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_linear_cut_readout_entropy_amplification.md",
       "topics": [
         "fixed-map"
       ],
@@ -132218,6 +133067,13 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/native_occupied_curvature_pair_sum_branching.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_odd_primitive_one_step_repeat_insertion_sector.md",
       "topics": [
         "fixed-map"
@@ -132325,6 +133181,13 @@
     },
     {
       "source": "mathematics/fixed-map/native_operator_uniform_heisenberg_dephasing_void_equivalence.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_operator_valued_rectangle_Bott_charge.md",
       "topics": [
         "fixed-map"
       ],
@@ -133301,6 +134164,13 @@
     },
     {
       "source": "mathematics/fixed-map/native_quadratic_cardinality_signed_pair_curvature.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_quadratic_cut_orbit_incompatibility_and_two_share_readout.md",
       "topics": [
         "fixed-map"
       ],
@@ -134326,6 +135196,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1123"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_signed_curvature_ordered_pair_rigidity.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_signed_cyclic_torsion_shadow_track_union.md",
@@ -135502,6 +136379,20 @@
     },
     {
       "source": "mathematics/fixed-map/native_two_continuous_observer_off_diagonal_measure_rigidity.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_two_copy_current_cells_and_Bell_sharpness.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_two_copy_transverse_structural_current.md",
       "topics": [
         "fixed-map"
       ],
@@ -144028,6 +144919,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/rare_rank.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/rational_correspondence_rigidity_20261202.md",
       "topics": [
         "fixed-map"
@@ -149199,6 +150097,168 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/registration_trace_2640.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2640"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2641.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2641"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2642.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2642"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2643.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2643"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2644.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2644"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2645.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2645"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2646.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2646"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2647.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2647"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2648.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2648"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2649.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2649"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2650.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2650"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2651.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2651"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2652.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2652"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2653.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2653"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2654.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2654"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2655.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2655"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2656.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2656"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2657.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2657"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/relative_primitive_actions_preserve_native_jets_20261211.md",
       "topics": [
         "fixed-map"
@@ -149795,6 +150855,13 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/tangent_port_geometry.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/ternary_j111_five_sixths_two_spacing_collective_physical_20261209.md",
       "topics": [
         "fixed-map"
@@ -149995,6 +151062,13 @@
     },
     {
       "source": "mathematics/fixed-map/uniform_quadratic_gaussian_replacement_for_all_unitary_diagonal_entries.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/uniform_tangent_tomography.md",
       "topics": [
         "fixed-map"
       ],
