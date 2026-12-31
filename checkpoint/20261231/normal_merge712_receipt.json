@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "pr": 712,
+  "normal_protected_merge": true,
+  "expected_head_sha": "d66af1b2444a62fd196b9117987d44ef46ac6e74",
+  "verified_base": "71a3c332e5cf5b4fbb8cb70beaab179395e82b41",
+  "verified_merge_test": "80d3f31f70817aa7d3ec755c4985e31f0e0a18dd",
+  "verified_tree": "e116e7285554233433f8b848c9a5c83f8ffb3dcf",
+  "mandatory_checks": "18/18 exact fresh direct-main all success after mark-ready",
+  "merge_result": {
+    "merged": true,
+    "sha": "689cc9ab331f5cb83de96d1b707663b17913164c",
+    "message": "Pull Request successfully merged"
+  },
+  "independent_git_rest": {
+    "main": "689cc9ab331f5cb83de96d1b707663b17913164c",
+    "tree": "e116e7285554233433f8b848c9a5c83f8ffb3dcf",
+    "ordered_parents": [
+      "71a3c332e5cf5b4fbb8cb70beaab179395e82b41",
+      "d66af1b2444a62fd196b9117987d44ef46ac6e74"
+    ],
+    "pr_state": "closed",
+    "pr_merged": true,
+    "merged_at": "2026-12-31T07:05:06Z"
+  },
+  "next_direct": {
+    "number": 716,
+    "base_branch": "main",
+    "base": "689cc9ab331f5cb83de96d1b707663b17913164c",
+    "head": "d78b7e7ed7e51c0093c6ee68da58aaa486f93232",
+    "head_branch": "proof/grothendieck-direct-main-2612-2620-20261231",
+    "merge_test": "92a6bf5a1aff5f96bb05c90e158a6d4d562ed0b4",
+    "tree": "708bba9f9bebcdacde810f481b303ad5a14b711a",
+    "ordered_parents": [
+      "689cc9ab331f5cb83de96d1b707663b17913164c",
+      "d78b7e7ed7e51c0093c6ee68da58aaa486f93232"
+    ],
+    "draft": true,
+    "mergeable": true,
+    "changed_files": 331,
+    "scope": "Fresh mandatory current-main CI required; no stale stacked CI accepted."
+  }
+}
