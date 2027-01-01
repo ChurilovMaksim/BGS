@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/cc682add259f/cold_reflection_jan1/verify_mesoscopic_optical_census.py", line 150, in <module>
+    ck('trace_and_determinant_comparator_not_actual_matrix',abs(Ftrans(.6)-Ftrans(0))>.012 if mut!='extrapolate' else Ftrans(.6)==Ftrans(0))
+  File "/workspace/scratch/cc682add259f/cold_reflection_jan1/verify_mesoscopic_optical_census.py", line 13, in ck
+    if not bool(v):raise RuntimeError(k)
+                   ^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: trace_and_determinant_comparator_not_actual_matrix
