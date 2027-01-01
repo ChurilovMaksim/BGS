@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/cc682add259f/cold_reflection_jan1/verify_true_interior_counts_and_budget.py", line 112, in <module>
+    if '--bad-center' in sys.argv:ck('false_drop_mandatory_center',-np.log(.5)==0)
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/cc682add259f/cold_reflection_jan1/verify_true_interior_counts_and_budget.py", line 13, in ck
+    if not bool(v):raise RuntimeError(key)
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: false_drop_mandatory_center

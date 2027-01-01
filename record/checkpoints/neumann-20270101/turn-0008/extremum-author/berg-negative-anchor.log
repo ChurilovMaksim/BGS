@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/cc682add259f/cold_reflection_jan1/verify_bergman_tangent.py", line 83, in <module>
+    if '--bad-anchor' in sys.argv:ck("false_shift_minimizer",d>np.log(3))
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/cc682add259f/cold_reflection_jan1/verify_bergman_tangent.py", line 13, in ck
+    if not bool(value):raise RuntimeError(key)
+                       ^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: false_shift_minimizer
