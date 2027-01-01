@@ -1,0 +1,820 @@
+{
+  "status": "candidate stage only, never registered",
+  "required_base": "Exact normal PR723 verified main; direct clean base required; preserved 2678–2682 separate. No stale merges. External, named raw prerequisite and full main re-review required.",
+  "entries": [
+    {
+      "id": "BGS-TRACE-2683",
+      "title": "One fixed phase cyclic Jacobi dual forces every ordinary Sine₂ pair measure; p−1 phases for complete products",
+      "boundary": "General realizable stationary density-one canonical beta-two law, actual rank-one fixed-phase invariance. Exact signed dual and complete two-point weak-limit law, not prelimit pair UI/native invariance.",
+      "dependency_candidates": [
+        "BGS-TRACE-2480",
+        "BGS-TRACE-2490",
+        "BGS-TRACE-2607",
+        "BGS-TRACE-2608",
+        "BGS-TRACE-2609",
+        "BGS-TRACE-2610",
+        "BGS-TRACE-2611"
+      ],
+      "external_scoped_contracts": [
+        "EXT-KLZF-2022 append additional use: arXiv v2 Definition4 and Proposition13 equations 2.4.21–2.4.23, pp20–21; old Brownian contract intact."
+      ],
+      "remaining_integration_gates": [
+        "Metadata scoped extension and exact new direct/transitive dependency graph."
+      ],
+      "sources": [
+        {
+          "path": "mathematics/fixed-map/general_fixed_phase_jacobi_dual_stationarity.md",
+          "sha256": "4333f5d43518de63bd4dd1d831067d001324a1d1424b04340802d7524604e051",
+          "raw": "raw/frozen_raw_priority_2683_2694/sources/micro_universality/general_fixed_phase_jacobi_dual_stationarity.md"
+        }
+      ],
+      "verifiers": [
+        {
+          "path": "computations/verification/verify_groth_20270101_single_phase_bead_finite_controls.py",
+          "sha256": "ed6e6fd3f88b47488efd21bc8ecb75d42735e4a2e220f022b2650dedfdba4c06",
+          "raw": "raw/frozen_raw_priority_2683_2694/sources/micro_universality/verify_single_phase_bead_finite_controls.py",
+          "raw_sha256": "52692975b473f031fd6532f0a08ff796c9f7dd5c768feab34371a12cb27e2758",
+          "protected_or_voluntary": true,
+          "assertion_count": 9,
+          "guard_only_non_guard_AST_identical": true,
+          "output_route": "--output",
+          "output_scope": "same scientific argument expression, optional explicit artifact path only, default no source output"
+        }
+      ],
+      "formalization": [
+        {
+          "path": "formalization/Bgs/BeadJacobiHuberFinite.lean",
+          "sha256": "f0ed8d960a9bfb0c5c38e04f6c2320b3e108cad3ae2f9dd224b89330cb7f70d7",
+          "raw": "raw/frozen_raw_priority_2683_2694/sources/micro_universality/BeadJacobiHuberFinite.lean"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "raw/frozen_raw_priority_2683_2694/sources/relay_reconcile/new_cycle_reviews/independent_new_cycle_analytic_audit.md",
+          "sha256": "dfa52a9e5da16386197458559dee98c1b8ccdcc20c8f8d59cb3fd1d0357fbe2a"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2683_2694/sources/relay_reconcile/new_cycle_reviews/replay/receipt.json",
+          "sha256": "25801ccdde1670cbe7306b15fb393aec76b3e67592fa662b9ce0b9a104d12b03"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2683_2694/sources/root_chiral/independent_fixed_phase_jacobi_dual_review.md",
+          "sha256": "e7f1e0c86eaa49f506902471a20ff371349c12a230a6542b0317b2313cc46592"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2683_2694/sources/micro_universality/verify_single_phase_bead_finite_controls.py",
+          "sha256": "52692975b473f031fd6532f0a08ff796c9f7dd5c768feab34371a12cb27e2758"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2683_2694/sources/micro_universality/verify_single_phase_bead_finite_controls.json",
+          "sha256": "97ecd31cce63968823549f9fe029947dc3a07b0ce40530cbfc5430034ca389b2"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2683_2694/sources/micro_universality/BeadJacobiHuberFinite.lean",
+          "sha256": "f0ed8d960a9bfb0c5c38e04f6c2320b3e108cad3ae2f9dd224b89330cb7f70d7"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2683_2694/sources/relay_reconcile/new_cycle_reviews/lean/BeadJacobiHuberFinite.log",
+          "sha256": "c86e49963f6836f0e7d799173a88c56ab14d9522e55219a5a26d5044c9be3690"
+        }
+      ],
+      "source_packet": "frozen_raw_priority_2683_2694"
+    },
+    {
+      "id": "BGS-TRACE-2684",
+      "title": "Full single-phase beta-two bead uniqueness by exact Palm Huber dissipation",
+      "boundary": "Conditional on 2683; stationary realizable density-one class, fixed finite h, canonical gauge. Strict dissipation identifies Palm and all spatial laws; no general-beta or actual BGS stationarity claim.",
+      "dependency_candidates": [
+        "BGS-TRACE-2683",
+        "BGS-TRACE-2609",
+        "BGS-TRACE-2607"
+      ],
+      "external_scoped_contracts": [
+        "Najnudel–Virág 2021 PTRF179:589–647 DOI10.1007/s00440-021-01034-8, published PDF SHA70d546c26a480408061f9d739e0edabf05fa8d5b2f9df6f9c8f7858ac0018451 p594 contextual broader uniqueness question; Theorem13 fixed-level construction; no uniqueness theorem imported.",
+        "EXT-SOSH-2000 reference sine law stationary mixing if needed; standard Herglotz representation derivative scope."
+      ],
+      "remaining_integration_gates": [
+        "Preserve contextual source edition distinct from arXiv v1; no proof-wide Lean claim."
+      ],
+      "sources": [
+        {
+          "path": "mathematics/fixed-map/general_single_phase_bead_ergodicity_by_palm_huber_dissipation.md",
+          "sha256": "a914a53102dd9f615885a3a5036ae63b40aa4c1c09c0d964b18911aa5c2d968d",
+          "raw": "raw/frozen_raw_priority_2683_2694/sources/micro_universality/general_single_phase_bead_ergodicity_by_palm_huber_dissipation.md"
+        }
+      ],
+      "verifiers": [
+        {
+          "path": "computations/verification/verify_groth_20270101_single_phase_bead_finite_controls.py",
+          "sha256": "ed6e6fd3f88b47488efd21bc8ecb75d42735e4a2e220f022b2650dedfdba4c06",
+          "raw": "raw/frozen_raw_priority_2683_2694/sources/micro_universality/verify_single_phase_bead_finite_controls.py",
+          "raw_sha256": "52692975b473f031fd6532f0a08ff796c9f7dd5c768feab34371a12cb27e2758",
+          "protected_or_voluntary": true,
+          "assertion_count": 9,
+          "guard_only_non_guard_AST_identical": true,
+          "output_route": "--output",
+          "output_scope": "same scientific argument expression, optional explicit artifact path only, default no source output"
+        }
+      ],
+      "formalization": [
+        {
+          "path": "formalization/Bgs/BeadJacobiHuberFinite.lean",
+          "sha256": "f0ed8d960a9bfb0c5c38e04f6c2320b3e108cad3ae2f9dd224b89330cb7f70d7",
+          "raw": "raw/frozen_raw_priority_2683_2694/sources/micro_universality/BeadJacobiHuberFinite.lean"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "raw/frozen_raw_priority_2683_2694/sources/relay_reconcile/new_cycle_reviews/independent_new_cycle_analytic_audit.md",
+          "sha256": "dfa52a9e5da16386197458559dee98c1b8ccdcc20c8f8d59cb3fd1d0357fbe2a"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2683_2694/sources/relay_reconcile/new_cycle_reviews/replay/receipt.json",
+          "sha256": "25801ccdde1670cbe7306b15fb393aec76b3e67592fa662b9ce0b9a104d12b03"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2683_2694/sources/horizontal_index/independent_palm_huber_bead_uniqueness_audit.md",
+          "sha256": "d58cc67e53f5d9554586bc16e28c0799778f5473e3c3c993b51735ad995e2c05"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2683_2694/sources/micro_universality/verify_single_phase_bead_finite_controls.py",
+          "sha256": "52692975b473f031fd6532f0a08ff796c9f7dd5c768feab34371a12cb27e2758"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2683_2694/sources/micro_universality/verify_single_phase_bead_finite_controls.json",
+          "sha256": "97ecd31cce63968823549f9fe029947dc3a07b0ce40530cbfc5430034ca389b2"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2683_2694/sources/micro_universality/BeadJacobiHuberFinite.lean",
+          "sha256": "f0ed8d960a9bfb0c5c38e04f6c2320b3e108cad3ae2f9dd224b89330cb7f70d7"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2683_2694/sources/relay_reconcile/new_cycle_reviews/lean/BeadJacobiHuberFinite.log",
+          "sha256": "c86e49963f6836f0e7d799173a88c56ab14d9522e55219a5a26d5044c9be3690"
+        }
+      ],
+      "source_packet": "frozen_raw_priority_2683_2694"
+    },
+    {
+      "id": "BGS-TRACE-2693",
+      "title": "Conservative bead transport gives uniqueness for every beta and general positive iid marks within weak-polynomial count rigidity",
+      "boundary": "Stationary simple intensity-one laws with Var C_L=O(L^{1/16}), iid positive weights mean1 finite second moment and some fixed-sum inverse 5/4 moment, arbitrary independent finite real level. At most one law; Sine_beta existence by primary NV gives uniqueness within class, not arbitrary invariant laws, not native actual stationarity.",
+      "dependency_candidates": [
+        "BGS-TRACE-2684",
+        "BGS-TRACE-2609"
+      ],
+      "external_scoped_contracts": [
+        "Najnudel–Virág arXiv:1904.00848v1 Theorem3 p8 spatial PV; Theorem9 and Prop11 p17 standard reference Sine_beta invariant law for any independent level and log point variance, precise factor −1/π after rescaling. Companion arXiv:1904.00858v1 Theorem1 printed p3 Sine_beta variance. Published p594 uniqueness question attribution only. No uniqueness imported."
+      ],
+      "remaining_integration_gates": [
+        "Primary metadata separate existence/variance from new uniqueness theorem; guard-only replacement exact original body and fresh adverse checks. Full hosted gates required."
+      ],
+      "sources": [
+        {
+          "path": "mathematics/fixed-map/general_rigid_bead_invariant_measure_uniqueness_all_beta_and_positive_marks.md",
+          "sha256": "316dda73d28ff3bfe9807e1de1a97a1e2dedb1248c7d31e5ace3b4335f070ccb",
+          "raw": "raw/frozen_raw_priority_2683_2694/sources/micro_universality/general_rigid_bead_invariant_measure_uniqueness_all_beta_and_positive_marks.md"
+        }
+      ],
+      "verifiers": [
+        {
+          "path": "computations/verification/verify_groth_20270101_general_weight_bead_finite_controls.py",
+          "sha256": "6a7d8efbcb86ead3c5fb2b43c982710d0d3c11f4584f5bbf240a868037aa8bca",
+          "raw": "raw/frozen_raw_priority_2683_2694/sources/relay_reconcile/new_cycle_reviews/corrected/verify_general_weight_bead_finite_controls.py",
+          "raw_sha256": "8ded07f88653fe81ffaa52e951b9a9e684b49f58615f4b5af2d54a5faf686942",
+          "protected_or_voluntary": true,
+          "assertion_count": 6,
+          "guard_only_non_guard_AST_identical": true,
+          "output_route": "--output",
+          "output_scope": "same scientific argument expression, optional explicit artifact path only, default no source output"
+        }
+      ],
+      "formalization": [
+        {
+          "path": "formalization/Bgs/HuberPolynomialTailFinite.lean",
+          "sha256": "aa0da07507e7a2587895fdc53277064272ed7b373d4b2b4a79c0e62922699bae",
+          "raw": "raw/frozen_raw_priority_2683_2694/sources/micro_universality/HuberPolynomialTailFinite.lean"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "raw/frozen_raw_priority_2683_2694/sources/relay_reconcile/new_cycle_reviews/independent_all_beta_hex_ward_addendum.md",
+          "sha256": "5439866cffa77c0ea5f76859420ae68d7d44bf1867ed9ef2f7138e8f5be78d37"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2683_2694/sources/micro_universality/verify_general_weight_bead_finite_controls.py",
+          "sha256": "5655a9f44178e348b1c207da8701052682204cdf7e2ab1b42cb931eba0a0e09a"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2683_2694/sources/relay_reconcile/new_cycle_reviews/corrected/general_weight_guard_replacement_receipt.json",
+          "sha256": "b5e1f6ebc038d0a23a037893ddabf7543d5f46214bf2fb5fe554048f1ea5757c"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2683_2694/sources/relay_reconcile/new_cycle_reviews/corrected/verify_general_weight_bead_finite_controls.py",
+          "sha256": "8ded07f88653fe81ffaa52e951b9a9e684b49f58615f4b5af2d54a5faf686942"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2683_2694/sources/relay_reconcile/new_cycle_reviews/corrected/verify_general_weight_bead_finite_controls.json",
+          "sha256": "c478db096d8c6819a54981be92f0b9fd969f28985b16f78fab04140f73586ee4"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2683_2694/sources/micro_universality/HuberPolynomialTailFinite.lean",
+          "sha256": "aa0da07507e7a2587895fdc53277064272ed7b373d4b2b4a79c0e62922699bae"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2683_2694/sources/relay_reconcile/new_cycle_reviews/lean/HuberPolynomialTailFinite.log",
+          "sha256": "71ac093c7b4479d473eb7c25ac32033e179584bda44d71ebd44de8ac5b3607e6"
+        }
+      ],
+      "source_packet": "frozen_raw_priority_2683_2694"
+    },
+    {
+      "id": "BGS-TRACE-2695",
+      "title": "Complete spatially stationary invariant-law uniqueness of Sine-beta for every beta and arbitrary independent level law; automatic logarithmic count variance",
+      "boundary": "All spatially stationary locally finite integer point laws of prescribed finite positive component density, including multiplicities. IID normalized Gamma marks for every β>0, arbitrary independent finite real level law, no moments of level or initial second-count/PV/simplicity assumptions. Automatic canonical PV, duplicate elimination, exact bounded-current log dissipation O(log L) variance, strict conservative Palm coupling, growing near-mark list removes inverse fixed-sum moment. Sine-beta uniqueness at each density; finite intensity mixtures over preserved density with empty identity branch. General iid positive mean-one finite4th + negative-log² marks at most one, no existence. Not unrestricted nonstationinary law uniqueness and not actual BGS.",
+      "dependency_candidates": [
+        "BGS-TRACE-2693"
+      ],
+      "external_scoped_contracts": [
+        "Cotlar 1955/Petersen Proc AMS88 (1983), p39 DOI10.1090/S0002-9939-1983-0691275-2 classical symmetric L1 ergodic Hilbert transform; inspected article author text, publisher PDF inaccessible honestly disclosed.",
+        "Najnudel–Virág 2021 p594 question, published Th13 p610/arXiv1904.00848v1 Th9 p17 Gamma existence for arbitrary independent level. Exact scaling signs; no uniqueness imported.",
+        "Assiotis DLR 2609.06832v1 Th1.1 and Assiotis–Suzuki 2610.10849v1 Th1.1/cor1.2/1.3 related works only, different hypotheses/kernel, not proof dependencies. No exhaustive priority claim."
+      ],
+      "remaining_integration_gates": [
+        "Main proof dossier complete; include five exact analytic parts in unified manuscript and standalone preparation; newer general theorem not a replacement of prior scoped immutable claim. Confirm exact external attribution and full hosted independent gates."
+      ],
+      "sources": [
+        {
+          "path": "mathematics/fixed-map/general_stationary_beta_bead_uniqueness_consolidated_theorem.md",
+          "sha256": "a28293850721c3859579d3a1f3fdefbf41680f8129bd46bb717761126ea4930d",
+          "raw": "raw/frozen_raw_priority_2695_2702/sources/micro_universality/general_stationary_beta_bead_uniqueness_consolidated_theorem.md"
+        },
+        {
+          "path": "mathematics/fixed-map/general_stationary_canonical_stieltjes_principal_value_from_ergodic_Hilbert_transform.md",
+          "sha256": "42362744071a723304f9cafc99fe146ca2e6641bbded067492c3813d17297118",
+          "raw": "raw/frozen_raw_priority_2695_2702/sources/root_chiral/general_stationary_canonical_stieltjes_principal_value_from_ergodic_Hilbert_transform.md"
+        },
+        {
+          "path": "mathematics/fixed-map/general_stationary_bead_forces_logarithmic_count_variance.md",
+          "sha256": "76248f1305cb8e0f94baf40e84bf63f6b255e74f187d06bc164ef334e35b6b92",
+          "raw": "raw/frozen_raw_priority_2695_2702/sources/micro_universality/general_stationary_bead_forces_logarithmic_count_variance.md"
+        },
+        {
+          "path": "mathematics/fixed-map/general_bead_random_level_uniform_coercivity_and_automatic_rigidity.md",
+          "sha256": "37d25dd180520df3d64a6a5f3f6b964d496cebfdecd5544c975a499b7d142009",
+          "raw": "raw/frozen_raw_priority_2695_2702/sources/micro_universality/general_bead_random_level_uniform_coercivity_and_automatic_rigidity.md"
+        },
+        {
+          "path": "mathematics/fixed-map/general_rigid_bead_invariant_measure_uniqueness_all_beta_and_positive_marks.md",
+          "sha256": "316dda73d28ff3bfe9807e1de1a97a1e2dedb1248c7d31e5ace3b4335f070ccb",
+          "raw": "raw/frozen_raw_priority_2683_2694/sources/micro_universality/general_rigid_bead_invariant_measure_uniqueness_all_beta_and_positive_marks.md"
+        }
+      ],
+      "verifiers": [
+        {
+          "path": "computations/verification/verify_groth_20270101_bead_inverse_height_identity.py",
+          "sha256": "e461ff9dce16672c0f96e19479a2f69896042ebecddfdcd7e663528a569e043a",
+          "raw": "raw/frozen_raw_priority_2695_2702/sources/root_chiral/verify_bead_inverse_height_identity.py",
+          "raw_sha256": "0081a4e01790a4cad465e06b571098814e48a7d363702bfc99661025568acde8",
+          "protected_or_voluntary": true,
+          "assertion_count": 1,
+          "guard_only_non_guard_AST_identical": true,
+          "output_route": null,
+          "output_scope": "unchanged"
+        },
+        {
+          "path": "computations/verification/verify_groth_20270101_bead_uniform_h_and_broad_tail_finite_controls.py",
+          "sha256": "0f8f2a87fdc29565e74858cb1dbf1eb48169cd8c828a6aa05d895f7ac36ae54e",
+          "raw": "raw/frozen_raw_priority_2695_2702/sources/micro_universality/verify_bead_uniform_h_and_broad_tail_finite_controls.py",
+          "raw_sha256": "6d9d82af637842f92d2627e9225475c9765c4100ffe64310dd36d032840af9b1",
+          "protected_or_voluntary": true,
+          "assertion_count": 3,
+          "guard_only_non_guard_AST_identical": true,
+          "output_route": "--output",
+          "output_scope": "same scientific argument expression, optional explicit artifact path only, default no source output"
+        },
+        {
+          "path": "computations/verification/verify_groth_20270101_bead_inverse_height_independent.py",
+          "sha256": "4cd2e62e7ca5303e080152d90fd5e2a7b2082230bac890fb4bb0106f092c0ce2",
+          "raw": "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/verify_bead_inverse_height_independent.py",
+          "raw_sha256": "f9715cb96894e43e7920c62cb6c828ac76e9faa4a081bd025a70d226609f049f",
+          "protected_or_voluntary": true,
+          "assertion_count": 0,
+          "guard_only_non_guard_AST_identical": true,
+          "output_route": null,
+          "output_scope": "unchanged"
+        }
+      ],
+      "formalization": [
+        {
+          "path": "formalization/Bgs/BeadInverseHeightFinite.lean",
+          "sha256": "518d74a73ee0385272019d017044384b69faec25c0ea00039b5d524359651057",
+          "raw": "raw/frozen_raw_priority_2695_2702/sources/micro_universality/BeadInverseHeightFinite.lean"
+        },
+        {
+          "path": "formalization/Bgs/HuberPolynomialTailFinite.lean",
+          "sha256": "aa0da07507e7a2587895fdc53277064272ed7b373d4b2b4a79c0e62922699bae",
+          "raw": "raw/frozen_raw_priority_2683_2694/sources/micro_universality/HuberPolynomialTailFinite.lean"
+        },
+        {
+          "path": "formalization/Bgs/BeadConsolidatedFinite.lean",
+          "sha256": "5140676e7f543c0c9de140690b50d1ebf18cbcf54310ee1cc96c3071b2a3e6b0",
+          "raw": "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/lean/BeadConsolidatedFinite.lean"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/independent_followup_peer_review.md",
+          "sha256": "eb9a8a20fbf0a94f402118daf99b3ae2f4686b3f92c05996890e2265f9dd10ea"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/consolidated_bead_native_and_finite_abel_addendum.md",
+          "sha256": "b26a3c78100640bf711381e99b63475918deaef186124fd917a58577c6cd3e98"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/bead_stationary_uniqueness_complete_proof.md",
+          "sha256": "9a3641ae3dc0e6a37622fbad523217de7fe9a8cc56f5c9877245af2c6f7a4354"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/general_huber_without_inverse_mark_moment.md",
+          "sha256": "a6347f64ede37affbddb866f00fbd03fbbd5f8d5998f467ea19c47fba67647d8"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2695_2702/sources/root_chiral/bead_invariance_novelty_and_recent_dlr_boundary_20270101.md",
+          "sha256": "8d0cf158b92299d4b199bbe012d34417539a9cc9ee4cacb17732f252cc5238c5"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2695_2702/sources/root_chiral/verify_bead_inverse_height_identity.py",
+          "sha256": "0081a4e01790a4cad465e06b571098814e48a7d363702bfc99661025568acde8"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2695_2702/sources/root_chiral/bead_inverse_height_finite.json",
+          "sha256": "f6bfc4aa1a7d34334f39070b641422400122f1644802d9a67d6f66fa52b729b3"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2695_2702/sources/micro_universality/verify_bead_uniform_h_and_broad_tail_finite_controls.py",
+          "sha256": "6d9d82af637842f92d2627e9225475c9765c4100ffe64310dd36d032840af9b1"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2695_2702/sources/micro_universality/verify_bead_uniform_h_and_broad_tail_finite_controls.json",
+          "sha256": "b3cbbfca69cc8afc1f36b9c3350eff75cac3c735e3da0bf39ecaa3b7f33b243a"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/verify_bead_inverse_height_independent.py",
+          "sha256": "f9715cb96894e43e7920c62cb6c828ac76e9faa4a081bd025a70d226609f049f"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/bead_inverse_height_independent_finite.json",
+          "sha256": "995e038a9a2048c0e0333a1a99dbb55fdadf05c804abeac607926d508e838a3c"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2695_2702/sources/root_chiral/bead_inverse_height_finite.json",
+          "sha256": "f6bfc4aa1a7d34334f39070b641422400122f1644802d9a67d6f66fa52b729b3"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/replay/latest/verify_bead_inverse_height_identity-O.log",
+          "sha256": "c8efb52119828c212f2d4951b954ca0d26c12314d49a08141e2289f2ef5f952b"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/replay/latest/verify_bead_inverse_height_identity-O.log",
+          "sha256": "c8efb52119828c212f2d4951b954ca0d26c12314d49a08141e2289f2ef5f952b"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/replay/latest/verify_bead_uniform_h_and_broad_tail_finite_controls.stdout",
+          "sha256": "8f8d5053c0d47f16590117a402e592c19766996a45787facef72bc1b777ecb67"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/replay/latest/verify_bead_uniform_h_and_broad_tail_finite_controls-O.log",
+          "sha256": "5182630112800f506ebd0453e8c92cade1d1b22f8f3a5f218644505efaa012cc"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/replay/latest/verify_bead_uniform_h_and_broad_tail_finite_controls-O.log",
+          "sha256": "5182630112800f506ebd0453e8c92cade1d1b22f8f3a5f218644505efaa012cc"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2695_2702/sources/micro_universality/BeadInverseHeightFinite.lean",
+          "sha256": "518d74a73ee0385272019d017044384b69faec25c0ea00039b5d524359651057"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2683_2694/sources/micro_universality/HuberPolynomialTailFinite.lean",
+          "sha256": "aa0da07507e7a2587895fdc53277064272ed7b373d4b2b4a79c0e62922699bae"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/lean/BeadInverseHeightFinite.log",
+          "sha256": "8996e0b6ea028b7f781e55e8c85d233f990d89be0d8312fde8e9a38d007c7985"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2683_2694/sources/relay_reconcile/new_cycle_reviews/lean/HuberPolynomialTailFinite.log",
+          "sha256": "71ac093c7b4479d473eb7c25ac32033e179584bda44d71ebd44de8ac5b3607e6"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/lean/BeadConsolidatedFinite.lean",
+          "sha256": "5140676e7f543c0c9de140690b50d1ebf18cbcf54310ee1cc96c3071b2a3e6b0"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/lean/BeadConsolidatedFinite.log",
+          "sha256": "a8bc5f9c08cce1d41498e82be8960078920f36443485cf1858aa8614c552c12e"
+        }
+      ],
+      "source_packet": "frozen_raw_priority_2695_2702",
+      "complete_proof_dossier": {
+        "path": "mathematics/fixed-map/bead_stationary_uniqueness_complete_proof.md",
+        "sha256": "9a3641ae3dc0e6a37622fbad523217de7fe9a8cc56f5c9877245af2c6f7a4354",
+        "raw": "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/bead_stationary_uniqueness_complete_proof.md"
+      }
+    },
+    {
+      "id": "BGS-TRACE-2696",
+      "title": "Finite genuine rank-one signed Abel-energy dissipation controls the unheated pair integrability cap",
+      "boundary": "Any finite initial unitary spectrum incl multiplicities. Exact independent normalized Dirichlet marks (Haar at g=1), arbitrary independent nontrivial phase law. Fixed-width positive Abel trace energy E L_N(U;4πR0)≤C[1+∫(1+log)q_N], q_N positive part AFTER signed mean subtraction, not termwise or per phase. No initial density/count moment. TRACE2412 then supplies pair UI/intensity and conditional canonical J2 with actual weak Sine. Actual native signed q cap, weak stationarity both remain open.",
+      "dependency_candidates": [
+        "BGS-TRACE-2695",
+        "BGS-TRACE-2412"
+      ],
+      "external_scoped_contracts": [
+        "TRACE2412 exact retained proof SHA97277399 fixed positive radial cap/prefix equivalence, count-log UI; no external new theorem."
+      ],
+      "remaining_integration_gates": [
+        "Preserve signed q positive part after entire expectation; do not claim actual native cap; full hosted gates."
+      ],
+      "sources": [
+        {
+          "path": "mathematics/fixed-map/general_finite_bead_signed_abel_drop_controls_unheated_pair_tail.md",
+          "sha256": "59394f41d0e7d45ca4b02d2ce7c1eef5edc88b43615609656a3b77c7adde26a9",
+          "raw": "raw/frozen_raw_priority_2695_2702/sources/micro_universality/general_finite_bead_signed_abel_drop_controls_unheated_pair_tail.md"
+        }
+      ],
+      "verifiers": [
+        {
+          "path": "computations/verification/verify_groth_20270101_finite_bead_signed_abel_drop_identities.py",
+          "sha256": "3a8039955760962ec223db154237c742a9dc72f69f084053201907c236b70ee4",
+          "raw": "raw/frozen_raw_priority_2695_2702/sources/micro_universality/verify_finite_bead_signed_abel_drop_identities.py",
+          "raw_sha256": "660090c14d3dc6085542b50e0f782a5fde733d18893e5e48139f4a20f1668483",
+          "protected_or_voluntary": true,
+          "assertion_count": 5,
+          "guard_only_non_guard_AST_identical": true,
+          "output_route": "--output",
+          "output_scope": "same scientific argument expression, optional explicit artifact path only, default no source output"
+        },
+        {
+          "path": "computations/verification/verify_groth_20270101_finite_bead_signed_abel_drop_independent.py",
+          "sha256": "c8110123690ed0a797556d5e6f108240662073d0e2f896966a97475343b5dce6",
+          "raw": "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/verify_finite_bead_signed_abel_drop_independent.py",
+          "raw_sha256": "6b2ef8875a8c5f7800ad9fa88e373c9f2fc5511b8cf5156d5644aa3bc19c12fa",
+          "protected_or_voluntary": true,
+          "assertion_count": 0,
+          "guard_only_non_guard_AST_identical": true,
+          "output_route": null,
+          "output_scope": "unchanged"
+        }
+      ],
+      "formalization": [
+        {
+          "path": "formalization/Bgs/FiniteBeadSignedAbelDrift.lean",
+          "sha256": "af4c6e665b66eecd301436d3cccefbd050039c28a36cbae23c60a27147bade8d",
+          "raw": "raw/frozen_raw_priority_2695_2702/sources/micro_universality/FiniteBeadSignedAbelDrift.lean"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/independent_followup_peer_review.md",
+          "sha256": "eb9a8a20fbf0a94f402118daf99b3ae2f4686b3f92c05996890e2265f9dd10ea"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/consolidated_bead_native_and_finite_abel_addendum.md",
+          "sha256": "b26a3c78100640bf711381e99b63475918deaef186124fd917a58577c6cd3e98"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2695_2702/sources/micro_universality/verify_finite_bead_signed_abel_drop_identities.py",
+          "sha256": "660090c14d3dc6085542b50e0f782a5fde733d18893e5e48139f4a20f1668483"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2695_2702/sources/micro_universality/verify_finite_bead_signed_abel_drop_identities.json",
+          "sha256": "36ec11a08dc2d867c49bd2eaa3b4d0e392740aa6dbcaf16f8c9353f1e2df71d4"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/verify_finite_bead_signed_abel_drop_independent.py",
+          "sha256": "6b2ef8875a8c5f7800ad9fa88e373c9f2fc5511b8cf5156d5644aa3bc19c12fa"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/finite_bead_signed_abel_drop_independent.json",
+          "sha256": "eda777c42b97c73ea8dafebbd2ace0e2ca4d062777eb8c1969757b3c435fa589"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/replay/latest/verify_finite_bead_signed_abel_drop_independent-O.log",
+          "sha256": "b9382a38658a9f1041d00b7b746e420df9c10f64ba9f9eaab8d6696f006bf981"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/replay/latest/verify_finite_bead_signed_abel_drop_independent-O.log",
+          "sha256": "b9382a38658a9f1041d00b7b746e420df9c10f64ba9f9eaab8d6696f006bf981"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/replay/latest/verify_finite_bead_signed_abel_drop_identities.stdout",
+          "sha256": "79b3432c242d1e2a5ecaec678a52c1d4c1b4f67c2e3893dda15099fef6e4596e"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/replay/latest/verify_bead_uniform_h_and_broad_tail_finite_controls-O.log",
+          "sha256": "5182630112800f506ebd0453e8c92cade1d1b22f8f3a5f218644505efaa012cc"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/replay/latest/verify_bead_uniform_h_and_broad_tail_finite_controls-O.log",
+          "sha256": "5182630112800f506ebd0453e8c92cade1d1b22f8f3a5f218644505efaa012cc"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2695_2702/sources/micro_universality/FiniteBeadSignedAbelDrift.lean",
+          "sha256": "af4c6e665b66eecd301436d3cccefbd050039c28a36cbae23c60a27147bade8d"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/lean/FiniteBeadSignedAbelDrift.log",
+          "sha256": "936edb7f8781672b2523a69f4e265d52769ebdbd165a3a21f4c087b68022c606"
+        }
+      ],
+      "source_packet": "frozen_raw_priority_2695_2702"
+    },
+    {
+      "id": "BGS-TRACE-2703",
+      "title": "Complete stationary bead invariant classification with only a finite second positive-mark moment",
+      "boundary": "Strict positive iid marks, Eγ=1 and finite Eγ²; no negative-log or fourth moment, no count/PV/admissibility moment assumption. Any fixed or independent arbitrary real level distribution. Automatic O(logL) count variance and at most one law per prescribed positive density, Sineβ for Gamma marks based on exact NV existence. No arbitrary-mark existence, no actual BGS premise.",
+      "dependency_candidates": [
+        "BGS-TRACE-2695"
+      ],
+      "external_scoped_contracts": [],
+      "remaining_integration_gates": [
+        "Register 2695 self-contained proof dossier first; exact Cotlar/Petersen and NV existence contracts inherited. Do not claim arbitrary-mark existence or unconditional BGS."
+      ],
+      "sources": [
+        {
+          "path": "mathematics/fixed-map/general_stationary_bead_finite_second_marks_without_log_moment.md",
+          "sha256": "adb299adfa4f2529b2aa7c6aa10501bf425d896fce8e827e74287a7c28fdbb8a",
+          "raw": "raw/frozen_raw_priority_2703_2712/sources/relay_reconcile/new_cycle_reviews/followup_audit/general_stationary_bead_finite_second_marks_without_log_moment.md"
+        }
+      ],
+      "verifiers": [
+        {
+          "path": "computations/verification/verify_groth_20270101_finite_second_marks_palm_thinning_controls.py",
+          "sha256": "3740cc7934ab9ac3f0a727836e03a82b024d5e620cedd59ef8a79fce305a27bd",
+          "raw": "raw/frozen_raw_priority_2703_2712/sources/relay_reconcile/new_cycle_reviews/followup_audit/verify_finite_second_marks_palm_thinning_controls.py",
+          "raw_sha256": "3740cc7934ab9ac3f0a727836e03a82b024d5e620cedd59ef8a79fce305a27bd",
+          "protected_or_voluntary": true,
+          "assertion_count": 0,
+          "guard_only_non_guard_AST_identical": true,
+          "output_route": null,
+          "output_scope": "unchanged"
+        }
+      ],
+      "formalization": [
+        {
+          "path": "formalization/Bgs/FiniteSecondBeadThinningFinite.lean",
+          "sha256": "277ba9d06136faa9765951737e7dfa7f8b78ddd9c562de534b1a2009e2fdf93a",
+          "raw": "raw/frozen_raw_priority_2703_2712/sources/relay_reconcile/new_cycle_reviews/followup_audit/lean/FiniteSecondBeadThinningFinite.lean"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "raw/frozen_raw_priority_2703_2712/sources/micro_universality/peer_audit_general_stationary_bead_finite_second_marks_without_log_moment.md",
+          "sha256": "73ca15e716dc7b5b62889950a4a6f41dbea8db5190139f74aa40b5e970f7716a"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2703_2712/sources/horizontal_index/independent_bead_finite_second_marks_without_log_moment_audit.md",
+          "sha256": "521196212465e5035b2f67c1c8366e1743304decfca5709c665b2ecbde5f8763"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2703_2712/sources/relay_reconcile/new_cycle_reviews/followup_audit/verify_finite_second_marks_palm_thinning_controls.py",
+          "sha256": "3740cc7934ab9ac3f0a727836e03a82b024d5e620cedd59ef8a79fce305a27bd"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2703_2712/sources/relay_reconcile/new_cycle_reviews/followup_audit/finite_second_marks_palm_thinning_controls.json",
+          "sha256": "41ef8257ca6d6498a8730529d4bf520465df547a271d797a13b6de23f61a4e57"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2703_2712/sources/relay_reconcile/new_cycle_reviews/followup_audit/replay/latest/verify_finite_second_marks_palm_thinning_controls-O.log",
+          "sha256": "b7d53b825f3deb0d211eb5e54c7c79ad92af750457a30c4bcef0b8629dbe7149"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2703_2712/sources/relay_reconcile/new_cycle_reviews/followup_audit/replay/latest/verify_finite_second_marks_palm_thinning_controls-O.log",
+          "sha256": "b7d53b825f3deb0d211eb5e54c7c79ad92af750457a30c4bcef0b8629dbe7149"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2703_2712/sources/relay_reconcile/new_cycle_reviews/followup_audit/lean/FiniteSecondBeadThinningFinite.lean",
+          "sha256": "277ba9d06136faa9765951737e7dfa7f8b78ddd9c562de534b1a2009e2fdf93a"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2703_2712/sources/relay_reconcile/new_cycle_reviews/followup_audit/lean/FiniteSecondBeadThinningFinite.log",
+          "sha256": "0963213ee58c3e84d735261336dbe22291c3f2173f44fb3752b0c40c00cbd309"
+        }
+      ],
+      "source_packet": "frozen_raw_priority_2703_2712"
+    }
+  ],
+  "guarded_verifiers": [
+    {
+      "path": "computations/verification/verify_groth_20270101_single_phase_bead_finite_controls.py",
+      "sha256": "ed6e6fd3f88b47488efd21bc8ecb75d42735e4a2e220f022b2650dedfdba4c06",
+      "raw": "raw/frozen_raw_priority_2683_2694/sources/micro_universality/verify_single_phase_bead_finite_controls.py",
+      "raw_sha256": "52692975b473f031fd6532f0a08ff796c9f7dd5c768feab34371a12cb27e2758",
+      "protected_or_voluntary": true,
+      "assertion_count": 9,
+      "guard_only_non_guard_AST_identical": true,
+      "output_route": "--output",
+      "output_scope": "same scientific argument expression, optional explicit artifact path only, default no source output"
+    },
+    {
+      "path": "computations/verification/verify_groth_20270101_general_weight_bead_finite_controls.py",
+      "sha256": "6a7d8efbcb86ead3c5fb2b43c982710d0d3c11f4584f5bbf240a868037aa8bca",
+      "raw": "raw/frozen_raw_priority_2683_2694/sources/relay_reconcile/new_cycle_reviews/corrected/verify_general_weight_bead_finite_controls.py",
+      "raw_sha256": "8ded07f88653fe81ffaa52e951b9a9e684b49f58615f4b5af2d54a5faf686942",
+      "protected_or_voluntary": true,
+      "assertion_count": 6,
+      "guard_only_non_guard_AST_identical": true,
+      "output_route": "--output",
+      "output_scope": "same scientific argument expression, optional explicit artifact path only, default no source output"
+    },
+    {
+      "path": "computations/verification/verify_groth_20270101_bead_inverse_height_identity.py",
+      "sha256": "e461ff9dce16672c0f96e19479a2f69896042ebecddfdcd7e663528a569e043a",
+      "raw": "raw/frozen_raw_priority_2695_2702/sources/root_chiral/verify_bead_inverse_height_identity.py",
+      "raw_sha256": "0081a4e01790a4cad465e06b571098814e48a7d363702bfc99661025568acde8",
+      "protected_or_voluntary": true,
+      "assertion_count": 1,
+      "guard_only_non_guard_AST_identical": true,
+      "output_route": null,
+      "output_scope": "unchanged"
+    },
+    {
+      "path": "computations/verification/verify_groth_20270101_bead_uniform_h_and_broad_tail_finite_controls.py",
+      "sha256": "0f8f2a87fdc29565e74858cb1dbf1eb48169cd8c828a6aa05d895f7ac36ae54e",
+      "raw": "raw/frozen_raw_priority_2695_2702/sources/micro_universality/verify_bead_uniform_h_and_broad_tail_finite_controls.py",
+      "raw_sha256": "6d9d82af637842f92d2627e9225475c9765c4100ffe64310dd36d032840af9b1",
+      "protected_or_voluntary": true,
+      "assertion_count": 3,
+      "guard_only_non_guard_AST_identical": true,
+      "output_route": "--output",
+      "output_scope": "same scientific argument expression, optional explicit artifact path only, default no source output"
+    },
+    {
+      "path": "computations/verification/verify_groth_20270101_bead_inverse_height_independent.py",
+      "sha256": "4cd2e62e7ca5303e080152d90fd5e2a7b2082230bac890fb4bb0106f092c0ce2",
+      "raw": "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/verify_bead_inverse_height_independent.py",
+      "raw_sha256": "f9715cb96894e43e7920c62cb6c828ac76e9faa4a081bd025a70d226609f049f",
+      "protected_or_voluntary": true,
+      "assertion_count": 0,
+      "guard_only_non_guard_AST_identical": true,
+      "output_route": null,
+      "output_scope": "unchanged"
+    },
+    {
+      "path": "computations/verification/verify_groth_20270101_finite_bead_signed_abel_drop_identities.py",
+      "sha256": "3a8039955760962ec223db154237c742a9dc72f69f084053201907c236b70ee4",
+      "raw": "raw/frozen_raw_priority_2695_2702/sources/micro_universality/verify_finite_bead_signed_abel_drop_identities.py",
+      "raw_sha256": "660090c14d3dc6085542b50e0f782a5fde733d18893e5e48139f4a20f1668483",
+      "protected_or_voluntary": true,
+      "assertion_count": 5,
+      "guard_only_non_guard_AST_identical": true,
+      "output_route": "--output",
+      "output_scope": "same scientific argument expression, optional explicit artifact path only, default no source output"
+    },
+    {
+      "path": "computations/verification/verify_groth_20270101_finite_bead_signed_abel_drop_independent.py",
+      "sha256": "c8110123690ed0a797556d5e6f108240662073d0e2f896966a97475343b5dce6",
+      "raw": "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/verify_finite_bead_signed_abel_drop_independent.py",
+      "raw_sha256": "6b2ef8875a8c5f7800ad9fa88e373c9f2fc5511b8cf5156d5644aa3bc19c12fa",
+      "protected_or_voluntary": true,
+      "assertion_count": 0,
+      "guard_only_non_guard_AST_identical": true,
+      "output_route": null,
+      "output_scope": "unchanged"
+    },
+    {
+      "path": "computations/verification/verify_groth_20270101_finite_second_marks_palm_thinning_controls.py",
+      "sha256": "3740cc7934ab9ac3f0a727836e03a82b024d5e620cedd59ef8a79fce305a27bd",
+      "raw": "raw/frozen_raw_priority_2703_2712/sources/relay_reconcile/new_cycle_reviews/followup_audit/verify_finite_second_marks_palm_thinning_controls.py",
+      "raw_sha256": "3740cc7934ab9ac3f0a727836e03a82b024d5e620cedd59ef8a79fce305a27bd",
+      "protected_or_voluntary": true,
+      "assertion_count": 0,
+      "guard_only_non_guard_AST_identical": true,
+      "output_route": null,
+      "output_scope": "unchanged"
+    }
+  ],
+  "artifact_routes": {
+    "verify_groth_20270101_single_phase_bead_finite_controls": "--output",
+    "verify_groth_20270101_general_weight_bead_finite_controls": "--output",
+    "verify_groth_20270101_bead_uniform_h_and_broad_tail_finite_controls": "--output",
+    "verify_groth_20270101_finite_bead_signed_abel_drop_identities": "--output"
+  },
+  "lean_modules": [
+    {
+      "path": "formalization/Bgs/BeadJacobiHuberFinite.lean",
+      "sha256": "f0ed8d960a9bfb0c5c38e04f6c2320b3e108cad3ae2f9dd224b89330cb7f70d7",
+      "raw": "raw/frozen_raw_priority_2683_2694/sources/micro_universality/BeadJacobiHuberFinite.lean"
+    },
+    {
+      "path": "formalization/Bgs/HuberPolynomialTailFinite.lean",
+      "sha256": "aa0da07507e7a2587895fdc53277064272ed7b373d4b2b4a79c0e62922699bae",
+      "raw": "raw/frozen_raw_priority_2683_2694/sources/micro_universality/HuberPolynomialTailFinite.lean"
+    },
+    {
+      "path": "formalization/Bgs/BeadInverseHeightFinite.lean",
+      "sha256": "518d74a73ee0385272019d017044384b69faec25c0ea00039b5d524359651057",
+      "raw": "raw/frozen_raw_priority_2695_2702/sources/micro_universality/BeadInverseHeightFinite.lean"
+    },
+    {
+      "path": "formalization/Bgs/BeadConsolidatedFinite.lean",
+      "sha256": "5140676e7f543c0c9de140690b50d1ebf18cbcf54310ee1cc96c3071b2a3e6b0",
+      "raw": "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/lean/BeadConsolidatedFinite.lean"
+    },
+    {
+      "path": "formalization/Bgs/FiniteBeadSignedAbelDrift.lean",
+      "sha256": "af4c6e665b66eecd301436d3cccefbd050039c28a36cbae23c60a27147bade8d",
+      "raw": "raw/frozen_raw_priority_2695_2702/sources/micro_universality/FiniteBeadSignedAbelDrift.lean"
+    },
+    {
+      "path": "formalization/Bgs/FiniteSecondBeadThinningFinite.lean",
+      "sha256": "277ba9d06136faa9765951737e7dfa7f8b78ddd9c562de534b1a2009e2fdf93a",
+      "raw": "raw/frozen_raw_priority_2703_2712/sources/relay_reconcile/new_cycle_reviews/followup_audit/lean/FiniteSecondBeadThinningFinite.lean"
+    }
+  ],
+  "manifest": {
+    "raw/frozen_raw_priority_2703_2712/sources/horizontal_index/independent_bead_finite_second_marks_without_log_moment_audit.md": "521196212465e5035b2f67c1c8366e1743304decfca5709c665b2ecbde5f8763",
+    "raw/frozen_raw_priority_2703_2712/sources/micro_universality/peer_audit_general_stationary_bead_finite_second_marks_without_log_moment.md": "73ca15e716dc7b5b62889950a4a6f41dbea8db5190139f74aa40b5e970f7716a",
+    "raw/frozen_raw_priority_2703_2712/sources/relay_reconcile/new_cycle_reviews/followup_audit/general_stationary_bead_finite_second_marks_without_log_moment.md": "adb299adfa4f2529b2aa7c6aa10501bf425d896fce8e827e74287a7c28fdbb8a",
+    "raw/frozen_raw_priority_2703_2712/sources/relay_reconcile/new_cycle_reviews/followup_audit/finite_second_marks_palm_thinning_controls.json": "41ef8257ca6d6498a8730529d4bf520465df547a271d797a13b6de23f61a4e57",
+    "raw/frozen_raw_priority_2703_2712/sources/relay_reconcile/new_cycle_reviews/followup_audit/verify_finite_second_marks_palm_thinning_controls.py": "3740cc7934ab9ac3f0a727836e03a82b024d5e620cedd59ef8a79fce305a27bd",
+    "raw/frozen_raw_priority_2703_2712/sources/relay_reconcile/new_cycle_reviews/followup_audit/lean/FiniteSecondBeadThinningFinite.lean": "277ba9d06136faa9765951737e7dfa7f8b78ddd9c562de534b1a2009e2fdf93a",
+    "raw/frozen_raw_priority_2703_2712/sources/relay_reconcile/new_cycle_reviews/followup_audit/lean/FiniteSecondBeadThinningFinite.log": "0963213ee58c3e84d735261336dbe22291c3f2173f44fb3752b0c40c00cbd309",
+    "raw/frozen_raw_priority_2703_2712/sources/relay_reconcile/new_cycle_reviews/followup_audit/replay/latest/verify_finite_second_marks_palm_thinning_controls-O.log": "b7d53b825f3deb0d211eb5e54c7c79ad92af750457a30c4bcef0b8629dbe7149",
+    "raw/frozen_raw_priority_2695_2702/sources/micro_universality/general_bead_random_level_uniform_coercivity_and_automatic_rigidity.md": "37d25dd180520df3d64a6a5f3f6b964d496cebfdecd5544c975a499b7d142009",
+    "raw/frozen_raw_priority_2695_2702/sources/micro_universality/verify_finite_bead_signed_abel_drop_identities.json": "36ec11a08dc2d867c49bd2eaa3b4d0e392740aa6dbcaf16f8c9353f1e2df71d4",
+    "raw/frozen_raw_priority_2695_2702/sources/micro_universality/FiniteBeadSignedAbelDrift.lean": "af4c6e665b66eecd301436d3cccefbd050039c28a36cbae23c60a27147bade8d",
+    "raw/frozen_raw_priority_2695_2702/sources/micro_universality/general_finite_bead_signed_abel_drop_controls_unheated_pair_tail.md": "59394f41d0e7d45ca4b02d2ce7c1eef5edc88b43615609656a3b77c7adde26a9",
+    "raw/frozen_raw_priority_2695_2702/sources/micro_universality/general_stationary_beta_bead_uniqueness_consolidated_theorem.md": "a28293850721c3859579d3a1f3fdefbf41680f8129bd46bb717761126ea4930d",
+    "raw/frozen_raw_priority_2695_2702/sources/micro_universality/verify_finite_bead_signed_abel_drop_identities.py": "660090c14d3dc6085542b50e0f782a5fde733d18893e5e48139f4a20f1668483",
+    "raw/frozen_raw_priority_2695_2702/sources/micro_universality/verify_bead_uniform_h_and_broad_tail_finite_controls.py": "6d9d82af637842f92d2627e9225475c9765c4100ffe64310dd36d032840af9b1",
+    "raw/frozen_raw_priority_2695_2702/sources/micro_universality/verify_bead_uniform_h_and_broad_tail_finite_controls.json": "b3cbbfca69cc8afc1f36b9c3350eff75cac3c735e3da0bf39ecaa3b7f33b243a",
+    "raw/frozen_raw_priority_2695_2702/sources/micro_universality/general_stationary_bead_forces_logarithmic_count_variance.md": "76248f1305cb8e0f94baf40e84bf63f6b255e74f187d06bc164ef334e35b6b92",
+    "raw/frozen_raw_priority_2695_2702/sources/micro_universality/BeadInverseHeightFinite.lean": "518d74a73ee0385272019d017044384b69faec25c0ea00039b5d524359651057",
+    "raw/frozen_raw_priority_2695_2702/sources/root_chiral/bead_invariance_novelty_and_recent_dlr_boundary_20270101.md": "8d0cf158b92299d4b199bbe012d34417539a9cc9ee4cacb17732f252cc5238c5",
+    "raw/frozen_raw_priority_2695_2702/sources/root_chiral/general_stationary_canonical_stieltjes_principal_value_from_ergodic_Hilbert_transform.md": "42362744071a723304f9cafc99fe146ca2e6641bbded067492c3813d17297118",
+    "raw/frozen_raw_priority_2695_2702/sources/root_chiral/verify_bead_inverse_height_identity.py": "0081a4e01790a4cad465e06b571098814e48a7d363702bfc99661025568acde8",
+    "raw/frozen_raw_priority_2695_2702/sources/root_chiral/bead_inverse_height_finite.json": "f6bfc4aa1a7d34334f39070b641422400122f1644802d9a67d6f66fa52b729b3",
+    "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/independent_followup_peer_review.md": "eb9a8a20fbf0a94f402118daf99b3ae2f4686b3f92c05996890e2265f9dd10ea",
+    "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/finite_bead_signed_abel_drop_independent.json": "eda777c42b97c73ea8dafebbd2ace0e2ca4d062777eb8c1969757b3c435fa589",
+    "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/consolidated_bead_native_and_finite_abel_addendum.md": "b26a3c78100640bf711381e99b63475918deaef186124fd917a58577c6cd3e98",
+    "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/verify_finite_bead_signed_abel_drop_independent.py": "6b2ef8875a8c5f7800ad9fa88e373c9f2fc5511b8cf5156d5644aa3bc19c12fa",
+    "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/verify_bead_inverse_height_independent.py": "f9715cb96894e43e7920c62cb6c828ac76e9faa4a081bd025a70d226609f049f",
+    "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/general_huber_without_inverse_mark_moment.md": "a6347f64ede37affbddb866f00fbd03fbbd5f8d5998f467ea19c47fba67647d8",
+    "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/bead_inverse_height_independent_finite.json": "995e038a9a2048c0e0333a1a99dbb55fdadf05c804abeac607926d508e838a3c",
+    "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/bead_stationary_uniqueness_complete_proof.md": "9a3641ae3dc0e6a37622fbad523217de7fe9a8cc56f5c9877245af2c6f7a4354",
+    "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/lean/BeadInverseHeightFinite.log": "8996e0b6ea028b7f781e55e8c85d233f990d89be0d8312fde8e9a38d007c7985",
+    "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/lean/BeadConsolidatedFinite.log": "a8bc5f9c08cce1d41498e82be8960078920f36443485cf1858aa8614c552c12e",
+    "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/lean/BeadConsolidatedFinite.lean": "5140676e7f543c0c9de140690b50d1ebf18cbcf54310ee1cc96c3071b2a3e6b0",
+    "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/lean/FiniteBeadSignedAbelDrift.log": "936edb7f8781672b2523a69f4e265d52769ebdbd165a3a21f4c087b68022c606",
+    "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/replay/latest/verify_finite_bead_signed_abel_drop_independent-O.log": "b9382a38658a9f1041d00b7b746e420df9c10f64ba9f9eaab8d6696f006bf981",
+    "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/replay/latest/verify_bead_inverse_height_identity-O.log": "c8efb52119828c212f2d4951b954ca0d26c12314d49a08141e2289f2ef5f952b",
+    "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/replay/latest/verify_bead_uniform_h_and_broad_tail_finite_controls-O.log": "5182630112800f506ebd0453e8c92cade1d1b22f8f3a5f218644505efaa012cc",
+    "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/replay/latest/verify_bead_uniform_h_and_broad_tail_finite_controls.stdout": "8f8d5053c0d47f16590117a402e592c19766996a45787facef72bc1b777ecb67",
+    "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/replay/latest/verify_finite_bead_signed_abel_drop_identities.stdout": "79b3432c242d1e2a5ecaec678a52c1d4c1b4f67c2e3893dda15099fef6e4596e",
+    "raw/frozen_raw_priority_2683_2694/sources/horizontal_index/independent_palm_huber_bead_uniqueness_audit.md": "d58cc67e53f5d9554586bc16e28c0799778f5473e3c3c993b51735ad995e2c05",
+    "raw/frozen_raw_priority_2683_2694/sources/micro_universality/general_single_phase_bead_ergodicity_by_palm_huber_dissipation.md": "a914a53102dd9f615885a3a5036ae63b40aa4c1c09c0d964b18911aa5c2d968d",
+    "raw/frozen_raw_priority_2683_2694/sources/micro_universality/verify_single_phase_bead_finite_controls.json": "97ecd31cce63968823549f9fe029947dc3a07b0ce40530cbfc5430034ca389b2",
+    "raw/frozen_raw_priority_2683_2694/sources/micro_universality/BeadJacobiHuberFinite.lean": "f0ed8d960a9bfb0c5c38e04f6c2320b3e108cad3ae2f9dd224b89330cb7f70d7",
+    "raw/frozen_raw_priority_2683_2694/sources/micro_universality/general_rigid_bead_invariant_measure_uniqueness_all_beta_and_positive_marks.md": "316dda73d28ff3bfe9807e1de1a97a1e2dedb1248c7d31e5ace3b4335f070ccb",
+    "raw/frozen_raw_priority_2683_2694/sources/micro_universality/verify_single_phase_bead_finite_controls.py": "52692975b473f031fd6532f0a08ff796c9f7dd5c768feab34371a12cb27e2758",
+    "raw/frozen_raw_priority_2683_2694/sources/micro_universality/verify_general_weight_bead_finite_controls.py": "5655a9f44178e348b1c207da8701052682204cdf7e2ab1b42cb931eba0a0e09a",
+    "raw/frozen_raw_priority_2683_2694/sources/micro_universality/general_fixed_phase_jacobi_dual_stationarity.md": "4333f5d43518de63bd4dd1d831067d001324a1d1424b04340802d7524604e051",
+    "raw/frozen_raw_priority_2683_2694/sources/micro_universality/HuberPolynomialTailFinite.lean": "aa0da07507e7a2587895fdc53277064272ed7b373d4b2b4a79c0e62922699bae",
+    "raw/frozen_raw_priority_2683_2694/sources/root_chiral/independent_fixed_phase_jacobi_dual_review.md": "e7f1e0c86eaa49f506902471a20ff371349c12a230a6542b0317b2313cc46592",
+    "raw/frozen_raw_priority_2683_2694/sources/relay_reconcile/new_cycle_reviews/independent_all_beta_hex_ward_addendum.md": "5439866cffa77c0ea5f76859420ae68d7d44bf1867ed9ef2f7138e8f5be78d37",
+    "raw/frozen_raw_priority_2683_2694/sources/relay_reconcile/new_cycle_reviews/independent_new_cycle_analytic_audit.md": "dfa52a9e5da16386197458559dee98c1b8ccdcc20c8f8d59cb3fd1d0357fbe2a",
+    "raw/frozen_raw_priority_2683_2694/sources/relay_reconcile/new_cycle_reviews/corrected/verify_general_weight_bead_finite_controls.json": "c478db096d8c6819a54981be92f0b9fd969f28985b16f78fab04140f73586ee4",
+    "raw/frozen_raw_priority_2683_2694/sources/relay_reconcile/new_cycle_reviews/corrected/general_weight_guard_replacement_receipt.json": "b5e1f6ebc038d0a23a037893ddabf7543d5f46214bf2fb5fe554048f1ea5757c",
+    "raw/frozen_raw_priority_2683_2694/sources/relay_reconcile/new_cycle_reviews/corrected/verify_general_weight_bead_finite_controls.py": "8ded07f88653fe81ffaa52e951b9a9e684b49f58615f4b5af2d54a5faf686942",
+    "raw/frozen_raw_priority_2683_2694/sources/relay_reconcile/new_cycle_reviews/lean/BeadJacobiHuberFinite.log": "c86e49963f6836f0e7d799173a88c56ab14d9522e55219a5a26d5044c9be3690",
+    "raw/frozen_raw_priority_2683_2694/sources/relay_reconcile/new_cycle_reviews/lean/HuberPolynomialTailFinite.log": "71ac093c7b4479d473eb7c25ac32033e179584bda44d71ebd44de8ac5b3607e6",
+    "raw/frozen_raw_priority_2683_2694/sources/relay_reconcile/new_cycle_reviews/replay/receipt.json": "25801ccdde1670cbe7306b15fb393aec76b3e67592fa662b9ce0b9a104d12b03",
+    "mathematics/fixed-map/general_bead_random_level_uniform_coercivity_and_automatic_rigidity.md": "37d25dd180520df3d64a6a5f3f6b964d496cebfdecd5544c975a499b7d142009",
+    "mathematics/fixed-map/general_single_phase_bead_ergodicity_by_palm_huber_dissipation.md": "a914a53102dd9f615885a3a5036ae63b40aa4c1c09c0d964b18911aa5c2d968d",
+    "mathematics/fixed-map/general_finite_bead_signed_abel_drop_controls_unheated_pair_tail.md": "59394f41d0e7d45ca4b02d2ce7c1eef5edc88b43615609656a3b77c7adde26a9",
+    "mathematics/fixed-map/general_stationary_beta_bead_uniqueness_consolidated_theorem.md": "a28293850721c3859579d3a1f3fdefbf41680f8129bd46bb717761126ea4930d",
+    "mathematics/fixed-map/general_stationary_canonical_stieltjes_principal_value_from_ergodic_Hilbert_transform.md": "42362744071a723304f9cafc99fe146ca2e6641bbded067492c3813d17297118",
+    "mathematics/fixed-map/general_rigid_bead_invariant_measure_uniqueness_all_beta_and_positive_marks.md": "316dda73d28ff3bfe9807e1de1a97a1e2dedb1248c7d31e5ace3b4335f070ccb",
+    "mathematics/fixed-map/general_stationary_bead_finite_second_marks_without_log_moment.md": "adb299adfa4f2529b2aa7c6aa10501bf425d896fce8e827e74287a7c28fdbb8a",
+    "mathematics/fixed-map/general_stationary_bead_forces_logarithmic_count_variance.md": "76248f1305cb8e0f94baf40e84bf63f6b255e74f187d06bc164ef334e35b6b92",
+    "mathematics/fixed-map/general_fixed_phase_jacobi_dual_stationarity.md": "4333f5d43518de63bd4dd1d831067d001324a1d1424b04340802d7524604e051",
+    "mathematics/fixed-map/bead_stationary_uniqueness_complete_proof.md": "9a3641ae3dc0e6a37622fbad523217de7fe9a8cc56f5c9877245af2c6f7a4354",
+    "formalization/Bgs/FiniteBeadSignedAbelDrift.lean": "af4c6e665b66eecd301436d3cccefbd050039c28a36cbae23c60a27147bade8d",
+    "formalization/Bgs/FiniteSecondBeadThinningFinite.lean": "277ba9d06136faa9765951737e7dfa7f8b78ddd9c562de534b1a2009e2fdf93a",
+    "formalization/Bgs/BeadJacobiHuberFinite.lean": "f0ed8d960a9bfb0c5c38e04f6c2320b3e108cad3ae2f9dd224b89330cb7f70d7",
+    "formalization/Bgs/BeadConsolidatedFinite.lean": "5140676e7f543c0c9de140690b50d1ebf18cbcf54310ee1cc96c3071b2a3e6b0",
+    "formalization/Bgs/HuberPolynomialTailFinite.lean": "aa0da07507e7a2587895fdc53277064272ed7b373d4b2b4a79c0e62922699bae",
+    "formalization/Bgs/BeadInverseHeightFinite.lean": "518d74a73ee0385272019d017044384b69faec25c0ea00039b5d524359651057",
+    "computations/verification/verify_groth_20270101_finite_bead_signed_abel_drop_independent.py": "c8110123690ed0a797556d5e6f108240662073d0e2f896966a97475343b5dce6",
+    "computations/verification/verify_groth_20270101_bead_inverse_height_independent.py": "4cd2e62e7ca5303e080152d90fd5e2a7b2082230bac890fb4bb0106f092c0ce2",
+    "computations/verification/verify_groth_20270101_bead_uniform_h_and_broad_tail_finite_controls.py": "0f8f2a87fdc29565e74858cb1dbf1eb48169cd8c828a6aa05d895f7ac36ae54e",
+    "computations/verification/verify_groth_20270101_single_phase_bead_finite_controls.py": "ed6e6fd3f88b47488efd21bc8ecb75d42735e4a2e220f022b2650dedfdba4c06",
+    "computations/verification/verify_groth_20270101_finite_second_marks_palm_thinning_controls.py": "3740cc7934ab9ac3f0a727836e03a82b024d5e620cedd59ef8a79fce305a27bd",
+    "computations/verification/verify_groth_20270101_bead_inverse_height_identity.py": "e461ff9dce16672c0f96e19479a2f69896042ebecddfdcd7e663528a569e043a",
+    "computations/verification/verify_groth_20270101_finite_bead_signed_abel_drop_identities.py": "3a8039955760962ec223db154237c742a9dc72f69f084053201907c236b70ee4",
+    "computations/verification/verify_groth_20270101_general_weight_bead_finite_controls.py": "6a7d8efbcb86ead3c5fb2b43c982710d0d3c11f4584f5bbf240a868037aa8bca"
+  }
+}

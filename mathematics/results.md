@@ -2167,7 +2167,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2614 registered claims: 2543 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2620 registered claims: 2549 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -2334,7 +2334,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (2504 claims)
+### TRACE family (2510 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -4842,5 +4842,11 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2675` | **PROVED** | All-base single true winding high-precision native one-design |
 | `BGS-TRACE-2676` | **PROVED** | Native long-winding near Ward rare curvature and frozen-base uniform current gap |
 | `BGS-TRACE-2677` | **PROVED** | Complementary connected genuine logical tomography with reference and rare response |
+| `BGS-TRACE-2683` | **PROVED** | One fixed phase cyclic Jacobi dual forces every ordinary Sine₂ pair measure; p−1 phases for complete products |
+| `BGS-TRACE-2684` | **PROVED** | Full single-phase beta-two bead uniqueness by exact Palm Huber dissipation |
+| `BGS-TRACE-2693` | **PROVED** | Conservative bead transport gives uniqueness for every beta and general positive iid marks within weak-polynomial count rigidity |
+| `BGS-TRACE-2695` | **PROVED** | Complete spatially stationary invariant-law uniqueness of Sine-beta for every beta and arbitrary independent level law; automatic logarithmic count variance |
+| `BGS-TRACE-2696` | **PROVED** | Finite genuine rank-one signed Abel-energy dissipation controls the unheated pair integrability cap |
+| `BGS-TRACE-2703` | **PROVED** | Complete stationary bead invariant classification with only a finite second positive-mark moment |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

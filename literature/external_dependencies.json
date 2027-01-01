@@ -467,9 +467,9 @@
       "title": "Cyclic Polya Ensembles on the Unitary Matrices and their Spectral Statistics",
       "identifier": "arXiv:2012.11993v2; DOI:10.1007/s00365-023-09630-8",
       "pinned_version": "v2, 24 May 2022 (PDF dated 25 May)",
-      "locator": "Proposition 12, (2.4.10), printed p.18; Theorem 7(3), p.13; Proposition 21, (3.2.2)-(3.2.3), pp.33-34",
+      "locator": "Proposition 12, (2.4.10), printed p.18; Theorem 7(3), p.13; Proposition 21, (3.2.2)-(3.2.3), pp.33-34; Definition 4 and Proposition 13, printed pp.20–21, equations (2.4.21)–(2.4.23), cyclic rank-one Jacobi spherical transform.",
       "checked_on": "2026-10-04",
-      "mapping": "Prior finite arbitrary-start circular Brownian biorthogonal kernel used in FLOW-014 and finite identity calibration. Source heat time is project time/(2N), verified by the fundamental-character decay. Prop.21 distinct-spectrum condition retained; project uses gap-independent bounds and finite-N Laplace continuity for confluence. Heat Laurent series analytic on every annulus. No microscopic asymptotic theorem or BGS implication imported; the global contour/Fredholm analysis is a separate project proof.",
+      "mapping": "Prior finite arbitrary-start circular Brownian biorthogonal kernel used in FLOW-014 and finite identity calibration. Source heat time is project time/(2N), verified by the fundamental-character decay. Prop.21 distinct-spectrum condition retained; project uses gap-independent bounds and finite-N Laplace continuity for confluence. Heat Laurent series analytic on every annulus. No microscopic asymptotic theorem or BGS implication imported; the global contour/Fredholm analysis is a separate project proof. Additional narrow use for BGS-TRACE-2683: exact finite cyclic rank-one Jacobi spherical multiplier from Definition 4 and Proposition 13, arXiv:2012.11993v2. The normalized rational/signed Cauchy-Vandermonde intertwining and single-phase consequences are proved in the project; no native invariance or microscopic universality imported.",
       "project_sources": [
         "literature/actual_start_dyson_sources_20261004.md",
         "record/circular_kernel_route_20261004.md",
@@ -477,9 +477,11 @@
         "mathematics/fixed-map/circular_dyson_actual_start.md",
         "computations/verification/circular_dyson_relaxation.py",
         "mathematics/fixed-map/local_moment_transport.md",
-        "mathematics/fixed-map/coboundary_all_order_limit.md"
+        "mathematics/fixed-map/coboundary_all_order_limit.md",
+        "mathematics/fixed-map/general_fixed_phase_jacobi_dual_stationarity.md",
+        "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2683_2694/sources/relay_reconcile/new_cycle_reviews/independent_new_cycle_analytic_audit.md"
       ],
-      "metadata_audit": "evidence/source_metadata/registry_metadata_20261020.json#EXT-KLZF-2022"
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20270101_grothendieck_20270101_2683_2703.json#EXT-KLZF-2022"
     },
     {
       "id": "EXT-LEMOINE-2025",
@@ -4080,6 +4082,28 @@
         "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/jordan_classification_exact_contract.md"
       ],
       "metadata_audit": "evidence/source_metadata/registry_metadata_20270101_grothendieck_recovered_hilbert_2658_2677.json#EXT-BARNUM-GRAYDON-WILCE-2020-JORDAN-STRUCTURE"
+    },
+    {
+      "id": "EXT-NAJNUDEL-VIRAG-2021-BEAD",
+      "authors": [
+        "Joseph Najnudel",
+        "Bálint Virág"
+      ],
+      "title": "The bead process for beta ensembles",
+      "identifier": "DOI:10.1007/s00440-021-01034-8; arXiv:1904.00848v1",
+      "pinned_version": "Probability Theory and Related Fields 179 (2021), 589–647, published online 13 March 2021; compared with author arXiv v1 dated 1 April 2019",
+      "locator": "Published printed p.594 invariant-measure question (context only), Theorem 13 printed p.610; author arXiv:1904.00848v1 Theorem 3 p.8, Theorem 9 and Proposition 11 p.17.",
+      "dependency_role": "Prior Gamma marked bead construction, Sine-beta reference stationarity/existence and stated reference canonical-PV/count control; no uniqueness theorem imported.",
+      "mapping": "For every beta>0, normalized Gamma marks and independent level, reference invariant Sine_beta law exists. Their coordinate/weight/field convention converts by lambda_j=2*pi*x_j, gamma_j=2*E_j, S(2*pi*z)=-F(z)/pi, h_here=-pi*h_NV, and component-density rescaling. Prior variance and reference field admissibility only when explicitly cited. The new project's automatic canonical PV for all stationary configurations, mark-general log dissipation and invariant uniqueness are proved independently and no native BGS stationary premise is supplied. The published question p.594 is context, not a prior proof of its solution.",
+      "source_url": "https://doi.org/10.1007/s00440-021-01034-8",
+      "checked_on": "2027-01-01",
+      "project_sources": [
+        "mathematics/fixed-map/general_single_phase_bead_ergodicity_by_palm_huber_dissipation.md",
+        "mathematics/fixed-map/general_rigid_bead_invariant_measure_uniqueness_all_beta_and_positive_marks.md",
+        "mathematics/fixed-map/general_stationary_beta_bead_uniqueness_consolidated_theorem.md",
+        "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2695_2702/sources/root_chiral/bead_invariance_novelty_and_recent_dlr_boundary_20270101.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20270101_grothendieck_20270101_2683_2703.json#EXT-NAJNUDEL-VIRAG-2021-BEAD"
     }
   ]
 }

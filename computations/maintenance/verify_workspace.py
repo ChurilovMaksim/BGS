@@ -31,6 +31,10 @@ ROOT=Path(__file__).resolve().parents[2]
 # These replays expose durable evidence modes. Keep their fresh outputs under
 # --logs so the CI artifact upload preserves new results even after failure.
 REPLAY_ARTIFACT_OPTIONS = {
+    'verify_groth_20270101_bead_uniform_h_and_broad_tail_finite_controls': '--output',
+    'verify_groth_20270101_finite_bead_signed_abel_drop_identities': '--output',
+    'verify_groth_20270101_general_weight_bead_finite_controls': '--output',
+    'verify_groth_20270101_single_phase_bead_finite_controls': '--output',
     'intermediate_old_layers_certificates': '--replay-output-dir',
     'charge_strengthening_replay': '--output-dir',
     'balanced_pair_schur': '--output-dir',
@@ -254,6 +258,14 @@ HILBERT_STANDALONE_CHECKS = frozenset({
 # Keep this explicit: other top-level programs may be library fragments or heavy
 # generators and must not enter default CI solely from lexical heuristics.
 REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
+    'verify_groth_20270101_bead_inverse_height_identity',
+    'verify_groth_20270101_bead_inverse_height_independent',
+    'verify_groth_20270101_bead_uniform_h_and_broad_tail_finite_controls',
+    'verify_groth_20270101_finite_bead_signed_abel_drop_identities',
+    'verify_groth_20270101_finite_bead_signed_abel_drop_independent',
+    'verify_groth_20270101_finite_second_marks_palm_thinning_controls',
+    'verify_groth_20270101_general_weight_bead_finite_controls',
+    'verify_groth_20270101_single_phase_bead_finite_controls',
     'verify_hilbert_recovered_additive_inverse_stinespring',
     'verify_hilbert_recovered_arbitrary_source_trace_path_reconstructed',
     'verify_hilbert_recovered_common_phase_gaussian_pressure',

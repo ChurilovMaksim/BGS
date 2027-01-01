@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**3851 maintained proof notes; 10 topic views; 2614 core claim IDs.**
+**3868 maintained proof notes; 10 topic views; 2620 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 2543 |
+| proved | 2549 |
 | refuted | 1 |
 | verification-pending | 4 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 3649 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 3666 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -122,6 +122,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Line D — band-limited random kicks on the quantized cat map (v2, after independent referee audit)](../mathematics/fixed-map/band_limited_kick_bridge.md) | `BGS-TRACE-149` (proved); `BGS-TRACE-150` (proved); `BGS-TRACE-151` (proved); `BGS-TRACE-152` (proved); `BGS-TRACE-153` (proved); `BGS-TRACE-154` (proved); `BGS-TRACE-155` (open); `BGS-TRACE-156` (proved); `BGS-TRACE-157` (proved); `BGS-TRACE-158` (conditional); `BGS-TRACE-159` (open); `BGS-TRACE-160` (proved); `BGS-TRACE-161` (open); `BGS-TRACE-162` (open) |
 | [General bandlimited determinantal count-profile corollary](../mathematics/fixed-map/bandlimited_dpp_count_profile.md) | Consult proof and full ledger |
 | [Actual critical-motion obstruction for the general Anosov theorem: the bare cat with the project's own kick](../mathematics/fixed-map/bare_pell_critical_spectral_transport_sharpness_v2.md) | Consult proof and full ledger |
+| [Complete self-contained proof dossier: stationary bead invariant-law rigidity and uniqueness](../mathematics/fixed-map/bead_stationary_uniqueness_complete_proof.md) | Consult proof and full ledger |
 | [Finite Blaschke subharmonic order and quantitative crystallization from one bounded off-shell determinant detector](../mathematics/fixed-map/blaschke_subharmonic_crystallization.md) | Consult proof and full ledger |
 | [Exact offset convention in the block-switching upper bound](../mathematics/fixed-map/block_switching_offset_clarification.md) | Consult proof and full ledger |
 | [A common one-spacing void separation in both parities](../mathematics/fixed-map/both_parities_one_spacing_void_20261130.md) | Consult proof and full ledger |
@@ -377,10 +378,13 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [The Gaussian Pell crossover excludes weak Sine₂ and delays void onset](../mathematics/fixed-map/gaussian_pell_bounded_onset_20261129.md) | Consult proof and full ledger |
 | [Analytic hyperbolic torus hard quantum compression: full Fredholm and resonance limit](../mathematics/fixed-map/general_analytic_hyperbolic_torus_hard_monitored_fredholm_resonance_limit.md) | `BGS-TRACE-1324` (proved) |
 | [Simultaneous almost-Planck Gaussian-noise spectral convergence and sharp arithmetic threshold](../mathematics/fixed-map/general_analytic_hyperbolic_torus_simultaneous_gaussian_noise_and_sharp_threshold.md) | `BGS-TRACE-1325` (proved) |
+| [Automatic logarithmic count variance for ANY independent real bead level distribution without moments](../mathematics/fixed-map/general_bead_random_level_uniform_coercivity_and_automatic_rigidity.md) | Consult proof and full ledger |
 | [A fixed insertion history selects one force bin: uniform screening for cat channels](../mathematics/fixed-map/general_cat_exact_bin_ward_screening.md) | `BGS-TRACE-476` (proved) |
 | [The exact subcritical pressure transition for a common-angle Gaussian spectral experiment](../mathematics/fixed-map/general_common_phase_gaussian_pressure_transition.md) | Consult proof and full ledger |
 | [CUE transport small balls, orbit code entropy, and a logarithmic obstruction for deterministic-source microscopic heat](../mathematics/fixed-map/general_cue_transport_small_balls_and_code_entropy.md) | Consult proof and full ledger |
 | [The optimal deterministic-source global TV relaxation scale for circular Dyson heat](../mathematics/fixed-map/general_deterministic_circular_heat_global_tv_threshold.md) | Consult proof and full ledger |
+| [Finite rank-one approximate stationarity: a SIGNED Abel-energy-drop test controls unheated pair integrability](../mathematics/fixed-map/general_finite_bead_signed_abel_drop_controls_unheated_pair_tail.md) | Consult proof and full ledger |
+| [Cyclic rank-one Jacobi duality: one reflection phase forces the Sine₂ pair law; any infinite phase support forces full Sine₂](../mathematics/fixed-map/general_fixed_phase_jacobi_dual_stationarity.md) | Consult proof and full ledger |
 | [Full quantitative noisy dynamical determinant and sharp Gaussian Poisson susceptibility](../mathematics/fixed-map/general_full_noisy_fredholm_determinant_quantitative_trace_and_poisson_relaxation.md) | `BGS-TRACE-1328` (proved) |
 | [An exact gauge-coboundary obstruction to inferring coherent frame rank from dephased holonomy rank](../mathematics/fixed-map/general_gauge_coboundary_obstruction_to_dephased_rank_transfer.md) | Consult proof and full ledger |
 | [An abelian spectral representation of hyperbolic compact-co-cycle frame potentials](../mathematics/fixed-map/general_hyperbolic_holonomy_abelian_spectral_measure_and_leaf_overlap.md) | Consult proof and full ledger |
@@ -388,7 +392,13 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Paired common-flow Egorov with a relative order reduction for arbitrary smooth Hamiltonians, and a subpolynomial native alphabet corollary](../mathematics/fixed-map/general_paired_common_flow_egorov_and_subpolynomial_native_alphabet.md) | `BGS-TRACE-1993` (proved) |
 | [Complete clock-scale pair law and arithmetic inverse theorem for symplectic quantizations](../mathematics/fixed-map/general_prime_tower_full_pair_comb.md) | `BGS-TRACE-1157` (proved) |
 | [Portable exact repeated-character triangle rigidity for every prime p≥5](../mathematics/fixed-map/general_prime_triangle_repeat_rigidity.md) | `BGS-TRACE-1248` (proved) |
+| [Conservative bead transport: uniqueness of a weakly rigid stationary invariant law for every beta, and for general positive weights](../mathematics/fixed-map/general_rigid_bead_invariant_measure_uniqueness_all_beta_and_positive_marks.md) | Consult proof and full ledger |
+| [Single-phase rank-one stationarity forces full Sine₂ via Palm Huber dissipation](../mathematics/fixed-map/general_single_phase_bead_ergodicity_by_palm_huber_dissipation.md) | Consult proof and full ledger |
 | [Near-critical compatible trace covariance and almost-full-entropy quantum designs for an open class of kicked toral automorphisms](../mathematics/fixed-map/general_small_bandlimited_hyperbolic_torus_near_critical_designs.md) | Consult proof and full ledger |
+| [Automatic logarithmic count rigidity and stationary bead uniqueness with only finite-second-moment positive marks](../mathematics/fixed-map/general_stationary_bead_finite_second_marks_without_log_moment.md) | Consult proof and full ledger |
+| [Fixed-level stationary bead laws force logarithmic number variance: an exact bounded-current dissipation proof without initial second moments](../mathematics/fixed-map/general_stationary_bead_forces_logarithmic_count_variance.md) | Consult proof and full ledger |
+| [A uniqueness principle for stationary bead processes: Sine-β for every β and every independent level distribution](../mathematics/fixed-map/general_stationary_beta_bead_uniqueness_consolidated_theorem.md) | Consult proof and full ledger |
+| [Canonical Stieltjes fields exist automatically for every finite-intensity stationary positive point measure](../mathematics/fixed-map/general_stationary_canonical_stieltjes_principal_value_from_ergodic_Hilbert_transform.md) | Consult proof and full ledger |
 | [A general all-degree exact-character quantum gap criterion on symplectic tori](../mathematics/fixed-map/general_symplectic_torus_exact_character_gap.md) | `BGS-TRACE-2055` (proved) |
 | [Time-dependent analytic Hamiltonian kicks and explicit nonzero literal resonance](../mathematics/fixed-map/general_time_dependent_analytic_hamiltonian_kicks_and_nonzero_literal_resonance.md) | `BGS-TRACE-1329` (proved) |
 | [Two-sided conditional regularity for arbitrary integral affine factors of quadratic-torus Gibbs products](../mathematics/fixed-map/gibbs-integral-affine-factor-conditional-regularity-revised.md) | `BGS-TRACE-1821` (proved) |
@@ -3566,6 +3576,12 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [BGS-TRACE-2675: All-base single true winding high-precision native one-design](../mathematics/fixed-map/registration_trace_2675.md) | `BGS-TRACE-2675` (proved) |
 | [BGS-TRACE-2676: Native long-winding near Ward rare curvature and frozen-base uniform current gap](../mathematics/fixed-map/registration_trace_2676.md) | `BGS-TRACE-2676` (proved) |
 | [BGS-TRACE-2677: Complementary connected genuine logical tomography with reference and rare response](../mathematics/fixed-map/registration_trace_2677.md) | `BGS-TRACE-2677` (proved) |
+| [BGS-TRACE-2683: One fixed phase cyclic Jacobi dual forces every ordinary Sine₂ pair measure; p−1 phases for complete products](../mathematics/fixed-map/registration_trace_2683.md) | `BGS-TRACE-2683` (proved) |
+| [BGS-TRACE-2684: Full single-phase beta-two bead uniqueness by exact Palm Huber dissipation](../mathematics/fixed-map/registration_trace_2684.md) | `BGS-TRACE-2684` (proved) |
+| [BGS-TRACE-2693: Conservative bead transport gives uniqueness for every beta and general positive iid marks within weak-polynomial count rigidity](../mathematics/fixed-map/registration_trace_2693.md) | `BGS-TRACE-2693` (proved) |
+| [BGS-TRACE-2695: Complete spatially stationary invariant-law uniqueness of Sine-beta for every beta and arbitrary independent level law; automatic logarithmic count variance](../mathematics/fixed-map/registration_trace_2695.md) | `BGS-TRACE-2695` (proved) |
+| [BGS-TRACE-2696: Finite genuine rank-one signed Abel-energy dissipation controls the unheated pair integrability cap](../mathematics/fixed-map/registration_trace_2696.md) | `BGS-TRACE-2696` (proved) |
+| [BGS-TRACE-2703: Complete stationary bead invariant classification with only a finite second positive-mark moment](../mathematics/fixed-map/registration_trace_2703.md) | `BGS-TRACE-2703` (proved) |
 | [Finite-jet interpolation at the literal map: all prescribed short trace data can survive](../mathematics/fixed-map/relative_primitive_actions_preserve_native_jets_20261211.md) | `BGS-TRACE-493` (proved) |
 | [A fixed-age replica obstruction for deterministic circular Dyson heat: extensive Fisher information survives a common uniform rotation](../mathematics/fixed-map/replica_transport_excludes_fixed_age_fisher_saturation.md) | Consult proof and full ledger |
 | [Residual-125 packets and uniform second-order splitting](../mathematics/fixed-map/residual125_uniform_splitting.md) | Consult proof and full ledger |
@@ -3631,6 +3647,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Actual stationary partial-match incidence is uniformly preserved by the static exterior](../mathematics/fixed-map/static-stationary-one-body-incidence.md) | `BGS-TRACE-1842` (proved) |
 | [Character-resolved collision resolvent for the signed all-distinct static trace, with coherent low-relink excursion localization](../mathematics/fixed-map/static_all_distinct_character_collision_resolvent_localization.md) | `BGS-TRACE-1937` (proved) |
 | [A static-exterior information obstruction with flat eigenvectors and polynomial-clock mixing](../mathematics/fixed-map/static_exterior_flat_polynomial_clock_obstruction.md) | `BGS-TRACE-1557` (proved) |
+| [Stationary bead rigidity and uniqueness: a finite-second-moment universality principle](../mathematics/fixed-map/stationary_bead_finite_second_complete_manuscript.md) | Consult proof and full ledger |
 | [Canonical beta-two DLR classification by density; a weaker finite determinant-resampling criterion](../mathematics/fixed-map/stationary_beta2_dlr_density_mixture_and_weak_transfer.md) | `BGS-TRACE-1576` (proved); `BGS-TRACE-1577` (proved) |
 | [Stationary Hermitian determinantal processes: magnetic gauge classification and a single radial pair rigidity test on the line](../mathematics/fixed-map/stationary_continuous_dpp_magnetic_gauge_and_scalar_pair_rigidity.md) | Consult proof and full ledger |
 | [A once-counted stationary-label residual on the pair normalization](../mathematics/fixed-map/stationary_cyclic_residual.md) | Consult proof and full ledger |

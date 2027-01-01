@@ -189,6 +189,8 @@ def check_external_epoch(root, epoch):
     allowed.add('EXT-BREZIN-HIKAMI-1998-FINITE-EXTERNAL-SOURCE')
     recovered_hilbert_pins = {'EXT-KANNO-2006-RATIONAL-UNITARY-CHARACTER': '1115a69471d0b4548b01be4e701df463c71c51574299629c41ce6adf228dcb42', 'EXT-JOHANSSON-LAMBERT-2021-MULTIVARIATE-HAAR-TRACES': 'dc6fb52223a9a984ed3af0da19a068f033fda4f2663e03d961b5e8312ec9dcd2', 'EXT-BARNUM-GRAYDON-WILCE-2020-JORDAN-STRUCTURE': 'edd736b7ff97ad8972b3d67a34b26cb42d27d806cc3c5af0f9ad94119993a044'}
     allowed.update(recovered_hilbert_pins)
+    groth_20270101_grothendieck_20270101_2683_2703_external_pins = {'EXT-NAJNUDEL-VIRAG-2021-BEAD': '55b092ffe739712e715fd9e175fb81921771439c0d0878b9f7aaeb7170396a32'}
+    allowed.update(groth_20270101_grothendieck_20270101_2683_2703_external_pins)
     declared=extension.get('added_ids',[])
     require(len(declared)==len(allowed) and set(declared)==allowed,
             'external extension requires explicit epoch review')
@@ -324,6 +326,10 @@ def check_external_epoch(root, epoch):
     require(hashlib.sha256(json.dumps(new_contract,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()).hexdigest()=='0d9d8ed284484440a89515674bfb87950d2153b679c992b62fd4217c38964e6a','newly admitted exact narrow contract differs: EXT-DHLM-2021-SINE-BETA-CANONICAL-DLR')
     new_contract={name:value for name,value in active['EXT-LIU-2026-COMMON-RANK-TWO-SCALAR-COMPRESSION'].items() if name!='metadata_audit'}
     require(hashlib.sha256(json.dumps(new_contract,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()).hexdigest()=='3fe1f4502d9789df1c3efee2e1efccdec29d8c1effa8cfa97b78b0d7ce210b29','newly admitted exact narrow contract differs: EXT-LIU-2026-COMMON-RANK-TWO-SCALAR-COMPRESSION')
+    for key, wanted in groth_20270101_grothendieck_20270101_2683_2703_external_pins.items():
+        rec={name:value for name,value in active[key].items() if name!='metadata_audit'}
+        raw=json.dumps(rec,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode('utf-8')
+        require(hashlib.sha256(raw).hexdigest()==wanted,'additional narrow contract differs: '+key)
     amended={}
     for row in external_amendments(root):
         require(isinstance(row,dict) and
