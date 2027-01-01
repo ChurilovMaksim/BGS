@@ -1,0 +1,420 @@
+{
+  "parent_local": "84f6e07caadcba26341f556f21e3ade8cbda50a5",
+  "parent_remote_same_tree": "b6a5826a935786c5537f7fdb009a43646f4a1363",
+  "actual_main_before_predecessor": "fd8671b0ac0ce5bf057b6aa3c887b1f2d1163c5e",
+  "raw_checkpoints": [
+    "8b81434a42a1d00f54b8a613a1aada5560318be9",
+    "9a9c79cd6f74d9e0d406457a761c62dcba0f5817",
+    "601f2e56561aa0657ef3041bc7b94ac74ce29c28"
+  ],
+  "claims": {
+    "2736": {
+      "source": "mathematics/fixed-map/native_bounded_degree_irreducible_normalizer_rank_bott.md",
+      "sha256": "c75c0403dea7f84e997df0192c1a6fed9a7b4b892f92a4c73a01106ecdede75d",
+      "source_checkpoint_path": "root_bott/native_bounded_degree_irreducible_normalizer_rank_bott.md",
+      "peers": {
+        "evidence/research/dirac_20270101_native_frontier_2736_2748/peer/independent_bott_rank_audit.md": "2cbb508c894d928f5fe39885251311ee492d5d05c859e12975adae4b09441822"
+      },
+      "verifiers": {
+        "computations/verification/verify_dirac_20270101_bounded_schur_normalizer_bott.py": "fed96fbfe97c8e2ff7300e5ebbb522c2c4ea34ffa20497a6e088b7a7436140b2",
+        "computations/verification/verify_dirac_20270101_audit_root_bott_checks.py": "5267c3e6ae48231bb88a9ab66a1d9b81162fe705d44c242df1ac7fad26950911"
+      },
+      "formalization": {
+        "formalization/Bgs/BoundedSchurNormalizerBottFinite.lean": "3de4682f7981d1df3b0aaef5733394bbc5b7122c75718717e3ea024da7414447"
+      }
+    },
+    "2737": {
+      "source": "mathematics/fixed-map/native_full_self_dual_normalizer_rank_flux.md",
+      "sha256": "acbbdf5106d3e7aabeea34eb87aa94168a9a34fe4c1713e344e3c5d29f781571",
+      "source_checkpoint_path": "root_bott/native_full_self_dual_normalizer_rank_flux.md",
+      "peers": {
+        "evidence/research/dirac_20270101_native_frontier_2736_2748/peer/selfdual_rank_review.md": "c6739bc94e0907dfa6be778250cefb42fdcd2411ce6a3a7c96ff4409245ce9f7"
+      },
+      "verifiers": {
+        "computations/verification/verify_dirac_20270101_self_dual_normalizer_rank_flux.py": "4f9a92bb4fca55747069fa4edac519370f416f67fa931f8b5b6ba52257a005fb",
+        "computations/verification/verify_dirac_20270101_check_selfdual.py": "19bfd6f97072658051be5a0a6413e515fabb05a5c8e43cff7f230c2996a7e74c"
+      },
+      "formalization": {
+        "formalization/Bgs/SelfDualNormalizerRankFluxFinite.lean": "54e8102e95d475859ae6c721a405178c45ba9800bb7ab712d28bbaacf38bdedf"
+      }
+    },
+    "2738": {
+      "source": "mathematics/fixed-map/native_polynomial_rank_simple_compact_normalizer_escape.md",
+      "sha256": "18caf4cefca3cea7bd267e7144d03eb62dc6931da0341b14d5fdaea6b06e19a7",
+      "source_checkpoint_path": "root_bott/native_polynomial_rank_simple_compact_normalizer_escape.md",
+      "peers": {
+        "evidence/research/dirac_20270101_native_frontier_2736_2748/peer/simple_polyrank_review.md": "da3bc02acead36c66e189894b807181c307113652c57f8c6c97e7c85497609b4"
+      },
+      "verifiers": {
+        "computations/verification/verify_dirac_20270101_check_simple_polyrank.py": "7bcf613afaa1de61fdc99500fdf3eed5b4a8149a2f220335b3314641f341b798",
+        "computations/verification/verify_dirac_20270101_bounded_schur_normalizer_bott.py": "fed96fbfe97c8e2ff7300e5ebbb522c2c4ea34ffa20497a6e088b7a7436140b2"
+      },
+      "formalization": {
+        "formalization/Bgs/BoundedSchurNormalizerBottFinite.lean": "3de4682f7981d1df3b0aaef5733394bbc5b7122c75718717e3ea024da7414447",
+        "formalization/Bgs/SelfDualNormalizerRankFluxFinite.lean": "54e8102e95d475859ae6c721a405178c45ba9800bb7ab712d28bbaacf38bdedf"
+      }
+    },
+    "2739": {
+      "source": "mathematics/fixed-map/native_full_same_clock_form_factor_from_one_fixed_position_phase_port.md",
+      "sha256": "93579a248edd02fbb37fd87263ba8d8710403b4ff9cb803747bfa802a54bb5ff",
+      "source_checkpoint_path": "generic_signed/out/native_full_same_clock_form_factor_from_one_fixed_position_phase_port.md",
+      "peers": {
+        "evidence/research/dirac_20270101_native_frontier_2736_2748/peer/single_scalar_same_clock_review.md": "ae3509f20f8c69673348851920d184c7be866e0909ee74f01d4c0c4793eea85a"
+      },
+      "verifiers": {
+        "computations/verification/verify_dirac_20270101_single_port_form_factor.py": "79a43f9e79334f66073501e9f3d3ac4cf73e354fbe9932b90d36b6ba2bb6661d",
+        "computations/verification/verify_dirac_20270101_check_port.py": "dc8bd7141af497e216fcbf62d046a348e1b453f69b480a68b3b4aba9f128b986"
+      },
+      "formalization": {
+        "formalization/Bgs/SinglePortFullFormFactorFinite.lean": "5211c99034a7595585cfcb2c09f46bd3142b8d8d0e67f2bca1f52e90da50c4c6"
+      }
+    },
+    "2740": {
+      "source": "mathematics/fixed-map/native_full_trace_moving_first_arrival_cone_and_sparse_short_flights.md",
+      "sha256": "81211437ca762e55a5c4253417ca5fd5d5bfb8a6be06846485974578f58fc4a3",
+      "source_checkpoint_path": "generic_signed/out/native_full_trace_moving_first_arrival_cone_and_sparse_short_flights.md",
+      "peers": {
+        "evidence/research/dirac_20270101_native_frontier_2736_2748/peer/moving_sparse_cone_independent.md": "03e7253f35a8a41305185692a5018c8aa3ac0ce707be72e05e00ee510134f3d3",
+        "evidence/research/dirac_20270101_native_frontier_2736_2748/peer/moving_sparse_cone_critical_rank_addendum.md": "ca29a3cbfe12d31535aae512e7efe297b522d84bfcea06c7415f934fb7d38df8",
+        "evidence/research/dirac_20270101_native_frontier_2736_2748/peer/independent_moving_detector_cone_audit.md": "b14477aecbfed4a0b4ed238547aec1008cee168cb78e10a2cd3fd3a1ddd68506"
+      },
+      "verifiers": {
+        "computations/verification/verify_dirac_20270101_moving_first_arrival_cone.py": "8ea3d7011779778ac6044306cd1cfc2baae0d3b279a17f94a4e3e9b1ccbeece1",
+        "computations/verification/verify_dirac_20270101_moving_sparse_cone_independent.py": "580e5d696c4977dccc315ded298ad3bb4fe66f50896c519166e93a7561c719de",
+        "computations/verification/verify_dirac_20270101_audit_moving_detector_cone.py": "15e139e7da38104cc0cc744689fc5d7735b71afdd9ad34008e548b3b0cc973dd"
+      },
+      "formalization": {
+        "formalization/Bgs/MovingFirstArrivalConeFinite.lean": "eed26d43c47cddb07afa27d4232e5e07ac1995135536bdfc75e2fde1a1ac2ebd"
+      }
+    },
+    "2741": {
+      "source": "mathematics/fixed-map/cyclic_bead_contraction_and_native_reflection_drift.md",
+      "sha256": "be4b2758d025469b1def03e6464fd83b8997c4ec64e6b0a8e5fd576a9eb7c2de",
+      "source_checkpoint_path": "stationarity/cyclic_bead_contraction_and_native_reflection_drift.md",
+      "peers": {
+        "evidence/research/dirac_20270101_native_frontier_2736_2748/peer/independent_bead_drift_audit.md": "9ce4052a596692b28f8c4df89a8b404de7ea88e01deabc60cdadac70817d182a"
+      },
+      "verifiers": {
+        "computations/verification/verify_dirac_20270101_cyclic_bead_transport.py": "0f1a611007c316823ccb3b86568f8a071bef79870768082ef36d8a2b6b820d4b"
+      },
+      "formalization": {
+        "formalization/Bgs/CyclicBeadDrift.lean": "7ace205906c093b36c02b4b167b4106dd9b34d4c560eb1de24c32a057b204b38"
+      }
+    },
+    "2742": {
+      "source": "mathematics/fixed-map/native_short_fraction_single_frame_universality_tomography.md",
+      "sha256": "6430f9e850175392eff32e8e008171b421c77f20bff22c58ffde23e380bcc14c",
+      "source_checkpoint_path": "stationarity/native_short_fraction_single_frame_universality_tomography.md",
+      "peers": {
+        "evidence/research/dirac_20270101_native_frontier_2736_2748/peer/independent_short_fraction_frame_audit.md": "dffa545053b0ab9dd0faec1c3e86e8682a31aaed07e4a793b11c3f35f75846d5"
+      },
+      "verifiers": {
+        "computations/verification/verify_dirac_20270101_phase_clock_and_subfraction_frame.py": "96fe3a3dad57126a265563ff863e66ea77a7e78f0cb33a7cf1087e5d946ac884"
+      },
+      "formalization": {
+        "formalization/Bgs/PhaseDifferenceSubfractionFrame.lean": "7e7e9d57f58b1a3f0e8a0e2aa513a1570995b392f4ab16c95f2783cfac46db88"
+      }
+    },
+    "2743": {
+      "source": "mathematics/fixed-map/one_port_exact_haar_echo_and_native_fold_deficit.md",
+      "sha256": "877e39b30a60e39cc9e5b8346166e6314ddfa1d0104a5ba5bcc3ec0c4bf94149",
+      "source_checkpoint_path": "early_kac/packet/one_port_exact_haar_echo_and_native_fold_deficit.md",
+      "peers": {
+        "evidence/research/dirac_20270101_native_frontier_2736_2748/peer/independent_early_kac_phaseless_divisor_and_full_echo_review.md": "a1e76fb077fc70f3a888ce638c32c06d74f029812a19ff9483796e169cd7ec84"
+      },
+      "verifiers": {
+        "computations/verification/verify_dirac_20270101_port_echo.py": "14d074255d9d9b8333067df64537f94acdeb0591e1428495c7a0aead817b2d96",
+        "computations/verification/verify_dirac_20270101_one_port_holomorphic_and_echo_independent.py": "ead53b4398141454aeeb46a3f13a4b84b9789fb05eb649769079eab1d9155093"
+      },
+      "formalization": {
+        "formalization/Bgs/PortEchoFinite.lean": "41269aa13ac1465f1b61a04181b7f40b40028fd5102756bae3b5cd6fb346d804"
+      }
+    },
+    "2744": {
+      "source": "mathematics/fixed-map/one_height_phaseless_physical_schur_clark_inverse.md",
+      "sha256": "23714bc085c1ef22f2ede09d780a711c5cfae0d8161c9fa92576f884e8b2b405",
+      "source_checkpoint_path": "early_kac/packet/one_height_phaseless_physical_schur_clark_inverse.md",
+      "peers": {
+        "evidence/research/dirac_20270101_native_frontier_2736_2748/peer/independent_early_kac_phaseless_divisor_and_full_echo_review.md": "a1e76fb077fc70f3a888ce638c32c06d74f029812a19ff9483796e169cd7ec84"
+      },
+      "verifiers": {
+        "computations/verification/verify_dirac_20270101_port_echo.py": "14d074255d9d9b8333067df64537f94acdeb0591e1428495c7a0aead817b2d96",
+        "computations/verification/verify_dirac_20270101_one_port_holomorphic_and_echo_independent.py": "ead53b4398141454aeeb46a3f13a4b84b9789fb05eb649769079eab1d9155093"
+      },
+      "formalization": {
+        "formalization/Bgs/PortEchoFinite.lean": "41269aa13ac1465f1b61a04181b7f40b40028fd5102756bae3b5cd6fb346d804"
+      }
+    },
+    "2745": {
+      "source": "mathematics/fixed-map/literal_single_clock_detection_atom_through_33.md",
+      "sha256": "f34739d4757e870889bc4a7eb3ce4670a4c426b9498ec363b116b426d3502fd8",
+      "source_checkpoint_path": "early_kac/packet/literal_single_clock_detection_atom_through_33.md",
+      "peers": {
+        "evidence/research/dirac_20270101_native_frontier_2736_2748/peer/independent_single_clock_literal_detection_through_33.md": "832738db871def3ea2355867cd9c7d9ad0330d690c4212f4d6b539be7056bfe9"
+      },
+      "verifiers": {
+        "computations/verification/verify_dirac_20270101_literal_single_clock.py": "600dc4b525fd47aeb534d14b565b26946fb84b3f28eb4bca8c58194a3e9b22dd",
+        "computations/verification/verify_dirac_20270101_single_clock_detection_independent.py": "2a2984f1a45b8d6d89ba65079141e2cad69888efff6fd90f98b433bf1ed14d54"
+      },
+      "formalization": {
+        "formalization/Bgs/SingleClockConstants.lean": "1e4592d776219b949cc109f3303620256f9786d74e0f87fda813cffca9c79a42"
+      }
+    },
+    "2746": {
+      "source": "mathematics/fixed-map/fermi_exchange_rigidity.md",
+      "sha256": "ff26098b8f83fab4ae2b23f8ea0282fb9ffaa3e676c1f11ef92e41f65be25c77",
+      "source_checkpoint_path": "new_mechanism/fermi_exchange_rigidity.md",
+      "peers": {
+        "evidence/research/dirac_20270101_native_frontier_2736_2748/peer/fermi_exchange_and_na_independent.md": "4461b3eb0267ad45ab7ccc2ba316a7884e21c4737eb687ee86b2aa12bd9be6ef"
+      },
+      "verifiers": {
+        "computations/verification/verify_dirac_20270101_check_profile_closure.py": "fa28cb3b479703825b4ca53ba3eeb09231d13d47991cf277f17b73ef4c4f5f9d",
+        "computations/verification/verify_dirac_20270101_fermi_and_na.py": "64a79f2e63c381473f0185f0e6784bdafa85d656459d3c8df6dfc452ebed7870"
+      },
+      "formalization": {
+        "formalization/Bgs/FermiProfileFinite.lean": "19bbf5922bacc252869b2fb1ef4a8ac2a021596462787ea066f34606d1375526"
+      }
+    },
+    "2747": {
+      "source": "mathematics/fixed-map/native_negative_association_contrast.md",
+      "sha256": "7f168c0afcde5e7247f6ccd396b073dc0bfce9e78b8d1da9ac8fe41af3714bd4",
+      "source_checkpoint_path": "new_mechanism/native_negative_association_contrast.md",
+      "peers": {
+        "evidence/research/dirac_20270101_native_frontier_2736_2748/peer/fermi_exchange_and_na_independent.md": "4461b3eb0267ad45ab7ccc2ba316a7884e21c4737eb687ee86b2aa12bd9be6ef"
+      },
+      "verifiers": {
+        "computations/verification/verify_dirac_20270101_check_profile_closure.py": "fa28cb3b479703825b4ca53ba3eeb09231d13d47991cf277f17b73ef4c4f5f9d",
+        "computations/verification/verify_dirac_20270101_fermi_and_na.py": "64a79f2e63c381473f0185f0e6784bdafa85d656459d3c8df6dfc452ebed7870"
+      },
+      "formalization": {
+        "formalization/Bgs/FermiProfileFinite.lean": "19bbf5922bacc252869b2fb1ef4a8ac2a021596462787ea066f34606d1375526"
+      }
+    },
+    "2748": {
+      "source": "mathematics/fixed-map/profile_closure_quantized_ramp.md",
+      "sha256": "83918a4e3325219d88d5f91043194ab0d5cef491982bea921728a27304e8caf5",
+      "source_checkpoint_path": "new_mechanism/profile_closure_quantized_ramp.md",
+      "peers": {
+        "evidence/research/dirac_20270101_native_frontier_2736_2748/peer/profile_closure_independent.md": "99ce2d25db3e3ff6a2002325a93d9178615cd545e22866062c290241ed7bdca0"
+      },
+      "verifiers": {
+        "computations/verification/verify_dirac_20270101_check_profile_closure.py": "fa28cb3b479703825b4ca53ba3eeb09231d13d47991cf277f17b73ef4c4f5f9d",
+        "computations/verification/verify_dirac_20270101_profile_closure_independent.py": "e87edad541d599439c92039d38e97df56cfa0abbc53184e578f4fd4121d13a28"
+      },
+      "formalization": {
+        "formalization/Bgs/FermiProfileFinite.lean": "19bbf5922bacc252869b2fb1ef4a8ac2a021596462787ea066f34606d1375526"
+      }
+    }
+  },
+  "path_adaptations": [
+    {
+      "source": "evidence/research/dirac_20270101_native_frontier_2736_2748/raw_verifiers/check_selfdual.py",
+      "source_sha256": "9485772759c66b8c5552d3e7d1c21c46c818c21ed3212ec27abd7070706d19ff",
+      "destination": "computations/verification/verify_dirac_20270101_check_selfdual.py",
+      "destination_sha256": "19bfd6f97072658051be5a0a6413e515fabb05a5c8e43cff7f230c2996a7e74c",
+      "kind": "Path-only relocation to exact same proof bytes; no scientific check change"
+    },
+    {
+      "source": "evidence/research/dirac_20270101_native_frontier_2736_2748/raw_verifiers/check_simple_polyrank.py",
+      "source_sha256": "80e6444d2ae793946f28b8e60366c5be9e46fe9643b1d2fe6e3ceb094b25a43f",
+      "destination": "computations/verification/verify_dirac_20270101_check_simple_polyrank.py",
+      "destination_sha256": "7bcf613afaa1de61fdc99500fdf3eed5b4a8149a2f220335b3314641f341b798",
+      "kind": "Path-only relocation to exact same proof bytes; no scientific check change"
+    },
+    {
+      "source": "evidence/research/dirac_20270101_native_frontier_2736_2748/raw_verifiers/check_port.py",
+      "source_sha256": "40df369a0056ce5d181ed8a1aac70d48be6f4bcbc67fb24a63cf7dc1bfea6071",
+      "destination": "computations/verification/verify_dirac_20270101_check_port.py",
+      "destination_sha256": "dc8bd7141af497e216fcbf62d046a348e1b453f69b480a68b3b4aba9f128b986",
+      "kind": "Path-only relocation to exact same proof bytes; no scientific check change"
+    },
+    {
+      "source": "evidence/research/dirac_20270101_native_frontier_2736_2748/raw_verifiers/audit_moving_detector_cone.py",
+      "source_sha256": "77d737b2d919fbf373e28ecdb3964377d373e537bfe1f959cb12804d86a8a93f",
+      "destination": "computations/verification/verify_dirac_20270101_audit_moving_detector_cone.py",
+      "destination_sha256": "15e139e7da38104cc0cc744689fc5d7735b71afdd9ad34008e548b3b0cc973dd",
+      "kind": "Path-only relocation to exact same proof bytes; no scientific check change"
+    },
+    {
+      "source": "evidence/research/dirac_20270101_native_frontier_2736_2748/raw_verifiers/verify_phase_clock_and_subfraction_frame.py",
+      "source_sha256": "18e0ce56d522b2880a1e810a5e82f4532eb5ccbe7618423232565bbc85375dc4",
+      "destination": "computations/verification/verify_dirac_20270101_phase_clock_and_subfraction_frame.py",
+      "destination_sha256": "96fe3a3dad57126a265563ff863e66ea77a7e78f0cb33a7cf1087e5d946ac884",
+      "kind": "Path-only relocation to exact same proof bytes; no scientific check change"
+    },
+    {
+      "source": "evidence/research/dirac_20270101_native_frontier_2736_2748/raw_verifiers/check_profile_closure.py",
+      "source_sha256": "d5d75799d45895f738a43b22d13ae235a0e0971fad06920e92a3fa6aa180344a",
+      "destination": "computations/verification/verify_dirac_20270101_check_profile_closure.py",
+      "destination_sha256": "fa28cb3b479703825b4ca53ba3eeb09231d13d47991cf277f17b73ef4c4f5f9d",
+      "kind": "Path-only relocation to exact same proof bytes; no scientific check change"
+    }
+  ],
+  "raw_receipts": [
+    {
+      "path": "evidence/research/dirac_20270101_native_frontier_2736_2748/raw_receipts/root_bott/BoundedSchurNormalizerBottFinite.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/research/dirac_20270101_native_frontier_2736_2748/raw_receipts/root_bott/SelfDualNormalizerRankFluxFinite.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/research/dirac_20270101_native_frontier_2736_2748/raw_receipts/root_bott/verify_bounded_schur_normalizer_bott.json",
+      "sha256": "bef500640ca36d788a047dc17bb7bbaab9e10f0a4e77e3ea91b5491824e773fb"
+    },
+    {
+      "path": "evidence/research/dirac_20270101_native_frontier_2736_2748/raw_receipts/root_bott/verify_self_dual_normalizer_rank_flux.json",
+      "sha256": "e5be65bfda06f414929a62e150b2d1f5ce1034d65e45266c28fa236f8ef8fd2b"
+    },
+    {
+      "path": "evidence/research/dirac_20270101_native_frontier_2736_2748/raw_receipts/generic_signed/out/critical_bright_dark_lean.log",
+      "sha256": "2589c2bf115d7bfcce15a8a24a6ab7e1998797f9842d3dd3bddb55aa2ce95013"
+    },
+    {
+      "path": "evidence/research/dirac_20270101_native_frontier_2736_2748/raw_receipts/generic_signed/out/guard-O.log",
+      "sha256": "7113037092e717a5327a1baee74c718f3048bc5d97573d51ba95a77ce9985c27"
+    },
+    {
+      "path": "evidence/research/dirac_20270101_native_frontier_2736_2748/raw_receipts/generic_signed/out/guard-OO.log",
+      "sha256": "7113037092e717a5327a1baee74c718f3048bc5d97573d51ba95a77ce9985c27"
+    },
+    {
+      "path": "evidence/research/dirac_20270101_native_frontier_2736_2748/raw_receipts/generic_signed/out/moving_cone_finite.json",
+      "sha256": "267af0272dd1cd0e42b0a80261a68431f26164fdfdc237e24ca478b2f5e57f24"
+    },
+    {
+      "path": "evidence/research/dirac_20270101_native_frontier_2736_2748/raw_receipts/generic_signed/out/moving_cone_lean.log",
+      "sha256": "a38234d39d06aa6f9a9b8b7b4a293b84276669de5f31bb54c5bad721659eb71d"
+    },
+    {
+      "path": "evidence/research/dirac_20270101_native_frontier_2736_2748/raw_receipts/generic_signed/out/single_port_finite.json",
+      "sha256": "4a21e764f52cc3b996f26e049585c51d8ac140ad3ebdd80b8fec4cc39570a79b"
+    },
+    {
+      "path": "evidence/research/dirac_20270101_native_frontier_2736_2748/raw_receipts/generic_signed/out/single_port_lean.log",
+      "sha256": "98dfb05340a563b762bba3fc3b615915e9658a9abba7070a5c1d61f83f3e91a0"
+    },
+    {
+      "path": "evidence/research/dirac_20270101_native_frontier_2736_2748/raw_receipts/generic_signed/audits/early_kac_indep_results.json",
+      "sha256": "c060069282fed7f6d4731bf12cb54b5854a2e9761138a23578875b773789ac07"
+    },
+    {
+      "path": "evidence/research/dirac_20270101_native_frontier_2736_2748/raw_receipts/generic_signed/audits/single_clock_detection_independent.json",
+      "sha256": "25fb60046b0ffa07d3c107a31a1da8c0740f17435f124344e35f546f83a47a09"
+    },
+    {
+      "path": "evidence/research/dirac_20270101_native_frontier_2736_2748/raw_receipts/early_kac/packet/port_echo_lean.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/research/dirac_20270101_native_frontier_2736_2748/raw_receipts/early_kac/packet/port_echo_receipt.json",
+      "sha256": "d9e9a1b72016fa3d361053d2cf0275e81cfa7c28c442def97178e1939a516d37"
+    },
+    {
+      "path": "evidence/research/dirac_20270101_native_frontier_2736_2748/raw_receipts/early_kac/packet/radial_shadow_checks.json",
+      "sha256": "c174e8537cc05afef110c5c88df825fadd8657d9c17767d58e959f3fe9d5847e"
+    },
+    {
+      "path": "evidence/research/dirac_20270101_native_frontier_2736_2748/raw_receipts/early_kac/packet/radial_shadow_lean.log",
+      "sha256": "09af2c24b6e9d2fd0b9d0aa571409972187b34df42da1cb27b72425079022361"
+    },
+    {
+      "path": "evidence/research/dirac_20270101_native_frontier_2736_2748/raw_receipts/early_kac/packet/single_clock_checks.json",
+      "sha256": "e91599ef2516d316f59063338a2b38ac08e3247a9447df461025701dbae55e0d"
+    },
+    {
+      "path": "evidence/research/dirac_20270101_native_frontier_2736_2748/raw_receipts/early_kac/packet/single_clock_lean.log",
+      "sha256": "43aaab134c1efc8e13165c60913345cefba7d0170c1bcfca2a1d0de2fc628920"
+    },
+    {
+      "path": "evidence/research/dirac_20270101_native_frontier_2736_2748/raw_receipts/early_kac/audits/critical_bright_dark_independent.json",
+      "sha256": "800a8bccd5af3847869faef2ae8f1f457f49b8a11bce3a53a70574c19b023cc7"
+    },
+    {
+      "path": "evidence/research/dirac_20270101_native_frontier_2736_2748/raw_receipts/early_kac/audits/fermi_na_receipt.json",
+      "sha256": "a88a70ebb1a74a3c6fe9d213e9a4b26e908f66624eb35916c8a766f05c1079b5"
+    },
+    {
+      "path": "evidence/research/dirac_20270101_native_frontier_2736_2748/raw_receipts/early_kac/audits/moving_sparse_cone_independent.json",
+      "sha256": "4602daf531da3afda4def897a9f5cc41ae10a94ed62f0ed8db95731f6941cc17"
+    },
+    {
+      "path": "evidence/research/dirac_20270101_native_frontier_2736_2748/raw_receipts/early_kac/audits/profile_closure_independent.json",
+      "sha256": "0d29a1a965dbf18b697c5ef523357542ef52a40e06dafe631aabae123de7a0ba"
+    },
+    {
+      "path": "evidence/research/dirac_20270101_native_frontier_2736_2748/raw_receipts/new_mechanism/FermiProfileFinite.log",
+      "sha256": "9d0df834a71ceee803af42cf342ae86b8037b7b83d846716beeff5e2d7f5386f"
+    },
+    {
+      "path": "evidence/research/dirac_20270101_native_frontier_2736_2748/raw_receipts/new_mechanism/check_profile_closure.out",
+      "sha256": "ea0488c657ccb2348fd5446db19050e2c9f5a44be0792d096d3648cbcdb91030"
+    },
+    {
+      "path": "evidence/research/dirac_20270101_native_frontier_2736_2748/raw_receipts/new_mechanism/science_finite.sha256",
+      "sha256": "9c20d0645a1a7adf5dba0711da0440dc3c8957422641bcd5cce9262792d3bd81"
+    },
+    {
+      "path": "evidence/research/dirac_20270101_native_frontier_2736_2748/raw_receipts/new_mechanism/audits/check_port.out",
+      "sha256": "c2310bd193afd0415de1b28bfe1555d0928c1d139eb3b7423b03a2f1074ffb84"
+    },
+    {
+      "path": "evidence/research/dirac_20270101_native_frontier_2736_2748/raw_receipts/new_mechanism/audits/check_selfdual.out",
+      "sha256": "93001604894c9d040f3d6bcabea72387ad87cc405013eb972be490f8443148f7"
+    },
+    {
+      "path": "evidence/research/dirac_20270101_native_frontier_2736_2748/raw_receipts/new_mechanism/audits/check_simple_polyrank.out",
+      "sha256": "ccc155c716cbb10081cff39eab5395e8e3c8ea270c0871803f491af249f0b442"
+    },
+    {
+      "path": "evidence/research/dirac_20270101_native_frontier_2736_2748/raw_receipts/stationarity/BinaryFourierFrameFinite.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/research/dirac_20270101_native_frontier_2736_2748/raw_receipts/stationarity/CyclicBeadDrift.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/research/dirac_20270101_native_frontier_2736_2748/raw_receipts/stationarity/FROZEN_MANIFEST.sha256",
+      "sha256": "b60f5b92c8c8c24797c4be067c969072a3e5671b53d944c8b9648d6f2b266522"
+    },
+    {
+      "path": "evidence/research/dirac_20270101_native_frontier_2736_2748/raw_receipts/stationarity/PhaseDifferenceSubfractionFrame.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/research/dirac_20270101_native_frontier_2736_2748/raw_receipts/stationarity/audit_moving_detector_cone.json",
+      "sha256": "2161510414e4c49c7419f55e757622f5382b1cf7361cafb706ad946013acb74d"
+    },
+    {
+      "path": "evidence/research/dirac_20270101_native_frontier_2736_2748/raw_receipts/stationarity/audit_radial_shadow.json",
+      "sha256": "a109b9383df766c707396282a90ee8b012996e59246f24cca0d5e512f4f36ea9"
+    },
+    {
+      "path": "evidence/research/dirac_20270101_native_frontier_2736_2748/raw_receipts/stationarity/audit_root_bott_checks.json",
+      "sha256": "b772ee9631648ce49004f4a86571d05bc141966f1b1801d474c58818ee3a4d08"
+    },
+    {
+      "path": "evidence/research/dirac_20270101_native_frontier_2736_2748/raw_receipts/stationarity/opt2.log",
+      "sha256": "65796aee90ab5163369571f367be322daf01af256305e96e34613866f6d7e0c5"
+    },
+    {
+      "path": "evidence/research/dirac_20270101_native_frontier_2736_2748/raw_receipts/stationarity/optim.log",
+      "sha256": "65796aee90ab5163369571f367be322daf01af256305e96e34613866f6d7e0c5"
+    },
+    {
+      "path": "evidence/research/dirac_20270101_native_frontier_2736_2748/raw_receipts/stationarity/verify_binary_frame.json",
+      "sha256": "9b168ac821ccb09c0ed88236cd456df8048c437b9d2701cb547178eb316139db"
+    },
+    {
+      "path": "evidence/research/dirac_20270101_native_frontier_2736_2748/raw_receipts/stationarity/verify_cyclic_bead_transport.json",
+      "sha256": "f4f751eed10eb4d0f7c92b7500d343f929c51af7bbc41ffb438046a710d18bf2"
+    },
+    {
+      "path": "evidence/research/dirac_20270101_native_frontier_2736_2748/raw_receipts/stationarity/verify_phase_clock_and_subfraction_frame.json",
+      "sha256": "679bcf1212edca4d68bd85eac8da8b2f4a11387f830da3ed9bde6c721d166019"
+    }
+  ],
+  "scope": "New exact independently reviewed proofs; finite/Lean only at their stated scopes. Native full original J2/Sine2/Half OPEN. Hosted checked-pair admission still required."
+}
