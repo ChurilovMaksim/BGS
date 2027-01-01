@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/cc682add259f/neumann_20270101/native_noncommon/hard/verify_multiseam_true_calendar_and_strip.py", line 129, in <module>
+    ck('true incoming seam flux derivative in a nonuniform native-lambda invariant density equals exact signed strip',abs(du-(area if mut!='flux' else s-s/c))<mp.mpf('1e-60'))
+  File "/workspace/scratch/cc682add259f/neumann_20270101/native_noncommon/hard/verify_multiseam_true_calendar_and_strip.py", line 10, in ck
+    if not t:raise ArithmeticError(k)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: true incoming seam flux derivative in a nonuniform native-lambda invariant density equals exact signed strip

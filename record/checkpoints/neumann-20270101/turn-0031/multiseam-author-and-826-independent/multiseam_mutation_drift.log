@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/cc682add259f/neumann_20270101/native_noncommon/hard/verify_multiseam_true_calendar_and_strip.py", line 134, in <module>
+    ck('native time-drift factor on an outgoing stable variation cannot be dropped',abs(dv-(theory if mut!='drift' else theory*c))<mp.mpf('1e-60'))
+  File "/workspace/scratch/cc682add259f/neumann_20270101/native_noncommon/hard/verify_multiseam_true_calendar_and_strip.py", line 10, in ck
+    if not t:raise ArithmeticError(k)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: native time-drift factor on an outgoing stable variation cannot be dropped

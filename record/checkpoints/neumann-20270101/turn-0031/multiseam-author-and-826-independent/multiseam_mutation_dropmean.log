@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/cc682add259f/neumann_20270101/native_noncommon/hard/verify_multiseam_true_calendar_and_strip.py", line 142, in <module>
+    ck('discarding the mean h² S_m g loses a term of order N^-1; centering leaves uniform O(N^-2) in mean',abs(ex-fl)<mp.mpf(1)/N**2)
+  File "/workspace/scratch/cc682add259f/neumann_20270101/native_noncommon/hard/verify_multiseam_true_calendar_and_strip.py", line 10, in ck
+    if not t:raise ArithmeticError(k)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: discarding the mean h² S_m g loses a term of order N^-1; centering leaves uniform O(N^-2) in mean
