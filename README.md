@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2594 registered claims; latest TRACE: BGS-TRACE-2657.**
-Proved at stated scope: 2523; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**2614 registered claims; latest TRACE: BGS-TRACE-2677.**
+Proved at stated scope: 2543; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,22 +128,22 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
-| [BGS-TRACE-2657](mathematics/fixed-map/registration_trace_2657.md) | Occupied native curvature pair-sum branching versus vertical branching | proved |
-| [BGS-TRACE-2656](mathematics/fixed-map/registration_trace_2656.md) | True signed Wilson curvature cannot admit monotone or sharply locked pair records | proved |
-| [BGS-TRACE-2655](mathematics/fixed-map/registration_trace_2655.md) | Native linear cut-readout and adaptive recorded entropy against delayed quantum side information | proved |
-| [BGS-TRACE-2654](mathematics/fixed-map/registration_trace_2654.md) | Native quadratic cut dispersion, two-share decoding obstruction and one-reader PPT witness | proved |
-| [BGS-TRACE-2653](mathematics/fixed-map/registration_trace_2653.md) | Prime-power tensor comparison shows strong observable uncertainty and rare commutator marker cannot alone exclude extensive fixed space | proved |
-| [BGS-TRACE-2652](mathematics/fixed-map/registration_trace_2652.md) | Growing-depth normalized native derived curvature fields with polynomial evaluation budget | proved |
-| [BGS-TRACE-2651](mathematics/fixed-map/registration_trace_2651.md) | Universal complex native tangent uncertainty and near-linear exact port dictionary | proved |
-| [BGS-TRACE-2650](mathematics/fixed-map/registration_trace_2650.md) | Uniform native subpower Lie dispersion for arbitrary traceless Hermitian observables | proved |
-| [BGS-TRACE-2649](mathematics/fixed-map/registration_trace_2649.md) | Actual two-copy Fejer curvature current anti-concentration and sharp Bell offset distribution | proved |
-| [BGS-TRACE-2648](mathematics/fixed-map/registration_trace_2648.md) | Actual two-copy transverse structural Fourier curvature currents | proved |
-| [BGS-TRACE-2647](mathematics/fixed-map/registration_trace_2647.md) | Actual operator-valued Wilson rectangle structural trace and logarithmic absolute Bott charges | proved |
-| [BGS-TRACE-2646](mathematics/fixed-map/registration_trace_2646.md) | Actual all-base rare Wilson curvature covariance effective-rank growth and rank ceiling | proved |
-| [BGS-TRACE-2645](mathematics/fixed-map/registration_trace_2645.md) | Exact native zero-angle delay escape plateau of the signed canonical response | proved |
-| [BGS-TRACE-2644](mathematics/fixed-map/registration_trace_2644.md) | Native canonical signed Half failure forces phase scattering excess on every microscopic arc | proved |
-| [BGS-TRACE-2643](mathematics/fixed-map/registration_trace_2643.md) | Exact native complex trace prefix and determinant do not enforce earlier weak heat universality | proved |
-| [BGS-TRACE-2642](mathematics/fixed-map/registration_trace_2642.md) | Full specific Fisher obstruction for finite prefix-silent combs across divisibility scales | proved |
+| [BGS-TRACE-2677](mathematics/fixed-map/registration_trace_2677.md) | Complementary connected genuine logical tomography with reference and rare response | proved |
+| [BGS-TRACE-2676](mathematics/fixed-map/registration_trace_2676.md) | Native long-winding near Ward rare curvature and frozen-base uniform current gap | proved |
+| [BGS-TRACE-2675](mathematics/fixed-map/registration_trace_2675.md) | All-base single true winding high-precision native one-design | proved |
+| [BGS-TRACE-2674](mathematics/fixed-map/registration_trace_2674.md) | Actual survivor tangent excludes all unital real Jordan plateaux | proved |
+| [BGS-TRACE-2673](mathematics/fixed-map/registration_trace_2673.md) | Actual survivor tangent excludes all unital associative physical algebra plateaux | proved |
+| [BGS-TRACE-2672](mathematics/fixed-map/registration_trace_2672.md) | Actual Stinespring curvature code and Bott balance | proved |
+| [BGS-TRACE-2671](mathematics/fixed-map/registration_trace_2671.md) | Physical low-Kraus rank nearly covariant bistochastic channel inverse with one Hermitian repair | proved |
+| [BGS-TRACE-2670](mathematics/fixed-map/registration_trace_2670.md) | Extensive actual near-horizontal frame forces genuine low-dimensional tangent and approximately adjoint-invariant curvature space | proved |
+| [BGS-TRACE-2669](mathematics/fixed-map/registration_trace_2669.md) | Exponentially rare actual extensive relative-deck histories and temporal coherence information price | proved |
+| [BGS-TRACE-2668](mathematics/fixed-map/registration_trace_2668.md) | Quenched native sparse relative integer-lift controlled escape in squared mean-stage norm | proved |
+| [BGS-TRACE-2667](mathematics/fixed-map/registration_trace_2667.md) | Native enhanced dephased rank at N^-0.9 and sparse common-Weyl gauges mean-amplitude escape | proved |
+| [BGS-TRACE-2666](mathematics/fixed-map/registration_trace_2666.md) | Exact full heat separation horizon from original secular analytic normality radius for arbitrary deterministic spectrum families | proved |
+| [BGS-TRACE-2665](mathematics/fixed-map/registration_trace_2665.md) | Actual native level-one true heat separability through critical unknown common phase | proved |
+| [BGS-TRACE-2664](mathematics/fixed-map/registration_trace_2664.md) | Universal fastest achievable full global heat mixing after common rotation | proved |
+| [BGS-TRACE-2663](mathematics/fixed-map/registration_trace_2663.md) | Full paired true heated-law testing and clock-relative entropy geometry | proved |
+| [BGS-TRACE-2662](mathematics/fixed-map/registration_trace_2662.md) | Exact principal-clock likelihood and all-age entropy/Fisher thermodynamic profile | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

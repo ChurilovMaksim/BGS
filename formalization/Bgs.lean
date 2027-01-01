@@ -1834,3 +1834,15 @@ import Bgs.TransverseStructuralWardFinite
 import Bgs.TwoShareCutFinite
 
 import Bgs.HolonomySpectralFinite
+import Bgs.ClockPrincipalAndRotationEntropyFinite
+import Bgs.CommonPhaseGaussianPressureFinite
+import Bgs.ConnectedRareLogicalFinite
+import Bgs.CriticalPressureMovingExperimentFinite
+import Bgs.CriticalPressurePhaseFinite
+import Bgs.FrozenLogicalCurrentFinite
+import Bgs.LongWindingRareWardFinite
+import Bgs.NativeLevelOneSecularHorizonFinite
+import Bgs.NativePairAndOptimalRotationFinite
+import Bgs.ReconstructedRelayFinite
+import Bgs.SurvivorAssociativePlateauFinite
+import Bgs.SurvivorJordanPlateauFinite

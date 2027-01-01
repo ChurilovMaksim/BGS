@@ -187,11 +187,17 @@ def check_external_epoch(root, epoch):
     allowed.add('EXT-TRACY-WIDOM-1994-FINITE-HERMITE-PROJECTION')
     allowed.add('EXT-LEVY-MAIDA-2011-NORMALIZED-UNITARY-BROWNIAN')
     allowed.add('EXT-BREZIN-HIKAMI-1998-FINITE-EXTERNAL-SOURCE')
+    recovered_hilbert_pins = {'EXT-KANNO-2006-RATIONAL-UNITARY-CHARACTER': '1115a69471d0b4548b01be4e701df463c71c51574299629c41ce6adf228dcb42', 'EXT-JOHANSSON-LAMBERT-2021-MULTIVARIATE-HAAR-TRACES': 'dc6fb52223a9a984ed3af0da19a068f033fda4f2663e03d961b5e8312ec9dcd2', 'EXT-BARNUM-GRAYDON-WILCE-2020-JORDAN-STRUCTURE': 'edd736b7ff97ad8972b3d67a34b26cb42d27d806cc3c5af0f9ad94119993a044'}
+    allowed.update(recovered_hilbert_pins)
     declared=extension.get('added_ids',[])
     require(len(declared)==len(allowed) and set(declared)==allowed,
             'external extension requires explicit epoch review')
     require(len(active)==len(rows) and set(active)==set(old)|allowed,
             'duplicate or undeclared external dependency')
+    for key, wanted in recovered_hilbert_pins.items():
+        rec={name:value for name,value in active[key].items() if name!='metadata_audit'}
+        raw=json.dumps(rec,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode('utf-8')
+        require(hashlib.sha256(raw).hexdigest()==wanted,'newly admitted recovered Hilbert contract differs: '+key)
     for key,wanted in secular_pins.items():
         rec={name:value for name,value in active[key].items() if name!='metadata_audit'}
         raw=json.dumps(rec,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode('utf-8')

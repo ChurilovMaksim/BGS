@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "6a786c254749f2c95d8384bbba99f764a801bba76c7f7300f7664319cb5f7c7e",
+  "registry_sha256": "d54fd34c6db8562768914613cda19effb64a922e85ae94cf5ee137201866f0eb",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -158,6 +158,7 @@
     "manuscript/unified_sections/grothendieck_reconstructed_holonomy_2630_2633.tex",
     "manuscript/unified_sections/hilbert_rate_distortion_erasure_2634_2639.tex",
     "manuscript/unified_sections/hilbert_global_heat_current_lie_2640_2657.tex",
+    "manuscript/unified_sections/grothendieck_recovered_hilbert_2658_2677.tex",
     "manuscript/unified_sections/november_fixed_map_continuation.tex",
     "manuscript/unified_sections/fixed_map_symmetry_crossover_coercivity.tex",
     "manuscript/unified_sections/actual_path_theorems.tex",
@@ -225,15 +226,15 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 2594,
-    "claim_sources": 2353,
-    "claims_with_prose_locator": 2455,
+    "claims": 2614,
+    "claim_sources": 2373,
+    "claims_with_prose_locator": 2475,
     "claims_with_primary_source_breadcrumb": 747,
     "claims_with_editorial_locator": 56,
-    "claims_with_either_locator": 2594,
+    "claims_with_either_locator": 2614,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 3805,
-    "topic_paths_without_direct_registered_claim": 1463
+    "maintained_topic_paths": 3851,
+    "topic_paths_without_direct_registered_claim": 1489
   },
   "claims": [
     {
@@ -121313,6 +121314,978 @@
       ],
       "registered_boundary": "True conditional spectral pairs in a putative native frame have occupied polynomially weighted vertical or compensating pair-sum branches at comparison widths N^(-2/5+θ); no simultaneous branching necessity, no closure of coherent survivor rank.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2658",
+      "state": "proved",
+      "title": "Full true ordinary one-step deterministic-source spectral heat above the sharp exponential pressure",
+      "source": "mathematics/fixed-map/registration_trace_2658.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_recovered_hilbert_2658_2677.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_recovered_hilbert_2658_2677.tex",
+          "line": 7
+        },
+        {
+          "tex": "unified_sections/grothendieck_recovered_hilbert_2658_2677.tex",
+          "line": 80
+        },
+        {
+          "tex": "unified_sections/grothendieck_recovered_hilbert_2658_2677.tex",
+          "line": 151
+        },
+        {
+          "tex": "unified_sections/grothendieck_recovered_hilbert_2658_2677.tex",
+          "line": 220
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-113",
+        "BGS-TRACE-2640"
+      ],
+      "external_dependencies": [
+        "EXT-KANNO-2006-RATIONAL-UNITARY-CHARACTER",
+        "EXT-GHANMI-2017",
+        "EXT-DIACONIS-SHAHSHAHANI-1994-UNITARY-TRACE"
+      ],
+      "evidence": [
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/MANIFEST.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/README.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstruction_plan.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/finite_replays/receipt.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/lean_replays/receipt.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0505/fundamental/peer/independent_native_one_step_pressure_full_heat.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0457/fundamental/peer/independent_frozen_critical_complete_likelihood.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0505/fundamental/peer/independent_determinant_bridge_semigroup.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0505/signed/verify_native_pressure_fock_heat.py",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0505/signed/native_pressure_fock_heat_replay.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0459/signed/determinant_preserving_heat_semigroup_trace_norm_and_all_fixed_holonomy_bridges.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0459/signed/full_frozen_cue_heat_likelihood_determinant_and_trace_ou_at_physical_times.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/rational_character_exact_source_and_alternant_proof.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_hilbert_recovered_native_pressure_fock_heat.py",
+        "computations/verification/verify_hilbert_recovered_rational_character_and_casimir_recovered.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/ReconstructedRelayFinite.lean"
+      ],
+      "registered_boundary": "For deterministic trace envelopes |p_j|≤Ca^j, the complete class heat likelihood is uniformly approximated in L² by determinant-circle and trace-OU at physical times strictly above 2 log a; literal all-odd one-step applies. Full heated mixing, not unheated Sine2 or fixed microscopic deheating; moving-versus-fixed predictor caveat.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2659",
+      "state": "proved",
+      "title": "Genuine complete moving Gaussian trace experiment at exact critical pressure",
+      "source": "mathematics/fixed-map/registration_trace_2659.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_recovered_hilbert_2658_2677.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_recovered_hilbert_2658_2677.tex",
+          "line": 239
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2658"
+      ],
+      "external_dependencies": [
+        "EXT-JOHANSSON-LAMBERT-2021-MULTIVARIATE-HAAR-TRACES"
+      ],
+      "evidence": [
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/MANIFEST.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/README.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstruction_plan.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/finite_replays/receipt.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/lean_replays/receipt.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0518/signed/audits/independent_critical_bernstein_column_endpoint.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0518/fundamental/verify_critical_pressure_moving_experiment.py",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0518/fundamental/critical_pressure_moving_replay.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0518/signed/audits/verify_critical_bernstein_column_endpoint.py",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0518/signed/audits/critical_bernstein_column_endpoint_replay.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0518/fundamental/CriticalPressureMovingExperimentFinite.lean",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0518/fundamental/critical_pressure_moving_lean.log",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/critical_heat_Johansson_Lambert_contract_and_stable_moments.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_hilbert_recovered_critical_pressure_moving_experiment.py",
+        "computations/verification/verify_hilbert_recovered_critical_bernstein_column_endpoint.py",
+        "computations/verification/verify_hilbert_recovered_rational_character_and_casimir_recovered.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/CriticalPressureMovingExperimentFinite.lean",
+        "formalization/Bgs/ReconstructedRelayFinite.lean"
+      ],
+      "registered_boundary": "Genuine complete moving Gaussian trace experiment in absolute L² at critical pressure, using a long-height Bernstein-column surgery and determinant-exact reference coupling; no source-limit or microscopic law inferred.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2660",
+      "state": "proved",
+      "title": "Critical cap-one hidden common-angle obstruction with genuine simple deterministic spectra and fixed-degree limits zero",
+      "source": "mathematics/fixed-map/registration_trace_2660.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_recovered_hilbert_2658_2677.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_recovered_hilbert_2658_2677.tex",
+          "line": 298
+        },
+        {
+          "tex": "unified_sections/grothendieck_recovered_hilbert_2658_2677.tex",
+          "line": 343
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2640"
+      ],
+      "external_dependencies": [
+        "EXT-DIACONIS-SHAHSHAHANI-1994-UNITARY-TRACE"
+      ],
+      "evidence": [
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/MANIFEST.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/README.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstruction_plan.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/finite_replays/receipt.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/lean_replays/receipt.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0508/signed/audits/independent_critical_trace_envelope_endpoint.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0457/signed/audits/independent_all_source_trace_path.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0508/fundamental/verify_critical_pressure_hidden_phase.py",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0508/fundamental/critical_pressure_hidden_phase_replay.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0508/signed/audits/independent_critical_trace_envelope_endpoint.py",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0508/signed/audits/independent_critical_trace_envelope_endpoint.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0508/fundamental/CriticalPressurePhaseFinite.lean",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0508/fundamental/critical_pressure_phase_lean.log",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0457/fundamental/any_source_quantitative_gaussian_path_and_native_shrinking_heat.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_hilbert_recovered_critical_pressure_hidden_phase.py",
+        "computations/verification/verify_hilbert_recovered_independent_critical_trace_envelope_endpoint.py",
+        "computations/verification/verify_hilbert_recovered_arbitrary_source_trace_path_reconstructed.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/CriticalPressurePhaseFinite.lean",
+        "formalization/Bgs/ReconstructedRelayFinite.lean"
+      ],
+      "registered_boundary": "Critical cap-one hidden-angle example with simple deterministic spectra and fixed-degree limits zero; genuine full heated separation, not a native counterexample.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2661",
+      "state": "proved",
+      "title": "Sharp common-angle Gaussian pressure transition, uniform tail invisibility and mutually nonsingular strict subcritical caps",
+      "source": "mathematics/fixed-map/registration_trace_2661.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_recovered_hilbert_2658_2677.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_recovered_hilbert_2658_2677.tex",
+          "line": 426
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2659",
+        "BGS-TRACE-2660"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/MANIFEST.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/README.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstruction_plan.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/finite_replays/receipt.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/lean_replays/receipt.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0518/audit/independent_common_phase_gaussian_pressure_review.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0513/root/verify_common_phase_gaussian_pressure.py",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0513/root/common_phase_gaussian_pressure_replay.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0513/root/CommonPhaseGaussianPressureFinite.lean",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0513/root/common_phase_gaussian_pressure_lean.log"
+      ],
+      "verifiers": [
+        "computations/verification/verify_hilbert_recovered_common_phase_gaussian_pressure.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/CommonPhaseGaussianPressureFinite.lean",
+        "formalization/Bgs/ReconstructedRelayFinite.lean"
+      ],
+      "registered_boundary": "Gaussian common-angle pressure transition and strict-subcritical nonsingularity; full physical transfer only under the exact critical heat comparison; no source-unheated conclusion.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2662",
+      "state": "proved",
+      "title": "Exact principal-clock likelihood and all-age entropy/Fisher thermodynamic profile",
+      "source": "mathematics/fixed-map/registration_trace_2662.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_recovered_hilbert_2658_2677.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_recovered_hilbert_2658_2677.tex",
+          "line": 495
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2640",
+        "BGS-TRACE-2642"
+      ],
+      "external_dependencies": [
+        "EXT-FORRESTER-1996"
+      ],
+      "evidence": [
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/MANIFEST.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/README.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstruction_plan.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/finite_replays/receipt.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/lean_replays/receipt.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0508/signed/audits/independent_principal_clock_thermo.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0508/fundamental/verify_principal_clock_thermodynamic_entropy.py",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0508/fundamental/principal_clock_thermodynamic_replay.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0508/signed/audits/independent_principal_clock_thermo.py",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0508/signed/audits/independent_principal_clock_thermo.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0508/fundamental/ClockPrincipalAndRotationEntropyFinite.lean",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0508/fundamental/clock_rotation_entropy_lean.log",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0505/fundamental/clock_prior_credit_and_independent_hook_check.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_hilbert_recovered_principal_clock_thermodynamic_entropy.py",
+        "computations/verification/verify_hilbert_recovered_independent_principal_clock_thermo.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/ClockPrincipalAndRotationEntropyFinite.lean",
+        "formalization/Bgs/ReconstructedRelayFinite.lean"
+      ],
+      "registered_boundary": "Exact principal clock likelihood and all-age entropy/Fisher thermodynamic profile; Forrester prior theta/kernel credit preserved; not native starting-spectrum equilibration.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2663",
+      "state": "proved",
+      "title": "Full paired true heated-law testing and clock-relative entropy geometry",
+      "source": "mathematics/fixed-map/registration_trace_2663.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_recovered_hilbert_2658_2677.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_recovered_hilbert_2658_2677.tex",
+          "line": 571
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2658",
+        "BGS-TRACE-2662"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/MANIFEST.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/README.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstruction_plan.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/finite_replays/receipt.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/lean_replays/receipt.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0513/fundamental/peer/independent_paired_native_heat_testing.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0508/signed/verify_native_pair_and_fastest_rotated_mixing.py",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0508/signed/native_pair_and_fastest_rotated_mixing.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0513/fundamental/peer/verify_paired_testing_and_optimal_heat.py",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0513/fundamental/peer/paired_testing_and_optimal_heat_replay.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0508/signed/NativePairAndOptimalRotationFinite.lean",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0508/signed/native_pair_optimal_rotation_lean.log"
+      ],
+      "verifiers": [
+        "computations/verification/verify_hilbert_recovered_native_pair_and_fastest_rotated_mixing.py",
+        "computations/verification/verify_hilbert_recovered_paired_testing_and_optimal_heat.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePairAndOptimalRotationFinite.lean",
+        "formalization/Bgs/ReconstructedRelayFinite.lean"
+      ],
+      "registered_boundary": "Paired true heated-law testing and clock-relative entropy geometry in stated envelopes; no fixed-microscopic native criterion.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2664",
+      "state": "proved",
+      "title": "Universal fastest achievable full global heat mixing after common rotation",
+      "source": "mathematics/fixed-map/registration_trace_2664.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_recovered_hilbert_2658_2677.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_recovered_hilbert_2658_2677.tex",
+          "line": 626
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2658",
+        "BGS-TRACE-2640"
+      ],
+      "external_dependencies": [
+        "EXT-LEVY-MAIDA-2011-NORMALIZED-UNITARY-BROWNIAN"
+      ],
+      "evidence": [
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/MANIFEST.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/README.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstruction_plan.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/finite_replays/receipt.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/lean_replays/receipt.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0513/fundamental/peer/independent_optimal_every_source_projective_heat.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0508/signed/verify_native_pair_and_fastest_rotated_mixing.py",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0508/signed/native_pair_and_fastest_rotated_mixing.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0513/fundamental/peer/verify_paired_testing_and_optimal_heat.py",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0513/fundamental/peer/paired_testing_and_optimal_heat_replay.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0508/signed/NativePairAndOptimalRotationFinite.lean",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0508/signed/native_pair_optimal_rotation_lean.log"
+      ],
+      "verifiers": [
+        "computations/verification/verify_hilbert_recovered_native_pair_and_fastest_rotated_mixing.py",
+        "computations/verification/verify_hilbert_recovered_paired_testing_and_optimal_heat.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePairAndOptimalRotationFinite.lean",
+        "formalization/Bgs/ReconstructedRelayFinite.lean"
+      ],
+      "registered_boundary": "Universal fastest achievable full global heat mixing after a common output rotation, not microscopic spectral convergence or a claim for arbitrary adaptive rotations.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2665",
+      "state": "proved",
+      "title": "Actual native level-one true heat separability through critical unknown common phase",
+      "source": "mathematics/fixed-map/registration_trace_2665.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_recovered_hilbert_2658_2677.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_recovered_hilbert_2658_2677.tex",
+          "line": 687
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2658",
+        "BGS-TRACE-2660",
+        "BGS-TRACE-2454",
+        "BGS-TRACE-827",
+        "BGS-TRACE-113"
+      ],
+      "external_dependencies": [
+        "EXT-DIACONIS-SHAHSHAHANI-1994-UNITARY-TRACE",
+        "EXT-LEVY-MAIDA-2011-NORMALIZED-UNITARY-BROWNIAN"
+      ],
+      "evidence": [
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/MANIFEST.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/README.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstruction_plan.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/finite_replays/receipt.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/lean_replays/receipt.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0457/signed/audits/independent_all_source_trace_path.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0525/fundamental/peer/independent_literal_level_one_heat_separation.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0525/signed/verify_native_level_one_and_secular_heat_horizon.py",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0525/signed/native_level_one_and_secular_heat_horizon_replay.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0525/fundamental/peer/verify_native_level_one_and_pressure_horizon.py",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0525/fundamental/peer/native_level_one_and_pressure_horizon_replay.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0525/signed/NativeLevelOneSecularHorizonFinite.lean",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0525/signed/native_level_one_secular_horizon_lean.log",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0457/fundamental/any_source_quantitative_gaussian_path_and_native_shrinking_heat.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_hilbert_recovered_native_level_one_and_secular_heat_horizon.py",
+        "computations/verification/verify_hilbert_recovered_native_level_one_and_pressure_horizon.py",
+        "computations/verification/verify_hilbert_recovered_arbitrary_source_trace_path_reconstructed.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeLevelOneSecularHorizonFinite.lean",
+        "formalization/Bgs/ReconstructedRelayFinite.lean"
+      ],
+      "registered_boundary": "Actual native level-one true heat separability on the stated return subsequences through critical unknown common phase; global test not weak microscopic obstruction.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2666",
+      "state": "proved",
+      "title": "Exact full heat separation horizon from original secular analytic normality radius for arbitrary deterministic spectrum families",
+      "source": "mathematics/fixed-map/registration_trace_2666.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_recovered_hilbert_2658_2677.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_recovered_hilbert_2658_2677.tex",
+          "line": 746
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2658",
+        "BGS-TRACE-2659",
+        "BGS-TRACE-2660",
+        "BGS-TRACE-2665",
+        "BGS-TRACE-113",
+        "BGS-TRACE-2454",
+        "BGS-TRACE-827"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/MANIFEST.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/README.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstruction_plan.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/finite_replays/receipt.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/lean_replays/receipt.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0525/fundamental/peer/independent_holomorphic_radius_all_four_heat_horizons.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0525/signed/verify_native_level_one_and_secular_heat_horizon.py",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0525/signed/native_level_one_and_secular_heat_horizon_replay.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0525/fundamental/peer/verify_native_level_one_and_pressure_horizon.py",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0525/fundamental/peer/native_level_one_and_pressure_horizon_replay.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0525/signed/NativeLevelOneSecularHorizonFinite.lean",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0525/signed/native_level_one_secular_horizon_lean.log"
+      ],
+      "verifiers": [
+        "computations/verification/verify_hilbert_recovered_native_level_one_and_secular_heat_horizon.py",
+        "computations/verification/verify_hilbert_recovered_native_level_one_and_pressure_horizon.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeLevelOneSecularHorizonFinite.lean",
+        "formalization/Bgs/ReconstructedRelayFinite.lean"
+      ],
+      "registered_boundary": "Secular analytic normality radius gives exact strict full heat separation horizon for arbitrary deterministic sources; endpoint not determined by radius alone; not native micro-local universality.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2667",
+      "state": "proved",
+      "title": "Native enhanced dephased rank at N^-0.9 and sparse common-Weyl gauges mean-amplitude escape",
+      "source": "mathematics/fixed-map/registration_trace_2667.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_recovered_hilbert_2658_2677.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_recovered_hilbert_2658_2677.tex",
+          "line": 803
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2630"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/MANIFEST.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/README.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstruction_plan.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/finite_replays/receipt.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/lean_replays/receipt.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0513/audit/independent_sparse_common_gauge_review.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0513/spectral/verify_sparse_deck_and_nonassociative.py",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0513/spectral/sparse_deck_and_nonassociative_finite.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0513/audit/verify_sparse_common_gauge_independent.py",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0513/audit/sparse_common_gauge_independent_replay.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/sources/turn-0150/native_true_antiroot_product_high_principal_angle_heisenberg_transfer.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/predecessor_raw/native_true_antiroot_product_high_principal_angle_heisenberg_transfer.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_hilbert_recovered_sparse_deck_and_nonassociative.py",
+        "computations/verification/verify_hilbert_recovered_sparse_common_gauge_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/ReconstructedRelayFinite.lean"
+      ],
+      "registered_boundary": "Actual stronger N^(-.9) dephased rank and sparse added common-Weyl gauges yield averaged-amplitude escape; required signed cross-total coherence for unmodified frame, no unmodified coherent estimate.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2668",
+      "state": "proved",
+      "title": "Quenched native sparse relative integer-lift controlled escape in squared mean-stage norm",
+      "source": "mathematics/fixed-map/registration_trace_2668.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_recovered_hilbert_2658_2677.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_recovered_hilbert_2658_2677.tex",
+          "line": 872
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2667",
+        "BGS-TRACE-2617"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/MANIFEST.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/README.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstruction_plan.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/finite_replays/receipt.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/lean_replays/receipt.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0513/audit/independent_quenched_sparse_deck_review.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0513/spectral/verify_sparse_deck_and_nonassociative.py",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0513/spectral/sparse_deck_and_nonassociative_finite.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0513/audit/verify_sparse_common_gauge_independent.py",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0513/audit/sparse_common_gauge_independent_replay.json",
+        "mathematics/fixed-map/native_exact_all_clock_deformed_weyl_holonomy_and_frame_growth.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/predecessor_raw/native_true_antiroot_product_high_principal_angle_heisenberg_transfer.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_hilbert_recovered_sparse_deck_and_nonassociative.py",
+        "computations/verification/verify_hilbert_recovered_sparse_common_gauge_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/ReconstructedRelayFinite.lean"
+      ],
+      "registered_boundary": "Predictably marked sparse genuine relative integer-lift controls yield quenched squared mean-stage escape; changed deck histories, not original uncompensated evolution.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2669",
+      "state": "proved",
+      "title": "Exponentially rare actual extensive relative-deck histories and temporal coherence information price",
+      "source": "mathematics/fixed-map/registration_trace_2669.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_recovered_hilbert_2658_2677.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_recovered_hilbert_2658_2677.tex",
+          "line": 915
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2667",
+        "BGS-TRACE-2668"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/MANIFEST.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/README.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstruction_plan.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/finite_replays/receipt.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/lean_replays/receipt.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0518/audit/independent_rare_deck_temporal_coherence_review.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0513/spectral/verify_sparse_deck_and_nonassociative.py",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0513/spectral/sparse_deck_and_nonassociative_finite.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0513/audit/verify_sparse_common_gauge_independent.py",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0513/audit/sparse_common_gauge_independent_replay.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/sources/turn-0150/native_true_antiroot_product_high_principal_angle_heisenberg_transfer.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/predecessor_raw/native_true_antiroot_product_high_principal_angle_heisenberg_transfer.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_hilbert_recovered_sparse_deck_and_nonassociative.py",
+        "computations/verification/verify_hilbert_recovered_sparse_common_gauge_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/ReconstructedRelayFinite.lean"
+      ],
+      "registered_boundary": "Exponentially rare actual extensive relative-deck histories and their temporal coherence entropy cost under the specified reference controls; no native unaltered decay.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2670",
+      "state": "proved",
+      "title": "Extensive actual near-horizontal frame forces genuine low-dimensional tangent and approximately adjoint-invariant curvature space",
+      "source": "mathematics/fixed-map/registration_trace_2670.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_recovered_hilbert_2658_2677.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_recovered_hilbert_2658_2677.tex",
+          "line": 957
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2636",
+        "BGS-TRACE-2646",
+        "BGS-TRACE-2650",
+        "BGS-TRACE-2652",
+        "BGS-TRACE-2654"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/MANIFEST.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/README.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstruction_plan.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/finite_replays/receipt.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/lean_replays/receipt.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0508/spectral/verify_additive_inverse_stinespring.py",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0508/spectral/additive_inverse_stinespring_finite.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/sources/turn-0150/native_true_antiroot_product_high_principal_angle_heisenberg_transfer.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/independent_extensive_frame_adjoint_inverse_review.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/predecessor_raw/native_true_antiroot_product_high_principal_angle_heisenberg_transfer.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_hilbert_recovered_additive_inverse_stinespring.py",
+        "computations/verification/verify_hilbert_recovered_independent_additive_inverse_coarea_controls.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/ReconstructedRelayFinite.lean"
+      ],
+      "registered_boundary": "Hypothetical extensive actual common-horizontal frame forces N^(1+o(1)) small additive tangent and polynomial-dimensional approximately invariant adjoint curvature subspaces; no actual compact/algebra rounding or rank=o(N).",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2671",
+      "state": "proved",
+      "title": "Physical low-Kraus rank nearly covariant bistochastic channel inverse with one Hermitian repair",
+      "source": "mathematics/fixed-map/registration_trace_2671.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_recovered_hilbert_2658_2677.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_recovered_hilbert_2658_2677.tex",
+          "line": 1022
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2670"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/MANIFEST.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/README.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstruction_plan.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/finite_replays/receipt.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/lean_replays/receipt.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0513/audit/independent_low_kraus_inverse_review.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0508/spectral/verify_additive_inverse_stinespring.py",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0508/spectral/additive_inverse_stinespring_finite.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0513/audit/verify_low_kraus_inverse_independent.py",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0513/audit/low_kraus_inverse_independent_replay.json",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/sources/turn-0150/native_true_antiroot_product_high_principal_angle_heisenberg_transfer.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/predecessor_raw/native_true_antiroot_product_high_principal_angle_heisenberg_transfer.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_hilbert_recovered_additive_inverse_stinespring.py",
+        "computations/verification/verify_hilbert_recovered_low_kraus_inverse_independent.py",
+        "computations/verification/verify_hilbert_recovered_independent_additive_inverse_coarea_controls.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/ReconstructedRelayFinite.lean"
+      ],
+      "registered_boundary": "Physical low-Kraus rank nearly covariant bistochastic channel inverse with one Hermitian repair, conditional on actual extensive frame; no tensor model extracted.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2672",
+      "state": "proved",
+      "title": "Actual Stinespring curvature code and Bott balance",
+      "source": "mathematics/fixed-map/registration_trace_2672.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_recovered_hilbert_2658_2677.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_recovered_hilbert_2658_2677.tex",
+          "line": 1097
+        },
+        {
+          "tex": "unified_sections/grothendieck_recovered_hilbert_2658_2677.tex",
+          "line": 1168
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2671",
+        "BGS-TRACE-2647"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/MANIFEST.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/README.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstruction_plan.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/finite_replays/receipt.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/lean_replays/receipt.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0508/geometry/independent_stinespring_curvature_code_review.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0508/spectral/verify_additive_inverse_stinespring.py",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0508/spectral/additive_inverse_stinespring_finite.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0457/spectral/permuted_tensor_bott.md",
+        "evidence/research/hilbert_global_heat_current_lie_2640_2657_20270101/audit/sources/turn-0150/native_true_antiroot_product_high_principal_angle_heisenberg_transfer.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/independent_permuted_tensor_bott_and_code_review.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/predecessor_raw/native_normalized_hs_block_and_tensor_bott_escape.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/predecessor_raw/native_true_antiroot_product_high_principal_angle_heisenberg_transfer.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_hilbert_recovered_additive_inverse_stinespring.py",
+        "computations/verification/verify_hilbert_recovered_independent_additive_inverse_coarea_controls.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/ReconstructedRelayFinite.lean"
+      ],
+      "registered_boundary": "Actual near-equivariant Stinespring curvature code and Bott balance conditional on extensive frame. Principal phase on code is weighted, complement not presumed zero; no rank contradiction.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2673",
+      "state": "proved",
+      "title": "Actual survivor tangent excludes all unital associative physical algebra plateaux",
+      "source": "mathematics/fixed-map/registration_trace_2673.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_recovered_hilbert_2658_2677.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_recovered_hilbert_2658_2677.tex",
+          "line": 1219
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2670",
+        "BGS-TRACE-2672",
+        "BGS-TRACE-2650"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/MANIFEST.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/README.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstruction_plan.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/finite_replays/receipt.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/lean_replays/receipt.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0508/spectral/audit_all_associative_plateaux.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0513/fundamental/peer/independent_survivor_algebra_plateaux.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0508/geometry/verify_survivor_associative_plateau.py",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0508/geometry/survivor_associative_plateau_replay.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0508/fundamental/peer/verify_survivor_algebra_plateaux.py",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0508/fundamental/peer/survivor_algebra_plateaux_replay.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0508/geometry/SurvivorAssociativePlateauFinite.lean",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0508/geometry/SurvivorAssociativePlateauFinite.log",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0457/spectral/permuted_tensor_bott.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/independent_permuted_tensor_bott_and_code_review.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/predecessor_raw/native_amplified_bott_linear_rank_expansion_and_mixed_cut.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/predecessor_raw/native_monomial_approximation_obstruction_from_structural_measure.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/predecessor_raw/native_true_antiroot_product_high_principal_angle_heisenberg_transfer.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_hilbert_recovered_survivor_associative_plateau.py",
+        "computations/verification/verify_hilbert_recovered_survivor_algebra_plateaux.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/SurvivorAssociativePlateauFinite.lean",
+        "formalization/Bgs/ReconstructedRelayFinite.lean"
+      ],
+      "registered_boundary": "Conditional actual survivor tangent excludes all sufficiently close unital associative physical algebra plateaux by quantitative center and tensor Bott arguments; arbitrary near-Lie spaces not excluded.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2674",
+      "state": "proved",
+      "title": "Actual survivor tangent excludes all unital real Jordan plateaux",
+      "source": "mathematics/fixed-map/registration_trace_2674.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_recovered_hilbert_2658_2677.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_recovered_hilbert_2658_2677.tex",
+          "line": 1294
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2673"
+      ],
+      "external_dependencies": [
+        "EXT-BARNUM-GRAYDON-WILCE-2020-JORDAN-STRUCTURE"
+      ],
+      "evidence": [
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/MANIFEST.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/README.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstruction_plan.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/finite_replays/receipt.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/lean_replays/receipt.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0525/geometry/verify_survivor_Jordan_plateau.py",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0525/geometry/survivor_Jordan_plateau_replay.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0525/geometry/SurvivorJordanPlateauFinite.lean",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0525/geometry/SurvivorJordanPlateauFinite.log",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/audit_complementary_tomography_jordan_reconstructed.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/jordan_classification_exact_contract.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/predecessor_raw/native_amplified_bott_linear_rank_expansion_and_mixed_cut.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/predecessor_raw/native_monomial_approximation_obstruction_from_structural_measure.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/predecessor_raw/native_true_antiroot_product_high_principal_angle_heisenberg_transfer.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_hilbert_recovered_survivor_Jordan_plateau.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/SurvivorJordanPlateauFinite.lean",
+        "formalization/Bgs/ReconstructedRelayFinite.lean"
+      ],
+      "registered_boundary": "Conditional actual survivor tangent excludes all sufficiently close unital real Jordan plateaux, including mixed complex orientations; no approximate Jordan rounding or arbitrary triple-system exclusion.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2675",
+      "state": "proved",
+      "title": "All-base single true winding high-precision native one-design",
+      "source": "mathematics/fixed-map/registration_trace_2675.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_recovered_hilbert_2658_2677.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_recovered_hilbert_2658_2677.tex",
+          "line": 1357
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2636",
+        "BGS-TRACE-2617"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/MANIFEST.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/README.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstruction_plan.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/finite_replays/receipt.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/lean_replays/receipt.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/independent_single_winding_design_review.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/predecessor_raw/native_true_antiroot_product_high_principal_angle_heisenberg_transfer.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_hilbert_recovered_independent_single_winding_design_controls.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/ReconstructedRelayFinite.lean"
+      ],
+      "registered_boundary": "All-base single true polynomial winding yields high precision one-copy design via enlarged central marked Fejer interval, no second design or independent actual physical shores.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2676",
+      "state": "proved",
+      "title": "Native long-winding near Ward rare curvature and frozen-base uniform current gap",
+      "source": "mathematics/fixed-map/registration_trace_2676.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_recovered_hilbert_2658_2677.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_recovered_hilbert_2658_2677.tex",
+          "line": 1387
+        },
+        {
+          "tex": "unified_sections/grothendieck_recovered_hilbert_2658_2677.tex",
+          "line": 1457
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2675",
+        "BGS-TRACE-2646",
+        "BGS-TRACE-2650",
+        "BGS-TRACE-2656"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/MANIFEST.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/README.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstruction_plan.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/finite_replays/receipt.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/lean_replays/receipt.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0459/spectral/audit_frozen_readout_and_long_winding.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0508/geometry/verify_native_long_rare_Ward.py",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0508/geometry/long_rare_Ward_replay.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0508/holonomy/verify_frozen_current_quantum_lists.py",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0508/holonomy/frozen_current_quantum_lists_finite.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0508/geometry/LongWindingRareWardFinite.lean",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0508/holonomy/FrozenLogicalCurrentFinite.lean",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/predecessor_raw/native_true_antiroot_product_high_principal_angle_heisenberg_transfer.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_hilbert_recovered_native_long_rare_Ward.py",
+        "computations/verification/verify_hilbert_recovered_frozen_current_quantum_lists.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/LongWindingRareWardFinite.lean",
+        "formalization/Bgs/FrozenLogicalCurrentFinite.lean",
+        "formalization/Bgs/ReconstructedRelayFinite.lean"
+      ],
+      "registered_boundary": "Actual long-winding near-Ward rare curvature spread and frozen-base exchange gap at scoped exponents, no native full covariance rank or Half proof.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2677",
+      "state": "proved",
+      "title": "Complementary connected genuine logical tomography with reference and rare response",
+      "source": "mathematics/fixed-map/registration_trace_2677.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_recovered_hilbert_2658_2677.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_recovered_hilbert_2658_2677.tex",
+          "line": 1521
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2675",
+        "BGS-TRACE-2676",
+        "BGS-TRACE-2636",
+        "BGS-TRACE-2655"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/MANIFEST.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/README.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstruction_plan.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/finite_replays/receipt.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/lean_replays/receipt.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0525/holonomy/verify_connected_rare_clipping.py",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0525/holonomy/connected_rare_clipping_finite.json",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0525/holonomy/ConnectedRareLogicalFinite.lean",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/raw/turn-0525/holonomy/ConnectedRareLogicalFinite.log",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/audit_complementary_tomography_jordan_reconstructed.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/predecessor_raw/native_true_antiroot_product_high_principal_angle_heisenberg_transfer.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_hilbert_recovered_connected_rare_clipping.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/ConnectedRareLogicalFinite.lean",
+        "formalization/Bgs/ReconstructedRelayFinite.lean"
+      ],
+      "registered_boundary": "Compulsory complementary connected logical response and synchronized three-basis tomography, sharp N^-3 positive-IC scale; native current channel not shown to detect at this cost.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -121683,6 +122656,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/actual_heated_trace_geometry_pair_testing_and_clock_relative_entropy.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/actual_macroblock_pair_wire_heisenberg_deletion.md",
       "topics": [
         "fixed-map"
@@ -121710,6 +122690,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/actual_native_level_one_heat_separation_through_critical_unknown_phase.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/actual_one_pinch_disappearance.md",
       "topics": [
         "fixed-map"
@@ -121717,6 +122704,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-024"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/actual_one_step_full_circular_heat_is_trace_ou_at_sharp_exponential_pressure_clock.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/actual_one_step_mesoscopic_fisher_relaxation_sharp_from_prefix.md",
@@ -121949,6 +122943,13 @@
     },
     {
       "source": "mathematics/fixed-map/annealed_pair_bridge.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/any_source_quantitative_gaussian_path_and_native_shrinking_heat.md",
       "topics": [
         "fixed-map"
       ],
@@ -122351,6 +123352,13 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/clock_exact_principal_likelihood_and_all_age_entropy_fisher.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/clock_structure_and_noise_scale.md",
       "topics": [
         "fixed-map",
@@ -122733,6 +123741,20 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/critical_pressure_clock_exact_envelope_hidden_phase_obstruction.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/critical_pressure_true_heat_full_moving_experiment.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/critical_prime_power_transport_20261129.md",
       "topics": [
         "fixed-map"
@@ -122933,6 +123955,13 @@
     },
     {
       "source": "mathematics/fixed-map/derandomized_fixed_kick/phase4_parity_certificate.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/determinant_preserving_heat_semigroup_trace_norm_and_all_fixed_holonomy_bridges.md",
       "topics": [
         "fixed-map"
       ],
@@ -124064,6 +125093,13 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/full_frozen_cue_heat_likelihood_determinant_and_trace_ou_at_physical_times.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/full_index_two_cover_and_companion_20261129.md",
       "topics": [
         "fixed-map"
@@ -124205,6 +125241,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-476"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/general_common_phase_gaussian_pressure_transition.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/general_cue_transport_small_balls_and_code_entropy.md",
@@ -124711,6 +125754,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-026"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/horizontal_frame_additive_tangent_inverse.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/hyperbolic_diagonal_form_factor.md",
@@ -128247,6 +129297,13 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/native_complementary_connected_logical_tomography.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_complete_angular_carrier_recurrence.md",
       "topics": [
         "fixed-map"
@@ -130409,6 +131466,13 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/native_frozen_base_uniform_curvature_exchange_gap.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_frozen_mask_power_window.md",
       "topics": [
         "fixed-map"
@@ -132535,6 +133599,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_long_winding_near_Ward_and_rare_curvature_spread.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_lossless_actual_lifted_kraus_choi_frame_bound.md",
       "topics": [
         "fixed-map"
@@ -134559,6 +135630,13 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/native_quenched_sparse_deck_escape.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_quotient_offset_network_cancellation.md",
       "topics": [
         "fixed-map"
@@ -134655,6 +135733,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1441"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_rare_deck_histories_and_temporal_coherence_price.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_rate_separated_finite_stop_geometry_and_flat_anisotropic_fup.md",
@@ -135723,6 +136808,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_sparse_common_gauge_fragility.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_sparse_lag_arithmetic_conditioning.md",
       "topics": [
         "fixed-map"
@@ -136156,6 +137248,20 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1854"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_survivor_tangent_excludes_all_Jordan_plateaux.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_survivor_tangent_excludes_all_associative_plateaux.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_swapped_bracket_separation_uniform_two_step_phase_trace_and_inverse_radius.md",
@@ -138407,6 +139513,13 @@
     },
     {
       "source": "mathematics/fixed-map/permutation_sector_birthday_sharpness.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/permuted_tensor_bott.md",
       "topics": [
         "fixed-map"
       ],
@@ -145177,7 +146290,21 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/rare_curvature_low_kraus_channel_inverse.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/rare_rank.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/rational_character_exact_source_and_alternant_proof.md",
       "topics": [
         "fixed-map"
       ],
@@ -150553,6 +151680,186 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/registration_trace_2658.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2658"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2659.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2659"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2660.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2660"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2661.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2661"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2662.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2662"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2663.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2663"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2664.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2664"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2665.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2665"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2666.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2666"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2667.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2667"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2668.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2668"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2669.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2669"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2670.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2670"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2671.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2671"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2672.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2672"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2673.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2673"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2674.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2674"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2675.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2675"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2676.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2676"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2677.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2677"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/relative_primitive_actions_preserve_native_jets_20261211.md",
       "topics": [
         "fixed-map"
@@ -150772,6 +152079,13 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/secular_normality_radius_is_exact_full_heat_separation_horizon.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/secular_peak_curvature_and_two_clark_weight_inverse.md",
       "topics": [
         "fixed-map"
@@ -150871,6 +152185,13 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/sharp_universal_fastest_full_heat_mixing_after_common_rotation.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/sharpness.md",
       "topics": [
         "fixed-map"
@@ -150930,6 +152251,13 @@
     },
     {
       "source": "mathematics/fixed-map/single_exterior_field.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/single_winding_design.md",
       "topics": [
         "fixed-map"
       ],
@@ -151103,6 +152431,13 @@
     },
     {
       "source": "mathematics/fixed-map/stationary_operator_dpp_automatic_continuous_gauge.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/stinespring_curvature_code_and_bott_balance.md",
       "topics": [
         "fixed-map"
       ],
