@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/cc682add259f/neumann_20270101/native_noncommon/hard/verify_signed_majority.py", line 22, in <module>
+    ck('entire prescribed hard flag can use arbitrary fixed Richardson order',1-f==(1-P)**(1 if mut=='richardson' else H))
+  File "/workspace/scratch/cc682add259f/neumann_20270101/native_noncommon/hard/verify_signed_majority.py", line 9, in ck
+    if not x:raise ArithmeticError(key)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: entire prescribed hard flag can use arbitrary fixed Richardson order

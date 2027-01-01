@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/cc682add259f/neumann_20270101/native_noncommon/hard/verify_signed_majority.py", line 137, in <module>
+    ck('nearby offsets alone cannot force an almost-full interval at distant starts',l-abs(a-b)<=2*l-m+1)
+  File "/workspace/scratch/cc682add259f/neumann_20270101/native_noncommon/hard/verify_signed_majority.py", line 9, in ck
+    if not x:raise ArithmeticError(key)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: nearby offsets alone cannot force an almost-full interval at distant starts

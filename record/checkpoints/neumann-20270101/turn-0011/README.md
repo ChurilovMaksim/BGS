@@ -1,0 +1,8 @@
+# Actual original joint-pin strict majority theorem independently reviewed
+
+Raw checkpoint parent 2bbaaa07279ca2bd4468922018dd731a05fa26d5. No TRACE IDs/main admission, literal cold J2/Half/Sine2 OPEN.
+- e10b5027 + 64a61c97 full **every r>1/2 original geometric W6** nonlinear once-counted uniform record theorem, root and independent peer analytic PASS ac8b65af; 127952 peer controls normal/-OO, author exact normal/O/OO and strict Lean with deliberate mutants. Native nonautonomous measured frame and genuine graded three-leg swap/Richardson, explicit macro column, fixed degree K+high-multiplicity target-envelope and original exclusions. Cancels genuine exponentially positive multi-offset family below actual pressure threshold; no claim at half or generic no-log-flight signed value.
+- 8bd70a54 quenched depth extremum independent2860+author6539/10 bounded Lean PASS, true canonical limiting deep law and actual non-Sine varying-strength Bergman tangent, no literal fixed-strength equality. Prior TRACE2038 compact positive-depth UI verified.
+- 4bc842ac actual fixed pressure-disk rank-one absolute log-depth-budget curve root analytic PASS peer pending, previous author joint 837a packet; no migrating radii or closed microscopic claim.
+- e5bf13b8 raw root-reviewed universal sharp log anticommutator floor via quantum random access and actual all PSD subdensity traceless Jordan output, author & independent gates pending; not Jordan Ward/closure or full rank.
+- Jordan author3405/17 bounded Lean strict gates now included; independent pending. dbc83fe4 new raw actual below-half overbooked (total run durations ≥(1+γ)m, r≥.412) full record source, not reviewed/claimed yet, two complementary matches unresolved.
