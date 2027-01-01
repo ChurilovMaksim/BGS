@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/cc682add259f/cold_reflection_jan1/verify_mesoscopic_native_transmission.py", line 82, in <module>
+    if '--bad-entry' in sys.argv:ck('false_equality_to_open_poles',nfound==0)
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/cc682add259f/cold_reflection_jan1/verify_mesoscopic_native_transmission.py", line 9, in ck
+    if not bool(t):raise RuntimeError(k)
+                   ^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: false_equality_to_open_poles

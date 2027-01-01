@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/cc682add259f/cold_reflection_jan1/verify_mesoscopic_native_transmission.py", line 81, in <module>
+    if '--bad-critical' in sys.argv:ck('false_unrestricted_critical_Bergman',1-1/np.sinh(1)**2==1)
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/cc682add259f/cold_reflection_jan1/verify_mesoscopic_native_transmission.py", line 9, in ck
+    if not bool(t):raise RuntimeError(k)
+                   ^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: false_unrestricted_critical_Bergman

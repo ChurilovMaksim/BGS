@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/cc682add259f/cold_reflection_jan1/verify_mesoscopic_native_transmission.py", line 80, in <module>
+    if '--bad-power' in sys.argv:ck('false_matrix_inversion_discriminant_exponent',2*(3-1)==2)
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/cc682add259f/cold_reflection_jan1/verify_mesoscopic_native_transmission.py", line 9, in ck
+    if not bool(t):raise RuntimeError(k)
+                   ^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: false_matrix_inversion_discriminant_exponent
