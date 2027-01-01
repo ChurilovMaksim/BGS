@@ -1,0 +1,17 @@
+# Near-seam breakpoint correction after exponential tag spectator renormalization
+
+Scope: companion to e060ba8b, Kernel B of the actual short spectator package, near degree gap g=N−A−B<L. Refines piecewise-quadratic probe treatment when raw clock p lies just BELOW a breakpoint with distance h<L. No summation over arbitrary polynomial core near breakpoints claimed.
+
+By exact coefficient identity M(x)=exp∑ λ_s x^s with λ_s=1/s below L, its coefficients satisfy
+    M_r=1 for every integer 0≤r<L,
+independently of all tuning windows and log mass, since M≡1/(1−x) mod x^L. M(1)=N^-C*, and its first/second Euler moments at 1 are zero by five conditions. Tail r≥H=C_H L logN negligible against polynomial signed core norm, for fixed arbitrarily large C_H; H=o(N) for any scale L=N^a,a<1. Hence near a single fixed breakpoint ξ of a continuous piecewise quadratic w, with next breakpoint at fixed physical distance, we may use the RIGHT quadratic branch P_+ as polynomial extension in every convolution, and correct the finite range r for which actual argument lies just left of ξ. If p≥ξN there is no such correction. If h=ξN−p∈(0,L), then all correction r<h have M_r=1 exactly. (For p near upper support edge use P_+=0; near lower support edge P_-=0.) All tails across other breakpoints exp-small.
+
+For integer degree gap g=0, exact kernel e060ba8b §3 is AB M convolved with δ_p, normalized N^-2. Thus baseline polynomial response is N^(-2-C*) AB P_+(p/N). Its exact remaining finite correction is
+    AB/N² Σ_(0≤r<h) [P_-((p+r)/N)−P_+((p+r)/N)].
+By continuity it is O((AB/N²) h²/N) at a genuine slope jump, and O((AB/N²) h³/N²) if both branch derivatives coincide at ξ. Canonical support endpoints have equal zero slopes, the center has a kink. If p=ξN exactly no correction. Thus equality at a cusp within h≪sqrt N is small per bounded core coefficient; h comparable to or larger than sqrtN may not be small. Small total mass M(1) alone does not eliminate this left correction: the low M_r are identically one.
+
+For integer 0<g<L, exact kernel is M times
+    AB(δ_p−δ_(p+1)) + Σ_(j=1)^g δ_(p+j).
+Moment-preserved right polynomial baseline multiplied by N^-C*. For impulse correction define D(r)=P_-((p+r)/N)−P_+((p+r)/N) on 0≤r<h, zero thereafter. Its m=p term minus m=p+1 term is AB Σ_r M_r[D(r)−D(r+1)], with every nonzero r<h<L having M_r=1. Hence telescopes EXACTLY to AB D(0), including fractional h. After normalization this is O(h/N) (or O(h²/N²) for matching slopes), rather than the potentially larger h²/N equality correction. For ramp correction Σ_(j=1)^g Σ_(r≥0) M_r D(j+r), all nonzero terms j+r<h<L have M_r=1. Bound by O(h³/N) before N^-2 normalization at slope kink, hence O(L³/N³); improved if matching slopes. These are explicit finite sums, no small-total-variation bound required for the signed M. Polynomial tail beyond other breakpoints negligible. Thus positive small degree gaps g∈(0,L) are well controlled per bounded core coefficient even near a canonical breakpoint provided its distance left is <L.
+
+For g≥H far masks, reflected shift k may be negative or positive and Laurent Q has signed coefficients. The exact zero first/second moments do NOT imply a half-line moment identity at a cusp; cannot apply the one-sided M_r argument. For arbitrary polynomial core norm, summing even per-mask small errors also requires additional signed averaging. These breakpoint qualifications are not a full seam or full core result.
