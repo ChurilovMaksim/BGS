@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/cc682add259f/cold_reflection_jan1/verify_continuum_atom_majorization.py", line 86, in <module>
+    if '--adverse-haar-component' in sys.argv:ck('deliberately assuming automatic conditional Haar',abs(np.mean((.5+circ)/(1+.5*circ)))<1e-5)
+                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/cc682add259f/cold_reflection_jan1/verify_continuum_atom_majorization.py", line 16, in ck
+    if not x:raise RuntimeError('FAIL '+key)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: FAIL deliberately assuming automatic conditional Haar

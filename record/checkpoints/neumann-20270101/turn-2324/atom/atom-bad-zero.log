@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/cc682add259f/cold_reflection_jan1/verify_continuum_atom_majorization.py", line 85, in <module>
+    if '--adverse-zero' in sys.argv:ck('deliberately treating zero atom as positive',sum(1/k**2 for k in range(1,1000))<=1)
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/cc682add259f/cold_reflection_jan1/verify_continuum_atom_majorization.py", line 16, in ck
+    if not x:raise RuntimeError('FAIL '+key)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: FAIL deliberately treating zero atom as positive

@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/cc682add259f/cold_reflection_jan1/verify_physical_return_line.py", line 116, in <module>
+    if '--bad-harmonic' in sys.argv: ck('deliberately_false_harmonic',.726**2>.8)
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/cc682add259f/cold_reflection_jan1/verify_physical_return_line.py", line 15, in ck
+    if not bool(ok): raise RuntimeError(what)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: deliberately_false_harmonic

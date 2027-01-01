@@ -1,0 +1,5 @@
+# Root analytic review — ed981d64
+
+Exact source SHA256 `ed981d640193e33f2bec5176eb33ad235b1606604ed739be9e9694a0fb64cb68`.
+
+PASS for the exact full-41-power irreducible compact Lie tangent theorem, subject to independent review. Checked bounded highest weight shapes (spin-node exponential obstruction uses the polynomial degree cap, not divisibility of a monotone dimension), fixed rational mixed-type-A factorization and distinct residual shifts, stable orthogonal/symplectic hook contents (El-Samra–King, Bump–Gamburd eqs.45,74), ternary lattice coupling/parity-majority product and second-order ANOVA (no residual 1/d), same maximal site/type/injectivity, skew probe product covariance on the *complex entire* local matrix space, and simultaneous Schmidt-to-polar rounding with actual flux. Meckes–Meckes Prop.2.2 uses ordinary HS metric, with Lipschitz O(d^-1/2), giving exp(-c d²). The exact irreducible-on-N assumption is essential; neither arbitrary reducible block N-b nor unclassified near-Lie soft covariance follows. This is a linear Grassmann group-model exclusion, not literal BGS, Half, cold J2 or arbitrary paired rank.
