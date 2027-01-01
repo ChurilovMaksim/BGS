@@ -63,7 +63,7 @@ for _symbol, _command in {
     "θ": "theta", "κ": "kappa", "λ": "lambda", "μ": "mu", "ν": "nu",
     "ξ": "xi", "ρ": "rho", "π": "pi", "σ": "sigma", "τ": "tau", "φ": "varphi",
     "χ": "chi", "ψ": "psi", "ω": "omega", "≠": "ne",
-    "Λ": "Lambda", "Θ": "Theta", "Ψ": "Psi", "∑": "sum",
+    "Λ": "Lambda", "Θ": "Theta", "Ψ": "Psi", "∑": "sum", "∫": "int",
 }.items():
     ESCAPES[_symbol] = r"\ensuremath{" + chr(92) + _command + "}"
 
