@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/cc682add259f/relay-audit/budget-review/stress.py", line 36, in <module>
+    ph=np.poly(roots[:-1]);ck('exact_ch_characteristic_cofactor',np.max(abs(ph-F[::-1]/last))<1e-8*max(1,np.max(abs(ph))))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/cc682add259f/relay-audit/budget-review/stress.py", line 10, in ck
+    def ck(n,b):C[n]=C.get(n,0)+1;assert bool(b),n
+                                         ^^^^^^^
+AssertionError: exact_ch_characteristic_cofactor

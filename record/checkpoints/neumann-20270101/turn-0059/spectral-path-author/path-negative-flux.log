@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/cc682add259f/cold_reflection_jan1/verify_native_parametric_spectral_path.py", line 90, in <module>
+    ck('one_stationary_flux_majorant_controls_every_time_including_adaptive',np.max(abs(c1-C0))<=K(lo)+K(hi) if mut!='flux' else np.max(abs(c1-C0))<=0)
+  File "/workspace/scratch/cc682add259f/cold_reflection_jan1/verify_native_parametric_spectral_path.py", line 12, in ck
+    if not bool(t):raise RuntimeError(k)
+                   ^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: one_stationary_flux_majorant_controls_every_time_including_adaptive

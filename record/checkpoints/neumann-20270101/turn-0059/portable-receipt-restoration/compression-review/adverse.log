@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/cc682add259f/cold_reflection_jan1/verify_compression_broadband.py", line 145, in <module>
+    if '--adverse' in sys.argv:ck('deliberately wrong threshold factor',abs((1-np.exp(-4))/16-(1-np.exp(-2))/16)<1e-4)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/cc682add259f/cold_reflection_jan1/verify_compression_broadband.py", line 14, in ck
+    if not x:raise RuntimeError('FAIL '+key)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: FAIL deliberately wrong threshold factor

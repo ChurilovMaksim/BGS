@@ -1,0 +1,4 @@
+# Portable audit histories and actual parametric spectral-path author gates
+
+Parent 35ec9c20d1db09f69c3355d7b10004bfa15041c6. No TRACE/main admission. Additive QC portability correction for nested manifest paths and complete gate-history artifacts; all seven exact original peer manifests now reverified with original paths and preserved histories. No test/proof bytes changed.
+10ee6976 author2246 normal/-OO, 8 strict bounded/general finite Lean, 3 rejected mutants. Independent initial scientific prior-scope correction: TRACE420 already gives full common-origin counting path and track tightness; new simultaneous pathwise component/tag lock and genuine moving coarse B/Y. Initial independent numeric gauge alert withdrawn after FM-001 raw symbol unshifted r(q) with modular Weyl exactly equivalent to shifted ordinary symbol with (-1)^{kl}; author extra direct equality pending. No new fixed-strength weak Sine/density evaluation.

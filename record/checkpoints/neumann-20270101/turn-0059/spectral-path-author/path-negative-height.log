@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/cc682add259f/cold_reflection_jan1/verify_native_parametric_spectral_path.py", line 38, in <module>
+    ck('true_periodic_derivative_integrates_to_exact_sinh_formula',abs(it-ref)<=1e-10*max(1.,ref))
+  File "/workspace/scratch/cc682add259f/cold_reflection_jan1/verify_native_parametric_spectral_path.py", line 12, in ck
+    if not bool(t):raise RuntimeError(k)
+                   ^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: true_periodic_derivative_integrates_to_exact_sinh_formula

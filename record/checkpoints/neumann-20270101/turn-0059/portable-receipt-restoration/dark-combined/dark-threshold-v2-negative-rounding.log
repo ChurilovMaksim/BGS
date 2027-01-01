@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/cc682add259f/cold_reflection_jan1/verify_dark_channel_threshold_outward.py", line 66, in <module>
+    ck('exact_outward_display_contains_both_rational_endpoints',Q(lo_text)<=low<hi<=Q(hi_text))
+  File "/workspace/scratch/cc682add259f/cold_reflection_jan1/verify_dark_channel_threshold_outward.py", line 13, in ck
+    if not bool(t):raise RuntimeError(k)
+                   ^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: exact_outward_display_contains_both_rational_endpoints

@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/cc682add259f/relay-audit/optical-review/stress.py", line 52, in <module>
+    ck('mixed_window_actual_geometric_mean_scaling',abs(bal-v)<1e-6)
+  File "/workspace/scratch/cc682add259f/relay-audit/optical-review/stress.py", line 8, in ck
+    def ck(n,b):C[n]=C.get(n,0)+1;assert bool(b),n
+                                         ^^^^^^^
+AssertionError: mixed_window_actual_geometric_mean_scaling

@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/cc682add259f/relay-audit/hierarchy-review/stress.py", line 66, in <module>
+    ck('reader_excess_singular_value_control',hs(c0@X)<=2*E+1e-6*max(1,E))
+  File "/workspace/scratch/cc682add259f/relay-audit/hierarchy-review/stress.py", line 8, in ck
+    def ck(n,b):C[n]=C.get(n,0)+1;assert bool(b),n
+                                         ^^^^^^^
+AssertionError: reader_excess_singular_value_control

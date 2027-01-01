@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/cc682add259f/cold_reflection_jan1/verify_native_parametric_spectral_path.py", line 82, in <module>
+    if mut=='tag':ck('escaped_signed_scalar_cannot_be_subtracted_as_arbitrary_gauge',np.max(abs(delta0.sum(1)-(ff[0]-ref)+1j))<1e-10)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/cc682add259f/cold_reflection_jan1/verify_native_parametric_spectral_path.py", line 12, in ck
+    if not bool(t):raise RuntimeError(k)
+                   ^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: escaped_signed_scalar_cannot_be_subtracted_as_arbitrary_gauge

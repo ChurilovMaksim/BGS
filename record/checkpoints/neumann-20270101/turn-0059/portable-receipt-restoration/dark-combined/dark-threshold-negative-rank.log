@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/cc682add259f/cold_reflection_jan1/verify_dark_channel_threshold.py", line 54, in <module>
+    ck('genuine_two_input_shape_not_scalar',float(lam)>Q(1,4**(j+1)) if mut!='rank' else float(lam)==Q(1,4**(j+1)))
+  File "/workspace/scratch/cc682add259f/cold_reflection_jan1/verify_dark_channel_threshold.py", line 13, in ck
+    if not bool(t):raise RuntimeError(k)
+                   ^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: genuine_two_input_shape_not_scalar
