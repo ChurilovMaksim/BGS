@@ -1,0 +1,96 @@
+# Polynomial-size actual fully matched W6 tag compensation via localized exact binomial coefficient multipliers
+
+**Candidate theorem.** Upgrade the sparse log-sized actual full finite reflected W6 compensation of 9a3310d4 to one linked chart group of dimension D₊ ≍ N^a for a fixed sufficiently small a>0, with all source durations independently ≥d=ceil(N^(2/3)/4), and all k≤K=A(D₊+D₅). Keep exact local one-coordinate endpoint Gibbs densities and all matched spectators. Then the original fine plus-only fully completed selected W6 triangle has positive subtotal ≥ exp(cN^a), whereas adjoining all numbers of coarse proper negative five-cycle tags with fixed dimension ratio D₅/D₊ produces the actual original W6 subtotal −8/3+o(1). Thus its nonzero-tag complement equals −W₊−8/3+o(1), absolute. This uses an exact finite two-variable binomial coefficient transform, not an absolute duration approximation that would lose exp(CD). The theorem is still for a specified actual selected linked long-flight library and does not exhaust unmatched profiles or prove BGS.
+
+## 1. Physical scale and exact original W6 inputs
+
+Use the enlarged return-free packing from c31114fd/1403c484, core chart width Δ=R/sqrt N, R=loglog N, enlargement C sqrt(log N) Δ, return-free T=δlog N for fixed sufficiently small δ. Packing has at least N^{c_pack} centers in the fixed Markov rectangle. Choose 0<a<min(c_pack/2,1/6), so J chart count ∼N^a/R² in the combined group fits, D₊∼N^a and D₅/D₊ a fixed constant selected below. The geometry of 1403c484 applies for every k≤A(D₊+D₅)≪N^{1/3}; source-goodness length sqrt N, exact reference branch/cut recovery, proper fine/coarse endpoint gaps and return-free collars unchanged, including genuine k=2 triangular library as 9a3310d4. Reference-flight/source/atom/target-name correction errors are exp(−c sqrt N+O(Klog N)), hence absolute o(1), even under original derivative/reflection/spectator factors.
+
+At this scale DO NOT drop the O(N^-3/2) local density corrections against an exponential unsigned envelope. Use precisely the actual normalized connector (8) of 1403c484:
+    F_c(u,s)=sqrt(N q_c(u,s) r^u_(h,c)(u) r^s_(h,c)(s))
+        exp[T_Δp(u,s)/2+iT_θh(u,s)−2πi εN Q_c(u,s)].
+Its common duration-independent one-coordinate r densities are retained exactly in each connector; their uniform closeness to 1 only controls *local* HS/Gram asymptotics. Global loop powers retain them. Thus actual class/label/duration reduction is valid with only exponential transfer errors, and the original full exact excess-profile spectator kernel is F R L_N, including the actual bounded parity ℓ_N and exponential coefficient tail of L_N.
+
+The fine proper connector H₊ has no zero on fixed complex disk of radius >3 and log H₊/D₊→h_p(z)=−pz−log(1−pz) uniformly; local actual perturbations uniform per chart, so summed log error o(D₊). Z1=0 exactly. Coarse proper tag fifth coefficient Z5_tag=−p^5D₅+o(D₅), as in d44d1058 and spectral native five-tag result; no truncation approximation for individual phase pair is made. Select all possible upper/lower target permutations, each relative cycle chooses chart color; plus colors all proper lengths, tag colors ONLY length 5. Exact H=H₊ exp(Z5_tag z^5/5), zero-tag is H₊, all higher tag counts included within same K and physical length bound. No extension of coarse disk required.
+
+All finite signed hook formulas below refer to the exact finite three diagonal rectangles (80131a81 Eq7), after full matched R already multiplied, and BEFORE L_N light shifts. Physical output band t=m/N∈[5/4,7/4], all k≥2; k=0,1 do not correspond to this selected nonempty proper library. Define analytic bivariate functions on smaller fixed polydisk radius >2.1:
+    R_H(u,v)=H(u)/H(−v), B=R_H−1,
+    S=B/(u+v), F=(1+u∂_u+v∂_v)S=(u∂_u+v∂_v)R_H/(u+v).
+S is analytic including u+v=0 since numerator vanishes there; e.g. quotient of H(u)−H(−v) is integral of H' along the straight segment. F and its derivatives have global bound exp(C Dtot) on smaller disks, Dtot=D₊+D₅. Hook generating identity gives S=Σ_(l≥1,r≥0) s_(l,1^r) u^(l−1)v^r, where l+r=k. First-degree hook vanished because Z1=0, and multiplying by u+v gives exactly B. The log bounds and Cauchy tail apply uniformly to both H₊ and H.
+
+## 2. Exact common binomial multipliers for principal and cutoff rows
+
+For Q≥0 integer and b=0,1, define the monomial coefficient multiplier
+    f_{Q,b}(n)=(n! / Q^n) binom(Q−dn+n+b−1,n),                 (1)
+on its exact nonnegative support (n=0: b=0 requires Q≥1, b=1 requires Q≥0). Outside support set zero. When Q=0 and b=1, interpret the weighted monomial at Q/N as zero for n>0 and retain constant n=0. For Q>0 each f_{Q,b}(n) lies in [0,1] since d≥1 and the falling product factors are ≤Q. Only Q~N will be used with b=0. Write T_{Q,J}^{b_1,b_2} as diagonal application of these two multipliers to power coefficients, evaluating the resulting series at u=Q/N, v=J/N. Total coefficient degree in actual rows limited by k≤K (for S,F their degree=k−1); write truncation explicitly whenever necessary. All coefficients with true p_clock above physical output are automatically absent by finite row support.
+
+At fixed original slack q and common lower numerator j, the two increment-one arrays (3) of e847ad38 have **identical** multiplier on their monomials:
+    c1_{l,r}=s_r l! r! N^-k binom(q−ld−1+l,l) binom(j−rd+r,r),
+    c2_{l,r}=s_r (l−1)! (r+1)! N^-k
+                   binom(q−(l−1)d−1+l−1,l−1)
+                   binom(j−(r+1)d+r+1,r+1).
+Thus their sum over k,r is EXACTLY
+    c(q,j)=T_{q,j}^{0,1} B.                                     (2)
+There is no approximation and no separate rational template in the two principal summands. In particular T 1=1 exactly for q≥1 even if j=0, so constant −1 is preserved. The corresponding increment-d cutoff row from (4) of e847ad38 is
+    C(q,j)=N^-1 T_{q−d,j}^{1,1} F.                             (3)
+Indeed n=l−1, m=r and k=n+m+1, the coefficient k s_r multiplies u^n v^m, and the q binomial has top q−(n+1)d+n. The shifted negative increment-(d−1) rectangle uses this very C at the original pre-shift clock/slack. Unit backward difference of (3) in q, by exact Pascal identity and reindexing n→n−1, gives
+    C(q,j)−C(q−1,j)=N^-2 T_{q−2d,j}^{1,1} ∂_u F                (4)
+on interior q~N (relevant shifted n=0 support is interior; n=0 also correctly gives zero difference). Higher differences follow similarly but are unnecessary below. All exact identities preserve degree truncation, using the corresponding differentiated truncated F in (4).
+
+The true finite triangular map and strict equality seam act on these raw original rows exactly as 80131a81 Eq9. Light shift x^a0 T^a1 T'^a2 changes raw degree cutoff and q/j as in that formula. Choose cutoff a0+a1+a2≤C_L Dtot+C_L log N; tail has absolute o(1) even at polynomial D: |coefficients of L_N| have uniform exponential total tail, all admitted row contributions are bounded by N^C exp(CDtot) using (1)≤1 and analytic coefficient bounds with q/N≤2,j/N≤1 (for very small q use exact supports, zero or leading nonnegative binomial). Choosing C_L sufficiently large controls tail without an unsigned physical entropy loss. For retained shifts a_i=o(N), all relevant original q satisfy q/N≥.2 and j/N≤.6, including reflected and partial d,d−1 rows (h≤d=o(N)); also q/N≤1.8 on the high band. Every such q−d, q−2d is positive proportional N.
+
+## 3. Analytic localized interpolation of the exact multipliers
+
+For Q proportional N, or more generally Q≥N/D₊ with w_Q=Q/d→∞, on |Re z|,|Im z|≤c w_Q (fixed sufficiently small c) extend (1) at low integer n by the analytic function
+    f_{Q,b}(z)=Γ(Q−(d−1)z+b) / Γ(Q−dz+b) · Q^{-z}.             (5)
+All gamma arguments lie in Re≥Q/2. Standard Stirling/digamma expansion (e.g. NIST DLMF 5.9.15), or integrating log Gamma derivatives along a segment, gives uniformly there
+    log f_{Q,b}(z)=z log(1−z/w_Q)+O((|z|²+|z|)/Q).
+For clarity: integrate z(ψ(Q−dz+b+tz)−log Q) dt, 0≤t≤1, and use ψ(s)=log s+O(|s|^-1) on Re≥Q/2. The remaining shift b+tz inside the log costs O((|z|+1)/Q). Expanding the first log, choosing c small and d→∞, shows
+    Re log f_{Q,b}(x+iy) ≤ −c₁ x²/w_Q+C₁ y²/w_Q+C₁.             (6)
+All constants independent of Q,d,b. In particular Gaussian real decay on this box.
+
+To create a bilateral localized Fourier multiplier without artificial discontinuity, take M=floor(c' w_Q)+1/2, integer L=ceil(w_Q), P_M(z)=[1−(z/M)^{2L}]², c' small. Extend f_{Q,b}(x)P_M(x) by zero outside [−M,M]. It is C¹ at the endpoints owing to the double zero. Uniformly |x|≤M, |y|≤δ w_Q, |P_M(x+iy)|≤4 exp(C y²/w_Q), because |z/M|^{2L}≤exp(L y²/M²). On x=±M the sharper bound |P_M(±M+iy)|≤C y² exp(C y²/w_Q) follows by integrating the derivative of (±1+it y/M)^{2L}. Shift the continuous Fourier integral of this compactly supported function by signed height Y=κ w_Q min(|ξ|,1), in the Fourier-decaying direction, with κ small. By (6), horizontal contribution is ≤C sqrt(w_Q) exp(−c w_Q min(ξ²,|ξ|)). On the two vertical sides (6) and small κ give the bound exp(−c w_Q) y² exp(−|ξ|y), and integrating yields ≤C exp(−c' w_Q)(1+|ξ|)^−3 (for small |ξ| also absorb a polynomial w_Q³). Thus Poisson summation of this continuous Fourier transform (absolutely convergent by the vertical estimate, C¹ compact support) proves the periodic Fourier kernel
+    K_Q(θ)=Σ_(n∈Z) f_{Q,b}(n)P_M(n) 1_{|n|<M} e^(inθ)
+satisfies
+    |K_Q(θ)|≤C sqrt(w_Q) exp(−c w_Q dist(θ,2πZ)^2)+C exp(−c w_Q),
+    ∫_(−π,π) K_Q(θ)dθ/(2π)=1.                                 (7)
+Hence its L¹ norm is O(1), angular first absolute moment O(w_Q^-1/2), fixed angular complement exponentially small. Real f_Q(n) need not be symmetric in ±n; no positivity assumption on K_Q.
+
+The true analytic coefficient multiplier on any holomorphic test G with global coefficient circle bound exp(CDtot) differs from this convolution (using sign of Fourier consistently to sample nonnegative coefficients) by negligible tails: on integer 0≤n≤C_K Dtot=o(w_Q), support is interior and the taper modifies it by at most exp(−c w_Q log(w_Q/Dtot)); beyond total degree K the exact original weighted coefficients and the convolution coefficients both have tail ≤exp(CDtot) ρ^-K for fixed ρ>1, since f≤1 on actual support and Gaussian real bound gives bounded modified multiplier for all n≥0. Choose fixed A in K sufficiently large. This gives absolute error exp(−cDtot), including bivariate products or first q-difference reindexing, since analytic radii exceed all relevant evaluations by fixed margin. For v≥D₊^-1, J=vN yields w_J≥c N^{1/3}/D₊, and a<1/6 implies Dtot=o(w_J) uniformly. For the relative positive estimate, the zero first coefficient of log 1/H₊(−v) permits the sharper angular log derivative O(D₊ v²) proved in §5. For the exponentially suppressed tagged case below it suffices to use this kernel for v bounded below by a fixed small v0; for arbitrary small j, use exact multiplier ≤1 and a Cauchy disk in v instead. No interpolation at j=0 needed.
+
+## 4. Exponentially suppressed tagged B rows: exact finite response without derivative approximation
+
+Choose fixed p small. Pick fixed L0 large, and D₅/D₊=L0 p^-3(1+o1), so Z5_tag=−L0p²D₊(1+o1). The actual fine log ratio on complex arguments |u|≤1.9, |v|≤.7 is bounded above in modulus by (C₀p²+o(1))D₊. For u∈[.2,1.8], v∈[0,.6], both in sufficiently small angular neighborhoods, Re(u^5+v^5)≥c₀>0. Also for u in this angular neighborhood and arbitrary |v|≤v0 with v0 fixed sufficiently small (e.g. .04), Re(u^5+v^5)≥c₀. Choose L0 to dominate C₀ by a fixed margin on both domains. Since
+    R_hat=H₊(u)/H₊(−v) exp[Z5_tag (u^5+v^5)/5],
+the tagged ratio is O(exp(−c D₊)) on these angular patches, and F=Euler R_hat/(u+v) and fixed derivatives are also exponentially small (log derivatives polynomial Dtot, denominator bounded away from zero there). Their global analytic bounds remain exp(CDtot). Apply (7): for Q∼N and J≥v0 N/2, the product kernel localization gives T R_hat=O(exp(−c'D₊)), T F same, because exp(−c w_Q) and exp(−c w_J) beat exp(CDtot). For 0≤J<v0 N/2, first apply the localized q kernel at each |v|=v0, giving exponential smallness uniformly on that circle; then Cauchy and the exact nonnegative j-multiplier ≤1 bound the evaluated series at J/N<v0/2 by twice its circle sup. This handles j=0 exactly, and all degree tails stated above. Thus actual principal rows (2) and cutoff rows (3) satisfy uniformly on the full finite triangular evaluation domain
+    c(q,j)=−1+O(exp(−cD₊)),  C(q,j)=O(N^-1 exp(−cD₊)).           (8)
+This is the crucial gain from an exact common multiplier preserving the constant. No derivative approximation at a strict reflection seam is necessary: all finite row/corner/derivative weights and number of m,j on the band are polynomial in N, so exp(−cN^a) beats them, including all retained light shifts. Both cutoff rectangles can individually be deleted at this stage, unlike the log-size regime which required exact signed cutoff loss cancellation.
+
+For the literal constant principal row −1, evaluate the exact h=1 triangle directly or use the exact finite row/seam counting from e847ad38 §4 with constant B. For each light shift a_i=o(N), complete direct rows below the cutoff and complete reflected rows below the original cutoff give −1 each, for N+O(1+Σa_i) total rows, and partial odd/even seam contributes only O(1) (odd: c; even: difference of identical constants zero). Reflected formula h² c−... finite differences has no derivatives on a constant. Hence K_N(m)/N=−1+o(1) uniformly retained shifts, and L_N(1,1,1)=1, light tails negligible. Thus the original full matched selected W6 combined subtotal equals −∫w+o(1)=−8/3+o(1).
+
+## 5. Scaled zero-tag positive completed triangle
+
+We also show the old zero-tag subtotal in this SAME polynomial-size linked group is actually exponentially large positive, not merely an unproven input to the compensation identity. Use H=H₊. On the real relevant rectangle log R_H/D₊→h_p(u)−h_p(−v), and its log derivatives are O(D₊) uniformly on the complex larger disk. For v≥D₊^-1, the exact bivariate multiplier in (2) gives
+    T R_H = R_H(u,v)(1+o(1))                                    (9)
+uniformly u∼1, v≥D₊^-1. Indeed normalized convolution kernel has mass one in each variable and absolute Gaussian concentration (7). The relative ratio difference from angle θ,φ to zero is bounded by exp(CD₊(|θ|+v²|φ|))−1 along the angular path: the q factor has the usual log derivative O(D₊), whereas log E(v)=−log H₊(−v) starts at degree two and has Cauchy-controlled angular derivative O(D₊ v²) uniformly on the fixed disk. Its integral against absolute kernels is O((D₊/sqrt(w_Q)+D₊v²/sqrt(w_J)) exp(CD₊²/w_Q+CD₊²v^4/w_J))=o(1) for a<1/6, since w_J≈v N/d and D₊v²/sqrt(w_J)≤C D₊/sqrt(N/d). The outer-angle and taper tails still beat exp(CDtot) because w_J≫Dtot when v≥D₊^-1 and a<1/6. Exact degree/taper tails are negligible. For 0≤v≤D₊^-1, factor R_H=H₊(u) E(v), E=1/H₊(−v), whose log has zero first coefficient and O(D₊|v|²) bound for small |v|. On |v|=D₊^-1/2, E bounded, and Cauchy with zero linear coefficient gives total weighted higher terms O(D₊^-1) for actual v≤D₊^-1, unaffected by j multiplier ≤1. The q-only argument treats H₊(u) as before. Hence (9) holds uniformly including v=0; no kernel positivity used.
+
+For F=Euler R_H/(u+v) and ∂_u F, the same arguments give uniform bounds
+    |T F|≤C D₊ R_H(u,v),   |T ∂_u F|≤C D₊² R_H(u,v).           (10)
+On local angular patches derivative bounds O(D₊^j) times the exponentially varying positive real ratio follow from log derivatives; denominator bounded below. Outside patches global exp(CD₊) tails beaten by (7). Small-v case uses Cauchy on |v|=D₊^-1/2 with E bounded and denominator bounded below, hence T F ≤C D₊ H₊(u), etc.; actual E(v)=1+o(1). Shift of u by O(d/N) changes ratio by exp(O(D₊d/N))=1+o(1), including q−d, q−2d in (3),(4).
+
+In all fully direct increment-one rows, exact mixed Euler rectangle derivative gives c(q,j), which by (9) is (1+o1)R_H(q/N,j/N)−1. For t≥1.25, v≤.5, direct u=t−v≥.75 and h_p(u)−h_p(−v)> c_p>0 uniformly. Thus every full direct row is eventually positive. Their normalized sum has rate h_p(t)>0 uniformly: real exponent achieves maximum at v=0 and strictly decreases, elementary fixed-neighborhood Laplace upper/lower bounds. These hold uniformly light shifts Σa_i=O(Dtot+logN), with direct q change ≤a0/N and relative ratio change exp(O(D₊(Dtot+logN)/N))=1+o1; lost or added upper-boundary rows have strictly smaller exponent. Therefore full direct principal contribution for every retained shift is (1+o1) times that for zero shift, and averaging actual signed L_N coefficients (absolute sum bounded, mass 1) preserves the leading positive contribution.
+
+The paired cutoff rectangles on fully direct rows have exact difference d² C(q,j)−(d−1)² C(q−1,j) using original j indexing (second rectangle has clock shift xTT', so its pre-shift q=m−a0−1−j). By (3),(4),(10), its absolute size relative to R_H(q/N,j/N) is bounded by
+    C[d D₊/N + d² D₊²/N²] = o(1).
+Thus summing fully direct cutoff pairs is negligible relative to the principal entire direct contribution. No claim follows from the individual cutoff rectangles, which could be large before pairing.
+
+All reflected and partial rows of all rectangles are confined to original ((q/N),(j/N)) with exponent at most
+    h_p(t−1/2)−h_p(−1/2)+o(1)
+per D₊ uniformly, strictly less than h_p(t) by a positive fixed margin on the canonical band. For complete reflected rows q/N=t−1+v+o(1), 0≤v≤1/2+o(1), where h_p(t−1+v)−h_p(-v) is increasing. For partial/seam rows j/N=.5+O(d/N+Σa_i/N), same maximum. Bounds (9),(10), or direct absolute convolution bound at these actual arguments, and all polynomial finite derivative weights N², clock count and light shift factors, cannot erase this margin since D₊≈N^a≫log N. The difference between direct principal max and all reflected/partial terms is strict uniformly; raw finite equality seam is included in this smaller sector, not omitted.
+
+Hence for the actual original unmarked W6 fully matched zero-tag linked library the normalized canonical statistic W₊≥exp(c D₊). The analytical cutoff may enlarge the original plus-only source count to K; its signed coefficient tail is absolutely negligible by fixed radii and K=A Dtot. All physical transfer errors remain exp(−c sqrt N+O(K log N)) even at this scale. The positive and nonzero-tag excess profile sets are physically disjoint by intrinsic seam color and cut recovery, all matched spectator fibers intact. Subtracting zero-tag from the combined library in §4 gives the announced absolute compensation:
+    W_≥1tag = −W₊ −8/3+o(1),     W₊≥exp(c N^a).
+
+## Limitations
+
+This is an actual polynomial-size deterministic signed compensation of exceptionally large opposed original W6 excess-profile families. It does not infer a quantitative bound for all unmatched profiles, nor justify summing an untruncated source series at total chart dimension ≍N, nor cover generic pairs without the shared long-flight reconstruction. The matched plateau and full J₂ remain separate. The coefficient multiplier proof replaces a previously insufficient absolute duration approximation precisely at this larger scale.

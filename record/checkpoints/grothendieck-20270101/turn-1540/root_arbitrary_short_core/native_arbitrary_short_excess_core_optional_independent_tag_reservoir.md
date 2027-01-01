@@ -1,0 +1,57 @@
+# Primitive-name independent tag reservoir cancels arbitrary short excess cores in the original finite W6 high-clock triangle
+
+**Generalization (independent short-core construction confirmed; own-row proof and finite checks retained).** The original fixed literal primitive Fredholm ratio, with arbitrary (not necessarily common-flight, not necessarily first-occurrence) balanced excess profiles of total excess clock p≤P_N, P_N=o(W_N), W_N=N/d_*, d_*=ceil(N^(2/3)/4). The tag-only linked long-flight five-cycle library has primitive target periods ≥d_*≫P_N. Appending all optional disjoint tag excess profiles before full equal-multiplicity completion cancels the matched-completed short-core contribution in the high band [5/4,7/4], to absolute o(1). This does not cancel arbitrary long unshared cores or the complete signed remainder. It differs from the arbitrary *relative class* core reservoir (both cores in shared-flight permutations): here use exact primitive-name product independence and the short input-clock gap.
+
+## 1. Exact arbitrary excess factor without dividing any short matched factor
+
+Use the exact original notation of 4c38a132 §1 / TRACE1210. Let e=(e_γ) be an arbitrary balanced finite excess multiplicity function, e_γ∈Z, with Σ_(e>0)d_γ e_γ=Σ_(e<0)d_γ|e_γ|=p≤P. Set E_e={γ:e_γ≠0}. With P_(γ,j)(T^d) the exact primitive monodromy Fredholm ratio coefficient, write
+
+    H_(γ,r,+)=Σ_(j≥0) x^(dj) P_(γ,j+r)(T^d) conj P_(γ,j)(T'^d),
+    H_(γ,r,−)=Σ_(j≥0) x^(dj) P_(γ,j)(T^d) conj P_(γ,j+r)(T'^d),
+    G_γ=Σ_(j≥0) x^(dj) P_(γ,j)(T^d) conj P_(γ,j)(T'^d).
+
+The exact selection is x^p ∏_(γ∈E_e)H_(γ,|eγ|,sign eγ) ∏_(γ∉E_e)Gγ, by equal-multiplicity decomposition, just as first-occurrence case. In particular all own common multiplicities are retained. The e may represent entirely noncommon periodic paths, repetitions of the same primitive name, or any intrinsic selection of such short excess profiles. No classical relative permutation or signed phase assumption on it.
+
+Write ∏_(γ∉E_e)Gγ=R L_(N,not E_e), where R is the universal matched factor of TRACE1210, R=(1−xT)(1−xT')/[(1−x)(1−xTT')]. There is a fixed smaller radius r>1 on which the following analytic norm statement holds (using the coefficient estimates of TRACE1210/4c38a132): the whole product
+
+    C_e=x^p (∏_(γ∈E_e) H_(γ,|eγ|,sign eγ)) L_(N,not E_e)
+
+has weighted absolute coefficient norm ≤exp(C(P+1)). The support satisfies p_clock≥max(a,b) for monomials x^p_clock T^a T'^b. Here is why no division through possible zeros of a short Gγ is needed. Split at fixed d0. For d≥d0, the actual long monodromy coefficient estimates give ||Gγ−1||_r exponentially small in d (shrink r so N-uniform decay remains); each Gγ invertible in this fixed coefficient norm, and removing a selected finite number costs ≤exp(C Σ_(selected long)d)≤exp(C P). For short d<d0, the matched factorization is constructed by keeping the finitely many short Gγ as analytic product, *not logarithms*, and putting the uniform convergent long log correction minus the missing finitely many universal ramp terms into L. Remove selected short Gγ from that explicit short product; no inverse is introduced and the same analytic bound holds. For clarity the maintained uniform marker circle in native_w6_exact_scalar_pressure_matched_factorization.md uses |ξ|=(0.7 R_*)^{-d}, with ||T_γ||≤.415^d, ||T_γ||₁≤Cρ_γ and ρ_γ≤5^{-d/2} exp(Cd/N²). For |T|≤R_* close to one, both determinant log series have uniformly bounded trace/norm, since |ξ|max(1,|T|^d)||T_γ||≤(.415/.7)^d and the trace norm is also uniformly bounded. Cauchy gives |P_(γ,j)(T^d)|≤C(0.7 R_*)^{dj}; passing to a slightly smaller radius r<R_* gives the same bound up to a fixed coefficient-norm factor by geometric Cauchy in T. Choose R_*,r so r(0.7 R_*)²<1. The own-factor sum defining H_(γ,r,±) now has uniform weighted analytic coefficient norm ≤C(0.7R_*)^{d|e|} (sum the geometric common j weights), valid even for the finitely many short names. Thus products over selected γ are controlled by total excess period P, not number of all primitives, without dividing a short Gγ. The support follows from the numerator degrees and formal support-preserving inverse R^-1=(1−x)(1−xTT')/[(1−xT)(1−xT')].
+
+Number of balanced excess profiles p≤P grows at most exp(CP), since n_d≤C exp(C_0 d) primitive names, and the product ∏_d(1-s^d)^(-n_d) converges for sufficiently small |s|; apply its Cauchy coefficient bound to positive and negative exponents separately. Consequently for any intrinsic subset \mathcal C of these profiles, the summed analytic C=Σ_(e∈\mathcal C)C_e satisfies ||C||_r≤exp(C(P+1)) with the same support. Original fully matched core selection is exactly C R. The uniform short-factor estimate just established uses the exact maintained contraction and marker Cauchy circle; no asymptotic replacement of short primitive coefficients is made.
+
+## 2. Append independent long tags, preserving original primitive multiplicities
+
+Use the exact actual tag-only long linked library with every relative cycle of length five, disjoint coarse-proper microthin charts and total effective dimension D, fixed small p_tag, Z5_tag=−p_tag^5 D+o(D). All upper/lower permutations, genuine target names least periods ≥d_*, all independent free durations ≥d_*. Allow all numbers of these five-cycles up to K_t=A D. Choose D=A0(P+log N), sufficiently large constant A0 and D=o(W) (if P is not o(W), this proof does not apply). Chart packing, exact primitive-name cut recovery and endpoint densities as in 1403c484, actual feedback retained. Since P<d_*, every tag target NAME is disjoint from E_e by period. Combining excess functions e+t is injective (separate names by period), so zero tag and nonzero tag groups are distinct actual additive profile selections. There is no linked-flight hypothesis between the core and tag collections, no restriction on shared geometry across them, and no new properness imposed on old core names.
+
+Apply the original exact equal-multiplicity formula to the combined names. For the tag factors only, replace H_(γ,1) by its leading factor times Gγ with exponential error as in 4c38a132 (d≥d_*). The removed/included core matched factors were already in C and R. Consequently entire optional tag-completed profile selection, before finite triangle, is C (1+F_T) R up to exponentially small error in the canonical functional, where F_T is the exact linked long-tag raw first-occurrence germ. In estimating the error retain ||C||_r≤exp(CP); the tag absolute source schedule envelope exp(O(K_t logN)) times physical error exp(−c√N) or e^(−c d_*) still tends to zero ( K_t=o(W) and W≈N^(1/3)). The original finite reflected map is applied only once, with full actual light already in C. Core periods are not changed.
+
+## 3. Strong coefficientwise high-slack removal of R, not just one integrated tag value
+
+The tag-only matched universal factor F_T R has the exact three diagonal rectangulation (80131a81). Its principal increment-1 coefficient row at slack q=p_clock−j and numerator j is the shared bivariate gamma transform of B(u,v)=H_T(u)/H_T(−v)−1, H_T=exp(Z5_tag z^5/5). Its cutoff row c3 is the (1/N)-scaled bivariate gamma transform of F=(1+u∂u+v∂v)S where S=B/(u+v). As in the scalable full W6 proof, the negative odd tag suppresses the ratio and F uniformly in a fixed complex angular neighborhood of every u=q/N≥c0>0, 0≤v=j/N≤b0, q≤BN. At small v use Cauchy on |v|=v0<c0/2, q gamma only; j exact multiplier ≤1. Both transforms preserve constants exactly, and F annihilates the local homogeneous −1/(u+v) template. The holomorphic taper gamma kernel is L1 bounded, far-angle tails e^(−cW) and coefficient tails e^(−cD) for K_t=A D. Therefore the exact finite principal coefficient row is −1+O(e^(−cD)+e^(−cW+CD)); each cutoff row is N^-1 O(D^C e^(−cD)+e^(−cW+CD)). This is pointwise on the stated grid with true support, **before** triangular projection. No plus-only positivity or complex cancellation derivative estimates required. At q≥c0N supports are interior since K_t d=o(N). For j=0 use constant coefficient exact.
+
+Now exactly R−1=x(1−T)(1−T')/[(1−x)(1−xTT')], principal row +1 for q≥1,j≥0, and no cutoff pair. Thus
+
+    (1+F_T)R = 1 + [principal increment-1 rectangle with tiny high-q rows]
+                  + [two tiny high-q cutoff rectangles] + lower-q terms.
+
+The equality holds on the actual finite coordinate rows and with their exact monomial shifts, not as a statement that every low-q coefficient is small. This is the pressure-free spectator-removal mechanism. The high-q error bound may be made negligible against exp(CP) and any fixed N power by choosing A0 in D=A0(P+log N) sufficiently large; e^(−cW+CD+CP) negligible since P,D=o(W). To apply the triangle only polynomial row counts and derivative weights are needed, not any huge absolute root sums.
+
+## 4. Every arbitrary short-core convolution samples only high tag slack
+
+Truncate C(x,T,T') at clock p_C≤P_cut, with P_cut=A1(P+K_t log N+log N)=o(N) (choose A1 large). Weighted coefficient analyticity gives tail exp(CP−c P_cut), beating the truncated raw tagged absolute envelope exp(O(K_t log N)) and all polynomial N factors. This estimate uses exact coefficient norm and support, not a trace phase assumption. On retained C-shifts (p_C,a_C,b_C), both a_C,b_C≤p_C=o(N). Constant term 1 in (1+F_T)R yields no output on canonical m≥5N/4, because both direct p_C and reflected p_C+N−a_C−b_C are ≤N+P_cut<5N/4.
+
+For every other monomial in a tag row, write original tag clock p_tag=q+j (some rectangle shifts in p,j are explicit and O(d)), numerator exponents j+ha,j+hb (h=1,d,d−1), a,b∈{0,1}. Direct admitted triangle requires 2j+h(a+b)+a_C+b_C≤N, hence j≤N/2+O(d); output m=p_tag+p_C gives
+
+    q = m−p_C−j ≥ 3N/4−o(N).
+
+In the original reflected admitted branch, output m=p_tag+p_C+N−2j−h(a+b)−a_C−b_C. Therefore
+
+    q=m−N+j+h(a+b)+a_C+b_C−p_C ≥ N/4−o(N),
+
+while admitted j≤N/2+O(d). Additional fixed rectangle shifts O(d)=o(N) do not change these lower bounds. Thus one may choose fixed c0=1/8, b0=1. All contributing tag coefficients, direct or reflected, are in the uniform high-slack region from §3, and physical input p_tag+p_C≤m≤7N/4. The equality seam is kept exactly in the finite map; no approximate reflection response is invoked. Multiplying by C bounded exp(CP), summing polynomially many rows/corners/output clocks and using mixed Euler derivative weights O(N²), the entire canonical normalized response of C(1+F_T)R is o(1). This proves, under the analytic and physical hypotheses above, a **selected additive compensation of any arbitrary short raw excess core** by independent long tags:
+
+    W_(core,0 tags)+W_(core,≥1 tags)=o(1),
+    W_(core,≥1 tags)=−W_(core,0 tags)+o(1).
+
+Unlike the earlier shared-flight class reservoir, this tag multiplication requires no common source flight, no core relative hook type and no core sign assumption. The core may include the empty profile (the entire matched class): its matched W6 mass is +8/3+o(1), and the independent natural tag-only unmatched selection gives −8/3+o(1), consistent with the earlier computation. This does not say the real full unmarked BGS energy is zero, nor that the independent reservoir exhausts the complement. Arbitrary core periods p comparable to N have no high-slack gap and may share long tag names; this proof does not cover them. Also not a direct low-clock/Kac estimate: no tags exist below twice the long-flight cutoff.
