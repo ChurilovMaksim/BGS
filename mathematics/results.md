@@ -2167,7 +2167,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2643 registered claims: 2572 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2656 registered claims: 2585 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -2334,7 +2334,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (2533 claims)
+### TRACE family (2546 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -4871,5 +4871,18 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2733` | **PROVED** | Three exact diagonal rectangle responses for all free durations |
 | `BGS-TRACE-2734` | **PROVED** | Thin-cell exterior resummation with a strict parity seam |
 | `BGS-TRACE-2735` | **PROVED** | Global cross-chart class transform for matched open long flights |
+| `BGS-TRACE-2736` | **PROVED** | Actual bounded-degree rational Schur normalizers have amplified native Bott rank loss |
+| `BGS-TRACE-2737` | **PROVED** | Near-full-clock actual rank flux excludes all common projective antiunitary normalizers |
+| `BGS-TRACE-2738` | **PROVED** | Actual rank escape from all simple irreducible compact normalizers in a polynomial tangent window |
+| `BGS-TRACE-2739` | **PROVED** | Actual full zero-twist form-factor measure from one frozen scalar-seed physical position-phase port |
+| `BGS-TRACE-2740` | **PROVED** | Full actual physical trace moving first-arrival cone and sparse short-flight absolute deletion |
+| `BGS-TRACE-2741` | **PROVED** | Global synchronous cyclic bead contraction and literal central-reflection first-clock drift |
+| `BGS-TRACE-2742` | **PROVED** | A single native frame and arbitrarily small fixed fractional raw phase-clock prefix identify full weak law |
+| `BGS-TRACE-2743` | **PROVED** | Exact finite Haar physical first-return probability and actual literal first-33 fold deficit |
+| `BGS-TRACE-2744` | **PROVED** | One-height phaseless physical coherent return yields finite cyclic spectral inversion and weak Sine criterion |
+| `BGS-TRACE-2745` | **PROVED** | Literal single monitored first-detection clock has strict Haar discrepancy through native level 33 |
+| `BGS-TRACE-2746` | **PROVED** | One positive sub-half-Heisenberg budget recovers an unknown filled Fermi sea in occupation mixtures |
+| `BGS-TRACE-2747` | **PROVED** | Literal finite native windows separate from stationary mixtures of negatively associated competitors |
+| `BGS-TRACE-2748` | **PROVED** | Complete Fourier occupation weak-closure profiles, Poisson dust and quantized infrared ramp |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

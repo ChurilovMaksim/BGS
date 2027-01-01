@@ -329,11 +329,11 @@ class ExternalEpochPreservation(unittest.TestCase):
         epoch=json.loads((ROOT/'record/claim_integration_epochs.json').read_text())
         # check_external_epoch independently requires the complete *exact* allow-set
         # and every pinned contract. The count returned by that audit is a
-        # reporting value; compare it to the current explicitly reviewed 167-extension epoch,
+        # reporting value; compare it to the current explicitly reviewed 168-extension epoch,
         # including the two new independently pinned character sources. The historical
         # 39-row seal is unchanged and remains hard-coded here.
-        self.assertEqual(len(epoch['external_dependency_extension']['added_ids']),167)
-        self.assertEqual(check_external_epoch(ROOT,epoch),(39,167))
+        self.assertEqual(len(epoch['external_dependency_extension']['added_ids']),168)
+        self.assertEqual(check_external_epoch(ROOT,epoch),(39,168))
 
     def test_reserved_relay_new_contracts_exact_pins_and_declarations(self):
         """The two newly reviewed character contracts remain independently pinned."""
@@ -356,6 +356,27 @@ class ExternalEpochPreservation(unittest.TestCase):
                 bad['external_dependency_extension']['added_ids'].remove(identifier)
                 with self.assertRaisesRegex(RuntimeError,'external extension requires explicit epoch review'):
                     check_external_epoch(root,bad)
+
+    def test_dirac_etingof_exact_contract_mutations(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root=Path(temporary); epoch, registry, _=self.fixture(root)
+            identifier='EXT-ETINGOF-2024-TYPEA-DIMENSION'
+            self.assertEqual(epoch['external_dependency_extension']['added_ids'].count(identifier),1)
+            for field in ('locator','mapping','project_sources'):
+                altered=copy.deepcopy(registry)
+                row=next(item for item in altered['dependencies'] if item['id']==identifier)
+                if isinstance(row[field],list):
+                    row[field].append('unreviewed/additional/use.md')
+                else:
+                    row[field]+=' [unreviewed mutation]'
+                self.save(root,altered)
+                with self.assertRaisesRegex(RuntimeError,'Dirac native frontier external contract differs'):
+                    check_external_epoch(root,epoch)
+            self.save(root,registry)
+            bad=copy.deepcopy(epoch)
+            bad['external_dependency_extension']['added_ids'].remove(identifier)
+            with self.assertRaisesRegex(RuntimeError,'external extension requires explicit epoch review'):
+                check_external_epoch(root,bad)
 
     def test_exact_dr_operator_extension_rejects_all_unreviewed_mutations(self):
         epoch=json.loads((ROOT/'record/claim_integration_epochs.json').read_text())
@@ -444,9 +465,9 @@ class ExternalEpochPreservation(unittest.TestCase):
             self.save_store(root,[self.amendment(sealed,'project_sources',new)])
             self.save(root,self.relocated_registry(registry,'project_sources',new))
             # Scratch controls deliberately retain the live, independently
-            # allowed later rows; the expected admitted extension count is 167 in this exact epoch.
-            self.assertEqual(len(epoch['external_dependency_extension']['added_ids']),167)
-            self.assertEqual(check_external_epoch(root,epoch),(39,167))
+            # allowed later rows; the expected admitted extension count is 168 in this exact epoch.
+            self.assertEqual(len(epoch['external_dependency_extension']['added_ids']),168)
+            self.assertEqual(check_external_epoch(root,epoch),(39,168))
 
     def test_tampered_amended_value_rejected(self):
         with tempfile.TemporaryDirectory() as temporary:

@@ -1,5 +1,8 @@
 # BGS research brief
 
+**2027-01-01 Dirac native frontier.** Exact same-position physical full trace readout and moving-detector cone, all-simple polynomial compact-normalizer flux obstruction, early physical port tomography and finite first-33 diagnostics, plus general Fourier-gas rigidity. Native full signed complementary limit and weak Sine2 remain open. See TRACE2736–2748 for exact scopes.
+
+
 **2027-01-01 Dirac reserved eight scoped admission candidate.** TRACE2728–2735 exact selected physical partner/rectangle/open-flight submissions receive independent scoped written-proof admission with corrected actual prerequisite closure and fresh bounded replacement controls. Full original signed residual and weak Sine2 remain open; only a fresh exact hosted CI pair may authorize eventual merge.
 
 

@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2643 registered claims; latest TRACE: BGS-TRACE-2735.**
-Proved at stated scope: 2572; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**2656 registered claims; latest TRACE: BGS-TRACE-2748.**
+Proved at stated scope: 2585; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,22 +128,22 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-2748](mathematics/fixed-map/registration_trace_2748.md) | Complete Fourier occupation weak-closure profiles, Poisson dust and quantized infrared ramp | proved |
+| [BGS-TRACE-2747](mathematics/fixed-map/registration_trace_2747.md) | Literal finite native windows separate from stationary mixtures of negatively associated competitors | proved |
+| [BGS-TRACE-2746](mathematics/fixed-map/registration_trace_2746.md) | One positive sub-half-Heisenberg budget recovers an unknown filled Fermi sea in occupation mixtures | proved |
+| [BGS-TRACE-2745](mathematics/fixed-map/registration_trace_2745.md) | Literal single monitored first-detection clock has strict Haar discrepancy through native level 33 | proved |
+| [BGS-TRACE-2744](mathematics/fixed-map/registration_trace_2744.md) | One-height phaseless physical coherent return yields finite cyclic spectral inversion and weak Sine criterion | proved |
+| [BGS-TRACE-2743](mathematics/fixed-map/registration_trace_2743.md) | Exact finite Haar physical first-return probability and actual literal first-33 fold deficit | proved |
+| [BGS-TRACE-2742](mathematics/fixed-map/registration_trace_2742.md) | A single native frame and arbitrarily small fixed fractional raw phase-clock prefix identify full weak law | proved |
+| [BGS-TRACE-2741](mathematics/fixed-map/registration_trace_2741.md) | Global synchronous cyclic bead contraction and literal central-reflection first-clock drift | proved |
+| [BGS-TRACE-2740](mathematics/fixed-map/registration_trace_2740.md) | Full actual physical trace moving first-arrival cone and sparse short-flight absolute deletion | proved |
+| [BGS-TRACE-2739](mathematics/fixed-map/registration_trace_2739.md) | Actual full zero-twist form-factor measure from one frozen scalar-seed physical position-phase port | proved |
+| [BGS-TRACE-2738](mathematics/fixed-map/registration_trace_2738.md) | Actual rank escape from all simple irreducible compact normalizers in a polynomial tangent window | proved |
+| [BGS-TRACE-2737](mathematics/fixed-map/registration_trace_2737.md) | Near-full-clock actual rank flux excludes all common projective antiunitary normalizers | proved |
+| [BGS-TRACE-2736](mathematics/fixed-map/registration_trace_2736.md) | Actual bounded-degree rational Schur normalizers have amplified native Bott rank loss | proved |
 | [BGS-TRACE-2735](mathematics/fixed-map/registration_trace_2735.md) | Global cross-chart class transform for matched open long flights | proved |
 | [BGS-TRACE-2734](mathematics/fixed-map/registration_trace_2734.md) | Thin-cell exterior resummation with a strict parity seam | proved |
 | [BGS-TRACE-2733](mathematics/fixed-map/registration_trace_2733.md) | Three exact diagonal rectangle responses for all free durations | proved |
-| [BGS-TRACE-2732](mathematics/fixed-map/registration_trace_2732.md) | Complete matched-spectator convolution in individual unmatched excess profiles | proved |
-| [BGS-TRACE-2731](mathematics/fixed-map/registration_trace_2731.md) | Literal local quantum exchange with a common finite-cylinder endpoint density | proved |
-| [BGS-TRACE-2730](mathematics/fixed-map/registration_trace_2730.md) | Variable-duration hooks and triangular compensation on a balanced primitive library | proved |
-| [BGS-TRACE-2729](mathematics/fixed-map/registration_trace_2729.md) | Beta–Schur resummation of complete mesochart balanced partners | proved |
-| [BGS-TRACE-2728](mathematics/fixed-map/registration_trace_2728.md) | Return-free mesocharts and the once-counted positive three-source complement | proved |
-| [BGS-TRACE-2727](mathematics/fixed-map/registration_trace_2727.md) | Ergodic full microscopic Lévy outputs retrospectively identify the original law at any bounded time | proved |
-| [BGS-TRACE-2726](mathematics/fixed-map/registration_trace_2726.md) | Complete positive Lévy generator-core stationarity characterizes the same-density Sine2 mixture | proved |
-| [BGS-TRACE-2725](mathematics/fixed-map/registration_trace_2725.md) | Uniform actual symmetric small-phase Lévy graph norm for complete signed ratios on the regular realization | proved |
-| [BGS-TRACE-2724](mathematics/fixed-map/registration_trace_2724.md) | Regular exact-count finite realization with arbitrary canonical exponential moments and global signed-ratio UI | proved |
-| [BGS-TRACE-2723](mathematics/fixed-map/registration_trace_2723.md) | Scalar Sine positive ratios force canonical component density and all exponential Hilbert-field moments | proved |
-| [BGS-TRACE-2722](mathematics/fixed-map/registration_trace_2722.md) | Actual all-rational-return selected matched plateau and full spatial signed compensation law | proved |
-| [BGS-TRACE-2721](mathematics/fixed-map/registration_trace_2721.md) | Exact actual canonical charge-resolved signed pair decomposition and rational-return conductor calibration | proved |
-| [BGS-TRACE-2720](mathematics/fixed-map/registration_trace_2720.md) | Actual positive diagonal uniformity on all polynomial torsion quotients and exact 41-adic same-orbit arithmetic echoes | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

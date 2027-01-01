@@ -1,5 +1,24 @@
 # Claim ledger
 
+## 2027-01-01: actual rank flux, full physical return measurements, and general structural rigidity
+
+- **BGS-TRACE-2736**: proved at stated scope. Actual bounded-degree rational Schur normalizers have amplified native Bott rank loss. [Scope and sources](../mathematics/fixed-map/registration_trace_2736.md).
+- **BGS-TRACE-2737**: proved at stated scope. Near-full-clock actual rank flux excludes all common projective antiunitary normalizers. [Scope and sources](../mathematics/fixed-map/registration_trace_2737.md).
+- **BGS-TRACE-2738**: proved at stated scope. Actual rank escape from all simple irreducible compact normalizers in a polynomial tangent window. [Scope and sources](../mathematics/fixed-map/registration_trace_2738.md).
+- **BGS-TRACE-2739**: proved at stated scope. Actual full zero-twist form-factor measure from one frozen scalar-seed physical position-phase port. [Scope and sources](../mathematics/fixed-map/registration_trace_2739.md).
+- **BGS-TRACE-2740**: proved at stated scope. Full actual physical trace moving first-arrival cone and sparse short-flight absolute deletion. [Scope and sources](../mathematics/fixed-map/registration_trace_2740.md).
+- **BGS-TRACE-2741**: proved at stated scope. Global synchronous cyclic bead contraction and literal central-reflection first-clock drift. [Scope and sources](../mathematics/fixed-map/registration_trace_2741.md).
+- **BGS-TRACE-2742**: proved at stated scope. A single native frame and arbitrarily small fixed fractional raw phase-clock prefix identify full weak law. [Scope and sources](../mathematics/fixed-map/registration_trace_2742.md).
+- **BGS-TRACE-2743**: proved at stated scope. Exact finite Haar physical first-return probability and actual literal first-33 fold deficit. [Scope and sources](../mathematics/fixed-map/registration_trace_2743.md).
+- **BGS-TRACE-2744**: proved at stated scope. One-height phaseless physical coherent return yields finite cyclic spectral inversion and weak Sine criterion. [Scope and sources](../mathematics/fixed-map/registration_trace_2744.md).
+- **BGS-TRACE-2745**: proved at stated scope. Literal single monitored first-detection clock has strict Haar discrepancy through native level 33. [Scope and sources](../mathematics/fixed-map/registration_trace_2745.md).
+- **BGS-TRACE-2746**: proved at stated scope. One positive sub-half-Heisenberg budget recovers an unknown filled Fermi sea in occupation mixtures. [Scope and sources](../mathematics/fixed-map/registration_trace_2746.md).
+- **BGS-TRACE-2747**: proved at stated scope. Literal finite native windows separate from stationary mixtures of negatively associated competitors. [Scope and sources](../mathematics/fixed-map/registration_trace_2747.md).
+- **BGS-TRACE-2748**: proved at stated scope. Complete Fourier occupation weak-closure profiles, Poisson dust and quantized infrared ramp. [Scope and sources](../mathematics/fixed-map/registration_trace_2748.md).
+
+The untouched original unheated Sine2 and full zero-twist J2 remain open. No finite-width or structural-model result is promoted to the native asymptotic law.
+
+
 ## 2027-01-01: immutable reserved relay and corrected source edges
 
 - **BGS-TRACE-2728**: proved at stated scope; independent written analytic review. Return-free mesocharts and the once-counted positive three-source complement. [Scope and sources](../mathematics/fixed-map/registration_trace_2728.md).
