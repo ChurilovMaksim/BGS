@@ -1,0 +1,8 @@
+# 10:31 EKB: independent single-phase theorem and new parity separation
+
+Exact dual 4333f5d4 and one-phase full uniqueness a914a531 independently audited analytic PASS by root and horizontal agent; finite checks 12708 exact character products, 64 Cauchy gauge, 400 rank-one derivative, 240 Huber. Statement: any realizable stationary density-one weak subsequential unitary spectral law invariant under one fixed nontrivial beta=2 Haar rank-one reflection has Sine2 law. This is general, narrower than the general beta bead invariant-measure question. Native BGS still requires actual density-one and stationarity at one phase; pair UI for J2 separately.
+
+Generic actual finite-p anisotropy yields even and odd chiral dimensions (N²±1)/2; both parity sectors have quadratically many derivative-energy modes at N^-1+η polylog (not exp-thin and no signed difference conclusion). Exact primitive stable comparison with same-size O(1/N) curvature and nonzero anchor square trace has signed real and chiral heat ≥cN at proportional N, but signed exp-thin angle count 1. This separates coarse heat from desired true signed alignment; native clock not modeled.
+
+The same comparison has exponentially small Dolbeault eigenvalues in a positive-density set of signed sectors, so signed chiral heat stays ≥cN through exp(cN/2); no replacement by its one-dimensional chiral index even at exp(polylog N) without metric control.
+Sparse projection overlap and triangle internal holonomy localization are conditional routes to normalized rank-one exposure; actual access open. Previous raw 95b9a642, main fa83288b. Hilbert exact reconstruction 2658–2677 local in progress. No closure BGS/Half/J2.
