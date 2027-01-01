@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/cc682add259f/neumann_20270101/native_noncommon/noncommon/verify_noncommon_wiener_pressure.py", line 51, in <module>
+    ck('exact weighted Gibbs loop product lower bound including partial last block',2**blocks*W>=3**sum(lengths) and sum(lengths)+blocks*3*L==m)
+  File "/workspace/scratch/cc682add259f/neumann_20270101/native_noncommon/noncommon/verify_noncommon_wiener_pressure.py", line 10, in ck
+    if not b: raise ArithmeticError(s)
+              ^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: exact weighted Gibbs loop product lower bound including partial last block

@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/cc682add259f/neumann_20270101/native_noncommon/touring/verify_sticky_and_syndetic_phase_reserves.py", line 107, in <module>
+    ck('exact Bernoulli expected sums and both variances',mass==mu and (sr,si)==((mu if M=='signed' else sx),sy) and vr==vs==sum(p*(1-p)*w*w for p,w in zip(probs,weights)) and vs<=max(weights)*mu)
+  File "/workspace/scratch/cc682add259f/neumann_20270101/native_noncommon/touring/verify_sticky_and_syndetic_phase_reserves.py", line 13, in ck
+    if not b: raise ArithmeticError(k)
+              ^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: exact Bernoulli expected sums and both variances

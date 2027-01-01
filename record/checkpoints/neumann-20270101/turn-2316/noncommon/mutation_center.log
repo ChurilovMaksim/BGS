@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/cc682add259f/neumann_20270101/native_noncommon/noncommon/verify_noncommon_wiener_pressure.py", line 27, in <module>
+    if M=='center':ck('Parseval is not a pointwise small-cap bound',np.max(np.abs(tot))**2<=(abs(tot)**2).mean())
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/cc682add259f/neumann_20270101/native_noncommon/noncommon/verify_noncommon_wiener_pressure.py", line 10, in ck
+    if not b: raise ArithmeticError(s)
+              ^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: Parseval is not a pointwise small-cap bound

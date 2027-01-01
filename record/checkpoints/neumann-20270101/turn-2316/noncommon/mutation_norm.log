@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/cc682add259f/neumann_20270101/native_noncommon/noncommon/verify_noncommon_wiener_pressure.py", line 95, in <module>
+    ck('Fejer-square cone minorant true mean angular cost',diff==F(1,l) and (diff/norm if M!='norm' else norm/diff)<=F(2,l*l))
+  File "/workspace/scratch/cc682add259f/neumann_20270101/native_noncommon/noncommon/verify_noncommon_wiener_pressure.py", line 10, in ck
+    if not b: raise ArithmeticError(s)
+              ^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: Fejer-square cone minorant true mean angular cost

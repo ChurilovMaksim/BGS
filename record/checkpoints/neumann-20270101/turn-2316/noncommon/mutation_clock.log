@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/cc682add259f/neumann_20270101/native_noncommon/noncommon/verify_noncommon_wiener_pressure.py", line 44, in <module>
+    ck('X maximum cyclic gap includes nondivisible tail',max(gaps)<=2*L)
+  File "/workspace/scratch/cc682add259f/neumann_20270101/native_noncommon/noncommon/verify_noncommon_wiener_pressure.py", line 10, in ck
+    if not b: raise ArithmeticError(s)
+              ^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: X maximum cyclic gap includes nondivisible tail

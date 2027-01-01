@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/cc682add259f/neumann_20270101/native_noncommon/noncommon/verify_noncommon_wiener_pressure.py", line 18, in <module>
+    ck('finite Fourier-positive autocorrelation and exact normalization',np.max(abs(hat.imag))<2e-14 and min(hat.real.flat)>-2e-14 and abs(np.abs(hat).sum()-1)<2e-14)
+  File "/workspace/scratch/cc682add259f/neumann_20270101/native_noncommon/noncommon/verify_noncommon_wiener_pressure.py", line 10, in ck
+    if not b: raise ArithmeticError(s)
+              ^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: finite Fourier-positive autocorrelation and exact normalization

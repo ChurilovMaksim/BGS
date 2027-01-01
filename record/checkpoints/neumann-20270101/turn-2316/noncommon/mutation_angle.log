@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/cc682add259f/neumann_20270101/native_noncommon/noncommon/verify_noncommon_wiener_pressure.py", line 91, in <module>
+    ck('exact directed narrow-cone reflection collinear and norm preserving',re*re+im*im==1 and z2[1]==im and z2[0]-re>=F(3,2))
+  File "/workspace/scratch/cc682add259f/neumann_20270101/native_noncommon/noncommon/verify_noncommon_wiener_pressure.py", line 10, in ck
+    if not b: raise ArithmeticError(s)
+              ^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: exact directed narrow-cone reflection collinear and norm preserving
