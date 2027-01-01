@@ -1,0 +1,52 @@
+{
+  "scope": "Independent exact source byte hygiene reattestation: six corrupted bar commands, no other byte change or mathematical scope change. Original exact source kept in raw packet and historical proof references. Corrected source is maintained reading adaptation only; actual parent gate required.",
+  "raw_sha256": "1dbd52d901b5b2f8adafe531351421a92b2b0aca196fc322b82bd07ea8c0c2a2",
+  "maintained_sha256": "40dacf06a6d8a0f6d2dc3d91a6be5ebc2bef281f911a6403d464fa9b0c506b91",
+  "raw_bytes": 18630,
+  "maintained_bytes": 18636,
+  "original_offsets": [
+    3415,
+    3430,
+    3445,
+    3998,
+    17174,
+    17192
+  ],
+  "replacements": [
+    {
+      "offset": 3415,
+      "old_context": "b'tic partner \\x08ar q_i(\\xce\\xb6)=\\xce\\xb6 '",
+      "new_literal": "\\bar"
+    },
+    {
+      "offset": 3430,
+      "old_context": "b' q_i(\\xce\\xb6)=\\xce\\xb6 \\x08ar a_i/(1\\xe2\\x88\\x92\\xce\\xb6'",
+      "new_literal": "\\bar"
+    },
+    {
+      "offset": 3445,
+      "old_context": "b' a_i/(1\\xe2\\x88\\x92\\xce\\xb6\\x08ar a_i). Exact'",
+      "new_literal": "\\bar"
+    },
+    {
+      "offset": 3998,
+      "old_context": "b'q_i(z), y_i=\\x08ar q_i(\\xce\\xb6), Re'",
+      "new_literal": "\\bar"
+    },
+    {
+      "offset": 17174,
+      "old_context": "b'y_{il}=\\xce\\xb6_l \\x08ar a_i/(1\\xe2\\x88\\x92\\xce\\xb6'",
+      "new_literal": "\\bar"
+    },
+    {
+      "offset": 17192,
+      "old_context": "b'i/(1\\xe2\\x88\\x92\\xce\\xb6_l \\x08ar a_i), form '",
+      "new_literal": "\\bar"
+    }
+  ],
+  "all_scientific_finite_and_lean_inputs_unchanged": true,
+  "early_text_control_sha256": "1a42505db00fd87b236024ac4a4552838336183bf3a8474b65c43ce47017b0d0",
+  "initial_failed_control_log_sha256": "616a40df332f03ce4ba9f380b33d3604711b03c9e317138db6495871e9b02bc0",
+  "initial_failed_pdf_log_sha256": "3e24d679a041a0f2e74fdaf65a3d0c55237e26d083bf8e2d42c2f733b7520cc0",
+  "same_frozen_raw_map": true
+}

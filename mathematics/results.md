@@ -2167,7 +2167,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2623 registered claims: 2552 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2635 registered claims: 2564 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -2334,7 +2334,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (2513 claims)
+### TRACE family (2525 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -4851,5 +4851,17 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2713` | **PROVED** | One genuine independent rank-one reflection is retrospective for weak Sine₂ at every phase, including central phase and mixtures |
 | `BGS-TRACE-2714` | **PROVED** | Any fixed Haar unitary aperture is retrospective for weak Sine₂; true common-origin Gram–Schmidt comparison |
 | `BGS-TRACE-2715` | **PROVED** | Actual unweighted fixed-aperture spectral law transport from local matrix marks, including invisible multiplicities |
+| `BGS-TRACE-2716` | **PROVED** | Exact central cyclic Jacobi rank-one Beta and Dirichlet duality for all fixed neutral ratios |
+| `BGS-TRACE-2717` | **PROVED** | Uniform all-order absolute Beta localization and compact adjusted microscopic probes |
+| `BGS-TRACE-2718` | **PROVED** | Exact literal W6 all-character collision-harmonic suppression and marked affine Wick contraction |
+| `BGS-TRACE-2719` | **PROVED** | Actual positive diagonal finite-root homoclinic Fourier compression by sparse arithmetic orbit-sum libraries |
+| `BGS-TRACE-2720` | **PROVED** | Actual positive diagonal uniformity on all polynomial torsion quotients and exact 41-adic same-orbit arithmetic echoes |
+| `BGS-TRACE-2721` | **PROVED** | Exact actual canonical charge-resolved signed pair decomposition and rational-return conductor calibration |
+| `BGS-TRACE-2722` | **PROVED** | Actual all-rational-return selected matched plateau and full spatial signed compensation law |
+| `BGS-TRACE-2723` | **PROVED** | Scalar Sine positive ratios force canonical component density and all exponential Hilbert-field moments |
+| `BGS-TRACE-2724` | **PROVED** | Regular exact-count finite realization with arbitrary canonical exponential moments and global signed-ratio UI |
+| `BGS-TRACE-2725` | **PROVED** | Uniform actual symmetric small-phase Lévy graph norm for complete signed ratios on the regular realization |
+| `BGS-TRACE-2726` | **PROVED** | Complete positive Lévy generator-core stationarity characterizes the same-density Sine2 mixture |
+| `BGS-TRACE-2727` | **PROVED** | Ergodic full microscopic Lévy outputs retrospectively identify the original law at any bounded time |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

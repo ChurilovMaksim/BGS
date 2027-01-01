@@ -258,6 +258,20 @@ HILBERT_STANDALONE_CHECKS = frozenset({
 # Keep this explicit: other top-level programs may be library fragments or heavy
 # generators and must not enter default CI solely from lexical heuristics.
 REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
+    'verify_groth_20270101_all_order_beta_absolute_localization',
+    'verify_groth_20270101_beta_graph_annular_winding_minimal_damping_independent',
+    'verify_groth_20270101_beta_graph_norm_complex_perturbations',
+    'verify_groth_20270101_central_Jacobi_Beta_neutral_ratios',
+    'verify_groth_20270101_independent_torsion_return_arithmetic',
+    'verify_groth_20270101_levy_retrospective_finite_factorization',
+    'verify_groth_20270101_literal_collision_marked_wick',
+    'verify_groth_20270101_native_all_rational_return_compensation',
+    'verify_groth_20270101_native_canonical_torsion_charge_calibration',
+    'verify_groth_20270101_native_diagonal_Fourier_compression',
+    'verify_groth_20270101_native_torsion_diagonal_Wick',
+    'verify_groth_20270101_regular_signed_symmetric_small_phase_Levy_controls',
+    'verify_groth_20270101_scalar_regular_finite_global_ui_controls',
+    'verify_groth_20270101_scalar_sine_global_pv_controls',
     'verify_groth_20270101_finite_aperture_coupling',
     'verify_groth_20270101_one_phase_retrospective_ratio_controls',
     'verify_groth_20270101_unmarked_aperture_determinant_derivative',

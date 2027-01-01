@@ -1,0 +1,64 @@
+{
+  "scope": "Exact original gzip preservation and minimal reading-copy hygiene; no scientific statement changed. Raw source bytes retained exactly, compressed archives verified and immutable checkpoint links independently fetched and exact git show bytes confirmed. No gate exceptions.",
+  "entries": [
+    {
+      "claim_id": "BGS-TRACE-2716",
+      "original_raw_sha256": "1dbd52d901b5b2f8adafe531351421a92b2b0aca196fc322b82bd07ea8c0c2a2",
+      "raw_archive_path": "raw/frozen_raw_priority_2716_2722/sources/native_covariance/general_central_Jacobi_reflection_beta_duality_for_neutral_ratios.md.gz",
+      "raw_archive_sha256": "a18f354b40d8d2e04a3c0b44927439b53e4b3ce3e5b71a996f6ef0e09b51fa42",
+      "raw_archive_bytes": 7761,
+      "decompressed_bytes": 18630,
+      "maintained_source_path": "mathematics/fixed-map/general_central_Jacobi_reflection_beta_duality_for_neutral_ratios.md",
+      "maintained_sha256": "598f877971ae7c135af127d102dcf2c2f8fb2eab26748f5add137df296900385",
+      "maintained_bytes": 18635,
+      "encoding": "gzip deterministic mtime=0 level9",
+      "scope": "Exactly six ASCII BACKSPACE followed by ar restored to literal TeX bar command, then one superfluous EOF newline removed. No other original byte or mathematical statement changed. Historical raw retained byte exact as gzip, verify decompressed SHA256.",
+      "exact_prior_bar_repair_sha256": "40dacf06a6d8a0f6d2dc3d91a6be5ebc2bef281f911a6403d464fa9b0c506b91",
+      "bar_offsets": [
+        3415,
+        3430,
+        3445,
+        3998,
+        17174,
+        17192
+      ],
+      "whitespace_delta": "one final extra newline removed from prior bar-restored copy",
+      "immutable_checkpoint": {
+        "repository": "ChurilovMaksim/BGS",
+        "branch_at_verification": "checkpoint/grothendieck-20261230-frontier-recovery",
+        "commit": "dc376b2884e5f4cac306aa034ab6a225f8f2a4fd",
+        "path": "record/checkpoints/grothendieck-20270101/turn-1310/native_covariance/general_central_Jacobi_reflection_beta_duality_for_neutral_ratios.md",
+        "url": "https://github.com/ChurilovMaksim/BGS/blob/dc376b2884e5f4cac306aa034ab6a225f8f2a4fd/record/checkpoints/grothendieck-20270101/turn-1310/native_covariance/general_central_Jacobi_reflection_beta_duality_for_neutral_ratios.md",
+        "exact_git_show_sha256": "1dbd52d901b5b2f8adafe531351421a92b2b0aca196fc322b82bd07ea8c0c2a2"
+      }
+    },
+    {
+      "claim_id": "BGS-TRACE-2726",
+      "original_raw_sha256": "b323f79d72d04d7d23fce9e4712e656b9706b4b4df2b99190dce85d4229dd955",
+      "raw_archive_path": "raw/frozen_raw_priority_2723_2730/sources/micro_universality/general_full_levy_generator_stationarity_via_beta_graph_norm_closure.md.gz",
+      "raw_archive_sha256": "56f55999ee39fb164a80d5976fcae14beb6280465366414d91c6054f24cf9828",
+      "raw_archive_bytes": 12600,
+      "decompressed_bytes": 32743,
+      "maintained_source_path": "mathematics/fixed-map/general_full_levy_generator_stationarity_via_beta_graph_norm_closure.md",
+      "maintained_sha256": "7a0e285d8fdc0719b4130cf52cafa6a0058285e326c98ad0d2fbe09f1810ff86",
+      "maintained_bytes": 32742,
+      "encoding": "gzip deterministic mtime=0 level9",
+      "scope": "Exactly one trailing ASCII space at line 124 removed, no other byte or mathematical statement changed. Historical raw retained byte exact as gzip, verify decompressed SHA256.",
+      "whitespace_delta": "one trailing ASCII space on line 124 only",
+      "immutable_checkpoint": {
+        "repository": "ChurilovMaksim/BGS",
+        "branch_at_verification": "checkpoint/grothendieck-20261230-frontier-recovery",
+        "commit": "dcf18164e0e2384669afe5d4af8710a2002429a1",
+        "path": "record/checkpoints/grothendieck-20270101/turn-1410/micro_universality/general_full_levy_generator_stationarity_via_beta_graph_norm_closure.md",
+        "url": "https://github.com/ChurilovMaksim/BGS/blob/dcf18164e0e2384669afe5d4af8710a2002429a1/record/checkpoints/grothendieck-20270101/turn-1410/micro_universality/general_full_levy_generator_stationarity_via_beta_graph_norm_closure.md",
+        "exact_git_show_sha256": "b323f79d72d04d7d23fce9e4712e656b9706b4b4df2b99190dce85d4229dd955"
+      }
+    }
+  ],
+  "prior_bar_peer_sha256": "da344aa7f0a720631840c38164bbbb463f85a54791b23a4bb0531754a5735d47",
+  "final_independent_peer_sha256": "1aa84082529f34ad79197b0c79b854e06b39b9a77b69aa6c9bfd85e33f986c69",
+  "verifier_and_lean_staged_hashes_unchanged": true,
+  "checkpoint_tip_at_verification": "9e6bf806c6f5d9be02bc07f3613833dc0fdf1e4e",
+  "first_staged_whitespace_failure_sha256": "42bc1bbf4ab0cac24746b2934541758e8568c409e258828d0ebd4fc5859f0934",
+  "repository_governance": "AGENTS.md evidence requires dated results with hashes, commands and scope; existing evidence/executions/20261020/repository-reconciliation/workspace.json.gz and original master.part*.gz are precedents. Scientific evidence links require existing files, not literal Markdown; exact gzip raw source avoids adding historical whitespace to maintained tracked text while original accessible in exact immutable checkpoint."
+}
