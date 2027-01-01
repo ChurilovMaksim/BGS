@@ -1,0 +1,32 @@
+# Sharp finite higher-order count ceiling under one microscopic Abel width, even in the weak-Sine + pair-selected class
+
+**Imported obstruction and simplified upper proof.** Exact BGS-publications snapshot 2ea30e24d7c2795061d1abf4c785f4fce9c734a5, article 24a (attachment 17a) `papers/24a-green-characterization-circular-gibbs/paper.pdf`, blob e9e35704fecbc78d3b0a8b05d5403c11d00f47cc, SHA256 9844763386601689d14493ec001e2c7c2f2090d63df5d9693b37394989b93d0e, Theorem 19.1 pp56–60, Lemmas 19.2–19.3. Main TRACE2412 already proves one-width L_N(a_0)=N^−1Σ_{m≥1}e^(−a_0m/N)|p_m|²/m=O(1) implies local quadratic-log count bounds and hyperuniformity; the missing explicit higher-order ceiling and sharp scaling are supplied below. The simpler maximal-count upper proof uses the existing TRACE2412 local moment bound at length 2R (rather than the publication's rank-remainder Green energy). This has no role in proving native weak Sine₂; it specifies the exact limitation of the stronger one-width-plus-single-phase theorem: pair UI and canonical J₂, not arbitrary prelimit higher factorial convergence.
+
+## 1. Sharp universal finite ceiling from maintained count-log bound
+
+For N periodic labels unfolded at one uniform origin, possibly multiple, define C_R(s) the count in [s,s+R] (use half-open endpoints if desired) and K_(N,R)=sup_s C_R(s). For fixed R>0 and N>4R, choose a length-R window attaining K, with all labels counted; for all starts s in a length-R interval of shifts the corresponding length-2R window contains the entire chosen R-window, except endpoints of zero origin measure. This also follows by approximating the supremum if needed. Since TRACE2412 gives E C_(2R)^2 log(2+C_(2R))≤C_(2R) under L_N(a_0) bounded, the event of origin interval length R/N gives
+
+    K_(N,R)^2 log(2+K_(N,R)) ≤ C_R N.
+
+Thus K_(N,R)≤C_R√[N/log(2+N)] for all sufficiently large N: either K≤N^(1/4) already or log(2+K)≥(1/4)log N. For every fixed integer j≥3 the function u^(j−2)/log(2+u) is increasing for u≥1 (its derivative sign is (j−2)log(2+u)−u/(2+u)>0). For integer counts use
+
+    E C_R^j ≤ [K^(j−2)/log(2+K)] E C_R² log(2+C_R)
+            ≤ C_(R,j) N^((j−2)/2)/(log(2+N))^(j/2).
+
+The bound holds for every finite array, with multiple labels allowed, independently of any microscopic weak law or stationarity residual. This is the 24a Theorem 19.1 ceiling. It does not imply uniform higher count moments even when the weak limit is pure Sine₂.
+
+## 2. Optimal scaling inside the selected weak-Sine class
+
+There exist simple deterministic reference spectra X_N along all large odd N with bounded L_N(a_0), weak unit Sine₂ local law and convergence of every fixed-order compact factorial measure. They can be chosen with at most C log(2+N) labels in each unit window. For completeness use CUE as a **construction of nonnative references**: its unfolded projection kernel has diagonal one, and factorial densities bounded by one via the Gram determinant. At a fixed macro root the local kernel converges to sine, and at two distinct fixed macro roots the off-diagonal blocks of their compact windows tend uniformly to zero by the finite geometric-sum kernel. Dominated covariance integration gives convergence in probability of spatial averages of every fixed compact factorial test to its sine value (bounded by count moments of twice the tested order), and analogously for bounded local Laplace probes. The count cap follows from union bound over N integer-start length-two windows: P(C≥k)≤2^k/k!, by the factorial moment bound. For k=⌈C log(N+2)⌉ this probability times N tends to zero. Haar power-trace identity E|Tr U^m|²=min(m,N) gives E L_N(a_0)≤C_(a_0), uniformly, by summing m≤N and m>N. Markov at a fixed sufficiently large constant has probability ≥3/4 of the energy bound; intersect with finitely many of the other high-probability conditions and choose a deterministic array, with a diagonal increasing list of tests. These arrays exist for every large odd N and are not assumed to describe the actual BGS pin.
+
+Take k_N=⌊√[N/log(2+N)]⌋ and a cyclic block of k_N consecutive labels of span at most k_N−1, which exists because the mean cyclic span of k_N−1 consecutive gaps is k_N−1. Move them to distinct sites in a fixed interval of length ≤R/2 based at its first label; avoid the finitely many remaining labels. The resulting simple Y_N has total motion O(k_N²), so for a fixed origin window the expected absolute count change is at most O(k_N²/N)=o(1): for each moved label the mean interval indicator difference is at most twice its unfolded motion divided by N. Thus the original and new weak laws have the same unit Sine₂ limit. Moreover the physical power trace differences obey
+
+    |p_m(Y_N)−p_m(X_N)| ≤ C min(k_N,m k_N²/N).
+
+This follows from either summing chord differences ≤2 per moved label or summing the lifted motion times 2πm/N, and it ignores arbitrary small final gaps. Split the exact squared difference Abel sum H_(N,a)=N^−1Σ_{m≥1}e^(−am/N)|p_m(Y_N)−p_m(X_N)|²/m at m=N/k_N and m=N. The first range contributes O(k_N²/N) by summing m; the second O(k_N² log(2+k_N)/N) by the harmonic sum; and the terminal exponential tail O_a(k_N²/N). Thus H_(N,a)≤C_a k_N² log(2+k_N)/N=O(1) for every fixed a>0; triangle in the Abel Hilbert norm shows L_N(Y_N;a_0)=O(1). Uniform square-log moment UI and complete ordinary two-point convergence to Sine₂ follow already from maintained TRACE2412. If desired the weak unit Sine₂ plus energy implies the bounded fixed and growing window Gibbs residuals as in the pinned publication 24a Theorems8.1–8.2,17.1 (the proof of Th19.1 invokes those results; the sharp weak-Sine+energy+pair example just proved does not require the converse Gibbs theorem).
+
+For origin starts in a set of length at least R/2 the whole compressed cluster lies in its R-window, hence
+
+    E C_R^j ≥ (R/2N) k_N^j ≍_(R,j) N^((j−2)/2)/(log(2+N))^(j/2),
+
+and the same asymptotic lower bound holds for the ordered falling factorial (C_R)_j at each fixed j≥3. This attains the upper ceiling order at each fixed R and j on these simple weak Sine and square-pair-selected arrays. It is not a counterexample to the native theorem, nor does the arbitrary reference construction preserve the literal native exact prefix. In particular a conditional proof of native weak Sine plus one-width cap already supplies everything needed for J₂, while a future requirement of all raw unbounded higher factorial limits would genuinely need more input.

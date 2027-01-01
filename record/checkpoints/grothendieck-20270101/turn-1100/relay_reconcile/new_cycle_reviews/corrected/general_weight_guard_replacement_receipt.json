@@ -1,0 +1,20 @@
+{
+  "scope": "transparent optimizer-only replacement; original finite proof body byte-for-byte unchanged",
+  "original_source_sha256": "5655a9f44178e348b1c207da8701052682204cdf7e2ab1b42cb931eba0a0e09a",
+  "replacement_source_sha256": "8ded07f88653fe81ffaa52e951b9a9e684b49f58615f4b5af2d54a5faf686942",
+  "replay_sha256": "c478db096d8c6819a54981be92f0b9fd969f28985b16f78fab04140f73586ee4",
+  "original_replay_sha256": "c478db096d8c6819a54981be92f0b9fd969f28985b16f78fab04140f73586ee4",
+  "byte_identical_replay": true,
+  "optimizer_refusals": [
+    {
+      "mode": "-O",
+      "exit": 1,
+      "stderr_sha256": "1dff20ac7e55cca76ff920e74c78ed47492683e0fa91b72d57a5f43c6aef8b51"
+    },
+    {
+      "mode": "-OO",
+      "exit": 1,
+      "stderr_sha256": "1dff20ac7e55cca76ff920e74c78ed47492683e0fa91b72d57a5f43c6aef8b51"
+    }
+  ]
+}

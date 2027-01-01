@@ -1,0 +1,70 @@
+{
+  "ceiling_cases": [
+    {
+      "Abel_difference_truncated": 0.35244765566474334,
+      "N": 1001,
+      "k": 12,
+      "max_count_log_normalized": 0.37964461085374346,
+      "scaled_cubic_lower": 0.991243767846227
+    },
+    {
+      "Abel_difference_truncated": 0.3552323837347766,
+      "N": 5001,
+      "k": 24,
+      "max_count_log_normalized": 0.37525766964614554,
+      "scaled_cubic_lower": 0.9717153575144316
+    },
+    {
+      "Abel_difference_truncated": 0.3437434715123353,
+      "N": 10001,
+      "k": 32,
+      "max_count_log_normalized": 0.361063211399555,
+      "scaled_cubic_lower": 0.9158398347337483
+    },
+    {
+      "Abel_difference_truncated": 0.35462340151212984,
+      "N": 20001,
+      "k": 44,
+      "max_count_log_normalized": 0.3705939574822703,
+      "scaled_cubic_lower": 0.938582755776382
+    }
+  ],
+  "detector_cases": [
+    {
+      "K": 12,
+      "M": 8,
+      "N": 8009,
+      "band_difference": 0.682062904941889,
+      "determinant_error": 0.0,
+      "finite_detector_error": 1.3211653993039363e-14,
+      "min_gap": 3.999999989900971e-05,
+      "padding_delta": -0.00012626987142327906,
+      "short_trace_error": 7.033593641849997e-14
+    },
+    {
+      "K": 14,
+      "M": 12,
+      "N": 18001,
+      "band_difference": 0.625137042401443,
+      "determinant_error": 0.0,
+      "finite_detector_error": 2.55351295663786e-14,
+      "min_gap": 3.33333300659433e-05,
+      "padding_delta": -0.0013610183484725757,
+      "short_trace_error": 6.61081645103266e-14
+    },
+    {
+      "K": 16,
+      "M": 16,
+      "N": 30011,
+      "band_difference": 0.6523044631043875,
+      "determinant_error": 0.0,
+      "finite_detector_error": 2.1094237467877974e-15,
+      "min_gap": 2.857142681023106e-05,
+      "padding_delta": -0.0012109085779022921,
+      "short_trace_error": 1.9635825121142346e-13
+    }
+  ],
+  "limiting_cloud_band_difference": 0.7895748769255713,
+  "scope": "finite real arrays, exact-prefix residual and detector numerical equality, not analytic or native results",
+  "status": "PASS"
+}
