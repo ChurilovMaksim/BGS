@@ -1,0 +1,32 @@
+# Second provisional full-source chapter: admission and registry plan (local only)
+
+## Exact scope and preservation
+
+Eight raw theorem sources, all independently reviewed at stated scopes, are reproduced in full. Source bytes were copied from the exact locally preserved checkpoint paths, independently SHA-256 verified; the managing root already verified every remote file in checkpoints 2324 (c7e4c5e1c4a7a22750a2c488eb045f0fd1fbd2d5), 2331 (ab4fccecf07a6c457217eef27c9470daf763af92), and 2335 (4bcf88ea4089afb25beee4aba26d0e7d4ebf4251). Each rendered subsection links to that exact source and retains the full SHA-256. No numerical TRACE IDs are allocated or reserved here. No main/draft write, protection change, promotion or registration. No scientific theorem is represented as already admitted.
+
+Important provenance distinction: exact main fd8671b0 (#726) already contains the proved-at-stated-scope all-beta stationary bead law TRACE2695, including its registration and consolidated proof a28293850721c3859579d3a1f3fdefbf41680f8129bd46bb717761126ea4930d. Its use by the 9ee sign proof is legitimate at the precise stated hypotheses. PR #727 remains draft; these eight new Neumann theorem sources are raw unregistered candidates. The earlier overly conservative receipt describing TRACE2695 as draft is superseded ONLY for provenance by relay-audit/SIGN9EE_PROVENANCE_ADDENDUM.sha256; no prior proof or verifier changed.
+
+The exact eight new sources and the gate results:
+
+- MOVING-NONCOMMON fa25b99c: author 7,774, independent 21,690, Lean 8, post-adverse guarded. True selected arbitrary slow no-common track and moving proper hit/miss word with full pressure; not fraction-one nor full W6.
+- HARD-RECORD-TV 5401763a: author 209,454, independent 175,460, Lean 10, true maximal-run Boolean and geometry guards. Post-pushforward signed TV, not absolute root TV; hard bulk vs exponentially smaller full-rate shore.
+- ATOM-MAJORIZATION ff14ebd8: author 1,927, independent 2,239, Lean 10. Genuine continuum positive atom bound and strict positive-c Gamma deficit; no general zero atom exclusion.
+- RETURN-LINE 38730753: author 4,599, independent 18,497, Lean 10. True annealed finite n<=33 first-return line plus actual shrinking-coupling arithmetic law and relative AC. Minor citation erratum arXiv:1501.05160 Thm 1.2 Eq(1.1), not Thm1.1; diplomatic exact source preserved with scope-note correction.
+- ZERO-COHERENT-ORDER 642bd09c: author 27,216, independent 12,604, Lean 12. Actual zero atom detects density/gauge; exact all-order CUE coherent clock and genuine good-port derivative law; finite all-port delay bound on n<=33 only.
+- PASSIVE-SIGN 9ee02c33: author 13,141, independent 11,553, Lean 10. Full-path sign symmetry plus distinct-site speed saturation or homogeneous nonempty multiplicities; invokes already maintained exact stationary bead uniqueness TRACE2695, does not prove those native premises.
+- IRRED-TANGENT ed981d64: author 7,406, independent 3,257, Lean 14. Actual compact irreducible exact Lie tangent; arithmetic localizers and associative lift; no arbitrary diffuse near-Lie model.
+- CARTAN-STABILITY f97e3516: author 1,876, independent 1,566, Lean 19. Uniform Cartan inverse plus native simple type-A exact tangent even arbitrary reducible physical representation; no generic diffuse rank.
+
+All Lean assertions are explicitly finite kernels of these analytic arguments, not machine proofs of all continuous theorems. Acceptance must not treat a low-level finite check as a substitute for the analytic and independent counterexample audits.
+
+## Reversibility and prerequisites
+
+1. Reconcile current main and every predecessor branch with exact protection, approvals and verified head; do not promote #727, #729 or later stack against a stale base or bypass an action-review decision. Numeric IDs through the prior reservations remain untouched. Re-read claims/epoch counts and all conflicting titles before deciding any new numbering.
+2. Use DEPENDENCY_MAP.json to admit or bind prerequisite raw sources before dependent claims. In particular ce202246 noncommon predecessor, 8ebf2209 one-port, 63e45eb4 frozen port, 4a31cb40 compression, a2b2cc4e broadband, e70ce84c actual normalizer law, 255c68e6 tensor proof AND mandatory 36b482d6 scope correction are separate exact raw antecedents, not silently promoted by this chapter. The recovered Dirac full-dimension normalizer proof is a distinct prerequisite. Maintained exact sources are pinned by the base tree.
+3. Register each independently proven claim at its actual corrected scope with proof source, verifier, frozen author and independent logs, negative controls, finite-only Lean, source provenance and exact prerequisites. Preserve existing claim IDs/old file hashes and old CI checks. Add the entire chapter proof text, not a short summary, to the governed continuing manuscript after prior-resolution ordering.
+4. Regenerate all existing registries, external dependencies, trace ledger, proof catalog, evidence and Lean mappings, consolidated master, hosted PDF and numerical admission invocations with the repository's existing mechanisms. Remeasure the formula/token and source counts from these exact eight originals; do not replace previously frozen checks. Use both author and independently written checks and both strict optimized modes or explicit skip guards as appropriate. Require unchanged verified candidate tree and exact mandatory checks before ordinary promotion. If a separate mandated approval is still blocked, preserve candidate and report approval, do not bypass.
+5. The local rendered chapter follows the same exact-style Pandoc dialect and diplomatic fallback as the previous audited provisional chapter; all 1,040 explicit formulas (986 inline, 54 display), 24 raw indented formula blocks and 561 plain literal math tokens preserve ordered source content. Three clean standalone pdflatex passes and PDF word-boundary checks cover all 32 pages. Contact sheets checked visually. This is not a full master hosted CI run and does not authorize promotion.
+
+## Excluded state
+
+Other newly preserved submissions not among these eight are intentionally excluded until their own gates and dependencies are reviewed; particularly the later soft-table packet is not included by association. No new proof of native fixed-strength cold Sine2, Half, J2, literal minus4/3, unrestricted signed W6 or unrestricted generic paired-rank conclusion. The current scientific targets remain open.
