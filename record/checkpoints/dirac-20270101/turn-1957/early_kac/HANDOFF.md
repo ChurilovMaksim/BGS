@@ -1,0 +1,15 @@
+# Early Kac research wave: January 1
+
+Final scoped results and conditional handoff; no canonical scalar or full weak Sine₂ closure.
+
+- `packet/literal_single_clock_detection_atom_through_33.md`: `f34739d4757e870889bc4a7eb3ce4670a4c426b9498ec363b116b426d3502fd8`
+- `packet/native_all_clock_coherent_return_laurent_independence.md`: `68d5f83305f199021fa2849533ab383eaa1be6b8784b4d992ae4e7ee64aabce2`
+- `packet/native_canonical_diameter_all_cycle_fixed_fraction_signed_compensation.md`: `d70a8314b0d90b19c290e0f2b2ba1d633415d4747d269f4bec87e5aced419f69`
+- `packet/native_smoothed_diameter_local_defects_polylog_fixed_radius.md`: `0d9c4387813f90efac648fe492f2b43c99e44a2505f3b70326a9087e97383a70`
+- `packet/one_height_phaseless_physical_schur_clark_inverse.md`: `23714bc085c1ef22f2ede09d780a711c5cfae0d8161c9fa92576f884e8b2b405`
+- `packet/one_port_exact_haar_echo_and_native_fold_deficit.md`: `877e39b30a60e39cc9e5b8346166e6314ddfa1d0104a5ba5bcc3ec0c4bf94149`
+- `packet/one_unperturbed_step_radial_numerical_shadow_native_necklace.md`: `f850a4dfa33ca0ba0c54036e9e1c8bac6c6576d17b1e53f19d0332b0788b8a55`
+- `packet/signed_native_radial_transposition_uniform_macro_exit.md`: `37c10e876a09d6cd1a3e217fa9b12923a2cdc1349c69f99c88b8edb49d017a4a`
+- `packet/signed_rough_chart_gram_bounded_commutator.md`: `fd63e9f8b4e62d01d56902232612a43e917287797cd9ecfbb096a6c83fd27bd0`
+- `packet/smoothed_diameter_logarithmic_tracks_parameter_upgrade.md`: `f9ab74b3bb18baf90df522411192eac4b93eab5a9b6b925bccf79dbe9574ea9c`
+- `packet/smoothed_diameter_shrinking_radius_coverage_addendum.md`: `5c22b679c58d4d21a13441e9ae8a354dae0c0a77ad37739db249f14a9b5438d8`
