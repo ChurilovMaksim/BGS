@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2656 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2748.**
-Доказано в заявленном объёме: 2585; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**2667 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2759.**
+Доказано в заявленном объёме: 2596; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,22 +128,22 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-2759](mathematics/fixed-map/registration_trace_2759.md) | Complete local closure of homogeneous colored Slater projections with Poisson dust | proved |
+| [BGS-TRACE-2758](mathematics/fixed-map/registration_trace_2758.md) | Matrix Fourier fermion half-Heisenberg budget enforces internal-channel collapse | proved |
+| [BGS-TRACE-2757](mathematics/fixed-map/registration_trace_2757.md) | Exact sparse-arrow finite determinant exclusion and restricted uniform-coset hook support | proved |
+| [BGS-TRACE-2756](mathematics/fixed-map/registration_trace_2756.md) | Actual stationary intensity has seventy nonconstant eigenmodes at scale 1/N | proved |
+| [BGS-TRACE-2755](mathematics/fixed-map/registration_trace_2755.md) | Actual amplified flux excludes all irreducible semisimple compact models in polynomial tangent-rank window | proved |
+| [BGS-TRACE-2754](mathematics/fixed-map/registration_trace_2754.md) | Complete actual pair gap Hermitian Cayley pencil and conditioning-free full signed-clock rank stability | proved |
+| [BGS-TRACE-2753](mathematics/fixed-map/registration_trace_2753.md) | Exact actual physical coincidence scattering discriminant and stationary inverse delay | proved |
+| [BGS-TRACE-2752](mathematics/fixed-map/registration_trace_2752.md) | Actual stationary intensity upper singular-rank distribution and flat full-rank obstruction | proved |
+| [BGS-TRACE-2751](mathematics/fixed-map/registration_trace_2751.md) | Full actual physical position intensity rank and lossless cyclic coincidence scattering | proved |
+| [BGS-TRACE-2750](mathematics/fixed-map/registration_trace_2750.md) | All-order coherent matrix echo clock Hardy and Dirichlet orthogonality with exact cyclic degree | proved |
+| [BGS-TRACE-2749](mathematics/fixed-map/registration_trace_2749.md) | Sharp matrix logarithm conservation and arbitrary-rank first-return trace excision | proved |
 | [BGS-TRACE-2748](mathematics/fixed-map/registration_trace_2748.md) | Complete Fourier occupation weak-closure profiles, Poisson dust and quantized infrared ramp | proved |
 | [BGS-TRACE-2747](mathematics/fixed-map/registration_trace_2747.md) | Literal finite native windows separate from stationary mixtures of negatively associated competitors | proved |
 | [BGS-TRACE-2746](mathematics/fixed-map/registration_trace_2746.md) | One positive sub-half-Heisenberg budget recovers an unknown filled Fermi sea in occupation mixtures | proved |
 | [BGS-TRACE-2745](mathematics/fixed-map/registration_trace_2745.md) | Literal single monitored first-detection clock has strict Haar discrepancy through native level 33 | proved |
 | [BGS-TRACE-2744](mathematics/fixed-map/registration_trace_2744.md) | One-height phaseless physical coherent return yields finite cyclic spectral inversion and weak Sine criterion | proved |
-| [BGS-TRACE-2743](mathematics/fixed-map/registration_trace_2743.md) | Exact finite Haar physical first-return probability and actual literal first-33 fold deficit | proved |
-| [BGS-TRACE-2742](mathematics/fixed-map/registration_trace_2742.md) | A single native frame and arbitrarily small fixed fractional raw phase-clock prefix identify full weak law | proved |
-| [BGS-TRACE-2741](mathematics/fixed-map/registration_trace_2741.md) | Global synchronous cyclic bead contraction and literal central-reflection first-clock drift | proved |
-| [BGS-TRACE-2740](mathematics/fixed-map/registration_trace_2740.md) | Full actual physical trace moving first-arrival cone and sparse short-flight absolute deletion | proved |
-| [BGS-TRACE-2739](mathematics/fixed-map/registration_trace_2739.md) | Actual full zero-twist form-factor measure from one frozen scalar-seed physical position-phase port | proved |
-| [BGS-TRACE-2738](mathematics/fixed-map/registration_trace_2738.md) | Actual rank escape from all simple irreducible compact normalizers in a polynomial tangent window | proved |
-| [BGS-TRACE-2737](mathematics/fixed-map/registration_trace_2737.md) | Near-full-clock actual rank flux excludes all common projective antiunitary normalizers | proved |
-| [BGS-TRACE-2736](mathematics/fixed-map/registration_trace_2736.md) | Actual bounded-degree rational Schur normalizers have amplified native Bott rank loss | proved |
-| [BGS-TRACE-2735](mathematics/fixed-map/registration_trace_2735.md) | Global cross-chart class transform for matched open long flights | proved |
-| [BGS-TRACE-2734](mathematics/fixed-map/registration_trace_2734.md) | Thin-cell exterior resummation with a strict parity seam | proved |
-| [BGS-TRACE-2733](mathematics/fixed-map/registration_trace_2733.md) | Three exact diagonal rectangle responses for all free durations | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 
