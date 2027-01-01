@@ -1,0 +1,4 @@
+# Provisional full Chapter III and new mesoscopic aperture candidate
+
+Parent acffc486414566a1f30dcb37f9b54b0a9758acae; no main admission, no TRACE allocation. Six independently gated complete original signed W6 sources assembled as full-text provisional chapter, 24 pages, all 1017 ordered explicit formula ASTs and 4 diplomatic literal tokens retained, 3 clean passes, every physical page inspected. Immutable remote source readback exact; dependency map prevents reinterpretation. Earlier 8ec7/d739 withheld pending independent gates; new small-log canonical seams will follow separately. PDF SHA 77645939389f3a3a5fa2e45573fb70abe1bd9374412b8169dcbef8addb168925.
+New frozen 0c71d37b mesoscopic optical bounded scalar density census, actual joint varying-strength hard aperture corridor candidate. Author gates and peer audit underway. Not fixed-strength all-schedule proof, no microscopic Sine implication.
