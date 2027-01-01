@@ -1,0 +1,65 @@
+/workspace/scratch/2405303300ef/groth-20270101-next/relay_reconcile/new_cycle_reviews/followup_audit/new_deltas_audit/logarithmic_radial_sp_extension/FixedFractionRadialSchurHSFinite.lean:15:42: error: Tactic `decide` failed for proposition
+  1 > 1 / 2 ∧ 1 - (1 + 1 / 2) < 0
+because its `Decidable` instance
+  instDecidableAnd
+did not reduce to `isTrue` or `isFalse`.
+
+After unfolding the instances `instDecidableAnd`, `instDecidableEqBool`, `Bool.decEq`, `Int.decLt`, `Int.decNonneg`, and `Rat.instDecidableLt`, reduction got stuck at the `Decidable` instance
+  match (1 / 2).blt 1, true with
+  | false, false => isTrue ⋯
+  | false, true => isFalse ⋯
+  | true, false => isFalse ⋯
+  | true, true => isTrue ⋯
+/workspace/scratch/2405303300ef/groth-20270101-next/relay_reconcile/new_cycle_reviews/followup_audit/new_deltas_audit/logarithmic_radial_sp_extension/FixedFractionRadialSchurHSFinite.lean:20:41: error: Tactic `decide` failed for proposition
+  3 / 2 - 2 * (7 / 8) < -(1 / 5) ∧ 1 / 2 - 7 / 8 < -(1 / 5) ∧ 1 - 40 * (1 - 7 / 8 - 1 / 16) < -(1 / 5)
+because its `Decidable` instance
+  instDecidableAnd
+did not reduce to `isTrue` or `isFalse`.
+
+After unfolding the instances `instDecidableAnd`, `instDecidableEqBool`, `Bool.decEq`, `Int.decLt`, `Int.decNonneg`, and `Rat.instDecidableLt`, reduction got stuck at the `Decidable` instance
+  match (3 / 2 - 2 * (7 / 8)).blt (-(1 / 5)), true with
+  | false, false => isTrue ⋯
+  | false, true => isFalse ⋯
+  | true, false => isFalse ⋯
+  | true, true => isTrue ⋯
+/workspace/scratch/2405303300ef/groth-20270101-next/relay_reconcile/new_cycle_reviews/followup_audit/new_deltas_audit/logarithmic_radial_sp_extension/FixedFractionRadialSchurHSFinite.lean:27:48: error: `grind` failed
+case grind
+a b s t : Rat
+ha : 0 ≤ a
+hb : 0 ≤ b
+hs : 0 ≤ s
+ht : 0 ≤ t
+h1 : a ≤ s
+h2 : b ≤ t
+h : ¬a * b ≤ s * t
+⊢ False
+[grind] Goal diagnostics
+  [facts] Asserted facts
+    [prop] 0 ≤ a
+    [prop] 0 ≤ b
+    [prop] 0 ≤ s
+    [prop] 0 ≤ t
+    [prop] a ≤ s
+    [prop] b ≤ t
+    [prop] ¬a * b ≤ s * t
+  [eqc] True propositions
+    [prop] a ≤ s
+    [prop] b ≤ t
+    [prop] 0 ≤ a
+    [prop] 0 ≤ b
+    [prop] 0 ≤ s
+    [prop] 0 ≤ t
+  [eqc] False propositions
+    [prop] a * b ≤ s * t
+  [linarith] Linarith assignment for `Rat`
+    [assign] a := 1
+    [assign] b := 1
+    [assign] s := 2
+    [assign] t := 2
+'half_density_square_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'two_disjoint_two_edge_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'true_Gram_difference_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'fixed_fraction_entropy_margin' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'smoothing_exponent_margins' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'nonempty_Beta_constant_and_Euler_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'path_two_end_scalar_bound' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
