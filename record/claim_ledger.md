@@ -52,6 +52,16 @@
 
 **BGS-TRACE-2639 (proved):** [Stationary Janossy Neumann kinetic minimum characterizes Sine2 and one marginal heat criterion](../mathematics/fixed-map/registration_trace_2639.md). General local box kinetic sharp density and equality characterization; a true marginal saturation estimate would imply weak native Sine2 plus heated cubic and raw quadratic UI, canonical 8/3 and signed -4/3. Native marginal estimate remains open.
 
+## 2027-01-01: Recovered predecessor exact monitored holonomy and coherent leaf overlap
+
+**BGS-TRACE-2630 (proved):** [Optimized native exact total-character dephased amplified heat rank](../mathematics/fixed-map/registration_trace_2630.md). Literal actual same-sign exact separately monitored total-charge blocks: dyadic bootstrap confines low modes to |r|≤N^.020 and optimized neutral heat rank O(N^.76 polylog), summed dephased rank O(N^.80 polylog). This is not uncompressed broad or coherent frame rank.
+
+**BGS-TRACE-2631 (proved):** [Exact abelian spectral representation of hyperbolic compact-cocycle frame potentials](../mathematics/fixed-map/registration_trace_2631.md). General exact abelian groupoid section spectral measure, fixed-dimensional true tower zero atom 2/N^4 by prior full SU holonomy, and quantitative outer degree-two frame bound by noncommuting two-leaf spectral overlap. No uniform shrinking-window estimate or coherent rank conclusion.
+
+**BGS-TRACE-2632 (proved):** [Large exponentially thin hyperbolic leaf overlap forces polynomial-scale near-horizontal rank](../mathematics/fixed-map/registration_trace_2632.md). Under stated real-action clock covariance, own-leaf derivative and transverse commutator modulus, overlap ≥cN at exp(-N^β) forces positive contraction trace ≥cN and near-horizontal rank ≥cN/2 for each fixed polynomial leaf length at energy O(log²N/N^β). Not an upper bound or native universal spectral conclusion.
+
+**BGS-TRACE-2633 (proved):** [Exact gauge-coboundary obstruction to inferring coherent frame rank from dephased rank](../mathematics/fixed-map/registration_trace_2633.md). Nonnative smooth finite-symbol coboundary comparator satisfies exact-charge graph hypotheses, yet every coherent fourth frame ≥N² and atom N^-2. Not the literal BGS Hamiltonian or disproof. Genuine non-coboundary/entropy information still required.
+
 ## 2026-12-31: Native adjoint Weyl fourth moment and true parity sector
 
 **BGS-TRACE-2626 (proved at stated scope):** [Actual global adjoint Weyl IPR power and center Kraus purity](../mathematics/fixed-map/registration_trace_2626.md). Literal analytic small-time WKB, invariant rails, true joint Hessian projection density and discrete fourth-moment shear give global adjoint Weyl entry fourth sum O(N^(1-d)) and actual center Kraus Gamma=O(N^(-1-d)); not individual coefficient IPR alone. No complete signed Half.

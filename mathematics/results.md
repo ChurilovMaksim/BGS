@@ -2167,7 +2167,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2590 registered claims: 2519 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2594 registered claims: 2523 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -2334,7 +2334,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (2480 claims)
+### TRACE family (2484 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -4794,6 +4794,10 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2627` | **PROVED** | Polynomial native relative-character transfer block envelope |
 | `BGS-TRACE-2628` | **PROVED** | Actual cyclic center-Kraus matched-unoriented parity sector |
 | `BGS-TRACE-2629` | **PROVED** | Actual sharp monitored matched-unoriented dephasing gap and sparse dates |
+| `BGS-TRACE-2630` | **PROVED** | Optimized native exact total-character dephased amplified heat rank |
+| `BGS-TRACE-2631` | **PROVED** | Exact abelian spectral representation of hyperbolic compact-cocycle frame potentials |
+| `BGS-TRACE-2632` | **PROVED** | Large exponentially thin hyperbolic leaf overlap forces polynomial-scale near-horizontal rank |
+| `BGS-TRACE-2633` | **PROVED** | Exact gauge-coboundary obstruction to inferring coherent frame rank from dephased rank |
 | `BGS-TRACE-2634` | **PROVED** | Orbital CUE transport small balls and two-sided fixed-code and Shannon rate-distortion |
 | `BGS-TRACE-2635` | **PROVED** | Replica transport rules out full fixed-age microscopic Fisher saturation from deterministic spectra |
 | `BGS-TRACE-2636` | **PROVED** | One-leg erasure cap and arbitrary near-horizontal frame covariance rank bound |

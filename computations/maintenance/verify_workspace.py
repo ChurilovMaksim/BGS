@@ -259,6 +259,7 @@ REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
     'verify_hilbert_replica_janossy_transport',
     'verify_hilbert_schmidt_cap',
     'verify_hilbert_signed_box',
+    'verify_holonomy_groupoid_and_exact_charge_rank',
     'verify_curvature_branching',
     'verify_cut_orbit_two_share',
     'verify_cut_partial_transpose',

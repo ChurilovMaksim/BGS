@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "tests": 43,
+  "details": [
+    {
+      "log": "test_external_epoch_preservation.py.log",
+      "tests": 27,
+      "sha256": "8878bce75019de741e6ead07f488c9b0cf1a69d1e3183c0957a0cd6a27f82dbd",
+      "bytes_base64": "Li4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uCi0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KUmFuIDI3IHRlc3RzIGluIDguMzkxcwoKT0sK",
+      "scope": "maintained local test suite"
+    },
+    {
+      "log": "test_reviewed_root_workspace_coverage.py.log",
+      "tests": 2,
+      "sha256": "7bd6172ac5e082e6c5963199c07943bc9191c079ff5f3fead822e8107d0df1ea",
+      "bytes_base64": "Li4KLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQpSYW4gMiB0ZXN0cyBpbiA4LjM1N3MKCk9LCg==",
+      "scope": "maintained local test suite"
+    },
+    {
+      "log": "test_hilbert_workspace_coverage.py.log",
+      "tests": 1,
+      "sha256": "e808e66825739cfc47205392e4f07268e5dea79c9403f2dbb78aff2a6466eb6e",
+      "bytes_base64": "LgotLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tClJhbiAxIHRlc3QgaW4gMC42MzRzCgpPSwo=",
+      "scope": "maintained local test suite"
+    },
+    {
+      "log": "test_claim_inventory_reconciliation.module.log",
+      "tests": 13,
+      "sha256": "2fbff99bd5c2a8935eb00819b14f8324afb757b77294cc7264de4d995913f78d",
+      "bytes_base64": "Li4uLi4uLi4uLi4uLgotLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tClJhbiAxMyB0ZXN0cyBpbiAwLjYyMHMKCk9LCg==",
+      "scope": "maintained local test suite"
+    }
+  ],
+  "invocation_note": "Inventory suite initially run by physical script path failed import because computations package was not on sys.path; correct stock module invocation python -m computations.maintenance.tests.test_claim_inventory_reconciliation with repo root on PYTHONPATH passed all 13. No test code or expectations changed."
+}

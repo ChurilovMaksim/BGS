@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**3796 maintained proof notes; 10 topic views; 2590 core claim IDs.**
+**3805 maintained proof notes; 10 topic views; 2594 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 2519 |
+| proved | 2523 |
 | refuted | 1 |
 | verification-pending | 4 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 3594 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 3603 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -372,6 +372,9 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [CUE transport small balls, orbit code entropy, and a logarithmic obstruction for deterministic-source microscopic heat](../mathematics/fixed-map/general_cue_transport_small_balls_and_code_entropy.md) | Consult proof and full ledger |
 | [The optimal deterministic-source global TV relaxation scale for circular Dyson heat](../mathematics/fixed-map/general_deterministic_circular_heat_global_tv_threshold.md) | Consult proof and full ledger |
 | [Full quantitative noisy dynamical determinant and sharp Gaussian Poisson susceptibility](../mathematics/fixed-map/general_full_noisy_fredholm_determinant_quantitative_trace_and_poisson_relaxation.md) | `BGS-TRACE-1328` (proved) |
+| [An exact gauge-coboundary obstruction to inferring coherent frame rank from dephased holonomy rank](../mathematics/fixed-map/general_gauge_coboundary_obstruction_to_dephased_rank_transfer.md) | Consult proof and full ledger |
+| [An abelian spectral representation of hyperbolic compact-co-cycle frame potentials](../mathematics/fixed-map/general_hyperbolic_holonomy_abelian_spectral_measure_and_leaf_overlap.md) | Consult proof and full ledger |
+| [Large exponentially thin leaf overlap forces many polynomially near-horizontal sections](../mathematics/fixed-map/general_hyperbolic_leaf_overlap_near_horizontal_converse.md) | Consult proof and full ledger |
 | [Paired common-flow Egorov with a relative order reduction for arbitrary smooth Hamiltonians, and a subpolynomial native alphabet corollary](../mathematics/fixed-map/general_paired_common_flow_egorov_and_subpolynomial_native_alphabet.md) | `BGS-TRACE-1993` (proved) |
 | [Complete clock-scale pair law and arithmetic inverse theorem for symplectic quantizations](../mathematics/fixed-map/general_prime_tower_full_pair_comb.md) | `BGS-TRACE-1157` (proved) |
 | [Portable exact repeated-character triangle rigidity for every prime p≥5](../mathematics/fixed-map/general_prime_triangle_repeat_rigidity.md) | `BGS-TRACE-1248` (proved) |
@@ -1685,7 +1688,9 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A uniform Weyl frame after polynomially many adversarial spatial erasures, for all logarithmically quasistationary states, arbitrary probes, and truly moving libraries](../mathematics/fixed-map/native_robust_weyl_frame_polynomial_erasure_and_quasistationary_motion_final.md) | Consult proof and full ledger |
 | [Actual safe-run automaton retains a nearly identical physical outer band](../mathematics/fixed-map/native_safe_automaton_outer_band_similarity_checkpoint.md) | Consult proof and full ledger |
 | [Absolute suppression of same-colour microscopic square energy](../mathematics/fixed-map/native_same_color_poisson_square_suppression.md) | `BGS-TRACE-1119` (proved) |
+| [Native all exact total character sublinear summed heat rank](../mathematics/fixed-map/native_same_sign_all_exact_total_amplified_charge_bootstrap.md) | Consult proof and full ledger |
 | [Same-sign sparse winding families: analytic independent-date marked transfer](../mathematics/fixed-map/native_same_sign_sparse_winding_independent_dates.md) | `BGS-TRACE-1140` (proved) |
+| [Actual same-sign zero-total amplified holonomy heat rank](../mathematics/fixed-map/native_same_sign_zero_total_amplified_holonomy_heat_rank.md) | Consult proof and full ledger |
 | [Localized cancellation inside the complete same-source critical insertion family](../mathematics/fixed-map/native_same_source_insertion_internal_phase_compensation.md) | Consult proof and full ledger |
 | [Scalar critical holonomy and a positive-power supercritical character corridor](../mathematics/fixed-map/native_scalar_critical_and_supercritical_holonomy_character.md) | `BGS-TRACE-1304` (proved) |
 | [Coordinate dictionary for the fast scalar-free holonomy and the true dual Bloch winding family](../mathematics/fixed-map/native_scalar_free_dual_holonomy_coordinate_dictionary.md) | Consult proof and full ledger |
@@ -3491,6 +3496,10 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [BGS-TRACE-2627: Polynomial native relative-character transfer block envelope](../mathematics/fixed-map/registration_trace_2627.md) | `BGS-TRACE-2627` (proved) |
 | [BGS-TRACE-2628: Actual cyclic center-Kraus matched-unoriented parity sector](../mathematics/fixed-map/registration_trace_2628.md) | `BGS-TRACE-2628` (proved) |
 | [BGS-TRACE-2629: Actual sharp monitored matched-unoriented dephasing gap and sparse dates](../mathematics/fixed-map/registration_trace_2629.md) | `BGS-TRACE-2629` (proved) |
+| [BGS-TRACE-2630: Optimized native exact total-character dephased amplified heat rank](../mathematics/fixed-map/registration_trace_2630.md) | `BGS-TRACE-2630` (proved) |
+| [BGS-TRACE-2631: Exact abelian spectral representation of hyperbolic compact-cocycle frame potentials](../mathematics/fixed-map/registration_trace_2631.md) | `BGS-TRACE-2631` (proved) |
+| [BGS-TRACE-2632: Large exponentially thin hyperbolic leaf overlap forces polynomial-scale near-horizontal rank](../mathematics/fixed-map/registration_trace_2632.md) | `BGS-TRACE-2632` (proved) |
+| [BGS-TRACE-2633: Exact gauge-coboundary obstruction to inferring coherent frame rank from dephased rank](../mathematics/fixed-map/registration_trace_2633.md) | `BGS-TRACE-2633` (proved) |
 | [BGS-TRACE-2634: Orbital CUE transport small balls and two-sided fixed-code and Shannon rate-distortion](../mathematics/fixed-map/registration_trace_2634.md) | `BGS-TRACE-2634` (proved) |
 | [BGS-TRACE-2635: Replica transport rules out full fixed-age microscopic Fisher saturation from deterministic spectra](../mathematics/fixed-map/registration_trace_2635.md) | `BGS-TRACE-2635` (proved) |
 | [BGS-TRACE-2636: One-leg erasure cap and arbitrary near-horizontal frame covariance rank bound](../mathematics/fixed-map/registration_trace_2636.md) | `BGS-TRACE-2636` (proved) |

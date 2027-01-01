@@ -1832,3 +1832,5 @@ import Bgs.NativePortCountermodelFinite
 import Bgs.RelativeRectangleBottChargeFinite
 import Bgs.TransverseStructuralWardFinite
 import Bgs.TwoShareCutFinite
+
+import Bgs.HolonomySpectralFinite

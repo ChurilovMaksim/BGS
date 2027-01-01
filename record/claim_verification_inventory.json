@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "2a79780ad07cba387cf46d56c52e453ce16df740",
+  "source_blob_sha": "139914a30efc40fa44ff424531d19b52ab432f5b",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -104166,6 +104166,217 @@
         "partial_lean_finite_steps_only"
       ],
       "risk_reassessment": "SCOPED_REVIEW_20261231"
+    },
+    {
+      "id": "BGS-TRACE-2630",
+      "title": "Optimized native exact total-character dephased amplified heat rank",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Literal actual same-sign exact separately monitored total-charge blocks: dyadic bootstrap confines low modes to |r|≤N^.020 and optimized neutral heat rank O(N^.76 polylog), summed dephased rank O(N^.80 polylog). This is not uncompressed broad or coherent frame rank.",
+      "evidence": [
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/MANIFEST.json",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/README.md",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/raw/turn-0100/relay_frontier_0100.md",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/raw/turn-0100/source_normalization_receipt.json",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/raw/turn-0100/manifest.sha256",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/raw/turn-0100/verify_holonomy_groupoid_and_exact_charge_rank.py",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/raw/turn-0100/HolonomySpectralFinite.log",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/replay/original_finite.log",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/replay/HolonomySpectralFinite.log",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/replay/maintained_finite.log",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/replay/maintained.-O.log",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/replay/maintained.-OO.log",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/reviews/independent_amplified_dephased_rank_review.md",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/reviews/independent_amplified_rank_checks.py",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/reviews/independent_amplified_rank_checks.json",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/replay/independent_amplified_rank_checks.json",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/replay/independent_amplified_rank_checks.-O.log",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/replay/independent_amplified_rank_checks.-OO.log",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/raw/turn-0050/native_same_sign_all_exact_total_amplified_charge_bootstrap.md",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/raw/turn-0050/native_same_sign_zero_total_amplified_holonomy_heat_rank.md",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/raw/turn-0050/manifest.sha256",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/raw/turn-0050/relay_frontier_0050.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_holonomy_groupoid_and_exact_charge_rank.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/HolonomySpectralFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 22,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_RECONSTRUCTED_REVIEW_20270101"
+    },
+    {
+      "id": "BGS-TRACE-2631",
+      "title": "Exact abelian spectral representation of hyperbolic compact-cocycle frame potentials",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "General exact abelian groupoid section spectral measure, fixed-dimensional true tower zero atom 2/N^4 by prior full SU holonomy, and quantitative outer degree-two frame bound by noncommuting two-leaf spectral overlap. No uniform shrinking-window estimate or coherent rank conclusion.",
+      "evidence": [
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/MANIFEST.json",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/README.md",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/raw/turn-0100/relay_frontier_0100.md",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/raw/turn-0100/source_normalization_receipt.json",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/raw/turn-0100/manifest.sha256",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/raw/turn-0100/verify_holonomy_groupoid_and_exact_charge_rank.py",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/raw/turn-0100/HolonomySpectralFinite.log",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/replay/original_finite.log",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/replay/HolonomySpectralFinite.log",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/replay/maintained_finite.log",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/replay/maintained.-O.log",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/replay/maintained.-OO.log",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/reviews/independent_abelian_spectral_leaf_overlap.md",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/reviews/holonomy_spectral_independent_control.py",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/reviews/holonomy_spectral_independent_control.json",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/replay/holonomy_spectral_independent_control.json",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/replay/holonomy_spectral_independent_control.-O.log",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/replay/holonomy_spectral_independent_control.-OO.log",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/raw/turn-0100/general_hyperbolic_holonomy_abelian_spectral_measure_and_leaf_overlap.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_holonomy_groupoid_and_exact_charge_rank.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/HolonomySpectralFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 19,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_RECONSTRUCTED_REVIEW_20270101"
+    },
+    {
+      "id": "BGS-TRACE-2632",
+      "title": "Large exponentially thin hyperbolic leaf overlap forces polynomial-scale near-horizontal rank",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Under stated real-action clock covariance, own-leaf derivative and transverse commutator modulus, overlap ≥cN at exp(-N^β) forces positive contraction trace ≥cN and near-horizontal rank ≥cN/2 for each fixed polynomial leaf length at energy O(log²N/N^β). Not an upper bound or native universal spectral conclusion.",
+      "evidence": [
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/MANIFEST.json",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/README.md",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/raw/turn-0100/relay_frontier_0100.md",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/raw/turn-0100/source_normalization_receipt.json",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/raw/turn-0100/manifest.sha256",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/raw/turn-0100/verify_holonomy_groupoid_and_exact_charge_rank.py",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/raw/turn-0100/HolonomySpectralFinite.log",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/replay/original_finite.log",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/replay/HolonomySpectralFinite.log",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/replay/maintained_finite.log",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/replay/maintained.-O.log",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/replay/maintained.-OO.log",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/reviews/independent_near_horizontal_converse.md",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/reviews/verify_hyperbolic_leaf_near_horizontal_independent.py",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/reviews/hyperbolic_near_horizontal_independent_replay.json",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/replay/verify_hyperbolic_leaf_near_horizontal_independent.json",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/replay/verify_hyperbolic_leaf_near_horizontal_independent.-O.log",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/replay/verify_hyperbolic_leaf_near_horizontal_independent.-OO.log",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/raw/turn-0100/general_hyperbolic_leaf_overlap_near_horizontal_converse.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_holonomy_groupoid_and_exact_charge_rank.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/HolonomySpectralFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 19,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_RECONSTRUCTED_REVIEW_20270101"
+    },
+    {
+      "id": "BGS-TRACE-2633",
+      "title": "Exact gauge-coboundary obstruction to inferring coherent frame rank from dephased rank",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Nonnative smooth finite-symbol coboundary comparator satisfies exact-charge graph hypotheses, yet every coherent fourth frame ≥N² and atom N^-2. Not the literal BGS Hamiltonian or disproof. Genuine non-coboundary/entropy information still required.",
+      "evidence": [
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/MANIFEST.json",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/README.md",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/raw/turn-0100/relay_frontier_0100.md",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/raw/turn-0100/source_normalization_receipt.json",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/raw/turn-0100/manifest.sha256",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/raw/turn-0100/verify_holonomy_groupoid_and_exact_charge_rank.py",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/raw/turn-0100/HolonomySpectralFinite.log",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/replay/original_finite.log",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/replay/HolonomySpectralFinite.log",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/replay/maintained_finite.log",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/replay/maintained.-O.log",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/replay/maintained.-OO.log",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/reviews/independent_gauge_coboundary_transfer.md",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/reviews/independent_gauge_coboundary_transfer.py",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/reviews/independent_gauge_coboundary_transfer.json",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/replay/independent_gauge_coboundary_transfer.json",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/replay/independent_gauge_coboundary_transfer.-O.log",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/replay/independent_gauge_coboundary_transfer.-OO.log",
+        "evidence/research/grothendieck_reconstructed_holonomy_2630_2633_20270101/raw/turn-0100/general_gauge_coboundary_obstruction_to_dephased_rank_transfer.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_holonomy_groupoid_and_exact_charge_rank.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/HolonomySpectralFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 19,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_RECONSTRUCTED_REVIEW_20270101"
     },
     {
       "id": "BGS-TRACE-2634",
