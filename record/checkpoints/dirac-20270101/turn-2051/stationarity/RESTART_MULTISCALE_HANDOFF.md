@@ -1,0 +1,8 @@
+# Dirk-0101 late restart, self-bracket and independent noncollapse packet
+
+Actual native inverse, conditional extensive horizontal frame. Preserve separately from previous CENTERED_DIFFUSION packet.
+
+1. `native_restarted_tangent_captures_curvature_and_weighted_bracket.md` a61d20f1. Exact geometric restart and entropy, every top projection captures at least as much seed X0 as X by Ky Fan. Coarea retains cutoff 4s capturing both covariances while Ward/native/infinitesimal generator stability holds. Weighted seed-vs-restarted covariance closure, no d||X|| factor.
+2. `native_multiscale_restarted_diffuse_self_brackets.md` d46860f6. Every geometric prefix inherits seed capture; polynomial shorter vs longer prefix bracket leakage. One diffuse nearly native-invariant mixture across uniform log scales [N^1/3,N^2/3] yields self-bracket absolute leakage O(N^-gamma/8+loglogN/logN) in same common P, no independent-leaf lower assumed.
+3. `native_independent_gaussian_bracket_noncollapse_and_weighted_rank.md` 4e9cb479. New Jacobi/trace control of coherent Gaussian mean: actual same-observable dispersion forces independent bracket energy >=c kappa_N²/logN−C h. Exact symmetric word energy F(X_j,X_k)=F(X0,X_{j+k}) transfers noncollapse of Y_J (J=sqrtN) to independent seed and Y_2J. Hence normalized bracket covariance diffuse N^-epsilon+o and **relative** leakage N^-gamma/8+o; actual broad refresh yields flat matrix variance and Ward <=N^-1/2+o. No >N rank or rounding conclusion.
+4. Exact frozen author tests/JSON/official Lean for 1+2 and 3 passed. Independent audits requested parent; no merge by subagent.
