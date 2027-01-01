@@ -1,0 +1,52 @@
+{
+  "scope": "Exact narrow primary-source contracts for next cycle; old comparison source proofs not altered. Recompute final direct and indirect graph on exact actual main after selected IDs. No automatic registration merely from this specification.",
+  "new_contracts": [
+    {
+      "id": "EXT-NAJNUDEL-VIRAG-2021-BEAD",
+      "authors": ["Joseph Najnudel", "Bálint Virág"],
+      "title": "The bead process for beta ensembles",
+      "identifier": "DOI:10.1007/s00440-021-01034-8; arXiv:1904.00848v1",
+      "pinned_version": "Probability Theory and Related Fields 179 (2021), 589–647, published online 13 March 2021; compared with author arXiv v1 dated 1 April 2019",
+      "locator": "Published printed p.594 invariant-measure question (context only), Theorem 13 printed p.610; author arXiv:1904.00848v1 Theorem 3 p.8, Theorem 9 and Proposition 11 p.17.",
+      "dependency_role": "Prior Gamma marked bead construction, Sine-beta reference stationarity/existence and stated reference canonical-PV/count control; no uniqueness theorem imported.",
+      "mapping": "For every beta>0, normalized Gamma marks and independent level, reference invariant Sine_beta law exists. Their coordinate/weight/field convention converts by lambda_j=2*pi*x_j, gamma_j=2*E_j, S(2*pi*z)=-F(z)/pi, h_here=-pi*h_NV, and component-density rescaling. Prior variance and reference field admissibility only when explicitly cited. The new project's automatic canonical PV for all stationary configurations, mark-general log dissipation and invariant uniqueness are proved independently and no native BGS stationary premise is supplied. The published question p.594 is context, not a prior proof of its solution.",
+      "source_url": "https://doi.org/10.1007/s00440-021-01034-8",
+      "checked_on": "2027-01-01",
+      "primary_pdf_sha256": "70d546c26a480408061f9d739e0edabf05fa8d5b2f9df6f9c8f7858ac0018451",
+      "page_count": 59,
+      "author_secondary_version_url": "https://arxiv.org/pdf/1904.00848v1",
+      "author_secondary_version_sha256": "a3f4a8ea5006e2f5e3d1523ef80cd5bc8d7c6d36b53721ac59d93762ea247f4c",
+      "author_secondary_version_pages": 47,
+      "claim_ids": [2684,2693,2695],
+      "source_names": ["general_single_phase_bead_ergodicity_by_palm_huber_dissipation.md","general_rigid_bead_invariant_measure_uniqueness_all_beta_and_positive_marks.md","general_stationary_beta_bead_uniqueness_consolidated_theorem.md"],
+      "review_name": "bead_invariance_novelty_and_recent_dlr_boundary_20270101.md"
+    }
+  ],
+  "sealed_additive_amendments": [
+    {
+      "id": "EXT-KLZF-2022",
+      "claim_id": 2683,
+      "source_name": "general_fixed_phase_jacobi_dual_stationarity.md",
+      "review_name": "independent_new_cycle_analytic_audit.md",
+      "historical_contract_sha256": "adb0cf8071bf859829a2c0130b48ae15e687d6ec3f0ea27e82878a35e689d381",
+      "append_locator": "; Definition 4 and Proposition 13, printed pp.20–21, equations (2.4.21)–(2.4.23), cyclic rank-one Jacobi spherical transform.",
+      "append_mapping": " Additional narrow use for BGS-TRACE-2683: exact finite cyclic rank-one Jacobi spherical multiplier from Definition 4 and Proposition 13, arXiv:2012.11993v2. The normalized rational/signed Cauchy-Vandermonde intertwining and single-phase consequences are proved in the project; no native invariance or microscopic universality imported.",
+      "primary_url": "https://arxiv.org/pdf/2012.11993v2",
+      "primary_pdf_sha256": "77896a23ae049009d2b4896e34b97ac14cc9c1a2ac29553a3d221a9d920410de",
+      "page_count": 37,
+      "fields": ["locator","mapping","project_sources"],
+      "governance": "Do not add absent additional_uses field to sealed KLZF row. Append precisely to existing fields; extend existing project_sources amendment while retaining all historical old/new path relocations, review/disposition history, and sealed SHA. Record locator/mapping amendments as separate rows. Metadata accepted fields new snapshot only; prior cache immutable."
+    }
+  ],
+  "reuse_existing_without_contract_edit": {
+    "EXT-COTLAR-COMEZ-2006": [2695],
+    "EXT-SOSH-2000": [2684,2686,2694],
+    "EXT-ZHU-2004-BIRKHOFF": [2692]
+  },
+  "related_work_not_proof_dependencies": [
+    {"identifier":"arXiv:2609.06832v1","sha256":"dfe0f862520de2f1f17e9e83492cddd0b9f5f643cb1aa5c9912a6cf905a115dc","scope":"Finite electric energy and canonical DLR kernel; different from bead chain"},
+    {"identifier":"arXiv:2610.10849v1","sha256":"44f220a76f36230719e456437cdce7e0a20f460c769f7113da411282a6bbd837","scope":"Tail triviality of existing Sine-beta and Gibbs/reversible diffusion; no bead invariant-law classification"},
+    {"identifier":"arXiv:1904.00858v1","sha256":"62fb79c1d220771644781040e6023ae8b970e4148ad5c6c0049538f3f67ea6f6","scope":"Reference variance corroboration; add distinct narrow source contract only if direct theorem reliance remains necessary after explicit proof selection"},
+    {"identifier":"DOI:10.1090/S0002-9939-1983-0691275-2","scope":"Petersen theorem printed p.39 directly inspected author text, publisher PDF inaccessible; same classical Cotlar theorem already in existing contract"}
+  ]
+}
