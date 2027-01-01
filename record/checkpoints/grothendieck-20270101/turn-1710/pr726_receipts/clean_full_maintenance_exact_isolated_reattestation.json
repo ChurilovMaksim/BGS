@@ -1,0 +1,42 @@
+{
+  "full_local_initial_tests": 741,
+  "full_official_exact_741_receipt_sha256": "0af7768396d7cd42d655b23206c87cc3b6d5d59e040cc7d4c7c07bb6ee92cd9e",
+  "git_worktree_clean": true,
+  "head": "9da04418e462e10eabb1b757ce2ec9bbfc9ae3f7",
+  "initial_full_duration_seconds": 3905.393,
+  "initial_local_errors": 2,
+  "initial_local_full_log_sha256": "865f9ffe715a5e3ef4229eed906a217e4101f72d6881ccd02338e060c01bb17d",
+  "initial_other_errors_or_failures": 0,
+  "isolated_resource_before_sha256": "788d36a76e6f19aebfb1b175f8b476f725a0420c24ec2b2aab77e675a2a3345d",
+  "isolated_tests": [
+    {
+      "environment": "intended default PYTHONPYCACHEPREFIX unset; -B PYTHONDONTWRITEBYTECODE=1; workspace TMPDIR",
+      "log_sha256": "9d13c3cac16150d90ef18bd9855fcb5ac3cb4b88deb6f766fedaad14ed059be3",
+      "seconds": 0.05,
+      "status": "PASS",
+      "test": "test_matching_timestamp_pyc_is_not_executed"
+    },
+    {
+      "environment": "same unchanged default no-prefix; all internal original 30 second timeouts preserved; no timeout/source/test changes",
+      "log_sha256": "6100b02f9d4f825a328b0cc718dd0d1725036e2b0a248edc84d3388cff0d81f7",
+      "seconds": 22.063,
+      "status": "PASS",
+      "test": "test_current_routing_and_corruption_contract"
+    }
+  ],
+  "local_source_snapshot_sha256": "c6dd61431fff51d3a664bafc76f3bc49d57e3a2724028a790ff0197be1358485",
+  "original_error_tracebacks": [
+    "FileNotFoundError in cache.parent.mkdir(exist_ok=True) due to externally supplied PYTHONPYCACHEPREFIX nested temporary parent absent",
+    "TimeoutExpired in original unchanged fractional check_routing.py, original 30 seconds; exact unchanged rerun pass"
+  ],
+  "post_rerun_maintained_source_check_command": "python -B computations/maintenance/explicit_replay_receipt.py --start clean_preflight_source_snapshot.json --check-source",
+  "post_rerun_maintained_source_check_exit": 0,
+  "post_rerun_maintained_source_check_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "post_rerun_source_state_equal_snapshot": true,
+  "remaining_local_errors": 0,
+  "scope": "Retain literal original failed local duplicate and both exact isolated PASS reruns; initial run not falsely claimed PASS. Hosted full exact 741/741 independently passed including both tests. No source, timeout, tests, mandatory contract or gate changes. Source state compared exactly after reruns using maintained validator exit0.",
+  "source_count": 46884,
+  "source_tree_sha256": "f81cb9256f47b66a3b0c2b479dcc204cd9cb913fdbe0d92b74dc2f81e091457c",
+  "status": "PASS_REATTESTED_WITH_EXACT_ISOLATED_ENVIRONMENT_AND_TIMEOUT_RERUNS",
+  "tree": "0053feaca910570913ad15c1d6e98fefb32b1650"
+}
