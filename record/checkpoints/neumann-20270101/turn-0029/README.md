@@ -1,0 +1,8 @@
+# Independent cold/operator checks and new multiseam source — provisional
+
+Parent ce9118f708096327c6032c8f12cea242bae22fb4. No registry admission or TRACE allocation.
+- 90e158a2+4ed438be analytic peer PASS, independent 748 exact adversarial finite checks, author 1176, 11 bounded Lean. Stationary simple unit-density identification by bounded one short same-height real profile and finite noiseless 4N+1 sample inverse, not literal physical profile matching; prior two-height and Blaschke criteria retained.
+- d097e2ad+8250456c independent analytic PASS and 4362 finite controls; author 7410 and exact 20 theorem axiom census lines (peer message reported 19, tally being checked). Conditional rare hierarchy/mirror, not disjoint reader theorem or actual universal rank exclusion.
+- 72a5eb48 analytic independent PASS, independent high-precision constants, author 7873 normal/-OO, 11 bounded Lean, three negative controls. Strict arithmetic-vs-Sine mean separation >.002735 for shrinking coupling, true finite fixed literal levels n<=31 >.00233. No fixed-strength limit failure.
+- Frozen bee36a4b arbitrary fixed k>=3 genuine critical disjoint permutation tilings small log overlaps candidate. Canonical power-saving, all fixed k, exact original pins and two free placements; peer and author gates underway. Complete large-log annulus and all other nonoverbooked configurations open.
+- Correction: hierarchy independent replay has all 20 exact bounded Lean census lines, byte-identical to author; additive peer correction included. 82698a05 author 63094 and ten strict Lean, independent analytic PASS and root PASS; independent numeric pending. bee36a4b root analytic PASS, independent analytic preliminary PASS, finite/Lean pending.
