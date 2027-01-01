@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "<stdin>", line 3, in <module>
+  File "gate-history/verify_compression_initial.py", line 49, in <module>
+    u,C,dp,np_,S,Sd,ep,ed=prep(n,nd)
+                          ^^^^^^^^^^
+  File "gate-history/verify_compression_initial.py", line 41, in prep
+    for q in ou([.01,.22,.61]):
+             ^^^^^^^^^^^^^^^^^
+  File "gate-history/verify_compression_initial.py", line 18, in <lambda>
+    ou=lambda t:np.exp(2j*pi*t)
+                       ~~~~~^~
+TypeError: can't multiply sequence by non-int of type 'complex'

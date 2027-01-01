@@ -1,0 +1,19 @@
+gate-history/CompressionBroadbandInitial.lean:18:21: error: Function expected at
+  abs
+but this term has type
+  ?m.1
+
+Note: Expected a function because this term is being applied to the argument
+  ((1 : Rat) / 8)
+
+Hint: The identifier `abs` is unknown, and Lean's `autoImplicit` option causes an unknown identifier to be treated as an implicitly bound variable with an unknown type. However, the unknown type cannot be a function, and a function is what Lean expects here. This is often the result of a typo or a missing `import` or `open` statement.
+'CompressionBroadband.darkMultiplicity' depends on axioms: [propext, Quot.sound]
+'CompressionBroadband.positiveCorrection' depends on axioms: [propext, Quot.sound]
+'CompressionBroadband.intervalPhasePenalty' depends on axioms: [propext, Quot.sound]
+'CompressionBroadband.coherenceFraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompressionBroadband.sevenTenthsCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompressionBroadband.halfCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompressionBroadband.chargeJetRange' depends on axioms: [propext, Quot.sound]
+'CompressionBroadband.phaseSelect' depends on axioms: [propext, Quot.sound]
+'CompressionBroadband.proofProbe' depends on axioms: [sorryAx]
+'CompressionBroadband.duplicatedColdMultiplicity' does not depend on any axioms
