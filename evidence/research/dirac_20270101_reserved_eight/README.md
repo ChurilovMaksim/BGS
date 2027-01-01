@@ -15,3 +15,7 @@ Eight maintained entry points were run in normal mode, optimized CLI modes -O an
 ## Additional source-scope complement (verification remains pending)
 
 The full original source and peer hashes remain intact. Added the explicit proved TRACE1256 source closure for physical winding conventions; reattested source geometry for 2728 and the actual leaf/connection details from the historical 2735 referee. New 2 bounded Lean modules (15 strict declarations) tied directly to return-free and duration algebra. The independently written thin-sector replacement checker verifies exact seam response, both parities, full h and h−1 differences, strict loss count and sampled polynomial continuum; 9477 controls, no proof of the actual finite-angle W6 limit. This is not the lost old input. All eight registry states still pending.
+
+## Independent reattestation of the exact source supplement
+
+A second independent agent returned PASS for the physical leaf/connection reattestation and corrected dependency boundary at exactly the above source SHA-256 values. The separately authored finite affine leaf-length, covariance and oriented ribbon checks total 2376 cases; all six normal/adverse replay modes reproduced the source output or failed closed as intended. Exact reviewed bytes and scope, and the raw independent verifier and output, are bound under the existing registry evidence manifest. This is not a full independent reproof of the remaining seven claims or a claim that the hosted exact-head checks have passed. Pending state and mathematical manuscripts remain unchanged.

@@ -49,4 +49,14 @@ class ReservedAugmentedTests(unittest.TestCase):
   self.assertIn('Proof',tex)
   self.assertTrue(all(self.c[f'BGS-TRACE-{n}']['state']=='verification-pending' for n in range(2728,2736)))
   self.assertTrue(all(self.c[x]['state']=='open' for x in ('BGS-TRACE-005','BGS-BGS-001')))
+ def test_independent_peer_exact_sha_and_scope(self):
+  q=get(E/'MANIFEST.json')['independent_peer_revalidation']
+  self.assertEqual(q['covered_addendum_sha256'],'a904fc886aee94e3b5f43fa91c32d846299544351f51e51a82a2c99ed085ddde')
+  self.assertEqual(q['covered_dependency_adjudication_sha256'],'b52116724156f55bdd406ec40a079fde27419b43d27e3393b98a1e251ed36ab2')
+  self.assertEqual(len(q['exact_files']),4)
+  for p,sha in q['exact_files'].items():
+   self.assertEqual(hashlib.sha256((ROOT/p).read_bytes()).hexdigest(),sha)
+  self.assertTrue(any(sha=='245fed41052df312c1ed9a7219aee83f25dea7c04b89ac9bcaf9e77a3398f20b' for sha in q['exact_files'].values()))
+  peer=get(E/'peer/supplemental_open_flight/open_flight_leaf_model_independent.json')
+  self.assertEqual(sum(peer.values()),2376)
 if __name__=='__main__':unittest.main()
