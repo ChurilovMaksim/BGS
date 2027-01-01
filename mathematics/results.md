@@ -2167,7 +2167,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2620 registered claims: 2549 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2623 registered claims: 2552 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -2334,7 +2334,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (2510 claims)
+### TRACE family (2513 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -4848,5 +4848,8 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2695` | **PROVED** | Complete spatially stationary invariant-law uniqueness of Sine-beta for every beta and arbitrary independent level law; automatic logarithmic count variance |
 | `BGS-TRACE-2696` | **PROVED** | Finite genuine rank-one signed Abel-energy dissipation controls the unheated pair integrability cap |
 | `BGS-TRACE-2703` | **PROVED** | Complete stationary bead invariant classification with only a finite second positive-mark moment |
+| `BGS-TRACE-2713` | **PROVED** | One genuine independent rank-one reflection is retrospective for weak Sine₂ at every phase, including central phase and mixtures |
+| `BGS-TRACE-2714` | **PROVED** | Any fixed Haar unitary aperture is retrospective for weak Sine₂; true common-origin Gram–Schmidt comparison |
+| `BGS-TRACE-2715` | **PROVED** | Actual unweighted fixed-aperture spectral law transport from local matrix marks, including invisible multiplicities |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

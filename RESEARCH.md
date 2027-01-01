@@ -1,5 +1,13 @@
 # BGS research brief
 
+## 2027-01-01: One-step retrospective Sine2 and finite aperture transport
+
+**BGS-TRACE-2713 (proved at stated scope):** [One genuine independent rank-one reflection is retrospective for weak Sine₂ at every phase, including central phase and mixtures](mathematics/fixed-map/registration_trace_2713.md). No initial component-density assumption for actual finite arrays; output Sine₂ implies input Sine₂. Arbitrary stationary density-one canonical laws; true independent Haar nontrivial or identity limiting phase, arbitrary independent phase distributions, true closed native fixed-design comparison under actual reflected Sine₂. General theorem; no actual native output, pair UI, Half or J2.
+
+**BGS-TRACE-2714 (proved at stated scope):** [Any fixed Haar unitary aperture is retrospective for weak Sine₂; true common-origin Gram–Schmidt comparison](mathematics/fixed-map/registration_trace_2714.md). True independent Haar Stiefel frame, prescribed moving B_N unitary, fixed r. Quantitative comparison O(B_0 r^(3/2)/sqrt N) valid growing r=o(N^(1/3)) but backward equivalence only fixed r. No arbitrary adaptive port/native spectral conclusion.
+
+**BGS-TRACE-2715 (proved at stated scope):** [Actual unweighted fixed-aperture spectral law transport from local matrix marks, including invisible multiplicities](mathematics/fixed-map/registration_trace_2715.md). Fixed orthonormal r-frame ensembles with identical Gaussian marked joint input weak laws and density-one canonical input; prescribed moving independent unitary B_N. Actual native short closed-pulse fixed-design comparison and reverse corollary if its actual outgoing unweighted law is Sine₂. Not deterministic/adaptive port, growing r, native unweighted output, original pair UI or J2.
+
 ## 2027-01-01: General stationary bead and exact native frontier packet
 
 **BGS-TRACE-2683 (proved at stated scope):** [One fixed phase cyclic Jacobi dual forces every ordinary Sine₂ pair measure; p−1 phases for complete products](mathematics/fixed-map/registration_trace_2683.md). General realizable stationary density-one canonical beta-two law, actual rank-one fixed-phase invariance. Exact signed dual and complete two-point weak-limit law, not prelimit pair UI/native invariance.
