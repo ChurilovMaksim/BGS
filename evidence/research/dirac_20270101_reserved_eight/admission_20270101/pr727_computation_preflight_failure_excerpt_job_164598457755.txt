@@ -1,0 +1,47 @@
+Exact GitHub Actions failed unit-test excerpt, job 164598457755, run 53153549880.
+Full decoded log SHA256 278f15b47f306e7bc240412c247e85ee6ba91595e2b4a151448d3278cd016c58 (retained separately and available from the original hosted job).
+https://github.com/ChurilovMaksim/BGS/actions/runs/53153549880/job/164598457755
+
+2027-01-01T15:41:35.6587243Z FAIL: test_current_epoch_preserves_39_contracts (test_external_epoch_preservation.ExternalEpochPreservation.test_current_epoch_preserves_39_contracts)
+2027-01-01T15:41:35.6588697Z ----------------------------------------------------------------------
+2027-01-01T15:41:35.6589579Z Traceback (most recent call last):
+2027-01-01T15:41:35.6596684Z   File "/home/runner/work/BGS/BGS/computations/maintenance/tests/test_external_epoch_preservation.py", line 330, in test_current_epoch_preserves_39_contracts
+2027-01-01T15:41:35.6597708Z     self.assertEqual(check_external_epoch(ROOT,epoch),(39,165))
+2027-01-01T15:41:35.6598176Z     ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2027-01-01T15:41:35.6598601Z AssertionError: Tuples differ: (39, 167) != (39, 165)
+2027-01-01T15:41:35.6599388Z 
+2027-01-01T15:41:35.6599514Z First differing element 1:
+2027-01-01T15:41:35.6599799Z 167
+2027-01-01T15:41:35.6600010Z 165
+2027-01-01T15:41:35.6600126Z 
+2027-01-01T15:41:35.6600226Z - (39, 167)
+2027-01-01T15:41:35.6600450Z ?        ^
+2027-01-01T15:41:35.6600577Z 
+2027-01-01T15:41:35.6600679Z + (39, 165)
+2027-01-01T15:41:35.6600898Z ?        ^
+2027-01-01T15:41:35.6601025Z 
+2027-01-01T15:41:35.6601029Z 
+2027-01-01T15:41:35.6601170Z ======================================================================
+2027-01-01T15:41:35.6602096Z FAIL: test_reviewed_amendment_admitted_at_exact_value (test_external_epoch_preservation.ExternalEpochPreservation.test_reviewed_amendment_admitted_at_exact_value)
+2027-01-01T15:41:35.6603068Z ----------------------------------------------------------------------
+2027-01-01T15:41:35.6603485Z Traceback (most recent call last):
+2027-01-01T15:41:35.6604268Z   File "/home/runner/work/BGS/BGS/computations/maintenance/tests/test_external_epoch_preservation.py", line 418, in test_reviewed_amendment_admitted_at_exact_value
+2027-01-01T15:41:35.6605049Z     self.assertEqual(check_external_epoch(root,epoch),(39,165))
+2027-01-01T15:41:35.6605420Z     ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2027-01-01T15:41:35.6605760Z AssertionError: Tuples differ: (39, 167) != (39, 165)
+2027-01-01T15:41:35.6605981Z 
+2027-01-01T15:41:35.6606079Z First differing element 1:
+2027-01-01T15:41:35.6606310Z 167
+2027-01-01T15:41:35.6606484Z 165
+2027-01-01T15:41:35.6606578Z 
+2027-01-01T15:41:35.6606661Z - (39, 167)
+2027-01-01T15:41:35.6606847Z ?        ^
+2027-01-01T15:41:35.6606952Z 
+2027-01-01T15:41:35.6607035Z + (39, 165)
+2027-01-01T15:41:35.6607212Z ?        ^
+2027-01-01T15:41:35.6607318Z 
+2027-01-01T15:41:35.6607322Z 
+2027-01-01T15:41:35.6607633Z ----------------------------------------------------------------------
+2027-01-01T15:41:35.6607987Z Ran 752 tests in 3237.711s
+2027-01-01T15:41:35.6608140Z 
+2027-01-01T15:41:35.6608242Z FAILED (failures=2)

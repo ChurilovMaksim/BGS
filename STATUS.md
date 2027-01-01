@@ -18,8 +18,8 @@ Registry schema `bgs-claims-v1`; registry updated
 
 | Registered state | Claims |
 |---|---:|
-| proved | 2564 |
-| verification-pending | 12 |
+| proved | 2572 |
+| verification-pending | 4 |
 | conditional | 24 |
 | open | 42 |
 | refuted | 1 |
@@ -44,8 +44,8 @@ external refereeing. The complete per-claim surface is the generated
 | LOOP | 0 | 0 | 1 | 0 | 0 | 1 |
 | RES | 22 | 0 | 0 | 1 | 0 | 23 |
 | RET | 3 | 0 | 1 | 0 | 0 | 4 |
-| TRACE | 2462 | 12 | 20 | 38 | 1 | 2533 |
-| **Total** | 2564 | 12 | 24 | 42 | 1 | **2643** |
+| TRACE | 2470 | 4 | 20 | 38 | 1 | 2533 |
+| **Total** | 2572 | 4 | 24 | 42 | 1 | **2643** |
 
 ## Open programme obligations
 

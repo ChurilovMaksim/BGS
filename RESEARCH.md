@@ -1,5 +1,8 @@
 # BGS research brief
 
+**2027-01-01 Dirac reserved eight scoped admission candidate.** TRACE2728–2735 exact selected physical partner/rectangle/open-flight submissions receive independent scoped written-proof admission with corrected actual prerequisite closure and fresh bounded replacement controls. Full original signed residual and weak Sine2 remain open; only a fresh exact hosted CI pair may authorize eventual merge.
+
+
 ## 2027-01-01: Exact Beta reflection dual and full Levy generator-core stationarity
 
 **BGS-TRACE-2716 (proved at stated scope):** [Exact central cyclic Jacobi rank-one Beta and Dirichlet duality for all fixed neutral ratios](mathematics/fixed-map/registration_trace_2716.md). Actual same Haar direction central odd-N Jacobi phase, exact finite Dirichlet moment cancellation, multi-ratio derivative partition formula and adjusted Laurent root factorization. Positive radial homogeneous-character mixture but no unbounded radial UI, no actual native reflected law.

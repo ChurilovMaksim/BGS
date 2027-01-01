@@ -1,4 +1,4 @@
-"""Nonpromotion and source closure check for the supplemented eight."""
+"""Exact reviewed scoped admission and source closure check for the supplemented eight."""
 from pathlib import Path
 import hashlib
 import json
@@ -15,7 +15,8 @@ class ReservedAugmentedTests(unittest.TestCase):
    r=self.c[f'BGS-TRACE-{n}']
    self.assertIn('BGS-TRACE-1256',r['dependencies'])
    self.assertIn(p,r['proof_dependencies'])
-   self.assertEqual(r['state'],'verification-pending')
+   self.assertEqual(r['state'],'proved')
+   self.assertIn('evidence/research/dirac_20270101_reserved_eight/admission_20270101/ADMISSION.json',r['evidence'])
   self.assertIn('BGS-TRACE-765',self.c['BGS-TRACE-2735']['dependencies'])
  def test_hash_attested_supplement(self):
   m=get(E/'MANIFEST.json')['supplemental_adjudication']
@@ -47,7 +48,7 @@ class ReservedAugmentedTests(unittest.TestCase):
   self.assertIn(s,tex)
   self.assertIn(r'\operatorname{dist}(F^t x,F^t r)',tex)
   self.assertIn('Proof',tex)
-  self.assertTrue(all(self.c[f'BGS-TRACE-{n}']['state']=='verification-pending' for n in range(2728,2736)))
+  self.assertTrue(all(self.c[f'BGS-TRACE-{n}']['state']=='proved' for n in range(2728,2736)))
   self.assertTrue(all(self.c[x]['state']=='open' for x in ('BGS-TRACE-005','BGS-BGS-001')))
  def test_independent_peer_exact_sha_and_scope(self):
   q=get(E/'MANIFEST.json')['independent_peer_revalidation']

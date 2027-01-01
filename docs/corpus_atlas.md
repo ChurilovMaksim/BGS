@@ -33,9 +33,9 @@ at their recorded paths; identical bytes can have different provenance.
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 2564 |
+| proved | 2572 |
 | refuted | 1 |
-| verification-pending | 12 |
+| verification-pending | 4 |
 
 “Proved” reports the project registry at its stated scope, not external refereeing.
 No state is inferred for an unregistered note. Read its proof and the full ledger.
@@ -3625,14 +3625,14 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [BGS-TRACE-2725: Uniform actual symmetric small-phase Lévy graph norm for complete signed ratios on the regular realization](../mathematics/fixed-map/registration_trace_2725.md) | `BGS-TRACE-2725` (proved) |
 | [BGS-TRACE-2726: Complete positive Lévy generator-core stationarity characterizes the same-density Sine2 mixture](../mathematics/fixed-map/registration_trace_2726.md) | `BGS-TRACE-2726` (proved) |
 | [BGS-TRACE-2727: Ergodic full microscopic Lévy outputs retrospectively identify the original law at any bounded time](../mathematics/fixed-map/registration_trace_2727.md) | `BGS-TRACE-2727` (proved) |
-| [BGS-TRACE-2728: Return-free mesocharts and the once-counted positive three-source complement](../mathematics/fixed-map/registration_trace_2728.md) | `BGS-TRACE-2728` (verification-pending) |
-| [BGS-TRACE-2729: Beta–Schur resummation of complete mesochart balanced partners](../mathematics/fixed-map/registration_trace_2729.md) | `BGS-TRACE-2729` (verification-pending) |
-| [BGS-TRACE-2730: Variable-duration hooks and triangular compensation on a balanced primitive library](../mathematics/fixed-map/registration_trace_2730.md) | `BGS-TRACE-2730` (verification-pending) |
-| [BGS-TRACE-2731: Literal local quantum exchange with a common finite-cylinder endpoint density](../mathematics/fixed-map/registration_trace_2731.md) | `BGS-TRACE-2731` (verification-pending) |
-| [BGS-TRACE-2732: Complete matched-spectator convolution in individual unmatched excess profiles](../mathematics/fixed-map/registration_trace_2732.md) | `BGS-TRACE-2732` (verification-pending) |
-| [BGS-TRACE-2733: Three exact diagonal rectangle responses for all free durations](../mathematics/fixed-map/registration_trace_2733.md) | `BGS-TRACE-2733` (verification-pending) |
-| [BGS-TRACE-2734: Thin-cell exterior resummation with a strict parity seam](../mathematics/fixed-map/registration_trace_2734.md) | `BGS-TRACE-2734` (verification-pending) |
-| [BGS-TRACE-2735: Global cross-chart class transform for matched open long flights](../mathematics/fixed-map/registration_trace_2735.md) | `BGS-TRACE-2735` (verification-pending) |
+| [BGS-TRACE-2728: Return-free mesocharts and the once-counted positive three-source complement](../mathematics/fixed-map/registration_trace_2728.md) | `BGS-TRACE-2728` (proved) |
+| [BGS-TRACE-2729: Beta–Schur resummation of complete mesochart balanced partners](../mathematics/fixed-map/registration_trace_2729.md) | `BGS-TRACE-2729` (proved) |
+| [BGS-TRACE-2730: Variable-duration hooks and triangular compensation on a balanced primitive library](../mathematics/fixed-map/registration_trace_2730.md) | `BGS-TRACE-2730` (proved) |
+| [BGS-TRACE-2731: Literal local quantum exchange with a common finite-cylinder endpoint density](../mathematics/fixed-map/registration_trace_2731.md) | `BGS-TRACE-2731` (proved) |
+| [BGS-TRACE-2732: Complete matched-spectator convolution in individual unmatched excess profiles](../mathematics/fixed-map/registration_trace_2732.md) | `BGS-TRACE-2732` (proved) |
+| [BGS-TRACE-2733: Three exact diagonal rectangle responses for all free durations](../mathematics/fixed-map/registration_trace_2733.md) | `BGS-TRACE-2733` (proved) |
+| [BGS-TRACE-2734: Thin-cell exterior resummation with a strict parity seam](../mathematics/fixed-map/registration_trace_2734.md) | `BGS-TRACE-2734` (proved) |
+| [BGS-TRACE-2735: Global cross-chart class transform for matched open long flights](../mathematics/fixed-map/registration_trace_2735.md) | `BGS-TRACE-2735` (proved) |
 | [Finite-jet interpolation at the literal map: all prescribed short trace data can survive](../mathematics/fixed-map/relative_primitive_actions_preserve_native_jets_20261211.md) | `BGS-TRACE-493` (proved) |
 | [A fixed-age replica obstruction for deterministic circular Dyson heat: extensive Fisher information survives a common uniform rotation](../mathematics/fixed-map/replica_transport_excludes_fixed_age_fisher_saturation.md) | Consult proof and full ledger |
 | [Residual-125 packets and uniform second-order splitting](../mathematics/fixed-map/residual125_uniform_splitting.md) | Consult proof and full ledger |

@@ -258,6 +258,10 @@ HILBERT_STANDALONE_CHECKS = frozenset({
 # Keep this explicit: other top-level programs may be library fragments or heavy
 # generators and must not enter default CI solely from lexical heuristics.
 REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
+    'verify_mesochart_flat_block_cycle_sign',
+    'verify_zero_pressure_auxiliary_cylinder_density',
+    'verify_thin_fourier_finite_aperture',
+
     "verify_thin_completed_exact_parity_replacement",
     'verify_native_complete_partner_Beta_Schur_resummation',
     'verify_independent_all_order_beta_schur_large_k',

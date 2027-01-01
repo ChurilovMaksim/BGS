@@ -1,4 +1,4 @@
-"""Recovered-source provenance, non-promotion and bounded kernel regression tests."""
+"""Recovered-source provenance, exact scoped admission and bounded kernel regression tests."""
 import hashlib
 import json
 from pathlib import Path
@@ -10,8 +10,18 @@ E=ROOT/'evidence/research/dirac_20270101_reserved_eight'
 FE='manuscript/unified_sections/dirac_20270101_reserved_eight.tex'
 def get(p):return json.loads(Path(p).read_text())
 def hexdig(p):return hashlib.sha256(Path(p).read_bytes()).hexdigest()
-def audit(root,manifest):
-    claims={x['id']:x for x in get(root/'record/claims.json')['claims']}
+AD='evidence/research/dirac_20270101_reserved_eight/admission_20270101/ADMISSION.json'
+AD_SHA='e4d12c87f1b04ddb2188eefe51723d8c3388e51276128a8bdfce4c46788e3365'
+def audit(root,manifest,admission=None,claims=None):
+    if claims is None:claims={x['id']:x for x in get(root/'record/claims.json')['claims']}
+    if admission is None:admission=get(root/AD)
+    if hexdig(root/AD)!=AD_SHA or hashlib.sha256((json.dumps(admission,ensure_ascii=False,indent=2)+'\n').encode()).hexdigest()!=AD_SHA:
+        raise ValueError('exact admission receipt differs')
+    reviewed=admission['reviewed_claims']
+    if set(reviewed)!={f'BGS-TRACE-{n}' for n in range(2728,2736)}:raise ValueError('incomplete admission')
+    if any(hexdig(root/p)!=d for p,d in admission['exact_files'].items()):raise ValueError('admission exact source or review differs')
+    for cid,item in reviewed.items():
+        if claims[cid]['state']!='proved' or any(claims[cid].get(k)!=v for k,v in item.items()):raise ValueError('partial or altered scoped admission')
     chapter=(root/FE).read_text()
     inserted=[]
     for n,item in manifest['claims'].items():
@@ -21,7 +31,7 @@ def audit(root,manifest):
         raw=src.read_bytes()
         if hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest()!=item['blob']:raise ValueError('original blob differs')
         if any(hexdig(root/p)!=d for p,d in item['peer_sha256'].items()):raise ValueError('historical peer bytes differ')
-        if row['state']!='verification-pending' or cid not in chapter or item['sha256'] not in chapter:raise ValueError('scope or manuscript changed')
+        if row['state']!='proved' or cid not in chapter or item['sha256'] not in chapter:raise ValueError('scope or manuscript changed')
         if not all((root/p).is_file() for p in row['proof_dependencies']+row['verifiers']+row['formalization']):raise ValueError('incomplete coverage')
         if not all(claims[t]['state']=='open' for t in ('BGS-TRACE-005','BGS-BGS-001')):raise ValueError('global target changed')
         inserted.append(cid)
@@ -40,6 +50,15 @@ class RecoveredEightTests(unittest.TestCase):
     def test_bad_peer_is_not_a_pass(self):
         m=get(E/'MANIFEST.json');peer=m['claims']['2735']['peer_sha256'];peer[next(iter(peer))]='0'*64
         with self.assertRaisesRegex(ValueError,'peer bytes differ'):audit(ROOT,m)
+    def test_partial_or_fabricated_admission_fails(self):
+        c={x['id']:x for x in get(ROOT/'record/claims.json')['claims']};m=get(E/'MANIFEST.json')
+        c['BGS-TRACE-2731']['state']='verification-pending'
+        with self.assertRaisesRegex(ValueError,'partial or altered scoped admission'):audit(ROOT,m,claims=c)
+        q=get(ROOT/AD);q['reviewed_claims']['BGS-TRACE-2731']['state']='verification-pending'
+        with self.assertRaisesRegex(ValueError,'exact admission receipt differs'):audit(ROOT,m,admission=q)
+        q=get(ROOT/AD);q['exact_files'][next(iter(q['exact_files']))]='0'*64
+        with self.assertRaisesRegex(ValueError,'exact admission receipt differs'):audit(ROOT,m,admission=q)
+
     def test_literal_source_precedes_new_gates(self):
         r=get(E/'recovery.json')
         self.assertEqual(len(r['artifacts_from_first_six_DAG_groups_unlocated_by_full_sha256']),5)
