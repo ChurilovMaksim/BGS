@@ -1,5 +1,8 @@
 # BGS research brief
 
+**2027-01-01 Dirac complete positive frontier.** Exact complete positive pair and all-order joint pencils for the literal fixed map, every equality-partition and incidence-aligned tensor transfer, all-copy Kac and full affine intensity rigidity, actual logarithmic stationary overlap rank, all kick-basis triangle orientation and full algebraic projector affine rigidity, and conditional correlated Lie-word Ward closure. Native positive answer convergence, full signed complement and original weak Sine2 remain open. See TRACE2760–2770 for exact scopes.
+
+
 **2027-01-01 Dirac next audited frontier.** Exact full native physical intensity rank and complete Hermitian gap pencil, stationary inverse-delay/discriminant factorization, genuine seventy-mode quantitative lower bound, all-semisimple conditional compact-model escape, and general sparse-arrow and matrix-color closure/inverse results. Native full signed complementary limit, weak Sine2 and structural membership remain open. See TRACE2749–2759 for exact scopes.
 
 

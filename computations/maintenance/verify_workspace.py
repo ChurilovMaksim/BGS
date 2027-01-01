@@ -258,6 +258,25 @@ HILBERT_STANDALONE_CHECKS = frozenset({
 # Keep this explicit: other top-level programs may be library fragments or heavy
 # generators and must not enter default CI solely from lexical heuristics.
 REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
+    'verify_dirac_20270101_next2_native_positive_gap_pencil_stieltjes',
+    'verify_dirac_20270101_next2_native_distinct_tensor_joint_pencil',
+    'verify_dirac_20270101_next2_peer_complete_joint_pencil_independent',
+    'verify_dirac_20270101_next2_native_all_partition_schur_power',
+    'verify_dirac_20270101_next2_all_partition_transversality_independent',
+    'verify_dirac_20270101_next2_check_native_bunched_slope_and_quantitative_rank',
+    'verify_dirac_20270101_next2_clipped_gaussian_lie_independent',
+    'verify_dirac_20270101_next2_horizontal_casimir_gaussian_lie',
+    'verify_dirac_20270101_next2_peer_correlated_repeated_gaussian_lie_independent',
+    'verify_dirac_20270101_next2_native_multicopy_binary_charge',
+    'verify_dirac_20270101_next2_peer_incidence_affine_multicopy_independent',
+    'verify_dirac_20270101_next2_native_incidence_aligned_tensor_minors',
+    'verify_dirac_20270101_next2_native_complete_affine_intensity_rigidity',
+    'verify_dirac_20270101_next2_check_logarithmic_relative_type',
+    'verify_dirac_20270101_next2_relative_analytic_stationary_rank',
+    'verify_dirac_20270101_next2_native_triangle_orientation_affine_projector',
+    'verify_dirac_20270101_next2_triangle_orientation_independent',
+    'verify_dirac_20270101_next2_exact_source_binding',
+
     'verify_dirac_20270101_next_matrix_scattering_and_haar_compact_obstruction',
     'verify_dirac_20270101_next_matrix_echo_clock_and_stationary_rank',
     'verify_dirac_20270101_next_echo_and_stationary_rank_independent',
