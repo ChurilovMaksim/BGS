@@ -1,0 +1,3 @@
+# Independent actual interior pole moment gate
+
+Raw checkpoint parent 9f3f1482e428b832734f107c7eec49ab80352b8a, no TRACE IDs/main admission. 837a1616 actual fixed-strength interior pressure disk rank-one all factorial/count moments (previous maintained TRACE2042 supplied weak macroscopic law only), independent 4427 controls and shared author5768/12 bounded Lean exact replay, all guards. Universal sharp frozen half-log count ceiling and actual full-basis almost-sure empirical UI. Co-bound 4bc842ac budget proof pending its own independent analytic review. No original microscopic Sine2 or fixed-strength J2/Half claim.
