@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**3868 maintained proof notes; 10 topic views; 2620 core claim IDs.**
+**3874 maintained proof notes; 10 topic views; 2623 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 2549 |
+| proved | 2552 |
 | refuted | 1 |
 | verification-pending | 4 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 3666 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 3672 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -376,6 +376,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Scalar stationarity directly from the finite complementary-clock harmonic mean](../mathematics/fixed-map/gauge_free_levy_scalar_stationarity_by_exact_harmonic_mean.md) | Consult proof and full ledger |
 | [Exact finite harmonic mean generator on the complete unmeasured two-hole residual](../mathematics/fixed-map/gauge_free_levy_two_hole_harmonic_mean.md) | Consult proof and full ledger |
 | [The Gaussian Pell crossover excludes weak Sine₂ and delays void onset](../mathematics/fixed-map/gaussian_pell_bounded_onset_20261129.md) | Consult proof and full ledger |
+| [Finite-rank Haar aperture is asymptotically a chain of independent rank-one reflections in the common-origin weak law](../mathematics/fixed-map/general_Haar_finite_aperture_independent_reflection_transport.md) | Consult proof and full ledger |
 | [Analytic hyperbolic torus hard quantum compression: full Fredholm and resonance limit](../mathematics/fixed-map/general_analytic_hyperbolic_torus_hard_monitored_fredholm_resonance_limit.md) | `BGS-TRACE-1324` (proved) |
 | [Simultaneous almost-Planck Gaussian-noise spectral convergence and sharp arithmetic threshold](../mathematics/fixed-map/general_analytic_hyperbolic_torus_simultaneous_gaussian_noise_and_sharp_threshold.md) | `BGS-TRACE-1325` (proved) |
 | [Automatic logarithmic count variance for ANY independent real bead level distribution without moments](../mathematics/fixed-map/general_bead_random_level_uniform_coercivity_and_automatic_rigidity.md) | Consult proof and full ledger |
@@ -389,6 +390,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [An exact gauge-coboundary obstruction to inferring coherent frame rank from dephased holonomy rank](../mathematics/fixed-map/general_gauge_coboundary_obstruction_to_dephased_rank_transfer.md) | Consult proof and full ledger |
 | [An abelian spectral representation of hyperbolic compact-co-cycle frame potentials](../mathematics/fixed-map/general_hyperbolic_holonomy_abelian_spectral_measure_and_leaf_overlap.md) | Consult proof and full ledger |
 | [Large exponentially thin leaf overlap forces many polynomially near-horizontal sections](../mathematics/fixed-map/general_hyperbolic_leaf_overlap_near_horizontal_converse.md) | Consult proof and full ledger |
+| [One actual rank-one interlacing update is already retrospective for weak Sine₂, at every phase](../mathematics/fixed-map/general_one_rank_one_reflection_retrospective_sine2_all_phases.md) | Consult proof and full ledger |
 | [Paired common-flow Egorov with a relative order reduction for arbitrary smooth Hamiltonians, and a subpolynomial native alphabet corollary](../mathematics/fixed-map/general_paired_common_flow_egorov_and_subpolynomial_native_alphabet.md) | `BGS-TRACE-1993` (proved) |
 | [Complete clock-scale pair law and arithmetic inverse theorem for symplectic quantizations](../mathematics/fixed-map/general_prime_tower_full_pair_comb.md) | `BGS-TRACE-1157` (proved) |
 | [Portable exact repeated-character triangle rigidity for every prime p≥5](../mathematics/fixed-map/general_prime_triangle_repeat_rigidity.md) | `BGS-TRACE-1248` (proved) |
@@ -401,6 +403,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Canonical Stieltjes fields exist automatically for every finite-intensity stationary positive point measure](../mathematics/fixed-map/general_stationary_canonical_stieltjes_principal_value_from_ergodic_Hilbert_transform.md) | Consult proof and full ledger |
 | [A general all-degree exact-character quantum gap criterion on symplectic tori](../mathematics/fixed-map/general_symplectic_torus_exact_character_gap.md) | `BGS-TRACE-2055` (proved) |
 | [Time-dependent analytic Hamiltonian kicks and explicit nonzero literal resonance](../mathematics/fixed-map/general_time_dependent_analytic_hamiltonian_kicks_and_nonzero_literal_resonance.md) | `BGS-TRACE-1329` (proved) |
+| [Unweighted microscopic rank-r boundary transport from the local marked input law, with arbitrary multiplicities](../mathematics/fixed-map/general_unmarked_finite_aperture_transport_from_local_mark_law.md) | Consult proof and full ledger |
 | [Two-sided conditional regularity for arbitrary integral affine factors of quadratic-torus Gibbs products](../mathematics/fixed-map/gibbs-integral-affine-factor-conditional-regularity-revised.md) | `BGS-TRACE-1821` (proved) |
 | [Sharp square-root tooth: a native-probe band fluctuation can fail to be Gaussian while the deterministic mean even tends to zero](../mathematics/fixed-map/global_band_square_root_tooth_countermodel.md) | Consult proof and full ledger |
 | [Global rotated-box trace representation and conditional contour tails](../mathematics/fixed-map/global_rotated_box_trace.md) | Consult proof and full ledger |
@@ -3582,6 +3585,9 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [BGS-TRACE-2695: Complete spatially stationary invariant-law uniqueness of Sine-beta for every beta and arbitrary independent level law; automatic logarithmic count variance](../mathematics/fixed-map/registration_trace_2695.md) | `BGS-TRACE-2695` (proved) |
 | [BGS-TRACE-2696: Finite genuine rank-one signed Abel-energy dissipation controls the unheated pair integrability cap](../mathematics/fixed-map/registration_trace_2696.md) | `BGS-TRACE-2696` (proved) |
 | [BGS-TRACE-2703: Complete stationary bead invariant classification with only a finite second positive-mark moment](../mathematics/fixed-map/registration_trace_2703.md) | `BGS-TRACE-2703` (proved) |
+| [BGS-TRACE-2713: One genuine independent rank-one reflection is retrospective for weak Sine₂ at every phase, including central phase and mixtures](../mathematics/fixed-map/registration_trace_2713.md) | `BGS-TRACE-2713` (proved) |
+| [BGS-TRACE-2714: Any fixed Haar unitary aperture is retrospective for weak Sine₂; true common-origin Gram–Schmidt comparison](../mathematics/fixed-map/registration_trace_2714.md) | `BGS-TRACE-2714` (proved) |
+| [BGS-TRACE-2715: Actual unweighted fixed-aperture spectral law transport from local matrix marks, including invisible multiplicities](../mathematics/fixed-map/registration_trace_2715.md) | `BGS-TRACE-2715` (proved) |
 | [Finite-jet interpolation at the literal map: all prescribed short trace data can survive](../mathematics/fixed-map/relative_primitive_actions_preserve_native_jets_20261211.md) | `BGS-TRACE-493` (proved) |
 | [A fixed-age replica obstruction for deterministic circular Dyson heat: extensive Fisher information survives a common uniform rotation](../mathematics/fixed-map/replica_transport_excludes_fixed_age_fisher_saturation.md) | Consult proof and full ledger |
 | [Residual-125 packets and uniform second-order splitting](../mathematics/fixed-map/residual125_uniform_splitting.md) | Consult proof and full ledger |

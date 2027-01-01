@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2620 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2703.**
-Доказано в заявленном объёме: 2549; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**2623 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2715.**
+Доказано в заявленном объёме: 2552; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,9 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-2715](mathematics/fixed-map/registration_trace_2715.md) | Actual unweighted fixed-aperture spectral law transport from local matrix marks, including invisible multiplicities | proved |
+| [BGS-TRACE-2714](mathematics/fixed-map/registration_trace_2714.md) | Any fixed Haar unitary aperture is retrospective for weak Sine₂; true common-origin Gram–Schmidt comparison | proved |
+| [BGS-TRACE-2713](mathematics/fixed-map/registration_trace_2713.md) | One genuine independent rank-one reflection is retrospective for weak Sine₂ at every phase, including central phase and mixtures | proved |
 | [BGS-TRACE-2703](mathematics/fixed-map/registration_trace_2703.md) | Complete stationary bead invariant classification with only a finite second positive-mark moment | proved |
 | [BGS-TRACE-2696](mathematics/fixed-map/registration_trace_2696.md) | Finite genuine rank-one signed Abel-energy dissipation controls the unheated pair integrability cap | proved |
 | [BGS-TRACE-2695](mathematics/fixed-map/registration_trace_2695.md) | Complete spatially stationary invariant-law uniqueness of Sine-beta for every beta and arbitrary independent level law; automatic logarithmic count variance | proved |
@@ -141,9 +144,6 @@ $$
 | [BGS-TRACE-2673](mathematics/fixed-map/registration_trace_2673.md) | Actual survivor tangent excludes all unital associative physical algebra plateaux | proved |
 | [BGS-TRACE-2672](mathematics/fixed-map/registration_trace_2672.md) | Actual Stinespring curvature code and Bott balance | proved |
 | [BGS-TRACE-2671](mathematics/fixed-map/registration_trace_2671.md) | Physical low-Kraus rank nearly covariant bistochastic channel inverse with one Hermitian repair | proved |
-| [BGS-TRACE-2670](mathematics/fixed-map/registration_trace_2670.md) | Extensive actual near-horizontal frame forces genuine low-dimensional tangent and approximately adjoint-invariant curvature space | proved |
-| [BGS-TRACE-2669](mathematics/fixed-map/registration_trace_2669.md) | Exponentially rare actual extensive relative-deck histories and temporal coherence information price | proved |
-| [BGS-TRACE-2668](mathematics/fixed-map/registration_trace_2668.md) | Quenched native sparse relative integer-lift controlled escape in squared mean-stage norm | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

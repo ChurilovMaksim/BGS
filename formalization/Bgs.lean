@@ -1852,3 +1852,6 @@ import Bgs.BeadJacobiHuberFinite
 import Bgs.FiniteBeadSignedAbelDrift
 import Bgs.FiniteSecondBeadThinningFinite
 import Bgs.HuberPolynomialTailFinite
+import Bgs.FiniteApertureTransportFinite
+import Bgs.OnePhaseRetrospectiveFinite
+import Bgs.UnmarkedFiniteApertureDeterminantFinite

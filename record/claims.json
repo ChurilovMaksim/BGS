@@ -93547,6 +93547,131 @@
         "mathematics/fixed-map/stationary_bead_finite_second_complete_manuscript.md"
       ],
       "boundary": "Strict positive iid marks, Eγ=1 and finite Eγ²; no negative-log or fourth moment, no count/PV/admissibility moment assumption. Any fixed or independent arbitrary real level distribution. Automatic O(logL) count variance and at most one law per prescribed positive density, Sineβ for Gamma marks based on exact NV existence. No arbitrary-mark existence, no actual BGS premise."
+    },
+    {
+      "id": "BGS-TRACE-2713",
+      "title": "One genuine independent rank-one reflection is retrospective for weak Sine₂ at every phase, including central phase and mixtures",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2713.md",
+      "dependencies": [
+        "BGS-TRACE-2477",
+        "BGS-TRACE-2480",
+        "BGS-TRACE-2609",
+        "BGS-TRACE-2683",
+        "BGS-TRACE-2695"
+      ],
+      "dependency_scope": "Exact reviewed analytic proofs and finite kernels at stated hypotheses; conditional native antecedents do not supply a native spectral conclusion. All raw hypotheses are separately bound by the exact selection gate.",
+      "external_dependencies": [
+        "EXT-KLZF-2022"
+      ],
+      "evidence": [
+        "evidence/research/grothendieck_20270101_2713_2715/MANIFEST.json",
+        "evidence/research/grothendieck_20270101_2713_2715/README.md",
+        "evidence/research/grothendieck_20270101_2713_2715/adapter_replay_receipt.json",
+        "evidence/research/grothendieck_20270101_2713_2715/selection_gate_receipt.json",
+        "evidence/research/grothendieck_20270101_2713_2715/raw/frozen_raw_retrospective_2713_2715/sources/micro_universality/general_one_rank_one_reflection_retrospective_sine2_all_phases.md",
+        "evidence/research/grothendieck_20270101_2713_2715/raw/frozen_raw_retrospective_2713_2715/sources/relay_reconcile/new_cycle_reviews/followup_audit/new_deltas_audit/independent_one_reflection_retrospective_all_phases_peer_review.md",
+        "evidence/research/grothendieck_20270101_2713_2715/raw/frozen_raw_retrospective_2713_2715/sources/micro_universality/verify_one_phase_retrospective_ratio_controls.py",
+        "evidence/research/grothendieck_20270101_2713_2715/raw/frozen_raw_retrospective_2713_2715/sources/relay_reconcile/new_cycle_reviews/followup_audit/new_deltas_audit/retrospective_replays/verify_one_phase_retrospective_ratio_controls.json",
+        "evidence/research/grothendieck_20270101_2713_2715/raw/frozen_raw_retrospective_2713_2715/sources/relay_reconcile/new_cycle_reviews/followup_audit/new_deltas_audit/retrospective_replays/verify_one_phase_retrospective_ratio_controls-O.log",
+        "evidence/research/grothendieck_20270101_2713_2715/raw/frozen_raw_retrospective_2713_2715/sources/micro_universality/OnePhaseRetrospectiveFinite.lean",
+        "evidence/research/grothendieck_20270101_2713_2715/raw/frozen_raw_retrospective_2713_2715/sources/relay_reconcile/new_cycle_reviews/followup_audit/new_deltas_audit/retrospective_replays/OnePhaseRetrospectiveFinite.log"
+      ],
+      "verifiers": [
+        "computations/verification/verify_groth_20270101_one_phase_retrospective_ratio_controls.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/OnePhaseRetrospectiveFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/grothendieck_20270101_2713_2715.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/general_one_rank_one_reflection_retrospective_sine2_all_phases.md"
+      ],
+      "boundary": "No initial component-density assumption for actual finite arrays; output Sine₂ implies input Sine₂. Arbitrary stationary density-one canonical laws; true independent Haar nontrivial or identity limiting phase, arbitrary independent phase distributions, true closed native fixed-design comparison under actual reflected Sine₂. General theorem; no actual native output, pair UI, Half or J2."
+    },
+    {
+      "id": "BGS-TRACE-2714",
+      "title": "Any fixed Haar unitary aperture is retrospective for weak Sine₂; true common-origin Gram–Schmidt comparison",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2714.md",
+      "dependencies": [
+        "BGS-TRACE-2609",
+        "BGS-TRACE-2713"
+      ],
+      "dependency_scope": "Exact reviewed analytic proofs and finite kernels at stated hypotheses; conditional native antecedents do not supply a native spectral conclusion. All raw hypotheses are separately bound by the exact selection gate.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_20270101_2713_2715/MANIFEST.json",
+        "evidence/research/grothendieck_20270101_2713_2715/README.md",
+        "evidence/research/grothendieck_20270101_2713_2715/adapter_replay_receipt.json",
+        "evidence/research/grothendieck_20270101_2713_2715/selection_gate_receipt.json",
+        "evidence/research/grothendieck_20270101_2713_2715/raw/frozen_raw_retrospective_2713_2715/sources/root_reflection/general_Haar_finite_aperture_independent_reflection_transport.md",
+        "evidence/research/grothendieck_20270101_2713_2715/raw/frozen_raw_retrospective_2713_2715/sources/relay_reconcile/new_cycle_reviews/followup_audit/new_deltas_audit/independent_finite_Haar_aperture_transport_peer_review.md",
+        "evidence/research/grothendieck_20270101_2713_2715/raw/frozen_raw_retrospective_2713_2715/sources/root_reflection/verify_finite_aperture_coupling.py",
+        "evidence/research/grothendieck_20270101_2713_2715/raw/frozen_raw_retrospective_2713_2715/sources/relay_reconcile/new_cycle_reviews/followup_audit/new_deltas_audit/retrospective_replays/verify_finite_aperture_coupling.json",
+        "evidence/research/grothendieck_20270101_2713_2715/raw/frozen_raw_retrospective_2713_2715/sources/relay_reconcile/new_cycle_reviews/followup_audit/new_deltas_audit/retrospective_replays/verify_finite_aperture_coupling-O.log",
+        "evidence/research/grothendieck_20270101_2713_2715/raw/frozen_raw_retrospective_2713_2715/sources/root_reflection/FiniteApertureTransportFinite.lean",
+        "evidence/research/grothendieck_20270101_2713_2715/raw/frozen_raw_retrospective_2713_2715/sources/relay_reconcile/new_cycle_reviews/followup_audit/new_deltas_audit/retrospective_replays/FiniteApertureTransportFinite.log"
+      ],
+      "verifiers": [
+        "computations/verification/verify_groth_20270101_finite_aperture_coupling.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/FiniteApertureTransportFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/grothendieck_20270101_2713_2715.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/general_Haar_finite_aperture_independent_reflection_transport.md"
+      ],
+      "boundary": "True independent Haar Stiefel frame, prescribed moving B_N unitary, fixed r. Quantitative comparison O(B_0 r^(3/2)/sqrt N) valid growing r=o(N^(1/3)) but backward equivalence only fixed r. No arbitrary adaptive port/native spectral conclusion."
+    },
+    {
+      "id": "BGS-TRACE-2715",
+      "title": "Actual unweighted fixed-aperture spectral law transport from local matrix marks, including invisible multiplicities",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2715.md",
+      "dependencies": [
+        "BGS-TRACE-2011",
+        "BGS-TRACE-2025",
+        "BGS-TRACE-2609",
+        "BGS-TRACE-2713",
+        "BGS-TRACE-2714"
+      ],
+      "dependency_scope": "Exact reviewed analytic proofs and finite kernels at stated hypotheses; conditional native antecedents do not supply a native spectral conclusion. All raw hypotheses are separately bound by the exact selection gate.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_20270101_2713_2715/MANIFEST.json",
+        "evidence/research/grothendieck_20270101_2713_2715/README.md",
+        "evidence/research/grothendieck_20270101_2713_2715/adapter_replay_receipt.json",
+        "evidence/research/grothendieck_20270101_2713_2715/selection_gate_receipt.json",
+        "evidence/research/grothendieck_20270101_2713_2715/raw/frozen_raw_retrospective_2713_2715/sources/root_reflection/general_unmarked_finite_aperture_transport_from_local_mark_law.md",
+        "evidence/research/grothendieck_20270101_2713_2715/raw/frozen_raw_retrospective_2713_2715/sources/relay_reconcile/new_cycle_reviews/followup_audit/new_deltas_audit/independent_unmarked_finite_aperture_determinant_transport_peer_review.md",
+        "evidence/research/grothendieck_20270101_2713_2715/raw/frozen_raw_retrospective_2713_2715/sources/root_reflection/verify_unmarked_aperture_determinant_derivative.py",
+        "evidence/research/grothendieck_20270101_2713_2715/raw/frozen_raw_retrospective_2713_2715/sources/relay_reconcile/new_cycle_reviews/followup_audit/new_deltas_audit/retrospective_replays/verify_unmarked_aperture_determinant_derivative.json",
+        "evidence/research/grothendieck_20270101_2713_2715/raw/frozen_raw_retrospective_2713_2715/sources/relay_reconcile/new_cycle_reviews/followup_audit/new_deltas_audit/retrospective_replays/verify_unmarked_aperture_determinant_derivative-O.log",
+        "evidence/research/grothendieck_20270101_2713_2715/raw/frozen_raw_retrospective_2713_2715/sources/relay_reconcile/new_cycle_reviews/followup_audit/new_deltas_audit/retrospective_replays/UnmarkedFiniteApertureDeterminantFinite.lean",
+        "evidence/research/grothendieck_20270101_2713_2715/raw/frozen_raw_retrospective_2713_2715/sources/relay_reconcile/new_cycle_reviews/followup_audit/new_deltas_audit/retrospective_replays/UnmarkedFiniteApertureDeterminantFinite.log"
+      ],
+      "verifiers": [
+        "computations/verification/verify_groth_20270101_unmarked_aperture_determinant_derivative.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/UnmarkedFiniteApertureDeterminantFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/grothendieck_20270101_2713_2715.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/general_unmarked_finite_aperture_transport_from_local_mark_law.md"
+      ],
+      "boundary": "Fixed orthonormal r-frame ensembles with identical Gaussian marked joint input weak laws and density-one canonical input; prescribed moving independent unitary B_N. Actual native short closed-pulse fixed-design comparison and reverse corollary if its actual outgoing unweighted law is Sine₂. Not deterministic/adaptive port, growing r, native unweighted output, original pair UI or J2."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

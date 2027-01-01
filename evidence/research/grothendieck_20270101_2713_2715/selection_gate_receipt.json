@@ -1,0 +1,51 @@
+{
+  "adapter_replay_receipt_sha256": "8ed1840bb255df77cd51e1ce48aa439665d90cc9dc00f4930c091cdd0007f27f",
+  "current_unified_section_anchor": "\\input{unified_sections/grothendieck_20270101_2683_2703.tex}\n",
+  "external_contract_ids": [
+    "EXT-KLZF-2022"
+  ],
+  "observed_exact_base_sha": "4d38295d5c30754d783637db4292228e7ef7f659",
+  "observed_exact_base_tree": "dd5ceaacecd677c8d1b9a36403271fc5467ab4b1",
+  "per_claim_gates": {
+    "BGS-TRACE-2713": {
+      "bounded_lean": "PASS",
+      "finite_adapter_replay": "PASS",
+      "named_raw_antecedents": "PASS",
+      "scope_review": "PASS"
+    },
+    "BGS-TRACE-2714": {
+      "bounded_lean": "PASS",
+      "finite_adapter_replay": "PASS",
+      "named_raw_antecedents": "PASS",
+      "scope_review": "PASS"
+    },
+    "BGS-TRACE-2715": {
+      "bounded_lean": "PASS",
+      "finite_adapter_replay": "PASS",
+      "named_raw_antecedents": "PASS",
+      "scope_review": "PASS"
+    }
+  },
+  "predecessor_gate": "VERIFIED",
+  "predecessor_receipts": {
+    "actual_tree": "dd5ceaacecd677c8d1b9a36403271fc5467ab4b1",
+    "independent_corrected_combined_audit_sha256": "7c45bedaff11b187fe93568af6fb0c85886b9f6ae9d8f7a84f20b191567b5d92",
+    "local_full_maintenance_sha256": "2c81b5c5556d009bf31ba3662e616ac398fcb7ef48dd704de1fe38fc627e2690",
+    "normal_merge_commit": "4d38295d5c30754d783637db4292228e7ef7f659",
+    "normal_merge_parents": [
+      "881d89be6686c60cda57ffa17354a313830c7103",
+      "ffc7d0972181ff56ff7fcbb405274404c1d3e5d3"
+    ],
+    "official_CI_object": "65dc110af2cae77e85a730d3ecd768f6f4604d01",
+    "official_final_computation_independent_comparison_sha256": "f245fa4e7b836dd3821904c3a64e1485f12dddddc05b4fb43c9f32cacba5c77a",
+    "protected_merge_verified_by_parent": true,
+    "raw_main_header_sha256": "02155d53dd60ba21f17c83e464445b828bb05d9e01f1c70c4463787d2db20a65"
+  },
+  "scope": "Actual fresh direct-main registration of exactly scoped TRACE2713–2715 after independently authenticated normal protected #724 merge. No native BGS/Sine2/Half/J2 claim. Full fresh scientific/hosted/manuscript gates mandatory before this separate PR merge.",
+  "selected_claims": [
+    "BGS-TRACE-2713",
+    "BGS-TRACE-2714",
+    "BGS-TRACE-2715"
+  ],
+  "stage_plan_sha256": "a554d57227dc8775413dde64570a1ff2799d98971b123158684a5d3399b705f9"
+}

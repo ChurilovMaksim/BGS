@@ -258,6 +258,9 @@ HILBERT_STANDALONE_CHECKS = frozenset({
 # Keep this explicit: other top-level programs may be library fragments or heavy
 # generators and must not enter default CI solely from lexical heuristics.
 REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
+    'verify_groth_20270101_finite_aperture_coupling',
+    'verify_groth_20270101_one_phase_retrospective_ratio_controls',
+    'verify_groth_20270101_unmarked_aperture_determinant_derivative',
     'verify_groth_20270101_bead_inverse_height_identity',
     'verify_groth_20270101_bead_inverse_height_independent',
     'verify_groth_20270101_bead_uniform_h_and_broad_tail_finite_controls',
