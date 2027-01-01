@@ -1,0 +1,5 @@
+# Root free-gap audit and required numerical interval correction
+
+Parent 4f123057abc799432d57df02f61cba2ae0edf37f. Raw only. d78ee9ad root scoped PASS; independent review and author finite checks pending. bd53 initial independent native analytic support; receipt pending. 87bc independent exact rational probability confirms theorem decimal but old displayed inward bound invalid, requiring correction. No new fixed-strength cold BGS law.
+Directed correction for 87bc evidence complete by author: exact outward decimal [0.5594140483807905,0.5594140483807913], 5981 checks, four mutations incl old inward display, 3 new strict rational Lean proofs. Old source and gate immutable. Independent exact interval tighter and separate joint rerun pending.
+3441f6b9 full independent analytic/bounded finite PASS 2367, author15981/18 exact replays, joint manifest. The same true screened survivor subcode must have polynomial Schmidt dimension on two crossed cuts; no terminal swap trace implication. Cold lane handoff manifest pins exact files for continuity; active research resumed, no user handoff yet.

@@ -1,0 +1,1 @@
+Independent native lane exact source bd53b09d initial analytic PASS, branch inverse D_e time telescope, f/Jacobian sign and odd deck, hard o→o+d, W14 relative three-window centering and plane grouped area. Full reproducible independent gate pending. This receipt is preliminary, not final admission.
