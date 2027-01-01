@@ -1,0 +1,35 @@
+{
+  "checks": 6374,
+  "counts": {
+    "actual_qubit_shotnoise_control": 200,
+    "classification_flux_bound": 1000,
+    "conductance_bound": 1000,
+    "exact_design": 10,
+    "graph_degree": 10,
+    "graph_flux_exact": 1000,
+    "graph_hilbert_poincare": 1000,
+    "graph_positive_gap": 10,
+    "overlap_decomposition": 48,
+    "physical_error_trace": 48,
+    "rounding_trace": 1000,
+    "stinespring_equivariance": 48,
+    "variance_below_classification": 1000
+  },
+  "max_positive_residual": {
+    "actual_qubit_shotnoise_control": 8.326672684688674e-17,
+    "classification_flux_bound": 0.0,
+    "conductance_bound": 0.0,
+    "exact_design": 4.930380657631324e-32,
+    "graph_degree": 2.220446049250313e-16,
+    "graph_flux_exact": 8.326672684688674e-17,
+    "graph_hilbert_poincare": 0.0,
+    "graph_positive_gap": 0.0,
+    "overlap_decomposition": 1.2325951644078312e-31,
+    "physical_error_trace": 3.9968028886505635e-14,
+    "rounding_trace": 0.0,
+    "stinespring_equivariance": 3.455756920597997e-27,
+    "variance_below_classification": 0.0
+  },
+  "scope": "finite graph/Kraus identities, exact qubit orbit controls; no native shear or full CP gap",
+  "status": "PASS"
+}
