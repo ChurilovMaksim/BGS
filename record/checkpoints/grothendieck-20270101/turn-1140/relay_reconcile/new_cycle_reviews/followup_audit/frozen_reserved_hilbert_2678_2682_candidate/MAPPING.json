@@ -1,0 +1,914 @@
+{
+  "scope": "Exact old Hilbert IDs preserved; no superseding/renumbering and no registration or main/remote writes. 2678–79 ready for next normal direct-main integration after #723 merge; 2680–82 reserved until new direct external contracts and downstream scopes pass. New independent replacement verifier honest missing old df24f8ac provenance.",
+  "original_raw_proposal_sha256": "71521e1192092cf89ba263a6c30e012c50767e9c1d7acde7f209e5f4eba7047f",
+  "exact_candidate_base": {
+    "commit": "d66861ad0d99a57180d1ce8cef7cb1c8124ffd1f",
+    "tree": "87da42669df6f077b2b4101f68781b4dc5156b06",
+    "actual_remote_main_gate": "verify #723 normal merge before any integration"
+  },
+  "entries": [
+    {
+      "id": "BGS-TRACE-2678",
+      "title": "Native rare current quantum lists and logical collision",
+      "state": "proposed_only_not_registered",
+      "dependencies": [
+        "BGS-TRACE-2676",
+        "BGS-TRACE-2677"
+      ],
+      "required_external": [],
+      "sources": [
+        {
+          "path": "holonomy/native_rare_current_quantum_lists_and_logical_collision.md",
+          "sha256": "26b6063e7e70a056e8fffa013ea3989cc2b51154d19d6145d1df41ffae0109ba",
+          "matches": [
+            "record/checkpoints/hilbert-20270101/turn-0505/holonomy/native_rare_current_quantum_lists_and_logical_collision.md"
+          ],
+          "filename_matches": [
+            "record/checkpoints/hilbert-20270101/turn-0505/holonomy/native_rare_current_quantum_lists_and_logical_collision.md"
+          ],
+          "source_path": "relay_reconcile/record/checkpoints/hilbert-20270101/turn-0505/holonomy/native_rare_current_quantum_lists_and_logical_collision.md",
+          "frozen_path": "sources/relay_reconcile/record/checkpoints/hilbert-20270101/turn-0505/holonomy/native_rare_current_quantum_lists_and_logical_collision.md",
+          "original_raw_match": "record/checkpoints/hilbert-20270101/turn-0505/holonomy/native_rare_current_quantum_lists_and_logical_collision.md"
+        }
+      ],
+      "peer_receipts": [
+        {
+          "path": "geometry/independent_rare_logical_list_review.md",
+          "sha256": "b46cb08df58e418f60d9d8fd85eb65c1ba92bcb11a909806b671a54727db7870",
+          "matches": [
+            "record/checkpoints/hilbert-20270101/turn-0508/geometry/independent_rare_logical_list_review.md"
+          ],
+          "filename_matches": [
+            "record/checkpoints/hilbert-20270101/turn-0508/geometry/independent_rare_logical_list_review.md"
+          ],
+          "source_path": "relay_reconcile/record/checkpoints/hilbert-20270101/turn-0508/geometry/independent_rare_logical_list_review.md",
+          "frozen_path": "sources/relay_reconcile/record/checkpoints/hilbert-20270101/turn-0508/geometry/independent_rare_logical_list_review.md",
+          "original_raw_match": "record/checkpoints/hilbert-20270101/turn-0508/geometry/independent_rare_logical_list_review.md"
+        },
+        {
+          "path": "spectral/audit_logical_quantum_lists.md",
+          "sha256": "527ecbf9e1527f0345e046d4e2361777be8cb971ce6b1610d2d6806c5bbb3408",
+          "matches": [
+            "record/checkpoints/hilbert-20270101/turn-0508/spectral/audit_logical_quantum_lists.md"
+          ],
+          "filename_matches": [
+            "record/checkpoints/hilbert-20270101/turn-0508/spectral/audit_logical_quantum_lists.md"
+          ],
+          "source_path": "relay_reconcile/record/checkpoints/hilbert-20270101/turn-0508/spectral/audit_logical_quantum_lists.md",
+          "frozen_path": "sources/relay_reconcile/record/checkpoints/hilbert-20270101/turn-0508/spectral/audit_logical_quantum_lists.md",
+          "original_raw_match": "record/checkpoints/hilbert-20270101/turn-0508/spectral/audit_logical_quantum_lists.md"
+        }
+      ],
+      "finite_assets": [
+        {
+          "path": "holonomy/verify_frozen_current_quantum_lists.py",
+          "sha256": "8c7aa2af1ca2b5e2c3c368b3c0e211bb99137400f07b1acc1b775898922cfed4",
+          "matches": [
+            "record/checkpoints/hilbert-20270101/turn-0508/holonomy/verify_frozen_current_quantum_lists.py"
+          ],
+          "filename_matches": [
+            "record/checkpoints/hilbert-20270101/turn-0508/holonomy/verify_frozen_current_quantum_lists.py"
+          ],
+          "source_path": "relay_reconcile/record/checkpoints/hilbert-20270101/turn-0508/holonomy/verify_frozen_current_quantum_lists.py",
+          "frozen_path": "sources/relay_reconcile/record/checkpoints/hilbert-20270101/turn-0508/holonomy/verify_frozen_current_quantum_lists.py",
+          "original_raw_match": "record/checkpoints/hilbert-20270101/turn-0508/holonomy/verify_frozen_current_quantum_lists.py"
+        },
+        {
+          "path": "holonomy/frozen_current_quantum_lists_finite.json",
+          "sha256": "51204ecb22c520ccea9b92b6a74421fd39ad8920c9ce1a9b416bfbdb1368a93a",
+          "matches": [
+            "record/checkpoints/hilbert-20270101/turn-0508/holonomy/frozen_current_quantum_lists_finite.json"
+          ],
+          "filename_matches": [
+            "record/checkpoints/hilbert-20270101/turn-0508/holonomy/frozen_current_quantum_lists_finite.json"
+          ],
+          "source_path": "relay_reconcile/record/checkpoints/hilbert-20270101/turn-0508/holonomy/frozen_current_quantum_lists_finite.json",
+          "frozen_path": "sources/relay_reconcile/record/checkpoints/hilbert-20270101/turn-0508/holonomy/frozen_current_quantum_lists_finite.json",
+          "original_raw_match": "record/checkpoints/hilbert-20270101/turn-0508/holonomy/frozen_current_quantum_lists_finite.json"
+        }
+      ],
+      "lean_assets": [
+        {
+          "path": "holonomy/FrozenLogicalCurrentFinite.lean",
+          "sha256": "ae0fca06ddb7ac6d7534ee03edaeda547688921bd601e9e7d4738b713b8ff140",
+          "matches": [
+            "record/checkpoints/hilbert-20270101/turn-0508/holonomy/FrozenLogicalCurrentFinite.lean"
+          ],
+          "filename_matches": [
+            "record/checkpoints/hilbert-20270101/turn-0508/holonomy/FrozenLogicalCurrentFinite.lean"
+          ],
+          "source_path": "relay_reconcile/record/checkpoints/hilbert-20270101/turn-0508/holonomy/FrozenLogicalCurrentFinite.lean",
+          "frozen_path": "sources/relay_reconcile/record/checkpoints/hilbert-20270101/turn-0508/holonomy/FrozenLogicalCurrentFinite.lean",
+          "original_raw_match": "record/checkpoints/hilbert-20270101/turn-0508/holonomy/FrozenLogicalCurrentFinite.lean"
+        },
+        {
+          "path": "holonomy/FrozenLogicalCurrentFinite.log",
+          "sha256": "5bca77f3cf387530b74e93f431cb9282966a6eaa52798a6afa7ef1320ef95936",
+          "matches": [
+            "record/checkpoints/hilbert-20270101/turn-0508/holonomy/FrozenLogicalCurrentFinite.log"
+          ],
+          "filename_matches": [
+            "record/checkpoints/hilbert-20270101/turn-0508/holonomy/FrozenLogicalCurrentFinite.log"
+          ],
+          "source_path": "relay_reconcile/record/checkpoints/hilbert-20270101/turn-0508/holonomy/FrozenLogicalCurrentFinite.log",
+          "frozen_path": "sources/relay_reconcile/record/checkpoints/hilbert-20270101/turn-0508/holonomy/FrozenLogicalCurrentFinite.log",
+          "original_raw_match": "record/checkpoints/hilbert-20270101/turn-0508/holonomy/FrozenLogicalCurrentFinite.log"
+        }
+      ],
+      "additional_prerequisites": [],
+      "original_gate_status": [],
+      "current_gate_status": "ready after actual normal PR723 merge and new direct-main hosted gates",
+      "new_evidence": [
+        {
+          "source_path": "root_hilbert_tail/independent_2678_2682_scope_and_replay.md",
+          "sha256": "9eaa769ec205522b0c1bad85c7c76755e01a5ccf3f09391761428cf2d78d9799",
+          "frozen_path": "sources/root_hilbert_tail/independent_2678_2682_scope_and_replay.md"
+        },
+        {
+          "source_path": "root_hilbert_tail/verify_2678.json",
+          "sha256": "51204ecb22c520ccea9b92b6a74421fd39ad8920c9ce1a9b416bfbdb1368a93a",
+          "frozen_path": "sources/root_hilbert_tail/verify_2678.json"
+        },
+        {
+          "source_path": "root_hilbert_tail/lean_2678.log",
+          "sha256": "5bca77f3cf387530b74e93f431cb9282966a6eaa52798a6afa7ef1320ef95936",
+          "frozen_path": "sources/root_hilbert_tail/lean_2678.log"
+        },
+        {
+          "source_path": "root_hilbert_tail/optimized_2678.log",
+          "sha256": "fb04f5ca6d75e160ed7da2d77f1f66c8988cac6ddebbeab2fd087ba4f21da0d9",
+          "frozen_path": "sources/root_hilbert_tail/optimized_2678.log"
+        }
+      ],
+      "reuse_existing_candidate_managed_paths": [
+        "computations/verification/verify_hilbert_recovered_frozen_current_quantum_lists.py",
+        "formalization/Bgs/FrozenLogicalCurrentFinite.lean"
+      ],
+      "scope": "actual rare mixed disturbance and full logical collision energy only; not rank closure",
+      "gates_now_pending": "normal #723 actual main, reuse guarded source (not re-add raw guard), new registry/hosted gates",
+      "candidate_managed_receipts": [
+        {
+          "path": "computations/verification/verify_hilbert_recovered_frozen_current_quantum_lists.py",
+          "sha256": "6ac0d6ba2c5bb0308c26dc1f9788a3393da771863e869f0db3efad5d792350ad",
+          "scope": "exact d66861ad clean candidate, becomes reusable only on actual #723 merge"
+        },
+        {
+          "path": "formalization/Bgs/FrozenLogicalCurrentFinite.lean",
+          "sha256": "ae0fca06ddb7ac6d7534ee03edaeda547688921bd601e9e7d4738b713b8ff140",
+          "scope": "exact d66861ad clean candidate, becomes reusable only on actual #723 merge"
+        }
+      ]
+    },
+    {
+      "id": "BGS-TRACE-2679",
+      "title": "Native rare triple or connected logical purity dichotomy",
+      "state": "proposed_only_not_registered",
+      "dependencies": [
+        "BGS-TRACE-2677",
+        "BGS-TRACE-2656"
+      ],
+      "required_external": [],
+      "sources": [
+        {
+          "path": "holonomy/native_rare_triple_or_connected_logical_purity.md",
+          "sha256": "df8a0ef24fcea8baf39601d2468f4002d06a9c98dd9280565a68d994bca8a95c",
+          "matches": [
+            "record/checkpoints/hilbert-20270101/turn-0508/holonomy/native_rare_triple_or_connected_logical_purity.md"
+          ],
+          "filename_matches": [
+            "record/checkpoints/hilbert-20270101/turn-0508/holonomy/native_rare_triple_or_connected_logical_purity.md"
+          ],
+          "source_path": "relay_reconcile/record/checkpoints/hilbert-20270101/turn-0508/holonomy/native_rare_triple_or_connected_logical_purity.md",
+          "frozen_path": "sources/relay_reconcile/record/checkpoints/hilbert-20270101/turn-0508/holonomy/native_rare_triple_or_connected_logical_purity.md",
+          "original_raw_match": "record/checkpoints/hilbert-20270101/turn-0508/holonomy/native_rare_triple_or_connected_logical_purity.md"
+        }
+      ],
+      "peer_receipts": [
+        {
+          "path": "geometry/independent_tied_triple_and_connected_purity_review.md",
+          "sha256": "82316ad5f6309b8c8908ccd7aa4bef0349d9fe34cfb7f9c1acb774feaf0496fb",
+          "matches": [
+            "record/checkpoints/hilbert-20270101/turn-0518/geometry/independent_tied_triple_and_connected_purity_review.md"
+          ],
+          "filename_matches": [
+            "record/checkpoints/hilbert-20270101/turn-0518/geometry/independent_tied_triple_and_connected_purity_review.md"
+          ],
+          "source_path": "relay_reconcile/record/checkpoints/hilbert-20270101/turn-0518/geometry/independent_tied_triple_and_connected_purity_review.md",
+          "frozen_path": "sources/relay_reconcile/record/checkpoints/hilbert-20270101/turn-0518/geometry/independent_tied_triple_and_connected_purity_review.md",
+          "original_raw_match": "record/checkpoints/hilbert-20270101/turn-0518/geometry/independent_tied_triple_and_connected_purity_review.md"
+        }
+      ],
+      "finite_assets": [
+        {
+          "path": "holonomy/verify_connected_rare_clipping.py",
+          "sha256": "5bebd290a0f1f163c6c3a3ff070263865f6ef5ba88bcc0175ea48fc38dbbc834",
+          "matches": [
+            "record/checkpoints/hilbert-20270101/turn-0525/holonomy/verify_connected_rare_clipping.py"
+          ],
+          "filename_matches": [
+            "record/checkpoints/hilbert-20270101/turn-0525/holonomy/verify_connected_rare_clipping.py"
+          ],
+          "source_path": "relay_reconcile/record/checkpoints/hilbert-20270101/turn-0525/holonomy/verify_connected_rare_clipping.py",
+          "frozen_path": "sources/relay_reconcile/record/checkpoints/hilbert-20270101/turn-0525/holonomy/verify_connected_rare_clipping.py",
+          "original_raw_match": "record/checkpoints/hilbert-20270101/turn-0525/holonomy/verify_connected_rare_clipping.py"
+        },
+        {
+          "path": "holonomy/connected_rare_clipping_finite.json",
+          "sha256": "1b558d9293bc7383e5ae248bedc6c6b92ea4bc6c1c861a4f3b5a66f2781867ba",
+          "matches": [
+            "record/checkpoints/hilbert-20270101/turn-0525/holonomy/connected_rare_clipping_finite.json"
+          ],
+          "filename_matches": [
+            "record/checkpoints/hilbert-20270101/turn-0525/holonomy/connected_rare_clipping_finite.json"
+          ],
+          "source_path": "relay_reconcile/record/checkpoints/hilbert-20270101/turn-0525/holonomy/connected_rare_clipping_finite.json",
+          "frozen_path": "sources/relay_reconcile/record/checkpoints/hilbert-20270101/turn-0525/holonomy/connected_rare_clipping_finite.json",
+          "original_raw_match": "record/checkpoints/hilbert-20270101/turn-0525/holonomy/connected_rare_clipping_finite.json"
+        }
+      ],
+      "lean_assets": [
+        {
+          "path": "holonomy/ConnectedRareLogicalFinite.lean",
+          "sha256": "490178ed27efb37c48190e95cc5c34c43d7821f39a7f8c4f3a6e733ca8c8ec98",
+          "matches": [
+            "record/checkpoints/hilbert-20270101/turn-0525/holonomy/ConnectedRareLogicalFinite.lean"
+          ],
+          "filename_matches": [
+            "record/checkpoints/hilbert-20270101/turn-0525/holonomy/ConnectedRareLogicalFinite.lean"
+          ],
+          "source_path": "relay_reconcile/record/checkpoints/hilbert-20270101/turn-0525/holonomy/ConnectedRareLogicalFinite.lean",
+          "frozen_path": "sources/relay_reconcile/record/checkpoints/hilbert-20270101/turn-0525/holonomy/ConnectedRareLogicalFinite.lean",
+          "original_raw_match": "record/checkpoints/hilbert-20270101/turn-0525/holonomy/ConnectedRareLogicalFinite.lean"
+        },
+        {
+          "path": "holonomy/ConnectedRareLogicalFinite.log",
+          "sha256": "60948b7cbaba1a3715dca6e1750028637de2552e4d46958d05774e4ca88ca1b9",
+          "matches": [
+            "record/checkpoints/hilbert-20270101/turn-0525/holonomy/ConnectedRareLogicalFinite.log"
+          ],
+          "filename_matches": [
+            "record/checkpoints/hilbert-20270101/turn-0525/holonomy/ConnectedRareLogicalFinite.log"
+          ],
+          "source_path": "relay_reconcile/record/checkpoints/hilbert-20270101/turn-0525/holonomy/ConnectedRareLogicalFinite.log",
+          "frozen_path": "sources/relay_reconcile/record/checkpoints/hilbert-20270101/turn-0525/holonomy/ConnectedRareLogicalFinite.log",
+          "original_raw_match": "record/checkpoints/hilbert-20270101/turn-0525/holonomy/ConnectedRareLogicalFinite.log"
+        }
+      ],
+      "additional_prerequisites": [
+        {
+          "path": "audit/sources/turn-0150/native_odd_rare_spectral_clip_triple_error_and_optimal_threshold.md",
+          "sha256": "c65bbd0e91352ab6a8caa7a6b3fd45550b1383f85920d08fde6092c4591ee41a",
+          "matches": [
+            "raw:record/checkpoints/grothendieck-20270101/turn-0150/native_odd_rare_spectral_clip_triple_error_and_optimal_threshold.md"
+          ],
+          "filename_matches": [],
+          "other_filename_matches": [
+            {
+              "base": "raw",
+              "path": "record/checkpoints/grothendieck-20270101/turn-0150/native_odd_rare_spectral_clip_triple_error_and_optimal_threshold.md",
+              "sha256": "c65bbd0e91352ab6a8caa7a6b3fd45550b1383f85920d08fde6092c4591ee41a"
+            }
+          ],
+          "source_path": "relay_reconcile/new_audits/predecessor_raw/native_odd_rare_spectral_clip_triple_error_and_optimal_threshold.md",
+          "frozen_path": "sources/relay_reconcile/new_audits/predecessor_raw/native_odd_rare_spectral_clip_triple_error_and_optimal_threshold.md",
+          "original_raw_match": "raw:record/checkpoints/grothendieck-20270101/turn-0150/native_odd_rare_spectral_clip_triple_error_and_optimal_threshold.md"
+        }
+      ],
+      "original_gate_status": [
+        "shared author finite and Lean complete; 9c connected tomography prerequisite pending full exact peer; fresh local replay before registration"
+      ],
+      "current_gate_status": "ready after actual normal PR723 merge and new direct-main hosted gates",
+      "new_evidence": [
+        {
+          "source_path": "root_hilbert_tail/independent_2678_2682_scope_and_replay.md",
+          "sha256": "9eaa769ec205522b0c1bad85c7c76755e01a5ccf3f09391761428cf2d78d9799",
+          "frozen_path": "sources/root_hilbert_tail/independent_2678_2682_scope_and_replay.md"
+        },
+        {
+          "source_path": "root_hilbert_tail/verify_2679_2681_2682.json",
+          "sha256": "1b558d9293bc7383e5ae248bedc6c6b92ea4bc6c1c861a4f3b5a66f2781867ba",
+          "frozen_path": "sources/root_hilbert_tail/verify_2679_2681_2682.json"
+        },
+        {
+          "source_path": "root_hilbert_tail/lean_2679_2681_2682.log",
+          "sha256": "60948b7cbaba1a3715dca6e1750028637de2552e4d46958d05774e4ca88ca1b9",
+          "frozen_path": "sources/root_hilbert_tail/lean_2679_2681_2682.log"
+        },
+        {
+          "source_path": "root_hilbert_tail/optimized_2679_2681_2682.log",
+          "sha256": "741d22c4055899e83aae904a39a3f4c8798e16ba374f2e9f6e053b11b4f502ef",
+          "frozen_path": "sources/root_hilbert_tail/optimized_2679_2681_2682.log"
+        }
+      ],
+      "reuse_existing_candidate_managed_paths": [
+        "computations/verification/verify_hilbert_recovered_connected_rare_clipping.py",
+        "formalization/Bgs/ConnectedRareLogicalFinite.lean"
+      ],
+      "current_additional_prerequisite_paths": [
+        "mathematics/fixed-map/native_complementary_connected_logical_tomography.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/predecessor_raw/native_odd_rare_spectral_clip_triple_error_and_optimal_threshold.md"
+      ],
+      "gates_now_pending": "normal #723 actual main with exact 9c tomography proof and audited clip prerequisite; reuse guarded finite and Lean; new registry/hosted gates",
+      "scope": "actual true rare triple / connected logical purity dichotomy, conditional forcing branch only; no signed closure",
+      "candidate_managed_receipts": [
+        {
+          "path": "computations/verification/verify_hilbert_recovered_connected_rare_clipping.py",
+          "sha256": "2f466c54a7f0058e0b987320feb6312887ac675d188d65ebaf4c6589d5780fdc",
+          "scope": "exact d66861ad clean candidate, becomes reusable only on actual #723 merge"
+        },
+        {
+          "path": "formalization/Bgs/ConnectedRareLogicalFinite.lean",
+          "sha256": "490178ed27efb37c48190e95cc5c34c43d7821f39a7f8c4f3a6e733ca8c8ec98",
+          "scope": "exact d66861ad clean candidate, becomes reusable only on actual #723 merge"
+        },
+        {
+          "path": "mathematics/fixed-map/native_complementary_connected_logical_tomography.md",
+          "sha256": "9c52bead8870053257b73540853cf21370a4893cc87a17e24ae57cfd1a14c586",
+          "scope": "exact d66861ad clean candidate; verify actual normal merge"
+        },
+        {
+          "path": "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/predecessor_raw/native_odd_rare_spectral_clip_triple_error_and_optimal_threshold.md",
+          "sha256": "c65bbd0e91352ab6a8caa7a6b3fd45550b1383f85920d08fde6092c4591ee41a",
+          "scope": "exact d66861ad clean candidate; verify actual normal merge"
+        }
+      ]
+    },
+    {
+      "id": "BGS-TRACE-2680",
+      "title": "Native compact model rigidity and optimal all-compact Haar frame threshold (conditional prerequisite)",
+      "state": "proposed_only_not_registered",
+      "dependencies": [
+        "BGS-TRACE-2650",
+        "BGS-TRACE-2653"
+      ],
+      "required_external": [
+        "NEW-ANISIMOV arXiv:1101.0053",
+        "NEW-GURALNICK-TIEP arXiv:1009.2535 DOI 10.4171/JEMS/313"
+      ],
+      "sources": [
+        {
+          "path": "geometry/native_hs_compact_model_rigidity.md",
+          "sha256": "4eec01eaaf303a5e127ac2628c563983b40ed0cefb660775de26eba36924f096",
+          "matches": [
+            "record/checkpoints/hilbert-20270101/turn-0412/geometry/native_hs_compact_model_rigidity.md"
+          ],
+          "filename_matches": [
+            "record/checkpoints/hilbert-20270101/turn-0412/geometry/native_hs_compact_model_rigidity.md"
+          ],
+          "source_path": "relay_reconcile/record/checkpoints/hilbert-20270101/turn-0412/geometry/native_hs_compact_model_rigidity.md",
+          "frozen_path": "sources/relay_reconcile/record/checkpoints/hilbert-20270101/turn-0412/geometry/native_hs_compact_model_rigidity.md",
+          "original_raw_match": "record/checkpoints/hilbert-20270101/turn-0412/geometry/native_hs_compact_model_rigidity.md"
+        },
+        {
+          "path": "geometry/native_optimal_all_compact_Haar_frame_threshold.md",
+          "sha256": "2299d7f8fc672f740a71077fb7f63964d1db8c911519ed393983859718295304",
+          "matches": [
+            "record/checkpoints/hilbert-20270101/turn-0426/geometry/native_optimal_all_compact_Haar_frame_threshold.md"
+          ],
+          "filename_matches": [
+            "record/checkpoints/hilbert-20270101/turn-0426/geometry/native_optimal_all_compact_Haar_frame_threshold.md"
+          ],
+          "source_path": "relay_reconcile/record/checkpoints/hilbert-20270101/turn-0426/geometry/native_optimal_all_compact_Haar_frame_threshold.md",
+          "frozen_path": "sources/relay_reconcile/record/checkpoints/hilbert-20270101/turn-0426/geometry/native_optimal_all_compact_Haar_frame_threshold.md",
+          "original_raw_match": "record/checkpoints/hilbert-20270101/turn-0426/geometry/native_optimal_all_compact_Haar_frame_threshold.md"
+        }
+      ],
+      "peer_receipts": [
+        {
+          "path": "fundamental/peer/independent_compact_model_review.md",
+          "sha256": "5134fb8cf537b5e06424566f7aa3cafdb7c96d6d8a75a5fd04f55a7c7ac55956",
+          "matches": [
+            "record/checkpoints/hilbert-20270101/turn-0415/fundamental/peer/independent_compact_model_review.md"
+          ],
+          "filename_matches": [
+            "record/checkpoints/hilbert-20270101/turn-0415/fundamental/peer/independent_compact_model_review.md"
+          ],
+          "source_path": "relay_reconcile/record/checkpoints/hilbert-20270101/turn-0415/fundamental/peer/independent_compact_model_review.md",
+          "frozen_path": "sources/relay_reconcile/record/checkpoints/hilbert-20270101/turn-0415/fundamental/peer/independent_compact_model_review.md",
+          "original_raw_match": "record/checkpoints/hilbert-20270101/turn-0415/fundamental/peer/independent_compact_model_review.md"
+        },
+        {
+          "path": "fundamental/peer/independent_optimal_compact_threshold.md",
+          "sha256": "4da3536cd4521eae9dd8d3dc5fec75fa2e5e81151b4dac1c97b73df56d723776",
+          "matches": [
+            "record/checkpoints/hilbert-20270101/turn-0426/fundamental/peer/independent_optimal_compact_threshold.md"
+          ],
+          "filename_matches": [
+            "record/checkpoints/hilbert-20270101/turn-0426/fundamental/peer/independent_optimal_compact_threshold.md"
+          ],
+          "source_path": "relay_reconcile/record/checkpoints/hilbert-20270101/turn-0426/fundamental/peer/independent_optimal_compact_threshold.md",
+          "frozen_path": "sources/relay_reconcile/record/checkpoints/hilbert-20270101/turn-0426/fundamental/peer/independent_optimal_compact_threshold.md",
+          "original_raw_match": "record/checkpoints/hilbert-20270101/turn-0426/fundamental/peer/independent_optimal_compact_threshold.md"
+        }
+      ],
+      "finite_assets": [
+        {
+          "path": "geometry/verify_compact_model_wrap.py",
+          "sha256": "4cbefb2d1800ea62fa57ebdd0f046f599db3fb349dd1b70e57996f272e096e2a",
+          "matches": [
+            "record/checkpoints/hilbert-20270101/turn-0412/geometry/verify_compact_model_wrap.py"
+          ],
+          "filename_matches": [
+            "record/checkpoints/hilbert-20270101/turn-0412/geometry/verify_compact_model_wrap.py"
+          ],
+          "source_path": "relay_reconcile/record/checkpoints/hilbert-20270101/turn-0412/geometry/verify_compact_model_wrap.py",
+          "frozen_path": "sources/relay_reconcile/record/checkpoints/hilbert-20270101/turn-0412/geometry/verify_compact_model_wrap.py",
+          "original_raw_match": "record/checkpoints/hilbert-20270101/turn-0412/geometry/verify_compact_model_wrap.py"
+        },
+        {
+          "path": "geometry/verify_optimal_compact_threshold.py",
+          "sha256": "df24f8ac2fc516a3d9688fde9ec022f6beb073ab03bc9532444bc8ca38024404",
+          "matches": [],
+          "filename_matches": [],
+          "disposition": "exact original verifier unavailable; separate independently reconstructed finite verifier provided, not same bytes"
+        },
+        {
+          "path": "geometry/optimal_compact_threshold_replay.json",
+          "sha256": "858028ff00d5f572382d7125f2beacc5716fb2b9b1d892dd9f9bfa072fd5a7a7",
+          "matches": [
+            "record/checkpoints/hilbert-20270101/turn-0439/geometry/optimal_compact_threshold_replay.json"
+          ],
+          "filename_matches": [
+            "record/checkpoints/hilbert-20270101/turn-0439/geometry/optimal_compact_threshold_replay.json"
+          ],
+          "source_path": "relay_reconcile/record/checkpoints/hilbert-20270101/turn-0439/geometry/optimal_compact_threshold_replay.json",
+          "frozen_path": "sources/relay_reconcile/record/checkpoints/hilbert-20270101/turn-0439/geometry/optimal_compact_threshold_replay.json",
+          "original_raw_match": "record/checkpoints/hilbert-20270101/turn-0439/geometry/optimal_compact_threshold_replay.json"
+        }
+      ],
+      "lean_assets": [
+        {
+          "path": "geometry/CompactModelWrapFinite.lean",
+          "sha256": "2509c061d6d239635f02a9031850c60068a04de616fd02ae413808faaef73e66",
+          "matches": [
+            "record/checkpoints/hilbert-20270101/turn-0412/geometry/CompactModelWrapFinite.lean"
+          ],
+          "filename_matches": [
+            "record/checkpoints/hilbert-20270101/turn-0412/geometry/CompactModelWrapFinite.lean"
+          ],
+          "source_path": "relay_reconcile/record/checkpoints/hilbert-20270101/turn-0412/geometry/CompactModelWrapFinite.lean",
+          "frozen_path": "sources/relay_reconcile/record/checkpoints/hilbert-20270101/turn-0412/geometry/CompactModelWrapFinite.lean",
+          "original_raw_match": "record/checkpoints/hilbert-20270101/turn-0412/geometry/CompactModelWrapFinite.lean"
+        },
+        {
+          "path": "geometry/OptimalCompactThresholdFinite.lean",
+          "sha256": "5ee80e11f93de21f03ff5558c8928e73f626ff81f0156bce10c456240972d9f1",
+          "matches": [
+            "record/checkpoints/hilbert-20270101/turn-0439/geometry/OptimalCompactThresholdFinite.lean"
+          ],
+          "filename_matches": [
+            "record/checkpoints/hilbert-20270101/turn-0439/geometry/OptimalCompactThresholdFinite.lean"
+          ],
+          "source_path": "relay_reconcile/record/checkpoints/hilbert-20270101/turn-0439/geometry/OptimalCompactThresholdFinite.lean",
+          "frozen_path": "sources/relay_reconcile/record/checkpoints/hilbert-20270101/turn-0439/geometry/OptimalCompactThresholdFinite.lean",
+          "original_raw_match": "record/checkpoints/hilbert-20270101/turn-0439/geometry/OptimalCompactThresholdFinite.lean"
+        }
+      ],
+      "additional_prerequisites": [],
+      "original_gate_status": [
+        "new direct source contracts required, geometry/compact_external_source_proposals.json; may keep raw-only if scope/time constraints"
+      ],
+      "current_gate_status": "reserved; new canonical direct external admission/dependency validation and hosted gates required",
+      "new_evidence": [
+        {
+          "source_path": "root_hilbert_tail/independent_2678_2682_scope_and_replay.md",
+          "sha256": "9eaa769ec205522b0c1bad85c7c76755e01a5ccf3f09391761428cf2d78d9799",
+          "frozen_path": "sources/root_hilbert_tail/independent_2678_2682_scope_and_replay.md"
+        },
+        {
+          "source_path": "root_hilbert_tail/verify_2680_wrap.json",
+          "sha256": "fba5f3a25c4e8e1a7f2a66608a58112e96d589c2ccbb00135db90a1582136624",
+          "frozen_path": "sources/root_hilbert_tail/verify_2680_wrap.json"
+        },
+        {
+          "source_path": "root_hilbert_tail/lean_2680_wrap.log",
+          "sha256": "09aba9aa283bc004269aea6853e7754fa5ddf798ca9a7a79515f3122240b7543",
+          "frozen_path": "sources/root_hilbert_tail/lean_2680_wrap.log"
+        },
+        {
+          "source_path": "root_hilbert_tail/lean_2680_optimal.log",
+          "sha256": "fc6c073872e4edccea2ed8e382d189ff8c59d657a72d810b54afc2c96722462a",
+          "frozen_path": "sources/root_hilbert_tail/lean_2680_optimal.log"
+        },
+        {
+          "source_path": "root_hilbert_tail/optimized_2680_wrap.log",
+          "sha256": "db8f954713a99eccdb94238ad54ce112d9bdec9dee2082a0d5422a01daeda222",
+          "frozen_path": "sources/root_hilbert_tail/optimized_2680_wrap.log"
+        },
+        {
+          "source_path": "relay_reconcile/new_cycle_reviews/followup_audit/compact_primary_contracts/compact_primary_source_contract_receipt.json",
+          "sha256": "0311f337301a5b2a8d029ca270c3e98163f0bfdde58a9aac31baf8d83f630b88",
+          "frozen_path": "sources/relay_reconcile/new_cycle_reviews/followup_audit/compact_primary_contracts/compact_primary_source_contract_receipt.json"
+        },
+        {
+          "source_path": "relay_reconcile/new_cycle_reviews/followup_audit/compact_primary_contracts/independent_2680_primary_contract_review.md",
+          "sha256": "11febcdcd1ab9453fccebf9322957a969f4ab0cdc08ecefc14e9191294b51058",
+          "frozen_path": "sources/relay_reconcile/new_cycle_reviews/followup_audit/compact_primary_contracts/independent_2680_primary_contract_review.md"
+        },
+        {
+          "source_path": "relay_reconcile/new_cycle_reviews/followup_audit/compact_primary_contracts/verify_optimal_compact_threshold_reconstructed_independent.py",
+          "sha256": "47ffe4334c6bceeccd14f3c4732756ecab508adfebd74e0cc15736806b1634b9",
+          "frozen_path": "sources/relay_reconcile/new_cycle_reviews/followup_audit/compact_primary_contracts/verify_optimal_compact_threshold_reconstructed_independent.py"
+        },
+        {
+          "source_path": "relay_reconcile/new_cycle_reviews/followup_audit/compact_primary_contracts/optimal_compact_threshold_reconstructed_independent.json",
+          "sha256": "90c472a4b16c8037b646a909d9bad488801b1105268d122c00057580200ba6dc",
+          "frozen_path": "sources/relay_reconcile/new_cycle_reviews/followup_audit/compact_primary_contracts/optimal_compact_threshold_reconstructed_independent.json"
+        },
+        {
+          "source_path": "relay_reconcile/new_cycle_reviews/followup_audit/compact_primary_contracts/optimized-O.log",
+          "sha256": "a16948ac76638273c02bfa19eea3491f68c87b9a5597e797308cdaae355650ee",
+          "frozen_path": "sources/relay_reconcile/new_cycle_reviews/followup_audit/compact_primary_contracts/optimized-O.log"
+        },
+        {
+          "source_path": "relay_reconcile/new_cycle_reviews/followup_audit/compact_primary_contracts/optimized-OO.log",
+          "sha256": "a16948ac76638273c02bfa19eea3491f68c87b9a5597e797308cdaae355650ee",
+          "frozen_path": "sources/relay_reconcile/new_cycle_reviews/followup_audit/compact_primary_contracts/optimized-OO.log"
+        },
+        {
+          "source_path": "relay_reconcile/new_cycle_reviews/followup_audit/compact_primary_contracts/schur_weyl_degree_four_contract.md",
+          "sha256": "8fc5ff007164ecde3105747a050e40fbbd19c18a41ec5b52fddf9ca4663a30f1",
+          "frozen_path": "sources/relay_reconcile/new_cycle_reviews/followup_audit/compact_primary_contracts/schur_weyl_degree_four_contract.md"
+        },
+        {
+          "source_path": "relay_reconcile/new_cycle_reviews/followup_audit/compact_primary_contracts/schur_weyl_degree_four_contract_receipt.json",
+          "sha256": "664a113499f2c96207c52cd30ef1d74e61fb48dae505b2f8cd27128c0042bd36",
+          "frozen_path": "sources/relay_reconcile/new_cycle_reviews/followup_audit/compact_primary_contracts/schur_weyl_degree_four_contract_receipt.json"
+        },
+        {
+          "source_path": "relay_reconcile/record/checkpoints/hilbert-20270101/turn-0457/geometry/compact_external_source_proposals.json",
+          "sha256": "79960ca31b53851aa76d2267d2b151b62b8f9fd18bcef859338f3e656ce0c5c3",
+          "frozen_path": "sources/relay_reconcile/record/checkpoints/hilbert-20270101/turn-0457/geometry/compact_external_source_proposals.json"
+        }
+      ],
+      "scope": "conditional compact model at stated physical library normalized HS budget, optimal all-fixed-order Haar frame threshold, no actual existence/rounding/mixing rate",
+      "gates_now_pending": "new direct external records Anisimov/Guralnick–Tiep/classical Schur–Weyl as needed, fresh canonical integration and full hosted gates; exact older optimal script not recovered, transparent replacement finite controls"
+    },
+    {
+      "id": "BGS-TRACE-2681",
+      "title": "Native rank and structure-constrained compact obstructions to rare triples",
+      "state": "proposed_only_not_registered",
+      "dependencies": [
+        "BGS-TRACE-2677",
+        "BGS-TRACE-2679",
+        "BGS-TRACE-2680",
+        "BGS-TRACE-2636",
+        "BGS-TRACE-2646"
+      ],
+      "required_external": [
+        "existing Schur–Weyl/hook-content contract if available; check direct use"
+      ],
+      "sources": [
+        {
+          "path": "holonomy/native_rank_and_compact_obstructions_to_rare_triples.md",
+          "sha256": "40c9d8df3d690ce7339e45f6141c2db872c2b0ba7919f59e46b30ad3e252d190",
+          "matches": [
+            "record/checkpoints/hilbert-20270101/turn-0513/holonomy/native_rank_and_compact_obstructions_to_rare_triples.md"
+          ],
+          "filename_matches": [
+            "record/checkpoints/hilbert-20270101/turn-0513/holonomy/native_rank_and_compact_obstructions_to_rare_triples.md"
+          ],
+          "source_path": "relay_reconcile/record/checkpoints/hilbert-20270101/turn-0513/holonomy/native_rank_and_compact_obstructions_to_rare_triples.md",
+          "frozen_path": "sources/relay_reconcile/record/checkpoints/hilbert-20270101/turn-0513/holonomy/native_rank_and_compact_obstructions_to_rare_triples.md",
+          "original_raw_match": "record/checkpoints/hilbert-20270101/turn-0513/holonomy/native_rank_and_compact_obstructions_to_rare_triples.md"
+        }
+      ],
+      "peer_receipts": [
+        {
+          "path": "geometry/independent_compact_rare_triple_review.md",
+          "sha256": "1cd61dcb27320aff95d2be80b7fdbc09bcc21e5a64767ad9d153c90976d1bd41",
+          "matches": [
+            "record/checkpoints/hilbert-20270101/turn-0518/geometry/independent_compact_rare_triple_review.md"
+          ],
+          "filename_matches": [
+            "record/checkpoints/hilbert-20270101/turn-0518/geometry/independent_compact_rare_triple_review.md"
+          ],
+          "source_path": "relay_reconcile/record/checkpoints/hilbert-20270101/turn-0518/geometry/independent_compact_rare_triple_review.md",
+          "frozen_path": "sources/relay_reconcile/record/checkpoints/hilbert-20270101/turn-0518/geometry/independent_compact_rare_triple_review.md",
+          "original_raw_match": "record/checkpoints/hilbert-20270101/turn-0518/geometry/independent_compact_rare_triple_review.md"
+        }
+      ],
+      "finite_assets": [
+        {
+          "path": "holonomy/verify_connected_rare_clipping.py",
+          "sha256": "5bebd290a0f1f163c6c3a3ff070263865f6ef5ba88bcc0175ea48fc38dbbc834",
+          "matches": [
+            "record/checkpoints/hilbert-20270101/turn-0525/holonomy/verify_connected_rare_clipping.py"
+          ],
+          "filename_matches": [
+            "record/checkpoints/hilbert-20270101/turn-0525/holonomy/verify_connected_rare_clipping.py"
+          ],
+          "source_path": "relay_reconcile/record/checkpoints/hilbert-20270101/turn-0525/holonomy/verify_connected_rare_clipping.py",
+          "frozen_path": "sources/relay_reconcile/record/checkpoints/hilbert-20270101/turn-0525/holonomy/verify_connected_rare_clipping.py",
+          "original_raw_match": "record/checkpoints/hilbert-20270101/turn-0525/holonomy/verify_connected_rare_clipping.py"
+        },
+        {
+          "path": "holonomy/connected_rare_clipping_finite.json",
+          "sha256": "1b558d9293bc7383e5ae248bedc6c6b92ea4bc6c1c861a4f3b5a66f2781867ba",
+          "matches": [
+            "record/checkpoints/hilbert-20270101/turn-0525/holonomy/connected_rare_clipping_finite.json"
+          ],
+          "filename_matches": [
+            "record/checkpoints/hilbert-20270101/turn-0525/holonomy/connected_rare_clipping_finite.json"
+          ],
+          "source_path": "relay_reconcile/record/checkpoints/hilbert-20270101/turn-0525/holonomy/connected_rare_clipping_finite.json",
+          "frozen_path": "sources/relay_reconcile/record/checkpoints/hilbert-20270101/turn-0525/holonomy/connected_rare_clipping_finite.json",
+          "original_raw_match": "record/checkpoints/hilbert-20270101/turn-0525/holonomy/connected_rare_clipping_finite.json"
+        }
+      ],
+      "lean_assets": [
+        {
+          "path": "holonomy/ConnectedRareLogicalFinite.lean",
+          "sha256": "490178ed27efb37c48190e95cc5c34c43d7821f39a7f8c4f3a6e733ca8c8ec98",
+          "matches": [
+            "record/checkpoints/hilbert-20270101/turn-0525/holonomy/ConnectedRareLogicalFinite.lean"
+          ],
+          "filename_matches": [
+            "record/checkpoints/hilbert-20270101/turn-0525/holonomy/ConnectedRareLogicalFinite.lean"
+          ],
+          "source_path": "relay_reconcile/record/checkpoints/hilbert-20270101/turn-0525/holonomy/ConnectedRareLogicalFinite.lean",
+          "frozen_path": "sources/relay_reconcile/record/checkpoints/hilbert-20270101/turn-0525/holonomy/ConnectedRareLogicalFinite.lean",
+          "original_raw_match": "record/checkpoints/hilbert-20270101/turn-0525/holonomy/ConnectedRareLogicalFinite.lean"
+        },
+        {
+          "path": "holonomy/ConnectedRareLogicalFinite.log",
+          "sha256": "60948b7cbaba1a3715dca6e1750028637de2552e4d46958d05774e4ca88ca1b9",
+          "matches": [
+            "record/checkpoints/hilbert-20270101/turn-0525/holonomy/ConnectedRareLogicalFinite.log"
+          ],
+          "filename_matches": [
+            "record/checkpoints/hilbert-20270101/turn-0525/holonomy/ConnectedRareLogicalFinite.log"
+          ],
+          "source_path": "relay_reconcile/record/checkpoints/hilbert-20270101/turn-0525/holonomy/ConnectedRareLogicalFinite.log",
+          "frozen_path": "sources/relay_reconcile/record/checkpoints/hilbert-20270101/turn-0525/holonomy/ConnectedRareLogicalFinite.log",
+          "original_raw_match": "record/checkpoints/hilbert-20270101/turn-0525/holonomy/ConnectedRareLogicalFinite.log"
+        }
+      ],
+      "additional_prerequisites": [
+        {
+          "path": "audit/sources/turn-0150/native_odd_rare_spectral_clip_triple_error_and_optimal_threshold.md",
+          "sha256": "c65bbd0e91352ab6a8caa7a6b3fd45550b1383f85920d08fde6092c4591ee41a",
+          "matches": [
+            "raw:record/checkpoints/grothendieck-20270101/turn-0150/native_odd_rare_spectral_clip_triple_error_and_optimal_threshold.md"
+          ],
+          "filename_matches": [],
+          "other_filename_matches": [
+            {
+              "base": "raw",
+              "path": "record/checkpoints/grothendieck-20270101/turn-0150/native_odd_rare_spectral_clip_triple_error_and_optimal_threshold.md",
+              "sha256": "c65bbd0e91352ab6a8caa7a6b3fd45550b1383f85920d08fde6092c4591ee41a"
+            }
+          ],
+          "source_path": "relay_reconcile/new_audits/predecessor_raw/native_odd_rare_spectral_clip_triple_error_and_optimal_threshold.md",
+          "frozen_path": "sources/relay_reconcile/new_audits/predecessor_raw/native_odd_rare_spectral_clip_triple_error_and_optimal_threshold.md",
+          "original_raw_match": "raw:record/checkpoints/grothendieck-20270101/turn-0150/native_odd_rare_spectral_clip_triple_error_and_optimal_threshold.md"
+        }
+      ],
+      "original_gate_status": [
+        "shared author finite and Lean complete; requires 9c and complete reviewed compact 2680 classification/new contracts; do not mark whole source ready if compact antecedent held"
+      ],
+      "current_gate_status": "reserved; new canonical direct external admission/dependency validation and hosted gates required",
+      "new_evidence": [
+        {
+          "source_path": "root_hilbert_tail/independent_2678_2682_scope_and_replay.md",
+          "sha256": "9eaa769ec205522b0c1bad85c7c76755e01a5ccf3f09391761428cf2d78d9799",
+          "frozen_path": "sources/root_hilbert_tail/independent_2678_2682_scope_and_replay.md"
+        },
+        {
+          "source_path": "root_hilbert_tail/verify_2679_2681_2682.json",
+          "sha256": "1b558d9293bc7383e5ae248bedc6c6b92ea4bc6c1c861a4f3b5a66f2781867ba",
+          "frozen_path": "sources/root_hilbert_tail/verify_2679_2681_2682.json"
+        },
+        {
+          "source_path": "root_hilbert_tail/lean_2679_2681_2682.log",
+          "sha256": "60948b7cbaba1a3715dca6e1750028637de2552e4d46958d05774e4ca88ca1b9",
+          "frozen_path": "sources/root_hilbert_tail/lean_2679_2681_2682.log"
+        },
+        {
+          "source_path": "root_hilbert_tail/optimized_2679_2681_2682.log",
+          "sha256": "741d22c4055899e83aae904a39a3f4c8798e16ba374f2e9f6e053b11b4f502ef",
+          "frozen_path": "sources/root_hilbert_tail/optimized_2679_2681_2682.log"
+        },
+        {
+          "source_path": "relay_reconcile/new_cycle_reviews/followup_audit/compact_primary_contracts/schur_weyl_degree_four_contract.md",
+          "sha256": "8fc5ff007164ecde3105747a050e40fbbd19c18a41ec5b52fddf9ca4663a30f1",
+          "frozen_path": "sources/relay_reconcile/new_cycle_reviews/followup_audit/compact_primary_contracts/schur_weyl_degree_four_contract.md"
+        },
+        {
+          "source_path": "relay_reconcile/new_cycle_reviews/followup_audit/compact_primary_contracts/schur_weyl_degree_four_contract_receipt.json",
+          "sha256": "664a113499f2c96207c52cd30ef1d74e61fb48dae505b2f8cd27128c0042bd36",
+          "frozen_path": "sources/relay_reconcile/new_cycle_reviews/followup_audit/compact_primary_contracts/schur_weyl_degree_four_contract_receipt.json"
+        }
+      ],
+      "reuse_existing_candidate_managed_paths": [
+        "computations/verification/verify_hilbert_recovered_connected_rare_clipping.py",
+        "formalization/Bgs/ConnectedRareLogicalFinite.lean"
+      ],
+      "current_additional_prerequisite_paths": [
+        "mathematics/fixed-map/native_complementary_connected_logical_tomography.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/predecessor_raw/native_odd_rare_spectral_clip_triple_error_and_optimal_threshold.md"
+      ],
+      "gates_now_pending": "all canonical dependency 2679 and 2680, direct classical Schur–Weyl contract and exact hosted gates",
+      "scope": "clipping-resistant rank threshold and compact-model conditional rare triple obstruction at exact reference fiber, not actual model rounding",
+      "candidate_managed_receipts": [
+        {
+          "path": "computations/verification/verify_hilbert_recovered_connected_rare_clipping.py",
+          "sha256": "2f466c54a7f0058e0b987320feb6312887ac675d188d65ebaf4c6589d5780fdc",
+          "scope": "exact d66861ad clean candidate, becomes reusable only on actual #723 merge"
+        },
+        {
+          "path": "formalization/Bgs/ConnectedRareLogicalFinite.lean",
+          "sha256": "490178ed27efb37c48190e95cc5c34c43d7821f39a7f8c4f3a6e733ca8c8ec98",
+          "scope": "exact d66861ad clean candidate, becomes reusable only on actual #723 merge"
+        },
+        {
+          "path": "mathematics/fixed-map/native_complementary_connected_logical_tomography.md",
+          "sha256": "9c52bead8870053257b73540853cf21370a4893cc87a17e24ae57cfd1a14c586",
+          "scope": "exact d66861ad clean candidate; verify actual normal merge"
+        },
+        {
+          "path": "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/predecessor_raw/native_odd_rare_spectral_clip_triple_error_and_optimal_threshold.md",
+          "sha256": "c65bbd0e91352ab6a8caa7a6b3fd45550b1383f85920d08fde6092c4591ee41a",
+          "scope": "exact d66861ad clean candidate; verify actual normal merge"
+        }
+      ]
+    },
+    {
+      "id": "BGS-TRACE-2682",
+      "title": "Sharp constructive nonnative rare-rectangle clipping code attaining rank and purity obstruction powers",
+      "state": "proposed_only_not_registered",
+      "dependencies": [
+        "BGS-TRACE-2679",
+        "BGS-TRACE-2681"
+      ],
+      "required_external": [],
+      "sources": [
+        {
+          "path": "holonomy/general_sharp_rare_rectangle_clipping_code.md",
+          "sha256": "7e6d4ab7ae9c9d6fb6de346aa26bd7d519a4fbfcf83faebda46391e3c09254b5",
+          "matches": [
+            "record/checkpoints/hilbert-20270101/turn-0518/holonomy/general_sharp_rare_rectangle_clipping_code.md"
+          ],
+          "filename_matches": [
+            "record/checkpoints/hilbert-20270101/turn-0518/holonomy/general_sharp_rare_rectangle_clipping_code.md"
+          ],
+          "source_path": "relay_reconcile/record/checkpoints/hilbert-20270101/turn-0518/holonomy/general_sharp_rare_rectangle_clipping_code.md",
+          "frozen_path": "sources/relay_reconcile/record/checkpoints/hilbert-20270101/turn-0518/holonomy/general_sharp_rare_rectangle_clipping_code.md",
+          "original_raw_match": "record/checkpoints/hilbert-20270101/turn-0518/holonomy/general_sharp_rare_rectangle_clipping_code.md"
+        }
+      ],
+      "peer_receipts": [],
+      "finite_assets": [
+        {
+          "path": "holonomy/verify_connected_rare_clipping.py",
+          "sha256": "5bebd290a0f1f163c6c3a3ff070263865f6ef5ba88bcc0175ea48fc38dbbc834",
+          "matches": [
+            "record/checkpoints/hilbert-20270101/turn-0525/holonomy/verify_connected_rare_clipping.py"
+          ],
+          "filename_matches": [
+            "record/checkpoints/hilbert-20270101/turn-0525/holonomy/verify_connected_rare_clipping.py"
+          ],
+          "source_path": "relay_reconcile/record/checkpoints/hilbert-20270101/turn-0525/holonomy/verify_connected_rare_clipping.py",
+          "frozen_path": "sources/relay_reconcile/record/checkpoints/hilbert-20270101/turn-0525/holonomy/verify_connected_rare_clipping.py",
+          "original_raw_match": "record/checkpoints/hilbert-20270101/turn-0525/holonomy/verify_connected_rare_clipping.py"
+        },
+        {
+          "path": "holonomy/connected_rare_clipping_finite.json",
+          "sha256": "1b558d9293bc7383e5ae248bedc6c6b92ea4bc6c1c861a4f3b5a66f2781867ba",
+          "matches": [
+            "record/checkpoints/hilbert-20270101/turn-0525/holonomy/connected_rare_clipping_finite.json"
+          ],
+          "filename_matches": [
+            "record/checkpoints/hilbert-20270101/turn-0525/holonomy/connected_rare_clipping_finite.json"
+          ],
+          "source_path": "relay_reconcile/record/checkpoints/hilbert-20270101/turn-0525/holonomy/connected_rare_clipping_finite.json",
+          "frozen_path": "sources/relay_reconcile/record/checkpoints/hilbert-20270101/turn-0525/holonomy/connected_rare_clipping_finite.json",
+          "original_raw_match": "record/checkpoints/hilbert-20270101/turn-0525/holonomy/connected_rare_clipping_finite.json"
+        }
+      ],
+      "lean_assets": [
+        {
+          "path": "holonomy/ConnectedRareLogicalFinite.lean",
+          "sha256": "490178ed27efb37c48190e95cc5c34c43d7821f39a7f8c4f3a6e733ca8c8ec98",
+          "matches": [
+            "record/checkpoints/hilbert-20270101/turn-0525/holonomy/ConnectedRareLogicalFinite.lean"
+          ],
+          "filename_matches": [
+            "record/checkpoints/hilbert-20270101/turn-0525/holonomy/ConnectedRareLogicalFinite.lean"
+          ],
+          "source_path": "relay_reconcile/record/checkpoints/hilbert-20270101/turn-0525/holonomy/ConnectedRareLogicalFinite.lean",
+          "frozen_path": "sources/relay_reconcile/record/checkpoints/hilbert-20270101/turn-0525/holonomy/ConnectedRareLogicalFinite.lean",
+          "original_raw_match": "record/checkpoints/hilbert-20270101/turn-0525/holonomy/ConnectedRareLogicalFinite.lean"
+        },
+        {
+          "path": "holonomy/ConnectedRareLogicalFinite.log",
+          "sha256": "60948b7cbaba1a3715dca6e1750028637de2552e4d46958d05774e4ca88ca1b9",
+          "matches": [
+            "record/checkpoints/hilbert-20270101/turn-0525/holonomy/ConnectedRareLogicalFinite.log"
+          ],
+          "filename_matches": [
+            "record/checkpoints/hilbert-20270101/turn-0525/holonomy/ConnectedRareLogicalFinite.log"
+          ],
+          "source_path": "relay_reconcile/record/checkpoints/hilbert-20270101/turn-0525/holonomy/ConnectedRareLogicalFinite.log",
+          "frozen_path": "sources/relay_reconcile/record/checkpoints/hilbert-20270101/turn-0525/holonomy/ConnectedRareLogicalFinite.log",
+          "original_raw_match": "record/checkpoints/hilbert-20270101/turn-0525/holonomy/ConnectedRareLogicalFinite.log"
+        }
+      ],
+      "additional_prerequisites": [
+        {
+          "path": "audit/sources/turn-0150/native_odd_rare_spectral_clip_triple_error_and_optimal_threshold.md",
+          "sha256": "c65bbd0e91352ab6a8caa7a6b3fd45550b1383f85920d08fde6092c4591ee41a",
+          "matches": [
+            "raw:record/checkpoints/grothendieck-20270101/turn-0150/native_odd_rare_spectral_clip_triple_error_and_optimal_threshold.md"
+          ],
+          "filename_matches": [],
+          "other_filename_matches": [
+            {
+              "base": "raw",
+              "path": "record/checkpoints/grothendieck-20270101/turn-0150/native_odd_rare_spectral_clip_triple_error_and_optimal_threshold.md",
+              "sha256": "c65bbd0e91352ab6a8caa7a6b3fd45550b1383f85920d08fde6092c4591ee41a"
+            }
+          ],
+          "source_path": "relay_reconcile/new_audits/predecessor_raw/native_odd_rare_spectral_clip_triple_error_and_optimal_threshold.md",
+          "frozen_path": "sources/relay_reconcile/new_audits/predecessor_raw/native_odd_rare_spectral_clip_triple_error_and_optimal_threshold.md",
+          "original_raw_match": "raw:record/checkpoints/grothendieck-20270101/turn-0150/native_odd_rare_spectral_clip_triple_error_and_optimal_threshold.md"
+        }
+      ],
+      "original_gate_status": [
+        "shared author finite and Lean complete; final independent exact comparison review pending"
+      ],
+      "current_gate_status": "reserved; new canonical direct external admission/dependency validation and hosted gates required",
+      "new_evidence": [
+        {
+          "source_path": "root_hilbert_tail/independent_2678_2682_scope_and_replay.md",
+          "sha256": "9eaa769ec205522b0c1bad85c7c76755e01a5ccf3f09391761428cf2d78d9799",
+          "frozen_path": "sources/root_hilbert_tail/independent_2678_2682_scope_and_replay.md"
+        },
+        {
+          "source_path": "root_hilbert_tail/verify_2679_2681_2682.json",
+          "sha256": "1b558d9293bc7383e5ae248bedc6c6b92ea4bc6c1c861a4f3b5a66f2781867ba",
+          "frozen_path": "sources/root_hilbert_tail/verify_2679_2681_2682.json"
+        },
+        {
+          "source_path": "root_hilbert_tail/lean_2679_2681_2682.log",
+          "sha256": "60948b7cbaba1a3715dca6e1750028637de2552e4d46958d05774e4ca88ca1b9",
+          "frozen_path": "sources/root_hilbert_tail/lean_2679_2681_2682.log"
+        },
+        {
+          "source_path": "root_hilbert_tail/optimized_2679_2681_2682.log",
+          "sha256": "741d22c4055899e83aae904a39a3f4c8798e16ba374f2e9f6e053b11b4f502ef",
+          "frozen_path": "sources/root_hilbert_tail/optimized_2679_2681_2682.log"
+        }
+      ],
+      "reuse_existing_candidate_managed_paths": [
+        "computations/verification/verify_hilbert_recovered_connected_rare_clipping.py",
+        "formalization/Bgs/ConnectedRareLogicalFinite.lean"
+      ],
+      "current_additional_prerequisite_paths": [
+        "mathematics/fixed-map/native_complementary_connected_logical_tomography.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/predecessor_raw/native_odd_rare_spectral_clip_triple_error_and_optimal_threshold.md"
+      ],
+      "gates_now_pending": "canonical dependencies 2679 and 2681 after compact admission and hosted gates",
+      "scope": "exact nonnative comparator constructive rare-clipping code, not actual native counterexample",
+      "candidate_managed_receipts": [
+        {
+          "path": "computations/verification/verify_hilbert_recovered_connected_rare_clipping.py",
+          "sha256": "2f466c54a7f0058e0b987320feb6312887ac675d188d65ebaf4c6589d5780fdc",
+          "scope": "exact d66861ad clean candidate, becomes reusable only on actual #723 merge"
+        },
+        {
+          "path": "formalization/Bgs/ConnectedRareLogicalFinite.lean",
+          "sha256": "490178ed27efb37c48190e95cc5c34c43d7821f39a7f8c4f3a6e733ca8c8ec98",
+          "scope": "exact d66861ad clean candidate, becomes reusable only on actual #723 merge"
+        },
+        {
+          "path": "mathematics/fixed-map/native_complementary_connected_logical_tomography.md",
+          "sha256": "9c52bead8870053257b73540853cf21370a4893cc87a17e24ae57cfd1a14c586",
+          "scope": "exact d66861ad clean candidate; verify actual normal merge"
+        },
+        {
+          "path": "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/predecessor_raw/native_odd_rare_spectral_clip_triple_error_and_optimal_threshold.md",
+          "sha256": "c65bbd0e91352ab6a8caa7a6b3fd45550b1383f85920d08fde6092c4591ee41a",
+          "scope": "exact d66861ad clean candidate; verify actual normal merge"
+        }
+      ]
+    }
+  ],
+  "private_primary_receipts": [
+    {
+      "source_path": "relay_reconcile/new_cycle_reviews/followup_audit/compact_primary_contracts/anisimov_1101.0053v2.pdf",
+      "sha256": "88751bc5da1581633c72e894b89bc4f8ed722cd2c40b9474924344905f44bf46",
+      "frozen_path": "private_primary_receipts/relay_reconcile/new_cycle_reviews/followup_audit/compact_primary_contracts/anisimov_1101.0053v2.pdf"
+    },
+    {
+      "source_path": "relay_reconcile/new_cycle_reviews/followup_audit/compact_primary_contracts/guralnick_tiep_1009.2535v1.pdf",
+      "sha256": "06688fb2c16c1b0b3bfc10789d0d58037ab66f7a71780b01a7e508bd79afe738",
+      "frozen_path": "private_primary_receipts/relay_reconcile/new_cycle_reviews/followup_audit/compact_primary_contracts/guralnick_tiep_1009.2535v1.pdf"
+    },
+    {
+      "source_path": "relay_reconcile/new_cycle_reviews/followup_audit/compact_primary_contracts/etingof_representation_0901.0827v5.pdf",
+      "sha256": "30325e113dcd5d9d6153cb257e1dfca8f44df19ce8d0c3019df63563ac1e0a3c",
+      "frozen_path": "private_primary_receipts/relay_reconcile/new_cycle_reviews/followup_audit/compact_primary_contracts/etingof_representation_0901.0827v5.pdf"
+    }
+  ]
+}

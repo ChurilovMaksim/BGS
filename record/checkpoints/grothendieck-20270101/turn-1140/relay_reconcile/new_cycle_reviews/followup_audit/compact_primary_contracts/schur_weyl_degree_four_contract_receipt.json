@@ -1,0 +1,57 @@
+{
+  "schema": "bgs-external-source-candidate-receipt-v1",
+  "scope": "classical source mapping candidate, no maintained edit",
+  "candidate_registry_fields": {
+    "id": "EXT-ETINGOF-ETAL-2011-SCHUR-WEYL-DIMENSION",
+    "authors": [
+      "Pavel Etingof",
+      "Oleg Golberg",
+      "Sebastian Hensel",
+      "Tiankai Liu",
+      "Alex Schwendner",
+      "Dmitry Vaintrob",
+      "Elena Yudovina"
+    ],
+    "title": "Introduction to representation theory",
+    "identifier": "arXiv:0901.0827v5",
+    "pinned_version": "arXiv v5 last revised 1 February 2011; downloaded 108-page PDF, internal typeset date 26 November 2024, exact SHA256 30325e113dcd5d9d6153cb257e1dfca8f44df19ce8d0c3019df63563ac1e0a3c",
+    "locator": "Theorem 4.57 and Corollary 4.59 printed p.65; Proposition 4.62 printed p.66; Theorem 4.63 printed p.67; Remark 4.67 printed p.68 (zero-based PDF pp.64–67).",
+    "mapping": "Classical Schur–Weyl pure tensor mutual centralizer/partition constituents and Weyl dimension product, used for fixed bidegree mixed commutant by reshuffling and exact degree-two/four same-sign local representation dimension lower bound. Restricting to SU changes no irreducible dimension. No actual compact approximation, group selection, Haar mixing, native frame or BGS universality follows.",
+    "dependency_role": "Narrow pure-tensor representation and dimension formula input (classical).",
+    "source_url": "https://arxiv.org/pdf/0901.0827v5",
+    "checked_on": "2027-01-01"
+  },
+  "direct_claim_dependency_candidates": [
+    "BGS-TRACE-2680",
+    "BGS-TRACE-2681"
+  ],
+  "indirect_canonical_impact_pending": true,
+  "source_observations": {
+    "metadata_landing": "https://arxiv.org/abs/0901.0827v5",
+    "primary_text_check": {
+      "url": "https://arxiv.org/pdf/0901.0827v5",
+      "pdf_sha256": "30325e113dcd5d9d6153cb257e1dfca8f44df19ce8d0c3019df63563ac1e0a3c",
+      "bytes": 856495,
+      "page_count": 108,
+      "locator_hits": {
+        "Theorem 4.57": [
+          64
+        ],
+        "Corollary 4.59": [
+          64
+        ],
+        "Proposition 4.62": [
+          65
+        ],
+        "Theorem 4.63": [
+          66
+        ],
+        "Remark 4.67": [
+          67
+        ]
+      }
+    },
+    "hypothesis_mapping_review_sha256": "8fc5ff007164ecde3105747a050e40fbbd19c18a41ec5b52fddf9ca4663a30f1"
+  },
+  "gate_status": "Primary scoped formula and project map independently verified; canonical registry impact and exact base incorporation pending."
+}

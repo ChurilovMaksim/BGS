@@ -1,0 +1,644 @@
+{
+  "test_merge": "2bf46c00f578ffd86d822fe0052eba212f2eaebf",
+  "preflight_job": 164422099372,
+  "formalization_job": 164422099375,
+  "preflight_tests": 741,
+  "failures": 193,
+  "groups": {
+    "entry_and_import_optimized": 128,
+    "false_predicate_optimized": 64,
+    "static_coverage": 1
+  },
+  "affected": [
+    "computations/verification/verify_hilbert_recovered_additive_inverse_stinespring.py",
+    "computations/verification/verify_hilbert_recovered_arbitrary_source_trace_path_reconstructed.py",
+    "computations/verification/verify_hilbert_recovered_common_phase_gaussian_pressure.py",
+    "computations/verification/verify_hilbert_recovered_connected_rare_clipping.py",
+    "computations/verification/verify_hilbert_recovered_critical_pressure_hidden_phase.py",
+    "computations/verification/verify_hilbert_recovered_critical_pressure_moving_experiment.py",
+    "computations/verification/verify_hilbert_recovered_frozen_current_quantum_lists.py",
+    "computations/verification/verify_hilbert_recovered_independent_additive_inverse_coarea_controls.py",
+    "computations/verification/verify_hilbert_recovered_independent_single_winding_design_controls.py",
+    "computations/verification/verify_hilbert_recovered_low_kraus_inverse_independent.py",
+    "computations/verification/verify_hilbert_recovered_native_level_one_and_pressure_horizon.py",
+    "computations/verification/verify_hilbert_recovered_paired_testing_and_optimal_heat.py",
+    "computations/verification/verify_hilbert_recovered_principal_clock_thermodynamic_entropy.py",
+    "computations/verification/verify_hilbert_recovered_rational_character_and_casimir_recovered.py",
+    "computations/verification/verify_hilbert_recovered_survivor_Jordan_plateau.py",
+    "computations/verification/verify_hilbert_recovered_survivor_algebra_plateaux.py"
+  ],
+  "observed_failure": "All 16 maintained protected verification modules use noncanonical custom guard/messages. No relaxation of policy allowed; preserve original raw scripts, only canonical maintained guards plus provenance/replay.",
+  "formalization": {
+    "build_jobs": 10405,
+    "exact_head": true,
+    "new_declarations": [
+      {
+        "module": "ClockPrincipalAndRotationEntropyFinite",
+        "declaration": "Bgs.ClockPrincipalAndRotationEntropyFinite.aliasCasimir",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "ClockPrincipalAndRotationEntropyFinite",
+        "declaration": "Bgs.ClockPrincipalAndRotationEntropyFinite.clockLiftCost",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "ClockPrincipalAndRotationEntropyFinite",
+        "declaration": "Bgs.ClockPrincipalAndRotationEntropyFinite.clockResidueOddProgression",
+        "axioms": "propext,\n Classical.choice,\n Quot.sound"
+      },
+      {
+        "module": "ClockPrincipalAndRotationEntropyFinite",
+        "declaration": "Bgs.ClockPrincipalAndRotationEntropyFinite.clockBottomOddProgression",
+        "axioms": "propext,\n Classical.choice,\n Quot.sound"
+      },
+      {
+        "module": "ClockPrincipalAndRotationEntropyFinite",
+        "declaration": "Bgs.ClockPrincipalAndRotationEntropyFinite.clockDiagonalShift",
+        "axioms": "propext,\n Classical.choice,\n Quot.sound"
+      },
+      {
+        "module": "ClockPrincipalAndRotationEntropyFinite",
+        "declaration": "Bgs.ClockPrincipalAndRotationEntropyFinite.firstBandVariance",
+        "axioms": "propext,\n Classical.choice,\n Quot.sound"
+      },
+      {
+        "module": "ClockPrincipalAndRotationEntropyFinite",
+        "declaration": "Bgs.ClockPrincipalAndRotationEntropyFinite.lowModeThermalTerm",
+        "axioms": "propext,\n Classical.choice,\n Quot.sound"
+      },
+      {
+        "module": "ClockPrincipalAndRotationEntropyFinite",
+        "declaration": "Bgs.ClockPrincipalAndRotationEntropyFinite.strongSzegoSquare",
+        "axioms": "propext,\n Classical.choice,\n Quot.sound"
+      },
+      {
+        "module": "ClockPrincipalAndRotationEntropyFinite",
+        "declaration": "Bgs.ClockPrincipalAndRotationEntropyFinite.thermalDerivativeConversion",
+        "axioms": "propext,\n Classical.choice,\n Quot.sound"
+      },
+      {
+        "module": "ClockPrincipalAndRotationEntropyFinite",
+        "declaration": "Bgs.ClockPrincipalAndRotationEntropyFinite.gaussianCentralCovarianceCancellation",
+        "axioms": "propext,\n Classical.choice,\n Quot.sound"
+      },
+      {
+        "module": "CommonPhaseGaussianPressureFinite",
+        "declaration": "Bgs.CommonPhaseGaussianPressureFinite.conjugateAttenuationReal",
+        "axioms": "propext,\n Classical.choice,\n Quot.sound"
+      },
+      {
+        "module": "CommonPhaseGaussianPressureFinite",
+        "declaration": "Bgs.CommonPhaseGaussianPressureFinite.complexVariance",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "CommonPhaseGaussianPressureFinite",
+        "declaration": "Bgs.CommonPhaseGaussianPressureFinite.conditionalExponent",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "CommonPhaseGaussianPressureFinite",
+        "declaration": "Bgs.CommonPhaseGaussianPressureFinite.rootedExponent",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "CommonPhaseGaussianPressureFinite",
+        "declaration": "Bgs.CommonPhaseGaussianPressureFinite.exponentMargin",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "CommonPhaseGaussianPressureFinite",
+        "declaration": "Bgs.CommonPhaseGaussianPressureFinite.varianceChangeOfMeasure",
+        "axioms": "propext,\n Classical.choice,\n Quot.sound"
+      },
+      {
+        "module": "CommonPhaseGaussianPressureFinite",
+        "declaration": "Bgs.CommonPhaseGaussianPressureFinite.boundedSquareLoss",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "CommonPhaseGaussianPressureFinite",
+        "declaration": "Bgs.CommonPhaseGaussianPressureFinite.shellCosBound",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "ConnectedRareLogicalFinite",
+        "declaration": "Bgs.ConnectedRareLogicalFinite.complementaryPurities",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "ConnectedRareLogicalFinite",
+        "declaration": "Bgs.ConnectedRareLogicalFinite.synchronizedThree",
+        "axioms": "propext, Quot.sound"
+      },
+      {
+        "module": "ConnectedRareLogicalFinite",
+        "declaration": "Bgs.ConnectedRareLogicalFinite.spectralMassCap",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "ConnectedRareLogicalFinite",
+        "declaration": "Bgs.ConnectedRareLogicalFinite.tiedMixedMoment",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "ConnectedRareLogicalFinite",
+        "declaration": "Bgs.ConnectedRareLogicalFinite.manyTiedMixedMoments",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "ConnectedRareLogicalFinite",
+        "declaration": "Bgs.ConnectedRareLogicalFinite.rareOrRectangle",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "ConnectedRareLogicalFinite",
+        "declaration": "Bgs.ConnectedRareLogicalFinite.linearRectangle",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "ConnectedRareLogicalFinite",
+        "declaration": "Bgs.ConnectedRareLogicalFinite.optimizeRareAtFirstBand",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "ConnectedRareLogicalFinite",
+        "declaration": "Bgs.ConnectedRareLogicalFinite.exactSharpMass",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "ConnectedRareLogicalFinite",
+        "declaration": "Bgs.ConnectedRareLogicalFinite.reconstructTail",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "ConnectedRareLogicalFinite",
+        "declaration": "Bgs.ConnectedRareLogicalFinite.centralRankCalibration",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "ConnectedRareLogicalFinite",
+        "declaration": "Bgs.ConnectedRareLogicalFinite.hookNumerator",
+        "axioms": "propext, Quot.sound"
+      },
+      {
+        "module": "ConnectedRareLogicalFinite",
+        "declaration": "Bgs.ConnectedRareLogicalFinite.defaultCapHasSlack",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "CriticalPressureMovingExperimentFinite",
+        "declaration": "Bgs.CriticalPressureMovingExperimentFinite.stripBookkeeping",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "CriticalPressureMovingExperimentFinite",
+        "declaration": "Bgs.CriticalPressureMovingExperimentFinite.transposedColumnIndex",
+        "axioms": "propext,\n Classical.choice,\n Quot.sound"
+      },
+      {
+        "module": "CriticalPressureMovingExperimentFinite",
+        "declaration": "Bgs.CriticalPressureMovingExperimentFinite.mixedFirstColumn",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "CriticalPressureMovingExperimentFinite",
+        "declaration": "Bgs.CriticalPressureMovingExperimentFinite.mixedSecondColumnWithDualSingle",
+        "axioms": "propext,\n Classical.choice,\n Quot.sound"
+      },
+      {
+        "module": "CriticalPressureMovingExperimentFinite",
+        "declaration": "Bgs.CriticalPressureMovingExperimentFinite.conjugatedRowColumnCorrection",
+        "axioms": "propext,\n Classical.choice,\n Quot.sound"
+      },
+      {
+        "module": "CriticalPressureMovingExperimentFinite",
+        "declaration": "Bgs.CriticalPressureMovingExperimentFinite.shiftedCasimirSquare",
+        "axioms": "propext,\n Classical.choice,\n Quot.sound"
+      },
+      {
+        "module": "CriticalPressureMovingExperimentFinite",
+        "declaration": "Bgs.CriticalPressureMovingExperimentFinite.linearHeightCost",
+        "axioms": "propext, Quot.sound"
+      },
+      {
+        "module": "CriticalPressureMovingExperimentFinite",
+        "declaration": "Bgs.CriticalPressureMovingExperimentFinite.rescaledCasimirMultiplier",
+        "axioms": "propext,\n Classical.choice,\n Quot.sound"
+      },
+      {
+        "module": "CriticalPressureMovingExperimentFinite",
+        "declaration": "Bgs.CriticalPressureMovingExperimentFinite.zeroTotalChargeWithinBand",
+        "axioms": "propext,\n Classical.choice,\n Quot.sound"
+      },
+      {
+        "module": "CriticalPressureMovingExperimentFinite",
+        "declaration": "Bgs.CriticalPressureMovingExperimentFinite.projectiveSourceTailExponent",
+        "axioms": "propext,\n Classical.choice,\n Quot.sound"
+      },
+      {
+        "module": "CriticalPressurePhaseFinite",
+        "declaration": "Bgs.CriticalPressurePhaseFinite.inverseBayesBinary",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "CriticalPressurePhaseFinite",
+        "declaration": "Bgs.CriticalPressurePhaseFinite.centeredScaleSquare",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "CriticalPressurePhaseFinite",
+        "declaration": "Bgs.CriticalPressurePhaseFinite.realPairRotation",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "CriticalPressurePhaseFinite",
+        "declaration": "Bgs.CriticalPressurePhaseFinite.likelihoodHalfTest",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "CriticalPressurePhaseFinite",
+        "declaration": "Bgs.CriticalPressurePhaseFinite.capSlack",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "CriticalPressurePhaseFinite",
+        "declaration": "Bgs.CriticalPressurePhaseFinite.gaussianRemainderVariance",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "CriticalPressurePhaseFinite",
+        "declaration": "Bgs.CriticalPressurePhaseFinite.endpointEntropyCancellation",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "CriticalPressurePhaseFinite",
+        "declaration": "Bgs.CriticalPressurePhaseFinite.midBinNumerator",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "CriticalPressurePhaseFinite",
+        "declaration": "Bgs.CriticalPressurePhaseFinite.plantedPhaseConjugacy",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "FrozenLogicalCurrentFinite",
+        "declaration": "Bgs.FrozenLogicalCurrentFinite.rowPolarization",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "FrozenLogicalCurrentFinite",
+        "declaration": "Bgs.FrozenLogicalCurrentFinite.twicePlus",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "FrozenLogicalCurrentFinite",
+        "declaration": "Bgs.FrozenLogicalCurrentFinite.finiteRowPolarization",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "FrozenLogicalCurrentFinite",
+        "declaration": "Bgs.FrozenLogicalCurrentFinite.thresholdLength",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "FrozenLogicalCurrentFinite",
+        "declaration": "Bgs.FrozenLogicalCurrentFinite.kappaSquare",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "FrozenLogicalCurrentFinite",
+        "declaration": "Bgs.FrozenLogicalCurrentFinite.diagonalCompression",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "FrozenLogicalCurrentFinite",
+        "declaration": "Bgs.FrozenLogicalCurrentFinite.quadratureDecomp",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "FrozenLogicalCurrentFinite",
+        "declaration": "Bgs.FrozenLogicalCurrentFinite.frozenWindow",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "FrozenLogicalCurrentFinite",
+        "declaration": "Bgs.FrozenLogicalCurrentFinite.longWardPenalty",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "FrozenLogicalCurrentFinite",
+        "declaration": "Bgs.FrozenLogicalCurrentFinite.selectorSlack",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "FrozenLogicalCurrentFinite",
+        "declaration": "Bgs.FrozenLogicalCurrentFinite.sharpHSMargin",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "LongWindingRareWardFinite",
+        "declaration": "Bgs.LongWindingRareWardFinite.twoSlots",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "LongWindingRareWardFinite",
+        "declaration": "Bgs.LongWindingRareWardFinite.phaseLines",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "LongWindingRareWardFinite",
+        "declaration": "Bgs.LongWindingRareWardFinite.conjugateOrder",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "LongWindingRareWardFinite",
+        "declaration": "Bgs.LongWindingRareWardFinite.rareBudget",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "LongWindingRareWardFinite",
+        "declaration": "Bgs.LongWindingRareWardFinite.smallerActualBudget",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "LongWindingRareWardFinite",
+        "declaration": "Bgs.LongWindingRareWardFinite.nuclearActualBudget",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "LongWindingRareWardFinite",
+        "declaration": "Bgs.LongWindingRareWardFinite.sharpRemainder",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "NativeLevelOneSecularHorizonFinite",
+        "declaration": "Bgs.NativeLevelOneSecularHorizonFinite.hookSignedStep",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "NativeLevelOneSecularHorizonFinite",
+        "declaration": "Bgs.NativeLevelOneSecularHorizonFinite.sumCongr",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "NativeLevelOneSecularHorizonFinite",
+        "declaration": "Bgs.NativeLevelOneSecularHorizonFinite.signedCycleOnly",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "NativeLevelOneSecularHorizonFinite",
+        "declaration": "Bgs.NativeLevelOneSecularHorizonFinite.summedBiasEnvelope",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "NativeLevelOneSecularHorizonFinite",
+        "declaration": "Bgs.NativeLevelOneSecularHorizonFinite.positiveWeightedTest",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "NativeLevelOneSecularHorizonFinite",
+        "declaration": "Bgs.NativeLevelOneSecularHorizonFinite.invariantEventGap",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "NativeLevelOneSecularHorizonFinite",
+        "declaration": "Bgs.NativeLevelOneSecularHorizonFinite.discreteHiddenAngle",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "NativeLevelOneSecularHorizonFinite",
+        "declaration": "Bgs.NativeLevelOneSecularHorizonFinite.recordDoubleCap",
+        "axioms": ""
+      },
+      {
+        "module": "NativeLevelOneSecularHorizonFinite",
+        "declaration": "Bgs.NativeLevelOneSecularHorizonFinite.evenEndpointCubic",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "NativeLevelOneSecularHorizonFinite",
+        "declaration": "Bgs.NativeLevelOneSecularHorizonFinite.finiteHookCasimir",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "NativeLevelOneSecularHorizonFinite",
+        "declaration": "Bgs.NativeLevelOneSecularHorizonFinite.ratPowAddition",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "NativeLevelOneSecularHorizonFinite",
+        "declaration": "Bgs.NativeLevelOneSecularHorizonFinite.rootMajorantProduct",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "NativePairAndOptimalRotationFinite",
+        "declaration": "Bgs.NativePairAndOptimalRotationFinite.fourCharactersSum",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "NativePairAndOptimalRotationFinite",
+        "declaration": "Bgs.NativePairAndOptimalRotationFinite.imaginaryPairCancels",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "NativePairAndOptimalRotationFinite",
+        "declaration": "Bgs.NativePairAndOptimalRotationFinite.defectKillsThree",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "NativePairAndOptimalRotationFinite",
+        "declaration": "Bgs.NativePairAndOptimalRotationFinite.quarticWitnessBound",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "NativePairAndOptimalRotationFinite",
+        "declaration": "Bgs.NativePairAndOptimalRotationFinite.fourSmallCannotSum",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "NativePairAndOptimalRotationFinite",
+        "declaration": "Bgs.NativePairAndOptimalRotationFinite.casimirTwoBox",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "NativePairAndOptimalRotationFinite",
+        "declaration": "Bgs.NativePairAndOptimalRotationFinite.shiftInfoCancellation",
+        "axioms": "propext,\n Classical.choice,\n Quot.sound"
+      },
+      {
+        "module": "NativePairAndOptimalRotationFinite",
+        "declaration": "Bgs.NativePairAndOptimalRotationFinite.clockCrossEnergy",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "NativePairAndOptimalRotationFinite",
+        "declaration": "Bgs.NativePairAndOptimalRotationFinite.degreeFourRoot",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "SurvivorAssociativePlateauFinite",
+        "declaration": "Bgs.SurvivorAssociativePlateauFinite.centerCost",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "SurvivorAssociativePlateauFinite",
+        "declaration": "Bgs.SurvivorAssociativePlateauFinite.cappedPurityGap",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "SurvivorAssociativePlateauFinite",
+        "declaration": "Bgs.SurvivorAssociativePlateauFinite.stableIntegerCap",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "SurvivorAssociativePlateauFinite",
+        "declaration": "Bgs.SurvivorAssociativePlateauFinite.uniformKernel",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "SurvivorAssociativePlateauFinite",
+        "declaration": "Bgs.SurvivorAssociativePlateauFinite.phaseAnchor",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "SurvivorAssociativePlateauFinite",
+        "declaration": "Bgs.SurvivorAssociativePlateauFinite.sparseBands",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "ReconstructedRelayFinite",
+        "declaration": "Bgs.ReconstructedRelayFinite.edgeDifference",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "ReconstructedRelayFinite",
+        "declaration": "Bgs.ReconstructedRelayFinite.singleEdgeCorrection",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "ReconstructedRelayFinite",
+        "declaration": "Bgs.ReconstructedRelayFinite.chargeVariance",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "ReconstructedRelayFinite",
+        "declaration": "Bgs.ReconstructedRelayFinite.twoBlockMixedSign",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "ReconstructedRelayFinite",
+        "declaration": "Bgs.ReconstructedRelayFinite.ouVarianceComposition",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "ReconstructedRelayFinite",
+        "declaration": "Bgs.ReconstructedRelayFinite.normalizedRadialSquared",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "ReconstructedRelayFinite",
+        "declaration": "Bgs.ReconstructedRelayFinite.gaussianCommonAngleEnergy",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "ReconstructedRelayFinite",
+        "declaration": "Bgs.ReconstructedRelayFinite.sparseRecursion",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "ReconstructedRelayFinite",
+        "declaration": "Bgs.ReconstructedRelayFinite.sparseDeficit",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "ReconstructedRelayFinite",
+        "declaration": "Bgs.ReconstructedRelayFinite.sparseExpectedMark",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "ReconstructedRelayFinite",
+        "declaration": "Bgs.ReconstructedRelayFinite.centeredGaugeLoss",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "ReconstructedRelayFinite",
+        "declaration": "Bgs.ReconstructedRelayFinite.realCrossAssembly",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "ReconstructedRelayFinite",
+        "declaration": "Bgs.ReconstructedRelayFinite.positivePartSoftMass",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "ReconstructedRelayFinite",
+        "declaration": "Bgs.ReconstructedRelayFinite.coareaSquaredDifference",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "ReconstructedRelayFinite",
+        "declaration": "Bgs.ReconstructedRelayFinite.squareRepairMass",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "ReconstructedRelayFinite",
+        "declaration": "Bgs.ReconstructedRelayFinite.tensorBottChargeBalance",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "ReconstructedRelayFinite",
+        "declaration": "Bgs.ReconstructedRelayFinite.singleWindingMargin",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "ReconstructedRelayFinite",
+        "declaration": "Bgs.ReconstructedRelayFinite.elementaryLambdaMargin",
+        "axioms": ""
+      },
+      {
+        "module": "SurvivorJordanPlateauFinite",
+        "declaration": "Bgs.SurvivorJordanPlateauFinite.orientationPlus",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "SurvivorJordanPlateauFinite",
+        "declaration": "Bgs.SurvivorJordanPlateauFinite.orientationMinus",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "SurvivorJordanPlateauFinite",
+        "declaration": "Bgs.SurvivorJordanPlateauFinite.weightedRow",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "SurvivorJordanPlateauFinite",
+        "declaration": "Bgs.SurvivorJordanPlateauFinite.degreeTwoRankDifference",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "SurvivorJordanPlateauFinite",
+        "declaration": "Bgs.SurvivorJordanPlateauFinite.peirceDen",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "SurvivorJordanPlateauFinite",
+        "declaration": "Bgs.SurvivorJordanPlateauFinite.threeLevelVariance",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      {
+        "module": "SurvivorJordanPlateauFinite",
+        "declaration": "Bgs.SurvivorJordanPlateauFinite.matchedLeak",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      }
+    ],
+    "new_nonstandard_axioms": 0,
+    "historical_nonstandard_native_decide_disclosed": 30
+  },
+  "other_pass": {
+    "portable_haswell": 8,
+    "portable_zen3": 8,
+    "manuscript_pages": 6849
+  }
+}
