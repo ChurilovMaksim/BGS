@@ -198,6 +198,13 @@ def check_external_epoch(root, epoch):
         rec={name:value for name,value in active[key].items() if name!='metadata_audit'}
         raw=json.dumps(rec,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode('utf-8')
         require(hashlib.sha256(raw).hexdigest()==wanted,'reserved relay external contract differs: '+key)
+    # Reviewed narrow Dirac type-A / spin weight contract.
+    dirac_native_frontier_pins = {'EXT-ETINGOF-2024-TYPEA-DIMENSION':'a823c761b8d4f30e224dfdd5f2a520197ad61e99c1aa7264c59a7db78a1e53b1'}
+    allowed.update(dirac_native_frontier_pins)
+    for key, wanted in dirac_native_frontier_pins.items():
+        rec={name:value for name,value in active[key].items() if name!='metadata_audit'}
+        raw=json.dumps(rec,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode('utf-8')
+        require(hashlib.sha256(raw).hexdigest()==wanted,'Dirac native frontier external contract differs: '+key)
     declared=extension.get('added_ids',[])
     require(len(declared)==len(allowed) and set(declared)==allowed,
             'external extension requires explicit epoch review')

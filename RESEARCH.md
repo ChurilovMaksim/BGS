@@ -1,5 +1,8 @@
 # BGS research brief
 
+**2027-01-01 Dirac native frontier.** Exact same-position physical full trace readout and moving-detector cone, all-simple polynomial compact-normalizer flux obstruction, early physical port tomography and finite first-33 diagnostics, plus general Fourier-gas rigidity. Native full signed complementary limit and weak Sine2 remain open. See TRACE2736–2748 for exact scopes.
+
+
 ## 2027-01-01: Exact Beta reflection dual and full Levy generator-core stationarity
 
 **BGS-TRACE-2716 (proved at stated scope):** [Exact central cyclic Jacobi rank-one Beta and Dirichlet duality for all fixed neutral ratios](mathematics/fixed-map/registration_trace_2716.md). Actual same Haar direction central odd-N Jacobi phase, exact finite Dirichlet moment cancellation, multi-ratio derivative partition formula and adjusted Laurent root factorization. Positive radial homogeneous-character mixture but no unbounded radial UI, no actual native reflected law.
