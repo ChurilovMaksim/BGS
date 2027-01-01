@@ -2167,7 +2167,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2656 registered claims: 2577 proved, 12 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2667 registered claims: 2588 proved, 12 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -2334,7 +2334,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (2546 claims)
+### TRACE family (2557 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -4884,5 +4884,16 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2746` | **PROVED** | One positive sub-half-Heisenberg budget recovers an unknown filled Fermi sea in occupation mixtures |
 | `BGS-TRACE-2747` | **PROVED** | Literal finite native windows separate from stationary mixtures of negatively associated competitors |
 | `BGS-TRACE-2748` | **PROVED** | Complete Fourier occupation weak-closure profiles, Poisson dust and quantized infrared ramp |
+| `BGS-TRACE-2749` | **PROVED** | Sharp matrix logarithm conservation and arbitrary-rank first-return trace excision |
+| `BGS-TRACE-2750` | **PROVED** | All-order coherent matrix echo clock Hardy and Dirichlet orthogonality with exact cyclic degree |
+| `BGS-TRACE-2751` | **PROVED** | Full actual physical position intensity rank and lossless cyclic coincidence scattering |
+| `BGS-TRACE-2752` | **PROVED** | Actual stationary intensity upper singular-rank distribution and flat full-rank obstruction |
+| `BGS-TRACE-2753` | **PROVED** | Exact actual physical coincidence scattering discriminant and stationary inverse delay |
+| `BGS-TRACE-2754` | **PROVED** | Complete actual pair gap Hermitian Cayley pencil and conditioning-free full signed-clock rank stability |
+| `BGS-TRACE-2755` | **PROVED** | Actual amplified flux excludes all irreducible semisimple compact models in polynomial tangent-rank window |
+| `BGS-TRACE-2756` | **PROVED** | Actual stationary intensity has seventy nonconstant eigenmodes at scale 1/N |
+| `BGS-TRACE-2757` | **PROVED** | Exact sparse-arrow finite determinant exclusion and restricted uniform-coset hook support |
+| `BGS-TRACE-2758` | **PROVED** | Matrix Fourier fermion half-Heisenberg budget enforces internal-channel collapse |
+| `BGS-TRACE-2759` | **PROVED** | Complete local closure of homogeneous colored Slater projections with Poisson dust |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

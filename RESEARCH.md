@@ -1,5 +1,8 @@
 # BGS research brief
 
+**2027-01-01 Dirac next audited frontier.** Exact full native physical intensity rank and complete Hermitian gap pencil, stationary inverse-delay/discriminant factorization, genuine seventy-mode quantitative lower bound, all-semisimple conditional compact-model escape, and general sparse-arrow and matrix-color closure/inverse results. Native full signed complementary limit, weak Sine2 and structural membership remain open. See TRACE2749–2759 for exact scopes.
+
+
 **2027-01-01 Dirac native frontier.** Exact same-position physical full trace readout and moving-detector cone, all-simple polynomial compact-normalizer flux obstruction, early physical port tomography and finite first-33 diagnostics, plus general Fourier-gas rigidity. Native full signed complementary limit and weak Sine2 remain open. See TRACE2736–2748 for exact scopes.
 
 

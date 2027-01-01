@@ -19,3 +19,8 @@ formalization/drafts/JackArithmeticCore.lean whitespace=-blank-at-eof
 # Preserve these actual CI and TeX failure logs as execution evidence.
 archive/evidence/executions/20261012/haar-feedback/preceding-ci/*.log whitespace=-blank-at-eol,-blank-at-eof
 archive/evidence/executions/20261012/haar-feedback/typesetting-failure-v1/*.log whitespace=-blank-at-eol,-blank-at-eof
+# Preserve these two source-bound review/checker input artifacts byte-for-byte;
+# only their existing terminal spaces are retained. The maintained proof and TeX
+# sources remain subject to the normal whitespace checks.
+evidence/research/dirac_20270101_native_frontier_2749_2759/peer/independent_all_semisimple_product_flux_audit.md whitespace=-blank-at-eol
+evidence/research/dirac_20270101_native_frontier_2749_2759/raw/native_robust_logarithmic_observation_horizon.md whitespace=-blank-at-eol

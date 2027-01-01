@@ -95045,6 +95045,423 @@
         "mathematics/fixed-map/profile_closure_quantized_ramp.md"
       ],
       "boundary": "General deterministic pure Fourier occupation profile closure and mixtures: countably independent Fourier DPP components plus Poisson dust, infrared slope counts occupied intervals where finite, sharp rigidity at minimal slope. Actual membership and native density budget remain open; no unconditional U spectral conclusion."
+    },
+    {
+      "id": "BGS-TRACE-2749",
+      "title": "Sharp matrix logarithm conservation and arbitrary-rank first-return trace excision",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; INDEPENDENT ANALYTIC REVIEW; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2749.md",
+      "dependencies": [
+        "BGS-TRACE-824",
+        "BGS-TRACE-1868"
+      ],
+      "dependency_scope": "Exact source and cited prior results only at their registered scope; no unproved native limit or structural premise silently supplied.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_20270101_native_frontier_2749_2759/README.md",
+        "evidence/research/dirac_20270101_native_frontier_2749_2759/MANIFEST.json",
+        "evidence/research/dirac_20270101_native_frontier_2749_2759/maintained_replays.json",
+        "evidence/research/dirac_20270101_native_frontier_2749_2759/lean_replay.json",
+        "evidence/research/dirac_20270101_native_frontier_2749_2759/peer/independent_sharp_matrix_log_audit.md",
+        "evidence/research/dirac_20270101_native_frontier_2749_2759/peer/independent_matrix_log_conservation_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_dirac_20270101_next_matrix_scattering_and_haar_compact_obstruction.py",
+        "computations/verification/verify_dirac_20270101_next_exact_source_binding.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/MatrixScatteringConservationFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/dirac_20270101_native_frontier_2749_2759.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/sharp_matrix_first_return_log_conservation_and_trace_excision.md"
+      ],
+      "boundary": "Every finite contraction and rank-b orthogonal port: exact Hardy matrix-log bound b*pi^2/6 and coherent-trace versus traceless-channel separation; unitary equality sharp and rank excision finite. No actual scalar Heisenberg decay."
+    },
+    {
+      "id": "BGS-TRACE-2750",
+      "title": "All-order coherent matrix echo clock Hardy and Dirichlet orthogonality with exact cyclic degree",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; INDEPENDENT ANALYTIC REVIEW; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2750.md",
+      "dependencies": [
+        "BGS-TRACE-2749",
+        "BGS-TRACE-1005",
+        "BGS-TRACE-1115",
+        "BGS-TRACE-2743"
+      ],
+      "dependency_scope": "Exact source and cited prior results only at their registered scope; no unproved native limit or structural premise silently supplied.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_20270101_native_frontier_2749_2759/README.md",
+        "evidence/research/dirac_20270101_native_frontier_2749_2759/MANIFEST.json",
+        "evidence/research/dirac_20270101_native_frontier_2749_2759/maintained_replays.json",
+        "evidence/research/dirac_20270101_native_frontier_2749_2759/lean_replay.json",
+        "evidence/research/dirac_20270101_native_frontier_2749_2759/peer/independent_matrix_echo_and_stationary_rank_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_dirac_20270101_next_matrix_echo_clock_and_stationary_rank.py",
+        "computations/verification/verify_dirac_20270101_next_echo_and_stationary_rank_independent.py",
+        "computations/verification/verify_dirac_20270101_next_exact_source_binding.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/MatrixEchoClockDirichletFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/dirac_20270101_native_frontier_2749_2759.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/sharp_matrix_echo_clock_dirichlet_conservation_native_degrees.md"
+      ],
+      "boundary": "Every finite unitary and orthogonal port, exact simultaneous coherent matrix echo orthogonality, mean kd/b and sharp fractional clock scale. Actual coincidence degree N^2-N+rank M, one-shore N^2 containing a cyclic site. No scalar trace orthogonality, distributional limit or microscopic closure."
+    },
+    {
+      "id": "BGS-TRACE-2751",
+      "title": "Full actual physical position intensity rank and lossless cyclic coincidence scattering",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; INDEPENDENT ANALYTIC REVIEW; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2751.md",
+      "dependencies": [
+        "BGS-FM-008",
+        "BGS-FM-038",
+        "BGS-TRACE-457",
+        "BGS-TRACE-1005",
+        "BGS-TRACE-1115",
+        "BGS-TRACE-2750"
+      ],
+      "dependency_scope": "Exact source and cited prior results only at their registered scope; no unproved native limit or structural premise silently supplied.",
+      "external_dependencies": [
+        "EXT-POPESCU-2023"
+      ],
+      "evidence": [
+        "evidence/research/dirac_20270101_native_frontier_2749_2759/README.md",
+        "evidence/research/dirac_20270101_native_frontier_2749_2759/MANIFEST.json",
+        "evidence/research/dirac_20270101_native_frontier_2749_2759/maintained_replays.json",
+        "evidence/research/dirac_20270101_native_frontier_2749_2759/lean_replay.json",
+        "evidence/research/dirac_20270101_native_frontier_2749_2759/peer/independent_native_full_intensity_rank_all_odd_review.md",
+        "evidence/research/dirac_20270101_native_frontier_2749_2759/peer/independent_native_full_intensity_rank_amended_addendum.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_dirac_20270101_next_native_full_position_intensity_rank.py",
+        "computations/verification/verify_dirac_20270101_next_exact_source_binding.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeIntensityRankKacFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/dirac_20270101_native_frontier_2749_2759.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_full_position_intensity_rank_and_exact_coincidence_kac.md"
+      ],
+      "boundary": "Literal original U(t) at every odd N>=3 with 7 not dividing N and nonzero real algebraic t: physical unweighted intensity invertible, centered rank N-1; full native 41-tower pair cyclic degree N^2 and exact coherent mean kN. No lower singular value bound, no scalar cancellation."
+    },
+    {
+      "id": "BGS-TRACE-2752",
+      "title": "Actual stationary intensity upper singular-rank distribution and flat full-rank obstruction",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; INDEPENDENT ANALYTIC REVIEW; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2752.md",
+      "dependencies": [
+        "BGS-TRACE-433",
+        "BGS-TRACE-2751",
+        "BGS-TRACE-2750"
+      ],
+      "dependency_scope": "Exact source and cited prior results only at their registered scope; no unproved native limit or structural premise silently supplied.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_20270101_native_frontier_2749_2759/README.md",
+        "evidence/research/dirac_20270101_native_frontier_2749_2759/MANIFEST.json",
+        "evidence/research/dirac_20270101_native_frontier_2749_2759/maintained_replays.json",
+        "evidence/research/dirac_20270101_native_frontier_2749_2759/lean_replay.json",
+        "evidence/research/dirac_20270101_native_frontier_2749_2759/peer/independent_matrix_echo_and_stationary_rank_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_dirac_20270101_next_matrix_echo_clock_and_stationary_rank.py",
+        "computations/verification/verify_dirac_20270101_next_echo_and_stationary_rank_independent.py",
+        "computations/verification/verify_dirac_20270101_next_exact_source_binding.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/MatrixEchoClockDirichletFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/dirac_20270101_native_frontier_2749_2759.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_stationary_intensity_rank_distribution_and_flat_full_rank_obstruction.md"
+      ],
+      "boundary": "Actual stationary centered Gram beta_k <= C/(1+log k), from Fejer dominance and fixed-power physical flatness. Explicit nonnative all-power flat, nonresonant, cyclic, full-rank comparator with arbitrarily small centered Gram. No native extensive lower spread or scalar limit."
+    },
+    {
+      "id": "BGS-TRACE-2753",
+      "title": "Exact actual physical coincidence scattering discriminant and stationary inverse delay",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; INDEPENDENT ANALYTIC REVIEW; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2753.md",
+      "dependencies": [
+        "BGS-TRACE-2750",
+        "BGS-TRACE-2751",
+        "BGS-TRACE-2752",
+        "BGS-TRACE-1005",
+        "BGS-TRACE-1115"
+      ],
+      "dependency_scope": "Exact source and cited prior results only at their registered scope; no unproved native limit or structural premise silently supplied.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_20270101_native_frontier_2749_2759/README.md",
+        "evidence/research/dirac_20270101_native_frontier_2749_2759/MANIFEST.json",
+        "evidence/research/dirac_20270101_native_frontier_2749_2759/maintained_replays.json",
+        "evidence/research/dirac_20270101_native_frontier_2749_2759/lean_replay.json",
+        "evidence/research/dirac_20270101_native_frontier_2749_2759/peer/coincidence_scattering_discriminant_independent.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_dirac_20270101_next_coincidence_discriminant_delay.py",
+        "computations/verification/verify_dirac_20270101_next_coincidence_scattering_discriminant_independent.py",
+        "computations/verification/verify_dirac_20270101_next_exact_source_binding.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/CoincidenceDiscriminantDelayFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/dirac_20270101_native_frontier_2749_2759.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_full_coincidence_scattering_discriminant_delay_identity.md"
+      ],
+      "boundary": "Full original coincidence scattering: det(I-C)=det(B) times spectral discriminant, derivative inverse delay and c N log N centered delay lower bound. Finite deterministic identity, no asymptotic discriminant deficit or unmarked compensation."
+    },
+    {
+      "id": "BGS-TRACE-2754",
+      "title": "Complete actual pair gap Hermitian Cayley pencil and conditioning-free full signed-clock rank stability",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; INDEPENDENT ANALYTIC REVIEW; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2754.md",
+      "dependencies": [
+        "BGS-TRACE-2751",
+        "BGS-TRACE-2753",
+        "BGS-TRACE-824",
+        "BGS-TRACE-1005",
+        "BGS-TRACE-1115"
+      ],
+      "dependency_scope": "Exact source and cited prior results only at their registered scope; no unproved native limit or structural premise silently supplied.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_20270101_native_frontier_2749_2759/README.md",
+        "evidence/research/dirac_20270101_native_frontier_2749_2759/MANIFEST.json",
+        "evidence/research/dirac_20270101_native_frontier_2749_2759/maintained_replays.json",
+        "evidence/research/dirac_20270101_native_frontier_2749_2759/lean_replay.json",
+        "evidence/research/dirac_20270101_native_frontier_2749_2759/peer/cayley_pencil_and_positive_resolvent_independent.md",
+        "evidence/research/dirac_20270101_native_frontier_2749_2759/peer/independent_full_gap_cayley_pencil_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_dirac_20270101_next_peer_cayley_pencil_independent.py",
+        "computations/verification/verify_dirac_20270101_next_cayley_pencil_independent.py",
+        "computations/verification/verify_dirac_20270101_next_exact_source_binding.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/CayleyRatioFinite.lean",
+        "formalization/Bgs/CayleyPencilRankFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/dirac_20270101_native_frontier_2749_2759.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_full_gap_cayley_pencil_and_conditioning_free_signed_clock_rank_stability.md"
+      ],
+      "boundary": "Exact full literal physical exterior pencil represents every ordered nonstationary gap, no inverse conditioning; smooth compact pulses with derivative BV as specified have O(r/N) normalized error under rank-r compatible pencil surgery. No claim that desirable low-rank surgery or microscopic inertia convergence exists."
+    },
+    {
+      "id": "BGS-TRACE-2755",
+      "title": "Actual amplified flux excludes all irreducible semisimple compact models in polynomial tangent-rank window",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; INDEPENDENT ANALYTIC REVIEW; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2755.md",
+      "dependencies": [
+        "BGS-TRACE-2670",
+        "BGS-TRACE-2673",
+        "BGS-TRACE-2132",
+        "BGS-TRACE-2736",
+        "BGS-TRACE-2737",
+        "BGS-TRACE-2738"
+      ],
+      "dependency_scope": "Exact source and cited prior results only at their registered scope; no unproved native limit or structural premise silently supplied.",
+      "external_dependencies": [
+        "EXT-ETINGOF-2024-TYPEA-DIMENSION",
+        "EXT-ETINGOF-2026-COMPACT"
+      ],
+      "evidence": [
+        "evidence/research/dirac_20270101_native_frontier_2749_2759/README.md",
+        "evidence/research/dirac_20270101_native_frontier_2749_2759/MANIFEST.json",
+        "evidence/research/dirac_20270101_native_frontier_2749_2759/maintained_replays.json",
+        "evidence/research/dirac_20270101_native_frontier_2749_2759/lean_replay.json",
+        "evidence/research/dirac_20270101_native_frontier_2749_2759/peer/independent_all_semisimple_product_flux_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_dirac_20270101_next_semisimple_normalizer_flux.py",
+        "computations/verification/verify_dirac_20270101_next_audit_semisimple_product_flux.py",
+        "computations/verification/verify_dirac_20270101_next_exact_source_binding.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/SemisimpleNormalizerFluxFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/dirac_20270101_native_frontier_2749_2759.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_all_semisimple_irreducible_polynomial_tangent_normalizer_escape.md"
+      ],
+      "boundary": "Literal common actual model with dominant irreducible connected compact semisimple block, arbitrary factor permutations and diagram automorphisms, exception b<=N^sigma: O(N^(2sigma+o(1))) successful clocks in specified N^beta window. No inference that near-invariant linear tangent survivors form such models."
+    },
+    {
+      "id": "BGS-TRACE-2756",
+      "title": "Actual stationary intensity has seventy nonconstant eigenmodes at scale 1/N",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; INDEPENDENT ANALYTIC REVIEW; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2756.md",
+      "dependencies": [
+        "BGS-TRACE-433",
+        "BGS-TRACE-434",
+        "BGS-TRACE-1258",
+        "BGS-TRACE-2751"
+      ],
+      "dependency_scope": "Exact source and cited prior results only at their registered scope; no unproved native limit or structural premise silently supplied.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_20270101_native_frontier_2749_2759/README.md",
+        "evidence/research/dirac_20270101_native_frontier_2749_2759/MANIFEST.json",
+        "evidence/research/dirac_20270101_native_frontier_2749_2759/maintained_replays.json",
+        "evidence/research/dirac_20270101_native_frontier_2749_2759/lean_replay.json",
+        "evidence/research/dirac_20270101_native_frontier_2749_2759/peer/independent_native_stationary_intensity_seventy_mode_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_dirac_20270101_next_check_native_seventy_overlap.py",
+        "computations/verification/verify_dirac_20270101_next_exact_source_binding.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/StationaryOverlapFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/dirac_20270101_native_frontier_2749_2759.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_quantitative_stationary_intensity_seventy_modes.md",
+        "mathematics/fixed-map/fixed_power_plane_comb_flatness.md",
+        "mathematics/spectral_research/proofs/research_continuation_2026_10_20/exact_amplitude.md",
+        "mathematics/spectral_research/proofs/research_continuation_2026_10_20/odd_trace_and_algebraic_rigidity.md"
+      ],
+      "boundary": "Literal fixed 41-tower: eventually at least 70 centered stationary physical intensity Gram eigenvalues >=1/(16N), using unchanged semiclassical diagonal branch separation. Fixed mode count and ineffective onset only; no positive fraction of N modes or actual high-band contact bound."
+    },
+    {
+      "id": "BGS-TRACE-2757",
+      "title": "Exact sparse-arrow finite determinant exclusion and restricted uniform-coset hook support",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; INDEPENDENT ANALYTIC REVIEW; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2757.md",
+      "dependencies": [],
+      "dependency_scope": "Exact source and cited prior results only at their registered scope; no unproved native limit or structural premise silently supplied.",
+      "external_dependencies": [
+        "EXT-RAM-REMMEL-1997-FROBENIUS",
+        "EXT-MARIN-2011-HOOK"
+      ],
+      "evidence": [
+        "evidence/research/dirac_20270101_native_frontier_2749_2759/README.md",
+        "evidence/research/dirac_20270101_native_frontier_2749_2759/MANIFEST.json",
+        "evidence/research/dirac_20270101_native_frontier_2749_2759/maintained_replays.json",
+        "evidence/research/dirac_20270101_native_frontier_2749_2759/lean_replay.json",
+        "evidence/research/dirac_20270101_native_frontier_2749_2759/peer/independent_sparse_arrow_and_cycle_network_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_dirac_20270101_next_sparse_arrow_network_independent.py",
+        "computations/verification/verify_dirac_20270101_next_sparse_arrow_and_cycle_defect.py",
+        "computations/verification/verify_dirac_20270101_next_exact_source_binding.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/SparseArrowCycleDefectFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/dirac_20270101_native_frontier_2749_2759.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/general_sparse_arrow_fermionic_exclusion_and_noncommon_pole_bound.md"
+      ],
+      "boundary": "General finite paired permutation polynomial with e prescribed consistent images: sign involution excludes two unpinned mismatch targets; at most e noncommon rational duration poles only for duration-independent pinned weights; restricted uniform coset hook support |t-s|<=e. No arbitrary nonrelative adaptive weight, physical sparsity or marked all-permutation pressure bound."
+    },
+    {
+      "id": "BGS-TRACE-2758",
+      "title": "Matrix Fourier fermion half-Heisenberg budget enforces internal-channel collapse",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; INDEPENDENT ANALYTIC REVIEW; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2758.md",
+      "dependencies": [
+        "BGS-TRACE-2599",
+        "BGS-TRACE-2621",
+        "BGS-TRACE-2746"
+      ],
+      "dependency_scope": "Exact source and cited prior results only at their registered scope; no unproved native limit or structural premise silently supplied.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_20270101_native_frontier_2749_2759/README.md",
+        "evidence/research/dirac_20270101_native_frontier_2749_2759/MANIFEST.json",
+        "evidence/research/dirac_20270101_native_frontier_2749_2759/maintained_replays.json",
+        "evidence/research/dirac_20270101_native_frontier_2749_2759/lean_replay.json",
+        "evidence/research/dirac_20270101_native_frontier_2749_2759/peer/independent_matrix_colored_inverse_closure_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_dirac_20270101_next_matrix_slater_independent_peer.py",
+        "computations/verification/verify_dirac_20270101_next_check_matrix_colored_robustness.py",
+        "computations/verification/verify_dirac_20270101_next_exact_source_binding.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/ColoredMatrixFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/dirac_20270101_native_frontier_2749_2759.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/general_matrix_fermi_sea_inverse_budget.md",
+        "mathematics/fixed-map/fermi_exchange_rigidity.md"
+      ],
+      "boundary": "General measurable trace-class positive contraction fields with total mass <=1, forgotten internal colors and Poisson residual, including mixtures; sharp scalar sea and internal orientation recovery with defect exponents proved as stated. Native implication requires separate structural membership and actual positive budget saturation, neither asserted."
+    },
+    {
+      "id": "BGS-TRACE-2759",
+      "title": "Complete local closure of homogeneous colored Slater projections with Poisson dust",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; INDEPENDENT ANALYTIC REVIEW; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2759.md",
+      "dependencies": [
+        "BGS-TRACE-2599",
+        "BGS-TRACE-2748",
+        "BGS-TRACE-2758"
+      ],
+      "dependency_scope": "Exact source and cited prior results only at their registered scope; no unproved native limit or structural premise silently supplied.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_20270101_native_frontier_2749_2759/README.md",
+        "evidence/research/dirac_20270101_native_frontier_2749_2759/MANIFEST.json",
+        "evidence/research/dirac_20270101_native_frontier_2749_2759/maintained_replays.json",
+        "evidence/research/dirac_20270101_native_frontier_2749_2759/lean_replay.json",
+        "evidence/research/dirac_20270101_native_frontier_2749_2759/peer/independent_matrix_colored_inverse_closure_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_dirac_20270101_next_matrix_slater_independent_peer.py",
+        "computations/verification/verify_dirac_20270101_next_check_matrix_colored_robustness.py",
+        "computations/verification/verify_dirac_20270101_next_exact_source_binding.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/ColoredMatrixFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/dirac_20270101_native_frontier_2749_2759.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/general_colored_slater_complete_profile_closure.md",
+        "mathematics/fixed-map/fermi_exchange_rigidity.md"
+      ],
+      "boundary": "General deterministic arbitrary-dimensional colored Fourier Slater sequences and mixtures have complete local closure into independent countable matrix Fourier profiles plus Poisson dust, equivalently one trace-integrable matrix field; converse realization, uniform local factorial bounds and stated budget implication. Actual native class membership and near-saturation remain open."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

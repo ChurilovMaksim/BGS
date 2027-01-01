@@ -258,6 +258,23 @@ HILBERT_STANDALONE_CHECKS = frozenset({
 # Keep this explicit: other top-level programs may be library fragments or heavy
 # generators and must not enter default CI solely from lexical heuristics.
 REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
+    'verify_dirac_20270101_next_matrix_scattering_and_haar_compact_obstruction',
+    'verify_dirac_20270101_next_matrix_echo_clock_and_stationary_rank',
+    'verify_dirac_20270101_next_echo_and_stationary_rank_independent',
+    'verify_dirac_20270101_next_native_full_position_intensity_rank',
+    'verify_dirac_20270101_next_coincidence_discriminant_delay',
+    'verify_dirac_20270101_next_coincidence_scattering_discriminant_independent',
+    'verify_dirac_20270101_next_peer_cayley_pencil_independent',
+    'verify_dirac_20270101_next_cayley_pencil_independent',
+    'verify_dirac_20270101_next_semisimple_normalizer_flux',
+    'verify_dirac_20270101_next_audit_semisimple_product_flux',
+    'verify_dirac_20270101_next_check_native_seventy_overlap',
+    'verify_dirac_20270101_next_sparse_arrow_network_independent',
+    'verify_dirac_20270101_next_sparse_arrow_and_cycle_defect',
+    'verify_dirac_20270101_next_matrix_slater_independent_peer',
+    'verify_dirac_20270101_next_check_matrix_colored_robustness',
+    'verify_dirac_20270101_next_exact_source_binding',
+
     'verify_dirac_20270101_bounded_schur_normalizer_bott',
     'verify_dirac_20270101_audit_root_bott_checks',
     'verify_dirac_20270101_self_dual_normalizer_rank_flux',
