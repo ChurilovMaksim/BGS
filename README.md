@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2623 registered claims; latest TRACE: BGS-TRACE-2715.**
-Proved at stated scope: 2552; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**2635 registered claims; latest TRACE: BGS-TRACE-2727.**
+Proved at stated scope: 2564; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,22 +128,22 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-2727](mathematics/fixed-map/registration_trace_2727.md) | Ergodic full microscopic Lévy outputs retrospectively identify the original law at any bounded time | proved |
+| [BGS-TRACE-2726](mathematics/fixed-map/registration_trace_2726.md) | Complete positive Lévy generator-core stationarity characterizes the same-density Sine2 mixture | proved |
+| [BGS-TRACE-2725](mathematics/fixed-map/registration_trace_2725.md) | Uniform actual symmetric small-phase Lévy graph norm for complete signed ratios on the regular realization | proved |
+| [BGS-TRACE-2724](mathematics/fixed-map/registration_trace_2724.md) | Regular exact-count finite realization with arbitrary canonical exponential moments and global signed-ratio UI | proved |
+| [BGS-TRACE-2723](mathematics/fixed-map/registration_trace_2723.md) | Scalar Sine positive ratios force canonical component density and all exponential Hilbert-field moments | proved |
+| [BGS-TRACE-2722](mathematics/fixed-map/registration_trace_2722.md) | Actual all-rational-return selected matched plateau and full spatial signed compensation law | proved |
+| [BGS-TRACE-2721](mathematics/fixed-map/registration_trace_2721.md) | Exact actual canonical charge-resolved signed pair decomposition and rational-return conductor calibration | proved |
+| [BGS-TRACE-2720](mathematics/fixed-map/registration_trace_2720.md) | Actual positive diagonal uniformity on all polynomial torsion quotients and exact 41-adic same-orbit arithmetic echoes | proved |
+| [BGS-TRACE-2719](mathematics/fixed-map/registration_trace_2719.md) | Actual positive diagonal finite-root homoclinic Fourier compression by sparse arithmetic orbit-sum libraries | proved |
+| [BGS-TRACE-2718](mathematics/fixed-map/registration_trace_2718.md) | Exact literal W6 all-character collision-harmonic suppression and marked affine Wick contraction | proved |
+| [BGS-TRACE-2717](mathematics/fixed-map/registration_trace_2717.md) | Uniform all-order absolute Beta localization and compact adjusted microscopic probes | proved |
+| [BGS-TRACE-2716](mathematics/fixed-map/registration_trace_2716.md) | Exact central cyclic Jacobi rank-one Beta and Dirichlet duality for all fixed neutral ratios | proved |
 | [BGS-TRACE-2715](mathematics/fixed-map/registration_trace_2715.md) | Actual unweighted fixed-aperture spectral law transport from local matrix marks, including invisible multiplicities | proved |
 | [BGS-TRACE-2714](mathematics/fixed-map/registration_trace_2714.md) | Any fixed Haar unitary aperture is retrospective for weak Sine₂; true common-origin Gram–Schmidt comparison | proved |
 | [BGS-TRACE-2713](mathematics/fixed-map/registration_trace_2713.md) | One genuine independent rank-one reflection is retrospective for weak Sine₂ at every phase, including central phase and mixtures | proved |
 | [BGS-TRACE-2703](mathematics/fixed-map/registration_trace_2703.md) | Complete stationary bead invariant classification with only a finite second positive-mark moment | proved |
-| [BGS-TRACE-2696](mathematics/fixed-map/registration_trace_2696.md) | Finite genuine rank-one signed Abel-energy dissipation controls the unheated pair integrability cap | proved |
-| [BGS-TRACE-2695](mathematics/fixed-map/registration_trace_2695.md) | Complete spatially stationary invariant-law uniqueness of Sine-beta for every beta and arbitrary independent level law; automatic logarithmic count variance | proved |
-| [BGS-TRACE-2693](mathematics/fixed-map/registration_trace_2693.md) | Conservative bead transport gives uniqueness for every beta and general positive iid marks within weak-polynomial count rigidity | proved |
-| [BGS-TRACE-2684](mathematics/fixed-map/registration_trace_2684.md) | Full single-phase beta-two bead uniqueness by exact Palm Huber dissipation | proved |
-| [BGS-TRACE-2683](mathematics/fixed-map/registration_trace_2683.md) | One fixed phase cyclic Jacobi dual forces every ordinary Sine₂ pair measure; p−1 phases for complete products | proved |
-| [BGS-TRACE-2677](mathematics/fixed-map/registration_trace_2677.md) | Complementary connected genuine logical tomography with reference and rare response | proved |
-| [BGS-TRACE-2676](mathematics/fixed-map/registration_trace_2676.md) | Native long-winding near Ward rare curvature and frozen-base uniform current gap | proved |
-| [BGS-TRACE-2675](mathematics/fixed-map/registration_trace_2675.md) | All-base single true winding high-precision native one-design | proved |
-| [BGS-TRACE-2674](mathematics/fixed-map/registration_trace_2674.md) | Actual survivor tangent excludes all unital real Jordan plateaux | proved |
-| [BGS-TRACE-2673](mathematics/fixed-map/registration_trace_2673.md) | Actual survivor tangent excludes all unital associative physical algebra plateaux | proved |
-| [BGS-TRACE-2672](mathematics/fixed-map/registration_trace_2672.md) | Actual Stinespring curvature code and Bott balance | proved |
-| [BGS-TRACE-2671](mathematics/fixed-map/registration_trace_2671.md) | Physical low-Kraus rank nearly covariant bistochastic channel inverse with one Hermitian repair | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

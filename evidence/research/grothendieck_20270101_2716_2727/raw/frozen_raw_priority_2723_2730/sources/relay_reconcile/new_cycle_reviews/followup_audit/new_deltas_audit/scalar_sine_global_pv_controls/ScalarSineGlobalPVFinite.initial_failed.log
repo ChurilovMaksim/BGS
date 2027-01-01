@@ -1,0 +1,83 @@
+/workspace/scratch/2405303300ef/groth-20270101-next/relay_reconcile/new_cycle_reviews/followup_audit/new_deltas_audit/scalar_sine_global_pv_controls/ScalarSineGlobalPVFinite.lean:12:38: warning: Variable name `hb` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hb
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/2405303300ef/groth-20270101-next/relay_reconcile/new_cycle_reviews/followup_audit/new_deltas_audit/scalar_sine_global_pv_controls/ScalarSineGlobalPVFinite.lean:12:51: warning: Variable name `hx` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/2405303300ef/groth-20270101-next/relay_reconcile/new_cycle_reviews/followup_audit/new_deltas_audit/scalar_sine_global_pv_controls/ScalarSineGlobalPVFinite.lean:16:47: error: `grind` failed
+case grind
+r x A : Rat
+hA : 1 ≤ A
+hr : 1 ≤ A * r * r
+hx : 0 ≤ x * x
+h : ¬1 + x * x ≤ A * (r * r + x * x)
+⊢ False
+[grind] Goal diagnostics
+  [facts] Asserted facts
+    [prop] 1 ≤ A
+    [prop] 1 ≤ A * r * r
+    [prop] 0 ≤ x * x
+    [prop] ¬1 + x * x ≤ A * (r * r + x * x)
+  [eqc] True propositions
+    [prop] 0 ≤ x * x
+    [prop] 1 ≤ A
+    [prop] 1 ≤ A * r * r
+  [eqc] False propositions
+    [prop] 1 + x * x ≤ A * (r * r + x * x)
+  [ematch] E-matching patterns
+    [thm] Nat.pow_pos: [@HPow.hPow `[Nat] `[Nat] `[Nat] `[instHPow] #2 #1]
+    [thm] Nat.div_pow_of_pos: [@HPow.hPow `[Nat] `[Nat] `[Nat] `[instHPow] #2 #1]
+  [linarith] Linarith assignment for `Rat`
+    [assign] r := 0
+    [assign] x := 3
+    [assign] A := 2
+    [assign] 「r ^ 2」 := 13
+    [assign] 「x ^ 2」 := 1
+/workspace/scratch/2405303300ef/groth-20270101-next/relay_reconcile/new_cycle_reviews/followup_audit/new_deltas_audit/scalar_sine_global_pv_controls/ScalarSineGlobalPVFinite.lean:18:46: warning: Variable name `hr` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hr
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/2405303300ef/groth-20270101-next/relay_reconcile/new_cycle_reviews/followup_audit/new_deltas_audit/scalar_sine_global_pv_controls/ScalarSineGlobalPVFinite.lean:24:26: error: `grind` failed
+case grind
+q A B : Rat
+hq : 1 ≤ q
+hA : 0 ≤ A
+hB : 0 ≤ B
+h : ¬A + B * q ≤ (A + B) * q
+⊢ False
+[grind] Goal diagnostics
+  [facts] Asserted facts
+    [prop] 1 ≤ q
+    [prop] 0 ≤ A
+    [prop] 0 ≤ B
+    [prop] ¬A + B * q ≤ (A + B) * q
+  [eqc] True propositions
+    [prop] 0 ≤ A
+    [prop] 0 ≤ B
+    [prop] 1 ≤ q
+  [eqc] False propositions
+    [prop] A + B * q ≤ (A + B) * q
+  [linarith] Linarith assignment for `Rat`
+    [assign] q := 2
+    [assign] A := 1
+    [assign] B := 1
+/workspace/scratch/2405303300ef/groth-20270101-next/relay_reconcile/new_cycle_reviews/followup_audit/new_deltas_audit/scalar_sine_global_pv_controls/ScalarSineGlobalPVFinite.lean:26:45: warning: Variable name `hm` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hm
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Bgs.ScalarSineGlobalPVFinite.kernelDifference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bgs.ScalarSineGlobalPVFinite.positiveEnvelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bgs.ScalarSineGlobalPVFinite.radiusEnvelope' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Bgs.ScalarSineGlobalPVFinite.derivativeKernelEquality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bgs.ScalarSineGlobalPVFinite.broadScaleCoefficient' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Bgs.ScalarSineGlobalPVFinite.chordCenteringAlgebra' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -414,6 +414,7 @@ def audit_recent_frontier(claims: dict[str, dict]) -> None:
     hilbert_recovered_2658_numbers = None
     groth_general_bead_20270101_numbers = None
     groth_retrospective_20270101_numbers = None
+    groth_levy_core_20270101_numbers = None
     neumann_aperture_2565_numbers = None
     groth_fixed_echo_heat_numbers = None
     groth_retrospective_numbers = None
@@ -1049,6 +1050,12 @@ def audit_recent_frontier(claims: dict[str, dict]) -> None:
                 groth_retrospective_20270101_numbers=winding_w6_anchors(ROOT,'manuscript/unified_sections/grothendieck_20270101_2683_2703.tex','manuscript/unified_sections/grothendieck_20270101_2713_2715.tex')
             if 'manuscript/unified_sections/grothendieck_20270101_2713_2715.tex' not in row['manuscript'] or i not in groth_retrospective_20270101_numbers:
                 fail(f'{cid}: exact selected retrospective chapter lacks its own inline anchor')
+            continue
+        if i in {2716, 2717, 2718, 2719, 2720, 2721, 2722, 2723, 2724, 2725, 2726, 2727}:
+            if groth_levy_core_20270101_numbers is None:
+                groth_levy_core_20270101_numbers=winding_w6_anchors(ROOT,'manuscript/unified_sections/grothendieck_20270101_2713_2715.tex','manuscript/unified_sections/grothendieck_20270101_2716_2727.tex')
+            if 'manuscript/unified_sections/grothendieck_20270101_2716_2727.tex' not in row['manuscript'] or i not in groth_levy_core_20270101_numbers:
+                fail(f'{cid}: exact selected combined Levy core chapter lacks its own inline anchor')
             continue
         if i >= FRONTIER_START and (FRONTIER_TEX not in row["manuscript"] or i not in numbers):
             fail(f"{cid}: proved recent frontier claim lacks an inline manuscript anchor")
