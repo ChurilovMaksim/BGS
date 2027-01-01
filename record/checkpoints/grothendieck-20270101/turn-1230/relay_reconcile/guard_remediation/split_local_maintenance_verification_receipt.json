@@ -1,0 +1,31 @@
+{
+  "scope": "Split exact local maintenance verification due three local tmpfs ENOSPC copytree interruptions. Original aggregate 741-test invocation did not itself finish green; 738 ordinary passes plus same three exact isolated reruns passed. No changed assertions or tests. Hosted full exact suite independent required.",
+  "commit": "d66861ad0d99a57180d1ce8cef7cb1c8124ffd1f",
+  "tree": "87da42669df6f077b2b4101f68781b4dc5156b06",
+  "original": {
+    "tests": 741,
+    "passed": 738,
+    "errors": 3,
+    "failure": "all three shutil.copytree [Errno 28] no space",
+    "log_sha256": "98ab61ef79e946c2b44ae920c2d4654b3f2a3d7b748ae9a44806831a2d369dc4",
+    "diagnosis_sha256": "e35eb20ff3abded66893860b78eab193fdcfac32aa3f8fcf9b726e11645ee3d1"
+  },
+  "rerun": {
+    "tests": 3,
+    "passed": 3,
+    "original_exact_ids": [
+      "test_expected_bytes_are_cached_before_child_execution (test_schur_portability.SchurPortability.test_expected_bytes_are_cached_before_child_execution)",
+      "test_output_cannot_overwrite_historical_inputs (test_schur_portability.SchurPortability.test_output_cannot_overwrite_historical_inputs)",
+      "test_source_corruption_rejected_before_execution (test_schur_portability.SchurPortability.test_source_corruption_rejected_before_execution)"
+    ],
+    "log_sha256": "489a7184dcfea9e8bdc883b895aaea2852a4ce7980fb186ceebfb344809ee2d4"
+  },
+  "source_integrity": {
+    "snapshot_sha256": "9823eb1f6c014c35f7001a623f5654abcacaa3e97e35ec5a890edf5529064ee6",
+    "expected_source_tree_fingerprint": "a2923f977a220252921cf0c9a3a8ea356ce05a42100928c7ff5107a74222e8c7",
+    "workflow_sha256": "e800f0e3f3605dc8500ba43e242dd9eae1d618d8843abc0715a5f269ab6afaab",
+    "explicit_replay_check_exit": 0,
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "final_clean": true
+  }
+}
