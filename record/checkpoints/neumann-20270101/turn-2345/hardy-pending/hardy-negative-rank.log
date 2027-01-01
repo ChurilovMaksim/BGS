@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/cc682add259f/cold_reflection_jan1/verify_hardy_aperture_survival.py", line 110, in <module>
+    if '--bad-rank' in sys.argv:ck('deliberately_false_clipped_two_rank',1-5/41==1-10/41)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/cc682add259f/cold_reflection_jan1/verify_hardy_aperture_survival.py", line 12, in ck
+    if not bool(y):raise RuntimeError(k)
+                   ^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: deliberately_false_clipped_two_rank

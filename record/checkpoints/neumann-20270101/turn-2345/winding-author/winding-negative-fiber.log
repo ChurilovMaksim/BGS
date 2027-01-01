@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/cc682add259f/cold_reflection_jan1/verify_quantized_winding.py", line 78, in <module>
+    if '--bad-fiber' in sys.argv:ck('deliberately_false_two_dark_turns',4-1==2)
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/cc682add259f/cold_reflection_jan1/verify_quantized_winding.py", line 13, in ck
+    if not bool(y):raise RuntimeError(k)
+                   ^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: deliberately_false_two_dark_turns

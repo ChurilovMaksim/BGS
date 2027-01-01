@@ -1,0 +1,61 @@
+HardyApertureFinite.lean:5:109: error: failed to synthesize
+  Decidable (cut (36 / 41) (41 / 500) (448901 / 500000) (100001 / 1000000) (159 / 250))
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+HardyApertureFinite.lean:6:108: error: failed to synthesize
+  Decidable (cut (36 / 41) (41 / 100) (179939 / 250000) (223607 / 1000000) (49 / 200))
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+HardyApertureFinite.lean:7:108: error: failed to synthesize
+  Decidable (cut (36 / 41) (41 / 50) (397553 / 1000000) (79057 / 250000) (13 / 2000))
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+HardyApertureFinite.lean:8:119: error: failed to synthesize
+  Decidable (cut (36 / 41) (131211 / 1000000) (436703 / 500000) (126497 / 1000000) (557 / 1000))
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+HardyApertureFinite.lean:9:118: error: failed to synthesize
+  Decidable (cut (36 / 41) (131211 / 500000) (402377 / 500000) (178893 / 1000000) (391 / 1000))
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+HardyApertureFinite.lean:10:119: error: failed to synthesize
+  Decidable (cut (36 / 41) (393633 / 1000000) (729671 / 1000000) (219099 / 1000000) (13 / 50))
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+HardyApertureFinite.lean:11:117: error: failed to synthesize
+  Decidable (cut (36 / 41) (131211 / 250000) (322959 / 500000) (252993 / 1000000) (77 / 500))
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+HardyApertureFinite.lean:12:110: error: failed to synthesize
+  Decidable (cut (31 / 41) (41 / 250) (159009 / 200000) (200001 / 1000000) (7 / 20))
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+HardyApertureFinite.lean:13:117: error: failed to synthesize
+  Decidable (cut (31 / 41) (131211 / 250000) (299693 / 500000) (178893 / 500000) (57 / 1000))
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+HardyApertureFinite.lean:21:83: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  g ≥ 0
+  f ≥ 0
+  f - g ≥ 1
+  e ≥ 0
+  b ≥ 0
+  b - e ≥ 0
+where
+ b := ↑n
+ e := ↑d
+ f := ↑k * ↑n
+ g := ↑k * ↑(d + (n - d))
+'HardyAperture.early100' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'HardyAperture.early500' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'HardyAperture.early1000' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'HardyAperture.scalarOne' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'HardyAperture.scalarTwo' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'HardyAperture.scalarThree' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'HardyAperture.scalarFour' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'HardyAperture.earlyRankTwo' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'HardyAperture.n33RankTwo' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'HardyAperture.n33Cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HardyAperture.n33TrueLine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HardyAperture.darkSummand' depends on axioms: [sorryAx]

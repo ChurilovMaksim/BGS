@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/cc682add259f/cold_reflection_jan1/verify_quantized_winding.py", line 77, in <module>
+    if '--bad-mass' in sys.argv:ck('deliberately_false_no_defect',Q(5,41)==1)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/cc682add259f/cold_reflection_jan1/verify_quantized_winding.py", line 13, in ck
+    if not bool(y):raise RuntimeError(k)
+                   ^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: deliberately_false_no_defect

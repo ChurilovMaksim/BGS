@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/cc682add259f/cold_reflection_jan1/verify_hardy_aperture_survival.py", line 109, in <module>
+    if '--bad-index' in sys.argv:ck('deliberately_false_raw_power_index',abs(sq(np.linalg.matrix_power(A,0))-sq(A))<1e-8)
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/cc682add259f/cold_reflection_jan1/verify_hardy_aperture_survival.py", line 12, in ck
+    if not bool(y):raise RuntimeError(k)
+                   ^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: deliberately_false_raw_power_index
