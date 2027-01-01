@@ -1,0 +1,25 @@
+groth-20270101-next/root_kac_multiport/FixedRankKacFinite.lean:7:57: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c ≥ 0
+  b ≥ 0
+  b - c ≥ 0
+  a ≥ 0
+  a ≥ 1
+where
+ a := ↑(if r < m then 1 else 0)
+ b := ↑r
+ c := ↑m
+groth-20270101-next/root_kac_multiport/FixedRankKacFinite.lean:10:68: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  0 ≤ c ≤ 2
+  b ≥ 0
+  a ≥ 0
+  a + b - c ≥ 1
+where
+ a := ↑(if 0 < m then 1 else 0)
+ b := ↑(if 1 < m then 1 else 0)
+ c := ↑m
+'truncated_multiplicity_increment' depends on axioms: [sorryAx]
+'two_rank_truncation' depends on axioms: [sorryAx]
+'two_clock_survival' depends on axioms: [propext, Classical.choice, Quot.sound]
+'real_phase_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
