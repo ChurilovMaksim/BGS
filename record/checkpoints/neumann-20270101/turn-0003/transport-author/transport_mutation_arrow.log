@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/cc682add259f/neumann_20270101/native_noncommon/hard/verify_component_transport_panels.py", line 55, in <module>
+    trans(n,E,so)
+  File "/workspace/scratch/cc682add259f/neumann_20270101/native_noncommon/hard/verify_component_transport_panels.py", line 28, in trans
+    ck('valid arrows are EXACT full component images not representative destinations',all(B==frozenset(ss[x] for x in A) for A,B in arrow.items()))
+  File "/workspace/scratch/cc682add259f/neumann_20270101/native_noncommon/hard/verify_component_transport_panels.py", line 7, in ck
+    if not cond:raise ArithmeticError(key)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: valid arrows are EXACT full component images not representative destinations

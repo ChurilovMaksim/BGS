@@ -1,0 +1,11 @@
+# New year: independent depth and table-free Markov gates; actual close-lag signed panel
+
+Raw checkpoint parent f6432bbd9db6f80056d5c82a06995ca545fef448. No TRACE IDs/main admission, literal fixed-strength cold J2/Half/Sine2 OPEN.
+- d67a6082 independent actual Haar deep radial census PASS 1281+4985 author, 10 bounded Lean. Minor local center convention for all depth∞ exact zeros only; no effect on boundary atoms. d67 does not prove shallow atom exclusion or conditional odd phase.
+- 58bed643 table-free nonflat Choi/dual/Markov near associative space independent10902+3190/17 Lean PASS. No arbitrary on-site rounding or near-Lie→associative.
+- d739a676 true all-offset contiguous positive pressure threshold ρ=p/(p−b), b=max invariant mean f; actual signed once-counted exp above. 8ec7b7a8 actual original signed nonlinear close-lag sparse panel at any α>1/2, even BELOW positive threshold; hard unique short d-root tube and moving physical FUP. Root analytic PASS both, author157034/10 Lean, independent peer pending. Full all-offset below ρ still developing.
+- 2c2d74dc+c0f2c46c fixed-fold exact positive rates arbitrary unequal thresholds and relative exclusions, author167996/10 Lean, 2c root PASS, c0 pending root/peer. 01d10db1 true folded Gibbs conditioning joint empirical/pressure, author237832/10 Lean, pending root/peer. No signed claim below threshold.
+- 6a342553 entirely nonnative alias-free quadratic chirp comparator controlling prescribed canonical limit and exact prefix, author12063/10 Lean, pending root/peer. No literal native counterexample.
+- 52d09030 table-free actual center overlap / auxiliary planar Wick consequence, author49151/21 bounded Lean, same tiny associative escape/motion hypothesis, pending root & peer. No general near-Lie→assoc.
+- 8bd70a54 quenched depth extremal/Bergman tangent and 837a1616 actual rank-one unbounded interior pole moments, new frozen only; root/peer/finite pending. Credit maintained TRACE2042 macroscopic weak law; no claim old result new.
+- 5042ca51 actual conditional long-diffused soft table exclusion independent2325+author16253 PASS, dedicated 15 independent bounded Lean and gate-history; no actual failure contradiction. 9544b71c heterogeneous pressure response raw source only pending review.

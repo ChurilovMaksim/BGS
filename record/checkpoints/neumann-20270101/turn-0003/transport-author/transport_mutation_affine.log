@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/cc682add259f/neumann_20270101/native_noncommon/hard/verify_component_transport_panels.py", line 138, in <module>
+    ck('affine shadow produces an exact true d-periodic point in the original torus',mod(av(DD(d),zz),q*h)==(0,0))
+  File "/workspace/scratch/cc682add259f/neumann_20270101/native_noncommon/hard/verify_component_transport_panels.py", line 7, in ck
+    if not cond:raise ArithmeticError(key)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: affine shadow produces an exact true d-periodic point in the original torus
