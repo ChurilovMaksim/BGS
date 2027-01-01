@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/cc682add259f/neumann_20270101/native_noncommon/verify_pressure_balanced_scar.py", line 51, in <module>
+    check(math.prod(one[j][a])%p==1,'rotated pair exact determinant')
+  File "/workspace/scratch/cc682add259f/neumann_20270101/native_noncommon/verify_pressure_balanced_scar.py", line 16, in check
+    raise ValueError(f'FAILED: {label}')
+ValueError: FAILED: rotated pair exact determinant

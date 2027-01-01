@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/cc682add259f/neumann_20270101/native_noncommon/verify_pressure_balanced_scar.py", line 70, in <module>
+    check(diff==exact%p,'full orientation covariance including alias and background')
+  File "/workspace/scratch/cc682add259f/neumann_20270101/native_noncommon/verify_pressure_balanced_scar.py", line 16, in check
+    raise ValueError(f'FAILED: {label}')
+ValueError: FAILED: full orientation covariance including alias and background
