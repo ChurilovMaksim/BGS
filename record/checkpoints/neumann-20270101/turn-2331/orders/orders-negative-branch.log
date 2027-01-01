@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/cc682add259f/cold_reflection_jan1/verify_zero_clock_all_orders.py", line 123, in <module>
+    if '--bad-branch' in sys.argv:ck('deliberately_false_branch',prob(4,4,2)==Q(0))
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/cc682add259f/cold_reflection_jan1/verify_zero_clock_all_orders.py", line 14, in ck
+    if not bool(y): raise RuntimeError(n)
+                    ^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: deliberately_false_branch

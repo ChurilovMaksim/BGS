@@ -1,0 +1,122 @@
+ZeroClockAllOrdersFinite.lean:4:45: error(lean.unknownIdentifier): Unknown constant `Nat.choose`
+ZeroClockAllOrdersFinite.lean:4:65: error(lean.unknownIdentifier): Unknown constant `Nat.choose`
+ZeroClockAllOrdersFinite.lean:6:43: error: Tactic `decide` failed for proposition
+  row 5 1 1 = 1 / 5
+because its `Decidable` instance
+  instDecidableEqRat (row 5 1 1) (1 / 5)
+did not reduce to `isTrue` or `isFalse`.
+
+Reduction got stuck at the `Decidable` instance
+  match ((↑1 / ↑1).mul (b 5 1 1 - b 5 (1 - 5) 1)).num, (Rat.mul 1 (Rat.inv 5)).num with
+  | Int.ofNat a, Int.ofNat b =>
+    match decEq a b with
+    | isTrue h => isTrue ⋯
+    | isFalse h => isFalse ⋯
+  | Int.ofNat a, Int.negSucc a_1 => isFalse ⋯
+  | Int.negSucc a, Int.ofNat a_1 => isFalse ⋯
+  | Int.negSucc a, Int.negSucc b =>
+    match decEq a b with
+    | isTrue h => isTrue ⋯
+    | isFalse h => isFalse ⋯
+ZeroClockAllOrdersFinite.lean:7:39: error: Tactic `decide` failed for proposition
+  row 5 3 3 = 1 / 35
+because its `Decidable` instance
+  instDecidableEqRat (row 5 3 3) (1 / 35)
+did not reduce to `isTrue` or `isFalse`.
+
+Reduction got stuck at the `Decidable` instance
+  match ((↑3 / ↑3).mul (b 5 3 3 - b 5 (3 - 5) 3)).num, (Rat.mul 1 (Rat.inv 35)).num with
+  | Int.ofNat a, Int.ofNat b =>
+    match decEq a b with
+    | isTrue h => isTrue ⋯
+    | isFalse h => isFalse ⋯
+  | Int.ofNat a, Int.negSucc a_1 => isFalse ⋯
+  | Int.negSucc a, Int.ofNat a_1 => isFalse ⋯
+  | Int.negSucc a, Int.negSucc b =>
+    match decEq a b with
+    | isTrue h => isTrue ⋯
+    | isFalse h => isFalse ⋯
+ZeroClockAllOrdersFinite.lean:8:45: error: Tactic `decide` failed for proposition
+  row 3 4 1 = 1 / 12
+because its `Decidable` instance
+  instDecidableEqRat (row 3 4 1) (1 / 12)
+did not reduce to `isTrue` or `isFalse`.
+
+Reduction got stuck at the `Decidable` instance
+  match ((↑1 / ↑4).mul (b 3 4 1 - b 3 (4 - 3) 1)).num, (Rat.mul 1 (Rat.inv 12)).num with
+  | Int.ofNat a, Int.ofNat b =>
+    match decEq a b with
+    | isTrue h => isTrue ⋯
+    | isFalse h => isFalse ⋯
+  | Int.ofNat a, Int.negSucc a_1 => isFalse ⋯
+  | Int.negSucc a, Int.ofNat a_1 => isFalse ⋯
+  | Int.negSucc a, Int.negSucc b =>
+    match decEq a b with
+    | isTrue h => isTrue ⋯
+    | isFalse h => isFalse ⋯
+ZeroClockAllOrdersFinite.lean:10:44: error: Tactic `decide` failed for proposition
+  row 4 4 2 = 1 / 7
+because its `Decidable` instance
+  instDecidableEqRat (row 4 4 2) (1 / 7)
+did not reduce to `isTrue` or `isFalse`.
+
+Reduction got stuck at the `Decidable` instance
+  match ((↑2 / ↑4).mul (b 4 4 2 - b 4 (4 - 4) 2)).num, (Rat.mul 1 (Rat.inv 7)).num with
+  | Int.ofNat a, Int.ofNat b =>
+    match decEq a b with
+    | isTrue h => isTrue ⋯
+    | isFalse h => isFalse ⋯
+  | Int.ofNat a, Int.negSucc a_1 => isFalse ⋯
+  | Int.negSucc a, Int.ofNat a_1 => isFalse ⋯
+  | Int.negSucc a, Int.negSucc b =>
+    match decEq a b with
+    | isTrue h => isTrue ⋯
+    | isFalse h => isFalse ⋯
+ZeroClockAllOrdersFinite.lean:11:86: error: Tactic `decide` failed for proposition
+  b 7 11 3 - b 7 10 3 = b 7 11 3 * (3 * 6) / (11 * (11 + 7 - 1 - 3))
+because its `Decidable` instance
+  instDecidableEqRat (b 7 11 3 - b 7 10 3) (b 7 11 3 * (3 * 6) / (11 * (11 + 7 - 1 - 3)))
+did not reduce to `isTrue` or `isFalse`.
+
+Reduction got stuck at the `Decidable` instance
+  match ((b 7 11 3).sub (b 7 10 3)).num, ((b 7 11 3 * (3 * 6)).mul (11 * (11 + 7 - 1 - 3)).inv).num with
+  | Int.ofNat a, Int.ofNat b =>
+    match decEq a b with
+    | isTrue h => isTrue ⋯
+    | isFalse h => isFalse ⋯
+  | Int.ofNat a, Int.negSucc a_1 => isFalse ⋯
+  | Int.negSucc a, Int.ofNat a_1 => isFalse ⋯
+  | Int.negSucc a, Int.negSucc b =>
+    match decEq a b with
+    | isTrue h => isTrue ⋯
+    | isFalse h => isFalse ⋯
+ZeroClockAllOrdersFinite.lean:12:65: error: Tactic `decide` failed for proposition
+  4 / 2 * (b 4 4 2 - b 4 3 2) = 6 / 35
+because its `Decidable` instance
+  instDecidableEqRat (4 / 2 * (b 4 4 2 - b 4 3 2)) (6 / 35)
+did not reduce to `isTrue` or `isFalse`.
+
+Reduction got stuck at the `Decidable` instance
+  match ((4 / 2).mul (b 4 4 2 - b 4 3 2)).num, (Rat.mul 6 (Rat.inv 35)).num with
+  | Int.ofNat a, Int.ofNat b =>
+    match decEq a b with
+    | isTrue h => isTrue ⋯
+    | isFalse h => isFalse ⋯
+  | Int.ofNat a, Int.negSucc a_1 => isFalse ⋯
+  | Int.negSucc a, Int.ofNat a_1 => isFalse ⋯
+  | Int.negSucc a, Int.negSucc b =>
+    match decEq a b with
+    | isTrue h => isTrue ⋯
+    | isFalse h => isFalse ⋯
+'ZeroClockAllOrders.singleWeight' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'ZeroClockAllOrders.onlyRow' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'ZeroClockAllOrders.firstPastFull' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'ZeroClockAllOrders.forcedBelow' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'ZeroClockAllOrders.internalCoeff' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'ZeroClockAllOrders.kernelDifference' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'ZeroClockAllOrders.coefficientEdge' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'ZeroClockAllOrders.positivePhysicalGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZeroClockAllOrders.earlyPhysicalGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZeroClockAllOrders.unitTag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZeroClockAllOrders.vacuumTag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZeroClockAllOrders.nonuniformTag' depends on axioms: [propext, Classical.choice, Quot.sound]
