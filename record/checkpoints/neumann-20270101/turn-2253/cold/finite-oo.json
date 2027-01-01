@@ -1,0 +1,38 @@
+{
+  "bare_direct_replay": [
+    {
+      "A_mean": 0.0127324,
+      "B_mean": 0.24976184,
+      "n": 1,
+      "samples": 100
+    },
+    {
+      "A_mean": 0.0127324,
+      "B_mean": 0.2490201,
+      "n": 2,
+      "samples": 8
+    }
+  ],
+  "checks": {
+    "clock test sign and scale": 30,
+    "conditional Cantelli cut": 32,
+    "frozen proof identity": 1,
+    "genuine Haar bare fixed-window sweep": 216,
+    "genuine Haar bare true sign": 216,
+    "genuine Haar-Jacobi mixed derivative": 24,
+    "missing-node negative": 4004,
+    "physical central fixed-window gap": 32,
+    "physical disjoint-arc gap": 32,
+    "rational leading coefficient": 23760,
+    "reverse-denominator-sign negative": 8,
+    "true conditional phase separation replay": 2,
+    "true finite-output reconstruction": 8,
+    "true-multiplicity mass": 32,
+    "true-multiplicity variance": 32,
+    "without twice-boundary negative": 32
+  },
+  "proof_sha256": "8ebf220911ac830b6aa97de056025dc79f19713884f31b3ac7c25891032fa22c",
+  "scope": "finite tests only; neither infinite theorem nor J2 certified",
+  "status": "PASS",
+  "total": 28461
+}

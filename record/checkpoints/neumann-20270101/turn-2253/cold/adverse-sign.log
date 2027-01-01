@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/cc682add259f/cold_reflection_jan1/verify_blind_phase_port.py", line 141, in <module>
+    ck('deliberately wrong mixing direction',F(29,212)-4*D/10000 < -F(1,10))
+  File "/workspace/scratch/cc682add259f/cold_reflection_jan1/verify_blind_phase_port.py", line 17, in ck
+    if not cond: raise RuntimeError("FAIL "+key)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: FAIL deliberately wrong mixing direction
