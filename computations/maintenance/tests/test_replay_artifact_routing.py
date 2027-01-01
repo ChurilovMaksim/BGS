@@ -11,6 +11,10 @@ import verify_workspace as runner
 class ReplayArtifactRouting(unittest.TestCase):
     def test_known_replays_get_fresh_distinct_paths_under_logs(self):
         expected = {
+            'verify_groth_20270101_bead_uniform_h_and_broad_tail_finite_controls': '--output',
+            'verify_groth_20270101_finite_bead_signed_abel_drop_identities': '--output',
+            'verify_groth_20270101_general_weight_bead_finite_controls': '--output',
+            'verify_groth_20270101_single_phase_bead_finite_controls': '--output',
             'intermediate_old_layers_certificates': '--replay-output-dir',
             'charge_strengthening_replay': '--output-dir',
             'balanced_pair_schur': '--output-dir',

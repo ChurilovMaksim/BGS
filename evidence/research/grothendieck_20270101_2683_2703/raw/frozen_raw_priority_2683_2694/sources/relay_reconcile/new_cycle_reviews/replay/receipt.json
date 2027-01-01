@@ -1,0 +1,93 @@
+[
+  {
+    "source": "micro_universality/verify_single_phase_bead_finite_controls.py",
+    "source_sha": "52692975b473f031fd6532f0a08ff796c9f7dd5c768feab34371a12cb27e2758",
+    "exit": 0,
+    "output_sha": "97ecd31cce63968823549f9fe029947dc3a07b0ce40530cbfc5430034ca389b2",
+    "expected_sha": "97ecd31cce63968823549f9fe029947dc3a07b0ce40530cbfc5430034ca389b2",
+    "byte_equivalent": true,
+    "semantic_equivalent": true,
+    "seconds": 12.258776188999036,
+    "scope": "Finite algebra and adverse controls only",
+    "-O": 1,
+    "-OO": 1
+  },
+  {
+    "source": "micro_universality/verify_rank_log_annealed_finite_controls.py",
+    "source_sha": "9d4a13ff23de443365b5857d4cd4c000ea9c13038afb8e1a9aa11be7fde438c0",
+    "exit": 0,
+    "output_sha": "f79181885189e448f91ef83fddc70d1a58f5754fee52822b73dc62829045d2ac",
+    "expected_sha": "f79181885189e448f91ef83fddc70d1a58f5754fee52822b73dc62829045d2ac",
+    "byte_equivalent": true,
+    "semantic_equivalent": true,
+    "seconds": 0.7505645670007652,
+    "scope": "finite identities and inequalities only; not native rank-one stationarity or energy",
+    "-O": "MISSING OPTIMIZER REFUSAL",
+    "-OO": "MISSING OPTIMIZER REFUSAL"
+  },
+  {
+    "source": "native_covariance/verify_su3_star_row_completion.py",
+    "source_sha": "47c06f5dab985c76488343a97f4caa58ee824138c74f093b98dd63d9cb593f86",
+    "exit": 0,
+    "output_sha": "731c1ccb5cbe8621aa2c0e378dbc5d410e1c71f393c38d2c2589857077119b20",
+    "expected_sha": "731c1ccb5cbe8621aa2c0e378dbc5d410e1c71f393c38d2c2589857077119b20",
+    "byte_equivalent": true,
+    "semantic_equivalent": true,
+    "seconds": 14.804158962000656,
+    "scope": "finite controls",
+    "-O": 1,
+    "-OO": 1
+  },
+  {
+    "source": "native_covariance/verify_triangle_internal_Lie_filter.py",
+    "source_sha": "71f52018b081950f640a548322022bd3a62ac517b5d2b81b2db1189eb3517190",
+    "exit": 0,
+    "output_sha": "2abc665547111fea5bc84ffbd3ed907887aac6a7aad70766dd923b30af03f4a1",
+    "expected_sha": "2abc665547111fea5bc84ffbd3ed907887aac6a7aad70766dd923b30af03f4a1",
+    "byte_equivalent": true,
+    "semantic_equivalent": true,
+    "seconds": 0.42299822899985884,
+    "scope": "finite controls",
+    "-O": 1,
+    "-OO": 1
+  },
+  {
+    "source": "signed_cycle/verify_logarithmic_memory_signed_half.py",
+    "source_sha": "8c0e8f716532b96b95020f532669ebdd2355bdfec2939956905119fa97bf1570",
+    "exit": 0,
+    "output_sha": "a8381039455b7c377c525ea740a7d08ac0f85895272c5555eb3ff40d966510af",
+    "expected_sha": "a8381039455b7c377c525ea740a7d08ac0f85895272c5555eb3ff40d966510af",
+    "byte_equivalent": true,
+    "semantic_equivalent": true,
+    "seconds": 0.1743974379987776,
+    "scope": "Finite abstract unitary/block/tensor controls only; no native dimension threshold or exterior signed aggregate tested.",
+    "-O": 1,
+    "-OO": 1
+  },
+  {
+    "source": "publications_root/verify_publication_root_deltas.py",
+    "source_sha": "fbfa035c90e2db8850d8f1005cbe04a208143565abf1c81e42bda0a58d4f2733",
+    "exit": 0,
+    "output_sha": "623e4f7bf4ba40826de39c5d71e13412f34e06a4c39032da21b0708811234054",
+    "expected_sha": "623e4f7bf4ba40826de39c5d71e13412f34e06a4c39032da21b0708811234054",
+    "byte_equivalent": true,
+    "semantic_equivalent": true,
+    "seconds": 10.313257413001338,
+    "scope": "finite tests only; no native asymptotic or analytical theorem formalization",
+    "-O": 1,
+    "-OO": 1
+  },
+  {
+    "source": "publications_root/verify_positive_degree_density_import.py",
+    "source_sha": "358921aa91d8251ca7f7c26ec58e4fbe52031b51e317a0d83b14b8fd96b6d7dd",
+    "exit": 0,
+    "output_sha": "293e90d8cd2761508d1cb80b36f309e5557633b7de8734f35dd0d2177db36e69",
+    "expected_sha": "293e90d8cd2761508d1cb80b36f309e5557633b7de8734f35dd0d2177db36e69",
+    "byte_equivalent": true,
+    "semantic_equivalent": true,
+    "seconds": 2.2535563279998314,
+    "scope": "finite scalar checks; no native BGS proof",
+    "-O": 1,
+    "-OO": 1
+  }
+]

@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2614 registered claims; latest TRACE: BGS-TRACE-2677.**
-Proved at stated scope: 2543; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**2620 registered claims; latest TRACE: BGS-TRACE-2703.**
+Proved at stated scope: 2549; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,12 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-2703](mathematics/fixed-map/registration_trace_2703.md) | Complete stationary bead invariant classification with only a finite second positive-mark moment | proved |
+| [BGS-TRACE-2696](mathematics/fixed-map/registration_trace_2696.md) | Finite genuine rank-one signed Abel-energy dissipation controls the unheated pair integrability cap | proved |
+| [BGS-TRACE-2695](mathematics/fixed-map/registration_trace_2695.md) | Complete spatially stationary invariant-law uniqueness of Sine-beta for every beta and arbitrary independent level law; automatic logarithmic count variance | proved |
+| [BGS-TRACE-2693](mathematics/fixed-map/registration_trace_2693.md) | Conservative bead transport gives uniqueness for every beta and general positive iid marks within weak-polynomial count rigidity | proved |
+| [BGS-TRACE-2684](mathematics/fixed-map/registration_trace_2684.md) | Full single-phase beta-two bead uniqueness by exact Palm Huber dissipation | proved |
+| [BGS-TRACE-2683](mathematics/fixed-map/registration_trace_2683.md) | One fixed phase cyclic Jacobi dual forces every ordinary Sine₂ pair measure; p−1 phases for complete products | proved |
 | [BGS-TRACE-2677](mathematics/fixed-map/registration_trace_2677.md) | Complementary connected genuine logical tomography with reference and rare response | proved |
 | [BGS-TRACE-2676](mathematics/fixed-map/registration_trace_2676.md) | Native long-winding near Ward rare curvature and frozen-base uniform current gap | proved |
 | [BGS-TRACE-2675](mathematics/fixed-map/registration_trace_2675.md) | All-base single true winding high-precision native one-design | proved |
@@ -138,12 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-2670](mathematics/fixed-map/registration_trace_2670.md) | Extensive actual near-horizontal frame forces genuine low-dimensional tangent and approximately adjoint-invariant curvature space | proved |
 | [BGS-TRACE-2669](mathematics/fixed-map/registration_trace_2669.md) | Exponentially rare actual extensive relative-deck histories and temporal coherence information price | proved |
 | [BGS-TRACE-2668](mathematics/fixed-map/registration_trace_2668.md) | Quenched native sparse relative integer-lift controlled escape in squared mean-stage norm | proved |
-| [BGS-TRACE-2667](mathematics/fixed-map/registration_trace_2667.md) | Native enhanced dephased rank at N^-0.9 and sparse common-Weyl gauges mean-amplitude escape | proved |
-| [BGS-TRACE-2666](mathematics/fixed-map/registration_trace_2666.md) | Exact full heat separation horizon from original secular analytic normality radius for arbitrary deterministic spectrum families | proved |
-| [BGS-TRACE-2665](mathematics/fixed-map/registration_trace_2665.md) | Actual native level-one true heat separability through critical unknown common phase | proved |
-| [BGS-TRACE-2664](mathematics/fixed-map/registration_trace_2664.md) | Universal fastest achievable full global heat mixing after common rotation | proved |
-| [BGS-TRACE-2663](mathematics/fixed-map/registration_trace_2663.md) | Full paired true heated-law testing and clock-relative entropy geometry | proved |
-| [BGS-TRACE-2662](mathematics/fixed-map/registration_trace_2662.md) | Exact principal-clock likelihood and all-age entropy/Fisher thermodynamic profile | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

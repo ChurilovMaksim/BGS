@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "d54fd34c6db8562768914613cda19effb64a922e85ae94cf5ee137201866f0eb",
+  "registry_sha256": "6bba1701dcab7bb2b3309171d85dbc71297cf32ba9380437eb9aa9f59a0caf0f",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -159,6 +159,7 @@
     "manuscript/unified_sections/hilbert_rate_distortion_erasure_2634_2639.tex",
     "manuscript/unified_sections/hilbert_global_heat_current_lie_2640_2657.tex",
     "manuscript/unified_sections/grothendieck_recovered_hilbert_2658_2677.tex",
+    "manuscript/unified_sections/grothendieck_20270101_2683_2703.tex",
     "manuscript/unified_sections/november_fixed_map_continuation.tex",
     "manuscript/unified_sections/fixed_map_symmetry_crossover_coercivity.tex",
     "manuscript/unified_sections/actual_path_theorems.tex",
@@ -226,15 +227,15 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 2614,
-    "claim_sources": 2373,
-    "claims_with_prose_locator": 2475,
+    "claims": 2620,
+    "claim_sources": 2379,
+    "claims_with_prose_locator": 2481,
     "claims_with_primary_source_breadcrumb": 747,
     "claims_with_editorial_locator": 56,
-    "claims_with_either_locator": 2614,
+    "claims_with_either_locator": 2620,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 3851,
-    "topic_paths_without_direct_registered_claim": 1489
+    "maintained_topic_paths": 3868,
+    "topic_paths_without_direct_registered_claim": 1500
   },
   "claims": [
     {
@@ -122286,6 +122287,310 @@
       ],
       "registered_boundary": "Compulsory complementary connected logical response and synchronized three-basis tomography, sharp N^-3 positive-IC scale; native current channel not shown to detect at this cost.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2683",
+      "state": "proved",
+      "title": "One fixed phase cyclic Jacobi dual forces every ordinary Sine₂ pair measure; p−1 phases for complete products",
+      "source": "mathematics/fixed-map/registration_trace_2683.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_20270101_2683_2703.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_20270101_2683_2703.tex",
+          "line": 696
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2480",
+        "BGS-TRACE-2490",
+        "BGS-TRACE-2607",
+        "BGS-TRACE-2608",
+        "BGS-TRACE-2609",
+        "BGS-TRACE-2610",
+        "BGS-TRACE-2611"
+      ],
+      "external_dependencies": [
+        "EXT-KLZF-2022"
+      ],
+      "evidence": [
+        "evidence/research/grothendieck_20270101_2683_2703/MANIFEST.json",
+        "evidence/research/grothendieck_20270101_2683_2703/README.md",
+        "evidence/research/grothendieck_20270101_2683_2703/adapter_replay_receipt.json",
+        "evidence/research/grothendieck_20270101_2683_2703/selection_gate_receipt.json",
+        "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2683_2694/sources/micro_universality/general_fixed_phase_jacobi_dual_stationarity.md",
+        "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2683_2694/sources/relay_reconcile/new_cycle_reviews/independent_new_cycle_analytic_audit.md",
+        "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2683_2694/sources/relay_reconcile/new_cycle_reviews/replay/receipt.json",
+        "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2683_2694/sources/root_chiral/independent_fixed_phase_jacobi_dual_review.md",
+        "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2683_2694/sources/micro_universality/verify_single_phase_bead_finite_controls.py",
+        "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2683_2694/sources/micro_universality/verify_single_phase_bead_finite_controls.json",
+        "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2683_2694/sources/micro_universality/BeadJacobiHuberFinite.lean",
+        "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2683_2694/sources/relay_reconcile/new_cycle_reviews/lean/BeadJacobiHuberFinite.log"
+      ],
+      "verifiers": [
+        "computations/verification/verify_groth_20270101_single_phase_bead_finite_controls.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/BeadJacobiHuberFinite.lean"
+      ],
+      "registered_boundary": "General realizable stationary density-one canonical beta-two law, actual rank-one fixed-phase invariance. Exact signed dual and complete two-point weak-limit law, not prelimit pair UI/native invariance.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2684",
+      "state": "proved",
+      "title": "Full single-phase beta-two bead uniqueness by exact Palm Huber dissipation",
+      "source": "mathematics/fixed-map/registration_trace_2684.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_20270101_2683_2703.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_20270101_2683_2703.tex",
+          "line": 760
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2683",
+        "BGS-TRACE-2609",
+        "BGS-TRACE-2607"
+      ],
+      "external_dependencies": [
+        "EXT-NAJNUDEL-VIRAG-2021-BEAD",
+        "EXT-SOSH-2000"
+      ],
+      "evidence": [
+        "evidence/research/grothendieck_20270101_2683_2703/MANIFEST.json",
+        "evidence/research/grothendieck_20270101_2683_2703/README.md",
+        "evidence/research/grothendieck_20270101_2683_2703/adapter_replay_receipt.json",
+        "evidence/research/grothendieck_20270101_2683_2703/selection_gate_receipt.json",
+        "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2683_2694/sources/micro_universality/general_single_phase_bead_ergodicity_by_palm_huber_dissipation.md",
+        "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2683_2694/sources/relay_reconcile/new_cycle_reviews/independent_new_cycle_analytic_audit.md",
+        "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2683_2694/sources/relay_reconcile/new_cycle_reviews/replay/receipt.json",
+        "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2683_2694/sources/horizontal_index/independent_palm_huber_bead_uniqueness_audit.md",
+        "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2683_2694/sources/micro_universality/verify_single_phase_bead_finite_controls.py",
+        "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2683_2694/sources/micro_universality/verify_single_phase_bead_finite_controls.json",
+        "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2683_2694/sources/micro_universality/BeadJacobiHuberFinite.lean",
+        "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2683_2694/sources/relay_reconcile/new_cycle_reviews/lean/BeadJacobiHuberFinite.log"
+      ],
+      "verifiers": [
+        "computations/verification/verify_groth_20270101_single_phase_bead_finite_controls.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/BeadJacobiHuberFinite.lean"
+      ],
+      "registered_boundary": "Conditional on 2683; stationary realizable density-one class, fixed finite h, canonical gauge. Strict dissipation identifies Palm and all spatial laws; no general-beta or actual BGS stationarity claim.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2693",
+      "state": "proved",
+      "title": "Conservative bead transport gives uniqueness for every beta and general positive iid marks within weak-polynomial count rigidity",
+      "source": "mathematics/fixed-map/registration_trace_2693.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_20270101_2683_2703.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_20270101_2683_2703.tex",
+          "line": 7
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2684",
+        "BGS-TRACE-2609"
+      ],
+      "external_dependencies": [
+        "EXT-NAJNUDEL-VIRAG-2021-BEAD"
+      ],
+      "evidence": [
+        "evidence/research/grothendieck_20270101_2683_2703/MANIFEST.json",
+        "evidence/research/grothendieck_20270101_2683_2703/README.md",
+        "evidence/research/grothendieck_20270101_2683_2703/adapter_replay_receipt.json",
+        "evidence/research/grothendieck_20270101_2683_2703/selection_gate_receipt.json",
+        "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2683_2694/sources/micro_universality/general_rigid_bead_invariant_measure_uniqueness_all_beta_and_positive_marks.md",
+        "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2683_2694/sources/relay_reconcile/new_cycle_reviews/independent_all_beta_hex_ward_addendum.md",
+        "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2683_2694/sources/micro_universality/verify_general_weight_bead_finite_controls.py",
+        "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2683_2694/sources/relay_reconcile/new_cycle_reviews/corrected/general_weight_guard_replacement_receipt.json",
+        "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2683_2694/sources/relay_reconcile/new_cycle_reviews/corrected/verify_general_weight_bead_finite_controls.py",
+        "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2683_2694/sources/relay_reconcile/new_cycle_reviews/corrected/verify_general_weight_bead_finite_controls.json",
+        "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2683_2694/sources/micro_universality/HuberPolynomialTailFinite.lean",
+        "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2683_2694/sources/relay_reconcile/new_cycle_reviews/lean/HuberPolynomialTailFinite.log"
+      ],
+      "verifiers": [
+        "computations/verification/verify_groth_20270101_general_weight_bead_finite_controls.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/HuberPolynomialTailFinite.lean"
+      ],
+      "registered_boundary": "Stationary simple intensity-one laws with Var C_L=O(L^{1/16}), iid positive weights mean1 finite second moment and some fixed-sum inverse 5/4 moment, arbitrary independent finite real level. At most one law; Sine_beta existence by primary NV gives uniqueness within class, not arbitrary invariant laws, not native actual stationarity.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2695",
+      "state": "proved",
+      "title": "Complete spatially stationary invariant-law uniqueness of Sine-beta for every beta and arbitrary independent level law; automatic logarithmic count variance",
+      "source": "mathematics/fixed-map/registration_trace_2695.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_20270101_2683_2703.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_20270101_2683_2703.tex",
+          "line": 9
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2693"
+      ],
+      "external_dependencies": [
+        "EXT-NAJNUDEL-VIRAG-2021-BEAD",
+        "EXT-COTLAR-COMEZ-2006"
+      ],
+      "evidence": [
+        "evidence/research/grothendieck_20270101_2683_2703/MANIFEST.json",
+        "evidence/research/grothendieck_20270101_2683_2703/README.md",
+        "evidence/research/grothendieck_20270101_2683_2703/adapter_replay_receipt.json",
+        "evidence/research/grothendieck_20270101_2683_2703/selection_gate_receipt.json",
+        "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2695_2702/sources/micro_universality/general_stationary_beta_bead_uniqueness_consolidated_theorem.md",
+        "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2695_2702/sources/root_chiral/general_stationary_canonical_stieltjes_principal_value_from_ergodic_Hilbert_transform.md",
+        "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2695_2702/sources/micro_universality/general_stationary_bead_forces_logarithmic_count_variance.md",
+        "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2695_2702/sources/micro_universality/general_bead_random_level_uniform_coercivity_and_automatic_rigidity.md",
+        "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2683_2694/sources/micro_universality/general_rigid_bead_invariant_measure_uniqueness_all_beta_and_positive_marks.md",
+        "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/bead_stationary_uniqueness_complete_proof.md",
+        "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/independent_followup_peer_review.md",
+        "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/consolidated_bead_native_and_finite_abel_addendum.md",
+        "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/general_huber_without_inverse_mark_moment.md",
+        "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2695_2702/sources/root_chiral/bead_invariance_novelty_and_recent_dlr_boundary_20270101.md",
+        "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2695_2702/sources/root_chiral/verify_bead_inverse_height_identity.py",
+        "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2695_2702/sources/root_chiral/bead_inverse_height_finite.json",
+        "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2695_2702/sources/micro_universality/verify_bead_uniform_h_and_broad_tail_finite_controls.py",
+        "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2695_2702/sources/micro_universality/verify_bead_uniform_h_and_broad_tail_finite_controls.json",
+        "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/verify_bead_inverse_height_independent.py",
+        "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/bead_inverse_height_independent_finite.json",
+        "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/replay/latest/verify_bead_inverse_height_identity-O.log",
+        "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/replay/latest/verify_bead_uniform_h_and_broad_tail_finite_controls.stdout",
+        "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/replay/latest/verify_bead_uniform_h_and_broad_tail_finite_controls-O.log",
+        "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2695_2702/sources/micro_universality/BeadInverseHeightFinite.lean",
+        "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2683_2694/sources/micro_universality/HuberPolynomialTailFinite.lean",
+        "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/lean/BeadInverseHeightFinite.log",
+        "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2683_2694/sources/relay_reconcile/new_cycle_reviews/lean/HuberPolynomialTailFinite.log",
+        "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/lean/BeadConsolidatedFinite.lean",
+        "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/lean/BeadConsolidatedFinite.log"
+      ],
+      "verifiers": [
+        "computations/verification/verify_groth_20270101_bead_inverse_height_identity.py",
+        "computations/verification/verify_groth_20270101_bead_uniform_h_and_broad_tail_finite_controls.py",
+        "computations/verification/verify_groth_20270101_bead_inverse_height_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/BeadInverseHeightFinite.lean",
+        "formalization/Bgs/HuberPolynomialTailFinite.lean",
+        "formalization/Bgs/BeadConsolidatedFinite.lean"
+      ],
+      "registered_boundary": "All spatially stationary locally finite integer point laws of prescribed finite positive component density, including multiplicities. IID normalized Gamma marks for every β>0, arbitrary independent finite real level law, no moments of level or initial second-count/PV/simplicity assumptions. Automatic canonical PV, duplicate elimination, exact bounded-current log dissipation O(log L) variance, strict conservative Palm coupling, growing near-mark list removes inverse fixed-sum moment. Sine-beta uniqueness at each density; finite intensity mixtures over preserved density with empty identity branch. General iid positive mean-one finite4th + negative-log² marks at most one, no existence. Not unrestricted nonstationinary law uniqueness and not actual BGS.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2696",
+      "state": "proved",
+      "title": "Finite genuine rank-one signed Abel-energy dissipation controls the unheated pair integrability cap",
+      "source": "mathematics/fixed-map/registration_trace_2696.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_20270101_2683_2703.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_20270101_2683_2703.tex",
+          "line": 881
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2695",
+        "BGS-TRACE-2412"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_20270101_2683_2703/MANIFEST.json",
+        "evidence/research/grothendieck_20270101_2683_2703/README.md",
+        "evidence/research/grothendieck_20270101_2683_2703/adapter_replay_receipt.json",
+        "evidence/research/grothendieck_20270101_2683_2703/selection_gate_receipt.json",
+        "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2695_2702/sources/micro_universality/general_finite_bead_signed_abel_drop_controls_unheated_pair_tail.md",
+        "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/independent_followup_peer_review.md",
+        "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/consolidated_bead_native_and_finite_abel_addendum.md",
+        "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2695_2702/sources/micro_universality/verify_finite_bead_signed_abel_drop_identities.py",
+        "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2695_2702/sources/micro_universality/verify_finite_bead_signed_abel_drop_identities.json",
+        "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/verify_finite_bead_signed_abel_drop_independent.py",
+        "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/finite_bead_signed_abel_drop_independent.json",
+        "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/replay/latest/verify_finite_bead_signed_abel_drop_independent-O.log",
+        "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/replay/latest/verify_finite_bead_signed_abel_drop_identities.stdout",
+        "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/replay/latest/verify_bead_uniform_h_and_broad_tail_finite_controls-O.log",
+        "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2695_2702/sources/micro_universality/FiniteBeadSignedAbelDrift.lean",
+        "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/lean/FiniteBeadSignedAbelDrift.log"
+      ],
+      "verifiers": [
+        "computations/verification/verify_groth_20270101_finite_bead_signed_abel_drop_identities.py",
+        "computations/verification/verify_groth_20270101_finite_bead_signed_abel_drop_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/FiniteBeadSignedAbelDrift.lean"
+      ],
+      "registered_boundary": "Any finite initial unitary spectrum incl multiplicities. Exact independent normalized Dirichlet marks (Haar at g=1), arbitrary independent nontrivial phase law. Fixed-width positive Abel trace energy E L_N(U;4πR0)≤C[1+∫(1+log)q_N], q_N positive part AFTER signed mean subtraction, not termwise or per phase. No initial density/count moment. TRACE2412 then supplies pair UI/intensity and conditional canonical J2 with actual weak Sine. Actual native signed q cap, weak stationarity both remain open.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2703",
+      "state": "proved",
+      "title": "Complete stationary bead invariant classification with only a finite second positive-mark moment",
+      "source": "mathematics/fixed-map/registration_trace_2703.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_20270101_2683_2703.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_20270101_2683_2703.tex",
+          "line": 11
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2695"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_20270101_2683_2703/MANIFEST.json",
+        "evidence/research/grothendieck_20270101_2683_2703/README.md",
+        "evidence/research/grothendieck_20270101_2683_2703/adapter_replay_receipt.json",
+        "evidence/research/grothendieck_20270101_2683_2703/selection_gate_receipt.json",
+        "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2703_2712/sources/relay_reconcile/new_cycle_reviews/followup_audit/general_stationary_bead_finite_second_marks_without_log_moment.md",
+        "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2703_2712/sources/micro_universality/peer_audit_general_stationary_bead_finite_second_marks_without_log_moment.md",
+        "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2703_2712/sources/horizontal_index/independent_bead_finite_second_marks_without_log_moment_audit.md",
+        "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2703_2712/sources/relay_reconcile/new_cycle_reviews/followup_audit/verify_finite_second_marks_palm_thinning_controls.py",
+        "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2703_2712/sources/relay_reconcile/new_cycle_reviews/followup_audit/finite_second_marks_palm_thinning_controls.json",
+        "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2703_2712/sources/relay_reconcile/new_cycle_reviews/followup_audit/replay/latest/verify_finite_second_marks_palm_thinning_controls-O.log",
+        "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2703_2712/sources/relay_reconcile/new_cycle_reviews/followup_audit/lean/FiniteSecondBeadThinningFinite.lean",
+        "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2703_2712/sources/relay_reconcile/new_cycle_reviews/followup_audit/lean/FiniteSecondBeadThinningFinite.log"
+      ],
+      "verifiers": [
+        "computations/verification/verify_groth_20270101_finite_second_marks_palm_thinning_controls.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/FiniteSecondBeadThinningFinite.lean"
+      ],
+      "registered_boundary": "Strict positive iid marks, Eγ=1 and finite Eγ²; no negative-log or fourth moment, no count/PV/admissibility moment assumption. Any fixed or independent arbitrary real level distribution. Automatic O(logL) count variance and at most one law per prescribed positive density, Sineβ for Gamma marks based on exact NV existence. No arbitrary-mark existence, no actual BGS premise.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -123170,6 +123475,13 @@
     },
     {
       "source": "mathematics/fixed-map/bare_pell_critical_spectral_transport_sharpness_v2.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/bead_stationary_uniqueness_complete_proof.md",
       "topics": [
         "fixed-map"
       ],
@@ -125234,6 +125546,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/general_bead_random_level_uniform_coercivity_and_automatic_rigidity.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/general_cat_exact_bin_ward_screening.md",
       "topics": [
         "fixed-map"
@@ -125258,6 +125577,20 @@
     },
     {
       "source": "mathematics/fixed-map/general_deterministic_circular_heat_global_tv_threshold.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/general_finite_bead_signed_abel_drop_controls_unheated_pair_tail.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/general_fixed_phase_jacobi_dual_stationarity.md",
       "topics": [
         "fixed-map"
       ],
@@ -125321,7 +125654,49 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/general_rigid_bead_invariant_measure_uniqueness_all_beta_and_positive_marks.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/general_single_phase_bead_ergodicity_by_palm_huber_dissipation.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/general_small_bandlimited_hyperbolic_torus_near_critical_designs.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/general_stationary_bead_finite_second_marks_without_log_moment.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/general_stationary_bead_forces_logarithmic_count_variance.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/general_stationary_beta_bead_uniqueness_consolidated_theorem.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/general_stationary_canonical_stieltjes_principal_value_from_ergodic_Hilbert_transform.md",
       "topics": [
         "fixed-map"
       ],
@@ -151860,6 +152235,60 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/registration_trace_2683.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2683"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2684.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2684"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2693.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2693"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2695.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2695"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2696.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2696"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2703.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2703"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/relative_primitive_actions_preserve_native_jets_20261211.md",
       "topics": [
         "fixed-map"
@@ -152396,6 +152825,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1557"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/stationary_bead_finite_second_complete_manuscript.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/stationary_beta2_dlr_density_mixture_and_weak_transfer.md",

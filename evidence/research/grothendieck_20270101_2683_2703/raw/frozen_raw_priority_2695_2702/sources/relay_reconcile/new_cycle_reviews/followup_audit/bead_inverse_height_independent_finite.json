@@ -1,0 +1,33 @@
+{
+  "checks": {
+    "analytic_covariance_vanishes": 20,
+    "bounded_increment": 20,
+    "conditional_centered_mark_noise": 45,
+    "conditional_fourth_moment_upper": 45,
+    "conditional_mark_variance": 45,
+    "conjugate_energy_identity": 20,
+    "exact_broad_kernel_lower_bound": 450,
+    "exact_clock_field_transport": 20,
+    "first_inverse_height_identity": 20,
+    "increment_sign": 20,
+    "negative_log_barycenter_jensen": 45,
+    "positive_log_monotonicity": 20,
+    "second_inverse_height_identity": 20,
+    "stationary_difference_of_squares": 20,
+    "strict_positive_weighted_imaginary": 45
+  },
+  "maximum_absolute_errors": {
+    "analytic_covariance_vanishes": 9.639819490876587e-16,
+    "conditional_centered_mark_noise": 2.2887833992611187e-16,
+    "conditional_mark_variance": 1.4210854715202004e-14,
+    "conjugate_energy_identity": 1.3322676295501878e-15,
+    "exact_clock_field_transport": 8.815925846707034e-14,
+    "first_inverse_height_identity": 1.3322676295501878e-15,
+    "increment_sign": 6.394884621840902e-14,
+    "second_inverse_height_identity": 4.440892098500626e-16,
+    "stationary_difference_of_squares": 4.263256414560601e-14
+  },
+  "scope": "genuine stationary periodic clock at fixed level with deterministic marks; finite iid-mark conditional moment and rational kernel controls; no infinite rigidity formalization",
+  "status": "PASS",
+  "total": 855
+}

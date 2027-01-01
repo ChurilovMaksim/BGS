@@ -1846,3 +1846,9 @@ import Bgs.NativePairAndOptimalRotationFinite
 import Bgs.ReconstructedRelayFinite
 import Bgs.SurvivorAssociativePlateauFinite
 import Bgs.SurvivorJordanPlateauFinite
+import Bgs.BeadConsolidatedFinite
+import Bgs.BeadInverseHeightFinite
+import Bgs.BeadJacobiHuberFinite
+import Bgs.FiniteBeadSignedAbelDrift
+import Bgs.FiniteSecondBeadThinningFinite
+import Bgs.HuberPolynomialTailFinite

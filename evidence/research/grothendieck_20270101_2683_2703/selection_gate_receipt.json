@@ -1,0 +1,378 @@
+{
+  "observed_exact_base_sha": "881d89be6686c60cda57ffa17354a313830c7103",
+  "observed_exact_base_tree": "87da42669df6f077b2b4101f68781b4dc5156b06",
+  "pr723_normal_merge_and_hosted_gates": "VERIFIED",
+  "stage_plan_sha256": "7d6b362b453d4be42ccbc4a626442d6d3b84026c8bf414cb363b47380dc8b542",
+  "selected_claims": [
+    "BGS-TRACE-2683",
+    "BGS-TRACE-2684",
+    "BGS-TRACE-2693",
+    "BGS-TRACE-2695",
+    "BGS-TRACE-2696",
+    "BGS-TRACE-2703"
+  ],
+  "per_claim_gates": {
+    "BGS-TRACE-2683": {
+      "scope_review": "PASS",
+      "finite_adapter_replay": "PASS",
+      "bounded_lean": "PASS",
+      "named_raw_antecedents": "PASS",
+      "exact_bound_evidence": [
+        {
+          "path": "raw/frozen_raw_priority_2683_2694/sources/relay_reconcile/new_cycle_reviews/independent_new_cycle_analytic_audit.md",
+          "sha256": "dfa52a9e5da16386197458559dee98c1b8ccdcc20c8f8d59cb3fd1d0357fbe2a"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2683_2694/sources/relay_reconcile/new_cycle_reviews/replay/receipt.json",
+          "sha256": "25801ccdde1670cbe7306b15fb393aec76b3e67592fa662b9ce0b9a104d12b03"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2683_2694/sources/root_chiral/independent_fixed_phase_jacobi_dual_review.md",
+          "sha256": "e7f1e0c86eaa49f506902471a20ff371349c12a230a6542b0317b2313cc46592"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2683_2694/sources/micro_universality/verify_single_phase_bead_finite_controls.py",
+          "sha256": "52692975b473f031fd6532f0a08ff796c9f7dd5c768feab34371a12cb27e2758"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2683_2694/sources/micro_universality/verify_single_phase_bead_finite_controls.json",
+          "sha256": "97ecd31cce63968823549f9fe029947dc3a07b0ce40530cbfc5430034ca389b2"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2683_2694/sources/micro_universality/BeadJacobiHuberFinite.lean",
+          "sha256": "f0ed8d960a9bfb0c5c38e04f6c2320b3e108cad3ae2f9dd224b89330cb7f70d7"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2683_2694/sources/relay_reconcile/new_cycle_reviews/lean/BeadJacobiHuberFinite.log",
+          "sha256": "c86e49963f6836f0e7d799173a88c56ab14d9522e55219a5a26d5044c9be3690"
+        }
+      ]
+    },
+    "BGS-TRACE-2684": {
+      "scope_review": "PASS",
+      "finite_adapter_replay": "PASS",
+      "bounded_lean": "PASS",
+      "named_raw_antecedents": "PASS",
+      "exact_bound_evidence": [
+        {
+          "path": "raw/frozen_raw_priority_2683_2694/sources/relay_reconcile/new_cycle_reviews/independent_new_cycle_analytic_audit.md",
+          "sha256": "dfa52a9e5da16386197458559dee98c1b8ccdcc20c8f8d59cb3fd1d0357fbe2a"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2683_2694/sources/relay_reconcile/new_cycle_reviews/replay/receipt.json",
+          "sha256": "25801ccdde1670cbe7306b15fb393aec76b3e67592fa662b9ce0b9a104d12b03"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2683_2694/sources/horizontal_index/independent_palm_huber_bead_uniqueness_audit.md",
+          "sha256": "d58cc67e53f5d9554586bc16e28c0799778f5473e3c3c993b51735ad995e2c05"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2683_2694/sources/micro_universality/verify_single_phase_bead_finite_controls.py",
+          "sha256": "52692975b473f031fd6532f0a08ff796c9f7dd5c768feab34371a12cb27e2758"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2683_2694/sources/micro_universality/verify_single_phase_bead_finite_controls.json",
+          "sha256": "97ecd31cce63968823549f9fe029947dc3a07b0ce40530cbfc5430034ca389b2"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2683_2694/sources/micro_universality/BeadJacobiHuberFinite.lean",
+          "sha256": "f0ed8d960a9bfb0c5c38e04f6c2320b3e108cad3ae2f9dd224b89330cb7f70d7"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2683_2694/sources/relay_reconcile/new_cycle_reviews/lean/BeadJacobiHuberFinite.log",
+          "sha256": "c86e49963f6836f0e7d799173a88c56ab14d9522e55219a5a26d5044c9be3690"
+        }
+      ]
+    },
+    "BGS-TRACE-2693": {
+      "scope_review": "PASS",
+      "finite_adapter_replay": "PASS",
+      "bounded_lean": "PASS",
+      "named_raw_antecedents": "PASS",
+      "exact_bound_evidence": [
+        {
+          "path": "raw/frozen_raw_priority_2683_2694/sources/relay_reconcile/new_cycle_reviews/independent_all_beta_hex_ward_addendum.md",
+          "sha256": "5439866cffa77c0ea5f76859420ae68d7d44bf1867ed9ef2f7138e8f5be78d37"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2683_2694/sources/micro_universality/verify_general_weight_bead_finite_controls.py",
+          "sha256": "5655a9f44178e348b1c207da8701052682204cdf7e2ab1b42cb931eba0a0e09a"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2683_2694/sources/relay_reconcile/new_cycle_reviews/corrected/general_weight_guard_replacement_receipt.json",
+          "sha256": "b5e1f6ebc038d0a23a037893ddabf7543d5f46214bf2fb5fe554048f1ea5757c"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2683_2694/sources/relay_reconcile/new_cycle_reviews/corrected/verify_general_weight_bead_finite_controls.py",
+          "sha256": "8ded07f88653fe81ffaa52e951b9a9e684b49f58615f4b5af2d54a5faf686942"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2683_2694/sources/relay_reconcile/new_cycle_reviews/corrected/verify_general_weight_bead_finite_controls.json",
+          "sha256": "c478db096d8c6819a54981be92f0b9fd969f28985b16f78fab04140f73586ee4"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2683_2694/sources/micro_universality/HuberPolynomialTailFinite.lean",
+          "sha256": "aa0da07507e7a2587895fdc53277064272ed7b373d4b2b4a79c0e62922699bae"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2683_2694/sources/relay_reconcile/new_cycle_reviews/lean/HuberPolynomialTailFinite.log",
+          "sha256": "71ac093c7b4479d473eb7c25ac32033e179584bda44d71ebd44de8ac5b3607e6"
+        }
+      ]
+    },
+    "BGS-TRACE-2695": {
+      "scope_review": "PASS",
+      "finite_adapter_replay": "PASS",
+      "bounded_lean": "PASS",
+      "named_raw_antecedents": "PASS",
+      "exact_bound_evidence": [
+        {
+          "path": "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/independent_followup_peer_review.md",
+          "sha256": "eb9a8a20fbf0a94f402118daf99b3ae2f4686b3f92c05996890e2265f9dd10ea"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/consolidated_bead_native_and_finite_abel_addendum.md",
+          "sha256": "b26a3c78100640bf711381e99b63475918deaef186124fd917a58577c6cd3e98"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/bead_stationary_uniqueness_complete_proof.md",
+          "sha256": "9a3641ae3dc0e6a37622fbad523217de7fe9a8cc56f5c9877245af2c6f7a4354"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/general_huber_without_inverse_mark_moment.md",
+          "sha256": "a6347f64ede37affbddb866f00fbd03fbbd5f8d5998f467ea19c47fba67647d8"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2695_2702/sources/root_chiral/bead_invariance_novelty_and_recent_dlr_boundary_20270101.md",
+          "sha256": "8d0cf158b92299d4b199bbe012d34417539a9cc9ee4cacb17732f252cc5238c5"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2695_2702/sources/root_chiral/verify_bead_inverse_height_identity.py",
+          "sha256": "0081a4e01790a4cad465e06b571098814e48a7d363702bfc99661025568acde8"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2695_2702/sources/root_chiral/bead_inverse_height_finite.json",
+          "sha256": "f6bfc4aa1a7d34334f39070b641422400122f1644802d9a67d6f66fa52b729b3"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2695_2702/sources/micro_universality/verify_bead_uniform_h_and_broad_tail_finite_controls.py",
+          "sha256": "6d9d82af637842f92d2627e9225475c9765c4100ffe64310dd36d032840af9b1"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2695_2702/sources/micro_universality/verify_bead_uniform_h_and_broad_tail_finite_controls.json",
+          "sha256": "b3cbbfca69cc8afc1f36b9c3350eff75cac3c735e3da0bf39ecaa3b7f33b243a"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/verify_bead_inverse_height_independent.py",
+          "sha256": "f9715cb96894e43e7920c62cb6c828ac76e9faa4a081bd025a70d226609f049f"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/bead_inverse_height_independent_finite.json",
+          "sha256": "995e038a9a2048c0e0333a1a99dbb55fdadf05c804abeac607926d508e838a3c"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2695_2702/sources/root_chiral/bead_inverse_height_finite.json",
+          "sha256": "f6bfc4aa1a7d34334f39070b641422400122f1644802d9a67d6f66fa52b729b3"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/replay/latest/verify_bead_inverse_height_identity-O.log",
+          "sha256": "c8efb52119828c212f2d4951b954ca0d26c12314d49a08141e2289f2ef5f952b"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/replay/latest/verify_bead_inverse_height_identity-O.log",
+          "sha256": "c8efb52119828c212f2d4951b954ca0d26c12314d49a08141e2289f2ef5f952b"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/replay/latest/verify_bead_uniform_h_and_broad_tail_finite_controls.stdout",
+          "sha256": "8f8d5053c0d47f16590117a402e592c19766996a45787facef72bc1b777ecb67"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/replay/latest/verify_bead_uniform_h_and_broad_tail_finite_controls-O.log",
+          "sha256": "5182630112800f506ebd0453e8c92cade1d1b22f8f3a5f218644505efaa012cc"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/replay/latest/verify_bead_uniform_h_and_broad_tail_finite_controls-O.log",
+          "sha256": "5182630112800f506ebd0453e8c92cade1d1b22f8f3a5f218644505efaa012cc"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2695_2702/sources/micro_universality/BeadInverseHeightFinite.lean",
+          "sha256": "518d74a73ee0385272019d017044384b69faec25c0ea00039b5d524359651057"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2683_2694/sources/micro_universality/HuberPolynomialTailFinite.lean",
+          "sha256": "aa0da07507e7a2587895fdc53277064272ed7b373d4b2b4a79c0e62922699bae"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/lean/BeadInverseHeightFinite.log",
+          "sha256": "8996e0b6ea028b7f781e55e8c85d233f990d89be0d8312fde8e9a38d007c7985"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2683_2694/sources/relay_reconcile/new_cycle_reviews/lean/HuberPolynomialTailFinite.log",
+          "sha256": "71ac093c7b4479d473eb7c25ac32033e179584bda44d71ebd44de8ac5b3607e6"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/lean/BeadConsolidatedFinite.lean",
+          "sha256": "5140676e7f543c0c9de140690b50d1ebf18cbcf54310ee1cc96c3071b2a3e6b0"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/lean/BeadConsolidatedFinite.log",
+          "sha256": "a8bc5f9c08cce1d41498e82be8960078920f36443485cf1858aa8614c552c12e"
+        }
+      ]
+    },
+    "BGS-TRACE-2696": {
+      "scope_review": "PASS",
+      "finite_adapter_replay": "PASS",
+      "bounded_lean": "PASS",
+      "named_raw_antecedents": "PASS",
+      "exact_bound_evidence": [
+        {
+          "path": "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/independent_followup_peer_review.md",
+          "sha256": "eb9a8a20fbf0a94f402118daf99b3ae2f4686b3f92c05996890e2265f9dd10ea"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/consolidated_bead_native_and_finite_abel_addendum.md",
+          "sha256": "b26a3c78100640bf711381e99b63475918deaef186124fd917a58577c6cd3e98"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2695_2702/sources/micro_universality/verify_finite_bead_signed_abel_drop_identities.py",
+          "sha256": "660090c14d3dc6085542b50e0f782a5fde733d18893e5e48139f4a20f1668483"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2695_2702/sources/micro_universality/verify_finite_bead_signed_abel_drop_identities.json",
+          "sha256": "36ec11a08dc2d867c49bd2eaa3b4d0e392740aa6dbcaf16f8c9353f1e2df71d4"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/verify_finite_bead_signed_abel_drop_independent.py",
+          "sha256": "6b2ef8875a8c5f7800ad9fa88e373c9f2fc5511b8cf5156d5644aa3bc19c12fa"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/finite_bead_signed_abel_drop_independent.json",
+          "sha256": "eda777c42b97c73ea8dafebbd2ace0e2ca4d062777eb8c1969757b3c435fa589"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/replay/latest/verify_finite_bead_signed_abel_drop_independent-O.log",
+          "sha256": "b9382a38658a9f1041d00b7b746e420df9c10f64ba9f9eaab8d6696f006bf981"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/replay/latest/verify_finite_bead_signed_abel_drop_independent-O.log",
+          "sha256": "b9382a38658a9f1041d00b7b746e420df9c10f64ba9f9eaab8d6696f006bf981"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/replay/latest/verify_finite_bead_signed_abel_drop_identities.stdout",
+          "sha256": "79b3432c242d1e2a5ecaec678a52c1d4c1b4f67c2e3893dda15099fef6e4596e"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/replay/latest/verify_bead_uniform_h_and_broad_tail_finite_controls-O.log",
+          "sha256": "5182630112800f506ebd0453e8c92cade1d1b22f8f3a5f218644505efaa012cc"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/replay/latest/verify_bead_uniform_h_and_broad_tail_finite_controls-O.log",
+          "sha256": "5182630112800f506ebd0453e8c92cade1d1b22f8f3a5f218644505efaa012cc"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2695_2702/sources/micro_universality/FiniteBeadSignedAbelDrift.lean",
+          "sha256": "af4c6e665b66eecd301436d3cccefbd050039c28a36cbae23c60a27147bade8d"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2695_2702/sources/relay_reconcile/new_cycle_reviews/followup_audit/lean/FiniteBeadSignedAbelDrift.log",
+          "sha256": "936edb7f8781672b2523a69f4e265d52769ebdbd165a3a21f4c087b68022c606"
+        }
+      ]
+    },
+    "BGS-TRACE-2703": {
+      "scope_review": "PASS",
+      "finite_adapter_replay": "PASS",
+      "bounded_lean": "PASS",
+      "named_raw_antecedents": "PASS",
+      "exact_bound_evidence": [
+        {
+          "path": "raw/frozen_raw_priority_2703_2712/sources/micro_universality/peer_audit_general_stationary_bead_finite_second_marks_without_log_moment.md",
+          "sha256": "73ca15e716dc7b5b62889950a4a6f41dbea8db5190139f74aa40b5e970f7716a"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2703_2712/sources/horizontal_index/independent_bead_finite_second_marks_without_log_moment_audit.md",
+          "sha256": "521196212465e5035b2f67c1c8366e1743304decfca5709c665b2ecbde5f8763"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2703_2712/sources/relay_reconcile/new_cycle_reviews/followup_audit/verify_finite_second_marks_palm_thinning_controls.py",
+          "sha256": "3740cc7934ab9ac3f0a727836e03a82b024d5e620cedd59ef8a79fce305a27bd"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2703_2712/sources/relay_reconcile/new_cycle_reviews/followup_audit/finite_second_marks_palm_thinning_controls.json",
+          "sha256": "41ef8257ca6d6498a8730529d4bf520465df547a271d797a13b6de23f61a4e57"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2703_2712/sources/relay_reconcile/new_cycle_reviews/followup_audit/replay/latest/verify_finite_second_marks_palm_thinning_controls-O.log",
+          "sha256": "b7d53b825f3deb0d211eb5e54c7c79ad92af750457a30c4bcef0b8629dbe7149"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2703_2712/sources/relay_reconcile/new_cycle_reviews/followup_audit/replay/latest/verify_finite_second_marks_palm_thinning_controls-O.log",
+          "sha256": "b7d53b825f3deb0d211eb5e54c7c79ad92af750457a30c4bcef0b8629dbe7149"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2703_2712/sources/relay_reconcile/new_cycle_reviews/followup_audit/lean/FiniteSecondBeadThinningFinite.lean",
+          "sha256": "277ba9d06136faa9765951737e7dfa7f8b78ddd9c562de534b1a2009e2fdf93a"
+        },
+        {
+          "path": "raw/frozen_raw_priority_2703_2712/sources/relay_reconcile/new_cycle_reviews/followup_audit/lean/FiniteSecondBeadThinningFinite.log",
+          "sha256": "0963213ee58c3e84d735261336dbe22291c3f2173f44fb3752b0c40c00cbd309"
+        }
+      ]
+    }
+  },
+  "external_contract_ids": [
+    "EXT-NAJNUDEL-VIRAG-2021-BEAD",
+    "EXT-KLZF-2022",
+    "EXT-COTLAR-COMEZ-2006",
+    "EXT-SOSH-2000"
+  ],
+  "adapter_replay_receipt_sha256": "4034d338b384a8d4042acc44ab81249976d45b799def4cefbef61c8a4093fd17",
+  "current_unified_section_anchor": "\\input{unified_sections/grothendieck_recovered_hilbert_2658_2677.tex}\n",
+  "scope": "Actual parent confirmed normal PR723 merge and 18/18 hosted +2639/2639 independent aggregate, fresh exact source tree. Select exact six prior independently reviewed general proofs only; preserve reserved 2678–2682 and all unselected IDs, no claim of contiguous range. No native BGS proof. New full local and hosted gates mandatory.",
+  "predecessor_receipt": {
+    "normal_merge": "881d89be6686c60cda57ffa17354a313830c7103",
+    "parents": [
+      "fa83288b1f7bf56c3998f97c3a9764f74e6e8ffb",
+      "4bfdb71e82635ca1bb6e004b77667fdef3032707"
+    ],
+    "workflow": "18/18",
+    "aggregate": "2639/2639",
+    "source_tree_files": 46593,
+    "lean": "120/120",
+    "pdf_pages": 6849
+  },
+  "reserved_but_unregistered_ids": [
+    2678,
+    2679,
+    2680,
+    2681,
+    2682
+  ],
+  "unselected_other_ids": [
+    2685,
+    2686,
+    2687,
+    2688,
+    2689,
+    2690,
+    2691,
+    2692,
+    2694,
+    2697,
+    2698,
+    2699,
+    2700,
+    2701,
+    2702,
+    2704,
+    2705,
+    2706,
+    2707,
+    2708,
+    2709,
+    2710,
+    2711,
+    2712
+  ]
+}
