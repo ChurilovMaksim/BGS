@@ -1,0 +1,10 @@
+# Dirk-0101 late covariance / endogenous diffusion packet
+
+Actual native extension, preliminary inverse not full unheated BGS. Sources/tests frozen:
+
+* `general_normalized_product_auxiliary_anchor_envelope.md` 8d1e3454: normalized jitter anchor envelope polynomial in q, no per-label entropy. Independent early_kac sharp contraction plus common direct fraction any eta<1/2 audited in `independent_sharp_rough_contraction_full_fraction_audit.md` 730ea6a3; separate independent checks script/json 28daa670/a6d39546.
+* `native_horizontal_casimir_clipped_gaussian_lie_word_closure.md` aa64f4a9: actual tangent diffuse covariance Casimir flattened at full Grassmann squared exponent, clipped matrix variance <=10I and growing Gaussian bracket words. Independent early_kac PASS 13eb1718. `native_horizontal_casimir_gaussian_repeated_lie_words_and_noncollapse.md` 7a59c07a: correlated/repeated actual rotated Gaussian leaves, all fixed derived layers noncollapse by true native dispersion. Author finite combined cd4a98b8 / c24788b8, official Lean c7aab866.
+* `native_endogenous_gaussian_hamiltonian_polynomial_depth_tangent_diffusion.md` 6f2e45f7: actual initial curvature covariance with flat matrix variance, symmetric analytic exp(i N^-1/10 B0) Gaussian test gates at same Heisenberg budget, mixed lazy j<N^(1−gamma), true projection relative native leakage <=N^-1/2+3gamma and genuine normalized rotated-rectangle infinitesimal curvature leakage <=C N^-3/10+3gamma. Author finite 4f77a040 / 2c78c644 and official Lean c30fe236. A significant additional native inverse, no rounding or all-order cancellation.
+* `independent_padic_quadratic_comparator_audit.md` 3d57471e: independent PASS early_kac comparator c647c1a5; independent finite 7ecf6ec0/d44d99364. Comparator only.
+
+All precise hashes in the next manifest. No changes to main; root integrates/checks. Current major gap: rank amplification beyond N or dimension-uniform Lie structural rounding, not merely nonzero bracket energy. Auxiliary Gaussian Hamiltonian rotations are mathematical test words, not the physical unheated map.
