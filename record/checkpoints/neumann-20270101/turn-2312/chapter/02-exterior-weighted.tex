@@ -1,0 +1,121 @@
+
+% Full unchanged source SHA-256 72e1e9843080b229212f58d16612e12897914228975a24557f482ab3e775f548
+\noindent\textbf{Provisional EXTERIOR-WEIGHTED.} \href{https://github.com/ChurilovMaksim/BGS/blob/cfead7f267012c1d271e5b59d48971b88042b70b/record/checkpoints/neumann-20270101/turn-2247/root-transfer/weighted_cayley_transfer_stability.md}{Exact proof source at preserved checkpoint.}\par
+\paragraph{Scope.} Abstract conditional positive comparator transfer;\allowbreak{} trace cap necessary for raw trace estimate.
+\noindent\textit{Source SHA-256: }\nolinkurl{72e1e9843080b229212f58d16612e12897914228975a24557f482ab3e775f548}\par
+\subsection{Conditioning-free energy stability of the canonical raw exterior transfer}
+
+\textbf{Status: candidate for independent review.} This is an abstract operator theorem for the canonical transfer of the exact native raw exterior, not an actual comparison of the native map with a Sine model. It strengthens the rank-only stability of \nolinkurl{positive_raw_exterior_transfer_for_every_contraction_rank_surgery.md} (Dirac 2027-01-01 turn-2105, source pinned in c1d1bac6) by exhibiting a full-rank weighted metric in which microscopic transfer is stable, at the relevant N-normalization, without an inverse-conditioning or native pair-moment hypothesis. It identifies exactly which metric/phase information a native approximation must preserve; it does not produce that approximation or prove cold BGS or J\ensuremath{{}_{2}}.
+
+\subsubsection{1. Exact coordinates and the positive two-block Gram}
+
+Let C be any contraction on a finite-dimensional Hilbert space Q (initially 1 not an eigenvalue), A=\allowbreak{}I-\allowbreak{}C, S=\allowbreak{}A+\allowbreak{}A*\allowbreak{}\textgreater{}0 and D=\allowbreak{}(\allowbreak{}A-\allowbreak{}A*\allowbreak{})\allowbreak{}/\allowbreak{}i. Set
+
+{\leftskip=1em\rightskip=0pt plus 2em\small\noindent
+\noindent B=\allowbreak{}S\textasciicircum{}\{\allowbreak{}-\allowbreak{}1/\allowbreak{}2\}\allowbreak{} D S\textasciicircum{}\{\allowbreak{}-\allowbreak{}1/\allowbreak{}2\}\allowbreak{}=\allowbreak{}B*\allowbreak{},\allowbreak{}   L=\allowbreak{}S\textasciicircum{}\{\allowbreak{}-\allowbreak{}1/\allowbreak{}2\}\allowbreak{}A*\allowbreak{}=\allowbreak{}(\allowbreak{}I-\allowbreak{}iB)\allowbreak{}S\textasciicircum{}\{\allowbreak{}1/\allowbreak{}2\}\allowbreak{}/\allowbreak{}2,\par
+\noindent H=\allowbreak{}L*\allowbreak{}L=\allowbreak{}A S\textasciicircum{}\{\allowbreak{}-\allowbreak{}1\}\allowbreak{}A*\allowbreak{},\allowbreak{}          D0=\allowbreak{}(\allowbreak{}I-\allowbreak{}H)\allowbreak{}\textasciicircum{}\{\allowbreak{}1/\allowbreak{}2\}\allowbreak{}.\par
+}\par
+
+The contraction condition implies A*\allowbreak{}A\ensuremath{\le}\allowbreak{}S, hence \textbar{}\textbar{}L\textbar{}\textbar{}\ensuremath{\le}\allowbreak{}1. For the canonical transfer of the Dirac theorem and v(\allowbreak{}b)\allowbreak{}=\allowbreak{}\ensuremath{-}(\allowbreak{}1+\allowbreak{}ib)\allowbreak{}/\allowbreak{}(\allowbreak{}1\ensuremath{-}ib), direct similarity gives
+
+{\leftskip=1em\rightskip=0pt plus 2em\small\noindent
+\noindent \ensuremath{-}(\allowbreak{}A*\allowbreak{})\allowbreak{}\textasciicircum{}\{\allowbreak{}-\allowbreak{}1\}\allowbreak{}A =\allowbreak{} S\textasciicircum{}\{\allowbreak{}-\allowbreak{}1/\allowbreak{}2\}\allowbreak{}v(\allowbreak{}B)\allowbreak{}S\textasciicircum{}\{\allowbreak{}1/\allowbreak{}2\}\allowbreak{};\par
+\noindent B\textunderscore{}\allowbreak{}f(\allowbreak{}C)\allowbreak{}=\allowbreak{} f(\allowbreak{}1)\allowbreak{}I +\allowbreak{} L*\allowbreak{} [\allowbreak{}f(\allowbreak{}v(\allowbreak{}B)\allowbreak{})\allowbreak{}\ensuremath{-}f(\allowbreak{}1)\allowbreak{}I]\allowbreak{} L.\par
+}\par
+
+Indeed H=\allowbreak{}S\textasciicircum{}\{\allowbreak{}1/\allowbreak{}2\}\allowbreak{}(\allowbreak{}I+\allowbreak{}B\ensuremath{{}^{2}})\allowbreak{}S\textasciicircum{}\{\allowbreak{}1/\allowbreak{}2\}\allowbreak{}/\allowbreak{}4, and both factors of L commute with f(v(B)) before multiplication by S\textasciicircum{}\{\allowbreak{}1/\allowbreak{}2\}. This is equivalent to the whitened unitary core formula of the prior theorem; no comparison dilation or simultaneous diagonalization of S,D is needed. If C has a fixed eigenspace F at 1, it reduces C. On F define L=\allowbreak{}0, B=\allowbreak{}0, D0=\allowbreak{}I. On F\textasciicircum{}\ensuremath{\perp} use the formula above. It is the same radial-limit transfer f(\allowbreak{}1)\allowbreak{}I\textunderscore{}\allowbreak{}F \ensuremath{\oplus} B\textunderscore{}\allowbreak{}f(\allowbreak{}C\textbar{}F\textasciicircum{}\ensuremath{\perp}). The arbitrary B on F has no effect, and any unitary coordinate change (\allowbreak{}B,\allowbreak{}L)\allowbreak{}\ensuremath{\to}\allowbreak{}(\allowbreak{}J B J*, J L) has no effect.
+
+Use the microscopic positive Poisson mask f\textunderscore{}\allowbreak{}c(\allowbreak{}z)\allowbreak{}=\allowbreak{}(\allowbreak{}1\ensuremath{-}r)\allowbreak{}\ensuremath{{}^{2}}/\allowbreak{}\textbar{}1\ensuremath{-}cz\textbar{}\ensuremath{{}^{2}} with c=\allowbreak{}r exp(\allowbreak{}\ensuremath{-}i\ensuremath{\theta}), 0\textless r\textless1; f\textunderscore{}\allowbreak{}c(\allowbreak{}1)\allowbreak{}=\allowbreak{}s\ensuremath{\in}\allowbreak{}(\allowbreak{}0,\allowbreak{}1]. For bounded microscopic offsets assume \textbar{}1\ensuremath{-}c\textbar{}\ensuremath{\le}\allowbreak{}M(\allowbreak{}1\ensuremath{-}r) with fixed M. Define
+
+{\leftskip=1em\rightskip=0pt plus 2em\small\noindent
+\noindent P\textunderscore{}\allowbreak{}c(\allowbreak{}B)\allowbreak{}=\allowbreak{}(\allowbreak{}1+\allowbreak{}c)\allowbreak{}I\ensuremath{-}i(\allowbreak{}1\ensuremath{-}c)\allowbreak{}B,\par
+\noindent K\textunderscore{}\allowbreak{}c(\allowbreak{}B)\allowbreak{}=\allowbreak{}(\allowbreak{}1\ensuremath{-}r)\allowbreak{}(\allowbreak{}I\ensuremath{-}iB)\allowbreak{}P\textunderscore{}\allowbreak{}c(\allowbreak{}B)\allowbreak{}\textasciicircum{}\{\allowbreak{}-\allowbreak{}1\}\allowbreak{}.\par
+}\par
+
+Then f\textunderscore{}\allowbreak{}c(\allowbreak{}v(\allowbreak{}B)\allowbreak{})\allowbreak{}=\allowbreak{}K\textunderscore{}\allowbreak{}c(\allowbreak{}B)\allowbreak{}*\allowbreak{}K\textunderscore{}\allowbreak{}c(\allowbreak{}B), and \textbar{}\textbar{}K\textunderscore{}\allowbreak{}c(\allowbreak{}B)\allowbreak{}\textbar{}\textbar{}\ensuremath{\le}\allowbreak{}1. For each c the transfer is the Gram of the explicitly positive two-block frame
+
+{\leftskip=1em\rightskip=0pt plus 2em\small\noindent
+\noindent Y\textunderscore{}\allowbreak{}c(\allowbreak{}C)\allowbreak{}=\allowbreak{}[\allowbreak{} sqrt(\allowbreak{}s)\allowbreak{} D0 ;\allowbreak{} K\textunderscore{}\allowbreak{}c(\allowbreak{}B)\allowbreak{}L ]\allowbreak{},\allowbreak{}    B\textunderscore{}\allowbreak{}f(\allowbreak{}C)\allowbreak{}=\allowbreak{}Y\textunderscore{}\allowbreak{}c(\allowbreak{}C)\allowbreak{}*\allowbreak{}Y\textunderscore{}\allowbreak{}c(\allowbreak{}C)\allowbreak{}.       (\allowbreak{}1)\par
+}\par
+
+In particular no cancellation of two O(dim Q) terms is required to evaluate the positive microscopic matrix. The stationary defect frame and the phase frame are separate.
+
+\subsubsection{2. Uniform resolvent control at microscopic scale, plus an exact stability inequality}
+
+For selfadjoint B, the spectral theorem and Re[\allowbreak{}(\allowbreak{}1+\allowbreak{}c)\allowbreak{}/\allowbreak{}(\allowbreak{}1\ensuremath{-}c)\allowbreak{}]\allowbreak{}=\allowbreak{}(\allowbreak{}1\ensuremath{-}r\ensuremath{{}^{2}})\allowbreak{}/\allowbreak{}\textbar{}1\ensuremath{-}c\textbar{}\ensuremath{{}^{2}} imply
+
+{\leftskip=1em\rightskip=0pt plus 2em\small\noindent
+\noindent \textbar{}\textbar{}P\textunderscore{}\allowbreak{}c(\allowbreak{}B)\allowbreak{}\textasciicircum{}\{\allowbreak{}-\allowbreak{}1\}\allowbreak{}\textbar{}\textbar{} \ensuremath{\le}\allowbreak{} \textbar{}1\ensuremath{-}c\textbar{}/\allowbreak{}(\allowbreak{}1\ensuremath{-}r\ensuremath{{}^{2}})\allowbreak{} \ensuremath{\le}\allowbreak{} M/\allowbreak{}(\allowbreak{}1+\allowbreak{}r)\allowbreak{}.                    (\allowbreak{}2)\par
+}\par
+
+This bound is independent of the smallest eigenvalue of S, even when S is highly ill-conditioned. For two contractions C,C', choose any common unitary alignment for their auxiliary coordinates and abbreviate E=\allowbreak{}B'\ensuremath{-}B. The exact resolvent identity, using
+
+{\leftskip=1em\rightskip=0pt plus 2em\small\noindent
+\noindent K\textunderscore{}\allowbreak{}c(\allowbreak{}B)\allowbreak{} =\allowbreak{} (\allowbreak{}1\ensuremath{-}r)\allowbreak{}/\allowbreak{}(\allowbreak{}1\ensuremath{-}c)\allowbreak{} [\allowbreak{}I\ensuremath{-}2c P\textunderscore{}\allowbreak{}c(\allowbreak{}B)\allowbreak{}\textasciicircum{}\{\allowbreak{}-\allowbreak{}1\}\allowbreak{}]\allowbreak{},\par
+}\par
+
+shows
+
+{\leftskip=1em\rightskip=0pt plus 2em\small\noindent
+\noindent \textbar{}\textbar{}[\allowbreak{}K\textunderscore{}\allowbreak{}c(\allowbreak{}B')\allowbreak{}\ensuremath{-}K\textunderscore{}\allowbreak{}c(\allowbreak{}B)\allowbreak{}]\allowbreak{}L\textbar{}\textbar{}\textunderscore{}\allowbreak{}2\par
+\noindent   \ensuremath{\le}\allowbreak{} 2r(\allowbreak{}1\ensuremath{-}r)\allowbreak{}\textbar{}\textbar{}P\textunderscore{}\allowbreak{}c(\allowbreak{}B')\allowbreak{}\textasciicircum{}\{\allowbreak{}-\allowbreak{}1\}\allowbreak{}\textbar{}\textbar{} \textbar{}\textbar{}E P\textunderscore{}\allowbreak{}c(\allowbreak{}B)\allowbreak{}\textasciicircum{}\{\allowbreak{}-\allowbreak{}1\}\allowbreak{}L\textbar{}\textbar{}\textunderscore{}\allowbreak{}2            (\allowbreak{}3)\par
+\noindent   \ensuremath{\le}\allowbreak{} a\textunderscore{}\allowbreak{}M (\allowbreak{}1\ensuremath{-}r)\allowbreak{}\textbar{}\textbar{}E\textbar{}\textbar{}\textunderscore{}\allowbreak{}op \textbar{}\textbar{}L\textbar{}\textbar{}\textunderscore{}\allowbreak{}2,\par
+}\par
+
+where a\textunderscore{}\allowbreak{}M=\allowbreak{}2r M\ensuremath{{}^{2}}/\allowbreak{}(\allowbreak{}1+\allowbreak{}r)\allowbreak{}\ensuremath{{}^{2}}\ensuremath{\le}\allowbreak{}M\ensuremath{{}^{2}}/\allowbreak{}2. Here and below \textbar{}\textbar{}\ensuremath{\cdot}\textbar{}\textbar{}\textunderscore{}\allowbreak{}2 denotes the Hilbert--Schmidt norm. Using P\textunderscore{}\allowbreak{}c(\allowbreak{}B)\allowbreak{}\textasciicircum{}\{\allowbreak{}-\allowbreak{}1\}\allowbreak{}L=\allowbreak{}(\allowbreak{}1\ensuremath{-}r)\allowbreak{}\textasciicircum{}\{\allowbreak{}-\allowbreak{}1\}\allowbreak{}(\allowbreak{}I\ensuremath{-}iB)\allowbreak{}\textasciicircum{}\{\allowbreak{}-\allowbreak{}1\}\allowbreak{}K\textunderscore{}\allowbreak{}c(\allowbreak{}B)\allowbreak{}L gives the alternative, relative-error bound
+
+{\leftskip=1em\rightskip=0pt plus 2em\small\noindent
+\noindent \textbar{}\textbar{}[\allowbreak{}K\textunderscore{}\allowbreak{}c(\allowbreak{}B')\allowbreak{}\ensuremath{-}K\textunderscore{}\allowbreak{}c(\allowbreak{}B)\allowbreak{}]\allowbreak{}L\textbar{}\textbar{}\textunderscore{}\allowbreak{}2\par
+\noindent   \ensuremath{\le}\allowbreak{} [\allowbreak{}2r M/\allowbreak{}(\allowbreak{}1+\allowbreak{}r)\allowbreak{}]\allowbreak{} \textbar{}\textbar{}E(\allowbreak{}I\ensuremath{-}iB)\allowbreak{}\textasciicircum{}\{\allowbreak{}-\allowbreak{}1\}\allowbreak{}\textbar{}\textbar{}\textunderscore{}\allowbreak{}op \textbar{}\textbar{}K\textunderscore{}\allowbreak{}c(\allowbreak{}B)\allowbreak{}L\textbar{}\textbar{}\textunderscore{}\allowbreak{}2.        (\allowbreak{}4)\par
+}\par
+
+Both (3) and (4) hold for arbitrary E; no small spectral gap or S\textasciicircum{}\{\allowbreak{}-\allowbreak{}1\} operator bound enters. The exact sign in the difference is immaterial for the norm: P'\textunderscore{}\allowbreak{}c\ensuremath{-}P\textunderscore{}\allowbreak{}c=\allowbreak{}\ensuremath{-}i(\allowbreak{}1\ensuremath{-}c)\allowbreak{}E, and A'\textasciicircum{}\{\allowbreak{}-\allowbreak{}1\}\allowbreak{}\ensuremath{-}A\textasciicircum{}\{\allowbreak{}-\allowbreak{}1\}\allowbreak{}=\allowbreak{}\ensuremath{-}A'\textasciicircum{}\{\allowbreak{}-\allowbreak{}1\}\allowbreak{}(\allowbreak{}A'\ensuremath{-}A)\allowbreak{}A\textasciicircum{}\{\allowbreak{}-\allowbreak{}1\}.
+
+Define
+
+{\leftskip=1em\rightskip=0pt plus 2em\small\noindent
+\noindent e\textunderscore{}\allowbreak{}c =\allowbreak{} sqrt(\allowbreak{}s)\allowbreak{}\textbar{}\textbar{}D0'\ensuremath{-}D0\textbar{}\textbar{}\textunderscore{}\allowbreak{}2 +\allowbreak{} \textbar{}\textbar{}L'\ensuremath{-}L\textbar{}\textbar{}\textunderscore{}\allowbreak{}2\par
+\noindent       +\allowbreak{} 2r(\allowbreak{}1\ensuremath{-}r)\allowbreak{}\textbar{}\textbar{}P\textunderscore{}\allowbreak{}c(\allowbreak{}B')\allowbreak{}\textasciicircum{}\{\allowbreak{}-\allowbreak{}1\}\allowbreak{}\textbar{}\textbar{} \textbar{}\textbar{}E P\textunderscore{}\allowbreak{}c(\allowbreak{}B)\allowbreak{}\textasciicircum{}\{\allowbreak{}-\allowbreak{}1\}\allowbreak{} L\textbar{}\textbar{}\textunderscore{}\allowbreak{}2.\par
+}\par
+
+From (1), \textbar{}\textbar{}Y'\textunderscore{}\allowbreak{}c\ensuremath{-}Y\textunderscore{}\allowbreak{}c\textbar{}\textbar{}\textunderscore{}\allowbreak{}2\ensuremath{\le}\allowbreak{}e\textunderscore{}\allowbreak{}c. Gram subtraction and Schatten Cauchy--Schwarz yield the exact dimension-free inequality
+
+{\leftskip=1em\rightskip=0pt plus 2em\small\noindent
+\noindent \textbar{}\textbar{}B\textunderscore{}\allowbreak{}f(\allowbreak{}C')\allowbreak{}\ensuremath{-}B\textunderscore{}\allowbreak{}f(\allowbreak{}C)\allowbreak{}\textbar{}\textbar{}\textunderscore{}\allowbreak{}1 \ensuremath{\le}\allowbreak{} (\allowbreak{}2 sqrt(\allowbreak{}Tr B\textunderscore{}\allowbreak{}f(\allowbreak{}C)\allowbreak{})\allowbreak{} +\allowbreak{} e\textunderscore{}\allowbreak{}c)\allowbreak{} e\textunderscore{}\allowbreak{}c.       (\allowbreak{}5)\par
+}\par
+
+This follows from Y'\textasciicircum{}*\allowbreak{}Y'\ensuremath{-}Y*\allowbreak{}Y=\allowbreak{}Y'\textasciicircum{}*\allowbreak{}(\allowbreak{}Y'\ensuremath{-}Y)\allowbreak{}+\allowbreak{}(\allowbreak{}Y'\textasciicircum{}*\allowbreak{}\ensuremath{-}Y*\allowbreak{})\allowbreak{}Y. The analogous bound with C' as benchmark follows by swapping the roles. The size of the trace in (5) need only be known for the benchmark, not for the actual native sequence.
+
+\subsubsection{3. Application to the complete one-height weak-law sensor: non-rank topology}
+
+Consider dim Q\textunderscore{}\allowbreak{}N\ensuremath{\le}\allowbreak{}N\ensuremath{{}^{2}}, and fixed microscopic masks c\textunderscore{}\allowbreak{}\{\allowbreak{}u,\allowbreak{}N\}, with 1\ensuremath{-}r\textunderscore{}\allowbreak{}N=\allowbreak{}O(\allowbreak{}1/\allowbreak{}N) and \textbar{}1\ensuremath{-}c\textunderscore{}\allowbreak{}\{\allowbreak{}u,\allowbreak{}N\}\allowbreak{}\textbar{}\ensuremath{\le}\allowbreak{}M\textunderscore{}\allowbreak{}u(\allowbreak{}1\ensuremath{-}r\textunderscore{}\allowbreak{}N) at each fixed offset u. Suppose a comparator contraction (benchmark C\textunderscore{}\allowbreak{}N) has Tr B\textunderscore{}\allowbreak{}\{\allowbreak{}f\textunderscore{}\allowbreak{}\{\allowbreak{}u,\allowbreak{}N\}\allowbreak{}\}\allowbreak{}(\allowbreak{}C\textunderscore{}\allowbreak{}N)\allowbreak{}=\allowbreak{}O\textunderscore{}\allowbreak{}u(\allowbreak{}N), and, after a single common unitary alignment of auxiliary coordinates,
+
+{\leftskip=1em\rightskip=0pt plus 2em\small\noindent
+\noindent \textbar{}\textbar{}D0'\textunderscore{}\allowbreak{}N\ensuremath{-}D0\textunderscore{}\allowbreak{}N\textbar{}\textbar{}\textunderscore{}\allowbreak{}2 +\allowbreak{} \textbar{}\textbar{}L'\textunderscore{}\allowbreak{}N\ensuremath{-}L\textunderscore{}\allowbreak{}N\textbar{}\textbar{}\textunderscore{}\allowbreak{}2 =\allowbreak{} o(\allowbreak{}sqrt N)\allowbreak{},\par
+\noindent \textbar{}\textbar{}B'\textunderscore{}\allowbreak{}N\ensuremath{-}B\textunderscore{}\allowbreak{}N\textbar{}\textbar{}\textunderscore{}\allowbreak{}op =\allowbreak{} o(\allowbreak{}sqrt N)\allowbreak{}.                                 (\allowbreak{}6)\par
+}\par
+
+Then (3), \textbar{}\textbar{}L\textbar{}\textbar{}\textunderscore{}\allowbreak{}2\ensuremath{\le}\allowbreak{}N, and (5) give \textbar{}\textbar{}B\textunderscore{}\allowbreak{}\{\allowbreak{}f\textunderscore{}\allowbreak{}\{\allowbreak{}u,\allowbreak{}N\}\allowbreak{}\}\allowbreak{}(\allowbreak{}C'\textunderscore{}\allowbreak{}N)\allowbreak{}\ensuremath{-}B\textunderscore{}\allowbreak{}\{\allowbreak{}f\textunderscore{}\allowbreak{}\{\allowbreak{}u,\allowbreak{}N\}\allowbreak{}\}\allowbreak{}(\allowbreak{}C\textunderscore{}\allowbreak{}N)\allowbreak{}\textbar{}\textbar{}\textunderscore{}\allowbreak{}1=\allowbreak{}o(\allowbreak{}N) for every fixed offset u. The last condition in (6) can be replaced by \textbar{}\textbar{}(\allowbreak{}B'\textunderscore{}\allowbreak{}N\ensuremath{-}B\textunderscore{}\allowbreak{}N)\allowbreak{}(\allowbreak{}I\ensuremath{-}iB\textunderscore{}\allowbreak{}N)\allowbreak{}\textasciicircum{}\{\allowbreak{}-\allowbreak{}1\}\allowbreak{}\textbar{}\textbar{}\textunderscore{}\allowbreak{}op=\allowbreak{}o(\allowbreak{}1) by (4) and the benchmark trace bound. More generally one needs only the weighted quantity in (3) to be o(sqrt N), with no E-operator bound at all. These are full-rank sufficient conditions, not rank-o(N) ones, and can be combined with the earlier rank surgery prior to applying the metric. Arbitrary coordinate changes on F reduce to the same formula; one must find a common alignment when using the metric, not compare unaligned phases.
+
+After embedding the exterior back into the original common physical pair Hilbert space, partial trace is trace-norm contractive on Hermitian differences. For any positive M,M', \textbar{}\textbar{}(\allowbreak{}I+\allowbreak{}aM)\allowbreak{}\textasciicircum{}\{\allowbreak{}-\allowbreak{}1\}\allowbreak{}\ensuremath{-}(\allowbreak{}I+\allowbreak{}aM')\allowbreak{}\textasciicircum{}\{\allowbreak{}-\allowbreak{}1\}\allowbreak{}\textbar{}\textbar{}\textunderscore{}\allowbreak{}1\ensuremath{\le}\allowbreak{}a\textbar{}\textbar{}M\ensuremath{-}M'\textbar{}\textbar{}\textunderscore{}\allowbreak{}1 by the resolvent identity. Telescoping products of bounded positive reciprocal sensors, with any finite fixed number of factors at fixed u offsets, bounds normalized sensor differences by o(1). Thus a comparator satisfying the explicit Sine\ensuremath{{}_{2}} reciprocal target hierarchy transfers this weak-law hierarchy to the actual raw exterior under (6) or its weighted replacement. This combines with the already established one-height full weak-law criterion and its no-contact removal error. It does NOT prove that (6) or the benchmark trace assumption holds for actual native QW\textunderscore{}\allowbreak{}NQ; it supplies a different and quantitatively broad comparison topology. This is not a claim of native pair uniform integrability: only the comparator trace was bounded to derive stability.
+
+\subsubsection{4. Centered mask has a direct positive parallel-sum variational formula}
+
+For c=\allowbreak{}r real, s=\allowbreak{}1 and \textbar{}1\ensuremath{-}r v(\allowbreak{}b)\allowbreak{}\textbar{}\ensuremath{{}^{2}}=\allowbreak{}[\allowbreak{}(\allowbreak{}1\ensuremath{-}r)\allowbreak{}\ensuremath{{}^{2}}(\allowbreak{}1+\allowbreak{}b\ensuremath{{}^{2}})\allowbreak{}+\allowbreak{}4r]\allowbreak{}/\allowbreak{}(\allowbreak{}1+\allowbreak{}b\ensuremath{{}^{2}}). Therefore, setting \ensuremath{\alpha}=\allowbreak{}(\allowbreak{}1\ensuremath{-}r)\allowbreak{}\ensuremath{{}^{2}}/\allowbreak{}r,
+
+{\leftskip=1em\rightskip=0pt plus 2em\small\noindent
+\noindent I\ensuremath{-}B\textunderscore{}\allowbreak{}f(\allowbreak{}C)\allowbreak{} =\allowbreak{} (\allowbreak{}H\textasciicircum{}\{\allowbreak{}-\allowbreak{}1\}\allowbreak{}+\allowbreak{}\ensuremath{\alpha} S\textasciicircum{}\{\allowbreak{}-\allowbreak{}1\}\allowbreak{})\allowbreak{}\textasciicircum{}\{\allowbreak{}-\allowbreak{}1\}\allowbreak{} =\allowbreak{} H :\allowbreak{} (\allowbreak{}S/\allowbreak{}\ensuremath{\alpha})\allowbreak{}.              (\allowbreak{}7)\par
+}\par
+
+This is the positive parallel sum, with the exact quadratic minimization
+
+{\leftskip=1em\rightskip=0pt plus 2em\small\noindent
+\noindent \textless{}x,\allowbreak{}(\allowbreak{}I\ensuremath{-}B\textunderscore{}\allowbreak{}f)\allowbreak{}x\textgreater{} =\allowbreak{} min\textunderscore{}\allowbreak{}\{\allowbreak{}y+\allowbreak{}z=\allowbreak{}x\}\allowbreak{} [\allowbreak{}\textless{}y,\allowbreak{}H y\textgreater{} +\allowbreak{} \textless{}z,\allowbreak{}(\allowbreak{}S/\allowbreak{}\ensuremath{\alpha})\allowbreak{}z\textgreater{}]\allowbreak{}.\par
+}\par
+
+The variational identity follows by completing the positive quadratic (\allowbreak{}H+\allowbreak{}S/\allowbreak{}\ensuremath{\alpha}), or solving the stationarity condition, then yields standard parallel-sum form. Extend to singular fixed C via the orthogonal reducing decomposition (both H and S vanish on F). Consequently B\textunderscore{}\allowbreak{}f is Loewner decreasing under simultaneous increase of H and S, a conditioning-free exact order statement in the centered mask. This does not allow bounding shifted mixed operators by a scalar centered test; the shifted formula (1) is required for full tomography.
+
+\subsubsection{5. Scale checks / limitations}
+
+The factor 1\ensuremath{-}r in (3) is optimal as a uniform scalar operator Lipschitz scale: take \ensuremath{\theta}=\allowbreak{}0, b=\allowbreak{}(\allowbreak{}1+\allowbreak{}r)\allowbreak{}/\allowbreak{}(\allowbreak{}1\ensuremath{-}r), where K\textunderscore{}\allowbreak{}c(\allowbreak{}b)\allowbreak{}=\allowbreak{}(\allowbreak{}1\ensuremath{-}r)\allowbreak{}(\allowbreak{}1\ensuremath{-}ib)\allowbreak{}/\allowbreak{}[\allowbreak{}(\allowbreak{}1+\allowbreak{}r)\allowbreak{}\ensuremath{-}i(\allowbreak{}1\ensuremath{-}r)\allowbreak{}b]. Its derivative has modulus 2r(\allowbreak{}1\ensuremath{-}r)\allowbreak{}/\allowbreak{}[\allowbreak{}(\allowbreak{}1+\allowbreak{}r)\allowbreak{}\ensuremath{{}^{2}}+\allowbreak{}(\allowbreak{}1\ensuremath{-}r)\allowbreak{}\ensuremath{{}^{2}}b\ensuremath{{}^{2}}]\allowbreak{}=\allowbreak{}r(\allowbreak{}1\ensuremath{-}r)\allowbreak{}/\allowbreak{}(\allowbreak{}1+\allowbreak{}r)\allowbreak{}\ensuremath{{}^{2}}. Hence no o(\allowbreak{}1\ensuremath{-}r) universal bound on the K factor is possible. This is a fixed-coordinate phase diagnostic, not a sharpness theorem for the entire weak-law condition. Naive raw norm convergence is still insufficient by the prior congruence counterexample; preserving the two Gram frames matters. In particular full-rank perturbations need not be admissible solely by rank or raw norm. All conclusions are finite exact identities or explicitly conditional transfer bounds.
+

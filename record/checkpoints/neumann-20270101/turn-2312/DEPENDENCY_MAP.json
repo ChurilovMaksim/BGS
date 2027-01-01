@@ -1,0 +1,433 @@
+{
+  "base": "fd8671b0ac0ce5bf057b6aa3c887b1f2d1163c5e",
+  "provisional_only": true,
+  "new_numeric_ids_assigned": false,
+  "rows": {
+    "SCALAR-EVEN": {
+      "proof_dependencies": [],
+      "model_context": [
+        {
+          "kind": "not-main-raw-or-candidate",
+          "commit": "5694ad8201a205f7f5773133bb1e42de3f7fdabb",
+          "path": "record/checkpoints/dirac-20270101/linked-color-phase-inverse/general_coherent_phase_linked_color_inverse.md",
+          "git_blob": "6674668a9d0f6d2de6159d29f4a4cdabaf794c25",
+          "source_sha256": "d0a22048123b7e630bcedf7819fb9ac9987c4d93a5285d9f75fb2362d0026ddf",
+          "admission_note": "Raw antecedent; not a registered proved claim on inspected main"
+        }
+      ],
+      "external": [
+        "Classical MacMahon master theorem; source credits Goulden–Jackson 1992."
+      ],
+      "review": [
+        "frontier/root_analytic_review.md"
+      ],
+      "verifiers": [
+        "frontier/verify_even_tags.py"
+      ],
+      "lean": [
+        "frontier/EvenTagInverseFinite.lean"
+      ],
+      "boundary": "Unrestricted scalar complex endpoint matrices with diagonal one. No full native W6 scalar factorization, numerical conditioning or polynomial-time inverse claim.",
+      "checkpoint_commit": "cfead7f267012c1d271e5b59d48971b88042b70b",
+      "proof_sha256": "0e97d8bdffe80f32f8947b04b3c5c2cf321912d413cca9ba12b9c3d4c33b48a9",
+      "proof_path_at_checkpoint": "record/checkpoints/neumann-20270101/turn-2247/frontier/even_tag_permanent_inverse.md",
+      "suggested_canonical_path": "mathematics/fixed-map/even_tag_permanent_inverse.md",
+      "status": "provisional-scope-reviewed; not registry epoch; exact integration and dependency admission pending"
+    },
+    "EXTERIOR-WEIGHTED": {
+      "proof_dependencies": [
+        {
+          "kind": "not-main-raw-or-candidate",
+          "commit": "c1d1bac6d7017b2aaee6d54e418981e01a174b1a",
+          "path": "record/checkpoints/dirac-20270101/turn-2105/generic_signed/out/positive_raw_exterior_transfer_for_every_contraction_rank_surgery.md",
+          "git_blob": "569c7d0189233df7b871edf26c2c709e19fff3ea",
+          "source_sha256": "da2320af6a5991022b0ba87ddadb18b0d4c4e9fda1e566561a21444cfeadaaff",
+          "admission_note": "Raw antecedent; not a registered proved claim on inspected main"
+        },
+        {
+          "kind": "not-main-raw-or-candidate",
+          "commit": "c1d1bac6d7017b2aaee6d54e418981e01a174b1a",
+          "path": "record/checkpoints/dirac-20270101/turn-2051/early_kac/packet/full_native_one_height_shifted_reciprocal_operator_weak_law_tomography.md",
+          "git_blob": "6448c9e9266d1b41953175547fb7ea9bac1f4684",
+          "source_sha256": "5ef9a208181764ca2b9029d7e277b2a961fea93cb62b6412ecdd1490d4b0c264",
+          "admission_note": "Raw antecedent; not a registered proved claim on inspected main"
+        }
+      ],
+      "model_context": [
+        {
+          "kind": "not-main-raw-or-candidate",
+          "commit": "c1d1bac6d7017b2aaee6d54e418981e01a174b1a",
+          "path": "record/checkpoints/dirac-20270101/turn-2051/generic_signed/out/native_full_weak_law_from_one_raw_exterior_and_supercritical_positive_aperture_erasure.md",
+          "git_blob": "f6af589697d9e8540cd5db2dec8d2a0d765d2f5c",
+          "source_sha256": "abe71f74b936054a38f59eb15bbad32ae9f3d151feaa2171652a5f5c4a10052b",
+          "admission_note": "Raw antecedent; not a registered proved claim on inspected main"
+        }
+      ],
+      "external": [
+        "Standard finite resolvent identity, Schatten Cauchy–Schwarz, positive parallel sum."
+      ],
+      "review": [
+        "transfer_peer/independent_transfer_review_and_sharpness.md"
+      ],
+      "verifiers": [
+        "root-transfer/verify_weighted_cayley_transfer.py",
+        "transfer_peer/verify_weighted_transfer_peer.py"
+      ],
+      "lean": [
+        "root-transfer/WeightedCayleyTransferFinite.lean"
+      ],
+      "boundary": "Raw trace-norm stability needs benchmark trace bound; compatible comparator and actual Sine target not proved.",
+      "checkpoint_commit": "cfead7f267012c1d271e5b59d48971b88042b70b",
+      "proof_sha256": "72e1e9843080b229212f58d16612e12897914228975a24557f482ab3e775f548",
+      "proof_path_at_checkpoint": "record/checkpoints/neumann-20270101/turn-2247/root-transfer/weighted_cayley_transfer_stability.md",
+      "suggested_canonical_path": "mathematics/fixed-map/weighted_cayley_transfer_stability.md",
+      "status": "provisional-scope-reviewed; not registry epoch; exact integration and dependency admission pending"
+    },
+    "BLIND-ONE-PORT": {
+      "proof_dependencies": [
+        {
+          "kind": "registered-proved",
+          "id": "BGS-TRACE-2683",
+          "commit": "fd8671b0ac0ce5bf057b6aa3c887b1f2d1163c5e",
+          "path": "mathematics/fixed-map/general_fixed_phase_jacobi_dual_stationarity.md",
+          "git_blob": "5fb1ce92c3678e309bf9f302b649dd7fa3441d9e",
+          "source_sha256": "4333f5d43518de63bd4dd1d831067d001324a1d1424b04340802d7524604e051"
+        },
+        {
+          "kind": "registered-proved",
+          "id": "BGS-TRACE-2713",
+          "commit": "fd8671b0ac0ce5bf057b6aa3c887b1f2d1163c5e",
+          "path": "mathematics/fixed-map/general_one_rank_one_reflection_retrospective_sine2_all_phases.md",
+          "git_blob": "1a5234a4ef72e12554e4cf11ee0e3a5ecd0d72c1",
+          "source_sha256": "1aaa0da76ba19ac8964c849e4fa9bb9b3a2488cf102296a148b562dc204cad3f"
+        },
+        {
+          "kind": "registered-proved",
+          "id": "BGS-TRACE-2703",
+          "commit": "fd8671b0ac0ce5bf057b6aa3c887b1f2d1163c5e",
+          "path": "mathematics/fixed-map/stationary_bead_finite_second_complete_manuscript.md",
+          "git_blob": "8481b6c85b661061c58386ecffff1681c10d3b26",
+          "source_sha256": "b473070a3e124f2ba9880a7fc042db6c5b178326d4393356ee418943eda0b13d"
+        },
+        {
+          "kind": "registered-proved",
+          "id": "BGS-TRACE-2695",
+          "commit": "fd8671b0ac0ce5bf057b6aa3c887b1f2d1163c5e",
+          "path": "mathematics/fixed-map/general_stationary_canonical_stieltjes_principal_value_from_ergodic_Hilbert_transform.md",
+          "git_blob": "9cbdf0ad3587ac6e7fbd583cd1428ec09d7aaca9",
+          "source_sha256": "42362744071a723304f9cafc99fe146ca2e6641bbded067492c3813d17297118"
+        },
+        {
+          "kind": "registered-proved",
+          "id": "BGS-TRACE-2615",
+          "commit": "fd8671b0ac0ce5bf057b6aa3c887b1f2d1163c5e",
+          "path": "mathematics/fixed-map/late_levy_escaped_gauge_tag_full_sine_mixture_relaxation.md",
+          "git_blob": "9f2a3419b0e530ad6e463febbdb2e97fce7718fe",
+          "source_sha256": "03faaf0ff4a03957d4ab4a0ef075dd55b8004caa83a55fc255b93d6a84401806"
+        },
+        {
+          "kind": "registered-proved",
+          "id": "BGS-TRACE-2609",
+          "commit": "fd8671b0ac0ce5bf057b6aa3c887b1f2d1163c5e",
+          "path": "mathematics/fixed-map/rooted_rank_one_interlacing_continuity_and_escaped_hilbert_barrier.md",
+          "git_blob": "74a50839076e76e02faf80016a8dfce5fd04021e",
+          "source_sha256": "0f62518ef678ee1a409099f3fd6e6d3061fe5970b62507444614fc5808676530"
+        },
+        {
+          "kind": "registered-proved",
+          "id": "BGS-TRACE-2003",
+          "commit": "fd8671b0ac0ce5bf057b6aa3c887b1f2d1163c5e",
+          "path": "mathematics/fixed-map/native_weighted_stretched_log_filtered_echo_and_joint_scaled_bridge_design.md",
+          "git_blob": "ea20b689226d1af9b768f2641b080796367b8e23",
+          "source_sha256": "4abf82a9617cde3fe655922c165a4166c40240c40ff7a04269f630a2dffd60fd"
+        },
+        {
+          "kind": "registered-proved",
+          "id": "BGS-TRACE-2006",
+          "commit": "fd8671b0ac0ce5bf057b6aa3c887b1f2d1163c5e",
+          "path": "mathematics/fixed-map/native_short_closed_echo_full_local_pair_profile.md",
+          "git_blob": "e3f1e615f3e99895f4f786b2355a371d131f89ef",
+          "source_sha256": "bbc035a4842be8bcc843da6c10012394fa197819f15a9f502feb4c67be39ef2a"
+        },
+        {
+          "kind": "registered-proved",
+          "id": "BGS-TRACE-2543",
+          "commit": "fd8671b0ac0ce5bf057b6aa3c887b1f2d1163c5e",
+          "path": "mathematics/fixed-map/native_missing_literal_complete_raw_prefix_and_true_diffusive_pressure.md",
+          "git_blob": "4cb7add10edfa4d6720b5fca926b9a32a9639b88",
+          "source_sha256": "84f1c482cb54008c4950b74725c46dc609aa70594a81551c4562f94692c01642"
+        },
+        {
+          "kind": "registered-proved",
+          "id": "BGS-TRACE-997",
+          "commit": "fd8671b0ac0ce5bf057b6aa3c887b1f2d1163c5e",
+          "path": "mathematics/fixed-map/native_multicut_fixed_angular_transport_through32.md",
+          "git_blob": "6b27537a4c580be17bf957331a3efb6be1dd45da",
+          "source_sha256": "462941d5eab0434109269e3c9aa07eab89dcae7594afe5f1e21c53d2a999d0f4"
+        },
+        {
+          "kind": "not-main-raw-or-candidate",
+          "commit": "696981579dc6f0fda5ec9a508ef10f38a5791717",
+          "path": "mathematics/fixed-map/cyclic_bead_contraction_and_native_reflection_drift.md",
+          "git_blob": "e055780453f29bf033974d84e5e082021fcd9d1d",
+          "source_sha256": "be4b2758d025469b1def03e6464fd83b8997c4ec64e6b0a8e5fd576a9eb7c2de",
+          "admission_note": "Candidate TRACE2741 in #728 corrected stack; dependency for finite central phase/local witness; await actual-main admission or separately include full proof as raw audited antecedent."
+        }
+      ],
+      "model_context": [
+        {
+          "kind": "registered-proved",
+          "id": "BGS-TRACE-2412",
+          "commit": "fd8671b0ac0ce5bf057b6aa3c887b1f2d1163c5e",
+          "path": "mathematics/fixed-map/registration_trace_2412.md",
+          "git_blob": "f7d72d8b5a56510fc9a321628c009487cb832e75",
+          "source_sha256": "9991fe9315474e27c09f5fc4d6b43ae823aa94c9f1ca65a631f9fae8bde52911"
+        },
+        {
+          "kind": "registered-proved",
+          "id": "BGS-TRACE-2278",
+          "commit": "fd8671b0ac0ce5bf057b6aa3c887b1f2d1163c5e",
+          "path": "mathematics/fixed-map/native_prime_tower_canonical_harmonic_transport_v3.md",
+          "git_blob": "6091fbbfaef0b1254c6330292ceb99d9e22ad1d0",
+          "source_sha256": "f13e4ed904272155bc60b299a569864b4573d3daf9c26b82f911532d6fd71a5b"
+        },
+        {
+          "kind": "registered-proved",
+          "id": "BGS-TRACE-2278",
+          "commit": "fd8671b0ac0ce5bf057b6aa3c887b1f2d1163c5e",
+          "path": "mathematics/fixed-map/native_mesoscopic_gauge_uncensored_prime_tower_window.md",
+          "git_blob": "08b34d3689b25ee214dbcd87b231bed154f0b3b4",
+          "source_sha256": "079228828b760542d3a4eb5efdeb666cd7aa0f50d594d457e307f222babc72dd"
+        }
+      ],
+      "external": [
+        "Kieburg–Li–Zhang–Forrester arXiv:2012.11993v2, Definition 4, Proposition 13, (2.4.21)–(2.4.23).",
+        "Najnudel–Virág, arXiv:1904.00848, DOI 10.1007/s00440-021-01034-8.",
+        "Cotlar–Petersen stationary symmetric ergodic Hilbert transform (through maintained source)."
+      ],
+      "review": [
+        "cold-peer/independent_scientific_review.md"
+      ],
+      "verifiers": [
+        "cold/verify_blind_phase_port.py",
+        "cold-peer/check_finite.py",
+        "cold-peer/check_gauge.py"
+      ],
+      "lean": [
+        "cold/BlindPhasePortFinite.lean"
+      ],
+      "boundary": "Unit component density almost surely, not merely mean one, for untagged tomography. Finite prefix through n32 Haar expectation; arbitrary stationary realizable input, tag retained with density loss. Native self-averaging/density test and pair UI remain open.",
+      "checkpoint_commit": "7a976470665e839eecedd2ab76dceb6f1e9d8d8e",
+      "proof_sha256": "8ebf220911ac830b6aa97de056025dc79f19713884f31b3ac7c25891032fa22c",
+      "proof_path_at_checkpoint": "record/checkpoints/neumann-20270101/turn-2253/cold/one_port_blind_ergodicity_and_phase_tomography.md",
+      "suggested_canonical_path": "mathematics/fixed-map/one_port_blind_ergodicity_and_phase_tomography.md",
+      "status": "provisional-scope-reviewed; not registry epoch; exact integration and dependency admission pending"
+    },
+    "PAIRED-LIE": {
+      "proof_dependencies": [
+        {
+          "kind": "not-main-raw-or-candidate",
+          "commit": "a33680348b9178f5b6389ec20b84cd70714942f4",
+          "path": "record/checkpoints/grothendieck-20270101/turn-1210/horizontal_index/native_paired_rank_failure_propagates_haar_and_mixed_lie_packet.md",
+          "git_blob": "c5db889765b904fd5bf4d81296eb99662b0dce15",
+          "source_sha256": "78661f3606eb60f089657ec06679a598fe76ce10945231fa61b206d7cdadc5ce",
+          "admission_note": "Raw antecedent; not a registered proved claim on inspected main"
+        },
+        {
+          "kind": "not-main-raw-or-candidate",
+          "commit": "20d3d2c0eb6f29f02d6aa4735fb269e3c98174f4",
+          "path": "record/checkpoints/dirac-20270101/later-independent-frontiers-2051/stationarity/native_independent_gaussian_bracket_noncollapse_and_weighted_rank.md",
+          "git_blob": "7373446aa72aba1ffc5a6808c6b9cfb816da5ff4",
+          "source_sha256": "4e9cb479720fb3b79f278001c80e031f71185b9c13977014a2ab3f7a7f95eeb5",
+          "admission_note": "Raw antecedent; not a registered proved claim on inspected main"
+        }
+      ],
+      "model_context": [
+        "TRACE2764–2765 positive Gaussian/Lie Ward previous raw candidate ad096ad8, not actual main."
+      ],
+      "external": [
+        "Finite Hilbert-Schmidt Cauchy–Schwarz and entropy convexity, positive covariance order."
+      ],
+      "review": [
+        "paired/root_analytic_review_receipt.md",
+        "paired-peer/REPLAY.md"
+      ],
+      "verifiers": [
+        "paired/verify_joint_completion.py",
+        "paired-peer/stress.py"
+      ],
+      "lean": [
+        "paired/NativeLieCovarianceFinite.lean"
+      ],
+      "boundary": "General fixed point and conditional actual paired rank converse on exact failure/input gates; actual frame dispersion and rank tail inequality still required; no physical N-rank cap proved.",
+      "checkpoint_commit": "7a976470665e839eecedd2ab76dceb6f1e9d8d8e",
+      "proof_sha256": "230c8e4f19401a868650fc9e8d9dcc60b453437042fcfd9f541627f001d061a8",
+      "proof_path_at_checkpoint": "record/checkpoints/neumann-20270101/turn-2253/paired/paired_lie_covariance_completion.md",
+      "suggested_canonical_path": "mathematics/fixed-map/paired_lie_covariance_completion.md",
+      "status": "provisional-scope-reviewed; not registry epoch; exact integration and dependency admission pending"
+    },
+    "PAIRED-RESTART": {
+      "proof_dependencies": [
+        {
+          "kind": "provisional-proof",
+          "id": "PAIRED-LIE"
+        }
+      ],
+      "model_context": [],
+      "external": [],
+      "review": [
+        "paired/root_analytic_review_receipt.md",
+        "paired-peer/REPLAY.md"
+      ],
+      "verifiers": [
+        "paired/verify_joint_completion.py",
+        "paired-peer/stress.py"
+      ],
+      "lean": [
+        "paired/NativeLieCovarianceFinite.lean"
+      ],
+      "boundary": "Same conditional gates as PAIRED-LIE, new choice J=N^theta defines a different geometry-only metric; no strengthened tail for fixed theta=1/2 object.",
+      "checkpoint_commit": "7a976470665e839eecedd2ab76dceb6f1e9d8d8e",
+      "proof_sha256": "6d84da85a2a6db841b700e4b28a7099695889dba8c10aaacb22da68dff7a560d",
+      "proof_path_at_checkpoint": "record/checkpoints/neumann-20270101/turn-2253/paired/paired_lie_covariance_short_restart.md",
+      "suggested_canonical_path": "mathematics/fixed-map/paired_lie_covariance_short_restart.md",
+      "status": "provisional-scope-reviewed; not registry epoch; exact integration and dependency admission pending"
+    },
+    "SCAR-PRESSURE": {
+      "proof_dependencies": [
+        {
+          "kind": "registered-proved",
+          "id": "BGS-TRACE-651",
+          "commit": "fd8671b0ac0ce5bf057b6aa3c887b1f2d1163c5e",
+          "path": "mathematics/fixed-map/physical_native_raw_leclerc_pressure_prefix.md",
+          "git_blob": "9129b8efa32c26564e3612b6ab598b3f51c76395",
+          "source_sha256": "7ab2df10f0fb48c62e6a7b3bccc62af8a444598e3d1eebdec68851538e7d8947"
+        },
+        {
+          "kind": "registered-proved",
+          "id": "BGS-TRACE-1223",
+          "commit": "fd8671b0ac0ce5bf057b6aa3c887b1f2d1163c5e",
+          "path": "mathematics/fixed-map/native_primitive_rephasing_exact_matched_zero_canonical_obstruction.md",
+          "git_blob": "9b2e65fc2d570b49362a4f568b1a17e056552876",
+          "source_sha256": "81d126e73e33e19446267350ea23c7f1b603097cee565e22a983e62f5f79260f"
+        },
+        {
+          "kind": "registered-proved",
+          "id": "BGS-TRACE-1292",
+          "commit": "fd8671b0ac0ce5bf057b6aa3c887b1f2d1163c5e",
+          "path": "mathematics/fixed-map/native_zero_phase_log_clock_filtered_gap_radial_defect.md",
+          "git_blob": "13354083e75e3ce94cff44c870153f689546b689",
+          "source_sha256": "149435c5228ea980759a78560e1b2f84c93869ef7f9d9cc2deb48949a2f1fe6c"
+        }
+      ],
+      "model_context": [
+        "Preserve scar/sticky/native_sticky_dense_primitive_reservoir.md as historical raw companion, not separate admitted theorem or hidden extra premise."
+      ],
+      "external": [
+        "Classical elementary Fejer and moment reconstruction, as proved in source."
+      ],
+      "review": [
+        "scar-peer/independent_scar_review.md"
+      ],
+      "verifiers": [
+        "scar/verify_pressure_balanced_scar.py",
+        "scar-peer/verify_scar_peer.py"
+      ],
+      "lean": [
+        "scar/NativePressureBalancedScarFinite.lean"
+      ],
+      "boundary": "Nonnative commuting comparators; preservation of selected primitive same-orbit weights cannot be confused with original physical action coherence across distinct primitives. All actual native cold premises remain open.",
+      "checkpoint_commit": "dff2527a839796f7d7417b6073ee09a5cc2b13a4",
+      "proof_sha256": "f50c9c770459e533236ebb69c1530cb6a33cdb83388f3f7c8cef24821c08fb1a",
+      "proof_path_at_checkpoint": "record/checkpoints/neumann-20270101/turn-2256/scar/native_pressure_balanced_scar_surgery_and_sharp_rank_threshold.md",
+      "suggested_canonical_path": "mathematics/fixed-map/native_pressure_balanced_scar_surgery_and_sharp_rank_threshold.md",
+      "status": "provisional-scope-reviewed; not registry epoch; exact integration and dependency admission pending"
+    },
+    "SCAR-ALL-REAL-MOMENTS": {
+      "proof_dependencies": [
+        {
+          "kind": "provisional-proof",
+          "id": "SCAR-PRESSURE"
+        }
+      ],
+      "model_context": [],
+      "external": [],
+      "review": [
+        "scar-peer/independent_scar_review.md",
+        "root exact analytic acceptance in turn-2256/README.md"
+      ],
+      "verifiers": [
+        "scar-peer/verify_scar_lp.py"
+      ],
+      "lean": [
+        "scar/NativePressureBalancedScarFinite.lean (shared bounded constituents; inspect addendum coverage and register additional bounded Lean if needed)"
+      ],
+      "boundary": "All fixed real p>=1, one favorable deterministic comparator orientation after donor known; native failure or native UI not asserted.",
+      "checkpoint_commit": "dff2527a839796f7d7417b6073ee09a5cc2b13a4",
+      "proof_sha256": "7fa8787f42be7d6d928c877182a989c8fbbe43cdf17a337cac5924f372ece30c",
+      "proof_path_at_checkpoint": "record/checkpoints/neumann-20270101/turn-2256/scar-peer/sharp_local_count_moment_spectrum.md",
+      "suggested_canonical_path": "mathematics/fixed-map/sharp_local_count_moment_spectrum.md",
+      "status": "provisional-scope-reviewed; not registry epoch; exact integration and dependency admission pending"
+    },
+    "EXTERIOR-RECIPROCAL": {
+      "proof_dependencies": [
+        {
+          "kind": "provisional-proof",
+          "id": "EXTERIOR-WEIGHTED"
+        },
+        {
+          "kind": "not-main-raw-or-candidate",
+          "commit": "c1d1bac6d7017b2aaee6d54e418981e01a174b1a",
+          "path": "record/checkpoints/dirac-20270101/turn-2051/generic_signed/out/native_full_weak_law_from_one_raw_exterior_and_supercritical_positive_aperture_erasure.md",
+          "git_blob": "f6af589697d9e8540cd5db2dec8d2a0d765d2f5c",
+          "source_sha256": "abe71f74b936054a38f59eb15bbad32ae9f3d151feaa2171652a5f5c4a10052b",
+          "admission_note": "Raw antecedent; not a registered proved claim on inspected main"
+        },
+        {
+          "kind": "not-main-raw-or-candidate",
+          "commit": "ba78e095b4b78924988b651fd979f28c8ad9438c",
+          "path": "mathematics/fixed-map/native_full_position_intensity_rank_and_exact_coincidence_kac.md",
+          "git_blob": "26384351544c0ac1768195e878acad4002ba159d",
+          "source_sha256": "2fb0924f112fee3edab08e15b758dacedf64e206a6396472eb2f596320d56422",
+          "admission_note": "Candidate TRACE2751 in corrected #729, not yet main; actual physical simple-spectrum/intensity transversality input for Dirac raw exterior metric."
+        },
+        {
+          "kind": "registered-proved",
+          "id": "BGS-TRACE-433",
+          "commit": "fd8671b0ac0ce5bf057b6aa3c887b1f2d1163c5e",
+          "path": "mathematics/fixed-map/physical_native_coordinate_single_state_bridge.md",
+          "git_blob": "70e4529ee7375877346801d0434a47e4d2569f16",
+          "source_sha256": "493ec7fe99c72b12b20892a7de07b46e9a73925daa6f45640ed61a398cb71199"
+        },
+        {
+          "kind": "registered-proved",
+          "id": "BGS-TRACE-824",
+          "commit": "fd8671b0ac0ce5bf057b6aa3c887b1f2d1163c5e",
+          "path": "mathematics/fixed-map/physical_native_canonical_high_site_contact_power_tail.md",
+          "git_blob": "6443604522a25c022ff6487c22ddb04b44f259cd",
+          "source_sha256": "246291e7ce019034ab60db19aaf98d48a82d34a0554ef3cdd1f42a9cac7d0c92"
+        }
+      ],
+      "model_context": [],
+      "external": [
+        "Schatten norm inequality and operator monotonicity of inversion, finite spectral calculus."
+      ],
+      "review": [
+        "reciprocal-peer/independent_scientific_review.md"
+      ],
+      "verifiers": [
+        "reciprocal/verify_reciprocal_defect_erasure.py",
+        "reciprocal-peer/stress.py"
+      ],
+      "lean": [
+        "reciprocal/ReciprocalDefectFinite.lean"
+      ],
+      "boundary": "No trace cap on bounded reciprocal; raw trace instability separate. Actual nonstationary F-column erasure only after metric recovery; rank-N raw compression and microscopic trace evaluation not claimed.",
+      "checkpoint_commit": "dff2527a839796f7d7417b6073ee09a5cc2b13a4",
+      "proof_sha256": "40d67d8d352ca44dd23daa6976f47e775276186132debb388555e2563c348707",
+      "proof_path_at_checkpoint": "record/checkpoints/neumann-20270101/turn-2256/reciprocal/reciprocal_rank_critical_erasure_addendum.md",
+      "suggested_canonical_path": "mathematics/fixed-map/reciprocal_rank_critical_erasure_addendum.md",
+      "status": "provisional-scope-reviewed; not registry epoch; exact integration and dependency admission pending"
+    }
+  }
+}
