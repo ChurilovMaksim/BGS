@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/cc682add259f/cold_reflection_jan1/verify_frozen_native_port.py", line 88, in <module>
+    if '--adverse-zero-cumulant' in sys.argv:ck('deliberately Gaussian fourth moment',9-3==0)
+                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/cc682add259f/cold_reflection_jan1/verify_frozen_native_port.py", line 13, in ck
+    if not x: raise RuntimeError('FAIL '+key)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: FAIL deliberately Gaussian fourth moment

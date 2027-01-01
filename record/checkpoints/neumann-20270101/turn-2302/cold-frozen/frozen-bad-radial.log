@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/cc682add259f/cold_reflection_jan1/verify_frozen_native_port.py", line 87, in <module>
+    if '--adverse-omit-radial' in sys.argv:ck('deliberately omitted radial factor',F(2,3)==1)
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/cc682add259f/cold_reflection_jan1/verify_frozen_native_port.py", line 13, in ck
+    if not x: raise RuntimeError('FAIL '+key)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: FAIL deliberately omitted radial factor
