@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/cc682add259f/neumann_20270101/native_noncommon/hard/verify_relative_pulse.py", line 87, in <module>
+    ck('complete all-offset register reconstructed by all exact tile endpoint strata',tuple(sorted(R))==recon)
+  File "/workspace/scratch/cc682add259f/neumann_20270101/native_noncommon/hard/verify_relative_pulse.py", line 7, in ck
+    if not t: raise ArithmeticError(k)
+              ^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: complete all-offset register reconstructed by all exact tile endpoint strata
