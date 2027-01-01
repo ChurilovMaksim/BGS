@@ -1,0 +1,3 @@
+# Binding normalization clarification for ec72fcc2 (original source unchanged)
+
+In that source “properly normalized cold two-shore contribution” means **the single-clock expression (N^{-2}∑_{x,y})** defined in the preceding sentence, and no other normalization. The οo_D(N²) per-clock theorem (ordinary little-o) does **not** make the canonical expression (N^{-2}∑_{m\in I_N} w(m/N)∑_{x,y}) tend to zero: there are Θ(N) band clocks. Pointwise (o_D(N)), or additional time cancellation, would instead suffice there. In particular qualitative Riemann–Lebesgue alone, even at both seams, is insufficient for the canonical clock sum. The two free rooted calendar placements were counted exactly once in the (m^2) factor. No statement about an unmarked canonical −4/3 or Sine₂ follows.
