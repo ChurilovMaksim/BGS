@@ -8,3 +8,5 @@
 - [general_variable_label_complete_paired_hook_kernel_and_fermionic_exclusion.md](general_variable_label_complete_paired_hook_kernel_and_fermionic_exclusion.md): SHA-256 `74933cb7c1f0cbdadfe193d27f3b41d7ee7672dad63eee9351a6681921f52959`.
 
 Original analytic authors and independent reviewers are credited in the immutable [raw relay](https://github.com/ChurilovMaksim/BGS/commit/e00539e06e4a6695f3aa393b4bd1504006c4a409); recovered receipts do not substitute for admission. Finite tests and Lean kernels are not analytic proofs. Neither the global signed deficit nor weak Sine₂ is claimed.
+
+**Further physical premise.** TRACE1256 Part III §1 binds the actual prequantum convention, including the consistent orientation, odd deck refinement and common clock scalar. This does not make arbitrary marked determinant sectors self-inverse.

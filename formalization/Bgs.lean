@@ -1867,3 +1867,5 @@ import Bgs.ScalarSineGlobalPVFinite
 import Bgs.HandoffExchangeSeam
 import Bgs.VariableLabelHookFinite
 import Bgs.OpenFlightColorFinite
+import Bgs.ReturnFreePackingFinite
+import Bgs.RankRectangleFinite

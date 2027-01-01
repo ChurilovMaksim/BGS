@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "40f2779cae8fb0cc4f2d0b2a62987e885bd88bddb5273ff63557111236208805",
+  "registry_sha256": "b632346f8c21c4df2c0a9563c6a2b73527a7cf8d6e3b1bab8be8ae793552a465",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -237,8 +237,8 @@
     "claims_with_editorial_locator": 56,
     "claims_with_either_locator": 2643,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 3918,
-    "topic_paths_without_direct_registered_claim": 1527
+    "maintained_topic_paths": 3919,
+    "topic_paths_without_direct_registered_claim": 1528
   },
   "claims": [
     {
@@ -123369,7 +123369,8 @@
         "BGS-TRACE-1492",
         "BGS-TRACE-1495",
         "BGS-TRACE-1500",
-        "BGS-TRACE-1589"
+        "BGS-TRACE-1589",
+        "BGS-TRACE-1256"
       ],
       "external_dependencies": [],
       "evidence": [
@@ -123378,13 +123379,15 @@
         "evidence/research/dirac_20270101_reserved_eight/recovery.json",
         "evidence/research/dirac_20270101_reserved_eight/adapter_replay_receipt.json",
         "evidence/research/dirac_20270101_reserved_eight/fresh_adverse_controls.json",
-        "evidence/research/dirac_20270101_reserved_eight/peer/independent_return_free_mesochart_corrected_reattestation.md"
+        "evidence/research/dirac_20270101_reserved_eight/peer/independent_return_free_mesochart_corrected_reattestation.md",
+        "evidence/research/dirac_20270101_reserved_eight/supplemental_source_review.md"
       ],
       "verifiers": [
         "computations/verification/verify_dirac_exchange_seam_and_noslide.py"
       ],
       "formalization": [
-        "formalization/Bgs/HandoffExchangeSeam.lean"
+        "formalization/Bgs/HandoffExchangeSeam.lean",
+        "formalization/Bgs/ReturnFreePackingFinite.lean"
       ],
       "registered_boundary": "Fixed order and proper cell labels in a return-free physical chart packing; selected positive complement to the negative three-source hard boxes, not the unrestricted signed mean.",
       "closure_condition": null
@@ -123422,14 +123425,16 @@
         "evidence/research/dirac_20270101_reserved_eight/recovery.json",
         "evidence/research/dirac_20270101_reserved_eight/adapter_replay_receipt.json",
         "evidence/research/dirac_20270101_reserved_eight/fresh_adverse_controls.json",
-        "evidence/research/dirac_20270101_reserved_eight/peer/independent_return_free_all_order_beta_schur_superlinear_audit.md"
+        "evidence/research/dirac_20270101_reserved_eight/peer/independent_return_free_all_order_beta_schur_superlinear_audit.md",
+        "evidence/research/dirac_20270101_reserved_eight/supplemental_source_review.md"
       ],
       "verifiers": [
         "computations/verification/verify_native_complete_partner_Beta_Schur_resummation.py",
         "computations/verification/verify_independent_all_order_beta_schur_large_k.py"
       ],
       "formalization": [
-        "formalization/Bgs/VariableLabelHookFinite.lean"
+        "formalization/Bgs/VariableLabelHookFinite.lean",
+        "formalization/Bgs/RankRectangleFinite.lean"
       ],
       "registered_boundary": "All proper colors of the specified balanced primitive library; direct signed response is superlinear on this chosen sector. No transfer of that sign to the full reflected row or full physical complement.",
       "closure_condition": null
@@ -123461,7 +123466,8 @@
         "BGS-TRACE-1397",
         "BGS-TRACE-1486",
         "BGS-TRACE-1508",
-        "BGS-TRACE-1523"
+        "BGS-TRACE-1523",
+        "BGS-TRACE-1256"
       ],
       "external_dependencies": [
         "EXT-RAM-REMMEL-1997-FROBENIUS",
@@ -123474,7 +123480,8 @@
         "evidence/research/dirac_20270101_reserved_eight/adapter_replay_receipt.json",
         "evidence/research/dirac_20270101_reserved_eight/fresh_adverse_controls.json",
         "evidence/research/dirac_20270101_reserved_eight/peer/independent_variable_duration_fermionic_triangular_compensation_audit.md",
-        "evidence/research/dirac_20270101_reserved_eight/peer/independent_variable_duration_fermionic_phase_wording_reattestation.md"
+        "evidence/research/dirac_20270101_reserved_eight/peer/independent_variable_duration_fermionic_phase_wording_reattestation.md",
+        "evidence/research/dirac_20270101_reserved_eight/supplemental_source_review.md"
       ],
       "verifiers": [
         "computations/verification/verify_variable_label_paired_hook.py",
@@ -123518,7 +123525,8 @@
         "evidence/research/dirac_20270101_reserved_eight/recovery.json",
         "evidence/research/dirac_20270101_reserved_eight/adapter_replay_receipt.json",
         "evidence/research/dirac_20270101_reserved_eight/fresh_adverse_controls.json",
-        "evidence/research/dirac_20270101_reserved_eight/peer/independent_literal_W6_zero_pressure_common_density_and_spectator_completion_audit.md"
+        "evidence/research/dirac_20270101_reserved_eight/peer/independent_literal_W6_zero_pressure_common_density_and_spectator_completion_audit.md",
+        "evidence/research/dirac_20270101_reserved_eight/supplemental_source_review.md"
       ],
       "verifiers": [
         "computations/verification/verify_dirac_exchange_seam_and_noslide.py"
@@ -123558,7 +123566,8 @@
         "evidence/research/dirac_20270101_reserved_eight/recovery.json",
         "evidence/research/dirac_20270101_reserved_eight/adapter_replay_receipt.json",
         "evidence/research/dirac_20270101_reserved_eight/fresh_adverse_controls.json",
-        "evidence/research/dirac_20270101_reserved_eight/peer/independent_exact_spectator_free_duration_thin_cell_prereqs.md"
+        "evidence/research/dirac_20270101_reserved_eight/peer/independent_exact_spectator_free_duration_thin_cell_prereqs.md",
+        "evidence/research/dirac_20270101_reserved_eight/supplemental_source_review.md"
       ],
       "verifiers": [
         "computations/verification/verify_native_completed_spectator_shell_graph.py",
@@ -123598,14 +123607,16 @@
         "evidence/research/dirac_20270101_reserved_eight/recovery.json",
         "evidence/research/dirac_20270101_reserved_eight/adapter_replay_receipt.json",
         "evidence/research/dirac_20270101_reserved_eight/fresh_adverse_controls.json",
-        "evidence/research/dirac_20270101_reserved_eight/peer/independent_exact_spectator_free_duration_thin_cell_prereqs.md"
+        "evidence/research/dirac_20270101_reserved_eight/peer/independent_exact_spectator_free_duration_thin_cell_prereqs.md",
+        "evidence/research/dirac_20270101_reserved_eight/supplemental_source_review.md"
       ],
       "verifiers": [
         "computations/verification/verify_native_all_free_duration_diagonal_rectangle.py",
         "computations/verification/verify_dirac_exchange_seam_and_noslide.py"
       ],
       "formalization": [
-        "formalization/Bgs/HandoffExchangeSeam.lean"
+        "formalization/Bgs/HandoffExchangeSeam.lean",
+        "formalization/Bgs/RankRectangleFinite.lean"
       ],
       "registered_boundary": "All free duration lists above the stated lower cutoff in the selected genuine balanced family and all matching spectators, including the strict odd degree shell. No unrestricted profile conclusion.",
       "closure_condition": null
@@ -123643,13 +123654,17 @@
         "evidence/research/dirac_20270101_reserved_eight/recovery.json",
         "evidence/research/dirac_20270101_reserved_eight/adapter_replay_receipt.json",
         "evidence/research/dirac_20270101_reserved_eight/fresh_adverse_controls.json",
-        "evidence/research/dirac_20270101_reserved_eight/peer/independent_exact_spectator_free_duration_thin_cell_prereqs.md"
+        "evidence/research/dirac_20270101_reserved_eight/peer/independent_exact_spectator_free_duration_thin_cell_prereqs.md",
+        "evidence/research/dirac_20270101_reserved_eight/supplemental_source_review.md",
+        "evidence/research/dirac_20270101_reserved_eight/thin_completed_replacement_receipt.json"
       ],
       "verifiers": [
-        "computations/verification/verify_dirac_exchange_seam_and_noslide.py"
+        "computations/verification/verify_dirac_exchange_seam_and_noslide.py",
+        "computations/verification/verify_thin_completed_exact_parity_replacement.py"
       ],
       "formalization": [
-        "formalization/Bgs/HandoffExchangeSeam.lean"
+        "formalization/Bgs/HandoffExchangeSeam.lean",
+        "formalization/Bgs/RankRectangleFinite.lean"
       ],
       "registered_boundary": "Special thinned hard charts in the proved convergence disk, with all selected completions. A superlinear signed subfamily need not have the sign or order of the whole signed observable.",
       "closure_condition": null
@@ -123681,7 +123696,9 @@
         "BGS-TRACE-768",
         "BGS-TRACE-1249",
         "BGS-TRACE-1486",
-        "BGS-TRACE-1523"
+        "BGS-TRACE-1523",
+        "BGS-TRACE-1256",
+        "BGS-TRACE-765"
       ],
       "external_dependencies": [],
       "evidence": [
@@ -123690,7 +123707,8 @@
         "evidence/research/dirac_20270101_reserved_eight/recovery.json",
         "evidence/research/dirac_20270101_reserved_eight/adapter_replay_receipt.json",
         "evidence/research/dirac_20270101_reserved_eight/fresh_adverse_controls.json",
-        "evidence/research/dirac_20270101_reserved_eight/peer/independent_open_flight_cross_chart_global_1403c484_audit.md"
+        "evidence/research/dirac_20270101_reserved_eight/peer/independent_open_flight_cross_chart_global_1403c484_audit.md",
+        "evidence/research/dirac_20270101_reserved_eight/supplemental_source_review.md"
       ],
       "verifiers": [
         "computations/verification/verify_open_flight_cross_chart_global.py"
@@ -136127,6 +136145,13 @@
     },
     {
       "source": "mathematics/fixed-map/native_one_unread_position_primitive_rotation_compensation.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_open_flight_actual_leaf_and_connection_reattestation.md",
       "topics": [
         "fixed-map"
       ],

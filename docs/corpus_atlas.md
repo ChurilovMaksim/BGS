@@ -27,7 +27,7 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**3918 maintained proof notes; 10 topic views; 2643 core claim IDs.**
+**3919 maintained proof notes; 10 topic views; 2643 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 3716 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 3717 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -1540,6 +1540,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Actual one-sided boosted digit products access the complete polynomial mixed-sign winding library from fixed-label clocked observations](../mathematics/fixed-map/native_one_sided_boosted_digit_library_access.md) | Consult proof and full ledger |
 | [Actual one-step relative L² flatness of the complete split displacement marginal](../mathematics/fixed-map/native_one_step_displacement_marginal_l2_flatness.md) | `BGS-TRACE-1196` (proved) |
 | [One unread physical coordinate suffices for complete rotation-size negative interference in the unmodified pin](../mathematics/fixed-map/native_one_unread_position_primitive_rotation_compensation.md) | Consult proof and full ledger |
+| [Physical crossing-branch leaf norm and open-edge winding: exact supplemental proof to the selected TRACE2735 transform](../mathematics/fixed-map/native_open_flight_actual_leaf_and_connection_reattestation.md) | Consult proof and full ledger |
 | [Actual open long-flight cross-chart partner library: endpoint Gibbs product and GLOBAL fermionic class transform](../mathematics/fixed-map/native_open_flight_cross_chart_global_fermionic_profile_completion.md) | Consult proof and full ledger |
 | [The true unit void is equivalent to uniform bounded-operator Heisenberg dephasing at the literal pin](../mathematics/fixed-map/native_operator_uniform_heisenberg_dephasing_void_equivalence.md) | Consult proof and full ledger |
 | [Actual operator-valued rectangle curvature law and logarithmic absolute Bott charge for the two basic winding gates](../mathematics/fixed-map/native_operator_valued_rectangle_Bott_charge.md) | Consult proof and full ledger |

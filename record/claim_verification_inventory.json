@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "aa23fb7d1d5b78bf877e267c4195fcd234e742eb",
+  "source_blob_sha": "6e6d89ff4ba0da30afe3bf188e03d751069f3139",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -107358,18 +107358,20 @@
         "evidence/research/dirac_20270101_reserved_eight/recovery.json",
         "evidence/research/dirac_20270101_reserved_eight/adapter_replay_receipt.json",
         "evidence/research/dirac_20270101_reserved_eight/fresh_adverse_controls.json",
-        "evidence/research/dirac_20270101_reserved_eight/peer/independent_return_free_mesochart_corrected_reattestation.md"
+        "evidence/research/dirac_20270101_reserved_eight/peer/independent_return_free_mesochart_corrected_reattestation.md",
+        "evidence/research/dirac_20270101_reserved_eight/supplemental_source_review.md"
       ],
       "verifiers": [
         "computations/verification/verify_dirac_exchange_seam_and_noslide.py"
       ],
       "formalization": [
-        "formalization/Bgs/HandoffExchangeSeam.lean"
+        "formalization/Bgs/HandoffExchangeSeam.lean",
+        "formalization/Bgs/ReturnFreePackingFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 6,
+        "evidence": 7,
         "verifiers": 1,
-        "formalization": 1
+        "formalization": 2
       },
       "methods": [
         "finite_control",
@@ -107383,7 +107385,7 @@
         "partial_lean_finite_steps_only",
         "original_relay_subset_missing"
       ],
-      "risk_reassessment": "RECONSTRUCTED_DAG_ANALYTIC_ATTESTATION_PENDING"
+      "risk_reassessment": "SUPPLEMENTAL_SOURCE_CLOSURE_STATED_SCOPE_PENDING_EXACT_ADMISSION"
     },
     {
       "id": "BGS-TRACE-2729",
@@ -107397,57 +107399,16 @@
         "evidence/research/dirac_20270101_reserved_eight/recovery.json",
         "evidence/research/dirac_20270101_reserved_eight/adapter_replay_receipt.json",
         "evidence/research/dirac_20270101_reserved_eight/fresh_adverse_controls.json",
-        "evidence/research/dirac_20270101_reserved_eight/peer/independent_return_free_all_order_beta_schur_superlinear_audit.md"
+        "evidence/research/dirac_20270101_reserved_eight/peer/independent_return_free_all_order_beta_schur_superlinear_audit.md",
+        "evidence/research/dirac_20270101_reserved_eight/supplemental_source_review.md"
       ],
       "verifiers": [
         "computations/verification/verify_native_complete_partner_Beta_Schur_resummation.py",
         "computations/verification/verify_independent_all_order_beta_schur_large_k.py"
       ],
       "formalization": [
-        "formalization/Bgs/VariableLabelHookFinite.lean"
-      ],
-      "receipt_counts": {
-        "evidence": 6,
-        "verifiers": 2,
-        "formalization": 1
-      },
-      "methods": [
-        "finite_control",
-        "independent_review",
-        "lean_formalization",
-        "external_theorem"
-      ],
-      "unevidenced": false,
-      "spof": "unformalized_analytic_chain",
-      "other_weaknesses": [
-        "scoped_not_full_bgs",
-        "partial_lean_finite_steps_only",
-        "original_relay_subset_missing"
-      ],
-      "risk_reassessment": "RECONSTRUCTED_DAG_ANALYTIC_ATTESTATION_PENDING"
-    },
-    {
-      "id": "BGS-TRACE-2730",
-      "title": "Variable-duration hooks and triangular compensation on a balanced primitive library",
-      "state": "verification-pending",
-      "ledger_status": "VERIFICATION PENDING; ORIGINAL SCOPED SOURCES RECOVERED",
-      "boundary": "Arbitrary admissible source durations and two permutation shores on the selected library. The direct sector and its triangular representation differ; the theorem does not evaluate the entire unmatched process.",
-      "evidence": [
-        "evidence/research/dirac_20270101_reserved_eight/README.md",
-        "evidence/research/dirac_20270101_reserved_eight/MANIFEST.json",
-        "evidence/research/dirac_20270101_reserved_eight/recovery.json",
-        "evidence/research/dirac_20270101_reserved_eight/adapter_replay_receipt.json",
-        "evidence/research/dirac_20270101_reserved_eight/fresh_adverse_controls.json",
-        "evidence/research/dirac_20270101_reserved_eight/peer/independent_variable_duration_fermionic_triangular_compensation_audit.md",
-        "evidence/research/dirac_20270101_reserved_eight/peer/independent_variable_duration_fermionic_phase_wording_reattestation.md"
-      ],
-      "verifiers": [
-        "computations/verification/verify_variable_label_paired_hook.py",
-        "computations/verification/verify_variable_duration_hook_triangular_seams.py"
-      ],
-      "formalization": [
         "formalization/Bgs/VariableLabelHookFinite.lean",
-        "formalization/Bgs/HandoffExchangeSeam.lean"
+        "formalization/Bgs/RankRectangleFinite.lean"
       ],
       "receipt_counts": {
         "evidence": 7,
@@ -107467,7 +107428,51 @@
         "partial_lean_finite_steps_only",
         "original_relay_subset_missing"
       ],
-      "risk_reassessment": "RECONSTRUCTED_DAG_ANALYTIC_ATTESTATION_PENDING"
+      "risk_reassessment": "SUPPLEMENTAL_SOURCE_CLOSURE_STATED_SCOPE_PENDING_EXACT_ADMISSION"
+    },
+    {
+      "id": "BGS-TRACE-2730",
+      "title": "Variable-duration hooks and triangular compensation on a balanced primitive library",
+      "state": "verification-pending",
+      "ledger_status": "VERIFICATION PENDING; ORIGINAL SCOPED SOURCES RECOVERED",
+      "boundary": "Arbitrary admissible source durations and two permutation shores on the selected library. The direct sector and its triangular representation differ; the theorem does not evaluate the entire unmatched process.",
+      "evidence": [
+        "evidence/research/dirac_20270101_reserved_eight/README.md",
+        "evidence/research/dirac_20270101_reserved_eight/MANIFEST.json",
+        "evidence/research/dirac_20270101_reserved_eight/recovery.json",
+        "evidence/research/dirac_20270101_reserved_eight/adapter_replay_receipt.json",
+        "evidence/research/dirac_20270101_reserved_eight/fresh_adverse_controls.json",
+        "evidence/research/dirac_20270101_reserved_eight/peer/independent_variable_duration_fermionic_triangular_compensation_audit.md",
+        "evidence/research/dirac_20270101_reserved_eight/peer/independent_variable_duration_fermionic_phase_wording_reattestation.md",
+        "evidence/research/dirac_20270101_reserved_eight/supplemental_source_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_variable_label_paired_hook.py",
+        "computations/verification/verify_variable_duration_hook_triangular_seams.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/VariableLabelHookFinite.lean",
+        "formalization/Bgs/HandoffExchangeSeam.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 8,
+        "verifiers": 2,
+        "formalization": 2
+      },
+      "methods": [
+        "finite_control",
+        "independent_review",
+        "lean_formalization",
+        "external_theorem"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only",
+        "original_relay_subset_missing"
+      ],
+      "risk_reassessment": "SUPPLEMENTAL_SOURCE_CLOSURE_STATED_SCOPE_PENDING_EXACT_ADMISSION"
     },
     {
       "id": "BGS-TRACE-2731",
@@ -107481,7 +107486,8 @@
         "evidence/research/dirac_20270101_reserved_eight/recovery.json",
         "evidence/research/dirac_20270101_reserved_eight/adapter_replay_receipt.json",
         "evidence/research/dirac_20270101_reserved_eight/fresh_adverse_controls.json",
-        "evidence/research/dirac_20270101_reserved_eight/peer/independent_literal_W6_zero_pressure_common_density_and_spectator_completion_audit.md"
+        "evidence/research/dirac_20270101_reserved_eight/peer/independent_literal_W6_zero_pressure_common_density_and_spectator_completion_audit.md",
+        "evidence/research/dirac_20270101_reserved_eight/supplemental_source_review.md"
       ],
       "verifiers": [
         "computations/verification/verify_dirac_exchange_seam_and_noslide.py"
@@ -107490,7 +107496,7 @@
         "formalization/Bgs/HandoffExchangeSeam.lean"
       ],
       "receipt_counts": {
-        "evidence": 6,
+        "evidence": 7,
         "verifiers": 1,
         "formalization": 1
       },
@@ -107506,7 +107512,7 @@
         "partial_lean_finite_steps_only",
         "original_relay_subset_missing"
       ],
-      "risk_reassessment": "RECONSTRUCTED_DAG_ANALYTIC_ATTESTATION_PENDING"
+      "risk_reassessment": "SUPPLEMENTAL_SOURCE_CLOSURE_STATED_SCOPE_PENDING_EXACT_ADMISSION"
     },
     {
       "id": "BGS-TRACE-2732",
@@ -107520,7 +107526,8 @@
         "evidence/research/dirac_20270101_reserved_eight/recovery.json",
         "evidence/research/dirac_20270101_reserved_eight/adapter_replay_receipt.json",
         "evidence/research/dirac_20270101_reserved_eight/fresh_adverse_controls.json",
-        "evidence/research/dirac_20270101_reserved_eight/peer/independent_exact_spectator_free_duration_thin_cell_prereqs.md"
+        "evidence/research/dirac_20270101_reserved_eight/peer/independent_exact_spectator_free_duration_thin_cell_prereqs.md",
+        "evidence/research/dirac_20270101_reserved_eight/supplemental_source_review.md"
       ],
       "verifiers": [
         "computations/verification/verify_native_completed_spectator_shell_graph.py",
@@ -107530,7 +107537,7 @@
         "formalization/Bgs/HandoffExchangeSeam.lean"
       ],
       "receipt_counts": {
-        "evidence": 6,
+        "evidence": 7,
         "verifiers": 2,
         "formalization": 1
       },
@@ -107546,7 +107553,7 @@
         "partial_lean_finite_steps_only",
         "original_relay_subset_missing"
       ],
-      "risk_reassessment": "RECONSTRUCTED_DAG_ANALYTIC_ATTESTATION_PENDING"
+      "risk_reassessment": "SUPPLEMENTAL_SOURCE_CLOSURE_STATED_SCOPE_PENDING_EXACT_ADMISSION"
     },
     {
       "id": "BGS-TRACE-2733",
@@ -107560,19 +107567,21 @@
         "evidence/research/dirac_20270101_reserved_eight/recovery.json",
         "evidence/research/dirac_20270101_reserved_eight/adapter_replay_receipt.json",
         "evidence/research/dirac_20270101_reserved_eight/fresh_adverse_controls.json",
-        "evidence/research/dirac_20270101_reserved_eight/peer/independent_exact_spectator_free_duration_thin_cell_prereqs.md"
+        "evidence/research/dirac_20270101_reserved_eight/peer/independent_exact_spectator_free_duration_thin_cell_prereqs.md",
+        "evidence/research/dirac_20270101_reserved_eight/supplemental_source_review.md"
       ],
       "verifiers": [
         "computations/verification/verify_native_all_free_duration_diagonal_rectangle.py",
         "computations/verification/verify_dirac_exchange_seam_and_noslide.py"
       ],
       "formalization": [
-        "formalization/Bgs/HandoffExchangeSeam.lean"
+        "formalization/Bgs/HandoffExchangeSeam.lean",
+        "formalization/Bgs/RankRectangleFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 6,
+        "evidence": 7,
         "verifiers": 2,
-        "formalization": 1
+        "formalization": 2
       },
       "methods": [
         "finite_control",
@@ -107586,7 +107595,7 @@
         "partial_lean_finite_steps_only",
         "original_relay_subset_missing"
       ],
-      "risk_reassessment": "RECONSTRUCTED_DAG_ANALYTIC_ATTESTATION_PENDING"
+      "risk_reassessment": "SUPPLEMENTAL_SOURCE_CLOSURE_STATED_SCOPE_PENDING_EXACT_ADMISSION"
     },
     {
       "id": "BGS-TRACE-2734",
@@ -107600,18 +107609,22 @@
         "evidence/research/dirac_20270101_reserved_eight/recovery.json",
         "evidence/research/dirac_20270101_reserved_eight/adapter_replay_receipt.json",
         "evidence/research/dirac_20270101_reserved_eight/fresh_adverse_controls.json",
-        "evidence/research/dirac_20270101_reserved_eight/peer/independent_exact_spectator_free_duration_thin_cell_prereqs.md"
+        "evidence/research/dirac_20270101_reserved_eight/peer/independent_exact_spectator_free_duration_thin_cell_prereqs.md",
+        "evidence/research/dirac_20270101_reserved_eight/supplemental_source_review.md",
+        "evidence/research/dirac_20270101_reserved_eight/thin_completed_replacement_receipt.json"
       ],
       "verifiers": [
-        "computations/verification/verify_dirac_exchange_seam_and_noslide.py"
+        "computations/verification/verify_dirac_exchange_seam_and_noslide.py",
+        "computations/verification/verify_thin_completed_exact_parity_replacement.py"
       ],
       "formalization": [
-        "formalization/Bgs/HandoffExchangeSeam.lean"
+        "formalization/Bgs/HandoffExchangeSeam.lean",
+        "formalization/Bgs/RankRectangleFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 6,
-        "verifiers": 1,
-        "formalization": 1
+        "evidence": 8,
+        "verifiers": 2,
+        "formalization": 2
       },
       "methods": [
         "finite_control",
@@ -107625,7 +107638,7 @@
         "partial_lean_finite_steps_only",
         "original_relay_subset_missing"
       ],
-      "risk_reassessment": "RECONSTRUCTED_DAG_ANALYTIC_ATTESTATION_PENDING"
+      "risk_reassessment": "SUPPLEMENTAL_SOURCE_CLOSURE_STATED_SCOPE_PENDING_EXACT_ADMISSION"
     },
     {
       "id": "BGS-TRACE-2735",
@@ -107639,7 +107652,8 @@
         "evidence/research/dirac_20270101_reserved_eight/recovery.json",
         "evidence/research/dirac_20270101_reserved_eight/adapter_replay_receipt.json",
         "evidence/research/dirac_20270101_reserved_eight/fresh_adverse_controls.json",
-        "evidence/research/dirac_20270101_reserved_eight/peer/independent_open_flight_cross_chart_global_1403c484_audit.md"
+        "evidence/research/dirac_20270101_reserved_eight/peer/independent_open_flight_cross_chart_global_1403c484_audit.md",
+        "evidence/research/dirac_20270101_reserved_eight/supplemental_source_review.md"
       ],
       "verifiers": [
         "computations/verification/verify_open_flight_cross_chart_global.py"
@@ -107648,7 +107662,7 @@
         "formalization/Bgs/OpenFlightColorFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 6,
+        "evidence": 7,
         "verifiers": 1,
         "formalization": 1
       },
@@ -107664,7 +107678,7 @@
         "partial_lean_finite_steps_only",
         "original_relay_subset_missing"
       ],
-      "risk_reassessment": "RECONSTRUCTED_DAG_ANALYTIC_ATTESTATION_PENDING"
+      "risk_reassessment": "SUPPLEMENTAL_SOURCE_CLOSURE_STATED_SCOPE_PENDING_EXACT_ADMISSION"
     }
   ],
   "recovery_upgrade": {

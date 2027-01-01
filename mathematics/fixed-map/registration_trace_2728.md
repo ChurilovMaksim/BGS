@@ -10,3 +10,5 @@
 **Recovered source correction.** Section 1 calls the pinched Gram file TRACE1490: its correct registry ID is TRACE1495; TRACE1490 is separately required for the finite weighted nonbacktracking law. Section 4 uses the physical first jet of TRACE1589 Eq. (12). Both edges below are explicit. The source bytes have not been edited.
 
 Original analytic authors and independent reviewers are credited in the immutable [raw relay](https://github.com/ChurilovMaksim/BGS/commit/e00539e06e4a6695f3aa393b4bd1504006c4a409); recovered receipts do not substitute for admission. Finite tests and Lean kernels are not analytic proofs. Neither the global signed deficit nor weak Sine₂ is claimed.
+
+**Further source closure.** TRACE1589 Eq. (12) imports the actual physical principal-phase dictionary in [TRACE1256 Part III §1](native_uniform_dual_holonomy_wiener_and_exact_section_intertwining.md), SHA-256 f1090b2506695e0f6e8b89516b84d96d8c482b6eac0db9659371f1397a20d221. This omitted transitive edge is now explicit. The new bounded return-free Lean kernel and fresh analytic scope review supplement the historical missing original peer (not represented as recovered old bytes).
