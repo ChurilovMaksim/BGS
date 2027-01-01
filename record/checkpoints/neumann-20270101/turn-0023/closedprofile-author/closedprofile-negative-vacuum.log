@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/cc682add259f/cold_reflection_jan1/verify_closed_real_profile.py", line 101, in <module>
+    if '--bad-vacuum' in sys.argv:ck('false_vacuum_assign_zero',abs(vacuum[1])<1e-8)
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/cc682add259f/cold_reflection_jan1/verify_closed_real_profile.py", line 10, in ck
+    if not bool(w):raise RuntimeError(key)
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: false_vacuum_assign_zero

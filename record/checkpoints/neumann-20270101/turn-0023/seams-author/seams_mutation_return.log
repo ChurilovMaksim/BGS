@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/cc682add259f/neumann_20270101/native_noncommon/hard/verify_seams_and_calibrated_columns.py", line 77, in <module>
+    if n==1:ck('true one-step correction is not dropped by connected-return bookkeeping',Q==B[1]+(0 if mut=='return' else E[1]))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/cc682add259f/neumann_20270101/native_noncommon/hard/verify_seams_and_calibrated_columns.py", line 8, in ck
+    if not x:raise ArithmeticError(key)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: true one-step correction is not dropped by connected-return bookkeeping

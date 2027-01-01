@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/cc682add259f/neumann_20270101/native_noncommon/hard/verify_seams_and_calibrated_columns.py", line 86, in <module>
+    ck('actual nonvacuum .4 inner rate permits near-principal attenuation',(mp.mpf('1.4') if mut=='inner' else rho)*mp.exp(nu)<1)
+  File "/workspace/scratch/cc682add259f/neumann_20270101/native_noncommon/hard/verify_seams_and_calibrated_columns.py", line 8, in ck
+    if not x:raise ArithmeticError(key)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: actual nonvacuum .4 inner rate permits near-principal attenuation
