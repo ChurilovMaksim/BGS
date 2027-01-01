@@ -1,0 +1,230 @@
+gate_history/energy_mutated_uncentered_variance.lean:34:34: error: No goals to be solved
+gate_history/energy_mutated_uncentered_variance.lean:38:4: error: `grind` failed
+case grind
+a : Atom
+t : List Atom
+ih : pairs t = m0 t * m2 t
+h : cross a.x t = a.x ^ 2 * m0 t - 2 * a.x * m1 t + m2 t
+h_1 : ¬a.w * cross a.x t + pairs t = (a.w + m0 t) * (a.w * a.x ^ 2 + m2 t)
+⊢ False
+[grind] Goal diagnostics
+  [facts] Asserted facts
+    [prop] pairs t = m0 t * m2 t
+    [prop] cross a.x t = a.x ^ 2 * m0 t - 2 * a.x * m1 t + m2 t
+    [prop] ¬a.w * cross a.x t + pairs t = (a.w + m0 t) * (a.w * a.x ^ 2 + m2 t)
+  [eqc] False propositions
+    [prop] a.w * cross a.x t + pairs t = (a.w + m0 t) * (a.w * a.x ^ 2 + m2 t)
+  [eqc] Equivalence classes
+    [eqc] {pairs t, m0 t * m2 t}
+    [eqc] {cross a.x t, a.x ^ 2 * m0 t - 2 * a.x * m1 t + m2 t}
+    [eqc] {1,
+        (a.w * cross a.x t + pairs t - (a.w + m0 t) * (a.w * a.x ^ 2 + m2 t)) *
+          (a.w * cross a.x t + pairs t - (a.w + m0 t) * (a.w * a.x ^ 2 + m2 t))⁻¹}
+    [eqc] {-1 • pairs t, -1 • (m0 t * m2 t)}
+    [eqc] {1 • pairs t, 1 • (m0 t * m2 t)}
+  [ematch] E-matching patterns
+    [thm] Nat.pow_pos: [@HPow.hPow `[Nat] `[Nat] `[Nat] `[instHPow] #2 #1]
+    [thm] Nat.div_pow_of_pos: [@HPow.hPow `[Nat] `[Nat] `[Nat] `[instHPow] #2 #1]
+  [linarith] Linarith assignment for `Rat`
+    [assign] a.w := 10
+    [assign] a.x := 4
+    [assign] m0 t := 2
+    [assign] m1 t := 9
+    [assign] m2 t := 0
+    [assign] pairs t := 0
+    [assign] cross a.x t := 0
+    [assign] 「a.w ^ 2」 := 28
+    [assign] 「a.x ^ 2」 := 6
+  [ring] Ring `Rat`
+    [basis] Basis
+      [_] 4 *
+                                      (m0 t ^ 2 * m1 t ^ 2 * a.w * cross a.x t *
+                                        (a.w * cross a.x t + pairs t - (a.w + m0 t) * (a.w * a.x ^ 2 + m2 t))⁻¹) +
+                                    4 *
+                                      (m0 t * m1 t ^ 2 * a.w ^ 2 * cross a.x t *
+                                        (a.w * cross a.x t + pairs t - (a.w + m0 t) * (a.w * a.x ^ 2 + m2 t))⁻¹) +
+                                  -1 *
+                                    (m0 t * a.w ^ 3 * cross a.x t ^ 2 *
+                                      (a.w * cross a.x t + pairs t - (a.w + m0 t) * (a.w * a.x ^ 2 + m2 t))⁻¹) +
+                                -4 *
+                                  (m0 t * m1 t ^ 2 * a.w * pairs t *
+                                    (a.w * cross a.x t + pairs t - (a.w + m0 t) * (a.w * a.x ^ 2 + m2 t))⁻¹) +
+                              -4 *
+                                (m1 t ^ 2 * a.w ^ 2 * pairs t *
+                                  (a.w * cross a.x t + pairs t - (a.w + m0 t) * (a.w * a.x ^ 2 + m2 t))⁻¹) +
+                            -1 *
+                              (m2 t * a.w ^ 3 * pairs t *
+                                (a.w * cross a.x t + pairs t - (a.w + m0 t) * (a.w * a.x ^ 2 + m2 t))⁻¹) +
+                          2 *
+                            (a.w ^ 3 * cross a.x t * pairs t *
+                              (a.w * cross a.x t + pairs t - (a.w + m0 t) * (a.w * a.x ^ 2 + m2 t))⁻¹) +
+                        2 * (m0 t ^ 3 * a.x * m1 t) +
+                      2 * (m0 t ^ 2 * a.x * m1 t * a.w) +
+                    -4 * (m0 t ^ 2 * m1 t ^ 2) +
+                  -4 * (m0 t * m1 t ^ 2 * a.w) +
+                -1 * (m0 t ^ 2 * a.w * cross a.x t) +
+              m0 t * a.w * pairs t =
+            0
+      [_] 4 * (m2 t ^ 2 * m1 t ^ 2 * a.w * (a.w * cross a.x t + pairs t - (a.w + m0 t) * (a.w * a.x ^ 2 + m2 t))⁻¹) +
+                                    m2 t ^ 3 * a.w ^ 2 *
+                                      (a.w * cross a.x t + pairs t - (a.w + m0 t) * (a.w * a.x ^ 2 + m2 t))⁻¹ +
+                                  -4 *
+                                    (m2 t * m1 t ^ 2 * a.w * cross a.x t *
+                                      (a.w * cross a.x t + pairs t - (a.w + m0 t) * (a.w * a.x ^ 2 + m2 t))⁻¹) +
+                                -2 *
+                                  (m2 t ^ 2 * a.w ^ 2 * cross a.x t *
+                                    (a.w * cross a.x t + pairs t - (a.w + m0 t) * (a.w * a.x ^ 2 + m2 t))⁻¹) +
+                              m2 t * a.w ^ 2 * cross a.x t ^ 2 *
+                                (a.w * cross a.x t + pairs t - (a.w + m0 t) * (a.w * a.x ^ 2 + m2 t))⁻¹ +
+                            2 *
+                              (a.x * m1 t * a.w * cross a.x t * pairs t *
+                                (a.w * cross a.x t + pairs t - (a.w + m0 t) * (a.w * a.x ^ 2 + m2 t))⁻¹) +
+                          -1 *
+                            (a.x ^ 2 * a.w * pairs t ^ 2 *
+                              (a.w * cross a.x t + pairs t - (a.w + m0 t) * (a.w * a.x ^ 2 + m2 t))⁻¹) +
+                        -1 *
+                          (m2 t ^ 2 * a.w * pairs t *
+                            (a.w * cross a.x t + pairs t - (a.w + m0 t) * (a.w * a.x ^ 2 + m2 t))⁻¹) +
+                      m2 t * a.w * cross a.x t * pairs t *
+                        (a.w * cross a.x t + pairs t - (a.w + m0 t) * (a.w * a.x ^ 2 + m2 t))⁻¹ +
+                    4 * (m2 t * m1 t ^ 2) +
+                  -2 * (a.x * m1 t * pairs t) +
+                -1 * (m2 t * pairs t) +
+              cross a.x t * pairs t =
+            0
+      [_] 4 * (m2 t * m1 t ^ 2 * a.w ^ 2 * (a.w * cross a.x t + pairs t - (a.w + m0 t) * (a.w * a.x ^ 2 + m2 t))⁻¹) +
+                                    m2 t ^ 2 * a.w ^ 3 *
+                                      (a.w * cross a.x t + pairs t - (a.w + m0 t) * (a.w * a.x ^ 2 + m2 t))⁻¹ +
+                                  -4 *
+                                    (m0 t * m1 t ^ 2 * a.w * cross a.x t *
+                                      (a.w * cross a.x t + pairs t - (a.w + m0 t) * (a.w * a.x ^ 2 + m2 t))⁻¹) +
+                                -4 *
+                                  (m1 t ^ 2 * a.w ^ 2 * cross a.x t *
+                                    (a.w * cross a.x t + pairs t - (a.w + m0 t) * (a.w * a.x ^ 2 + m2 t))⁻¹) +
+                              -2 *
+                                (m2 t * a.w ^ 3 * cross a.x t *
+                                  (a.w * cross a.x t + pairs t - (a.w + m0 t) * (a.w * a.x ^ 2 + m2 t))⁻¹) +
+                            a.w ^ 3 * cross a.x t ^ 2 *
+                              (a.w * cross a.x t + pairs t - (a.w + m0 t) * (a.w * a.x ^ 2 + m2 t))⁻¹ +
+                          4 *
+                            (m1 t ^ 2 * a.w * pairs t *
+                              (a.w * cross a.x t + pairs t - (a.w + m0 t) * (a.w * a.x ^ 2 + m2 t))⁻¹) +
+                        -2 * (m0 t ^ 2 * a.x * m1 t) +
+                      -2 * (m0 t * a.x * m1 t * a.w) +
+                    4 * (m0 t * m1 t ^ 2) +
+                  4 * (m1 t ^ 2 * a.w) +
+                m0 t * a.w * cross a.x t +
+              -1 * (a.w * pairs t) =
+            0
+      [_] m0 t * a.x * a.w ^ 2 * cross a.x t * (a.w * cross a.x t + pairs t - (a.w + m0 t) * (a.w * a.x ^ 2 + m2 t))⁻¹ +
+                      2 *
+                        (m0 t * m1 t * a.w * cross a.x t *
+                          (a.w * cross a.x t + pairs t - (a.w + m0 t) * (a.w * a.x ^ 2 + m2 t))⁻¹) +
+                    -1 *
+                      (a.x * a.w ^ 2 * pairs t *
+                        (a.w * cross a.x t + pairs t - (a.w + m0 t) * (a.w * a.x ^ 2 + m2 t))⁻¹) +
+                  -2 *
+                    (m1 t * a.w * pairs t * (a.w * cross a.x t + pairs t - (a.w + m0 t) * (a.w * a.x ^ 2 + m2 t))⁻¹) +
+                m0 t ^ 2 * a.x +
+              -2 * (m0 t * m1 t) =
+            0
+      [_] 2 *
+                              (a.x * m1 t * a.w ^ 2 * cross a.x t *
+                                (a.w * cross a.x t + pairs t - (a.w + m0 t) * (a.w * a.x ^ 2 + m2 t))⁻¹) +
+                            -4 *
+                              (m2 t * m1 t ^ 2 * a.w *
+                                (a.w * cross a.x t + pairs t - (a.w + m0 t) * (a.w * a.x ^ 2 + m2 t))⁻¹) +
+                          -1 *
+                            (m2 t ^ 2 * a.w ^ 2 *
+                              (a.w * cross a.x t + pairs t - (a.w + m0 t) * (a.w * a.x ^ 2 + m2 t))⁻¹) +
+                        4 *
+                          (m1 t ^ 2 * a.w * cross a.x t *
+                            (a.w * cross a.x t + pairs t - (a.w + m0 t) * (a.w * a.x ^ 2 + m2 t))⁻¹) +
+                      m2 t * a.w ^ 2 * cross a.x t *
+                        (a.w * cross a.x t + pairs t - (a.w + m0 t) * (a.w * a.x ^ 2 + m2 t))⁻¹ +
+                    2 *
+                      (a.x * m1 t * a.w * pairs t *
+                        (a.w * cross a.x t + pairs t - (a.w + m0 t) * (a.w * a.x ^ 2 + m2 t))⁻¹) +
+                  2 * (m0 t * a.x * m1 t) +
+                -4 * m1 t ^ 2 +
+              pairs t =
+            0
+      [_] 2 * (m0 t * a.x * m1 t * a.w * (a.w * cross a.x t + pairs t - (a.w + m0 t) * (a.w * a.x ^ 2 + m2 t))⁻¹) +
+                    2 *
+                      (a.x * m1 t * a.w ^ 2 * (a.w * cross a.x t + pairs t - (a.w + m0 t) * (a.w * a.x ^ 2 + m2 t))⁻¹) +
+                  -1 * (m2 t * a.w ^ 2 * (a.w * cross a.x t + pairs t - (a.w + m0 t) * (a.w * a.x ^ 2 + m2 t))⁻¹) +
+                a.w ^ 2 * cross a.x t * (a.w * cross a.x t + pairs t - (a.w + m0 t) * (a.w * a.x ^ 2 + m2 t))⁻¹ +
+              m0 t =
+            0
+      [_] m2 t * a.x * a.w ^ 2 * (a.w * cross a.x t + pairs t - (a.w + m0 t) * (a.w * a.x ^ 2 + m2 t))⁻¹ +
+                      -1 *
+                        (a.x * a.w ^ 2 * cross a.x t *
+                          (a.w * cross a.x t + pairs t - (a.w + m0 t) * (a.w * a.x ^ 2 + m2 t))⁻¹) +
+                    2 * (m2 t * m1 t * a.w * (a.w * cross a.x t + pairs t - (a.w + m0 t) * (a.w * a.x ^ 2 + m2 t))⁻¹) +
+                  -2 *
+                    (m1 t * a.w * cross a.x t *
+                      (a.w * cross a.x t + pairs t - (a.w + m0 t) * (a.w * a.x ^ 2 + m2 t))⁻¹) +
+                -1 * (m0 t * a.x) +
+              2 * m1 t =
+            0
+      [_] a.x ^ 2 * a.w ^ 2 * (a.w * cross a.x t + pairs t - (a.w + m0 t) * (a.w * a.x ^ 2 + m2 t))⁻¹ +
+                2 * (a.x * m1 t * a.w * (a.w * cross a.x t + pairs t - (a.w + m0 t) * (a.w * a.x ^ 2 + m2 t))⁻¹) +
+              1 =
+            0
+      [_] m0 t * a.x ^ 2 + -2 * (a.x * m1 t) + m2 t + -1 * cross a.x t = 0
+      [_] 2 * (m2 t * a.x * m1 t) + -1 * (a.x ^ 2 * pairs t) + -1 * m2 t ^ 2 + m2 t * cross a.x t = 0
+      [_] m0 t * m2 t + -1 * pairs t = 0
+gate_history/energy_mutated_uncentered_variance.lean:34:26: error: This simp argument is unused:
+  m1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [pairs, m0, m2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+gate_history/energy_mutated_uncentered_variance.lean:36:24: error: This simp argument is unused:
+  m1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pairs, m0, m2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+gate_history/energy_mutated_uncentered_variance.lean:64:2: error: `grind` failed
+case grind
+r : List Atom
+h : pairs r = m0 r * m2 r
+h0 : 0 ≤ pairs r
+h_1 : ¬m1 r ^ 2 ≤ m0 r * m2 r
+⊢ False
+[grind] Goal diagnostics
+  [facts] Asserted facts
+    [prop] pairs r = m0 r * m2 r
+    [prop] 0 ≤ pairs r
+    [prop] ¬m1 r ^ 2 ≤ m0 r * m2 r
+  [eqc] True propositions
+    [prop] 0 ≤ pairs r
+  [eqc] False propositions
+    [prop] m1 r ^ 2 ≤ m0 r * m2 r
+  [eqc] Equivalence classes
+    [eqc] {pairs r, m0 r * m2 r}
+    [eqc] {-1 • pairs r, -1 • (m0 r * m2 r)}
+    [eqc] {1 • pairs r, 1 • (m0 r * m2 r)}
+  [ematch] E-matching patterns
+    [thm] Nat.pow_pos: [@HPow.hPow `[Nat] `[Nat] `[Nat] `[instHPow] #2 #1]
+    [thm] Nat.div_pow_of_pos: [@HPow.hPow `[Nat] `[Nat] `[Nat] `[instHPow] #2 #1]
+  [linarith] Linarith assignment for `Rat`
+    [assign] m0 r := 2
+    [assign] m1 r := 13
+    [assign] m2 r := 3
+    [assign] pairs r := 0
+    [assign] 「m1 r ^ 2」 := 1
+  [ring] Ring `Rat`
+    [basis] Basis
+      [_] m0 r * m2 r + -1 * pairs r = 0
+'ClosedPairVarianceFiniteLaw.crossExpands' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedPairVarianceFiniteLaw.weightedPairIdentity' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'ClosedPairVarianceFiniteLaw.sqNonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedPairVarianceFiniteLaw.crossNonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedPairVarianceFiniteLaw.pairsNonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedPairVarianceFiniteLaw.exactCauchySchwarz' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'ClosedPairVarianceFiniteLaw.tangentFactorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedPairVarianceFiniteLaw.genuineDenominatorTangent' depends on axioms: [propext, Classical.choice, Quot.sound]

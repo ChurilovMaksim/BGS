@@ -1,0 +1,169 @@
+gate_history/optical_mutated_missing_anchor.lean:139:61: error: `grind` failed
+case grind.2.2.2
+ls : List Atom
+_noAnchor : True
+readout : (sumBy ls fun a => a.mass * measured (amp a.realPart a.normSquared)) = 0
+hM : ∀ (a : Atom), a ∈ ls → a.mass * measured (amp a.realPart a.normSquared) = 0
+hA : ∀ (a : Atom), a ∈ ls → amp a.realPart a.normSquared = 1
+hX : ∀ (a : Atom), a ∈ ls → a.realPart ≤ 0
+hNeg : (sumBy ls fun x => -(x.mass * x.realPart)) = -sumBy ls fun a => a.mass * a.realPart
+h : ¬(sumBy ls fun x => -(x.mass * x.realPart)) = 0
+h_1 : ¬(fun a => a.mass * a.realPart) = fun a => a.mass * measured (amp a.realPart a.normSquared)
+h_2 : ¬(fun a => a.mass * a.realPart) = fun x => -(x.mass * x.realPart)
+h_3 : ¬(fun x => -(x.mass * x.realPart)) = fun a => a.mass * measured (amp a.realPart a.normSquared)
+w : Atom
+h_4 : ¬-(w.mass * w.realPart) = w.mass * measured (amp w.realPart w.normSquared)
+w_1 : Atom
+h_5 : ¬w_1.mass * w_1.realPart = w_1.mass * measured (amp w_1.realPart w_1.normSquared)
+w_2 : Atom
+h_6 : ¬w_2.mass * w_2.realPart = -(w_2.mass * w_2.realPart)
+⊢ False
+[grind] Goal diagnostics
+  [facts] Asserted facts
+    [prop] (sumBy ls fun a => a.mass * measured (amp a.realPart a.normSquared)) = 0
+    [prop] ∀ (a : Atom), a ∈ ls → a.mass * measured (amp a.realPart a.normSquared) = 0
+    [prop] ∀ (a : Atom), a ∈ ls → amp a.realPart a.normSquared = 1
+    [prop] ∀ (a : Atom), a ∈ ls → a.realPart ≤ 0
+    [prop] (sumBy ls fun x => -(x.mass * x.realPart)) = -sumBy ls fun a => a.mass * a.realPart
+    [prop] ¬(sumBy ls fun x => -(x.mass * x.realPart)) = 0
+    [prop] ¬(fun a => a.mass * a.realPart) = fun a => a.mass * measured (amp a.realPart a.normSquared)
+    [prop] ∃ x, ¬x.mass * x.realPart = x.mass * measured (amp x.realPart x.normSquared)
+    [prop] ¬(fun a => a.mass * a.realPart) = fun x => -(x.mass * x.realPart)
+    [prop] ∃ x, ¬x.mass * x.realPart = -(x.mass * x.realPart)
+    [prop] ¬(fun x => -(x.mass * x.realPart)) = fun a => a.mass * measured (amp a.realPart a.normSquared)
+    [prop] ∃ x, ¬-(x.mass * x.realPart) = x.mass * measured (amp x.realPart x.normSquared)
+    [prop] ¬-(w.mass * w.realPart) = w.mass * measured (amp w.realPart w.normSquared)
+    [prop] w ∈ ls → w.mass * measured (amp w.realPart w.normSquared) = 0
+    [prop] w ∈ ls → amp w.realPart w.normSquared = 1
+    [prop] w ∈ ls → w.realPart ≤ 0
+    [prop] ¬w_1.mass * w_1.realPart = w_1.mass * measured (amp w_1.realPart w_1.normSquared)
+    [prop] w_1 ∈ ls → w_1.mass * measured (amp w_1.realPart w_1.normSquared) = 0
+    [prop] w_1 ∈ ls → amp w_1.realPart w_1.normSquared = 1
+    [prop] w_1 ∈ ls → w_1.realPart ≤ 0
+    [prop] ¬w_2.mass * w_2.realPart = -(w_2.mass * w_2.realPart)
+    [prop] w_2 ∈ ls → w_2.mass * measured (amp w_2.realPart w_2.normSquared) = 0
+    [prop] w_2 ∈ ls → amp w_2.realPart w_2.normSquared = 1
+    [prop] w_2 ∈ ls → w_2.realPart ≤ 0
+  [eqc] True propositions
+    [prop] ∀ (a : Atom), a ∈ ls → amp a.realPart a.normSquared = 1
+    [prop] ∀ (a : Atom), a ∈ ls → a.mass * measured (amp a.realPart a.normSquared) = 0
+    [prop] ∀ (a : Atom), a ∈ ls → a.realPart ≤ 0
+    [prop] ∃ x, ¬-(x.mass * x.realPart) = x.mass * measured (amp x.realPart x.normSquared)
+    [prop] ∃ x, ¬x.mass * x.realPart = -(x.mass * x.realPart)
+    [prop] ∃ x, ¬x.mass * x.realPart = x.mass * measured (amp x.realPart x.normSquared)
+    [prop] w ∈ ls → amp w.realPart w.normSquared = 1
+    [prop] w ∈ ls → w.mass * measured (amp w.realPart w.normSquared) = 0
+    [prop] w ∈ ls → w.realPart ≤ 0
+    [prop] w_1 ∈ ls → amp w_1.realPart w_1.normSquared = 1
+    [prop] w_1 ∈ ls → w_1.mass * measured (amp w_1.realPart w_1.normSquared) = 0
+    [prop] w_1 ∈ ls → w_1.realPart ≤ 0
+    [prop] w_2 ∈ ls → amp w_2.realPart w_2.normSquared = 1
+    [prop] w_2 ∈ ls → w_2.mass * measured (amp w_2.realPart w_2.normSquared) = 0
+    [prop] w_2 ∈ ls → w_2.realPart ≤ 0
+  [eqc] False propositions
+    [prop] (sumBy ls fun x => -(x.mass * x.realPart)) = 0
+    [prop] (fun x => -(x.mass * x.realPart)) = fun a => a.mass * measured (amp a.realPart a.normSquared)
+    [prop] (fun a => a.mass * a.realPart) = fun x => -(x.mass * x.realPart)
+    [prop] (fun a => a.mass * a.realPart) = fun a => a.mass * measured (amp a.realPart a.normSquared)
+    [prop] -(w.mass * w.realPart) = w.mass * measured (amp w.realPart w.normSquared)
+    [prop] w_1.mass * w_1.realPart = w_1.mass * measured (amp w_1.realPart w_1.normSquared)
+    [prop] w_2.mass * w_2.realPart = -(w_2.mass * w_2.realPart)
+  [eqc] Equivalence classes
+    [eqc] {-sumBy ls fun a => a.mass * a.realPart, sumBy ls fun x => -(x.mass * x.realPart)}
+    [eqc] {0, sumBy ls fun a => a.mass * measured (amp a.realPart a.normSquared)}
+    [eqc] {1,
+        (-sumBy ls fun a => a.mass * a.realPart) * (-sumBy ls fun a => a.mass * a.realPart)⁻¹,
+        (-(w.mass * w.realPart) - w.mass * measured (amp w.realPart w.normSquared)) *
+          (-(w.mass * w.realPart) - w.mass * measured (amp w.realPart w.normSquared))⁻¹,
+        (w_1.mass * w_1.realPart - w_1.mass * measured (amp w_1.realPart w_1.normSquared)) *
+          (w_1.mass * w_1.realPart - w_1.mass * measured (amp w_1.realPart w_1.normSquared))⁻¹,
+        (w_2.mass * w_2.realPart - -(w_2.mass * w_2.realPart)) *
+          (w_2.mass * w_2.realPart - -(w_2.mass * w_2.realPart))⁻¹}
+  [cases] Case analyses
+    [cases] [2/2]: (fun a => a.mass * a.realPart) = fun a => a.mass * measured (amp a.realPart a.normSquared)
+      [cases] source: Initial goal
+    [cases] [2/2]: (fun a => a.mass * a.realPart) = fun x => -(x.mass * x.realPart)
+      [cases] source: Initial goal
+    [cases] [2/2]: (fun x => -(x.mass * x.realPart)) = fun a => a.mass * measured (amp a.realPart a.normSquared)
+      [cases] source: Initial goal
+    [cases] [1/1]: ∃ x, ¬-(x.mass * x.realPart) = x.mass * measured (amp x.realPart x.normSquared)
+      [cases] source: Extensionality `funext`
+    [cases] [1/1]: ∃ x, ¬x.mass * x.realPart = x.mass * measured (amp x.realPart x.normSquared)
+      [cases] source: Extensionality `funext`
+    [cases] [1/1]: ∃ x, ¬x.mass * x.realPart = -(x.mass * x.realPart)
+      [cases] source: Extensionality `funext`
+  [ematch] E-matching patterns
+    [thm] hM: [@Membership.mem `[Atom] `[List Atom] `[List.instMembership] `[ls] #1]
+    [thm] hM: [Atom.mass #1]
+    [thm] hM: [measured (amp (Atom.realPart #1) (Atom.normSquared #1))]
+    [thm] hM: [amp (Atom.realPart #1) (Atom.normSquared #1)]
+    [thm] hM: [Atom.realPart #1]
+    [thm] hM: [Atom.normSquared #1]
+    [thm] hA: [@Membership.mem `[Atom] `[List Atom] `[List.instMembership] `[ls] #1]
+    [thm] hA: [amp (Atom.realPart #1) (Atom.normSquared #1)]
+    [thm] hA: [Atom.realPart #1]
+    [thm] hA: [Atom.normSquared #1]
+    [thm] hX: [@Membership.mem `[Atom] `[List Atom] `[List.instMembership] `[ls] #1]
+    [thm] hX: [@LE.le `[Rat] `[Rat.instLE] (Atom.realPart #1) `[0]]
+    [thm] hX: [Atom.realPart #1]
+  [linarith] Linarith assignment for `Rat`
+    [assign] sumBy ls fun x => -(x.mass * x.realPart) := -1
+    [assign] sumBy ls fun a => a.mass * a.realPart := 1
+    [assign] sumBy ls fun a => a.mass * measured (amp a.realPart a.normSquared) := 0
+    [assign] w.mass := 8
+    [assign] w_1.mass := 18
+    [assign] w_2.mass := 28
+    [assign] w.normSquared := 12
+    [assign] w_1.normSquared := 22
+    [assign] w.realPart := 9
+    [assign] w_1.realPart := 19
+    [assign] w_2.realPart := 29
+    [assign] measured (amp w.realPart w.normSquared) := 10
+    [assign] measured (amp w_1.realPart w_1.normSquared) := 20
+    [assign] amp w.realPart w.normSquared := 11
+    [assign] amp w_1.realPart w_1.normSquared := 21
+    [assign] w_2.normSquared := 35
+    [assign] measured (amp w_2.realPart w_2.normSquared) := 33
+    [assign] amp w_2.realPart w_2.normSquared := 34
+  [ring] Ring `Rat`
+    [basis] Basis
+      [_] w.mass * w.realPart * (-(w.mass * w.realPart) - w.mass * measured (amp w.realPart w.normSquared))⁻¹ +
+                w.mass * measured (amp w.realPart w.normSquared) *
+                  (-(w.mass * w.realPart) - w.mass * measured (amp w.realPart w.normSquared))⁻¹ +
+              1 =
+            0
+      [_] w_1.mass * w_1.realPart *
+                  (w_1.mass * w_1.realPart - w_1.mass * measured (amp w_1.realPart w_1.normSquared))⁻¹ +
+                -1 *
+                  (w_1.mass * measured (amp w_1.realPart w_1.normSquared) *
+                    (w_1.mass * w_1.realPart - w_1.mass * measured (amp w_1.realPart w_1.normSquared))⁻¹) +
+              -1 =
+            0
+      [_] 2 * (w_2.mass * w_2.realPart * (w_2.mass * w_2.realPart - -(w_2.mass * w_2.realPart))⁻¹) + -1 = 0
+      [_] (sumBy ls fun a => a.mass * a.realPart) * (-sumBy ls fun a => a.mass * a.realPart)⁻¹ + 1 = 0
+[grind] Diagnostics
+  [thm] E-Matching instances
+    [thm] hA ↦ 3
+    [thm] hM ↦ 3
+    [thm] hX ↦ 3
+'OpticalRigidityFiniteLaw.missingAnchorActuallyFails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OpticalRigidityFiniteLaw.quarticClosure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OpticalRigidityFiniteLaw.laplaceCleared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OpticalRigidityFiniteLaw.sqNonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OpticalRigidityFiniteLaw.divNonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OpticalRigidityFiniteLaw.ampNonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OpticalRigidityFiniteLaw.lossNonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OpticalRigidityFiniteLaw.lossZeroIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OpticalRigidityFiniteLaw.measuredEqualsLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OpticalRigidityFiniteLaw.zeroMeanAmplitudeNonpositiveRealPart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OpticalRigidityFiniteLaw.zeroRealForcesZeroRadius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OpticalRigidityFiniteLaw.sumNonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OpticalRigidityFiniteLaw.zeroSumNonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OpticalRigidityFiniteLaw.weightedMeasuredNonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OpticalRigidityFiniteLaw.sumNeg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OpticalRigidityFiniteLaw.finiteOpticalIdentifiability' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
