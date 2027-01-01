@@ -1,0 +1,4 @@
+# Root scope reviews and new true centered boosted-clock source
+
+Parent d2b100e8fc468c98e65a7c3618038afea7c4cb96. Raw only. 11f97d1f root analytic PASS actual lower annulus and symmetric calibrated trace iff; author gates previous, peer pending. 1706ce54 root preliminary PASS fully unrestricted partner to one selected doubled shore, complete noncommon record cancellation; independent and author gates pending. New 4b979369 centered actual boosted-clock short difference Gram and time-frequency law, source only; global tracial effective rank not size-N code or Half trace. No new TRACE IDs or cold law.
+New 615f651c actual boosted-clock polynomial full-tracial tail addendum candidate (A=G+B with op-good η and HS small exceptional remainder at fixed η), true four-POVM product grid only in full trace, not code. Author and independent gates pending; not rank o(N).
