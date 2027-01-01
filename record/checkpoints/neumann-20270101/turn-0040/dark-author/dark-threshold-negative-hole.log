@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/cc682add259f/cold_reflection_jan1/verify_dark_channel_threshold.py", line 58, in <module>
+    ck('rigorous_hole_complement_interval',Q(5594140483807,10**13)<low<hi<Q(5594140483809,10**13) if mut!='hole' else Q(5594140483807,10**13)<prod<Q(5594140483809,10**13))
+  File "/workspace/scratch/cc682add259f/cold_reflection_jan1/verify_dark_channel_threshold.py", line 13, in ck
+    if not bool(t):raise RuntimeError(k)
+                   ^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: rigorous_hole_complement_interval

@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/cc682add259f/cold_reflection_jan1/verify_dark_channel_threshold.py", line 74, in <module>
+    ck('real_energy_covers_cost_two_dimensions_not_one',2*(m-p+1)-2==2*(m-p) if mut!='net' else 2*(m-p+1)-1==2*(m-p))
+  File "/workspace/scratch/cc682add259f/cold_reflection_jan1/verify_dark_channel_threshold.py", line 13, in ck
+    if not bool(t):raise RuntimeError(k)
+                   ^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: real_energy_covers_cost_two_dimensions_not_one
