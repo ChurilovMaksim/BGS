@@ -1,0 +1,12 @@
+# BGS-TRACE-2728: Return-free mesocharts and the once-counted positive three-source complement
+
+**Verification pending.** Fixed order and proper cell labels in a return-free physical chart packing; selected positive complement to the negative three-source hard boxes, not the unrestricted signed mean.
+
+## Exact proof sources
+
+- [native_return_free_mesochart_complete_physical_partner_cycle_sign_compensation.md](native_return_free_mesochart_complete_physical_partner_cycle_sign_compensation.md): SHA-256 `c3cdd88afb282619199bcae168e7884b3be5af91c41d5ad671ac0b9959c64929`.
+- [native_unmarked_hard_box_physical_gibbs_endpoints.md](native_unmarked_hard_box_physical_gibbs_endpoints.md): SHA-256 `1fb0d74728595392a326723c93295932d2da20c6fde6f4325c8f40799e80ed8c`.
+
+**Recovered source correction.** Section 1 calls the pinched Gram file TRACE1490: its correct registry ID is TRACE1495; TRACE1490 is separately required for the finite weighted nonbacktracking law. Section 4 uses the physical first jet of TRACE1589 Eq. (12). Both edges below are explicit. The source bytes have not been edited.
+
+Original analytic authors and independent reviewers are credited in the immutable [raw relay](https://github.com/ChurilovMaksim/BGS/commit/e00539e06e4a6695f3aa393b4bd1504006c4a409); recovered receipts do not substitute for admission. Finite tests and Lean kernels are not analytic proofs. Neither the global signed deficit nor weak Sine₂ is claimed.

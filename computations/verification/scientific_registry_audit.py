@@ -1057,6 +1057,12 @@ def audit_recent_frontier(claims: dict[str, dict]) -> None:
             if 'manuscript/unified_sections/grothendieck_20270101_2716_2727.tex' not in row['manuscript'] or i not in groth_levy_core_20270101_numbers:
                 fail(f'{cid}: exact selected combined Levy core chapter lacks its own inline anchor')
             continue
+        if 2728 <= i <= 2735:
+            prev='manuscript/unified_sections/grothendieck_20270101_2716_2727.tex'
+            chapter='manuscript/unified_sections/dirac_20270101_reserved_eight.tex'
+            if chapter not in row['manuscript'] or i not in winding_w6_anchors(ROOT,prev,chapter):
+                fail(f'{cid}: reserved relay chapter lacks its own inline anchor')
+            continue
         if i >= FRONTIER_START and (FRONTIER_TEX not in row["manuscript"] or i not in numbers):
             fail(f"{cid}: proved recent frontier claim lacks an inline manuscript anchor")
 

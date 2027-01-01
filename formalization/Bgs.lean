@@ -1864,3 +1864,6 @@ import Bgs.NativeTorsionChargeCalibrationFinite
 import Bgs.RegularSignedSymmetricSmallPhaseFinite
 import Bgs.ScalarRegularFiniteGlobalUIFinite
 import Bgs.ScalarSineGlobalPVFinite
+import Bgs.HandoffExchangeSeam
+import Bgs.VariableLabelHookFinite
+import Bgs.OpenFlightColorFinite

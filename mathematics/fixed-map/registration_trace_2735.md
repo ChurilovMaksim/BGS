@@ -1,0 +1,10 @@
+# BGS-TRACE-2735: Global cross-chart class transform for matched open long flights
+
+**Verification pending.** A fixed return-free chart library, linked permutations, actual quantum endpoint product weights and the physical finite input count. No untruncated global analytic series for all packed charts; no exhaustivity of generic distinct pairs.
+
+## Exact proof sources
+
+- [native_open_flight_cross_chart_global_fermionic_profile_completion.md](native_open_flight_cross_chart_global_fermionic_profile_completion.md): SHA-256 `1403c484afa2d85bc814005c3d51218e1a5663970df0aaa8ee1c6dcbab664c98`.
+- [weighted_periodic_equidistribution.md](weighted_periodic_equidistribution.md): SHA-256 `fcd2a0e67ef02b74faf31d8712c89a81f13269eea6779c44ff06b7976475ed60`.
+
+Original analytic authors and independent reviewers are credited in the immutable [raw relay](https://github.com/ChurilovMaksim/BGS/commit/e00539e06e4a6695f3aa393b4bd1504006c4a409); recovered receipts do not substitute for admission. Finite tests and Lean kernels are not analytic proofs. Neither the global signed deficit nor weak Sine₂ is claimed.

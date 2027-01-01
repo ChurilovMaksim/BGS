@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2635 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2727.**
-Доказано в заявленном объёме: 2564; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**2643 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2735.**
+Доказано в заявленном объёме: 2564; на проверке: 12; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,14 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-2735](mathematics/fixed-map/registration_trace_2735.md) | Global cross-chart class transform for matched open long flights | verification-pending |
+| [BGS-TRACE-2734](mathematics/fixed-map/registration_trace_2734.md) | Thin-cell exterior resummation with a strict parity seam | verification-pending |
+| [BGS-TRACE-2733](mathematics/fixed-map/registration_trace_2733.md) | Three exact diagonal rectangle responses for all free durations | verification-pending |
+| [BGS-TRACE-2732](mathematics/fixed-map/registration_trace_2732.md) | Complete matched-spectator convolution in individual unmatched excess profiles | verification-pending |
+| [BGS-TRACE-2731](mathematics/fixed-map/registration_trace_2731.md) | Literal local quantum exchange with a common finite-cylinder endpoint density | verification-pending |
+| [BGS-TRACE-2730](mathematics/fixed-map/registration_trace_2730.md) | Variable-duration hooks and triangular compensation on a balanced primitive library | verification-pending |
+| [BGS-TRACE-2729](mathematics/fixed-map/registration_trace_2729.md) | Beta–Schur resummation of complete mesochart balanced partners | verification-pending |
+| [BGS-TRACE-2728](mathematics/fixed-map/registration_trace_2728.md) | Return-free mesocharts and the once-counted positive three-source complement | verification-pending |
 | [BGS-TRACE-2727](mathematics/fixed-map/registration_trace_2727.md) | Ergodic full microscopic Lévy outputs retrospectively identify the original law at any bounded time | proved |
 | [BGS-TRACE-2726](mathematics/fixed-map/registration_trace_2726.md) | Complete positive Lévy generator-core stationarity characterizes the same-density Sine2 mixture | proved |
 | [BGS-TRACE-2725](mathematics/fixed-map/registration_trace_2725.md) | Uniform actual symmetric small-phase Lévy graph norm for complete signed ratios on the regular realization | proved |
@@ -136,14 +144,6 @@ $$
 | [BGS-TRACE-2722](mathematics/fixed-map/registration_trace_2722.md) | Actual all-rational-return selected matched plateau and full spatial signed compensation law | proved |
 | [BGS-TRACE-2721](mathematics/fixed-map/registration_trace_2721.md) | Exact actual canonical charge-resolved signed pair decomposition and rational-return conductor calibration | proved |
 | [BGS-TRACE-2720](mathematics/fixed-map/registration_trace_2720.md) | Actual positive diagonal uniformity on all polynomial torsion quotients and exact 41-adic same-orbit arithmetic echoes | proved |
-| [BGS-TRACE-2719](mathematics/fixed-map/registration_trace_2719.md) | Actual positive diagonal finite-root homoclinic Fourier compression by sparse arithmetic orbit-sum libraries | proved |
-| [BGS-TRACE-2718](mathematics/fixed-map/registration_trace_2718.md) | Exact literal W6 all-character collision-harmonic suppression and marked affine Wick contraction | proved |
-| [BGS-TRACE-2717](mathematics/fixed-map/registration_trace_2717.md) | Uniform all-order absolute Beta localization and compact adjusted microscopic probes | proved |
-| [BGS-TRACE-2716](mathematics/fixed-map/registration_trace_2716.md) | Exact central cyclic Jacobi rank-one Beta and Dirichlet duality for all fixed neutral ratios | proved |
-| [BGS-TRACE-2715](mathematics/fixed-map/registration_trace_2715.md) | Actual unweighted fixed-aperture spectral law transport from local matrix marks, including invisible multiplicities | proved |
-| [BGS-TRACE-2714](mathematics/fixed-map/registration_trace_2714.md) | Any fixed Haar unitary aperture is retrospective for weak Sine₂; true common-origin Gram–Schmidt comparison | proved |
-| [BGS-TRACE-2713](mathematics/fixed-map/registration_trace_2713.md) | One genuine independent rank-one reflection is retrospective for weak Sine₂ at every phase, including central phase and mixtures | proved |
-| [BGS-TRACE-2703](mathematics/fixed-map/registration_trace_2703.md) | Complete stationary bead invariant classification with only a finite second positive-mark moment | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

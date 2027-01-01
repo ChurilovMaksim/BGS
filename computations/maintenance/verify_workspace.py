@@ -258,6 +258,15 @@ HILBERT_STANDALONE_CHECKS = frozenset({
 # Keep this explicit: other top-level programs may be library fragments or heavy
 # generators and must not enter default CI solely from lexical heuristics.
 REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
+    'verify_native_complete_partner_Beta_Schur_resummation',
+    'verify_independent_all_order_beta_schur_large_k',
+    'verify_variable_label_paired_hook',
+    'verify_variable_duration_hook_triangular_seams',
+    'verify_native_completed_spectator_shell_graph',
+    'verify_native_all_free_duration_diagonal_rectangle',
+    'verify_open_flight_cross_chart_global',
+    'verify_dirac_exchange_seam_and_noslide',
+
     'verify_groth_20270101_all_order_beta_absolute_localization',
     'verify_groth_20270101_beta_graph_annular_winding_minimal_damping_independent',
     'verify_groth_20270101_beta_graph_norm_complex_perturbations',

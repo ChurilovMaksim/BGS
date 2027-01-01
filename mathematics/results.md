@@ -2167,7 +2167,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2635 registered claims: 2564 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2643 registered claims: 2564 proved, 12 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -2334,7 +2334,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (2525 claims)
+### TRACE family (2533 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -4863,5 +4863,13 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2725` | **PROVED** | Uniform actual symmetric small-phase Lévy graph norm for complete signed ratios on the regular realization |
 | `BGS-TRACE-2726` | **PROVED** | Complete positive Lévy generator-core stationarity characterizes the same-density Sine2 mixture |
 | `BGS-TRACE-2727` | **PROVED** | Ergodic full microscopic Lévy outputs retrospectively identify the original law at any bounded time |
+| `BGS-TRACE-2728` | **VERIFICATION-PENDING** | Return-free mesocharts and the once-counted positive three-source complement |
+| `BGS-TRACE-2729` | **VERIFICATION-PENDING** | Beta–Schur resummation of complete mesochart balanced partners |
+| `BGS-TRACE-2730` | **VERIFICATION-PENDING** | Variable-duration hooks and triangular compensation on a balanced primitive library |
+| `BGS-TRACE-2731` | **VERIFICATION-PENDING** | Literal local quantum exchange with a common finite-cylinder endpoint density |
+| `BGS-TRACE-2732` | **VERIFICATION-PENDING** | Complete matched-spectator convolution in individual unmatched excess profiles |
+| `BGS-TRACE-2733` | **VERIFICATION-PENDING** | Three exact diagonal rectangle responses for all free durations |
+| `BGS-TRACE-2734` | **VERIFICATION-PENDING** | Thin-cell exterior resummation with a strict parity seam |
+| `BGS-TRACE-2735` | **VERIFICATION-PENDING** | Global cross-chart class transform for matched open long flights |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

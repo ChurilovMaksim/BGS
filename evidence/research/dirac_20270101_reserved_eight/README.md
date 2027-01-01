@@ -1,0 +1,13 @@
+# Reserved January 1 relay: eight physical selected-sector submissions
+
+**Status: verification pending.** The immutable mathematical inputs and available independent scoped reviews are preserved, not certified wholesale. Eight original source files, exact SHA-256/Git hashes and per-ID scope are in MANIFEST.json. The 17:20 raw checkpoint (e00539e0) succeeds the formerly logged 17:10 checkpoint. The 17:20 selected same-clock proof is separate, not a ninth ID here. The full fixed-pin signed deficit and microscopic Sine₂ law remain open. No missing artifact is silently reconstructed as original.
+
+## Specific source correction
+
+TRACE2728 §1 incorrectly pairs the pinched Gram file, which is TRACE1495, with TRACE1490, a distinct and also used weighted nonbacktracking formula. The literal transfer in §4 needs TRACE1589 §4 Eq.(12); that source is not in the transitive closure of the previous six-group DAG’s 21 old IDs. Equation (12) supplies the individual physical jet, not the stronger pair estimate: geometric decay on aligned interiors and Hölder continuity of the jet supply the pair estimate in the new text. The immutable proof bytes stay intact.
+
+The full recovered corpus, primary-source bibliographic checks, literal peer review and bounded kernels have different scopes. Independent Python replays are finite analogues, including the empty center set of the torus permutation modulo 41 at T=5; not an asymptotic counterexample. The old 25-lemma dry run was not recovered. HandoffExchangeSeam.lean and VariableLabelHookFinite.lean cover bounded integer/rational identities, not the dynamical limits. No implication to global signed compensation from a chosen library.
+
+## Maintained independent replay
+
+Eight maintained entry points were run in normal mode, optimized CLI modes -O and -OO, both PYTHONOPTIMIZE variants, and optimized module loading. All 48 executions met the declared policy: normal output matches the measured receipt and the optimized cases abort before output. The general open-flight color-sum kernel has ten additional Lean declarations, including a proof for any scalar structure with additive zero, associativity and left/right distributivity, without assuming positivity or commutativity of products. Together with the ten exchange and seven historical variable-label constituents there are 27 compiled declarations here. This is a new bounded package, not the lost set of 25; it supplies no global flight estimate.

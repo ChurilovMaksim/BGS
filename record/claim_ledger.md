@@ -1,5 +1,18 @@
 # Claim ledger
 
+## 2027-01-01: immutable reserved relay and corrected source edges
+
+- **BGS-TRACE-2728**: verification pending. Return-free mesocharts and the once-counted positive three-source complement. [Scope and sources](../mathematics/fixed-map/registration_trace_2728.md).
+- **BGS-TRACE-2729**: verification pending. Beta–Schur resummation of complete mesochart balanced partners. [Scope and sources](../mathematics/fixed-map/registration_trace_2729.md).
+- **BGS-TRACE-2730**: verification pending. Variable-duration hooks and triangular compensation on a balanced primitive library. [Scope and sources](../mathematics/fixed-map/registration_trace_2730.md).
+- **BGS-TRACE-2731**: verification pending. Literal local quantum exchange with a common finite-cylinder endpoint density. [Scope and sources](../mathematics/fixed-map/registration_trace_2731.md).
+- **BGS-TRACE-2732**: verification pending. Complete matched-spectator convolution in individual unmatched excess profiles. [Scope and sources](../mathematics/fixed-map/registration_trace_2732.md).
+- **BGS-TRACE-2733**: verification pending. Three exact diagonal rectangle responses for all free durations. [Scope and sources](../mathematics/fixed-map/registration_trace_2733.md).
+- **BGS-TRACE-2734**: verification pending. Thin-cell exterior resummation with a strict parity seam. [Scope and sources](../mathematics/fixed-map/registration_trace_2734.md).
+- **BGS-TRACE-2735**: verification pending. Global cross-chart class transform for matched open long flights. [Scope and sources](../mathematics/fixed-map/registration_trace_2735.md).
+
+Eight original sources are retained exactly; the old comprehensive local verification bundle was not recovered. See the [bounded-gate and dependency review](../evidence/research/dirac_20270101_reserved_eight/README.md). The global native target remains open.
+
 ## 2027-01-01: Exact Beta reflection dual and full Levy generator-core stationarity
 
 **BGS-TRACE-2716 (proved at stated scope):** [Exact central cyclic Jacobi rank-one Beta and Dirichlet duality for all fixed neutral ratios](../mathematics/fixed-map/registration_trace_2716.md). Actual same Haar direction central odd-N Jacobi phase, exact finite Dirichlet moment cancellation, multi-ratio derivative partition formula and adjusted Laurent root factorization. Positive radial homogeneous-character mixture but no unbounded radial UI, no actual native reflected law.
