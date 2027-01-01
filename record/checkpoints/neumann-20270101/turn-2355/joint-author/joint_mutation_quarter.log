@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/cc682add259f/neumann_20270101/native_noncommon/hard/verify_joint_flight_fronts.py", line 145, in <module>
+    ck('true least-period necessary geometry has 2e full dates not e',sum(E>=3 for E in es)==(e if MUT=='quarter' else 2*e))
+  File "/workspace/scratch/cc682add259f/neumann_20270101/native_noncommon/hard/verify_joint_flight_fronts.py", line 9, in ck
+    if not test:raise ArithmeticError(key)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: true least-period necessary geometry has 2e full dates not e

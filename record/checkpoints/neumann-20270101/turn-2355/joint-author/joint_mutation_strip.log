@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/cc682add259f/neumann_20270101/native_noncommon/hard/verify_joint_flight_fronts.py", line 94, in <module>
+    ck('centered winding has bounded stable width, free-length unstable extent',abs(b)<1.001 and abs(a)<1.001*lam**(m-l))
+  File "/workspace/scratch/cc682add259f/neumann_20270101/native_noncommon/hard/verify_joint_flight_fronts.py", line 9, in ck
+    if not test:raise ArithmeticError(key)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: centered winding has bounded stable width, free-length unstable extent

@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/cc682add259f/cold_reflection_jan1/verify_resonance_depth_last_phase.py", line 82, in <module>
+    if '--bad-atom' in sys.argv:ck('deliberately_false_shallow_pole_direction',Q(5,41)==Q(36,41))
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/cc682add259f/cold_reflection_jan1/verify_resonance_depth_last_phase.py", line 12, in ck
+    if not bool(y):raise RuntimeError(k)
+                   ^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: deliberately_false_shallow_pole_direction
