@@ -1,0 +1,63 @@
+# Sparse exact physical guiding aperture marks and local corrected-root chronology (translation interaction localization)
+
+**Candidate scope.** Pure guiding Weyl/positive AW aperture insertions are actual physical matrix operators, unlike scalar multiplication marks. The maintained higher corrected lift matches arbitrary chronological pure-guiding words (vacuum identities through degree five), and single translated-root Weyl graph is exact. We show how to decouple many well-separated magnetic translations into local scalar markers with a *signed* Wiener error rather than full absolute root pressure. All short/repeat marks remain in the exact physical soft aperture determinant. The missing bridge is full identification of chosen geometric excess-profile coefficients inside that marked primitive expansion and all-mark short interactions; no full first-return identity of literal classical flights assumed.
+
+## 1. Exact graph with many guiding translations
+
+Fix m≤BN and chronological pure guiding Weyl insertions at dates T={t_i}, integer labels d_i, |d_i|≤√N log N. Write v_i=Jd_i/N, with sign chosen to match maintained magnetic convention G_v u(x)=exp(−iπNσ(x,v)) u(x+v). At output seam after F the translated classical map subtracts v_i; use signed v consistently. Every mark is pure guiding identity on transverse/vertical variables (TRACE766 / full translated root Weyl sewing). The exact regularized graph trace proof of TRACE765 G applies to the whole finite product with these magnetic translations: they preserve the prequantum connection and have identity derivative, vertical transfer is unchanged at a seam, and closing graph is the actual composition of F and prescribed translations, all endomorphisms for integer grid shifts. The associated periodic roots are solutions on lifts
+
+    x_{t+1}=F(x_t)−v_t,  x_m=x_0+ℓ,
+
+with v_t=0 off T. Since derivative of F is unchanged by translation and the uniform near-bare cone persists, roots are indexed by the same finite lattice quotient as the original fixed roots, via the usual exact anchored difference contraction. At fixed N and marks, all line/vertical holonomies remain exact; no approximation of a physical Weyl phase. The higher corrected lift has all-time pure guiding vacuum connected-return estimates through degree five, hence physical chronological trace comparison O(N m h³)+O(Nρ^m) uniformly for contractions inserted at all dates (extend the same finite-word central polarization to any number of central factors; each connected interval remains bounded via inner contraction). For m≫√N this is O(N^-1). At short m use the exact alternating short-clock supertrace if needed; not needed in proportional-band use here.
+
+## 2. Cyclic Green localization in independent-date Wiener algebra
+
+Let x_t^0 be an original true periodic reference. Write F(x)=Lx+g(x) on the lift, g fixed analytic periodic and exceptionally small. Corrections y_t with same winding obey
+
+    y_(t+1)−L y_t = −v_t + g(x_t^0+y_t)−g(x_t^0),
+    y_m=y_0.
+
+The inverse cyclic Green kernel G_(t-s) in real eigen-coordinates has uniform exponential decay in cyclic distance (sum of forward stable and backward unstable geometric series). Extend x_t^0 to independent torus variables X_t and solve the same equation in the ordinary Wiener algebra on m copies of the physical torus with norm weighted by exp(ρ Σ|k_t|_1), ρ in a sufficiently small fixed interval. Because g analytic on fixed strip and its derivative Fourier moments extremely small, map y→G*(−v+g(X+y)−g(X)) contracts uniformly on a small ball of max per-date Wiener norms; Fourier composition via exponential power series and algebra norm exact. This proof uses only ||G||_ℓ1 uniform and the actual small kick bounds. For ν=max|v_t|≤C log N/√N, unique solution analytic in the finite real v array on a fixed sup-neighborhood. Differentiate the contraction: linear inverse of I−G diag Dg(X+y) is a convergent Neumann series in an exponentially weighted cyclic matrix norm, so its entries have Wiener norm ≤Ce^−c dist(t,s). Second and higher derivatives are sums of exponentially localized trees by repeated derivative of g, with the same weighted algebra bounds. In particular
+
+    ||∂_(v_s)y_t||_ρ≤Ce^−c dist(t,s),
+    ||∂_(v_s)∂_(v_r)y_t||_ρ≤C e^−c[minimal cyclic tree length(t,s,r)]. (1)
+
+One may weaken c at each fixed derivative; constants uniform m,N. The pointwise reference and all array values on the small complex strip agree by uniqueness. This is precisely an independent-variable analytic extension of the *correction*, not a claim that arbitrary X arrays are genuine trajectories.
+
+## 3. Exact stationary translation derivative, sparse interaction estimate
+
+Use normalized prequantum connection form α(x)=½σ(x,dx) on the cover, with the sign calibrated to the known single G_v magnetic phase. For a connection-preserving F lift its generating endpoint differential is dS_F=F^*α−α (or simultaneous sign reverse if using inverse action convention). Translation y→y−v has generating scalar S_T(y,v)=−½σ(v,y), whose d_y is precisely T^*α−α. Differentiate the exact stationary cyclic lifted phase of the translated root with respect to v. Because y=F x_t and x_(t+1)=y−v_t, the variation of S_F + S_T equals
+
+    α(x_(t+1))(dx_(t+1))−α(x_t)(dx_t)
+                      +σ(x_(t+1)+v_t/2,dv_t).
+
+The first two terms telescope over the lifted orbit; the winding-deck closure phase cancels the last endpoint connection difference exactly (integer winding fixed). Thus only the seam midpoint term remains. Overall sign calibrated by the explicitly known G_v convention; extracting the linear phase gives e(d_t·x_{t+1}^0) or its prescribed conjugate as in single translated-root theorem. The remainder is an integral of y_(t+1)+v_t/2, periodic in X, no unbounded coordinate factor. It therefore has exact independent-date analytic Wiener extension from (1). For s≠t the mixed second derivative of the phase is bounded by Ce^−c dist(s,t) in this algebra, since the −v_t/2 derivative contributes only diagonal. Integrating the multivariate second derivative (successive insertion of marks) yields
+
+    ||S(v)−S(0)−Σ_t[S(v_t single)−S(0)]||_ρ
+              ≤ C Σ_(s<t, s,t∈T) |v_s||v_t| e^−c dist(s,t). (2)
+
+All winding phases remain those calibrated actual branch; the difference cancels any linear branch gauge. No bare quadratic phase substituted for nonlinear action. If cyclic nearest mark separation ≥d_*, (2) is exponentially small times k²(max v)², k=|T|.
+
+The corrected amplitude is likewise localized. The unstable slope recursion is uniformly contracting in its vertical slope coordinate, and the actual corrected vertical system R of TRACE765 is a fixed analytic contraction (higher corrected analogue has same uniform margin). Feed it the shifted arrays X_t+y_t; vertical translation marks do not alter this fibre. Implicit cyclic graph solutions and their first/second derivatives inherit the exponentially weighted convolution/tree bounds (1) by the same Neumann argument; finite scalar correction and unstable half-Jacobian log per step are analytic functions of these arrays. The total log amplitude is sum of these local log contributions plus contracting vertical determinant correction. A mixed derivative sum over t of the localized tree estimates is ≤C e^−c' dist(s,r), after weakening c to absorb the linear number of intermediate dates and geometric tails. The vertical cyclic determinant is log of I minus exponentially-small derivative product, with derivatives similarly localized (or may be kept; its mixed error exp(−c m)). Thus (2) holds also for log amplitude with N replaced by a fixed constant for phase-free weights. At fixed correct branch, logarithms choose the analytic near-origin ratio to its nonzero classical half-density. This step uses actual corrected scalar feedback, not arbitrary independently chosen phase increments.
+
+It follows that the exact translated/marked root product relative to the original corrected root coefficient factors into product of the exact **single-date translated** response functions, with an exponential Wiener error:
+
+    β^corr_(v array) = β^corr_0 · Π_(t∈T) [e(d_t·X_(t+1)) R_t(d_t;X)] · (1+Err),
+    ||Err||_ρ≤ exp(−c d_*+O(log N+log k)),
+    ||R_t||_ρ≤ exp(C N|v_t|²+C|v_t|+O(e^−cm)).             (3)
+
+Here X are the actual reference date arrays at evaluation; scalar local response R_t may depend on the full array (but decays exponentially off t by Green estimates). Replacing its coefficients outside a centered window J≪d_* by any fixed continuation incurs exp(−c J+O(N|v|²)), so it may be treated as an endpoint-local observation for long-flight geometric gluing. A single-date response in the infinite chronology is well-defined by the same contraction and limit; at fixed physical root date it depends only on the actual point and its deterministic forward/back orbit (with the stated localized approximation). It need not be real or positive. Its local chirp is of order h|d|², must NOT be dropped blindly if many marks are present.
+
+## 4. Signed summation, not an absolute root estimate; physical aperture expansion
+
+For ordinary anti-Wick positive aperture E=AW(g) with smooth broad Gaussian g at Δ=R√h, its guiding Weyl Fourier series has ℓ¹ O(1) (per local chart, uniform N), Gaussian tail beyond |d|≤√N log N superpolynomial in N. Truncate on the **physical** guiding matrix first, where exact operator-word telescoping on contractions gives arbitrarily small inverse-power trace error for m≤BN (and same finite count of sparse marks; if summing exponentially many mark schedules use exact scalar coefficient bounds or keep formal count, do not multiply a merely superpoly tail by that count). Alternatively choose finite trigonometric-polynomial soft apertures at the outset and preserve positivity by square construction; then there is no tail truncation error at all. The sparse shift argument (3) is for that finite actual mark family. For arbitrary fixed sparse mark record (dates, chart labels), Fourier expand its guiding insertions and apply (3). Use shrinking analytic word weight ρ_N=√h R^α with 0<α<1, so ρ_N/√h→∞ and allowed actual marked corrected character bound TRACE1541 applies to arbitrary independent-date Wiener marks. Extract explicit linear e(d·X) into the same Wiener weight; per retained label cost exp[O(ρ_N|d|+h|d|²)] ≤exp(O(log²N+R^α logN)). With k≤N/d_*=O(N^1/3) and separation d_*≫√N, total error after signed root summation is
+
+    C N exp(−c d_*+O(k[log²N+R^α logN])),                 (4)
+
+by the exact marked W6 corrected trace cap, not by multiplying a root absolute mass exp(Hm/2). Polynomial chart/date/label entropy exp(O(k logN)) may be included in this error. The same holds if a bounded compatible deck character is retained. The corrected physical trace comparison error O(N^-1) from the higher lift is valid per full actual guiding word, but must NOT be freely multiplied over exponentially many records; to sum records use the full bounded physical operator/automaton comparison or retain a fixed coefficient family with tested operator norms. This is the remaining normalization issue for connecting whole selected profile families, rather than one sparse record, to literal U.
+
+Thus an exact sparse chronological physical guiding word has, at corrected-root level and exponentially small signed interaction error, a product of determinate local complex markers
+
+    χ̃_(N,c)(x)=Σ_d Ê_c(d) · e(d·x) R_∞(d;x),              (5)
+
+with actual self-response retained. This is the precise marker that a geometric open-flight gluing would need to use, not the naive positive classical g and not an independent random phase. Its scale broad Δ≫√h makes each retained self-response a small chirp for typical Fourier labels; to use positivity/phase sign one still needs localized relative bounds on (5), not only Wiener absolute norm. The exact soft physical determinant D_{(I−λE)U} expands in all chronological mark records (each mark factor −λ E). Sparse d*-separated records are a legitimate subset; all short, repeated and overlapping records are included in exact physical Schur return determinant and its Hardy cap (spectral peer). This supplies a potential bridge across distinct excess profiles; it DOES NOT yet identify the complete long-flight primitive ratio subset including arbitrary spectators with a specific sparse record coefficient, because mark choices on repeated primitive factors and all numerator/denominator expansions must be tracked. Also sparse recorded marks do not impose absence of other chart visits; exact first-return Q powers include all unrecorded complement interactions. These are explicit remaining issues, not resolved by (3) alone.
