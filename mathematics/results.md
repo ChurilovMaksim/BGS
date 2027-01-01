@@ -2167,7 +2167,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2594 registered claims: 2523 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2614 registered claims: 2543 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -2334,7 +2334,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (2484 claims)
+### TRACE family (2504 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -4822,5 +4822,25 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2655` | **PROVED** | Native linear cut-readout and adaptive recorded entropy against delayed quantum side information |
 | `BGS-TRACE-2656` | **PROVED** | True signed Wilson curvature cannot admit monotone or sharply locked pair records |
 | `BGS-TRACE-2657` | **PROVED** | Occupied native curvature pair-sum branching versus vertical branching |
+| `BGS-TRACE-2658` | **PROVED** | Full true ordinary one-step deterministic-source spectral heat above the sharp exponential pressure |
+| `BGS-TRACE-2659` | **PROVED** | Genuine complete moving Gaussian trace experiment at exact critical pressure |
+| `BGS-TRACE-2660` | **PROVED** | Critical cap-one hidden common-angle obstruction with genuine simple deterministic spectra and fixed-degree limits zero |
+| `BGS-TRACE-2661` | **PROVED** | Sharp common-angle Gaussian pressure transition, uniform tail invisibility and mutually nonsingular strict subcritical caps |
+| `BGS-TRACE-2662` | **PROVED** | Exact principal-clock likelihood and all-age entropy/Fisher thermodynamic profile |
+| `BGS-TRACE-2663` | **PROVED** | Full paired true heated-law testing and clock-relative entropy geometry |
+| `BGS-TRACE-2664` | **PROVED** | Universal fastest achievable full global heat mixing after common rotation |
+| `BGS-TRACE-2665` | **PROVED** | Actual native level-one true heat separability through critical unknown common phase |
+| `BGS-TRACE-2666` | **PROVED** | Exact full heat separation horizon from original secular analytic normality radius for arbitrary deterministic spectrum families |
+| `BGS-TRACE-2667` | **PROVED** | Native enhanced dephased rank at N^-0.9 and sparse common-Weyl gauges mean-amplitude escape |
+| `BGS-TRACE-2668` | **PROVED** | Quenched native sparse relative integer-lift controlled escape in squared mean-stage norm |
+| `BGS-TRACE-2669` | **PROVED** | Exponentially rare actual extensive relative-deck histories and temporal coherence information price |
+| `BGS-TRACE-2670` | **PROVED** | Extensive actual near-horizontal frame forces genuine low-dimensional tangent and approximately adjoint-invariant curvature space |
+| `BGS-TRACE-2671` | **PROVED** | Physical low-Kraus rank nearly covariant bistochastic channel inverse with one Hermitian repair |
+| `BGS-TRACE-2672` | **PROVED** | Actual Stinespring curvature code and Bott balance |
+| `BGS-TRACE-2673` | **PROVED** | Actual survivor tangent excludes all unital associative physical algebra plateaux |
+| `BGS-TRACE-2674` | **PROVED** | Actual survivor tangent excludes all unital real Jordan plateaux |
+| `BGS-TRACE-2675` | **PROVED** | All-base single true winding high-precision native one-design |
+| `BGS-TRACE-2676` | **PROVED** | Native long-winding near Ward rare curvature and frozen-base uniform current gap |
+| `BGS-TRACE-2677` | **PROVED** | Complementary connected genuine logical tomography with reference and rare response |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

@@ -411,6 +411,7 @@ def audit_recent_frontier(claims: dict[str, dict]) -> None:
     recovered_holonomy_2630_numbers = None
     hilbert_rate_2634_numbers = None
     hilbert_heat_2640_numbers = None
+    hilbert_recovered_2658_numbers = None
     neumann_aperture_2565_numbers = None
     groth_fixed_echo_heat_numbers = None
     groth_retrospective_numbers = None
@@ -1028,6 +1029,12 @@ def audit_recent_frontier(claims: dict[str, dict]) -> None:
                 hilbert_heat_2640_numbers=winding_w6_anchors(ROOT,'manuscript/unified_sections/hilbert_rate_distortion_erasure_2634_2639.tex','manuscript/unified_sections/hilbert_global_heat_current_lie_2640_2657.tex')
             if 'manuscript/unified_sections/hilbert_global_heat_current_lie_2640_2657.tex' not in row['manuscript'] or i not in hilbert_heat_2640_numbers:
                 fail(f'{cid}: Hilbert global heat and current chapter lacks its own inline anchor')
+            continue
+        if 2658 <= i <= 2677:
+            if hilbert_recovered_2658_numbers is None:
+                hilbert_recovered_2658_numbers=winding_w6_anchors(ROOT,'manuscript/unified_sections/hilbert_global_heat_current_lie_2640_2657.tex','manuscript/unified_sections/grothendieck_recovered_hilbert_2658_2677.tex')
+            if 'manuscript/unified_sections/grothendieck_recovered_hilbert_2658_2677.tex' not in row['manuscript'] or i not in hilbert_recovered_2658_numbers:
+                fail(f'{cid}: reconstructed Hilbert relay chapter lacks its own inline anchor')
             continue
         if i >= FRONTIER_START and (FRONTIER_TEX not in row["manuscript"] or i not in numbers):
             fail(f"{cid}: proved recent frontier claim lacks an inline manuscript anchor")

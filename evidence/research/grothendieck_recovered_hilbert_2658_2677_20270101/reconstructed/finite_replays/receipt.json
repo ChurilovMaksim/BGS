@@ -1,0 +1,556 @@
+{
+  "scope": "Fresh local finite replays of immutable raw scripts; no asymptotic proof, normalized environment BLAS=1",
+  "python": "Python 3.12.16",
+  "records": [
+    {
+      "source": "record/checkpoints/hilbert-20270101/turn-0505/signed/verify_native_pressure_fock_heat.py",
+      "sha256": "44c09bb6d7a6a04f91023f9e05925f3a7b2d2be7228374ccf65cd83650aadb8f",
+      "expected": "record/checkpoints/hilbert-20270101/turn-0505/signed/native_pressure_fock_heat_replay.json",
+      "expected_sha256": "b7ce142e7d1d4ddd5ef4e9a0b0c730d4f18cebb7985cf3e05145e6a2f08835b2",
+      "actual": "new_audits/finite_replays/verify_native_pressure_fock_heat.actual.json",
+      "actual_sha256": "b7ce142e7d1d4ddd5ef4e9a0b0c730d4f18cebb7985cf3e05145e6a2f08835b2",
+      "exit": 0,
+      "stderr": "new_audits/finite_replays/verify_native_pressure_fock_heat.stderr",
+      "byte_exact": true,
+      "semantic_json_equal": true,
+      "optimizer": [
+        {
+          "flag": "-O",
+          "exit": 1,
+          "stderr_sha256": "9011e36d44bd8224b5aedab174d24d12f8ee052a05aaab24a9ee114c9685339b"
+        },
+        {
+          "flag": "-OO",
+          "exit": 1,
+          "stderr_sha256": "9011e36d44bd8224b5aedab174d24d12f8ee052a05aaab24a9ee114c9685339b"
+        }
+      ],
+      "seconds": 1.926
+    },
+    {
+      "source": "record/checkpoints/hilbert-20270101/turn-0518/fundamental/verify_critical_pressure_moving_experiment.py",
+      "sha256": "b5b55f739449ce42d22357957914c595c6eb5c6d22e5cd916200f0ca2a4f25e9",
+      "expected": "record/checkpoints/hilbert-20270101/turn-0518/fundamental/critical_pressure_moving_replay.json",
+      "expected_sha256": "048a2394b9cb5e9f069b888982bdc83f93127bf471f178ae9228c9f240bcc09a",
+      "actual": "new_audits/finite_replays/verify_critical_pressure_moving_experiment.actual.json",
+      "actual_sha256": "048a2394b9cb5e9f069b888982bdc83f93127bf471f178ae9228c9f240bcc09a",
+      "exit": 0,
+      "stderr": "new_audits/finite_replays/verify_critical_pressure_moving_experiment.stderr",
+      "byte_exact": true,
+      "semantic_json_equal": true,
+      "optimizer": [
+        {
+          "flag": "-O",
+          "exit": 1,
+          "stderr_sha256": "39a2f9e65b9b04dec9063b109f3466e80927f1172f1843ab4cc64ce22f4ae264"
+        },
+        {
+          "flag": "-OO",
+          "exit": 1,
+          "stderr_sha256": "39a2f9e65b9b04dec9063b109f3466e80927f1172f1843ab4cc64ce22f4ae264"
+        }
+      ],
+      "seconds": 1.066
+    },
+    {
+      "source": "record/checkpoints/hilbert-20270101/turn-0518/signed/audits/verify_critical_bernstein_column_endpoint.py",
+      "sha256": "fa207a2cf9fddfeff10ccc263b54114a5583759c3c40716ac7945eaed387bc1a",
+      "expected": "record/checkpoints/hilbert-20270101/turn-0518/signed/audits/critical_bernstein_column_endpoint_replay.json",
+      "expected_sha256": "42b258dfee2cfaa07cbf3a99402230f4c3a96d697819cfa43df59ef6fef6a33d",
+      "actual": "new_audits/finite_replays/verify_critical_bernstein_column_endpoint.actual.json",
+      "actual_sha256": "42b258dfee2cfaa07cbf3a99402230f4c3a96d697819cfa43df59ef6fef6a33d",
+      "exit": 0,
+      "stderr": "new_audits/finite_replays/verify_critical_bernstein_column_endpoint.stderr",
+      "byte_exact": true,
+      "semantic_json_equal": true,
+      "optimizer": [
+        {
+          "flag": "-O",
+          "exit": 1,
+          "stderr_sha256": "eb70cce9587a54ac684fb0afb21cc105a8f66d18ba86bd4b2cc54cdb8642770b"
+        },
+        {
+          "flag": "-OO",
+          "exit": 1,
+          "stderr_sha256": "eb70cce9587a54ac684fb0afb21cc105a8f66d18ba86bd4b2cc54cdb8642770b"
+        }
+      ],
+      "seconds": 3.444
+    },
+    {
+      "source": "record/checkpoints/hilbert-20270101/turn-0508/fundamental/verify_critical_pressure_hidden_phase.py",
+      "sha256": "8382d54c5107e280e02f2c4d1487335b986ca46ba28033a866c26f906b6f9bba",
+      "expected": "record/checkpoints/hilbert-20270101/turn-0508/fundamental/critical_pressure_hidden_phase_replay.json",
+      "expected_sha256": "b233412979d2afb46033fc9e0ab5c1c3c6ac313bdbc12d3138630aa6276e5917",
+      "actual": "new_audits/finite_replays/verify_critical_pressure_hidden_phase.actual.json",
+      "actual_sha256": "b233412979d2afb46033fc9e0ab5c1c3c6ac313bdbc12d3138630aa6276e5917",
+      "exit": 0,
+      "stderr": "new_audits/finite_replays/verify_critical_pressure_hidden_phase.stderr",
+      "byte_exact": true,
+      "semantic_json_equal": true,
+      "optimizer": [
+        {
+          "flag": "-O",
+          "exit": 1,
+          "stderr_sha256": "be7e696a22e1e4a1964d29c1dfc53b3a873fae12f12e3c854bf6e2fdc424604e"
+        },
+        {
+          "flag": "-OO",
+          "exit": 1,
+          "stderr_sha256": "be7e696a22e1e4a1964d29c1dfc53b3a873fae12f12e3c854bf6e2fdc424604e"
+        }
+      ],
+      "seconds": 2.957
+    },
+    {
+      "source": "record/checkpoints/hilbert-20270101/turn-0508/signed/audits/independent_critical_trace_envelope_endpoint.py",
+      "sha256": "930cb1a2a7b2445d7f259022ec8d578efe10b9417588d9fd1cdc4dac6d023187",
+      "expected": "record/checkpoints/hilbert-20270101/turn-0508/signed/audits/independent_critical_trace_envelope_endpoint.json",
+      "expected_sha256": "ff9acad41bfd0be9f4842c4249fc1330ec531dd393f9e957cd2ab1d7e1641745",
+      "actual": "new_audits/finite_replays/independent_critical_trace_envelope_endpoint.actual.json",
+      "actual_sha256": "ff9acad41bfd0be9f4842c4249fc1330ec531dd393f9e957cd2ab1d7e1641745",
+      "exit": 0,
+      "stderr": "new_audits/finite_replays/independent_critical_trace_envelope_endpoint.stderr",
+      "byte_exact": true,
+      "semantic_json_equal": true,
+      "optimizer": [
+        {
+          "flag": "-O",
+          "exit": 1,
+          "stderr_sha256": "9baa3e83688fe33bb18265d0794552c209c6618a19bf2443414f0182ef708dd5"
+        },
+        {
+          "flag": "-OO",
+          "exit": 1,
+          "stderr_sha256": "9baa3e83688fe33bb18265d0794552c209c6618a19bf2443414f0182ef708dd5"
+        }
+      ],
+      "seconds": 3.58
+    },
+    {
+      "source": "record/checkpoints/hilbert-20270101/turn-0513/root/verify_common_phase_gaussian_pressure.py",
+      "sha256": "09cfd9fb7b696d7ea9060f7d7fca44b6c695954764f455f390f8313d3c0737a4",
+      "expected": "record/checkpoints/hilbert-20270101/turn-0513/root/common_phase_gaussian_pressure_replay.json",
+      "expected_sha256": "ea5195db4347ba77046c3c3e78444ba98c61790a9cb1f9d60eecf0a047d51f2b",
+      "actual": "new_audits/finite_replays/verify_common_phase_gaussian_pressure.actual.json",
+      "actual_sha256": "ea5195db4347ba77046c3c3e78444ba98c61790a9cb1f9d60eecf0a047d51f2b",
+      "exit": 0,
+      "stderr": "new_audits/finite_replays/verify_common_phase_gaussian_pressure.stderr",
+      "byte_exact": true,
+      "semantic_json_equal": true,
+      "optimizer": [
+        {
+          "flag": "-O",
+          "exit": 1,
+          "stderr_sha256": "0b6b91b7481a4951ec142308668c70b1829a4a912f0b3b7eeec157963a643f5c"
+        },
+        {
+          "flag": "-OO",
+          "exit": 1,
+          "stderr_sha256": "0b6b91b7481a4951ec142308668c70b1829a4a912f0b3b7eeec157963a643f5c"
+        }
+      ],
+      "seconds": 1.763
+    },
+    {
+      "source": "record/checkpoints/hilbert-20270101/turn-0508/fundamental/verify_principal_clock_thermodynamic_entropy.py",
+      "sha256": "debe3c5c5cf64329efbb8e3a44770c0ae76b0a37d0cf463fc63c56ba7a6be81a",
+      "expected": "record/checkpoints/hilbert-20270101/turn-0508/fundamental/principal_clock_thermodynamic_replay.json",
+      "expected_sha256": "90632de8453f333fd37d83ffb07b0af71b84c1987c69818929c1ec1fea71eb71",
+      "actual": "new_audits/finite_replays/verify_principal_clock_thermodynamic_entropy.actual.json",
+      "actual_sha256": "90632de8453f333fd37d83ffb07b0af71b84c1987c69818929c1ec1fea71eb71",
+      "exit": 0,
+      "stderr": "new_audits/finite_replays/verify_principal_clock_thermodynamic_entropy.stderr",
+      "byte_exact": true,
+      "semantic_json_equal": true,
+      "optimizer": [
+        {
+          "flag": "-O",
+          "exit": 1,
+          "stderr_sha256": "d428f772c4f29d052c7c60769e383810c4cce9bf82b31f9b3350c596369edd26"
+        },
+        {
+          "flag": "-OO",
+          "exit": 1,
+          "stderr_sha256": "d428f772c4f29d052c7c60769e383810c4cce9bf82b31f9b3350c596369edd26"
+        }
+      ],
+      "seconds": 7.898
+    },
+    {
+      "source": "record/checkpoints/hilbert-20270101/turn-0508/signed/audits/independent_principal_clock_thermo.py",
+      "sha256": "57b34493c1427e640f9c7cb46bb91d8b09d5a639448d39e89509bd4ac1c674c9",
+      "expected": "record/checkpoints/hilbert-20270101/turn-0508/signed/audits/independent_principal_clock_thermo.json",
+      "expected_sha256": "bad08a01ecd9c8f42046b62fe5434e6bdf741b0b0502991c295db88eff15a0ff",
+      "actual": "new_audits/finite_replays/independent_principal_clock_thermo.actual.json",
+      "actual_sha256": "bad08a01ecd9c8f42046b62fe5434e6bdf741b0b0502991c295db88eff15a0ff",
+      "exit": 0,
+      "stderr": "new_audits/finite_replays/independent_principal_clock_thermo.stderr",
+      "byte_exact": true,
+      "semantic_json_equal": true,
+      "optimizer": [
+        {
+          "flag": "-O",
+          "exit": 1,
+          "stderr_sha256": "0f503658a00478ef1b3359e8fa0f726103d619265b58a8a3868a33c1af6d0eac"
+        },
+        {
+          "flag": "-OO",
+          "exit": 1,
+          "stderr_sha256": "0f503658a00478ef1b3359e8fa0f726103d619265b58a8a3868a33c1af6d0eac"
+        }
+      ],
+      "seconds": 3.137
+    },
+    {
+      "source": "record/checkpoints/hilbert-20270101/turn-0508/signed/verify_native_pair_and_fastest_rotated_mixing.py",
+      "sha256": "8924bfe5a872088fe3fbccf140ec91b2142857230d50081b8f60d3a24ab04a75",
+      "expected": "record/checkpoints/hilbert-20270101/turn-0508/signed/native_pair_and_fastest_rotated_mixing.json",
+      "expected_sha256": "26e5781d4388b2fff7e3a074296494c635928b814bfc6d58643c05ae57aa9080",
+      "actual": "new_audits/finite_replays/verify_native_pair_and_fastest_rotated_mixing.actual.json",
+      "actual_sha256": "26e5781d4388b2fff7e3a074296494c635928b814bfc6d58643c05ae57aa9080",
+      "exit": 0,
+      "stderr": "new_audits/finite_replays/verify_native_pair_and_fastest_rotated_mixing.stderr",
+      "byte_exact": true,
+      "semantic_json_equal": true,
+      "optimizer": [
+        {
+          "flag": "-O",
+          "exit": 1,
+          "stderr_sha256": "d7f7982b65081183a8f280d8a83130a6c225dd811bde5f1fa0c3a1d5eac887e4"
+        },
+        {
+          "flag": "-OO",
+          "exit": 1,
+          "stderr_sha256": "d7f7982b65081183a8f280d8a83130a6c225dd811bde5f1fa0c3a1d5eac887e4"
+        }
+      ],
+      "seconds": 1.676
+    },
+    {
+      "source": "record/checkpoints/hilbert-20270101/turn-0513/fundamental/peer/verify_paired_testing_and_optimal_heat.py",
+      "sha256": "6b5955feb773832a4b646e8ae84210f9d3f6875def855a8f311e38a15776cc7a",
+      "expected": "record/checkpoints/hilbert-20270101/turn-0513/fundamental/peer/paired_testing_and_optimal_heat_replay.json",
+      "expected_sha256": "136e8c57ae60988cc050beda37f86aff6ca4a737969e8e2ec79977d83458a7bf",
+      "actual": "new_audits/finite_replays/verify_paired_testing_and_optimal_heat.actual.json",
+      "actual_sha256": "136e8c57ae60988cc050beda37f86aff6ca4a737969e8e2ec79977d83458a7bf",
+      "exit": 0,
+      "stderr": "new_audits/finite_replays/verify_paired_testing_and_optimal_heat.stderr",
+      "byte_exact": true,
+      "semantic_json_equal": true,
+      "optimizer": [
+        {
+          "flag": "-O",
+          "exit": 1,
+          "stderr_sha256": "cc4527ff86e7f30af867b27749173d8a79198d6e4c2a74e4cf2e7776bee3f2c2"
+        },
+        {
+          "flag": "-OO",
+          "exit": 1,
+          "stderr_sha256": "cc4527ff86e7f30af867b27749173d8a79198d6e4c2a74e4cf2e7776bee3f2c2"
+        }
+      ],
+      "seconds": 9.877
+    },
+    {
+      "source": "record/checkpoints/hilbert-20270101/turn-0525/signed/verify_native_level_one_and_secular_heat_horizon.py",
+      "sha256": "215e9356cb121a7b1a349337573a43b103607c9d84a732310f40a2e4066c4454",
+      "expected": "record/checkpoints/hilbert-20270101/turn-0525/signed/native_level_one_and_secular_heat_horizon_replay.json",
+      "expected_sha256": "b4f7f2678ccbc54be0f924a7b483ffd5539972850ab9b6af0e0cd72179a0e131",
+      "actual": "new_audits/finite_replays/verify_native_level_one_and_secular_heat_horizon.actual.json",
+      "actual_sha256": "b4f7f2678ccbc54be0f924a7b483ffd5539972850ab9b6af0e0cd72179a0e131",
+      "exit": 0,
+      "stderr": "new_audits/finite_replays/verify_native_level_one_and_secular_heat_horizon.stderr",
+      "byte_exact": true,
+      "semantic_json_equal": true,
+      "optimizer": [
+        {
+          "flag": "-O",
+          "exit": 1,
+          "stderr_sha256": "d0e55b7b3ae4855991d1b7b2a2755f6f5fa3602f4f4ad1502be6b9637d43eaba"
+        },
+        {
+          "flag": "-OO",
+          "exit": 1,
+          "stderr_sha256": "d0e55b7b3ae4855991d1b7b2a2755f6f5fa3602f4f4ad1502be6b9637d43eaba"
+        }
+      ],
+      "seconds": 6.266
+    },
+    {
+      "source": "record/checkpoints/hilbert-20270101/turn-0525/fundamental/peer/verify_native_level_one_and_pressure_horizon.py",
+      "sha256": "97241e66e63a5a7fa3003ad63b37d5dcd00404faabaff746e0232efef39f1639",
+      "expected": "record/checkpoints/hilbert-20270101/turn-0525/fundamental/peer/native_level_one_and_pressure_horizon_replay.json",
+      "expected_sha256": "46530c3321057d0d622b2206a98cf22c2982b17e8da51953846d26d09b3d79be",
+      "actual": "new_audits/finite_replays/verify_native_level_one_and_pressure_horizon.actual.json",
+      "actual_sha256": "46530c3321057d0d622b2206a98cf22c2982b17e8da51953846d26d09b3d79be",
+      "exit": 0,
+      "stderr": "new_audits/finite_replays/verify_native_level_one_and_pressure_horizon.stderr",
+      "byte_exact": true,
+      "semantic_json_equal": true,
+      "optimizer": [
+        {
+          "flag": "-O",
+          "exit": 1,
+          "stderr_sha256": "917e55984922b81d433bd3d8049adbe5db920467192feb9be4cfe86e3d343ab0"
+        },
+        {
+          "flag": "-OO",
+          "exit": 1,
+          "stderr_sha256": "917e55984922b81d433bd3d8049adbe5db920467192feb9be4cfe86e3d343ab0"
+        }
+      ],
+      "seconds": 2.287
+    },
+    {
+      "source": "record/checkpoints/hilbert-20270101/turn-0513/spectral/verify_sparse_deck_and_nonassociative.py",
+      "sha256": "41e9653a19454e9f831c9d31c620f1aefbb613ba343fc1c98756dd2aee5577c3",
+      "expected": "record/checkpoints/hilbert-20270101/turn-0513/spectral/sparse_deck_and_nonassociative_finite.json",
+      "expected_sha256": "d84046a7a0c5019527b01f6a46a9f5dd49092e557e460491c57c6b2b9ba167fa",
+      "actual": "new_audits/finite_replays/verify_sparse_deck_and_nonassociative.actual.json",
+      "actual_sha256": "d84046a7a0c5019527b01f6a46a9f5dd49092e557e460491c57c6b2b9ba167fa",
+      "exit": 0,
+      "stderr": "new_audits/finite_replays/verify_sparse_deck_and_nonassociative.stderr",
+      "byte_exact": true,
+      "semantic_json_equal": true,
+      "optimizer": [
+        {
+          "flag": "-O",
+          "exit": 1,
+          "stderr_sha256": "37dc237926652295153775a2c9d9b3e817449c11a13a2b05cbffec28d2ac8979"
+        },
+        {
+          "flag": "-OO",
+          "exit": 1,
+          "stderr_sha256": "37dc237926652295153775a2c9d9b3e817449c11a13a2b05cbffec28d2ac8979"
+        }
+      ],
+      "seconds": 0.578
+    },
+    {
+      "source": "record/checkpoints/hilbert-20270101/turn-0513/audit/verify_sparse_common_gauge_independent.py",
+      "sha256": "eb0583695554736c338cf6bc0aca6aef136147e130d8faf123bce8b978d9f25c",
+      "expected": "record/checkpoints/hilbert-20270101/turn-0513/audit/sparse_common_gauge_independent_replay.json",
+      "expected_sha256": "8bc042d91c01775c8aad986c0c9a6752f38da9426edb3111033531ca518d684b",
+      "actual": "new_audits/finite_replays/verify_sparse_common_gauge_independent.actual.json",
+      "actual_sha256": "8bc042d91c01775c8aad986c0c9a6752f38da9426edb3111033531ca518d684b",
+      "exit": 0,
+      "stderr": "new_audits/finite_replays/verify_sparse_common_gauge_independent.stderr",
+      "byte_exact": true,
+      "semantic_json_equal": true,
+      "optimizer": [
+        {
+          "flag": "-O",
+          "exit": 1,
+          "stderr_sha256": "c52de0d4b980a9dc66b815d0a1403f59b33e65708b2763f99c5cfc8bf355605f"
+        },
+        {
+          "flag": "-OO",
+          "exit": 1,
+          "stderr_sha256": "c52de0d4b980a9dc66b815d0a1403f59b33e65708b2763f99c5cfc8bf355605f"
+        }
+      ],
+      "seconds": 3.915
+    },
+    {
+      "source": "record/checkpoints/hilbert-20270101/turn-0508/spectral/verify_additive_inverse_stinespring.py",
+      "sha256": "abda77f90627060e8ae5ab694ff3ec1397a67e427235164a88aeaf4372513770",
+      "expected": "record/checkpoints/hilbert-20270101/turn-0508/spectral/additive_inverse_stinespring_finite.json",
+      "expected_sha256": "e4a4879b4efff1b61ddfccbe0b8406006a4567aabdda9f88d6dc8b5c91a08a44",
+      "actual": "new_audits/finite_replays/verify_additive_inverse_stinespring.actual.json",
+      "actual_sha256": "e4a4879b4efff1b61ddfccbe0b8406006a4567aabdda9f88d6dc8b5c91a08a44",
+      "exit": 0,
+      "stderr": "new_audits/finite_replays/verify_additive_inverse_stinespring.stderr",
+      "byte_exact": true,
+      "semantic_json_equal": true,
+      "optimizer": [
+        {
+          "flag": "-O",
+          "exit": 1,
+          "stderr_sha256": "d75ca0f308e8d417c79ab511d710c3f49066b2bf7f8d2dabd07d0c91889bdae5"
+        },
+        {
+          "flag": "-OO",
+          "exit": 1,
+          "stderr_sha256": "d75ca0f308e8d417c79ab511d710c3f49066b2bf7f8d2dabd07d0c91889bdae5"
+        }
+      ],
+      "seconds": 2.101
+    },
+    {
+      "source": "record/checkpoints/hilbert-20270101/turn-0513/audit/verify_low_kraus_inverse_independent.py",
+      "sha256": "8f85a254861a857e704303f5e71ec13b04bc79fa570c21b28c1086707f600031",
+      "expected": "record/checkpoints/hilbert-20270101/turn-0513/audit/low_kraus_inverse_independent_replay.json",
+      "expected_sha256": "4482150d35a2c8d454354a63e6c5677ee7d44e8c9e467d6e29129d6d0f6acbf2",
+      "actual": "new_audits/finite_replays/verify_low_kraus_inverse_independent.actual.json",
+      "actual_sha256": "4482150d35a2c8d454354a63e6c5677ee7d44e8c9e467d6e29129d6d0f6acbf2",
+      "exit": 0,
+      "stderr": "new_audits/finite_replays/verify_low_kraus_inverse_independent.stderr",
+      "byte_exact": true,
+      "semantic_json_equal": true,
+      "optimizer": [
+        {
+          "flag": "-O",
+          "exit": 1,
+          "stderr_sha256": "c60480e4184e8311a187aeb34092661302a2031aa858b203aebc7ead34b6bf47"
+        },
+        {
+          "flag": "-OO",
+          "exit": 1,
+          "stderr_sha256": "c60480e4184e8311a187aeb34092661302a2031aa858b203aebc7ead34b6bf47"
+        }
+      ],
+      "seconds": 5.168
+    },
+    {
+      "source": "record/checkpoints/hilbert-20270101/turn-0508/geometry/verify_survivor_associative_plateau.py",
+      "sha256": "3786468168fcebf9f2e94651335bb03b1473dd314ecd93e404a14882ac52eb94",
+      "expected": "record/checkpoints/hilbert-20270101/turn-0508/geometry/survivor_associative_plateau_replay.json",
+      "expected_sha256": "dae744cddbab056712849dd14ba18361e40936f52a3586f05a4fa5d5592a2311",
+      "actual": "new_audits/finite_replays/verify_survivor_associative_plateau.actual.json",
+      "actual_sha256": "dae744cddbab056712849dd14ba18361e40936f52a3586f05a4fa5d5592a2311",
+      "exit": 0,
+      "stderr": "new_audits/finite_replays/verify_survivor_associative_plateau.stderr",
+      "byte_exact": true,
+      "semantic_json_equal": true,
+      "optimizer": [
+        {
+          "flag": "-O",
+          "exit": 1,
+          "stderr_sha256": "5c157209041414fb4de442dd953175b6773a9a10597cd3319146bc1954462713"
+        },
+        {
+          "flag": "-OO",
+          "exit": 1,
+          "stderr_sha256": "5c157209041414fb4de442dd953175b6773a9a10597cd3319146bc1954462713"
+        }
+      ],
+      "seconds": 6.497
+    },
+    {
+      "source": "record/checkpoints/hilbert-20270101/turn-0508/fundamental/peer/verify_survivor_algebra_plateaux.py",
+      "sha256": "8c25bcff7fc0ebd5741e34db6c668469d3ea3df1dd59a982650e0ec12b819ef6",
+      "expected": "record/checkpoints/hilbert-20270101/turn-0508/fundamental/peer/survivor_algebra_plateaux_replay.json",
+      "expected_sha256": "a574839921a56b3ca9415d7b6d567e9fa1a332548019774675b54d678da47758",
+      "actual": "new_audits/finite_replays/verify_survivor_algebra_plateaux.actual.json",
+      "actual_sha256": "a574839921a56b3ca9415d7b6d567e9fa1a332548019774675b54d678da47758",
+      "exit": 0,
+      "stderr": "new_audits/finite_replays/verify_survivor_algebra_plateaux.stderr",
+      "byte_exact": true,
+      "semantic_json_equal": true,
+      "optimizer": [
+        {
+          "flag": "-O",
+          "exit": 1,
+          "stderr_sha256": "581402f633567f067bd9d575072ae4cf3bee8f6d4bb11b904a51b822fbf3a00a"
+        },
+        {
+          "flag": "-OO",
+          "exit": 1,
+          "stderr_sha256": "581402f633567f067bd9d575072ae4cf3bee8f6d4bb11b904a51b822fbf3a00a"
+        }
+      ],
+      "seconds": 1.208
+    },
+    {
+      "source": "record/checkpoints/hilbert-20270101/turn-0525/geometry/verify_survivor_Jordan_plateau.py",
+      "sha256": "90758ea1033389ddd25c02b6d0177e44d36f65b79c8aedbd0be657d3c02c2877",
+      "expected": "record/checkpoints/hilbert-20270101/turn-0525/geometry/survivor_Jordan_plateau_replay.json",
+      "expected_sha256": "977ee6986079293806fb870ac80446eff960c66cfe8a4fbfd8bad89c041ed33c",
+      "actual": "new_audits/finite_replays/verify_survivor_Jordan_plateau.actual.json",
+      "actual_sha256": "977ee6986079293806fb870ac80446eff960c66cfe8a4fbfd8bad89c041ed33c",
+      "exit": 0,
+      "stderr": "new_audits/finite_replays/verify_survivor_Jordan_plateau.stderr",
+      "byte_exact": true,
+      "semantic_json_equal": true,
+      "optimizer": [
+        {
+          "flag": "-O",
+          "exit": 1,
+          "stderr_sha256": "fff4fdecf9f089c7d7a1057bbaafa20e3386ec983b0f4cce6e8f950d43bcfb66"
+        },
+        {
+          "flag": "-OO",
+          "exit": 1,
+          "stderr_sha256": "fff4fdecf9f089c7d7a1057bbaafa20e3386ec983b0f4cce6e8f950d43bcfb66"
+        }
+      ],
+      "seconds": 2.316
+    },
+    {
+      "source": "record/checkpoints/hilbert-20270101/turn-0508/geometry/verify_native_long_rare_Ward.py",
+      "sha256": "4163ab98a0a4c010489a2ba18dd149a336bf5a911cc9dd72f7ef86fcdbe615a8",
+      "expected": "record/checkpoints/hilbert-20270101/turn-0508/geometry/long_rare_Ward_replay.json",
+      "expected_sha256": "b37741ea50d3c3465f5a74c8a6b6ac2b54262024c77586d20826e3e76100d97a",
+      "actual": "new_audits/finite_replays/verify_native_long_rare_Ward.actual.json",
+      "actual_sha256": "b37741ea50d3c3465f5a74c8a6b6ac2b54262024c77586d20826e3e76100d97a",
+      "exit": 0,
+      "stderr": "new_audits/finite_replays/verify_native_long_rare_Ward.stderr",
+      "byte_exact": true,
+      "semantic_json_equal": true,
+      "optimizer": [
+        {
+          "flag": "-O",
+          "exit": 1,
+          "stderr_sha256": "83fab9660cdf789ed1736b18c2cf14b1b0559197e6d6a6003bc9d32ea11c6903"
+        },
+        {
+          "flag": "-OO",
+          "exit": 1,
+          "stderr_sha256": "83fab9660cdf789ed1736b18c2cf14b1b0559197e6d6a6003bc9d32ea11c6903"
+        }
+      ],
+      "seconds": 6.902
+    },
+    {
+      "source": "record/checkpoints/hilbert-20270101/turn-0508/holonomy/verify_frozen_current_quantum_lists.py",
+      "sha256": "8c7aa2af1ca2b5e2c3c368b3c0e211bb99137400f07b1acc1b775898922cfed4",
+      "expected": "record/checkpoints/hilbert-20270101/turn-0508/holonomy/frozen_current_quantum_lists_finite.json",
+      "expected_sha256": "51204ecb22c520ccea9b92b6a74421fd39ad8920c9ce1a9b416bfbdb1368a93a",
+      "actual": "new_audits/finite_replays/verify_frozen_current_quantum_lists.actual.json",
+      "actual_sha256": "51204ecb22c520ccea9b92b6a74421fd39ad8920c9ce1a9b416bfbdb1368a93a",
+      "exit": 0,
+      "stderr": "new_audits/finite_replays/verify_frozen_current_quantum_lists.stderr",
+      "byte_exact": true,
+      "semantic_json_equal": true,
+      "optimizer": [
+        {
+          "flag": "-O",
+          "exit": 1,
+          "stderr_sha256": "fb04f5ca6d75e160ed7da2d77f1f66c8988cac6ddebbeab2fd087ba4f21da0d9"
+        },
+        {
+          "flag": "-OO",
+          "exit": 1,
+          "stderr_sha256": "fb04f5ca6d75e160ed7da2d77f1f66c8988cac6ddebbeab2fd087ba4f21da0d9"
+        }
+      ],
+      "seconds": 2.834
+    },
+    {
+      "source": "record/checkpoints/hilbert-20270101/turn-0525/holonomy/verify_connected_rare_clipping.py",
+      "sha256": "5bebd290a0f1f163c6c3a3ff070263865f6ef5ba88bcc0175ea48fc38dbbc834",
+      "expected": "record/checkpoints/hilbert-20270101/turn-0525/holonomy/connected_rare_clipping_finite.json",
+      "expected_sha256": "1b558d9293bc7383e5ae248bedc6c6b92ea4bc6c1c861a4f3b5a66f2781867ba",
+      "actual": "new_audits/finite_replays/verify_connected_rare_clipping.actual.json",
+      "actual_sha256": "1b558d9293bc7383e5ae248bedc6c6b92ea4bc6c1c861a4f3b5a66f2781867ba",
+      "exit": 0,
+      "stderr": "new_audits/finite_replays/verify_connected_rare_clipping.stderr",
+      "byte_exact": true,
+      "semantic_json_equal": true,
+      "optimizer": [
+        {
+          "flag": "-O",
+          "exit": 1,
+          "stderr_sha256": "741d22c4055899e83aae904a39a3f4c8798e16ba374f2e9f6e053b11b4f502ef"
+        },
+        {
+          "flag": "-OO",
+          "exit": 1,
+          "stderr_sha256": "741d22c4055899e83aae904a39a3f4c8798e16ba374f2e9f6e053b11b4f502ef"
+        }
+      ],
+      "seconds": 2.974
+    }
+  ]
+}

@@ -1,0 +1,474 @@
+{
+  "status": "PASS",
+  "scope": "maintained 26 verifier refusal under -O and -OO",
+  "checks": [
+    {
+      "source": "computations/verification/verify_hilbert_recovered_additive_inverse_stinespring.py",
+      "sha256": "abda77f90627060e8ae5ab694ff3ec1397a67e427235164a88aeaf4372513770",
+      "mode": "-O",
+      "exit": 1,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "ccbd024d736b846e4d37b17b424d1cad5cbfa5b65725e02d1bc5882626ec89b9",
+      "stderr_last_line": "RuntimeError: verified replay needs assertions"
+    },
+    {
+      "source": "computations/verification/verify_hilbert_recovered_additive_inverse_stinespring.py",
+      "sha256": "abda77f90627060e8ae5ab694ff3ec1397a67e427235164a88aeaf4372513770",
+      "mode": "-OO",
+      "exit": 1,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "ccbd024d736b846e4d37b17b424d1cad5cbfa5b65725e02d1bc5882626ec89b9",
+      "stderr_last_line": "RuntimeError: verified replay needs assertions"
+    },
+    {
+      "source": "computations/verification/verify_hilbert_recovered_arbitrary_source_trace_path_reconstructed.py",
+      "sha256": "cb39d7ea419a794b7e820fff9ce50f711e8224f2a3accde982d501132f675cf7",
+      "mode": "-O",
+      "exit": 1,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e644137fb5c623c78aa12039e63cc22e19ed134c90452ff6f5ef88f3ffcba4ec",
+      "stderr_last_line": "RuntimeError: no optimized mode"
+    },
+    {
+      "source": "computations/verification/verify_hilbert_recovered_arbitrary_source_trace_path_reconstructed.py",
+      "sha256": "cb39d7ea419a794b7e820fff9ce50f711e8224f2a3accde982d501132f675cf7",
+      "mode": "-OO",
+      "exit": 1,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e644137fb5c623c78aa12039e63cc22e19ed134c90452ff6f5ef88f3ffcba4ec",
+      "stderr_last_line": "RuntimeError: no optimized mode"
+    },
+    {
+      "source": "computations/verification/verify_hilbert_recovered_common_phase_gaussian_pressure.py",
+      "sha256": "09cfd9fb7b696d7ea9060f7d7fca44b6c695954764f455f390f8313d3c0737a4",
+      "mode": "-O",
+      "exit": 1,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "457fa2378b5d85bb86a5e8d4111dd7efa98b0bf60f4c9b6f43fb3bfc5ee04291",
+      "stderr_last_line": "RuntimeError: Run without -O or -OO; exact finite assertions are required."
+    },
+    {
+      "source": "computations/verification/verify_hilbert_recovered_common_phase_gaussian_pressure.py",
+      "sha256": "09cfd9fb7b696d7ea9060f7d7fca44b6c695954764f455f390f8313d3c0737a4",
+      "mode": "-OO",
+      "exit": 1,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "457fa2378b5d85bb86a5e8d4111dd7efa98b0bf60f4c9b6f43fb3bfc5ee04291",
+      "stderr_last_line": "RuntimeError: Run without -O or -OO; exact finite assertions are required."
+    },
+    {
+      "source": "computations/verification/verify_hilbert_recovered_connected_rare_clipping.py",
+      "sha256": "7a9e8a8258ecccdf207156f0c483ceece2acea6218fc3067b9aa237e89f4416c",
+      "mode": "-O",
+      "exit": 1,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "126ae2cdb386dda706e17c7d5cca81b929b05b2ecae4783141ea8c4160bfeb77",
+      "stderr_last_line": "RuntimeError: run without -O or -OO"
+    },
+    {
+      "source": "computations/verification/verify_hilbert_recovered_connected_rare_clipping.py",
+      "sha256": "7a9e8a8258ecccdf207156f0c483ceece2acea6218fc3067b9aa237e89f4416c",
+      "mode": "-OO",
+      "exit": 1,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "126ae2cdb386dda706e17c7d5cca81b929b05b2ecae4783141ea8c4160bfeb77",
+      "stderr_last_line": "RuntimeError: run without -O or -OO"
+    },
+    {
+      "source": "computations/verification/verify_hilbert_recovered_critical_bernstein_column_endpoint.py",
+      "sha256": "fa207a2cf9fddfeff10ccc263b54114a5583759c3c40716ac7945eaed387bc1a",
+      "mode": "-O",
+      "exit": 1,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "7232ff556823e0c7e7405000d276352ad23597ac5ca0d5419eb0afcf2ccdb1e2",
+      "stderr_last_line": "RuntimeError: Run unoptimized for verification"
+    },
+    {
+      "source": "computations/verification/verify_hilbert_recovered_critical_bernstein_column_endpoint.py",
+      "sha256": "fa207a2cf9fddfeff10ccc263b54114a5583759c3c40716ac7945eaed387bc1a",
+      "mode": "-OO",
+      "exit": 1,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "7232ff556823e0c7e7405000d276352ad23597ac5ca0d5419eb0afcf2ccdb1e2",
+      "stderr_last_line": "RuntimeError: Run unoptimized for verification"
+    },
+    {
+      "source": "computations/verification/verify_hilbert_recovered_critical_pressure_hidden_phase.py",
+      "sha256": "8382d54c5107e280e02f2c4d1487335b986ca46ba28033a866c26f906b6f9bba",
+      "mode": "-O",
+      "exit": 1,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "56f9afe3e082d297cd551b15fec099f207cef06c334fcf0a8afb573ddb5afee6",
+      "stderr_last_line": "RuntimeError: Run without -O/-OO or PYTHONOPTIMIZE."
+    },
+    {
+      "source": "computations/verification/verify_hilbert_recovered_critical_pressure_hidden_phase.py",
+      "sha256": "8382d54c5107e280e02f2c4d1487335b986ca46ba28033a866c26f906b6f9bba",
+      "mode": "-OO",
+      "exit": 1,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "56f9afe3e082d297cd551b15fec099f207cef06c334fcf0a8afb573ddb5afee6",
+      "stderr_last_line": "RuntimeError: Run without -O/-OO or PYTHONOPTIMIZE."
+    },
+    {
+      "source": "computations/verification/verify_hilbert_recovered_critical_pressure_moving_experiment.py",
+      "sha256": "b5b55f739449ce42d22357957914c595c6eb5c6d22e5cd916200f0ca2a4f25e9",
+      "mode": "-O",
+      "exit": 1,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "3c3e2a57af512c46d6b559612284ec16586e309a7dad2b392d0e3ba9a02e2ac5",
+      "stderr_last_line": "RuntimeError: Assertions required; -O and -OO are refused."
+    },
+    {
+      "source": "computations/verification/verify_hilbert_recovered_critical_pressure_moving_experiment.py",
+      "sha256": "b5b55f739449ce42d22357957914c595c6eb5c6d22e5cd916200f0ca2a4f25e9",
+      "mode": "-OO",
+      "exit": 1,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "3c3e2a57af512c46d6b559612284ec16586e309a7dad2b392d0e3ba9a02e2ac5",
+      "stderr_last_line": "RuntimeError: Assertions required; -O and -OO are refused."
+    },
+    {
+      "source": "computations/verification/verify_hilbert_recovered_frozen_current_quantum_lists.py",
+      "sha256": "8c7aa2af1ca2b5e2c3c368b3c0e211bb99137400f07b1acc1b775898922cfed4",
+      "mode": "-O",
+      "exit": 1,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "fb04f5ca6d75e160ed7da2d77f1f66c8988cac6ddebbeab2fd087ba4f21da0d9",
+      "stderr_last_line": "refuse optimized assertions"
+    },
+    {
+      "source": "computations/verification/verify_hilbert_recovered_frozen_current_quantum_lists.py",
+      "sha256": "8c7aa2af1ca2b5e2c3c368b3c0e211bb99137400f07b1acc1b775898922cfed4",
+      "mode": "-OO",
+      "exit": 1,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "fb04f5ca6d75e160ed7da2d77f1f66c8988cac6ddebbeab2fd087ba4f21da0d9",
+      "stderr_last_line": "refuse optimized assertions"
+    },
+    {
+      "source": "computations/verification/verify_hilbert_recovered_independent_additive_inverse_coarea_controls.py",
+      "sha256": "9bdfed9ce652e8d26c224fac9631cc97259446afb58d271eafd25e6ff618c642",
+      "mode": "-O",
+      "exit": 1,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "37dc237926652295153775a2c9d9b3e817449c11a13a2b05cbffec28d2ac8979",
+      "stderr_last_line": "refuse optimized mode"
+    },
+    {
+      "source": "computations/verification/verify_hilbert_recovered_independent_additive_inverse_coarea_controls.py",
+      "sha256": "9bdfed9ce652e8d26c224fac9631cc97259446afb58d271eafd25e6ff618c642",
+      "mode": "-OO",
+      "exit": 1,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "37dc237926652295153775a2c9d9b3e817449c11a13a2b05cbffec28d2ac8979",
+      "stderr_last_line": "refuse optimized mode"
+    },
+    {
+      "source": "computations/verification/verify_hilbert_recovered_independent_critical_trace_envelope_endpoint.py",
+      "sha256": "930cb1a2a7b2445d7f259022ec8d578efe10b9417588d9fd1cdc4dac6d023187",
+      "mode": "-O",
+      "exit": 1,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "940a34100872e4e313a1438be6d1ca671dc79dfb676959fdc26268cb716f32c3",
+      "stderr_last_line": "RuntimeError: No optimized mode"
+    },
+    {
+      "source": "computations/verification/verify_hilbert_recovered_independent_critical_trace_envelope_endpoint.py",
+      "sha256": "930cb1a2a7b2445d7f259022ec8d578efe10b9417588d9fd1cdc4dac6d023187",
+      "mode": "-OO",
+      "exit": 1,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "940a34100872e4e313a1438be6d1ca671dc79dfb676959fdc26268cb716f32c3",
+      "stderr_last_line": "RuntimeError: No optimized mode"
+    },
+    {
+      "source": "computations/verification/verify_hilbert_recovered_independent_principal_clock_thermo.py",
+      "sha256": "57b34493c1427e640f9c7cb46bb91d8b09d5a639448d39e89509bd4ac1c674c9",
+      "mode": "-O",
+      "exit": 1,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "5f01e8cce3ec7b3bcf42bcec6f046d09ee2545f2b02c6a50e3987b6ce852c78d",
+      "stderr_last_line": "RuntimeError: No -O/-OO"
+    },
+    {
+      "source": "computations/verification/verify_hilbert_recovered_independent_principal_clock_thermo.py",
+      "sha256": "57b34493c1427e640f9c7cb46bb91d8b09d5a639448d39e89509bd4ac1c674c9",
+      "mode": "-OO",
+      "exit": 1,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "5f01e8cce3ec7b3bcf42bcec6f046d09ee2545f2b02c6a50e3987b6ce852c78d",
+      "stderr_last_line": "RuntimeError: No -O/-OO"
+    },
+    {
+      "source": "computations/verification/verify_hilbert_recovered_independent_single_winding_design_controls.py",
+      "sha256": "bcd38cb267ed51ec13ce93fabbaed74d8b2eff339946c596f0fb35ddb3bde8e2",
+      "mode": "-O",
+      "exit": 1,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "37dc237926652295153775a2c9d9b3e817449c11a13a2b05cbffec28d2ac8979",
+      "stderr_last_line": "refuse optimized mode"
+    },
+    {
+      "source": "computations/verification/verify_hilbert_recovered_independent_single_winding_design_controls.py",
+      "sha256": "bcd38cb267ed51ec13ce93fabbaed74d8b2eff339946c596f0fb35ddb3bde8e2",
+      "mode": "-OO",
+      "exit": 1,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "37dc237926652295153775a2c9d9b3e817449c11a13a2b05cbffec28d2ac8979",
+      "stderr_last_line": "refuse optimized mode"
+    },
+    {
+      "source": "computations/verification/verify_hilbert_recovered_low_kraus_inverse_independent.py",
+      "sha256": "8f85a254861a857e704303f5e71ec13b04bc79fa570c21b28c1086707f600031",
+      "mode": "-O",
+      "exit": 1,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "4616e6f3e424819e756fcc40f9a7b9bf6f81575bd2569535a7587760630a053d",
+      "stderr_last_line": "RuntimeError: unoptimized verification required"
+    },
+    {
+      "source": "computations/verification/verify_hilbert_recovered_low_kraus_inverse_independent.py",
+      "sha256": "8f85a254861a857e704303f5e71ec13b04bc79fa570c21b28c1086707f600031",
+      "mode": "-OO",
+      "exit": 1,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "4616e6f3e424819e756fcc40f9a7b9bf6f81575bd2569535a7587760630a053d",
+      "stderr_last_line": "RuntimeError: unoptimized verification required"
+    },
+    {
+      "source": "computations/verification/verify_hilbert_recovered_native_level_one_and_pressure_horizon.py",
+      "sha256": "97241e66e63a5a7fa3003ad63b37d5dcd00404faabaff746e0232efef39f1639",
+      "mode": "-O",
+      "exit": 1,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "81bb66403e95fe6bb9ffc0ab4d14cd4d7f830d82dba8c86ff8e0b849872e12d0",
+      "stderr_last_line": "RuntimeError: Assertions required; -O and -OO are refused."
+    },
+    {
+      "source": "computations/verification/verify_hilbert_recovered_native_level_one_and_pressure_horizon.py",
+      "sha256": "97241e66e63a5a7fa3003ad63b37d5dcd00404faabaff746e0232efef39f1639",
+      "mode": "-OO",
+      "exit": 1,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "81bb66403e95fe6bb9ffc0ab4d14cd4d7f830d82dba8c86ff8e0b849872e12d0",
+      "stderr_last_line": "RuntimeError: Assertions required; -O and -OO are refused."
+    },
+    {
+      "source": "computations/verification/verify_hilbert_recovered_native_level_one_and_secular_heat_horizon.py",
+      "sha256": "215e9356cb121a7b1a349337573a43b103607c9d84a732310f40a2e4066c4454",
+      "mode": "-O",
+      "exit": 1,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "d1a79036f95529fe3568e72fc28002371f4ebade44902fbf12331c40b5452876",
+      "stderr_last_line": "RuntimeError: Run without -O or -OO"
+    },
+    {
+      "source": "computations/verification/verify_hilbert_recovered_native_level_one_and_secular_heat_horizon.py",
+      "sha256": "215e9356cb121a7b1a349337573a43b103607c9d84a732310f40a2e4066c4454",
+      "mode": "-OO",
+      "exit": 1,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "d1a79036f95529fe3568e72fc28002371f4ebade44902fbf12331c40b5452876",
+      "stderr_last_line": "RuntimeError: Run without -O or -OO"
+    },
+    {
+      "source": "computations/verification/verify_hilbert_recovered_native_long_rare_Ward.py",
+      "sha256": "4163ab98a0a4c010489a2ba18dd149a336bf5a911cc9dd72f7ef86fcdbe615a8",
+      "mode": "-O",
+      "exit": 1,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "ae7f09e86c471b647b8183b366b37cb322d670df51cd20f4e8ed89a450b37e0b",
+      "stderr_last_line": "RuntimeError: unoptimized verification required"
+    },
+    {
+      "source": "computations/verification/verify_hilbert_recovered_native_long_rare_Ward.py",
+      "sha256": "4163ab98a0a4c010489a2ba18dd149a336bf5a911cc9dd72f7ef86fcdbe615a8",
+      "mode": "-OO",
+      "exit": 1,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "ae7f09e86c471b647b8183b366b37cb322d670df51cd20f4e8ed89a450b37e0b",
+      "stderr_last_line": "RuntimeError: unoptimized verification required"
+    },
+    {
+      "source": "computations/verification/verify_hilbert_recovered_native_pair_and_fastest_rotated_mixing.py",
+      "sha256": "8924bfe5a872088fe3fbccf140ec91b2142857230d50081b8f60d3a24ab04a75",
+      "mode": "-O",
+      "exit": 1,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "eadefe52c3bf5fc1b6a7407b58248c1f4384cc440fb425a7d0f80f79af23a522",
+      "stderr_last_line": "RuntimeError: No optimized mode"
+    },
+    {
+      "source": "computations/verification/verify_hilbert_recovered_native_pair_and_fastest_rotated_mixing.py",
+      "sha256": "8924bfe5a872088fe3fbccf140ec91b2142857230d50081b8f60d3a24ab04a75",
+      "mode": "-OO",
+      "exit": 1,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "eadefe52c3bf5fc1b6a7407b58248c1f4384cc440fb425a7d0f80f79af23a522",
+      "stderr_last_line": "RuntimeError: No optimized mode"
+    },
+    {
+      "source": "computations/verification/verify_hilbert_recovered_native_pressure_fock_heat.py",
+      "sha256": "44c09bb6d7a6a04f91023f9e05925f3a7b2d2be7228374ccf65cd83650aadb8f",
+      "mode": "-O",
+      "exit": 1,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "93704f95388895a0adddf91be487da1d8184b3b5bced25f75230afbe8c265a6a",
+      "stderr_last_line": "RuntimeError: No -O/-OO"
+    },
+    {
+      "source": "computations/verification/verify_hilbert_recovered_native_pressure_fock_heat.py",
+      "sha256": "44c09bb6d7a6a04f91023f9e05925f3a7b2d2be7228374ccf65cd83650aadb8f",
+      "mode": "-OO",
+      "exit": 1,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "93704f95388895a0adddf91be487da1d8184b3b5bced25f75230afbe8c265a6a",
+      "stderr_last_line": "RuntimeError: No -O/-OO"
+    },
+    {
+      "source": "computations/verification/verify_hilbert_recovered_paired_testing_and_optimal_heat.py",
+      "sha256": "6b5955feb773832a4b646e8ae84210f9d3f6875def855a8f311e38a15776cc7a",
+      "mode": "-O",
+      "exit": 1,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "5eb0c019850e152ca32607bb55f43594813eeb14fb70219e8cb2beead93236ee",
+      "stderr_last_line": "RuntimeError: Assertions required; -O and -OO are refused."
+    },
+    {
+      "source": "computations/verification/verify_hilbert_recovered_paired_testing_and_optimal_heat.py",
+      "sha256": "6b5955feb773832a4b646e8ae84210f9d3f6875def855a8f311e38a15776cc7a",
+      "mode": "-OO",
+      "exit": 1,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "5eb0c019850e152ca32607bb55f43594813eeb14fb70219e8cb2beead93236ee",
+      "stderr_last_line": "RuntimeError: Assertions required; -O and -OO are refused."
+    },
+    {
+      "source": "computations/verification/verify_hilbert_recovered_principal_clock_thermodynamic_entropy.py",
+      "sha256": "debe3c5c5cf64329efbb8e3a44770c0ae76b0a37d0cf463fc63c56ba7a6be81a",
+      "mode": "-O",
+      "exit": 1,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e7ebe31efd9a285883a62fd99ff7315675af1430939874d024a1ed02ac723843",
+      "stderr_last_line": "RuntimeError: Assertions required; -O and -OO are refused."
+    },
+    {
+      "source": "computations/verification/verify_hilbert_recovered_principal_clock_thermodynamic_entropy.py",
+      "sha256": "debe3c5c5cf64329efbb8e3a44770c0ae76b0a37d0cf463fc63c56ba7a6be81a",
+      "mode": "-OO",
+      "exit": 1,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e7ebe31efd9a285883a62fd99ff7315675af1430939874d024a1ed02ac723843",
+      "stderr_last_line": "RuntimeError: Assertions required; -O and -OO are refused."
+    },
+    {
+      "source": "computations/verification/verify_hilbert_recovered_rational_character_and_casimir_recovered.py",
+      "sha256": "baf95573821954117526171160106b50355f13eacb4b9fd8e702438275ea675d",
+      "mode": "-O",
+      "exit": 1,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "37dc237926652295153775a2c9d9b3e817449c11a13a2b05cbffec28d2ac8979",
+      "stderr_last_line": "refuse optimized mode"
+    },
+    {
+      "source": "computations/verification/verify_hilbert_recovered_rational_character_and_casimir_recovered.py",
+      "sha256": "baf95573821954117526171160106b50355f13eacb4b9fd8e702438275ea675d",
+      "mode": "-OO",
+      "exit": 1,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "37dc237926652295153775a2c9d9b3e817449c11a13a2b05cbffec28d2ac8979",
+      "stderr_last_line": "refuse optimized mode"
+    },
+    {
+      "source": "computations/verification/verify_hilbert_recovered_sparse_common_gauge_independent.py",
+      "sha256": "eb0583695554736c338cf6bc0aca6aef136147e130d8faf123bce8b978d9f25c",
+      "mode": "-O",
+      "exit": 1,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "c688080c95ab904440282df4273f29fe4e74731599d5412e336d965036d86265",
+      "stderr_last_line": "RuntimeError: unoptimized verification required"
+    },
+    {
+      "source": "computations/verification/verify_hilbert_recovered_sparse_common_gauge_independent.py",
+      "sha256": "eb0583695554736c338cf6bc0aca6aef136147e130d8faf123bce8b978d9f25c",
+      "mode": "-OO",
+      "exit": 1,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "c688080c95ab904440282df4273f29fe4e74731599d5412e336d965036d86265",
+      "stderr_last_line": "RuntimeError: unoptimized verification required"
+    },
+    {
+      "source": "computations/verification/verify_hilbert_recovered_sparse_deck_and_nonassociative.py",
+      "sha256": "41e9653a19454e9f831c9d31c620f1aefbb613ba343fc1c98756dd2aee5577c3",
+      "mode": "-O",
+      "exit": 1,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "37dc237926652295153775a2c9d9b3e817449c11a13a2b05cbffec28d2ac8979",
+      "stderr_last_line": "refuse optimized mode"
+    },
+    {
+      "source": "computations/verification/verify_hilbert_recovered_sparse_deck_and_nonassociative.py",
+      "sha256": "41e9653a19454e9f831c9d31c620f1aefbb613ba343fc1c98756dd2aee5577c3",
+      "mode": "-OO",
+      "exit": 1,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "37dc237926652295153775a2c9d9b3e817449c11a13a2b05cbffec28d2ac8979",
+      "stderr_last_line": "refuse optimized mode"
+    },
+    {
+      "source": "computations/verification/verify_hilbert_recovered_survivor_Jordan_plateau.py",
+      "sha256": "90758ea1033389ddd25c02b6d0177e44d36f65b79c8aedbd0be657d3c02c2877",
+      "mode": "-O",
+      "exit": 1,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "265da80a71f0ebdc34d7d0e01f79618a53660bc10e3a09a71ffef0cb8b4435a7",
+      "stderr_last_line": "RuntimeError: Run without -O/-OO: exact checks must not be stripped."
+    },
+    {
+      "source": "computations/verification/verify_hilbert_recovered_survivor_Jordan_plateau.py",
+      "sha256": "90758ea1033389ddd25c02b6d0177e44d36f65b79c8aedbd0be657d3c02c2877",
+      "mode": "-OO",
+      "exit": 1,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "265da80a71f0ebdc34d7d0e01f79618a53660bc10e3a09a71ffef0cb8b4435a7",
+      "stderr_last_line": "RuntimeError: Run without -O/-OO: exact checks must not be stripped."
+    },
+    {
+      "source": "computations/verification/verify_hilbert_recovered_survivor_algebra_plateaux.py",
+      "sha256": "8c25bcff7fc0ebd5741e34db6c668469d3ea3df1dd59a982650e0ec12b819ef6",
+      "mode": "-O",
+      "exit": 1,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "be62071432e87ec44d4504b0355f225722c316d6747c06ce0583c6f0496bb7bc",
+      "stderr_last_line": "RuntimeError: Assertions required; -O and -OO are refused."
+    },
+    {
+      "source": "computations/verification/verify_hilbert_recovered_survivor_algebra_plateaux.py",
+      "sha256": "8c25bcff7fc0ebd5741e34db6c668469d3ea3df1dd59a982650e0ec12b819ef6",
+      "mode": "-OO",
+      "exit": 1,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "be62071432e87ec44d4504b0355f225722c316d6747c06ce0583c6f0496bb7bc",
+      "stderr_last_line": "RuntimeError: Assertions required; -O and -OO are refused."
+    },
+    {
+      "source": "computations/verification/verify_hilbert_recovered_survivor_associative_plateau.py",
+      "sha256": "3786468168fcebf9f2e94651335bb03b1473dd314ecd93e404a14882ac52eb94",
+      "mode": "-O",
+      "exit": 1,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "727d8f883cdedfdeb6cf9b92b34cbe33ee2a49b7026ec414762724c2cea6f591",
+      "stderr_last_line": "RuntimeError: unoptimized verification required"
+    },
+    {
+      "source": "computations/verification/verify_hilbert_recovered_survivor_associative_plateau.py",
+      "sha256": "3786468168fcebf9f2e94651335bb03b1473dd314ecd93e404a14882ac52eb94",
+      "mode": "-OO",
+      "exit": 1,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "727d8f883cdedfdeb6cf9b92b34cbe33ee2a49b7026ec414762724c2cea6f591",
+      "stderr_last_line": "RuntimeError: unoptimized verification required"
+    }
+  ]
+}

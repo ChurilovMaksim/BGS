@@ -1,6 +1,6 @@
 {
   "schema": "bgs-external-dependencies-v1",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "dependencies": [
     {
       "id": "EXT-BAB-2013",
@@ -4020,6 +4020,66 @@
         "evidence/research/grothendieck_native_kraus_parity_2626_2629_20261231/metadata_reconciliation.md"
       ],
       "metadata_audit": "evidence/source_metadata/registry_metadata_20261231_grothendieck_native_kraus_parity_2626_2629.json#EXT-VDD-MILLER-1996-OMINIMAL-UNIFORM-FIBERS"
+    },
+    {
+      "id": "EXT-KANNO-2006-RATIONAL-UNITARY-CHARACTER",
+      "authors": [
+        "Hiroaki Kanno"
+      ],
+      "title": "Universal Character and Large N Factorization in Topological Gauge/String Theory",
+      "identifier": "arXiv:hep-th/0602179v2",
+      "pinned_version": "Author preprint revision v2, 27 February 2006, 16 PDF pages",
+      "locator": "Printed p.4 (PDF page 5) exact finite highest-weight lengths; printed p.5 (PDF page 6) eq. (2.6) and inverse-alphabet specialization",
+      "mapping": "Rational character pair labels and skew expansion only, independently rederived by finite alternants. No use of gauge/string large-N claims.",
+      "dependency_role": "Narrow reviewed analytic input; exact locator Printed p.4 (PDF page 5) exact finite highest-weight lengths; printed p.5 (PDF page 6) eq. (2.6) and inverse-alphabet specialization",
+      "source_url": "https://arxiv.org/pdf/hep-th/0602179v2",
+      "checked_on": "2027-01-01",
+      "project_sources": [
+        "mathematics/fixed-map/actual_one_step_full_circular_heat_is_trace_ou_at_sharp_exponential_pressure_clock.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/rational_character_exact_source_and_alternant_proof.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20270101_grothendieck_recovered_hilbert_2658_2677.json#EXT-KANNO-2006-RATIONAL-UNITARY-CHARACTER"
+    },
+    {
+      "id": "EXT-JOHANSSON-LAMBERT-2021-MULTIVARIATE-HAAR-TRACES",
+      "authors": [
+        "Kurt Johansson",
+        "Gaultier Lambert"
+      ],
+      "title": "Multivariate normal approximation for traces of random unitary matrices",
+      "identifier": "arXiv:2002.01879v1",
+      "pinned_version": "Author preprint v1, 5 February 2020, 47 PDF pages (article published later)",
+      "locator": "Proposition 1.2 printed/PDF p.3, alpha=1/4; Theorem 7.1 printed/PDF p.34 corrected stable moment range",
+      "mapping": "Haar reference traces only: projected TV coupling of first floor(log N)^3 modes and exact joint stable fourth moments. No arbitrary-source heat or native trace law imported.",
+      "dependency_role": "Narrow reviewed analytic input; exact locator Proposition 1.2 printed/PDF p.3, alpha=1/4; Theorem 7.1 printed/PDF p.34 corrected stable moment range",
+      "source_url": "https://arxiv.org/pdf/2002.01879v1",
+      "checked_on": "2027-01-01",
+      "project_sources": [
+        "mathematics/fixed-map/critical_pressure_true_heat_full_moving_experiment.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/critical_heat_Johansson_Lambert_contract_and_stable_moments.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20270101_grothendieck_recovered_hilbert_2658_2677.json#EXT-JOHANSSON-LAMBERT-2021-MULTIVARIATE-HAAR-TRACES"
+    },
+    {
+      "id": "EXT-BARNUM-GRAYDON-WILCE-2020-JORDAN-STRUCTURE",
+      "authors": [
+        "Howard Barnum",
+        "Matthew A. Graydon",
+        "Alexander Wilce"
+      ],
+      "title": "Composites and Categories of Euclidean Jordan Algebras",
+      "identifier": "DOI:10.22331/q-2020-11-08-359; arXiv:1606.09331v3",
+      "pinned_version": "Quantum 4 (2020) 359; authors arXiv v3, 5 November 2020, 62 PDF pages",
+      "locator": "Printed/PDF p.12 classification; Section 3.3 pp.17–19, Proposition 3.7 and Table 1 p.19",
+      "mapping": "Exact finite Euclidean Jordan classification and universal matrix embeddings for concrete real Hermitian subalgebras only. No approximate rounding or native gate stability supplied.",
+      "dependency_role": "Narrow reviewed analytic input; exact locator Printed/PDF p.12 classification; Section 3.3 pp.17–19, Proposition 3.7 and Table 1 p.19",
+      "source_url": "https://arxiv.org/pdf/1606.09331v3",
+      "checked_on": "2027-01-01",
+      "project_sources": [
+        "mathematics/fixed-map/native_survivor_tangent_excludes_all_Jordan_plateaux.md",
+        "evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/reconstructed/jordan_classification_exact_contract.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20270101_grothendieck_recovered_hilbert_2658_2677.json#EXT-BARNUM-GRAYDON-WILCE-2020-JORDAN-STRUCTURE"
     }
   ]
 }

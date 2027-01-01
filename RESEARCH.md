@@ -1,5 +1,47 @@
 # BGS research brief
 
+## 2027-01-01: Reconstructed Hilbert physical heat and native inverse relay
+
+**BGS-TRACE-2658 (proved at stated scope):** [Full true ordinary one-step deterministic-source spectral heat above the sharp exponential pressure](mathematics/fixed-map/registration_trace_2658.md). For deterministic trace envelopes |p_j|≤Ca^j, the complete class heat likelihood is uniformly approximated in L² by determinant-circle and trace-OU at physical times strictly above 2 log a; literal all-odd one-step applies. Full heated mixing, not unheated Sine2 or fixed microscopic deheating; moving-versus-fixed predictor caveat.
+
+**BGS-TRACE-2659 (proved at stated scope):** [Genuine complete moving Gaussian trace experiment at exact critical pressure](mathematics/fixed-map/registration_trace_2659.md). Genuine complete moving Gaussian trace experiment in absolute L² at critical pressure, using a long-height Bernstein-column surgery and determinant-exact reference coupling; no source-limit or microscopic law inferred.
+
+**BGS-TRACE-2660 (proved at stated scope):** [Critical cap-one hidden common-angle obstruction with genuine simple deterministic spectra and fixed-degree limits zero](mathematics/fixed-map/registration_trace_2660.md). Critical cap-one hidden-angle example with simple deterministic spectra and fixed-degree limits zero; genuine full heated separation, not a native counterexample.
+
+**BGS-TRACE-2661 (proved at stated scope):** [Sharp common-angle Gaussian pressure transition, uniform tail invisibility and mutually nonsingular strict subcritical caps](mathematics/fixed-map/registration_trace_2661.md). Gaussian common-angle pressure transition and strict-subcritical nonsingularity; full physical transfer only under the exact critical heat comparison; no source-unheated conclusion.
+
+**BGS-TRACE-2662 (proved at stated scope):** [Exact principal-clock likelihood and all-age entropy/Fisher thermodynamic profile](mathematics/fixed-map/registration_trace_2662.md). Exact principal clock likelihood and all-age entropy/Fisher thermodynamic profile; Forrester prior theta/kernel credit preserved; not native starting-spectrum equilibration.
+
+**BGS-TRACE-2663 (proved at stated scope):** [Full paired true heated-law testing and clock-relative entropy geometry](mathematics/fixed-map/registration_trace_2663.md). Paired true heated-law testing and clock-relative entropy geometry in stated envelopes; no fixed-microscopic native criterion.
+
+**BGS-TRACE-2664 (proved at stated scope):** [Universal fastest achievable full global heat mixing after common rotation](mathematics/fixed-map/registration_trace_2664.md). Universal fastest achievable full global heat mixing after a common output rotation, not microscopic spectral convergence or a claim for arbitrary adaptive rotations.
+
+**BGS-TRACE-2665 (proved at stated scope):** [Actual native level-one true heat separability through critical unknown common phase](mathematics/fixed-map/registration_trace_2665.md). Actual native level-one true heat separability on the stated return subsequences through critical unknown common phase; global test not weak microscopic obstruction.
+
+**BGS-TRACE-2666 (proved at stated scope):** [Exact full heat separation horizon from original secular analytic normality radius for arbitrary deterministic spectrum families](mathematics/fixed-map/registration_trace_2666.md). Secular analytic normality radius gives exact strict full heat separation horizon for arbitrary deterministic sources; endpoint not determined by radius alone; not native micro-local universality.
+
+**BGS-TRACE-2667 (proved at stated scope):** [Native enhanced dephased rank at N^-0.9 and sparse common-Weyl gauges mean-amplitude escape](mathematics/fixed-map/registration_trace_2667.md). Actual stronger N^(-.9) dephased rank and sparse added common-Weyl gauges yield averaged-amplitude escape; required signed cross-total coherence for unmodified frame, no unmodified coherent estimate.
+
+**BGS-TRACE-2668 (proved at stated scope):** [Quenched native sparse relative integer-lift controlled escape in squared mean-stage norm](mathematics/fixed-map/registration_trace_2668.md). Predictably marked sparse genuine relative integer-lift controls yield quenched squared mean-stage escape; changed deck histories, not original uncompensated evolution.
+
+**BGS-TRACE-2669 (proved at stated scope):** [Exponentially rare actual extensive relative-deck histories and temporal coherence information price](mathematics/fixed-map/registration_trace_2669.md). Exponentially rare actual extensive relative-deck histories and their temporal coherence entropy cost under the specified reference controls; no native unaltered decay.
+
+**BGS-TRACE-2670 (proved at stated scope):** [Extensive actual near-horizontal frame forces genuine low-dimensional tangent and approximately adjoint-invariant curvature space](mathematics/fixed-map/registration_trace_2670.md). Hypothetical extensive actual common-horizontal frame forces N^(1+o(1)) small additive tangent and polynomial-dimensional approximately invariant adjoint curvature subspaces; no actual compact/algebra rounding or rank=o(N).
+
+**BGS-TRACE-2671 (proved at stated scope):** [Physical low-Kraus rank nearly covariant bistochastic channel inverse with one Hermitian repair](mathematics/fixed-map/registration_trace_2671.md). Physical low-Kraus rank nearly covariant bistochastic channel inverse with one Hermitian repair, conditional on actual extensive frame; no tensor model extracted.
+
+**BGS-TRACE-2672 (proved at stated scope):** [Actual Stinespring curvature code and Bott balance](mathematics/fixed-map/registration_trace_2672.md). Actual near-equivariant Stinespring curvature code and Bott balance conditional on extensive frame. Principal phase on code is weighted, complement not presumed zero; no rank contradiction.
+
+**BGS-TRACE-2673 (proved at stated scope):** [Actual survivor tangent excludes all unital associative physical algebra plateaux](mathematics/fixed-map/registration_trace_2673.md). Conditional actual survivor tangent excludes all sufficiently close unital associative physical algebra plateaux by quantitative center and tensor Bott arguments; arbitrary near-Lie spaces not excluded.
+
+**BGS-TRACE-2674 (proved at stated scope):** [Actual survivor tangent excludes all unital real Jordan plateaux](mathematics/fixed-map/registration_trace_2674.md). Conditional actual survivor tangent excludes all sufficiently close unital real Jordan plateaux, including mixed complex orientations; no approximate Jordan rounding or arbitrary triple-system exclusion.
+
+**BGS-TRACE-2675 (proved at stated scope):** [All-base single true winding high-precision native one-design](mathematics/fixed-map/registration_trace_2675.md). All-base single true polynomial winding yields high precision one-copy design via enlarged central marked Fejer interval, no second design or independent actual physical shores.
+
+**BGS-TRACE-2676 (proved at stated scope):** [Native long-winding near Ward rare curvature and frozen-base uniform current gap](mathematics/fixed-map/registration_trace_2676.md). Actual long-winding near-Ward rare curvature spread and frozen-base exchange gap at scoped exponents, no native full covariance rank or Half proof.
+
+**BGS-TRACE-2677 (proved at stated scope):** [Complementary connected genuine logical tomography with reference and rare response](mathematics/fixed-map/registration_trace_2677.md). Compulsory complementary connected logical response and synchronized three-basis tomography, sharp N^-3 positive-IC scale; native current channel not shown to detect at this cost.
+
 ## 2027-01-01: Global circular relaxation, exact native currents, and true derived Lie obstructions
 
 **BGS-TRACE-2640 (proved):** [Optimal deterministic-source circular heat global total variation scale and exact clock rates](mathematics/fixed-map/registration_trace_2640.md). Global unrotated or adaptively rotated deterministic-source full TV requires microscopic t/N to diverge; equally spaced clock suffices, with sharp unrotated and independently uniformly rotated exponential rates. No weak native universality obstruction.
