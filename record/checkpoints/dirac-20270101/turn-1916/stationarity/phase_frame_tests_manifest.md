@@ -1,0 +1,10 @@
+# Test bindings: genuine phase-pair clocks and arbitrarily short single-frame sensors
+
+The replay `verify_phase_clock_and_subfraction_frame.py` begins by hashing the exact proved source files, then checks finite algebra with *distinct* and repeated old spectra, nonidentity gate pairs, an old-identity comparison, physical determinants, and deliberately misrotated/identical-setting negative controls. Numerical replay and exact rational tests PASS; official Lean 4.33.1 imports `Std` and compiles ten finite algebraic kernels with no warning or sorry. Only these kernels, not the infinite analytic consequences or unheated Sine2, are claimed formally checked. Both -O and -OO runs fail before imports, with empty stdout. The independent analytic review of these two proofs is separately recorded by the parent.
+
+- `same_port_phase_difference_clock_tomography.md` `942906125482a23f40b7fe75279bd66186bdf2a5565f1c8f9c1d0d9b2a7ace6d`
+- `native_short_fraction_single_frame_universality_tomography.md` `6430f9e850175392eff32e8e008171b421c77f20bff22c58ffde23e380bcc14c`
+- `verify_phase_clock_and_subfraction_frame.py` `18e0ce56d522b2880a1e810a5e82f4532eb5ccbe7618423232565bbc85375dc4`
+- `verify_phase_clock_and_subfraction_frame.json` `679bcf1212edca4d68bd85eac8da8b2f4a11387f830da3ed9bde6c721d166019`
+- `PhaseDifferenceSubfractionFrame.lean` `7e7e9d57f58b1a3f0e8a0e2aa513a1570995b392f4ab16c95f2783cfac46db88`
+- Max recovered marked coefficient error 1.22·10^-13 across 4536 powers; 648 direct matrix determinant ratios; 25 exact interlacing interval vs spectral sum checks with truncation error enclosed by the exact conserved H² total; 25 finite envelope controls; 36 sharp long-clock constants on d-fold clocks; 25 mixed two-phase Fourier modes; 108 periodized bandwidth-controlled complex readings with ≤8.50·10^-12 error; 216 frame completeness; 32 ray transform tests; 44 slope/multiplicity checks; 20 exact two-column correlations; five independently rotated outputs and three deterministic-flat negative controls. No test purports to certify native weak-universality convergence.
