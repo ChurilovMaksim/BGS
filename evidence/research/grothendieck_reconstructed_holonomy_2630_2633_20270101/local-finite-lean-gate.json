@@ -1,0 +1,55 @@
+{
+  "status": "PASS",
+  "scope": "5 finite verifiers byte exact; all 10 tested optimizer runs refused; 14 bounded Lean kernels, Lean 4.33.1 standard axioms only; not full mathematical formalization or hosted CI",
+  "finite": [
+    {
+      "script": "independent_amplified_rank_checks.py",
+      "source_sha256": "6d13688f870214965351aae9be6f01429983fc25d4b15e05db4b0dbb4f17ef5a",
+      "exact_replay_sha256": "095b424ddb866e7baf11c5b17263987f43db2a80274d1ebf00977bd136bd4939",
+      "optimizer_refusal_logs_sha256": {
+        "-O": "78e95321404dcf5db9c34436e04b41aa0deedf6dc7301f66e900f26e225ed3dc",
+        "-OO": "78e95321404dcf5db9c34436e04b41aa0deedf6dc7301f66e900f26e225ed3dc"
+      }
+    },
+    {
+      "script": "holonomy_spectral_independent_control.py",
+      "source_sha256": "226aa6ff341110f8937d174b893e4c1957b6f40c2da3881ea41fcb377169153e",
+      "exact_replay_sha256": "2791af3f7f216876f74e9bd89299cc2fcaa35d6b5bf32e1659a48ced6a03ea77",
+      "optimizer_refusal_logs_sha256": {
+        "-O": "fb04f5ca6d75e160ed7da2d77f1f66c8988cac6ddebbeab2fd087ba4f21da0d9",
+        "-OO": "fb04f5ca6d75e160ed7da2d77f1f66c8988cac6ddebbeab2fd087ba4f21da0d9"
+      }
+    },
+    {
+      "script": "independent_gauge_coboundary_transfer.py",
+      "source_sha256": "f8cf4ba5c2a25e973f0bb2c4ede4ba4403ccc815206db2ca98e48c15ee312ee4",
+      "exact_replay_sha256": "49229e6e75c91b3106f3e08582eee7e363e55a147c3613a755b3b15e615e3e7e",
+      "optimizer_refusal_logs_sha256": {
+        "-O": "283c773b2dc5ef7776cf1c70970f10039b47b6f2bd9f527798f040e610274db5",
+        "-OO": "283c773b2dc5ef7776cf1c70970f10039b47b6f2bd9f527798f040e610274db5"
+      }
+    },
+    {
+      "script": "verify_hyperbolic_leaf_near_horizontal_independent.py",
+      "source_sha256": "4bc07c4d859096f3d4972902ef036d1678e302ce5da224a2aa9e36265b7d75df",
+      "exact_replay_sha256": "67e2be91feb80772306934a8d444a897cadf4f9bf24c0048338d3cedafc37df3",
+      "optimizer_refusal_logs_sha256": {
+        "-O": "7462c28383e2953792c519e7bfb3d406ccbe6ab4bdaa151181068aacc6c2dc62",
+        "-OO": "7462c28383e2953792c519e7bfb3d406ccbe6ab4bdaa151181068aacc6c2dc62"
+      }
+    },
+    {
+      "script": "maintained verify_holonomy_groupoid_and_exact_charge_rank.py",
+      "original_byte_exact_output_sha256": "bda7ee1d71c50bc459413ee167c2fba65b433f32ca6705de52a45b1f9ac620e4",
+      "maintained_source_sha256": "00a763c966f66a356cf6e1daae775ac650f696e0493519e9460a1df45f72ebbd",
+      "optimizer_refusal_logs_sha256": {
+        "-O": "d91a75d1cffa7322b062977a9d921d84e627b3e31c12e84332572c87c6d66cd5",
+        "-OO": "d91a75d1cffa7322b062977a9d921d84e627b3e31c12e84332572c87c6d66cd5"
+      }
+    }
+  ],
+  "lean_sha256": "cfaec94d8c276ae7892b493683b5b2d84a7128417d8ad43b12868efdd1042bf5",
+  "lean_output_sha256": "3672a80f5aa82c282efc3b0831e3c078387db6abab6e2d9d44be36f5aa7bf25f",
+  "lean_modules": 1,
+  "lean_axiom_reports": 14
+}

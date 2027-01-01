@@ -1,0 +1,68 @@
+{
+  "scope": "Strict local 3-pass pdfLaTeX, all exact inputs independently rehashed, two new representative pages visually inspected. Does not replace hosted checks.",
+  "status": "PASS",
+  "page_count": 6693,
+  "pdf_sha256": "04233abd1371d353472380e9b6320da2ea6f873a9442569d6eb7b27fff0358c5",
+  "manifest_sha256": "7e443f55e8bd76296404c98a67707b893b90bcdd3bee143a6af01f75a0a22a04",
+  "tex_input_count": 218,
+  "passes": [
+    {
+      "command": [
+        "/usr/bin/pdflatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-output-directory=/workspace/scratch/2405303300ef/kraus-integration/strict",
+        "BGS_unified.tex"
+      ],
+      "returncode": 0,
+      "log": "pass-1.log",
+      "sha256": "f530705ae206215df6a35ccd383b4d38863a971b21801c50fe357f8e90983089"
+    },
+    {
+      "command": [
+        "/usr/bin/pdflatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-output-directory=/workspace/scratch/2405303300ef/kraus-integration/strict",
+        "BGS_unified.tex"
+      ],
+      "returncode": 0,
+      "log": "pass-2.log",
+      "sha256": "30509b162118111e51cd712b18bd3d73db350d3016d4eda79df841f6c599e1af"
+    },
+    {
+      "command": [
+        "/usr/bin/pdflatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-output-directory=/workspace/scratch/2405303300ef/kraus-integration/strict",
+        "BGS_unified.tex"
+      ],
+      "returncode": 0,
+      "log": "pass-3.log",
+      "sha256": "89471ecbdfe09afc1c3c2d20778b1e7a605dcfd0d27c005c067cd596eabdf108"
+    }
+  ],
+  "visual_pages": [
+    {
+      "page": 6030,
+      "image_sha256": "83f1e8fb2f0ee1e16efc0bee972b329ee3a6daeba17fab23df1c1b1eb4878cb1",
+      "finding": "Proof text legible, no clipping or layout overflow."
+    },
+    {
+      "page": 6040,
+      "image_sha256": "cc64b951e6522f3d4750195d0ef5e5b3f781f7bd5e38578964e73d7076f08111",
+      "finding": "Proof text legible, no clipping or layout overflow."
+    }
+  ],
+  "preserved_initial_failures": [
+    {
+      "kind": "local environment missing cached format",
+      "log_sha256": "13b4e196819e65056fbcfd159fd8cf218e1c1b9d79c4354bfc209e6e444bae14"
+    },
+    {
+      "kind": "presentation glyph, source unchanged",
+      "log_sha256": "9c97f7054c58df1e7791e705f6ae7acaaaee85f4dd5b8f0efccaf7290bc652f7"
+    }
+  ]
+}

@@ -1,5 +1,16 @@
 # Theorem families and their limits
 
+## 2026-12-31: Native adjoint Weyl fourth moment and true parity sector
+
+**BGS-TRACE-2626 (proved at stated scope):** [Actual global adjoint Weyl IPR power and center Kraus purity](../mathematics/fixed-map/registration_trace_2626.md). Literal analytic small-time WKB, invariant rails, true joint Hessian projection density and discrete fourth-moment shear give global adjoint Weyl entry fourth sum O(N^(1-d)) and actual center Kraus Gamma=O(N^(-1-d)); not individual coefficient IPR alone. No complete signed Half.
+
+**BGS-TRACE-2627 (proved at stated scope):** [Polynomial native relative-character transfer block envelope](../mathematics/fixed-map/registration_trace_2627.md). Actual two independent complex displacement Fourier columns, macro chord and sublinear scaled Egorov establish polynomial block envelope in centered 2a and inverse on the tower; no broad or cross-calendar full signed trace.
+
+**BGS-TRACE-2628 (proved at stated scope):** [Actual cyclic center-Kraus matched-unoriented parity sector](../mathematics/fixed-map/registration_trace_2628.md). Actual cyclic trace-Kraus weights, exact run Fourier and short-active cluster control give selected uncompressed positive matched-unoriented sector 2 cosh(m/N) on 41 tower. The earlier conditional stages are preserved, final Section 6 resolves short runs. Coherent cross d≠±e and original sharp signed trace remain open.
+
+**BGS-TRACE-2629 (proved at stated scope):** [Actual sharp monitored matched-unoriented dephasing gap and sparse dates](../mathematics/fixed-map/registration_trace_2629.md). Exact sharp original aperture retained: selected L_P=E_P+F_P−Z_P signed trace tends1; arbitrary ≥C logN marked dates, all others original K, also tend1; interpolation epsilon N/logN→infinity. Full unmarked original K, signed cross and J2/Sine2 OPEN.
+
+
 ## 2026-12-31: Anisotropic microscopic heat and true signed metric
 
 **BGS-TRACE-2624 (proved at stated scope):** [Uniform microscopic heat comparison under relative anisotropic Hermitian covariance by root-averaged Laplace tests and central Casimir](../mathematics/fixed-map/registration_trace_2624.md). General finite unitary microscopic heat comparison: fixed relative constant covariance delta=o(1/log N), or integrated deterministic schedule analogue, gives same limiting weak common-origin Laplace/positive ratio laws, no count UI or eigenangle simplicity. No actual stationary or heated Sine2 premise inferred; traceless quotient suffices.
@@ -2156,7 +2167,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2562 registered claims: 2491 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2594 registered claims: 2523 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -2323,7 +2334,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (2452 claims)
+### TRACE family (2484 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -4779,5 +4790,37 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2623` | **PROVED** | Entropy-shifted orthogonal quantum Koopman normal form, exact effective frame rank and sparse structural transitions |
 | `BGS-TRACE-2624` | **PROVED** | Uniform microscopic heat comparison under relative anisotropic Hermitian covariance by root-averaged Laplace tests and central Casimir |
 | `BGS-TRACE-2625` | **PROVED** | Exact true signed similarity metric and every-date bilateral native holonomy/curvature deflation |
+| `BGS-TRACE-2626` | **PROVED** | Actual global adjoint Weyl IPR power and center Kraus purity |
+| `BGS-TRACE-2627` | **PROVED** | Polynomial native relative-character transfer block envelope |
+| `BGS-TRACE-2628` | **PROVED** | Actual cyclic center-Kraus matched-unoriented parity sector |
+| `BGS-TRACE-2629` | **PROVED** | Actual sharp monitored matched-unoriented dephasing gap and sparse dates |
+| `BGS-TRACE-2630` | **PROVED** | Optimized native exact total-character dephased amplified heat rank |
+| `BGS-TRACE-2631` | **PROVED** | Exact abelian spectral representation of hyperbolic compact-cocycle frame potentials |
+| `BGS-TRACE-2632` | **PROVED** | Large exponentially thin hyperbolic leaf overlap forces polynomial-scale near-horizontal rank |
+| `BGS-TRACE-2633` | **PROVED** | Exact gauge-coboundary obstruction to inferring coherent frame rank from dephased rank |
+| `BGS-TRACE-2634` | **PROVED** | Orbital CUE transport small balls and two-sided fixed-code and Shannon rate-distortion |
+| `BGS-TRACE-2635` | **PROVED** | Replica transport rules out full fixed-age microscopic Fisher saturation from deterministic spectra |
+| `BGS-TRACE-2636` | **PROVED** | One-leg erasure cap and arbitrary near-horizontal frame covariance rank bound |
+| `BGS-TRACE-2637` | **PROVED** | Literal canonical signed Half Tauberian box and common pinned-clock obstruction |
+| `BGS-TRACE-2638` | **PROVED** | Whole-bin labelled backward moment transport with loss 2p-1 |
+| `BGS-TRACE-2639` | **PROVED** | Stationary Janossy Neumann kinetic minimum characterizes Sine2 and one marginal heat criterion |
+| `BGS-TRACE-2640` | **PROVED** | Optimal deterministic-source circular heat global total variation scale and exact clock rates |
+| `BGS-TRACE-2641` | **PROVED** | Actual all-odd one-step mesoscopic heat specific Fisher saturation and random statistic convergence |
+| `BGS-TRACE-2642` | **PROVED** | Full specific Fisher obstruction for finite prefix-silent combs across divisibility scales |
+| `BGS-TRACE-2643` | **PROVED** | Exact native complex trace prefix and determinant do not enforce earlier weak heat universality |
+| `BGS-TRACE-2644` | **PROVED** | Native canonical signed Half failure forces phase scattering excess on every microscopic arc |
+| `BGS-TRACE-2645` | **PROVED** | Exact native zero-angle delay escape plateau of the signed canonical response |
+| `BGS-TRACE-2646` | **PROVED** | Actual all-base rare Wilson curvature covariance effective-rank growth and rank ceiling |
+| `BGS-TRACE-2647` | **PROVED** | Actual operator-valued Wilson rectangle structural trace and logarithmic absolute Bott charges |
+| `BGS-TRACE-2648` | **PROVED** | Actual two-copy transverse structural Fourier curvature currents |
+| `BGS-TRACE-2649` | **PROVED** | Actual two-copy Fejer curvature current anti-concentration and sharp Bell offset distribution |
+| `BGS-TRACE-2650` | **PROVED** | Uniform native subpower Lie dispersion for arbitrary traceless Hermitian observables |
+| `BGS-TRACE-2651` | **PROVED** | Universal complex native tangent uncertainty and near-linear exact port dictionary |
+| `BGS-TRACE-2652` | **PROVED** | Growing-depth normalized native derived curvature fields with polynomial evaluation budget |
+| `BGS-TRACE-2653` | **PROVED** | Prime-power tensor comparison shows strong observable uncertainty and rare commutator marker cannot alone exclude extensive fixed space |
+| `BGS-TRACE-2654` | **PROVED** | Native quadratic cut dispersion, two-share decoding obstruction and one-reader PPT witness |
+| `BGS-TRACE-2655` | **PROVED** | Native linear cut-readout and adaptive recorded entropy against delayed quantum side information |
+| `BGS-TRACE-2656` | **PROVED** | True signed Wilson curvature cannot admit monotone or sharply locked pair records |
+| `BGS-TRACE-2657` | **PROVED** | Occupied native curvature pair-sum branching versus vertical branching |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

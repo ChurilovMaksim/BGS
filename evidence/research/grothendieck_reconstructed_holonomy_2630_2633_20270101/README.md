@@ -1,0 +1,5 @@
+# Exact predecessor recovery, 1 January 2027
+
+New local reconstruction of the four reserved claim IDs explicitly assigned by the predecessor public raw 2f75b7c3 turn-0100 handoff. The unavailable original local commit 6632fdf0e2cfbec035b846747d757a616f6aa1ff is not represented as recovered. Exact raw source and normalization bytes are archived; only the documented trailing whitespace changes occur in the two turn-0050 maintained proofs. The raw turn-0100 candidate Rényi note is retained only as checkpoint-manifest context and is not one of the registered claims. The maintained finite script adds an early fail-closed -O/-OO guard; the exact original finite script and outputs remain archived. Original bounded Lean kernels, fresh independent source audits, separate control scripts and replays accompany this reconstruction.
+
+The local #721 head 46cf4360 (tree ef5c9bf5) descends from actual main 93a887ef through #719 and #720. A fresh comparison and hosted checks on any published cumulative candidate are required; this note is not a hosted pass or merge approval. Native unheated Sine2, Half and J2 remain open.

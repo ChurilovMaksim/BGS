@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2562 registered claims; latest TRACE: BGS-TRACE-2625.**
-Proved at stated scope: 2491; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**2594 registered claims; latest TRACE: BGS-TRACE-2657.**
+Proved at stated scope: 2523; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,22 +128,22 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
-| [BGS-TRACE-2625](mathematics/fixed-map/registration_trace_2625.md) | Exact true signed similarity metric and every-date bilateral native holonomy/curvature deflation | proved |
-| [BGS-TRACE-2624](mathematics/fixed-map/registration_trace_2624.md) | Uniform microscopic heat comparison under relative anisotropic Hermitian covariance by root-averaged Laplace tests and central Casimir | proved |
-| [BGS-TRACE-2623](mathematics/fixed-map/registration_trace_2623.md) | Entropy-shifted orthogonal quantum Koopman normal form, exact effective frame rank and sparse structural transitions | proved |
-| [BGS-TRACE-2622](mathematics/fixed-map/registration_trace_2622.md) | Stationary-pole sign recovery for projected unitary contact renewal with dimension-free microscopic gap rounding | proved |
-| [BGS-TRACE-2621](mathematics/fixed-map/registration_trace_2621.md) | Dimension-free fermionic particle-hole comparison, local total-variation universality and sharp kinetic Fisher saturation | proved |
-| [BGS-TRACE-2620](mathematics/fixed-map/registration_trace_2620.md) | Actual deep soft core in sharp native aperture, opposite-sign flux, exact chiral index boundary and genuine growing short signed soft-block replacement | proved |
-| [BGS-TRACE-2619](mathematics/fixed-map/registration_trace_2619.md) | Actual static half-clock spectral near-mode count, true Frobenius survival and no-cost signed insertion of the genuine mixed holonomy walk | proved |
-| [BGS-TRACE-2618](mathematics/fixed-map/registration_trace_2618.md) | Exact sharp native nonlinear broad difference localization and summed noncommutative real-logarithm hyperbolic defect over true Heisenberg trajectories | proved |
-| [BGS-TRACE-2617](mathematics/fixed-map/registration_trace_2617.md) | Exact native deformed Weyl and relative scattering transport, near-inverse-dimension fixed-winding multiplication and ordered polynomial mixed-sign digit access | proved |
-| [BGS-TRACE-2616](mathematics/fixed-map/registration_trace_2616.md) | Uniform time analyticity and one-ratio-only exact positive-time retrospective injectivity for the microscopic central Lévy flow | proved |
-| [BGS-TRACE-2615](mathematics/fixed-map/registration_trace_2615.md) | Full strongly weak-continuous fixed-microscopic Lévy semigroup on all stationary finite-mean laws and full late/joint sine-mixture relaxation via invariant escaped tags | proved |
-| [BGS-TRACE-2614](mathematics/fixed-map/registration_trace_2614.md) | Exact central cot-level microscopic Lévy flow, real-shift resolvent and pointwise scalar sine-mixture relaxation with extended raw low-band slope conservation | proved |
-| [BGS-TRACE-2613](mathematics/fixed-map/registration_trace_2613.md) | Exact signed compact complementary-clock localization of the complete microscopic Lévy equation for every original finite spectrum | proved |
-| [BGS-TRACE-2612](mathematics/fixed-map/registration_trace_2612.md) | Gauge-free cot-level generator on arbitrary realizable rooted laws and exact complete two-hole harmonic mean stationary scalar and pair characterization | proved |
-| [BGS-TRACE-2611](mathematics/fixed-map/registration_trace_2611.md) | Stationarity under a single commuting finite phase probability mixture accumulating at identity forces the full unit-density weak Sine2 law | proved |
-| [BGS-TRACE-2610](mathematics/fixed-map/registration_trace_2610.md) | Uniform compact-gauge rank-one Trotter comparison and a new conditional full Sine2 characterization, with exact stationary pair and thinning consequences | proved |
+| [BGS-TRACE-2657](mathematics/fixed-map/registration_trace_2657.md) | Occupied native curvature pair-sum branching versus vertical branching | proved |
+| [BGS-TRACE-2656](mathematics/fixed-map/registration_trace_2656.md) | True signed Wilson curvature cannot admit monotone or sharply locked pair records | proved |
+| [BGS-TRACE-2655](mathematics/fixed-map/registration_trace_2655.md) | Native linear cut-readout and adaptive recorded entropy against delayed quantum side information | proved |
+| [BGS-TRACE-2654](mathematics/fixed-map/registration_trace_2654.md) | Native quadratic cut dispersion, two-share decoding obstruction and one-reader PPT witness | proved |
+| [BGS-TRACE-2653](mathematics/fixed-map/registration_trace_2653.md) | Prime-power tensor comparison shows strong observable uncertainty and rare commutator marker cannot alone exclude extensive fixed space | proved |
+| [BGS-TRACE-2652](mathematics/fixed-map/registration_trace_2652.md) | Growing-depth normalized native derived curvature fields with polynomial evaluation budget | proved |
+| [BGS-TRACE-2651](mathematics/fixed-map/registration_trace_2651.md) | Universal complex native tangent uncertainty and near-linear exact port dictionary | proved |
+| [BGS-TRACE-2650](mathematics/fixed-map/registration_trace_2650.md) | Uniform native subpower Lie dispersion for arbitrary traceless Hermitian observables | proved |
+| [BGS-TRACE-2649](mathematics/fixed-map/registration_trace_2649.md) | Actual two-copy Fejer curvature current anti-concentration and sharp Bell offset distribution | proved |
+| [BGS-TRACE-2648](mathematics/fixed-map/registration_trace_2648.md) | Actual two-copy transverse structural Fourier curvature currents | proved |
+| [BGS-TRACE-2647](mathematics/fixed-map/registration_trace_2647.md) | Actual operator-valued Wilson rectangle structural trace and logarithmic absolute Bott charges | proved |
+| [BGS-TRACE-2646](mathematics/fixed-map/registration_trace_2646.md) | Actual all-base rare Wilson curvature covariance effective-rank growth and rank ceiling | proved |
+| [BGS-TRACE-2645](mathematics/fixed-map/registration_trace_2645.md) | Exact native zero-angle delay escape plateau of the signed canonical response | proved |
+| [BGS-TRACE-2644](mathematics/fixed-map/registration_trace_2644.md) | Native canonical signed Half failure forces phase scattering excess on every microscopic arc | proved |
+| [BGS-TRACE-2643](mathematics/fixed-map/registration_trace_2643.md) | Exact native complex trace prefix and determinant do not enforce earlier weak heat universality | proved |
+| [BGS-TRACE-2642](mathematics/fixed-map/registration_trace_2642.md) | Full specific Fisher obstruction for finite prefix-silent combs across divisibility scales | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

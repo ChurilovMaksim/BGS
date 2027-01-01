@@ -407,6 +407,10 @@ def audit_recent_frontier(claims: dict[str, dict]) -> None:
     groth_pauli_2621_numbers = None
     groth_pole_entropy_2622_numbers = None
     groth_heat_metric_2624_numbers = None
+    groth_kraus_parity_2626_numbers = None
+    recovered_holonomy_2630_numbers = None
+    hilbert_rate_2634_numbers = None
+    hilbert_heat_2640_numbers = None
     neumann_aperture_2565_numbers = None
     groth_fixed_echo_heat_numbers = None
     groth_retrospective_numbers = None
@@ -1000,6 +1004,30 @@ def audit_recent_frontier(claims: dict[str, dict]) -> None:
                 groth_heat_metric_2624_numbers=winding_w6_anchors(ROOT,'manuscript/unified_sections/grothendieck_stationary_pole_entropy_2622_2623.tex','manuscript/unified_sections/grothendieck_anisotropic_heat_true_metric_2624_2625.tex')
             if 'manuscript/unified_sections/grothendieck_anisotropic_heat_true_metric_2624_2625.tex' not in row['manuscript'] or i not in groth_heat_metric_2624_numbers:
                 fail(f'{cid}: anisotropic heat / true metric chapter lacks its own inline anchor')
+            continue
+        if i in (2626, 2627, 2628, 2629):
+            if groth_kraus_parity_2626_numbers is None:
+                groth_kraus_parity_2626_numbers=winding_w6_anchors(ROOT,'manuscript/unified_sections/grothendieck_anisotropic_heat_true_metric_2624_2625.tex','manuscript/unified_sections/grothendieck_native_kraus_parity_2626_2629.tex')
+            if 'manuscript/unified_sections/grothendieck_native_kraus_parity_2626_2629.tex' not in row['manuscript'] or i not in groth_kraus_parity_2626_numbers:
+                fail(f'{cid}: native Kraus parity chapter lacks its own inline anchor')
+            continue
+        if 2630 <= i <= 2633:
+            if recovered_holonomy_2630_numbers is None:
+                recovered_holonomy_2630_numbers=winding_w6_anchors(ROOT,'manuscript/unified_sections/grothendieck_native_kraus_parity_2626_2629.tex','manuscript/unified_sections/grothendieck_reconstructed_holonomy_2630_2633.tex')
+            if 'manuscript/unified_sections/grothendieck_reconstructed_holonomy_2630_2633.tex' not in row['manuscript'] or i not in recovered_holonomy_2630_numbers:
+                fail(f'{cid}: reconstructed holonomy chapter lacks its own inline anchor')
+            continue
+        if 2634 <= i <= 2639:
+            if hilbert_rate_2634_numbers is None:
+                hilbert_rate_2634_numbers=winding_w6_anchors(ROOT,'manuscript/unified_sections/grothendieck_reconstructed_holonomy_2630_2633.tex','manuscript/unified_sections/hilbert_rate_distortion_erasure_2634_2639.tex')
+            if 'manuscript/unified_sections/hilbert_rate_distortion_erasure_2634_2639.tex' not in row['manuscript'] or i not in hilbert_rate_2634_numbers:
+                fail(f'{cid}: Hilbert rate-distortion and frame chapter lacks its own inline anchor')
+            continue
+        if 2640 <= i <= 2657:
+            if hilbert_heat_2640_numbers is None:
+                hilbert_heat_2640_numbers=winding_w6_anchors(ROOT,'manuscript/unified_sections/hilbert_rate_distortion_erasure_2634_2639.tex','manuscript/unified_sections/hilbert_global_heat_current_lie_2640_2657.tex')
+            if 'manuscript/unified_sections/hilbert_global_heat_current_lie_2640_2657.tex' not in row['manuscript'] or i not in hilbert_heat_2640_numbers:
+                fail(f'{cid}: Hilbert global heat and current chapter lacks its own inline anchor')
             continue
         if i >= FRONTIER_START and (FRONTIER_TEX not in row["manuscript"] or i not in numbers):
             fail(f"{cid}: proved recent frontier claim lacks an inline manuscript anchor")
