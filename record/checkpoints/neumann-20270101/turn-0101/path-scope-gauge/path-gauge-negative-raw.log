@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/cc682add259f/cold_reflection_jan1/verify_parametric_actual_raw_ordinary_gauge.py", line 26, in <module>
+    ck('matrix_level_equality_in_both_correct_conventions',np.linalg.norm(A-(wrongA if bad=='raw' else wrongB if bad=='ordinary' else B))<2e-12)
+  File "/workspace/scratch/cc682add259f/cold_reflection_jan1/verify_parametric_actual_raw_ordinary_gauge.py", line 9, in ck
+    if not bool(t):raise RuntimeError(k)
+                   ^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: matrix_level_equality_in_both_correct_conventions
