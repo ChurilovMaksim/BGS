@@ -1,6 +1,7 @@
 """Finite tests of the exact matrix-space mechanisms of the all-Jordan obstruction; plain NumPy."""
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 import numpy as np, itertools, json
-if not __debug__: raise RuntimeError("Run without -O/-OO: exact checks must not be stripped.")
 from numpy.linalg import norm,eigvalsh,eigh,svd
 rng=np.random.default_rng(411002)
 def herm(d):

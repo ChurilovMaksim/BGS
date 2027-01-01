@@ -3,9 +3,9 @@
 pair coefficient Parseval, real tangent minmax and spectral coarea.
 Not a proof of native Ward input, asymptotic rank or BGS.
 """
-import json, sys
 if not __debug__:
-    raise SystemExit("refuse optimized mode")
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
+import json, sys
 import numpy as np
 rng=np.random.default_rng(20270101)
 def matrix_basis(n):

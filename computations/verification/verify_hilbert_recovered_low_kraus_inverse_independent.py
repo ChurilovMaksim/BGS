@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Independent finite checks for the normalized Choi low-Kraus inverse, not actual native asymptotics."""
-if not __debug__: raise RuntimeError('unoptimized verification required')
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 import math, json, numpy as np
 from collections import Counter
 rng=np.random.default_rng(6253101);counts=Counter();worst=0.

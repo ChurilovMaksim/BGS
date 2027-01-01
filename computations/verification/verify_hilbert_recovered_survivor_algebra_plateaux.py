@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-if not __debug__: raise RuntimeError('Assertions required; -O and -OO are refused.')
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 import json
 import numpy as np
 from scipy.linalg import block_diag,expm

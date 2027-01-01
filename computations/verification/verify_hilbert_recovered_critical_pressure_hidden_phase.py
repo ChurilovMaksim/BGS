@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Finite controls only. Does not infer asymptotic separation from small samples."""
 if not __debug__:
-    raise RuntimeError("Run without -O/-OO or PYTHONOPTIMIZE.")
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 import json, math
 import numpy as np
 from scipy.special import i0,roots_laguerre

@@ -3,9 +3,10 @@
 boundary, two independent determinant forms, skew dual-Cauchy signs, and Casimir
 regions. No claim to recreate lost predecessor receipts or prove global heat.
 """
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 import json,sys,itertools,random,math
 from fractions import Fraction as Q
-if not __debug__: raise SystemExit("refuse optimized mode")
 rng=random.Random(2658)
 def det(M):
     M=[[Q(x) for x in row]for row in M];n=len(M);d=Q(1)

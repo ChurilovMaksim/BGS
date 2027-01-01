@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-if not __debug__:raise RuntimeError('Assertions required; -O and -OO are refused.')
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 from itertools import product
 from functools import lru_cache
 from fractions import Fraction as F

@@ -1,7 +1,8 @@
 """Finite HS superoperator, curvature covariance, code and primitive-index controls."""
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 import itertools as it,json,math
 import numpy as np
-if not __debug__: raise RuntimeError("verified replay needs assertions")
 rng=np.random.default_rng(20270101)
 def basis(n):
  q=[]

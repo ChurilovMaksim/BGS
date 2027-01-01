@@ -1,0 +1,1784 @@
+{
+  "scope": "exact repository test runner/modes for 16 changed maintained verifiers; no altered tests",
+  "status": "PASS",
+  "modules": 16,
+  "controls": 208,
+  "rows": [
+    {
+      "source": "computations/verification/verify_hilbert_recovered_additive_inverse_stinespring.py",
+      "source_sha256": "efb996c4c7de474c68d6e98ae7e02d1c3ff2638c3a20c63ae6366cbf414fd48f",
+      "canonical_guard_ast": true,
+      "controls": [
+        {
+          "mode": "-O",
+          "method": "entry",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "-O",
+          "method": "import",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "-OO",
+          "method": "entry",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "-OO",
+          "method": "import",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env1",
+          "method": "entry",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env1",
+          "method": "import",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env2",
+          "method": "entry",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env2",
+          "method": "import",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "normal",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "AssertionError: injected false verification predicate",
+          "output_absent": true
+        },
+        {
+          "mode": "-O",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "-OO",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env1",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env2",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        }
+      ]
+    },
+    {
+      "source": "computations/verification/verify_hilbert_recovered_arbitrary_source_trace_path_reconstructed.py",
+      "source_sha256": "b9b7065c0bed62ebc976665aa2c0b008421831475a815e5571a20f20c9787723",
+      "canonical_guard_ast": true,
+      "controls": [
+        {
+          "mode": "-O",
+          "method": "entry",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "-O",
+          "method": "import",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "-OO",
+          "method": "entry",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "-OO",
+          "method": "import",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env1",
+          "method": "entry",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env1",
+          "method": "import",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env2",
+          "method": "entry",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env2",
+          "method": "import",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "normal",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "AssertionError: injected false verification predicate",
+          "output_absent": true
+        },
+        {
+          "mode": "-O",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "-OO",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env1",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env2",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        }
+      ]
+    },
+    {
+      "source": "computations/verification/verify_hilbert_recovered_common_phase_gaussian_pressure.py",
+      "source_sha256": "f01fcd15143c2fe5d3db90db1623cbdaa228f6b03e549a04171e4ba763f0190e",
+      "canonical_guard_ast": true,
+      "controls": [
+        {
+          "mode": "-O",
+          "method": "entry",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "-O",
+          "method": "import",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "-OO",
+          "method": "entry",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "-OO",
+          "method": "import",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env1",
+          "method": "entry",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env1",
+          "method": "import",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env2",
+          "method": "entry",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env2",
+          "method": "import",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "normal",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "AssertionError: injected false verification predicate",
+          "output_absent": true
+        },
+        {
+          "mode": "-O",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "-OO",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env1",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env2",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        }
+      ]
+    },
+    {
+      "source": "computations/verification/verify_hilbert_recovered_connected_rare_clipping.py",
+      "source_sha256": "2f466c54a7f0058e0b987320feb6312887ac675d188d65ebaf4c6589d5780fdc",
+      "canonical_guard_ast": true,
+      "controls": [
+        {
+          "mode": "-O",
+          "method": "entry",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "-O",
+          "method": "import",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "-OO",
+          "method": "entry",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "-OO",
+          "method": "import",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env1",
+          "method": "entry",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env1",
+          "method": "import",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env2",
+          "method": "entry",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env2",
+          "method": "import",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "normal",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "AssertionError: injected false verification predicate",
+          "output_absent": true
+        },
+        {
+          "mode": "-O",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "-OO",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env1",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env2",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        }
+      ]
+    },
+    {
+      "source": "computations/verification/verify_hilbert_recovered_critical_pressure_hidden_phase.py",
+      "source_sha256": "e628c9f5b6134a8ea8f5c0c126bdb98d7fbcf7bb0e8dbfc7d9214c54179108f9",
+      "canonical_guard_ast": true,
+      "controls": [
+        {
+          "mode": "-O",
+          "method": "entry",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "-O",
+          "method": "import",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "-OO",
+          "method": "entry",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "-OO",
+          "method": "import",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env1",
+          "method": "entry",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env1",
+          "method": "import",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env2",
+          "method": "entry",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env2",
+          "method": "import",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "normal",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "AssertionError: injected false verification predicate",
+          "output_absent": true
+        },
+        {
+          "mode": "-O",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "-OO",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env1",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env2",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        }
+      ]
+    },
+    {
+      "source": "computations/verification/verify_hilbert_recovered_critical_pressure_moving_experiment.py",
+      "source_sha256": "51d1c61314b28e977c7fdb4cc5335d1ece96ac00cc7019c34c6dd268152443c0",
+      "canonical_guard_ast": true,
+      "controls": [
+        {
+          "mode": "-O",
+          "method": "entry",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "-O",
+          "method": "import",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "-OO",
+          "method": "entry",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "-OO",
+          "method": "import",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env1",
+          "method": "entry",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env1",
+          "method": "import",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env2",
+          "method": "entry",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env2",
+          "method": "import",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "normal",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "AssertionError: injected false verification predicate",
+          "output_absent": true
+        },
+        {
+          "mode": "-O",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "-OO",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env1",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env2",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        }
+      ]
+    },
+    {
+      "source": "computations/verification/verify_hilbert_recovered_frozen_current_quantum_lists.py",
+      "source_sha256": "6ac0d6ba2c5bb0308c26dc1f9788a3393da771863e869f0db3efad5d792350ad",
+      "canonical_guard_ast": true,
+      "controls": [
+        {
+          "mode": "-O",
+          "method": "entry",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "-O",
+          "method": "import",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "-OO",
+          "method": "entry",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "-OO",
+          "method": "import",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env1",
+          "method": "entry",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env1",
+          "method": "import",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env2",
+          "method": "entry",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env2",
+          "method": "import",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "normal",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "AssertionError: injected false verification predicate",
+          "output_absent": true
+        },
+        {
+          "mode": "-O",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "-OO",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env1",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env2",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        }
+      ]
+    },
+    {
+      "source": "computations/verification/verify_hilbert_recovered_independent_additive_inverse_coarea_controls.py",
+      "source_sha256": "2dc128c773fba59a39d208d1210dae847634ce8c7641ca03859594be02427baa",
+      "canonical_guard_ast": true,
+      "controls": [
+        {
+          "mode": "-O",
+          "method": "entry",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "-O",
+          "method": "import",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "-OO",
+          "method": "entry",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "-OO",
+          "method": "import",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env1",
+          "method": "entry",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env1",
+          "method": "import",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env2",
+          "method": "entry",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env2",
+          "method": "import",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "normal",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "AssertionError: injected false verification predicate",
+          "output_absent": true
+        },
+        {
+          "mode": "-O",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "-OO",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env1",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env2",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        }
+      ]
+    },
+    {
+      "source": "computations/verification/verify_hilbert_recovered_independent_single_winding_design_controls.py",
+      "source_sha256": "0cdd2bedaf6f3f3ce5605466034c1777bb59747d2f4de346279773ba544f0869",
+      "canonical_guard_ast": true,
+      "controls": [
+        {
+          "mode": "-O",
+          "method": "entry",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "-O",
+          "method": "import",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "-OO",
+          "method": "entry",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "-OO",
+          "method": "import",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env1",
+          "method": "entry",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env1",
+          "method": "import",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env2",
+          "method": "entry",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env2",
+          "method": "import",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "normal",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "AssertionError: injected false verification predicate",
+          "output_absent": true
+        },
+        {
+          "mode": "-O",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "-OO",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env1",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env2",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        }
+      ]
+    },
+    {
+      "source": "computations/verification/verify_hilbert_recovered_low_kraus_inverse_independent.py",
+      "source_sha256": "461fa3c48e34c842c6669585fb694be64318abc6fc63c37c997b7febb4d89b33",
+      "canonical_guard_ast": true,
+      "controls": [
+        {
+          "mode": "-O",
+          "method": "entry",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "-O",
+          "method": "import",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "-OO",
+          "method": "entry",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "-OO",
+          "method": "import",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env1",
+          "method": "entry",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env1",
+          "method": "import",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env2",
+          "method": "entry",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env2",
+          "method": "import",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "normal",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "AssertionError: injected false verification predicate",
+          "output_absent": true
+        },
+        {
+          "mode": "-O",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "-OO",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env1",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env2",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        }
+      ]
+    },
+    {
+      "source": "computations/verification/verify_hilbert_recovered_native_level_one_and_pressure_horizon.py",
+      "source_sha256": "e704673a3c3f5144f61299ce72900b411c544e8afdce9c85c029320fbc1a64e1",
+      "canonical_guard_ast": true,
+      "controls": [
+        {
+          "mode": "-O",
+          "method": "entry",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "-O",
+          "method": "import",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "-OO",
+          "method": "entry",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "-OO",
+          "method": "import",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env1",
+          "method": "entry",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env1",
+          "method": "import",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env2",
+          "method": "entry",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env2",
+          "method": "import",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "normal",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "AssertionError: injected false verification predicate",
+          "output_absent": true
+        },
+        {
+          "mode": "-O",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "-OO",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env1",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env2",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        }
+      ]
+    },
+    {
+      "source": "computations/verification/verify_hilbert_recovered_paired_testing_and_optimal_heat.py",
+      "source_sha256": "80b56f89c979e1561f64aaee37cb9dba84fd1f6a79e686b65eb95390f16c73c5",
+      "canonical_guard_ast": true,
+      "controls": [
+        {
+          "mode": "-O",
+          "method": "entry",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "-O",
+          "method": "import",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "-OO",
+          "method": "entry",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "-OO",
+          "method": "import",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env1",
+          "method": "entry",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env1",
+          "method": "import",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env2",
+          "method": "entry",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env2",
+          "method": "import",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "normal",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "AssertionError: injected false verification predicate",
+          "output_absent": true
+        },
+        {
+          "mode": "-O",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "-OO",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env1",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env2",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        }
+      ]
+    },
+    {
+      "source": "computations/verification/verify_hilbert_recovered_principal_clock_thermodynamic_entropy.py",
+      "source_sha256": "a77eeee1996b0c2125548f0a8072ef6e56038690f76f361b153d554f8ac0fb9a",
+      "canonical_guard_ast": true,
+      "controls": [
+        {
+          "mode": "-O",
+          "method": "entry",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "-O",
+          "method": "import",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "-OO",
+          "method": "entry",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "-OO",
+          "method": "import",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env1",
+          "method": "entry",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env1",
+          "method": "import",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env2",
+          "method": "entry",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env2",
+          "method": "import",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "normal",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "AssertionError: injected false verification predicate",
+          "output_absent": true
+        },
+        {
+          "mode": "-O",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "-OO",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env1",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env2",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        }
+      ]
+    },
+    {
+      "source": "computations/verification/verify_hilbert_recovered_rational_character_and_casimir_recovered.py",
+      "source_sha256": "2f5107a2c1b028b9deb6574990bd5fc32b26f898709ce06cd843e572dcfc7c17",
+      "canonical_guard_ast": true,
+      "controls": [
+        {
+          "mode": "-O",
+          "method": "entry",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "-O",
+          "method": "import",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "-OO",
+          "method": "entry",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "-OO",
+          "method": "import",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env1",
+          "method": "entry",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env1",
+          "method": "import",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env2",
+          "method": "entry",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env2",
+          "method": "import",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "normal",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "AssertionError: injected false verification predicate",
+          "output_absent": true
+        },
+        {
+          "mode": "-O",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "-OO",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env1",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env2",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        }
+      ]
+    },
+    {
+      "source": "computations/verification/verify_hilbert_recovered_survivor_Jordan_plateau.py",
+      "source_sha256": "8e9fa152362a6624ed6ab69eddf87afb0b147100860b58ccdce9e61d9040e314",
+      "canonical_guard_ast": true,
+      "controls": [
+        {
+          "mode": "-O",
+          "method": "entry",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "-O",
+          "method": "import",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "-OO",
+          "method": "entry",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "-OO",
+          "method": "import",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env1",
+          "method": "entry",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env1",
+          "method": "import",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env2",
+          "method": "entry",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env2",
+          "method": "import",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "normal",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "AssertionError: injected false verification predicate",
+          "output_absent": true
+        },
+        {
+          "mode": "-O",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "-OO",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env1",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env2",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        }
+      ]
+    },
+    {
+      "source": "computations/verification/verify_hilbert_recovered_survivor_algebra_plateaux.py",
+      "source_sha256": "74add58fa2b0acc00ad746f55e5b6ad133904a0f9075be3ec3d623c239241736",
+      "canonical_guard_ast": true,
+      "controls": [
+        {
+          "mode": "-O",
+          "method": "entry",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "-O",
+          "method": "import",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "-OO",
+          "method": "entry",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "-OO",
+          "method": "import",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env1",
+          "method": "entry",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env1",
+          "method": "import",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env2",
+          "method": "entry",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env2",
+          "method": "import",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "normal",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "AssertionError: injected false verification predicate",
+          "output_absent": true
+        },
+        {
+          "mode": "-O",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "-OO",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env1",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        },
+        {
+          "mode": "env2",
+          "method": "false_predicate_mutation",
+          "exit": 1,
+          "stdout_empty": true,
+          "stderr_last_line": "RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "output_absent": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 """Finite conditional-normalizer, convex-order and rooted double-tilt controls."""
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 import sys
-if sys.flags.optimize:
-    raise RuntimeError("Run without -O or -OO; exact finite assertions are required.")
 import json
 import math
 import numpy as np

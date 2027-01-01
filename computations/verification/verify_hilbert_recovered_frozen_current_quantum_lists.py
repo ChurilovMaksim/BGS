@@ -1,8 +1,9 @@
 """Finite actual-matrix controls for the frozen-field and logical-current arguments."""
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 from fractions import Fraction as R
 import itertools,json
 import numpy as np
-if not __debug__: raise SystemExit('refuse optimized assertions')
 rng=np.random.default_rng(11639871)
 ct={}
 def count(k,n=1): ct[k]=ct.get(k,0)+n

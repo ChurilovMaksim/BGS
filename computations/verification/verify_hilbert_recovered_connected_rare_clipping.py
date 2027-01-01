@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
 """Independent finite-dimensional controls for the four connected/rare source notes. No large-N inference."""
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 import hashlib
 import itertools as it
 import json
@@ -7,7 +9,6 @@ import math
 from fractions import Fraction as Q
 from pathlib import Path
 import numpy as np
-if not __debug__: raise RuntimeError("run without -O or -OO")
 ROOT=Path(__file__).resolve().parents[2]/'evidence/research/grothendieck_recovered_hilbert_2658_2677_20270101/source_bound_connected'
 FILES={
 "native_complementary_connected_logical_tomography.md":"9c52bead8870053257b73540853cf21370a4893cc87a17e24ae57cfd1a14c586",

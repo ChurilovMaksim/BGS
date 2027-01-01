@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Independent finite arithmetic/stabilized norm checks (not native simulation)."""
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 import json,sys,math
-if not __debug__: raise SystemExit("refuse optimized mode")
 import numpy as np
 from fractions import Fraction
 rng=np.random.default_rng(26575)

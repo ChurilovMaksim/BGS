@@ -2,8 +2,9 @@
 """Fresh finite normalized matrix Ito drift/bracket and Gaussian Gram controls.
 Not a proof of the path limit or literal native noncollapse.
 """
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 import json,sys,numpy as np
-if not __debug__: raise RuntimeError("no optimized mode")
 rng=np.random.default_rng(2027010166);counts=dict(drift=0,bracket=0,gram=0);worst=0.
 for n in (1,2,3,5,7,9):
     I=np.eye(n);B=[]
