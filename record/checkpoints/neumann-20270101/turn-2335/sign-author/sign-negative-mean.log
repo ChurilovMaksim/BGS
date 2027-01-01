@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/cc682add259f/cold_reflection_jan1/verify_passive_single_sign.py", line 72, in <module>
+    if '--bad-mean' in sys.argv:ck('deliberately_false_first_moment_suffices',np.mean((1j*np.array([.5,-.5]))**2)==0)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/cc682add259f/cold_reflection_jan1/verify_passive_single_sign.py", line 12, in ck
+    if not bool(y): raise RuntimeError(k)
+                    ^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: deliberately_false_first_moment_suffices

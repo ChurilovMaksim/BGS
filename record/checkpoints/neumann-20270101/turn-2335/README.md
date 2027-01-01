@@ -1,0 +1,8 @@
+# Hard record independent gates, passive sign author gates, and a new soft multiplicative table obstruction
+
+Raw checkpoint parent 594a9e712242d381d854d712590d0c7e46f466b8. No TRACE IDs/main admission, fixed literal native J2/Half/Sine2 OPEN.
+- 5401763a exact source author final strict/gates and frontier independent source/finite peer: hard maximal record TV and actual H×H bulk localization. All original source bytes preserved.
+- 9ee02c33 exact source author 13,141 controls, 10 bounded Lean kernels, normal/-OO, optimized adverse; root analytic PASS in previous checkpoint. Independent review pending. Single passive actual limit sign symmetry + genuine speed mean saturation iff weak cold Sine2, homogeneous multiplicities under nonempty sign-symmetric law are repeated Sine_{2m} using prior bead uniqueness. Actual infinite two tests still open.
+- 7f9bbe89 soft matrix-table theorem source and mandatory unital moment floor clarification b19e71fc, root analytic PASS pending finite and independent review. Real physical lower m+z≥N^(-1+η) for any unital *-linear tracial HS-isometric map M_d→M_N, no exact model, no d|N, no uniform K bound. Flexible virtual defining-rep dilation / bounded inverse, identity pad or trim actual tests preserving actual index. The map is a given soft associative table; arbitrary spectral tangent need not admit such. No native pair claim.
+- 642bd09c independent full source and finite PASS: 12604 independent controls, author27216, exact Lean12 replay and optimized guards; exact finite CUE coherent hook law, actual all-port delay bound and zero frequency density/gauge. No infinite literal claim.
+- f97e3516 independent analytic PASS exact source, numerical peer in progress. No arbitrary soft tangent claim.

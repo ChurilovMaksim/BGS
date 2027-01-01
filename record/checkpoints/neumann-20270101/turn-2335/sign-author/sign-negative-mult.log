@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/cc682add259f/cold_reflection_jan1/verify_passive_single_sign.py", line 73, in <module>
+    if '--bad-mult' in sys.argv:ck('deliberately_false_discard_dark',1/4==1)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/cc682add259f/cold_reflection_jan1/verify_passive_single_sign.py", line 12, in ck
+    if not bool(y): raise RuntimeError(k)
+                    ^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: deliberately_false_discard_dark

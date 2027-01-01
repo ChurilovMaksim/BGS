@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/cc682add259f/neumann_20270101/native_noncommon/hard/verify_hard_dwell.py", line 61, in <module>
+    ck('full native hard Bowen box vs independently wrapped true finite cat',bool(live)==bool(pred))
+  File "/workspace/scratch/cc682add259f/neumann_20270101/native_noncommon/hard/verify_hard_dwell.py", line 9, in ck
+    if not cond: raise ArithmeticError(key)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: full native hard Bowen box vs independently wrapped true finite cat

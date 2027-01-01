@@ -1,0 +1,3 @@
+# Binding clarification for 7f9bbe89: invertibility versus a uniform inverse bound
+
+For the unital isometric chart in SHA256 7f9bbe89cae0ad12b24e797c6f85f42575af6cf4a63dc6fdd1c2fbce08c423dc, the scalar basis entry is S(I)=I. Thus K=d⁻² Σ_i S(B_i)S(B_i)* ≥ I/d² at each finite d. Replace the phrase “K need not be invertible” at the end of §1 by “No dimension-uniform lower spectral bound or well-conditioned exact inverse is assumed; the scalar slot gives only K≥I/d².” The rectangular dilation and bounded truncation proof works even if the T*T under consideration has kernel and remains valid in the unital situation with this extra positive finite floor. No inequality, scope or exponent changes. No exact inverse of K is used.
