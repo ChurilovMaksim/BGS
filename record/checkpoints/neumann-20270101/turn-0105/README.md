@@ -1,0 +1,4 @@
+# Complete parametric path independent audit and new unplanted self-echo candidate
+
+Parent c67e20bef866c01108476bd4bfa1e3a02b31d46d. Raw only. 10ee6976 full joint independent PASS 2132, author2246/8 plus703 direct raw/ordinary gauge and mandatory TRACE420 priority/hard signed anchor addendum. Actual physical perturbation path component density and escaped tag locked simultaneously across bounded parameter windows; no evaluation of density/tag or microscopic Sine.
+New c391beb3 candidate all intrinsic actual adjacent d-by-d repeated shores with 17m/50≤d<m/2 (odd/even clock), no planted geometry or goodness restriction: explicit q,z closure and bounded deck branches, first self-record selector, intended true full unrestricted partner incl noncommon raw exp(-.002m). Frozen source only; root/independent actual phase and gate review pending. Do not equate any claimed sector removal with full BGS.
