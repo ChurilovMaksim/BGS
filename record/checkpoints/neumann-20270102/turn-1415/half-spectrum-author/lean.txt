@@ -1,0 +1,5 @@
+Bgs.RoughHyperbolicTraceFinite.first_transformed_amplitude (m slope residual : Rat) (h : m = slope * (1 + residual)) :
+  m - slope = slope * residual
+Bgs.RoughHyperbolicTraceFinite.second_log_ratio (z slope y ratio : Rat) (h : z = ratio * y * slope) :
+  z - y * slope = (ratio - 1) * y * slope
+Bgs.RoughHyperbolicTraceFinite.all_root_square_margin : 492 / 1000 - 490004 / 1000000 - 557 / 1000000 > 1 / 1000

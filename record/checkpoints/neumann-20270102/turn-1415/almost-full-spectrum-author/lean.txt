@@ -1,0 +1,6 @@
+Bgs.BalancedPhysicalTraceModulus.both_true_lengths_floor (m s d r : Int) (h : 2 ≤ r + s - d) :
+  2 * (kfloor m s d r + r) ≥ m ∧ 2 * (m - kfloor m s d r + s - d) ≥ m
+Bgs.BalancedPhysicalTraceModulus.clipped_sqrt_square (x y : Rat) (hx : 0 ≤ x) (hxy : x ≤ y) :
+  (y - x) * (y - x) ≤ y * y - x * x
+Bgs.BalancedPhysicalTraceModulus.signed_negative_overhang_Q (s d : Int) (hs : 0 ≤ s) (hd : 0 ≤ d) :
+  d + max 0 (d - s) ≤ 2 * d

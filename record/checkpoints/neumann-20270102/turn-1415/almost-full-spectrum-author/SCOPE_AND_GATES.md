@@ -1,0 +1,3 @@
+# Author gates and scope
+
+Frozen 2a75b349: balanced starts, true trace moduli and squared error relative to 1+the actual modulus through .98 log-lambda(N), not absolute error on the squares at this larger range. Normal and optimized Python outputs are identical for 97,566 cases, including exact true-41-level and both-parity calendar placements and adverse wrong-midpoint schedules. The 12 strict Lean finite kernels include both nearest-integer rounding cases, true negative old overhangs, clipping at zero and the error budgets. Oscillatory integrals and the genuine spectral bridge remain analytic parts of the proof.
