@@ -1864,3 +1864,5 @@ import Bgs.NativeTorsionChargeCalibrationFinite
 import Bgs.RegularSignedSymmetricSmallPhaseFinite
 import Bgs.ScalarRegularFiniteGlobalUIFinite
 import Bgs.ScalarSineGlobalPVFinite
+import Bgs.GenuinePowerSieveFinite
+import Bgs.CommonPowerCovarianceFinite

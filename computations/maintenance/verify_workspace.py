@@ -1170,6 +1170,10 @@ REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
     'verify_single_occupancy_calibration',
     'verify_true_w6_level_two_conditioning',
     'verify_true_w6_path_moderate',
+    # TRACE2771/2772: two scoped author kernels and their distinct independent implementation.
+    'verify_genuine_power_sieve',
+    'verify_common_power_cone',
+    'independent_genuine_power_hierarchy',
 })
 
 
