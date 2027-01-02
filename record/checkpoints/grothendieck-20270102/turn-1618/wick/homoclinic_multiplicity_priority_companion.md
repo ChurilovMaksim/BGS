@@ -1,0 +1,3 @@
+# Priority correction for a30497bf
+
+TRACE1250 §6 (`mathematics/fixed-map/native_full_quantum_corrected_joint_homoclinic_exact_haar_phase.md`) already proves the literal entire representation maximal joint spectral type Haar, using exactly the dense character-vector argument. Credit that result directly; statement 1 of a30497bf is only a general restatement of its proof, NOT a new native theorem. The genuinely additional candidate is homogeneity of multiplicity via dense dual shifts, the bare N² explicit value, and the rank-one invariant-subsection description of the remainder as a measurable unitary fiber cocycle. Native τ≠0 multiplicity and actual finite-period trace representation remain open. No new claim of maximal spectral type novelty.

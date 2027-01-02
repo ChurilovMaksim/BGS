@@ -1,0 +1,24 @@
+LocalBlockGridFinite.lean:5:24: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  d ≥ 0
+  c ≥ 0
+  b ≥ 0
+  b + c - d ≥ 1
+  a ≥ 0
+  a - b ≥ 0
+  a - c ≥ 0
+where
+ a := ↑(64 * l) * ↑l
+ b := ↑G
+ c := ↑H
+ d := ↑(128 * l) * ↑l
+LocalBlockGridFinite.lean:8:3: error: unknown tactic
+LocalBlockGridFinite.lean:7:42: error: unsolved goals
+g l : Nat
+hl : 0 < l
+h : g * (16 * l * l) ≤ 128 * l * l
+⊢ g ≤ 8
+'windowContainsFull' depends on axioms: [propext, Quot.sound]
+'gridGap' depends on axioms: [sorryAx]
+'gridPrefix' depends on axioms: [sorryAx]
+'degreeBound' depends on axioms: [propext, Quot.sound]

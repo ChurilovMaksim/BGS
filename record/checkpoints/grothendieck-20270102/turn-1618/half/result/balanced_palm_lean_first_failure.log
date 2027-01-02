@@ -1,0 +1,16 @@
+BalancedPalmFinite.lean:8:45: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c ≥ 0
+  b ≥ 0
+  b - c ≥ 0
+  a ≥ 0
+  a - c ≤ -1
+where
+ a := ↑(if g ≤ K then g else K)
+ b := ↑K
+ c := ↑g
+'cyclicGapTwo' depends on axioms: [propext, Quot.sound]
+'cyclicGapThree' depends on axioms: [propext, Quot.sound]
+'firstSuccessTrunc' depends on axioms: [sorryAx]
+'residualCountFloor' depends on axioms: [propext, Quot.sound]
+'residualSuccessFloor' depends on axioms: [propext, Quot.sound]
