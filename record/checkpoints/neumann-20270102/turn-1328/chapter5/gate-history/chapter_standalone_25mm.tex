@@ -1,0 +1,28 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=25mm,headheight=15pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools,microtype}
+\usepackage{mathrsfs}
+\usepackage{graphicx,booktabs,longtable,array,calc,multirow}
+\usepackage{tikz}
+\usetikzlibrary{positioning, arrows.meta}
+\usepackage{enumitem,fvextra,xurl}
+\usepackage{needspace}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Quantum Chaos and Arithmetic Maps: Exact Results and the Open BGS Frontier},pdfauthor={Maksim Churilov; BGS research programme},pdfsubject={Living research monograph: exact quantum-map results, spectral obstructions, and open microscopic BGS universality},pdfkeywords={BGS conjecture, quantum chaos, cat maps, Weyl quantization, signed joint traces, Sine2, arithmetic return laws}}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small BGS research programme}\fancyhead[R]{\small Continuing research monograph}\fancyfoot[C]{\thepage}
+\setlength{\emergencystretch}{3em}\setlength{\parskip}{2pt}\setcounter{tocdepth}{1}
+\makeatletter\renewcommand{\@pnumwidth}{3em}\renewcommand{\@tocrmarg}{4em}\renewcommand{\l@section}[2]{\@dottedtocline{1}{0em}{2.5em}{\bfseries #1}{\bfseries #2}}\makeatother
+\setlist{nosep}
+\DefineVerbatimEnvironment{verbatim}{Verbatim}{breaklines=true,fontsize=\small}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\providecommand{\passthrough}[1]{#1}\providecommand{\pandocbounded}[1]{#1}
+\newtheorem{theorem}{Theorem}[section]\newtheorem{proposition}[theorem]{Proposition}\newtheorem{corollary}[theorem]{Corollary}\newtheorem{lemma}[theorem]{Lemma}\newtheorem{remark}[theorem]{Remark}
+\newcommand{\Fp}{\mathbf F_p}\newcommand{\Q}{\mathbf Q}\newcommand{\Z}{\mathbf Z}\newcommand{\Res}{\operatorname{Res}}\newcommand{\Norm}{\operatorname{N}}\newcommand{\Var}{\operatorname{Var}}\newcommand{\Disc}{\operatorname{Disc}}\newcommand{\ord}{\operatorname{ord}}
+\numberwithin{equation}{section}
+\providecommand{\BgsSource}[2]{\href{https://github.com/ChurilovMaksim/BGS/blob/main/#1}{#2}}
+\begin{document}
+\input{../chapter/neumann_reviewed_frontier_provisional.tex}
+\end{document}

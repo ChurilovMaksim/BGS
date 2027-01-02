@@ -1,0 +1,75 @@
+{
+  "checks": {
+    "Jacobi extension has nonzero nilpotent factor": 1,
+    "actual Fourier pullback shift phase and transpose": 144,
+    "correct transformed polynomial": 1,
+    "direct integral (normalized discrete measure) invariant": 36,
+    "distinct bilateral Fourier frequencies on Salem matrix": 108,
+    "exact integral canonical symplectic parity": 1,
+    "exact source": 1,
+    "finite physical periodic count vs factor norm via resultant": 12,
+    "irreducible transformed Salem": 1,
+    "neutral factors retained in exact physical count": 12,
+    "nonsemisimple repeated rational factor": 1,
+    "one unit-circle reciprocal pair and one hyperbolic pair": 1,
+    "repeated neutral example is truly symplectic parity": 1,
+    "required adverse ignoring neutral oscillatory factor changes exact resultant": 1,
+    "required adverse phase sign reversal detected": 1
+  },
+  "negative_controls": {
+    "ignoring neutral oscillatory factor changes exact resultant": 12,
+    "phase sign reversal detected": 36
+  },
+  "neutral_period_counts": [
+    [
+      1,
+      "16"
+    ],
+    [
+      2,
+      "2816"
+    ],
+    [
+      3,
+      "250000"
+    ],
+    [
+      4,
+      "16265216"
+    ],
+    [
+      5,
+      "852873616"
+    ],
+    [
+      7,
+      "1310576198416"
+    ],
+    [
+      9,
+      "588280770250000"
+    ],
+    [
+      13,
+      "9773010218359256668816"
+    ],
+    [
+      16,
+      "1757874570569001930002006016"
+    ],
+    [
+      19,
+      "39607939851847307849954540611216"
+    ],
+    [
+      23,
+      "370219879604220082161801592660593926416"
+    ],
+    [
+      29,
+      "2467463282652789544365422305963107543068891088016"
+    ]
+  ],
+  "scope": "Fixed Salem A and Jordan extension, exact periodic norms and bilateral Fourier computations on finite tori; not general asymptotic verification.",
+  "total": 322
+}
