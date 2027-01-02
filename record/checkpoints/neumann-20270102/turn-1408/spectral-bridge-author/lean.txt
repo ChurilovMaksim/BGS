@@ -1,0 +1,7 @@
+Bgs.NativeSummableSpectralBridge.finite_geometric (q : Rat) (n : Nat) : (1 - q) * sumR (fun j => q ^ j) n = 1 - q ^ n
+Bgs.NativeSummableSpectralBridge.separate_prefix_and_tail (f : Nat → Rat) (b n : Nat) (u v : Rat) (hf : sumR f b ≤ u)
+  (ht : sumR (fun j => f (b + j)) n ≤ v) : sumR f (b + n) ≤ u + v
+Bgs.NativeSummableSpectralBridge.square_difference_upper (a b e : Rat) (hs : 0 ≤ a + b) (he : a - b ≤ e) :
+  a * a - b * b ≤ e * (a + b)
+Bgs.NativeSummableSpectralBridge.macro_active_hinge (r s d j L : Int) (hr : 8 * r ≥ L) (hs : 8 * s ≥ L)
+  (hd : 10 * d ≤ L) (hj : 10 * j ≤ L) (hp : L ≥ 0) : r + s - d - j + 1 > 0
