@@ -1,0 +1,38 @@
+groth-20270102/general/SoftSchurDefectFinite.lean:8:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  b - d - 2*e + f ≥ 1
+where
+ b := r * (2 * r)
+ d := r * (r * a)
+ e := r * r
+ f := a * (r * r)
+groth-20270102/general/SoftSchurDefectFinite.lean:6:78: warning: This simp argument is unused:
+  Int.add_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.sub_mul, Int.mul_sub, Int.one_mul, Int.mul_one, Int.mul_add, Int.mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+groth-20270102/general/SoftSchurDefectFinite.lean:10:88: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  d ≥ 0
+  c ≥ 1
+  b ≥ 0
+  a ≥ 0
+  a - b ≥ 0
+  a - d ≤ -1
+where
+ a := ↑r
+ b := ↑n * ↑t
+ c := ↑t
+ d := ↑n
+groth-20270102/general/SoftSchurDefectFinite.lean:12:56: warning: Variable name `ht` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ht
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'lower_entry_defect' does not depend on any axioms
+'cusp_scalar_rearrangement' depends on axioms: [propext, sorryAx]
+'sorted_square_defect_count' depends on axioms: [sorryAx]
+'cayley_real_part_bound' depends on axioms: [propext, Quot.sound]
