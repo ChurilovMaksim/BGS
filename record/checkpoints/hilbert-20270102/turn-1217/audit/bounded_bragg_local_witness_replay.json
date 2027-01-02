@@ -1,0 +1,35 @@
+{
+  "checks": {
+    "entire_origin_witness": 322,
+    "exact_bounded_clip": 3734,
+    "exact_centered_clip": 4275,
+    "exact_mass_balance": 510,
+    "exact_sine_count_variance": 72,
+    "literal_exact_constants": 1,
+    "rare_spike_requires_compensation": 1,
+    "short_upper": 1,
+    "true_common_origin_fourier": 322
+  },
+  "examples": {
+    "actual_bare_1": {
+      "centered": 0.5659671,
+      "coefficient": 1.0,
+      "corrected": 1.0,
+      "uncorrected": 0.868071
+    },
+    "actual_bare_2": {
+      "centered": 0.5698647,
+      "coefficient": 1.0,
+      "corrected": 1.0,
+      "uncorrected": 0.8561462
+    },
+    "rare_spike": {
+      "centered": 0.9999229,
+      "coefficient": 1.0,
+      "corrected": 1.0,
+      "uncorrected": 0.0101896
+    },
+    "short_window_sine_upper_with_exact_count": 0.35511282
+  },
+  "total": 9238
+}
