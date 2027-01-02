@@ -1,0 +1,8 @@
+ClosedRibbonFinite.lean:12:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  a - 2*b ≥ 1
+where
+ a := ss * (u * 2)
+ b := u * ss
+'ribbon_shoelace' depends on axioms: [propext, sorryAx]
+'cut_relation' depends on axioms: [propext, Classical.choice, Quot.sound]

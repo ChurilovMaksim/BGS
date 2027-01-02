@@ -1,0 +1,24 @@
+# Canonical removal of low mixed-product short-anchor winding classes in the actual half primitive
+
+**Native elementary bound, scoped.** In the actual nonlinear primitive anti-diagonal of 4d36/806af14a and the support-weighted canonical transfer e3c56348, fix 0<ε<1. For each d≤100 L, L=log_λ N, use balanced integer winding representatives n of bare short-anchor displacements in G_d=Fix S^d. Define the set of displacements whose representative satisfies |n_u n_s|≤N^(1−ε), with n_u,n_s coordinates on the two eigenlines in a fixed compatible real frame. Then the contribution to the actual primitive antidiagonal sum from ALL such ordered root pairs, after canonical N^-1 normalization, is O_ε(N^-ε/2) **even after absolute values of its fully formed signed primitive factors and any further weights of modulus at most one**. Distinct or repeated short anchors are included; independently all same-geometric pairs of period-d roots have O(N^-1 polylog N) cost. This is a genuine zero-clock cancellation reduction on the actual primitive, not a phase estimate on the remaining high mixed products. It neither asserts the entire half hinge vanishes nor transfers arbitrary cut-dependent masks back onto the original raw flight union.
+
+## Balanced winding geometry
+
+The displacement group is G_d≈Z²/Γ_d, Γ_d=(S^d−I)Z². Multiply the integer generator matrix on the right by S^-floor(d/2) (unimodular) to obtain the same lattice. Its singular values in the fixed real eigenframe lie between cλ^(d/2) and Cλ^(d/2), since the eigenvalues after balancing are (λ^d−1)λ^-floor(d/2) and (λ^-d−1)λ^floor(d/2). Hence a centered fundamental parallelogram contains one representative of each coset (choose a fixed half-open convention) of size ≤Cλ^(d/2). For any nonzero integer vector n the product |n_u n_s| is bounded below by a positive constant, because in this quadratic eigenbasis it is a fixed positive multiple of |n_q²−2n_p²|, a nonzero integer. For any two different integer vectors inside |n_u|≤A, |n_s|≤B, their s difference is ≥c/(2A) by applying this product bound to their difference. Thus packing on the s interval gives at most C(AB+1) integer vectors; this is uniform in eccentricity. For the selected set, every nonzero representative satisfies |n_u|≥c λ^-d/2 and |n_u|≤Cλ^d/2. Partition this range dyadically into O(1+d) scales A. In the annular block A<|n_u|≤2A, |n_s|≤N^(1−ε)/A; each has O(N^(1−ε)+1) representatives. Hence selected displacement count ≤C(1+d)(N^(1−ε)+1), including zero. No restriction on direction or on separate magnitudes of u,s.
+
+## Actual signed primitive product bound
+
+Write P_{d,t}(Y) for the individual terminal-root contribution to the exact primitive P_t of 806af14a §5 (cyclic terminal reroot Y=F^tX). Its genuine inverse action factor has modulus1, and its amplitude is R_d(Y)^−1/2 times the actual one-root primitive integral. Formula (6) there gives uniform ≤C(1+d)^2 min(v,v^-.98)≤C(1+d)^2, v=N/R_t(X)>0, on every fixed logarithmic window. The same applies after reroot since only a genuine cyclic change of base. Thus
+
+    |P_{d,t}(Y)| ≤ C(1+d)^2 R_d(Y)^−1/2,
+    Σ_{Y∈Fix F^d}|P_{d,t}(Y)|² ≤ C(1+d)^4,
+
+using pressure-zero periodic bound for the actual inverse stability weight (TRACE1249 and Livšic identification; repeats included). For any bare displacement class v in G_d, true map H_conj transports the permutation x↦x+v of the full rooted grid to a permutation of physical anchors. Cauchy–Schwarz therefore bounds
+
+    Σ_{x∈G_d}|P_{d,r}(H_conj x) P_{d,s}(H_conj(x+v))|≤C(1+d)^4.
+
+No cancellation is needed within the displacement; hence any extra bounded weights on this selected sector are also allowed. Multiplying by the selected class count, then by O((log N)^2) actual antidiagonal schedules with d≤100L, r,s≥1, r+s=d+j, j=0,1, and canonical N^-1, gives O(polylog N N^-ε), hence O(N^-ε/2). All numbers are at most logarithmic except the explicit N^(1−ε); the balanced winding count is not a two-dimensional isotropic count with separate cutoff N^(1−ε). Even if every possible selected displacement occurs, the result holds.
+
+Same-geometric root pairs form a graph of max row and column degree ≤d (same cyclic orbit, including proper repeats). By AM-GM or Cauchy–Schwarz over edges, their total primitive product at fixed d,r,s is ≤ C d(1+d)^4; normalization and schedule count give O(N^-1 polylog). This statement is independent of the winding mask and may overlap it (the union estimate just adds costs).
+
+**Remaining genuine gap.** At d≈2L the winding quotient has ≍N² classes, while the result erases only O(N^(1−ε) polylog) classes; high mixed products still require a physical signed mechanism. This bound is compatible with the failure of absolute phase-blind approaches for the full critical chamber and does not prove a weighted Weyl trace estimate.
