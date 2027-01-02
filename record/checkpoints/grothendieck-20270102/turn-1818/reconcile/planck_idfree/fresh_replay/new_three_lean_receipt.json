@@ -1,0 +1,39 @@
+[
+  {
+    "source": "planck_idfree/raw/packet-1803/general/GeometricPlanckFinite.lean",
+    "sha256": "ea60f164e9613f5cd2b309a31465349475600907f93fde00f785d691d100f46b",
+    "names": [
+      "cyclic_weight_repetition",
+      "centered_baseline_numerators",
+      "remove_one_mass",
+      "high_mass_from_low_cap"
+    ],
+    "returncode": 0,
+    "output_sha256": "b715691b6dc31703a8cd4d9f6042167951ff407d3fb562423b859d0160152aa3",
+    "output": "'cyclic_weight_repetition' depends on axioms: [propext, Quot.sound]\n'centered_baseline_numerators' depends on axioms: [propext, Quot.sound]\n'remove_one_mass' depends on axioms: [propext, Quot.sound]\n'high_mass_from_low_cap' depends on axioms: [propext, Quot.sound]\n"
+  },
+  {
+    "source": "planck_idfree/raw/packet-1809/general/GeometricCotangentOrbitFinite.lean",
+    "sha256": "bd703b1a6fdc2cd16fa8f2f21274763360b2f47ede4ea312df1670b1211c6eaa",
+    "names": [
+      "rankone_two_label_second_moment",
+      "closed_two_step",
+      "orbit_weight_sum"
+    ],
+    "returncode": 0,
+    "output_sha256": "c734b8cebc414271ffe711450c6e87f17bb05ca87a5ce3fb806a546b5432ec18",
+    "output": "'rankone_two_label_second_moment' depends on axioms: [propext, Quot.sound]\n'closed_two_step' depends on axioms: [propext, Quot.sound]\n'orbit_weight_sum' depends on axioms: [propext, Quot.sound]\n"
+  },
+  {
+    "source": "planck_idfree/raw/packet-1809/root_planck/MacroscopicRankTwoFinite.lean",
+    "sha256": "1037c26081ef6fb44f55453f2b0ba0d97ad511fb8e2cbca7f964bb0d4f7006d1",
+    "names": [
+      "rank_two_discriminant",
+      "rank_two_mass_trace",
+      "rank_two_characteristic"
+    ],
+    "returncode": 0,
+    "output_sha256": "9714e1529b1489e4d9b33d79cdc0f31e6b1cd49d26171e034ce00c840b6cbe4a",
+    "output": "'rank_two_discriminant' depends on axioms: [propext, Classical.choice, Quot.sound]\n'rank_two_mass_trace' depends on axioms: [propext, Quot.sound]\n'rank_two_characteristic' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  }
+]

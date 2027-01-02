@@ -1,0 +1,17 @@
+groth-20270102/general/FullGaussianGeometricCotangentFinite.lean:7:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  a * c
+in the target expression
+  a - c * a * c = a - c * a + (c * a - c * a * c)
+
+a c : Int
+⊢ a - c * a * c = a - c * a + (c * a - c * a * c)
+groth-20270102/general/FullGaussianGeometricCotangentFinite.lean:21:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c - d + e ≤ -1
+where
+ c := 4 * b * b
+ d := 9 * b * b
+ e := 5 * b * b
+'cutoff_trace_split' depends on axioms: [propext, sorryAx]
+'first_mass_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'bare_frobenius_denominator' depends on axioms: [propext, sorryAx]

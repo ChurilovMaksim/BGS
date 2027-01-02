@@ -1,0 +1,50 @@
+[
+  {
+    "script": "planck_idfree/raw/packet-1803/general/verify_geometric_Planck_weighted_negative_modes.py",
+    "sha256": "e59c319d6f20d862a6c8b71610a6f0f0df566e70e38a25bd9180b48ca101d482",
+    "normal": {
+      "returncode": 0,
+      "sha256": "1215b2023608e9b91ef04980c4739fa6cdd3d50e8f6df32fe65a29ebd23140e1",
+      "stdout": "{\n  \"checks\": {\n    \"affine_two_ended\": 110,\n    \"geometric_trace\": 5,\n    \"geometric_HS\": 5,\n    \"geometric_many_modes\": 5,\n    \"rank_one_negative_count\": 2,\n    \"negative_mass\": 2\n  },\n  \"maxerr\": {\n    \"affine_two_ended\": 0,\n    \"geometric_trace\": 0,\n    \"geometric_HS\": 0,\n    \"geometric_many_modes\": 0,\n    \"rank_one_negative_count\": 0,\n    \"negative_mass\": 0\n  },\n  \"affine_geometric\": [\n    {\n      \"R\": 8,\n      \"trace\": 44.882280429778625,\n      \"HS2\": 39.11985370057309,\n      \"n_positive_geometric\": 122,\n      \"n_geometric_above_point15\": 64,\n      \"affine_sum_HS_22\": 32.881605828350395\n    },\n    {\n      \"R\": 16,\n      \"trace\": 180.0742043846497,\n      \"HS2\": 148.29535537405766,\n      \"n_positive_geometric\": 514,\n      \"n_geometric_above_point15\": 260,\n      \"affine_sum_HS_22\": 45.02411755332393\n    },\n    {\n      \"R\": 32,\n      \"trace\": 720.3001162537762,\n      \"HS2\": 574.1014141985311,\n      \"n_positive_geometric\": 2046,\n      \"n_geometric_above_point15\": 1034,\n      \"affine_sum_HS_22\": 71.6195034499976\n    },\n    {\n      \"R\": 64,\n      \"trace\": 2881.200490218482,\n      \"HS2\": 2281.311602534807,\n      \"n_positive_geometric\": 8212,\n      \"n_geometric_above_point15\": 4196,\n      \"affine_sum_HS_22\": 125.37234538008488\n    },\n    {\n      \"R\": 96,\n      \"trace\": 6482.701103026657,\n      \"HS2\": 5130.451422704616,\n      \"n_positive_geometric\": 18484,\n      \"n_geometric_above_point15\": 9444,\n      \"affine_sum_HS_22\": 178.69223343016333\n    }\n  ],\n  \"synthetic_C1_means\": [\n    {\n      \"R\": 8,\n      \"R_times_leading_mu_norm\": 0.5832766536316867,\n      \"first_correction_scaled_mean_norm\": 0.16454542144941475\n    },\n    {\n      \"R\": 16,\n      \"R_times_leading_mu_norm\": 0.3089740527346377,\n      \"first_correction_scaled_mean_norm\": 0.0803131850527738\n    },\n    {\n      \"R\": 32,\n      \"R_times_leading_mu_norm\": 0.18240892109049778,\n      \"first_correction_scaled_mean_norm\": 0.04409334525861124\n    },\n    {\n      \"R\": 64,\n      \"R_times_leading_mu_norm\": 0.11158557806020956,\n      \"first_correction_scaled_mean_norm\": 0.025113285132390355\n    },\n    {\n      \"R\": 128,\n      \"R_times_leading_mu_norm\": 0.06853873727908712,\n      \"first_correction_scaled_mean_norm\": 0.014378537022892166\n    }\n  ]\n}\n",
+      "stderr": ""
+    },
+    "OO": {
+      "returncode": 0,
+      "sha256": "1215b2023608e9b91ef04980c4739fa6cdd3d50e8f6df32fe65a29ebd23140e1",
+      "stdout": "{\n  \"checks\": {\n    \"affine_two_ended\": 110,\n    \"geometric_trace\": 5,\n    \"geometric_HS\": 5,\n    \"geometric_many_modes\": 5,\n    \"rank_one_negative_count\": 2,\n    \"negative_mass\": 2\n  },\n  \"maxerr\": {\n    \"affine_two_ended\": 0,\n    \"geometric_trace\": 0,\n    \"geometric_HS\": 0,\n    \"geometric_many_modes\": 0,\n    \"rank_one_negative_count\": 0,\n    \"negative_mass\": 0\n  },\n  \"affine_geometric\": [\n    {\n      \"R\": 8,\n      \"trace\": 44.882280429778625,\n      \"HS2\": 39.11985370057309,\n      \"n_positive_geometric\": 122,\n      \"n_geometric_above_point15\": 64,\n      \"affine_sum_HS_22\": 32.881605828350395\n    },\n    {\n      \"R\": 16,\n      \"trace\": 180.0742043846497,\n      \"HS2\": 148.29535537405766,\n      \"n_positive_geometric\": 514,\n      \"n_geometric_above_point15\": 260,\n      \"affine_sum_HS_22\": 45.02411755332393\n    },\n    {\n      \"R\": 32,\n      \"trace\": 720.3001162537762,\n      \"HS2\": 574.1014141985311,\n      \"n_positive_geometric\": 2046,\n      \"n_geometric_above_point15\": 1034,\n      \"affine_sum_HS_22\": 71.6195034499976\n    },\n    {\n      \"R\": 64,\n      \"trace\": 2881.200490218482,\n      \"HS2\": 2281.311602534807,\n      \"n_positive_geometric\": 8212,\n      \"n_geometric_above_point15\": 4196,\n      \"affine_sum_HS_22\": 125.37234538008488\n    },\n    {\n      \"R\": 96,\n      \"trace\": 6482.701103026657,\n      \"HS2\": 5130.451422704616,\n      \"n_positive_geometric\": 18484,\n      \"n_geometric_above_point15\": 9444,\n      \"affine_sum_HS_22\": 178.69223343016333\n    }\n  ],\n  \"synthetic_C1_means\": [\n    {\n      \"R\": 8,\n      \"R_times_leading_mu_norm\": 0.5832766536316867,\n      \"first_correction_scaled_mean_norm\": 0.16454542144941475\n    },\n    {\n      \"R\": 16,\n      \"R_times_leading_mu_norm\": 0.3089740527346377,\n      \"first_correction_scaled_mean_norm\": 0.0803131850527738\n    },\n    {\n      \"R\": 32,\n      \"R_times_leading_mu_norm\": 0.18240892109049778,\n      \"first_correction_scaled_mean_norm\": 0.04409334525861124\n    },\n    {\n      \"R\": 64,\n      \"R_times_leading_mu_norm\": 0.11158557806020956,\n      \"first_correction_scaled_mean_norm\": 0.025113285132390355\n    },\n    {\n      \"R\": 128,\n      \"R_times_leading_mu_norm\": 0.06853873727908712,\n      \"first_correction_scaled_mean_norm\": 0.014378537022892166\n    }\n  ]\n}\n",
+      "stderr": ""
+    }
+  },
+  {
+    "script": "planck_idfree/raw/packet-1809/general/verify_geometric_Planck_cotangent_orbit_law.py",
+    "sha256": "0206ce088040c065ddecf98a582955bf608a47f6846d37792cd86ccb45645858",
+    "normal": {
+      "returncode": 0,
+      "sha256": "8f2e0c1d88effbcdb6386246571de82c6168019de5c2de1ed6751cf1ab32e7a8",
+      "stdout": "{\n  \"checks\": {\n    \"infinite_rankone_fiber\": 5,\n    \"fixed_closed_word_moment\": 40\n  },\n  \"maxerr\": {\n    \"infinite_rankone_fiber\": 1.1368683772161603e-11,\n    \"fixed_closed_word_moment\": 2.5579538487363607e-13\n  },\n  \"affine_orbit_law\": [\n    {\n      \"R\": 8,\n      \"normalized_bounded_trace\": 0.25957919941961605,\n      \"orbit_count\": 110\n    },\n    {\n      \"R\": 16,\n      \"normalized_bounded_trace\": 0.2662892128217917,\n      \"orbit_count\": 470\n    },\n    {\n      \"R\": 32,\n      \"normalized_bounded_trace\": 0.26781538274984673,\n      \"orbit_count\": 1878\n    },\n    {\n      \"R\": 64,\n      \"normalized_bounded_trace\": 0.2675174401012487,\n      \"orbit_count\": 7530\n    },\n    {\n      \"R\": 96,\n      \"normalized_bounded_trace\": 0.2675173866188596,\n      \"orbit_count\": 16968\n    }\n  ]\n}\n",
+      "stderr": ""
+    },
+    "OO": {
+      "returncode": 0,
+      "sha256": "8f2e0c1d88effbcdb6386246571de82c6168019de5c2de1ed6751cf1ab32e7a8",
+      "stdout": "{\n  \"checks\": {\n    \"infinite_rankone_fiber\": 5,\n    \"fixed_closed_word_moment\": 40\n  },\n  \"maxerr\": {\n    \"infinite_rankone_fiber\": 1.1368683772161603e-11,\n    \"fixed_closed_word_moment\": 2.5579538487363607e-13\n  },\n  \"affine_orbit_law\": [\n    {\n      \"R\": 8,\n      \"normalized_bounded_trace\": 0.25957919941961605,\n      \"orbit_count\": 110\n    },\n    {\n      \"R\": 16,\n      \"normalized_bounded_trace\": 0.2662892128217917,\n      \"orbit_count\": 470\n    },\n    {\n      \"R\": 32,\n      \"normalized_bounded_trace\": 0.26781538274984673,\n      \"orbit_count\": 1878\n    },\n    {\n      \"R\": 64,\n      \"normalized_bounded_trace\": 0.2675174401012487,\n      \"orbit_count\": 7530\n    },\n    {\n      \"R\": 96,\n      \"normalized_bounded_trace\": 0.2675173866188596,\n      \"orbit_count\": 16968\n    }\n  ]\n}\n",
+      "stderr": ""
+    }
+  },
+  {
+    "script": "planck_idfree/raw/packet-1809/root_planck/verify_macroscopic_rank_two_law.py",
+    "sha256": "c90512e9e04f682942ad978c0d08958aea81a47e162809c98b4fb1185bcd52e8",
+    "normal": {
+      "returncode": 0,
+      "sha256": "904b6393eebd644b99963110baaa8e4021c774aa6e22996122039f5d57f6651e",
+      "stdout": "{\"counts\": {\"adverse_large\": 18, \"exact_rank2\": 432, \"perturbation\": 432}, \"max_errors\": {\"exact\": 5.874578601350322e-12, \"perturb\": 0.0, \"stable\": 0.0}}\n",
+      "stderr": ""
+    },
+    "OO": {
+      "returncode": 0,
+      "sha256": "904b6393eebd644b99963110baaa8e4021c774aa6e22996122039f5d57f6651e",
+      "stdout": "{\"counts\": {\"adverse_large\": 18, \"exact_rank2\": 432, \"perturbation\": 432}, \"max_errors\": {\"exact\": 5.874578601350322e-12, \"perturb\": 0.0, \"stable\": 0.0}}\n",
+      "stderr": ""
+    }
+  }
+]
