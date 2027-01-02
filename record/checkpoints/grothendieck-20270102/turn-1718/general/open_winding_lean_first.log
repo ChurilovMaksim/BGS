@@ -1,0 +1,26 @@
+groth-20270102/general/OpenWindingFinite.lean:11:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  a - b + d - e ≤ -1
+where
+ a := m * (m * c)
+ b := m * (c * m)
+ d := m * (c * (m * c))
+ e := m * (m * (c * c))
+groth-20270102/general/OpenWindingFinite.lean:9:39: warning: This simp argument is unused:
+  Int.add_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.sub_mul, Int.mul_sub, Int.one_mul, Int.mul_one, Int.mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+groth-20270102/general/OpenWindingFinite.lean:9:52: warning: This simp argument is unused:
+  Int.one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.sub_mul, Int.mul_sub, Int.add_mul, Int.mul_one, Int.mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'clock_shift_index' depends on axioms: [propext, Quot.sound]
+'centered_second_moment_atom' depends on axioms: [propext, sorryAx]
+'projection_cross_scalar' depends on axioms: [propext, Quot.sound]
+'radial_log_deficit' depends on axioms: [propext, Quot.sound]
