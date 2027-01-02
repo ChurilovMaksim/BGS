@@ -1075,6 +1075,12 @@ def audit_recent_frontier(claims: dict[str, dict]) -> None:
             if phase_tex not in row['manuscript'] or i not in phase_numbers:
                 fail(f'{cid}: exact native phase proof lacks its own inline anchor')
             continue
+        if 2782 <= i <= 2786:
+            single_ball_tex = 'manuscript/unified_sections/neumann_20270102_single_ball_2782_2786.tex'
+            single_ball_numbers = winding_w6_anchors(ROOT, 'manuscript/unified_sections/neumann_20270102_phase_2775_2779.tex', single_ball_tex)
+            if single_ball_tex not in row['manuscript'] or i not in single_ball_numbers:
+                fail(f'{cid}: exact scoped moving-ball proof lacks its own inline anchor')
+            continue
         if i >= FRONTIER_START and (FRONTIER_TEX not in row["manuscript"] or i not in numbers):
             fail(f"{cid}: proved recent frontier claim lacks an inline manuscript anchor")
 

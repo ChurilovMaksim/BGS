@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2644 registered claims; latest TRACE: BGS-TRACE-2779.**
-Proved at stated scope: 2573; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**2649 registered claims; latest TRACE: BGS-TRACE-2786.**
+Proved at stated scope: 2578; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,11 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-2786](mathematics/fixed-map/registration_trace_2786.md) | Literal canonical signed J2 localized to one prescribed moving-ball first entry | proved |
+| [BGS-TRACE-2785](mathematics/fixed-map/registration_trace_2785.md) | Positive stability-weighted no-hit bound for one moving hole | proved |
+| [BGS-TRACE-2784](mathematics/fixed-map/registration_trace_2784.md) | Exact inactive chronological norm and near-logarithmic single-hole clock | proved |
+| [BGS-TRACE-2783](mathematics/fixed-map/registration_trace_2783.md) | Uniform quantitative moving physical hole through fourth-logarithmic scale | proved |
+| [BGS-TRACE-2782](mathematics/fixed-map/registration_trace_2782.md) | Analytic heat-majority plateau and uniformly buffered mark class | proved |
 | [BGS-TRACE-2779](mathematics/fixed-map/registration_trace_2779.md) | Bloch variance rigidity identifies feedback and canonical Wick trace energy | proved |
 | [BGS-TRACE-2778](mathematics/fixed-map/registration_trace_2778.md) | Exact W6 Wick density and common-character Heisenberg trace calibration | proved |
 | [BGS-TRACE-2777](mathematics/fixed-map/registration_trace_2777.md) | Extensive computable odd Wick phase at each real Heisenberg saddle | proved |
@@ -139,11 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-2771](mathematics/fixed-map/registration_trace_2771.md) | Finite genuine-power obstruction to simultaneous weak Sine2 local statistics | proved |
 | [BGS-TRACE-2727](mathematics/fixed-map/registration_trace_2727.md) | Ergodic full microscopic Lévy outputs retrospectively identify the original law at any bounded time | proved |
 | [BGS-TRACE-2726](mathematics/fixed-map/registration_trace_2726.md) | Complete positive Lévy generator-core stationarity characterizes the same-density Sine2 mixture | proved |
-| [BGS-TRACE-2725](mathematics/fixed-map/registration_trace_2725.md) | Uniform actual symmetric small-phase Lévy graph norm for complete signed ratios on the regular realization | proved |
-| [BGS-TRACE-2724](mathematics/fixed-map/registration_trace_2724.md) | Regular exact-count finite realization with arbitrary canonical exponential moments and global signed-ratio UI | proved |
-| [BGS-TRACE-2723](mathematics/fixed-map/registration_trace_2723.md) | Scalar Sine positive ratios force canonical component density and all exponential Hilbert-field moments | proved |
-| [BGS-TRACE-2722](mathematics/fixed-map/registration_trace_2722.md) | Actual all-rational-return selected matched plateau and full spatial signed compensation law | proved |
-| [BGS-TRACE-2721](mathematics/fixed-map/registration_trace_2721.md) | Exact actual canonical charge-resolved signed pair decomposition and rational-return conductor calibration | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

@@ -194,11 +194,18 @@ def check_external_epoch(root, epoch):
     # DLMF contract scopes for the common-power Mellin continuation only.
     power_mellin_pins = {'EXT-DLMF-GAMMA-COMMON-POWERS': 'd5f1d37e9154484878e627664d0052ed25383f995e4ea3e979ec4d4670735db6', 'EXT-DLMF-ZETA-COMMON-POWERS': '347dc56bc6aba3cca077a8f4f80371d55a31bfaa0e9a6a0459714038f787c245'}
     allowed.update(power_mellin_pins)
+    # Reviewed exact narrow moving-hole locator contracts; preserve every prior pin.
+    single_ball_pins = {'EXT-JIN-ZHANG-ZHANG-2026-QUANTITATIVE-FUP': 'e37b4162c731f2aafef8868f03c4f391b16b55038d722a92cecc6b0dee7f9d1c', 'EXT-HAN-SCHLAG-2018-FUP-PREFACTOR': '0bbfd3a91a75fae3d7e0d9c7d8de4a80e214bb1f87f3c26cd7d65512d6b63ac0', 'EXT-DJN-2022-POROUS-UNBOUNDED': '3131de50a35004c83c776c72c0d3074018271afa87fbc612244040cfb0e82f9a', 'EXT-COHEN-2025-DAMPING-BOX': '0d98660d59cf30c14baa443ab75320a14144f1868d5b7a35c873cb8b40264a37'}
+    allowed.update(single_ball_pins)
     declared=extension.get('added_ids',[])
     require(len(declared)==len(allowed) and set(declared)==allowed,
             'external extension requires explicit epoch review')
     require(len(active)==len(rows) and set(active)==set(old)|allowed,
             'duplicate or undeclared external dependency')
+    for key, wanted in single_ball_pins.items():
+        rec={name:value for name,value in active[key].items() if name!='metadata_audit'}
+        raw=json.dumps(rec,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode('utf-8')
+        require(hashlib.sha256(raw).hexdigest()==wanted,'newly admitted moving-hole contract differs: '+key)
     for key, wanted in power_mellin_pins.items():
         rec={name:value for name,value in active[key].items() if name!='metadata_audit'}
         raw=json.dumps(rec,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode('utf-8')

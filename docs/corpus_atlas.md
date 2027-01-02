@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**3919 maintained proof notes; 10 topic views; 2644 core claim IDs.**
+**3929 maintained proof notes; 10 topic views; 2649 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 2573 |
+| proved | 2578 |
 | refuted | 1 |
 | verification-pending | 4 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 3717 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 3727 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -1552,6 +1552,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Uniform order-zero angular Egorov on growing sublinear native Weyl chords](../mathematics/fixed-map/native_order_zero_sublinear_chord_angular_egorov.md) | Consult proof and full ledger |
 | [Exponentially sparse negative interference at every order of the native W6 expansion](../mathematics/fixed-map/native_ordinal_orbit_coloring_all_order_signed_saturation.md) | Consult proof and full ledger |
 | [The actual microscopic point process is insensitive to the whole scarred spectrum; a deterministic exceptional-origin dimension bound](../mathematics/fixed-map/native_origin_window_scar_excision.md) | Consult proof and full ledger |
+| [The complete original J₂ admits a SINGLE prescribed moving-ball first-entry localization](../mathematics/fixed-map/native_original_J2_single_prescribed_moving_ball_first_entry.md) | Consult proof and full ledger |
 | [Unchanged TRACE-765 corrected periodic weights: arbitrary-power signed deletion by a fixed smooth chronological occupancy mark](../mathematics/fixed-map/native_original_corrected_w6_smooth_log_run_signed_deletion.md) | Consult proof and full ledger |
 | [A channel-level outcome-volume dispersion inequality and the full giant-outcome crossover](../mathematics/fixed-map/native_outcome_volume_dispersion.md) | Consult proof and full ledger |
 | [The fixed-pin tangent of the outer W6 sector](../mathematics/fixed-map/native_outer_kick_response.md) | `BGS-TRACE-970` (proved) |
@@ -1681,6 +1682,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Growing spectral-coordinate support delocalization](../mathematics/fixed-map/native_quantitative_logarithmic_spectral_support_delocalization.md) | `BGS-TRACE-1306` (proved) |
 | [Quantitative anti-concentration of actual noncommuting moving-date quantum generator sums](../mathematics/fixed-map/native_quantitative_moving_date_quantum_generator_sum_anticoncentration.md) | `BGS-TRACE-1461` (proved) |
 | [Quantitative full damped resonance depth and angular discrepancy through logarithmic clocks](../mathematics/fixed-map/native_quantitative_resonance_depth_and_angular_window.md) | Consult proof and full ledger |
+| [Explicit slowly shrinking physical holes in the actual one-body W6 observability theorem](../mathematics/fixed-map/native_quantitative_shrinking_hole_one_body_observation_fourth_log.md) | Consult proof and full ledger |
 | [Quantitative static exterior transfer at every carrier and clock scale](../mathematics/fixed-map/native_quantitative_static_exterior_all_scales.md) | `BGS-TRACE-1548` (proved) |
 | [Quantitative every-fixed-lag translated affine mixing and polynomial-density sliding-lag innovation deletion](../mathematics/fixed-map/native_quantitative_translated_all_fixed_lag_polynomial_twirl.md) | `BGS-TRACE-1195` (proved) |
 | [Quantitative relative Poisson corridor at growing weak noise](../mathematics/fixed-map/native_quantitative_weak_gaussian_relative_poisson_corridor.md) | `BGS-TRACE-1418` (proved) |
@@ -1753,6 +1755,9 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Actual Schur Cauchy partition law: finite Hardy projection and native Bernoulli lower edge](../mathematics/fixed-map/native_schur_cauchy_blaschke_partition_occupation.md) | Consult proof and full ledger |
 | [Actual full Schur partition size concentrates uniformly in a radial coupling](../mathematics/fixed-map/native_schur_partition_size_uniform_concentration.md) | Consult proof and full ledger |
 | [Literal positive stationary weight inside the microscopic color Schur resolvent](../mathematics/fixed-map/native_schur_positive_stationary_mass.md) | `BGS-TRACE-1125` (proved) |
+| [Exact scoped heat-majority plateau and mark class](../mathematics/fixed-map/native_scoped_heat_majority_plateau_and_mark_class.md) | Consult proof and full ledger |
+| [Scoped uniform positive moving-ball no-hit probability and periodic transfer](../mathematics/fixed-map/native_scoped_moving_positive_no_hit_diagonal.md) | Consult proof and full ledger |
+| [Scoped inactive chronological bound and moving-hole near-log schedule](../mathematics/fixed-map/native_scoped_near_logarithmic_single_hole_clock_windows.md) | Consult proof and full ledger |
 | [Exact physical screened Ward loop operator: native trace split–join and secular resolvent identities](../mathematics/fixed-map/native_screened_ward_trace_and_resolvent_split_join.md) | Consult proof and full ledger |
 | [Exact triangular high-clock response of the matched prefix Toeplitz bulk](../mathematics/fixed-map/native_seam_free_matched_prefix_box_and_toeplitz_pairing.md) | `BGS-TRACE-1224` (proved) |
 | [The native two-return crossover and large fixed-parameter 41-tower transport witnesses](../mathematics/fixed-map/native_second_clock_tower_physical_transport_witnesses.md) | Consult proof and full ledger |
@@ -3632,6 +3637,11 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [BGS-TRACE-2777: Extensive computable odd Wick phase at each real Heisenberg saddle](../mathematics/fixed-map/registration_trace_2777.md) | `BGS-TRACE-2777` (proved) |
 | [BGS-TRACE-2778: Exact W6 Wick density and common-character Heisenberg trace calibration](../mathematics/fixed-map/registration_trace_2778.md) | `BGS-TRACE-2778` (proved) |
 | [BGS-TRACE-2779: Bloch variance rigidity identifies feedback and canonical Wick trace energy](../mathematics/fixed-map/registration_trace_2779.md) | `BGS-TRACE-2779` (proved) |
+| [BGS-TRACE-2782: Analytic heat-majority plateau and uniformly buffered mark class](../mathematics/fixed-map/registration_trace_2782.md) | `BGS-TRACE-2782` (proved) |
+| [BGS-TRACE-2783: Uniform quantitative moving physical hole through fourth-logarithmic scale](../mathematics/fixed-map/registration_trace_2783.md) | `BGS-TRACE-2783` (proved) |
+| [BGS-TRACE-2784: Exact inactive chronological norm and near-logarithmic single-hole clock](../mathematics/fixed-map/registration_trace_2784.md) | `BGS-TRACE-2784` (proved) |
+| [BGS-TRACE-2785: Positive stability-weighted no-hit bound for one moving hole](../mathematics/fixed-map/registration_trace_2785.md) | `BGS-TRACE-2785` (proved) |
+| [BGS-TRACE-2786: Literal canonical signed J2 localized to one prescribed moving-ball first entry](../mathematics/fixed-map/registration_trace_2786.md) | `BGS-TRACE-2786` (proved) |
 | [Finite-jet interpolation at the literal map: all prescribed short trace data can survive](../mathematics/fixed-map/relative_primitive_actions_preserve_native_jets_20261211.md) | `BGS-TRACE-493` (proved) |
 | [A fixed-age replica obstruction for deterministic circular Dyson heat: extensive Fisher information survives a common uniform rotation](../mathematics/fixed-map/replica_transport_excludes_fixed_age_fisher_saturation.md) | Consult proof and full ledger |
 | [Residual-125 packets and uniform second-order splitting](../mathematics/fixed-map/residual125_uniform_splitting.md) | Consult proof and full ledger |

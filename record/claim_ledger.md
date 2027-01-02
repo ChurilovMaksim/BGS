@@ -1,5 +1,17 @@
 # Claim ledger
 
+## 2027-01-02: independently reviewed analytic moving-hole and literal single-ball first entry
+
+**BGS-TRACE-2782 (proved at stated scope):** [Analytic heat-majority plateau and uniformly buffered mark class](../mathematics/fixed-map/registration_trace_2782.md). Only real heat-majority analytic bump with buffered error C exp(-c N log^2 N), strip Fourier moments and translated physical center. Multi-cell Boolean occupancy, finite certifiability, whole-clock and reciprocal Palm not admitted.
+
+**BGS-TRACE-2783 (proved at stated scope):** [Uniform quantitative moving physical hole through fourth-logarithmic scale](../mathematics/fixed-map/registration_trace_2783.md). Uniform moving physical hole fourth-log sufficiently small fixed exponent or explicit fifth-log; real analytic deep marker with required strip moments, direct damped corrected block norm and effective beta slow. No polynomial shrinkage, unrestricted sharp marker or native J2 evaluation.
+
+**BGS-TRACE-2784 (proved at stated scope):** [Exact inactive chronological norm and near-logarithmic single-hole clock](../mathematics/fixed-map/registration_trace_2784.md). Inactive exact chronological corrected norm C exp(Chn), one active consecutive hole span ell=(log N)^(1+o(1)), nuclear end outside; full multi-cell occupation masks/grid Palm only raw, not admitted.
+
+**BGS-TRACE-2785 (proved at stated scope):** [Positive stability-weighted no-hit bound for one moving hole](../mathematics/fixed-map/registration_trace_2785.md). Positive stability-weighted periodic measure no-hit bound uniform in one prescribed moving center and window; all polynomial rates. Not inferred from signed erasure. No full multi-cell mask or grid Palm admitted.
+
+**BGS-TRACE-2786 (proved at stated scope):** [Literal canonical signed J2 localized to one prescribed moving-ball first entry](../mathematics/fixed-map/registration_trace_2786.md). Exact original canonical signed J2 localization at N=41^n, literal paired signed root residual localized in one arbitrary prescribed moving ball on both shores with independent backward first-entry renewal factors. Pre-reroot signed omission factorizable, positive diagonal separate, radical removed before reroot, repeats retained. No full J2, Half or Sine2 value.
+
 ## 2027-01-02: independently reviewed literal odd saddle and Wick phase calibration chain
 
 **BGS-TRACE-2775 (proved at stated scope):** [Literal odd global clipped saddle unfolding and bounded-power parametrix](../mathematics/fixed-map/registration_trace_2775.md). Core eq(1)–(2) literal ordinary rooted odd saddle component and actual third-order parametrix operator error d≤c N^.2. Specific inverse calendar Eq(3), weighted readout and all unregistered downstream corollaries 226ed/0c3/0950/2a75 remain only in immutable raw, not admitted. No full Heisenberg signed trace approximation.

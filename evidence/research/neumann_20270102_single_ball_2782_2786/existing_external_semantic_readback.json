@@ -1,0 +1,59 @@
+{
+  "EXT-COHEN-2025": {
+    "id": "EXT-COHEN-2025",
+    "authors": [
+      "Alex Cohen"
+    ],
+    "title": "Fractal uncertainty for discrete two-dimensional Cantor sets",
+    "identifier": "DOI:10.2140/apde.2025.18.743; arXiv:2206.14131v3",
+    "pinned_version": "v3 (5 October 2024); Analysis & PDE 18 (2025), 743-772",
+    "locator": "Theorem 2, printed p. 3; sharpness in Section 5.2 inspected, even-base failure derived internally",
+    "checked_on": "2026-09-30",
+    "mapping": "Both alphabets equal A_M={(r,s):r!=s}; both iterates have side N=M^k and unitary 2D Fourier normalization 1/N. Project geometry excludes orthogonal full affine torus lines for odd M, and derives exact norm 1 at every scale internally for even M>=4 by an explicit supported unit vector. Binary norm is derived internally. Ideal digit model only; no actual doubled-map FUP or nonlinear coordinate-distortion hypothesis is supplied.",
+    "project_sources": [
+      "mathematics/fixed-map/offdiagonal_digit_fup.md",
+      "literature/heisenberg_note_sources.md",
+      "record/heisenberg_note_review_20260930.md"
+    ],
+    "metadata_audit": "evidence/source_metadata/registry_metadata_20261020.json#EXT-COHEN-2025"
+  },
+  "EXT-DJN-2022": {
+    "id": "EXT-DJN-2022",
+    "authors": [
+      "Semyon Dyatlov",
+      "Long Jin",
+      "Stéphane Nonnenmacher"
+    ],
+    "title": "Control of eigenfunctions on surfaces of variable curvature",
+    "identifier": "arXiv:1906.08923; Journal of the American Mathematical Society 35 (2022), 361–465",
+    "pinned_version": "arXiv:1906.08923v2, 16 March 2021",
+    "locator": "ArXiv v2 Proposition 2.7 (Fourier confinement), Proposition 2.10 (scale-overlap porous FUP), and Lemma 2.11 (fattening)",
+    "dependency_role": "One-dimensional porous FUP and local sharp Fourier estimate",
+    "checked_on": "2026-12-18",
+    "mapping": "Use the positive porosity-scale overlap .015 at the original map on local stable and unstable slices; apply only the stated porous and Fourier inputs, not the paper’s eigenfunction control theorem. The adapted WKB proof pins the actual endpoint derivative hypotheses.",
+    "project_sources": [
+      "mathematics/fixed-map/physical_native_fixed_tau_guarded_supported_FUP_geometry.md",
+      "mathematics/fixed-map/physical_native_fixed_tau_stopped_word_WKB.md",
+      "evidence/research/native_near_full_register/source_review.md"
+    ],
+    "source_url": "https://arxiv.org/pdf/1906.08923v2"
+  },
+  "EXT-COHEN-2025-HIGHER-FUP": {
+    "id": "EXT-COHEN-2025-HIGHER-FUP",
+    "title": "Fractal uncertainty in higher dimensions",
+    "authors": [
+      "Alex Cohen"
+    ],
+    "identifier": "DOI:10.4007/annals.2025.202.1.4; arXiv:2305.05022v2",
+    "pinned_version": "Annals of Mathematics 202(1), 2025, pp. 265--307; arXiv v2 revised 5 October 2024",
+    "locator": "Theorem 1.1 and the immediately following almost-orthogonality remark (arXiv v2, Section 1)",
+    "dependency_role": "Isotropic multidimensional porous-set Fourier uncertainty on bounded-aspect restricted native shores",
+    "mapping": "Theorem 1.1 requires ball porosity of one shore from h to 1 and line porosity of its Fourier-dual shore from 1 to h^{-1}; the following remark permits the standard almost-orthogonal extension beyond the unit boxes. TRACE-1433 proves both porous shores on restricted native bounded-aspect stopped sets, rescales to the overlap parameter and supplies explicit Cotlar localization. No import to arbitrary variable ratios or to a full quantum spectral gap.",
+    "project_sources": [
+      "mathematics/fixed-map/native_general_asymmetric_two_shore_fup_and_variable_aspect_exclusion.md"
+    ],
+    "checked_on": "2026-12-25",
+    "source_url": "https://annals.math.princeton.edu/2025/202-1/p04",
+    "metadata_audit": "evidence/source_metadata/registry_metadata_20261225_trace1434.json#EXT-COHEN-2025-HIGHER-FUP"
+  }
+}

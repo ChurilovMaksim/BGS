@@ -334,8 +334,13 @@ class ExternalEpochPreservation(unittest.TestCase):
         declared=epoch['external_dependency_extension']['added_ids']
         self.assertEqual(len(declared),len(set(declared)))
         self.assertTrue(mellin.issubset(declared))
-        predecessor=sorted(key for key in declared if key not in mellin)
-        self.assertEqual((sealed,added),(39,167))
+        moving_ball=set(['EXT-JIN-ZHANG-ZHANG-2026-QUANTITATIVE-FUP', 'EXT-HAN-SCHLAG-2018-FUP-PREFACTOR', 'EXT-DJN-2022-POROUS-UNBOUNDED', 'EXT-COHEN-2025-DAMPING-BOX'])
+        self.assertTrue(moving_ball.issubset(declared))
+        exact_prior=sorted(key for key in declared if key not in moving_ball)
+        self.assertEqual((sealed,len(exact_prior)),(39,167))
+        self.assertEqual(hashlib.sha256(('\n'.join(exact_prior)+'\n').encode()).hexdigest(),'c9bbcf10f6c7537a373585c503c831ad1551554cd4b15d6a0608da6f9ead9ef6')
+        predecessor=sorted(key for key in exact_prior if key not in mellin)
+        self.assertEqual((sealed,added),(39,171))
         self.assertEqual((sealed,len(predecessor)),(39,165))
         digest=hashlib.sha256(('\n'.join(predecessor)+'\n').encode()).hexdigest()
         self.assertEqual(digest,'e31ef494d266e842e74572e307bb069af1df53476a475d5688a389d11dcfa4c3')
@@ -352,6 +357,19 @@ class ExternalEpochPreservation(unittest.TestCase):
                         row[field]=['unreviewed-substitute'] if isinstance(row[field],list) else 'unreviewed substitute'
                         self.save(root,altered)
                         with self.assertRaisesRegex(RuntimeError,'newly admitted common-power Mellin contract differs'):
+                            check_external_epoch(root,epoch)
+
+    def test_exact_moving_hole_contracts_reject_wrong_locators_and_fields(self):
+        for name in ('EXT-JIN-ZHANG-ZHANG-2026-QUANTITATIVE-FUP', 'EXT-HAN-SCHLAG-2018-FUP-PREFACTOR', 'EXT-DJN-2022-POROUS-UNBOUNDED', 'EXT-COHEN-2025-DAMPING-BOX'):
+            with tempfile.TemporaryDirectory() as temporary:
+                root=Path(temporary);epoch,registry,_=self.fixture(root)
+                for field in ('authors','title','identifier','pinned_version','locator','checked_on','mapping','dependency_role','project_sources','source_url'):
+                    with self.subTest(id=name,field=field):
+                        altered=copy.deepcopy(registry)
+                        row=next(item for item in altered['dependencies'] if item['id']==name)
+                        row[field]=['unreviewed-substitute'] if isinstance(row[field],list) else 'unreviewed substitute'
+                        self.save(root,altered)
+                        with self.assertRaisesRegex(RuntimeError,'newly admitted moving-hole contract differs'):
                             check_external_epoch(root,epoch)
 
     def test_current_epoch_preserves_39_contracts(self):

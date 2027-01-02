@@ -1873,3 +1873,7 @@ import Bgs.QuadraticAllClockSaddleFinite
 import Bgs.HeisenbergExtensiveWickFinite
 import Bgs.ExactW6WickDensityFinite
 import Bgs.BlochVarianceRigidityFinite
+import Bgs.BooleanOccupancyFinite
+import Bgs.SingleBallScopedBoundsFinite
+import Bgs.LocalBlockGridFinite
+import Bgs.SingleBallFirstEntryFinite

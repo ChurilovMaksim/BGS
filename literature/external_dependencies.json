@@ -4143,6 +4143,91 @@
         "evidence/research/neumann_20270102_genuine_powers/metadata_reconciliation.md"
       ],
       "metadata_audit": "evidence/source_metadata/registry_metadata_20270102_genuine_powers.json#EXT-DLMF-GAMMA-COMMON-POWERS"
+    },
+    {
+      "id": "EXT-JIN-ZHANG-ZHANG-2026-QUANTITATIVE-FUP",
+      "authors": [
+        "Long Jin",
+        "An Zhang",
+        "Hong Zhang"
+      ],
+      "title": "Quantitative FUP and spectral gap for quasi-Fuchsian group",
+      "identifier": "arXiv:2601.19663v1",
+      "pinned_version": "v1",
+      "locator": "Theorem 1.1 and (1.3), pp1–2; Theorem 2.7 and proof Thm1.1, pp14–16, especially (2.23)",
+      "dependency_role": "External quantitative Euclidean porous/damping input only for TRACE2783; native map localization internal.",
+      "checked_on": "2027-01-02",
+      "mapping": "Use only d=1 full-scale ball/line porosity, conservative exponent lower benchmark exp[-exp(exp(C nu^-3))], after enlargement C. Uniform moving map transfer and strip geometry are internal assumptions/derivations, not imported.",
+      "project_sources": [
+        "mathematics/fixed-map/native_quantitative_shrinking_hole_one_body_observation_fourth_log.md",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/primary_contracts.md",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/metadata_reconciliation.md"
+      ],
+      "source_url": "https://arxiv.org/abs/2601.19663v1",
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20270102_single_ball_2782_2786.json#EXT-JIN-ZHANG-ZHANG-2026-QUANTITATIVE-FUP"
+    },
+    {
+      "id": "EXT-HAN-SCHLAG-2018-FUP-PREFACTOR",
+      "authors": [
+        "Rui Han",
+        "Wilhelm Schlag"
+      ],
+      "title": "A higher dimensional Bourgain-Dyatlov fractal uncertainty principle",
+      "identifier": "arXiv:1805.04994v2",
+      "pinned_version": "v2",
+      "locator": "Theorem 5.1 pp24–27, equations (5.10)–(5.14)",
+      "dependency_role": "External quantitative Euclidean porous/damping input only for TRACE2783; native map localization internal.",
+      "checked_on": "2027-01-02",
+      "mapping": "Fixed full-scale L-porosity and scaled translated Fourier set damping; finite product (1-gamma0/2)^(m+1). With 0<gamma0<=1/2 and L^(mT+1)<=N<L^((m+1)T+1), prefactor <=2. In moving application choose scales with nu^-3=o(log^(4)N); no unconditional uniform external C(nu).",
+      "project_sources": [
+        "mathematics/fixed-map/native_quantitative_shrinking_hole_one_body_observation_fourth_log.md",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/primary_contracts.md",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/metadata_reconciliation.md"
+      ],
+      "source_url": "https://arxiv.org/abs/1805.04994v2",
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20270102_single_ball_2782_2786.json#EXT-HAN-SCHLAG-2018-FUP-PREFACTOR"
+    },
+    {
+      "id": "EXT-DJN-2022-POROUS-UNBOUNDED",
+      "authors": [
+        "Semyon Dyatlov",
+        "Long Jin",
+        "Stéphane Nonnenmacher"
+      ],
+      "title": "Control of eigenfunctions on surfaces of variable curvature",
+      "identifier": "arXiv:1906.08923v2",
+      "pinned_version": "v2",
+      "locator": "Supplementary to existing EXT-DJN-2022: Proposition 2.9 pp28–31; Prop2.10 pp31–32, (2.73)–(2.75); Lem2.11 p32",
+      "dependency_role": "External quantitative Euclidean porous/damping input only for TRACE2783; native map localization internal.",
+      "checked_on": "2027-01-02",
+      "mapping": "Bounded/unbounded porous 1D extension, strict complementary scale overlap and exact unitary rescaling, thickening cutoff. Variable-porosity derivative and Cotlar budgets proven internally; no change to maintained EXT-DJN-2022 semantic contract.",
+      "project_sources": [
+        "mathematics/fixed-map/native_quantitative_shrinking_hole_one_body_observation_fourth_log.md",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/primary_contracts.md",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/metadata_reconciliation.md"
+      ],
+      "source_url": "https://arxiv.org/abs/1906.08923v2",
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20270102_single_ball_2782_2786.json#EXT-DJN-2022-POROUS-UNBOUNDED"
+    },
+    {
+      "id": "EXT-COHEN-2025-DAMPING-BOX",
+      "authors": [
+        "Alex Cohen"
+      ],
+      "title": "Fractal uncertainty in higher dimensions",
+      "identifier": "arXiv:2305.05022v2",
+      "pinned_version": "v2",
+      "locator": "Appendix A.1 pp35–37, Definitions A.1–A.2, Lemma A.3 and (A.5)",
+      "dependency_role": "External quantitative Euclidean porous/damping input only for TRACE2783; native map localization internal.",
+      "checked_on": "2027-01-02",
+      "mapping": "Use explicit Euclidean damping-to-Han-Schlag norm conversion and box-porosity conversion. In d=1 no norm factor; c1<1/(2L) suffices for Fourier support inclusion, decrease decay preserves premise. Preserve maintained EXT-COHEN-2025-HIGHER-FUP theorem locator, no native quantum spectral gap inferred.",
+      "project_sources": [
+        "mathematics/fixed-map/native_quantitative_shrinking_hole_one_body_observation_fourth_log.md",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/primary_contracts.md",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/metadata_reconciliation.md"
+      ],
+      "source_url": "https://arxiv.org/abs/2305.05022v2",
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20270102_single_ball_2782_2786.json#EXT-COHEN-2025-DAMPING-BOX"
     }
   ]
 }
