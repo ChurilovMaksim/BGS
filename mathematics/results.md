@@ -2167,7 +2167,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2644 registered claims: 2573 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2649 registered claims: 2578 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -2334,7 +2334,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (2534 claims)
+### TRACE family (2539 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -4872,5 +4872,10 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2777` | **PROVED** | Extensive computable odd Wick phase at each real Heisenberg saddle |
 | `BGS-TRACE-2778` | **PROVED** | Exact W6 Wick density and common-character Heisenberg trace calibration |
 | `BGS-TRACE-2779` | **PROVED** | Bloch variance rigidity identifies feedback and canonical Wick trace energy |
+| `BGS-TRACE-2782` | **PROVED** | Analytic heat-majority plateau and uniformly buffered mark class |
+| `BGS-TRACE-2783` | **PROVED** | Uniform quantitative moving physical hole through fourth-logarithmic scale |
+| `BGS-TRACE-2784` | **PROVED** | Exact inactive chronological norm and near-logarithmic single-hole clock |
+| `BGS-TRACE-2785` | **PROVED** | Positive stability-weighted no-hit bound for one moving hole |
+| `BGS-TRACE-2786` | **PROVED** | Literal canonical signed J2 localized to one prescribed moving-ball first entry |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

@@ -94623,6 +94623,256 @@
         "mathematics/fixed-map/native_bloch_variance_rigidity_identifies_feedback_and_canonical_wick_trace.md"
       ],
       "boundary": "Exact periodic identification of physical correction B2 and Wick cocycle using calibrated common-character variance, exponential error in finite Gamma, additive original zero-character tent-energy transfer O((log N)^-1/2), individual complex trace O(1/N) with B4 retained, scalar-refit strictly positive variance. Full Wick interference not evaluated; no native BGS/Half/J2."
+    },
+    {
+      "id": "BGS-TRACE-2782",
+      "title": "Analytic heat-majority plateau and uniformly buffered mark class",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2782.md",
+      "dependencies": [
+        "BGS-TRACE-2133"
+      ],
+      "dependency_scope": "Exact registered native antecedents and prior admitted nodes of this one-hole chain only. No unregistered multi-cell or reciprocal Palm theorem used.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/neumann_20270102_single_ball_2782_2786/MANIFEST.json",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/README.md",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/admission_manifest.json",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/fresh_current/source_replay_receipt.json",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/2782/raw/native_boolean_occupancy_logarithmic_resolution_certificate.md",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/2782/review.md",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/2782/scoped/heat_majority_plateau_core.md",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/2782/scope_edit_receipt.json",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/finite/verify_neumann_20270102_2782_author_source.py",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/finite/verify_neumann_20270102_2782_author_normal.json",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/finite/verify_neumann_20270102_2782_author_OO.json",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/finite/verify_neumann_20270102_2782_peer_source.py",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/finite/verify_neumann_20270102_2782_peer_normal.json",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/finite/verify_neumann_20270102_2782_peer_OO.json",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/lean/BooleanOccupancyFinite.lean",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/lean/BooleanOccupancyFinite.lean.log",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/2782/rendered_proof.tex"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_20270102_2782_author.py",
+        "computations/verification/verify_neumann_20270102_2782_peer.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/BooleanOccupancyFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/neumann_20270102_single_ball_2782_2786.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_scoped_heat_majority_plateau_and_mark_class.md"
+      ],
+      "boundary": "Only real heat-majority analytic bump with buffered error C exp(-c N log^2 N), strip Fourier moments and translated physical center. Multi-cell Boolean occupancy, finite certifiability, whole-clock and reciprocal Palm not admitted."
+    },
+    {
+      "id": "BGS-TRACE-2783",
+      "title": "Uniform quantitative moving physical hole through fourth-logarithmic scale",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2783.md",
+      "dependencies": [
+        "BGS-TRACE-2133",
+        "BGS-TRACE-1521",
+        "BGS-TRACE-1270",
+        "BGS-TRACE-1430",
+        "BGS-TRACE-1431",
+        "BGS-TRACE-2782"
+      ],
+      "dependency_scope": "Exact registered native antecedents and prior admitted nodes of this one-hole chain only. No unregistered multi-cell or reciprocal Palm theorem used.",
+      "external_dependencies": [
+        "EXT-JIN-ZHANG-ZHANG-2026-QUANTITATIVE-FUP",
+        "EXT-HAN-SCHLAG-2018-FUP-PREFACTOR",
+        "EXT-DJN-2022-POROUS-UNBOUNDED",
+        "EXT-COHEN-2025-DAMPING-BOX"
+      ],
+      "evidence": [
+        "evidence/research/neumann_20270102_single_ball_2782_2786/MANIFEST.json",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/README.md",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/admission_manifest.json",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/fresh_current/source_replay_receipt.json",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/2783/raw/native_quantitative_shrinking_hole_one_body_observation_fourth_log.md",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/2783/review.md",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/primary_contracts.md",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/existing_external_semantic_readback.json",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/metadata_reconciliation.md",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/finite/verify_neumann_20270102_2783_2786_independent_source.py",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/finite/verify_neumann_20270102_2783_2786_independent_normal.json",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/finite/verify_neumann_20270102_2783_2786_independent_OO.json",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/lean/SingleBallScopedBoundsFinite.lean",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/lean/SingleBallScopedBoundsFinite.lean.log",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/2783/rendered_proof.tex"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_20270102_2783_2786_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/SingleBallScopedBoundsFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/neumann_20270102_single_ball_2782_2786.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_quantitative_shrinking_hole_one_body_observation_fourth_log.md"
+      ],
+      "boundary": "Uniform moving physical hole fourth-log sufficiently small fixed exponent or explicit fifth-log; real analytic deep marker with required strip moments, direct damped corrected block norm and effective beta slow. No polynomial shrinkage, unrestricted sharp marker or native J2 evaluation."
+    },
+    {
+      "id": "BGS-TRACE-2784",
+      "title": "Exact inactive chronological norm and near-logarithmic single-hole clock",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2784.md",
+      "dependencies": [
+        "BGS-TRACE-1521",
+        "BGS-TRACE-2133",
+        "BGS-TRACE-2783"
+      ],
+      "dependency_scope": "Exact registered native antecedents and prior admitted nodes of this one-hole chain only. No unregistered multi-cell or reciprocal Palm theorem used.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/neumann_20270102_single_ball_2782_2786/MANIFEST.json",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/README.md",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/admission_manifest.json",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/fresh_current/source_replay_receipt.json",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/2784/raw/native_near_logarithmic_every_cell_clock_windows.md",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/2784/review.md",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/2784/scoped/near_log_clock_core.md",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/2784/scope_edit_receipt.json",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/finite/verify_neumann_20270102_2783_2786_independent_source.py",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/finite/verify_neumann_20270102_2783_2786_independent_normal.json",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/finite/verify_neumann_20270102_2783_2786_independent_OO.json",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/finite/verify_neumann_20270102_2784_grid_source.py",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/finite/verify_neumann_20270102_2784_grid_normal.json",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/finite/verify_neumann_20270102_2784_grid_OO.json",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/lean/SingleBallScopedBoundsFinite.lean",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/lean/SingleBallScopedBoundsFinite.lean.log",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/lean/LocalBlockGridFinite.lean",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/lean/LocalBlockGridFinite.lean.log",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/2784/rendered_proof.tex"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_20270102_2783_2786_independent.py",
+        "computations/verification/verify_neumann_20270102_2784_grid.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/SingleBallScopedBoundsFinite.lean",
+        "formalization/Bgs/LocalBlockGridFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/neumann_20270102_single_ball_2782_2786.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_scoped_near_logarithmic_single_hole_clock_windows.md"
+      ],
+      "boundary": "Inactive exact chronological corrected norm C exp(Chn), one active consecutive hole span ell=(log N)^(1+o(1)), nuclear end outside; full multi-cell occupation masks/grid Palm only raw, not admitted."
+    },
+    {
+      "id": "BGS-TRACE-2785",
+      "title": "Positive stability-weighted no-hit bound for one moving hole",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2785.md",
+      "dependencies": [
+        "BGS-TRACE-2137",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1910",
+        "BGS-TRACE-2783",
+        "BGS-TRACE-2784"
+      ],
+      "dependency_scope": "Exact registered native antecedents and prior admitted nodes of this one-hole chain only. No unregistered multi-cell or reciprocal Palm theorem used.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/neumann_20270102_single_ball_2782_2786/MANIFEST.json",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/README.md",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/admission_manifest.json",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/fresh_current/source_replay_receipt.json",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/2785/raw/native_moving_near_log_clock_windows_preserve_canonical_diagonal.md",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/2785/review.md",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/2785/scoped/moving_positive_no_hit_core.md",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/2785/scope_edit_receipt.json",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/finite/verify_neumann_20270102_2783_2786_independent_source.py",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/finite/verify_neumann_20270102_2783_2786_independent_normal.json",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/finite/verify_neumann_20270102_2783_2786_independent_OO.json",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/finite/verify_neumann_20270102_2785_diagonal_source.py",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/finite/verify_neumann_20270102_2785_diagonal_normal.json",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/finite/verify_neumann_20270102_2785_diagonal_OO.json",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/lean/SingleBallScopedBoundsFinite.lean",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/lean/SingleBallScopedBoundsFinite.lean.log",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/2785/rendered_proof.tex"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_20270102_2783_2786_independent.py",
+        "computations/verification/verify_neumann_20270102_2785_diagonal.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/SingleBallScopedBoundsFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/neumann_20270102_single_ball_2782_2786.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_scoped_moving_positive_no_hit_diagonal.md"
+      ],
+      "boundary": "Positive stability-weighted periodic measure no-hit bound uniform in one prescribed moving center and window; all polynomial rates. Not inferred from signed erasure. No full multi-cell mask or grid Palm admitted."
+    },
+    {
+      "id": "BGS-TRACE-2786",
+      "title": "Literal canonical signed J2 localized to one prescribed moving-ball first entry",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2786.md",
+      "dependencies": [
+        "BGS-TRACE-1521",
+        "BGS-TRACE-2137",
+        "BGS-TRACE-1958",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1910",
+        "BGS-TRACE-2782",
+        "BGS-TRACE-2783",
+        "BGS-TRACE-2784",
+        "BGS-TRACE-2785"
+      ],
+      "dependency_scope": "Exact registered native antecedents and prior admitted nodes of this one-hole chain only. No unregistered multi-cell or reciprocal Palm theorem used.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/neumann_20270102_single_ball_2782_2786/MANIFEST.json",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/README.md",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/admission_manifest.json",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/fresh_current/source_replay_receipt.json",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/2786/raw/native_original_J2_single_prescribed_moving_ball_first_entry.md",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/2786/review.md",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/finite/verify_neumann_20270102_2783_2786_independent_source.py",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/finite/verify_neumann_20270102_2783_2786_independent_normal.json",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/finite/verify_neumann_20270102_2783_2786_independent_OO.json",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/finite/verify_neumann_20270102_2786_first_entry_source.py",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/finite/verify_neumann_20270102_2786_first_entry_normal.json",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/finite/verify_neumann_20270102_2786_first_entry_OO.json",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/lean/SingleBallScopedBoundsFinite.lean",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/lean/SingleBallScopedBoundsFinite.lean.log",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/lean/SingleBallFirstEntryFinite.lean",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/lean/SingleBallFirstEntryFinite.lean.log",
+        "evidence/research/neumann_20270102_single_ball_2782_2786/2786/rendered_proof.tex"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_20270102_2783_2786_independent.py",
+        "computations/verification/verify_neumann_20270102_2786_first_entry.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/SingleBallScopedBoundsFinite.lean",
+        "formalization/Bgs/SingleBallFirstEntryFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/neumann_20270102_single_ball_2782_2786.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_original_J2_single_prescribed_moving_ball_first_entry.md"
+      ],
+      "boundary": "Exact original canonical signed J2 localization at N=41^n, literal paired signed root residual localized in one arbitrary prescribed moving ball on both shores with independent backward first-entry renewal factors. Pre-reroot signed omission factorizable, positive diagonal separate, radical removed before reroot, repeats retained. No full J2, Half or Sine2 value."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

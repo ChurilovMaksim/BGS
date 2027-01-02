@@ -258,6 +258,12 @@ HILBERT_STANDALONE_CHECKS = frozenset({
 # Keep this explicit: other top-level programs may be library fragments or heavy
 # generators and must not enter default CI solely from lexical heuristics.
 REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
+    'verify_neumann_20270102_2782_author',
+    'verify_neumann_20270102_2782_peer',
+    'verify_neumann_20270102_2783_2786_independent',
+    'verify_neumann_20270102_2784_grid',
+    'verify_neumann_20270102_2785_diagonal',
+    'verify_neumann_20270102_2786_first_entry',
     'verify_neumann_20270102_2775_author',
     'verify_neumann_20270102_2775_peer',
     'verify_neumann_20270102_2776_author',
