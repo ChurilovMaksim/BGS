@@ -1,0 +1,22 @@
+import Std
+namespace RankOneSpectralFlowFiniteStd
+
+theorem overlap_square (a b x alpha v w : Rat)
+    (h : (b-a)*x = alpha*v*w) :
+    (b-a)^2*x^2 = alpha^2*v^2*w^2 := by
+  have h2 := congrArg (fun t : Rat => t*t) h
+  grind
+
+theorem leakage_scale (R L N x y : Rat)
+    (hN : N ≠ 0) (hL : L ≠ 0)
+    (hx : x=R/N) (hy : y=N/L) : x*y=R/L := by
+  grind
+
+theorem error_balance (u v : Rat) : (u+v)^2 ≤ 2*u^2+2*v^2 := by
+  have h := Rat.mul_nonneg (show 0 ≤ (u-v)*(u-v) by exact Rat.mul_self_nonneg (u-v)) (show (0:Rat) ≤ 1 by decide)
+  grind
+
+#print axioms overlap_square
+#print axioms leakage_scale
+#print axioms error_balance
+end RankOneSpectralFlowFiniteStd
