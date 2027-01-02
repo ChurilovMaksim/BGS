@@ -334,8 +334,10 @@ class ExternalEpochPreservation(unittest.TestCase):
         declared=epoch['external_dependency_extension']['added_ids']
         self.assertEqual(len(declared),len(set(declared)))
         self.assertTrue(mellin.issubset(declared))
-        predecessor=sorted(key for key in declared if key not in mellin)
-        self.assertEqual((sealed,added),(39,167))
+        character={'EXT-RAM-REMMEL-1997-FROBENIUS','EXT-MARIN-2011-HOOK'}
+        self.assertTrue(character.issubset(declared))
+        predecessor=sorted(key for key in declared if key not in mellin|character)
+        self.assertEqual((sealed,added),(39,169))
         self.assertEqual((sealed,len(predecessor)),(39,165))
         digest=hashlib.sha256(('\n'.join(predecessor)+'\n').encode()).hexdigest()
         self.assertEqual(digest,'e31ef494d266e842e74572e307bb069af1df53476a475d5688a389d11dcfa4c3')
@@ -357,6 +359,28 @@ class ExternalEpochPreservation(unittest.TestCase):
     def test_current_epoch_preserves_39_contracts(self):
         epoch=json.loads((ROOT/'record/claim_integration_epochs.json').read_text())
         self.assert_exact_external_epoch(ROOT,epoch)
+
+    def test_reserved_relay_new_contracts_exact_pins_and_declarations(self):
+        """The two newly reviewed character contracts remain independently pinned."""
+        for identifier in ('EXT-RAM-REMMEL-1997-FROBENIUS', 'EXT-MARIN-2011-HOOK'):
+            with tempfile.TemporaryDirectory() as temporary:
+                root=Path(temporary); epoch, registry, _=self.fixture(root)
+                self.assertEqual(epoch['external_dependency_extension']['added_ids'].count(identifier),1)
+                for field in ('locator','mapping','project_sources'):
+                    altered=copy.deepcopy(registry)
+                    row=next(item for item in altered['dependencies'] if item['id']==identifier)
+                    if isinstance(row[field],list):
+                        row[field].append('unreviewed/additional/use.md')
+                    else:
+                        row[field]+=' [unreviewed mutation]'
+                    self.save(root,altered)
+                    with self.assertRaisesRegex(RuntimeError,'reserved relay external contract differs'):
+                        check_external_epoch(root,epoch)
+                self.save(root,registry)
+                bad=copy.deepcopy(epoch)
+                bad['external_dependency_extension']['added_ids'].remove(identifier)
+                with self.assertRaisesRegex(RuntimeError,'external extension requires explicit epoch review'):
+                    check_external_epoch(root,bad)
 
     def test_exact_dr_operator_extension_rejects_all_unreviewed_mutations(self):
         epoch=json.loads((ROOT/'record/claim_integration_epochs.json').read_text())

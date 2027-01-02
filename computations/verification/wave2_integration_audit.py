@@ -194,6 +194,13 @@ def check_external_epoch(root, epoch):
     # DLMF contract scopes for the common-power Mellin continuation only.
     power_mellin_pins = {'EXT-DLMF-GAMMA-COMMON-POWERS': 'd5f1d37e9154484878e627664d0052ed25383f995e4ea3e979ec4d4670735db6', 'EXT-DLMF-ZETA-COMMON-POWERS': '347dc56bc6aba3cca077a8f4f80371d55a31bfaa0e9a6a0459714038f787c245'}
     allowed.update(power_mellin_pins)
+    # Narrow January 1 ordinary-character contracts, independently source-pinned.
+    dirac_reserved_eight_pins = {'EXT-RAM-REMMEL-1997-FROBENIUS': 'd4a878ba486bd77a1025e3a37a1f22b14a0fb3807a7cb8edc00a3477331ee7be', 'EXT-MARIN-2011-HOOK': '2c9db50f5bd5c6984f70cacbfec4bcd92d3c8ef83390d1b4b0651e5300f38a3b'}
+    allowed.update(dirac_reserved_eight_pins)
+    for key, wanted in dirac_reserved_eight_pins.items():
+        rec={name:value for name,value in active[key].items() if name!='metadata_audit'}
+        raw=json.dumps(rec,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode('utf-8')
+        require(hashlib.sha256(raw).hexdigest()==wanted,'reserved relay external contract differs: '+key)
     declared=extension.get('added_ids',[])
     require(len(declared)==len(allowed) and set(declared)==allowed,
             'external extension requires explicit epoch review')

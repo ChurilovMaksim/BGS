@@ -1069,6 +1069,12 @@ def audit_recent_frontier(claims: dict[str, dict]) -> None:
             if anti_tex not in row['manuscript'] or i not in anti_numbers:
                 fail(f'{cid}: exact native anti-root proof lacks its own inline anchor')
             continue
+        if 2728 <= i <= 2735:
+            prev='manuscript/unified_sections/neumann_20270102_antiroot_2773_2774.tex'
+            chapter='manuscript/unified_sections/dirac_20270101_reserved_eight.tex'
+            if chapter not in row['manuscript'] or i not in winding_w6_anchors(ROOT,prev,chapter):
+                fail(f'{cid}: reserved relay chapter lacks its own inline anchor')
+            continue
         if i >= FRONTIER_START and (FRONTIER_TEX not in row["manuscript"] or i not in numbers):
             fail(f"{cid}: proved recent frontier claim lacks an inline manuscript anchor")
 

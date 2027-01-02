@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "2be536a662d0f0ff34e3eafcae306a7d2dbe5122",
+  "source_blob_sha": "51211aae7416d82849bc529647397d8c43c683a1",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -107542,6 +107542,380 @@
         "partial_lean_finite_steps_only"
       ],
       "risk_reassessment": "SCOPED_REVIEW_20270102_ANTIROOT"
+    },
+    {
+      "id": "BGS-TRACE-2728",
+      "title": "Return-free mesocharts and the once-counted positive three-source complement",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; INDEPENDENT ANALYTIC REVIEW; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Fixed order and proper cell labels in a return-free physical chart packing; selected positive complement to the negative three-source hard boxes, not the unrestricted signed mean.",
+      "evidence": [
+        "evidence/research/dirac_20270101_reserved_eight/README.md",
+        "evidence/research/dirac_20270101_reserved_eight/MANIFEST.json",
+        "evidence/research/dirac_20270101_reserved_eight/recovery.json",
+        "evidence/research/dirac_20270101_reserved_eight/adapter_replay_receipt.json",
+        "evidence/research/dirac_20270101_reserved_eight/fresh_adverse_controls.json",
+        "evidence/research/dirac_20270101_reserved_eight/peer/independent_return_free_mesochart_corrected_reattestation.md",
+        "evidence/research/dirac_20270101_reserved_eight/supplemental_source_review.md",
+        "evidence/research/dirac_20270101_reserved_eight/admission_20270101/ADMISSION.json",
+        "evidence/research/dirac_20270101_reserved_eight/admission_20270101/reserved_eight_scientific_readiness.md",
+        "evidence/research/dirac_20270101_reserved_eight/admission_20270101/READINESS_MANIFEST.json",
+        "evidence/research/dirac_20270101_reserved_eight/admission_20270101/optimized_guard_receipts.json",
+        "evidence/research/dirac_20270101_reserved_eight/admission_20270101/mesochart_flat.json",
+        "evidence/research/dirac_20270101_reserved_eight/peer/supplemental_open_flight/open_flight_leaf_and_connection_reattestation_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_dirac_exchange_seam_and_noslide.py",
+        "computations/verification/verify_mesochart_flat_block_cycle_sign.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/HandoffExchangeSeam.lean",
+        "formalization/Bgs/ReturnFreePackingFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 13,
+        "verifiers": 2,
+        "formalization": 2
+      },
+      "methods": [
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only",
+        "original_relay_subset_missing_replaced_by_independent_diagnostics"
+      ],
+      "risk_reassessment": "SCOPED_EXACT_PEER_REVIEW_WITH_FINITE_CONTROLS_AND_REPLACEMENTS"
+    },
+    {
+      "id": "BGS-TRACE-2729",
+      "title": "Beta–Schur resummation of complete mesochart balanced partners",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; INDEPENDENT ANALYTIC REVIEW; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "All proper colors of the specified balanced primitive library; direct signed response is superlinear on this chosen sector. No transfer of that sign to the full reflected row or full physical complement.",
+      "evidence": [
+        "evidence/research/dirac_20270101_reserved_eight/README.md",
+        "evidence/research/dirac_20270101_reserved_eight/MANIFEST.json",
+        "evidence/research/dirac_20270101_reserved_eight/recovery.json",
+        "evidence/research/dirac_20270101_reserved_eight/adapter_replay_receipt.json",
+        "evidence/research/dirac_20270101_reserved_eight/fresh_adverse_controls.json",
+        "evidence/research/dirac_20270101_reserved_eight/peer/independent_return_free_all_order_beta_schur_superlinear_audit.md",
+        "evidence/research/dirac_20270101_reserved_eight/supplemental_source_review.md",
+        "evidence/research/dirac_20270101_reserved_eight/admission_20270101/ADMISSION.json",
+        "evidence/research/dirac_20270101_reserved_eight/admission_20270101/reserved_eight_scientific_readiness.md",
+        "evidence/research/dirac_20270101_reserved_eight/admission_20270101/READINESS_MANIFEST.json",
+        "evidence/research/dirac_20270101_reserved_eight/admission_20270101/optimized_guard_receipts.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_complete_partner_Beta_Schur_resummation.py",
+        "computations/verification/verify_independent_all_order_beta_schur_large_k.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/VariableLabelHookFinite.lean",
+        "formalization/Bgs/RankRectangleFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 11,
+        "verifiers": 2,
+        "formalization": 2
+      },
+      "methods": [
+        "finite_control",
+        "independent_review",
+        "lean_formalization",
+        "external_theorem"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only",
+        "original_relay_subset_missing_replaced_by_independent_diagnostics"
+      ],
+      "risk_reassessment": "SCOPED_EXACT_PEER_REVIEW_WITH_FINITE_CONTROLS_AND_REPLACEMENTS"
+    },
+    {
+      "id": "BGS-TRACE-2730",
+      "title": "Variable-duration hooks and triangular compensation on a balanced primitive library",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; INDEPENDENT ANALYTIC REVIEW; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Arbitrary admissible source durations and two permutation shores on the selected library. The direct sector and its triangular representation differ; the theorem does not evaluate the entire unmatched process.",
+      "evidence": [
+        "evidence/research/dirac_20270101_reserved_eight/README.md",
+        "evidence/research/dirac_20270101_reserved_eight/MANIFEST.json",
+        "evidence/research/dirac_20270101_reserved_eight/recovery.json",
+        "evidence/research/dirac_20270101_reserved_eight/adapter_replay_receipt.json",
+        "evidence/research/dirac_20270101_reserved_eight/fresh_adverse_controls.json",
+        "evidence/research/dirac_20270101_reserved_eight/peer/independent_variable_duration_fermionic_triangular_compensation_audit.md",
+        "evidence/research/dirac_20270101_reserved_eight/peer/independent_variable_duration_fermionic_phase_wording_reattestation.md",
+        "evidence/research/dirac_20270101_reserved_eight/supplemental_source_review.md",
+        "evidence/research/dirac_20270101_reserved_eight/admission_20270101/ADMISSION.json",
+        "evidence/research/dirac_20270101_reserved_eight/admission_20270101/reserved_eight_scientific_readiness.md",
+        "evidence/research/dirac_20270101_reserved_eight/admission_20270101/READINESS_MANIFEST.json",
+        "evidence/research/dirac_20270101_reserved_eight/admission_20270101/optimized_guard_receipts.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_variable_label_paired_hook.py",
+        "computations/verification/verify_variable_duration_hook_triangular_seams.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/VariableLabelHookFinite.lean",
+        "formalization/Bgs/HandoffExchangeSeam.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 12,
+        "verifiers": 2,
+        "formalization": 2
+      },
+      "methods": [
+        "finite_control",
+        "independent_review",
+        "lean_formalization",
+        "external_theorem"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only",
+        "original_relay_subset_missing_replaced_by_independent_diagnostics"
+      ],
+      "risk_reassessment": "SCOPED_EXACT_PEER_REVIEW_WITH_FINITE_CONTROLS_AND_REPLACEMENTS"
+    },
+    {
+      "id": "BGS-TRACE-2731",
+      "title": "Literal local quantum exchange with a common finite-cylinder endpoint density",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; INDEPENDENT ANALYTIC REVIEW; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Physical W6 weights are retained; exchange in the balanced family does not discard an order-one accumulated phase. Local high-mismatch bounds do not control the unmatched complement.",
+      "evidence": [
+        "evidence/research/dirac_20270101_reserved_eight/README.md",
+        "evidence/research/dirac_20270101_reserved_eight/MANIFEST.json",
+        "evidence/research/dirac_20270101_reserved_eight/recovery.json",
+        "evidence/research/dirac_20270101_reserved_eight/adapter_replay_receipt.json",
+        "evidence/research/dirac_20270101_reserved_eight/fresh_adverse_controls.json",
+        "evidence/research/dirac_20270101_reserved_eight/peer/independent_literal_W6_zero_pressure_common_density_and_spectator_completion_audit.md",
+        "evidence/research/dirac_20270101_reserved_eight/supplemental_source_review.md",
+        "evidence/research/dirac_20270101_reserved_eight/admission_20270101/ADMISSION.json",
+        "evidence/research/dirac_20270101_reserved_eight/admission_20270101/reserved_eight_scientific_readiness.md",
+        "evidence/research/dirac_20270101_reserved_eight/admission_20270101/READINESS_MANIFEST.json",
+        "evidence/research/dirac_20270101_reserved_eight/admission_20270101/optimized_guard_receipts.json",
+        "evidence/research/dirac_20270101_reserved_eight/admission_20270101/cylinder_density.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_dirac_exchange_seam_and_noslide.py",
+        "computations/verification/verify_zero_pressure_auxiliary_cylinder_density.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/HandoffExchangeSeam.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 12,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only",
+        "original_relay_subset_missing_replaced_by_independent_diagnostics"
+      ],
+      "risk_reassessment": "SCOPED_EXACT_PEER_REVIEW_WITH_FINITE_CONTROLS_AND_REPLACEMENTS"
+    },
+    {
+      "id": "BGS-TRACE-2732",
+      "title": "Complete matched-spectator convolution in individual unmatched excess profiles",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; INDEPENDENT ANALYTIC REVIEW; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "All equal-multiplicity spectators, including on primitive names already used, on the selected balanced excess fibers. No assertion that these fibers exhaust the physical coefficient.",
+      "evidence": [
+        "evidence/research/dirac_20270101_reserved_eight/README.md",
+        "evidence/research/dirac_20270101_reserved_eight/MANIFEST.json",
+        "evidence/research/dirac_20270101_reserved_eight/recovery.json",
+        "evidence/research/dirac_20270101_reserved_eight/adapter_replay_receipt.json",
+        "evidence/research/dirac_20270101_reserved_eight/fresh_adverse_controls.json",
+        "evidence/research/dirac_20270101_reserved_eight/peer/independent_exact_spectator_free_duration_thin_cell_prereqs.md",
+        "evidence/research/dirac_20270101_reserved_eight/supplemental_source_review.md",
+        "evidence/research/dirac_20270101_reserved_eight/admission_20270101/ADMISSION.json",
+        "evidence/research/dirac_20270101_reserved_eight/admission_20270101/reserved_eight_scientific_readiness.md",
+        "evidence/research/dirac_20270101_reserved_eight/admission_20270101/READINESS_MANIFEST.json",
+        "evidence/research/dirac_20270101_reserved_eight/admission_20270101/optimized_guard_receipts.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_completed_spectator_shell_graph.py",
+        "computations/verification/verify_dirac_exchange_seam_and_noslide.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/HandoffExchangeSeam.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 11,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only",
+        "original_relay_subset_missing_replaced_by_independent_diagnostics"
+      ],
+      "risk_reassessment": "SCOPED_EXACT_PEER_REVIEW_WITH_FINITE_CONTROLS_AND_REPLACEMENTS"
+    },
+    {
+      "id": "BGS-TRACE-2733",
+      "title": "Three exact diagonal rectangle responses for all free durations",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; INDEPENDENT ANALYTIC REVIEW; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "All free duration lists above the stated lower cutoff in the selected genuine balanced family and all matching spectators, including the strict odd degree shell. No unrestricted profile conclusion.",
+      "evidence": [
+        "evidence/research/dirac_20270101_reserved_eight/README.md",
+        "evidence/research/dirac_20270101_reserved_eight/MANIFEST.json",
+        "evidence/research/dirac_20270101_reserved_eight/recovery.json",
+        "evidence/research/dirac_20270101_reserved_eight/adapter_replay_receipt.json",
+        "evidence/research/dirac_20270101_reserved_eight/fresh_adverse_controls.json",
+        "evidence/research/dirac_20270101_reserved_eight/peer/independent_exact_spectator_free_duration_thin_cell_prereqs.md",
+        "evidence/research/dirac_20270101_reserved_eight/supplemental_source_review.md",
+        "evidence/research/dirac_20270101_reserved_eight/admission_20270101/ADMISSION.json",
+        "evidence/research/dirac_20270101_reserved_eight/admission_20270101/reserved_eight_scientific_readiness.md",
+        "evidence/research/dirac_20270101_reserved_eight/admission_20270101/READINESS_MANIFEST.json",
+        "evidence/research/dirac_20270101_reserved_eight/admission_20270101/optimized_guard_receipts.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_all_free_duration_diagonal_rectangle.py",
+        "computations/verification/verify_dirac_exchange_seam_and_noslide.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/HandoffExchangeSeam.lean",
+        "formalization/Bgs/RankRectangleFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 11,
+        "verifiers": 2,
+        "formalization": 2
+      },
+      "methods": [
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only",
+        "original_relay_subset_missing_replaced_by_independent_diagnostics"
+      ],
+      "risk_reassessment": "SCOPED_EXACT_PEER_REVIEW_WITH_FINITE_CONTROLS_AND_REPLACEMENTS"
+    },
+    {
+      "id": "BGS-TRACE-2734",
+      "title": "Thin-cell exterior resummation with a strict parity seam",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; INDEPENDENT ANALYTIC REVIEW; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Special thinned hard charts in the proved convergence disk, with all selected completions. A superlinear signed subfamily need not have the sign or order of the whole signed observable.",
+      "evidence": [
+        "evidence/research/dirac_20270101_reserved_eight/README.md",
+        "evidence/research/dirac_20270101_reserved_eight/MANIFEST.json",
+        "evidence/research/dirac_20270101_reserved_eight/recovery.json",
+        "evidence/research/dirac_20270101_reserved_eight/adapter_replay_receipt.json",
+        "evidence/research/dirac_20270101_reserved_eight/fresh_adverse_controls.json",
+        "evidence/research/dirac_20270101_reserved_eight/peer/independent_exact_spectator_free_duration_thin_cell_prereqs.md",
+        "evidence/research/dirac_20270101_reserved_eight/supplemental_source_review.md",
+        "evidence/research/dirac_20270101_reserved_eight/thin_completed_replacement_receipt.json",
+        "evidence/research/dirac_20270101_reserved_eight/admission_20270101/ADMISSION.json",
+        "evidence/research/dirac_20270101_reserved_eight/admission_20270101/reserved_eight_scientific_readiness.md",
+        "evidence/research/dirac_20270101_reserved_eight/admission_20270101/READINESS_MANIFEST.json",
+        "evidence/research/dirac_20270101_reserved_eight/admission_20270101/optimized_guard_receipts.json",
+        "evidence/research/dirac_20270101_reserved_eight/admission_20270101/thin_fourier.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_dirac_exchange_seam_and_noslide.py",
+        "computations/verification/verify_thin_completed_exact_parity_replacement.py",
+        "computations/verification/verify_thin_fourier_finite_aperture.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/HandoffExchangeSeam.lean",
+        "formalization/Bgs/RankRectangleFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 13,
+        "verifiers": 3,
+        "formalization": 2
+      },
+      "methods": [
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only",
+        "original_relay_subset_missing_replaced_by_independent_diagnostics"
+      ],
+      "risk_reassessment": "SCOPED_EXACT_PEER_REVIEW_WITH_FINITE_CONTROLS_AND_REPLACEMENTS"
+    },
+    {
+      "id": "BGS-TRACE-2735",
+      "title": "Global cross-chart class transform for matched open long flights",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; INDEPENDENT ANALYTIC REVIEW; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "A fixed return-free chart library, linked permutations, actual quantum endpoint product weights and the physical finite input count. No untruncated global analytic series for all packed charts; no exhaustivity of generic distinct pairs.",
+      "evidence": [
+        "evidence/research/dirac_20270101_reserved_eight/README.md",
+        "evidence/research/dirac_20270101_reserved_eight/MANIFEST.json",
+        "evidence/research/dirac_20270101_reserved_eight/recovery.json",
+        "evidence/research/dirac_20270101_reserved_eight/adapter_replay_receipt.json",
+        "evidence/research/dirac_20270101_reserved_eight/fresh_adverse_controls.json",
+        "evidence/research/dirac_20270101_reserved_eight/peer/independent_open_flight_cross_chart_global_1403c484_audit.md",
+        "evidence/research/dirac_20270101_reserved_eight/supplemental_source_review.md",
+        "evidence/research/dirac_20270101_reserved_eight/admission_20270101/ADMISSION.json",
+        "evidence/research/dirac_20270101_reserved_eight/admission_20270101/reserved_eight_scientific_readiness.md",
+        "evidence/research/dirac_20270101_reserved_eight/admission_20270101/READINESS_MANIFEST.json",
+        "evidence/research/dirac_20270101_reserved_eight/admission_20270101/optimized_guard_receipts.json",
+        "evidence/research/dirac_20270101_reserved_eight/peer/supplemental_open_flight/open_flight_leaf_and_connection_reattestation_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_open_flight_cross_chart_global.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/OpenFlightColorFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 12,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only",
+        "original_relay_subset_missing_replaced_by_independent_diagnostics"
+      ],
+      "risk_reassessment": "SCOPED_EXACT_PEER_REVIEW_WITH_FINITE_CONTROLS_AND_REPLACEMENTS"
     }
   ],
   "recovery_upgrade": {

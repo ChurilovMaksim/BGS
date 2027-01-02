@@ -2167,7 +2167,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2639 registered claims: 2568 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2647 registered claims: 2576 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -2334,7 +2334,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (2529 claims)
+### TRACE family (2537 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -4863,6 +4863,14 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2725` | **PROVED** | Uniform actual symmetric small-phase Lévy graph norm for complete signed ratios on the regular realization |
 | `BGS-TRACE-2726` | **PROVED** | Complete positive Lévy generator-core stationarity characterizes the same-density Sine2 mixture |
 | `BGS-TRACE-2727` | **PROVED** | Ergodic full microscopic Lévy outputs retrospectively identify the original law at any bounded time |
+| `BGS-TRACE-2728` | **PROVED** | Return-free mesocharts and the once-counted positive three-source complement |
+| `BGS-TRACE-2729` | **PROVED** | Beta–Schur resummation of complete mesochart balanced partners |
+| `BGS-TRACE-2730` | **PROVED** | Variable-duration hooks and triangular compensation on a balanced primitive library |
+| `BGS-TRACE-2731` | **PROVED** | Literal local quantum exchange with a common finite-cylinder endpoint density |
+| `BGS-TRACE-2732` | **PROVED** | Complete matched-spectator convolution in individual unmatched excess profiles |
+| `BGS-TRACE-2733` | **PROVED** | Three exact diagonal rectangle responses for all free durations |
+| `BGS-TRACE-2734` | **PROVED** | Thin-cell exterior resummation with a strict parity seam |
+| `BGS-TRACE-2735` | **PROVED** | Global cross-chart class transform for matched open long flights |
 | `BGS-TRACE-2771` | **PROVED** | Finite genuine-power obstruction to simultaneous weak Sine2 local statistics |
 | `BGS-TRACE-2772` | **PROVED** | Common-power covariance cone, Mellin-zero obstruction and a realizable hyperuniform example |
 | `BGS-TRACE-2773` | **PROVED** | Unconditional literal paired anti-root pulse normal form and closing-swap comparison |

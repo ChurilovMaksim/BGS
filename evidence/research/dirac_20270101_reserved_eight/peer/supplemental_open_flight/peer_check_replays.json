@@ -1,0 +1,43 @@
+{
+  "source_sha256": "cba08d195101811991ed26a0ad24bbe56343dac9dd31ae3e16ab3b01444a7310",
+  "independent_original_output_sha256": "551d21c516faeb1f91a786cb2364a67b234a4d794d4e8d4be682c2571544fc99",
+  "scope": "Fresh exact raw independent peer replay plus fail-closed entrypoint checks; finite local surrogate only",
+  "runs": [
+    {
+      "mode": "normal",
+      "returncode": 0,
+      "output_sha256": "551d21c516faeb1f91a786cb2364a67b234a4d794d4e8d4be682c2571544fc99",
+      "guarded_before_output": false
+    },
+    {
+      "mode": "-O",
+      "returncode": 1,
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "guarded_before_output": true
+    },
+    {
+      "mode": "-OO",
+      "returncode": 1,
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "guarded_before_output": true
+    },
+    {
+      "mode": "environment=1",
+      "returncode": 1,
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "guarded_before_output": true
+    },
+    {
+      "mode": "environment=2",
+      "returncode": 1,
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "guarded_before_output": true
+    },
+    {
+      "mode": "import=-O",
+      "returncode": 1,
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "guarded_before_output": true
+    }
+  ]
+}

@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2639 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2774.**
-Доказано в заявленном объёме: 2568; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**2647 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2774.**
+Доказано в заявленном объёме: 2576; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -132,18 +132,18 @@ $$
 | [BGS-TRACE-2773](mathematics/fixed-map/registration_trace_2773.md) | Unconditional literal paired anti-root pulse normal form and closing-swap comparison | proved |
 | [BGS-TRACE-2772](mathematics/fixed-map/registration_trace_2772.md) | Common-power covariance cone, Mellin-zero obstruction and a realizable hyperuniform example | proved |
 | [BGS-TRACE-2771](mathematics/fixed-map/registration_trace_2771.md) | Finite genuine-power obstruction to simultaneous weak Sine2 local statistics | proved |
+| [BGS-TRACE-2735](mathematics/fixed-map/registration_trace_2735.md) | Global cross-chart class transform for matched open long flights | proved |
+| [BGS-TRACE-2734](mathematics/fixed-map/registration_trace_2734.md) | Thin-cell exterior resummation with a strict parity seam | proved |
+| [BGS-TRACE-2733](mathematics/fixed-map/registration_trace_2733.md) | Three exact diagonal rectangle responses for all free durations | proved |
+| [BGS-TRACE-2732](mathematics/fixed-map/registration_trace_2732.md) | Complete matched-spectator convolution in individual unmatched excess profiles | proved |
+| [BGS-TRACE-2731](mathematics/fixed-map/registration_trace_2731.md) | Literal local quantum exchange with a common finite-cylinder endpoint density | proved |
+| [BGS-TRACE-2730](mathematics/fixed-map/registration_trace_2730.md) | Variable-duration hooks and triangular compensation on a balanced primitive library | proved |
+| [BGS-TRACE-2729](mathematics/fixed-map/registration_trace_2729.md) | Beta–Schur resummation of complete mesochart balanced partners | proved |
+| [BGS-TRACE-2728](mathematics/fixed-map/registration_trace_2728.md) | Return-free mesocharts and the once-counted positive three-source complement | proved |
 | [BGS-TRACE-2727](mathematics/fixed-map/registration_trace_2727.md) | Ergodic full microscopic Lévy outputs retrospectively identify the original law at any bounded time | proved |
 | [BGS-TRACE-2726](mathematics/fixed-map/registration_trace_2726.md) | Complete positive Lévy generator-core stationarity characterizes the same-density Sine2 mixture | proved |
 | [BGS-TRACE-2725](mathematics/fixed-map/registration_trace_2725.md) | Uniform actual symmetric small-phase Lévy graph norm for complete signed ratios on the regular realization | proved |
 | [BGS-TRACE-2724](mathematics/fixed-map/registration_trace_2724.md) | Regular exact-count finite realization with arbitrary canonical exponential moments and global signed-ratio UI | proved |
-| [BGS-TRACE-2723](mathematics/fixed-map/registration_trace_2723.md) | Scalar Sine positive ratios force canonical component density and all exponential Hilbert-field moments | proved |
-| [BGS-TRACE-2722](mathematics/fixed-map/registration_trace_2722.md) | Actual all-rational-return selected matched plateau and full spatial signed compensation law | proved |
-| [BGS-TRACE-2721](mathematics/fixed-map/registration_trace_2721.md) | Exact actual canonical charge-resolved signed pair decomposition and rational-return conductor calibration | proved |
-| [BGS-TRACE-2720](mathematics/fixed-map/registration_trace_2720.md) | Actual positive diagonal uniformity on all polynomial torsion quotients and exact 41-adic same-orbit arithmetic echoes | proved |
-| [BGS-TRACE-2719](mathematics/fixed-map/registration_trace_2719.md) | Actual positive diagonal finite-root homoclinic Fourier compression by sparse arithmetic orbit-sum libraries | proved |
-| [BGS-TRACE-2718](mathematics/fixed-map/registration_trace_2718.md) | Exact literal W6 all-character collision-harmonic suppression and marked affine Wick contraction | proved |
-| [BGS-TRACE-2717](mathematics/fixed-map/registration_trace_2717.md) | Uniform all-order absolute Beta localization and compact adjusted microscopic probes | proved |
-| [BGS-TRACE-2716](mathematics/fixed-map/registration_trace_2716.md) | Exact central cyclic Jacobi rank-one Beta and Dirichlet duality for all fixed neutral ratios | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

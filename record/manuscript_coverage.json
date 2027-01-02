@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "d32224ce82124ed2dc28a502e93d92279e29889b30720e1c723cef488535adcc",
+  "registry_sha256": "5a88919b5eccda167f4720b402b8bde5775ef26f05f7da2a0835eff31e902bcd",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -164,6 +164,7 @@
     "manuscript/unified_sections/grothendieck_20270101_2713_2715.tex",
     "manuscript/unified_sections/grothendieck_20270101_2716_2727.tex",
     "manuscript/unified_sections/neumann_20270102_antiroot_2773_2774.tex",
+    "manuscript/unified_sections/dirac_20270101_reserved_eight.tex",
     "manuscript/unified_sections/november_fixed_map_continuation.tex",
     "manuscript/unified_sections/fixed_map_symmetry_crossover_coercivity.tex",
     "manuscript/unified_sections/actual_path_theorems.tex",
@@ -231,15 +232,15 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 2639,
-    "claim_sources": 2398,
-    "claims_with_prose_locator": 2500,
+    "claims": 2647,
+    "claim_sources": 2406,
+    "claims_with_prose_locator": 2508,
     "claims_with_primary_source_breadcrumb": 747,
     "claims_with_editorial_locator": 58,
-    "claims_with_either_locator": 2639,
+    "claims_with_either_locator": 2647,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 3909,
-    "topic_paths_without_direct_registered_claim": 1522
+    "maintained_topic_paths": 3927,
+    "topic_paths_without_direct_registered_claim": 1532
   },
   "claims": [
     {
@@ -67457,6 +67458,10 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 62033
+        },
+        {
+          "tex": "unified_sections/dirac_20270101_reserved_eight.tex",
+          "line": 13
         }
       ],
       "primary_source_locators": [
@@ -67737,6 +67742,10 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 62972
+        },
+        {
+          "tex": "unified_sections/dirac_20270101_reserved_eight.tex",
+          "line": 13
         }
       ],
       "primary_source_locators": [
@@ -72480,6 +72489,10 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 84467
+        },
+        {
+          "tex": "unified_sections/dirac_20270101_reserved_eight.tex",
+          "line": 13
         }
       ],
       "primary_source_locators": [],
@@ -123332,6 +123345,423 @@
       "closure_condition": null
     },
     {
+      "id": "BGS-TRACE-2728",
+      "state": "proved",
+      "title": "Return-free mesocharts and the once-counted positive three-source complement",
+      "source": "mathematics/fixed-map/registration_trace_2728.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/dirac_20270101_reserved_eight.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/dirac_20270101_reserved_eight.tex",
+          "line": 7
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-112",
+        "BGS-TRACE-599",
+        "BGS-TRACE-768",
+        "BGS-TRACE-772",
+        "BGS-TRACE-1485",
+        "BGS-TRACE-1486",
+        "BGS-TRACE-1490",
+        "BGS-TRACE-1492",
+        "BGS-TRACE-1495",
+        "BGS-TRACE-1500",
+        "BGS-TRACE-1589",
+        "BGS-TRACE-1256"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_20270101_reserved_eight/README.md",
+        "evidence/research/dirac_20270101_reserved_eight/MANIFEST.json",
+        "evidence/research/dirac_20270101_reserved_eight/recovery.json",
+        "evidence/research/dirac_20270101_reserved_eight/adapter_replay_receipt.json",
+        "evidence/research/dirac_20270101_reserved_eight/fresh_adverse_controls.json",
+        "evidence/research/dirac_20270101_reserved_eight/peer/independent_return_free_mesochart_corrected_reattestation.md",
+        "evidence/research/dirac_20270101_reserved_eight/supplemental_source_review.md",
+        "evidence/research/dirac_20270101_reserved_eight/admission_20270101/ADMISSION.json",
+        "evidence/research/dirac_20270101_reserved_eight/admission_20270101/reserved_eight_scientific_readiness.md",
+        "evidence/research/dirac_20270101_reserved_eight/admission_20270101/READINESS_MANIFEST.json",
+        "evidence/research/dirac_20270101_reserved_eight/admission_20270101/optimized_guard_receipts.json",
+        "evidence/research/dirac_20270101_reserved_eight/admission_20270101/mesochart_flat.json",
+        "evidence/research/dirac_20270101_reserved_eight/peer/supplemental_open_flight/open_flight_leaf_and_connection_reattestation_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_dirac_exchange_seam_and_noslide.py",
+        "computations/verification/verify_mesochart_flat_block_cycle_sign.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/HandoffExchangeSeam.lean",
+        "formalization/Bgs/ReturnFreePackingFinite.lean"
+      ],
+      "registered_boundary": "Fixed order and proper cell labels in a return-free physical chart packing; selected positive complement to the negative three-source hard boxes, not the unrestricted signed mean.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2729",
+      "state": "proved",
+      "title": "Beta–Schur resummation of complete mesochart balanced partners",
+      "source": "mathematics/fixed-map/registration_trace_2729.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/dirac_20270101_reserved_eight.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/dirac_20270101_reserved_eight.tex",
+          "line": 109
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2728",
+        "BGS-TRACE-1486",
+        "BGS-TRACE-1490",
+        "BGS-TRACE-1495",
+        "BGS-TRACE-1500"
+      ],
+      "external_dependencies": [
+        "EXT-RAM-REMMEL-1997-FROBENIUS",
+        "EXT-MARIN-2011-HOOK"
+      ],
+      "evidence": [
+        "evidence/research/dirac_20270101_reserved_eight/README.md",
+        "evidence/research/dirac_20270101_reserved_eight/MANIFEST.json",
+        "evidence/research/dirac_20270101_reserved_eight/recovery.json",
+        "evidence/research/dirac_20270101_reserved_eight/adapter_replay_receipt.json",
+        "evidence/research/dirac_20270101_reserved_eight/fresh_adverse_controls.json",
+        "evidence/research/dirac_20270101_reserved_eight/peer/independent_return_free_all_order_beta_schur_superlinear_audit.md",
+        "evidence/research/dirac_20270101_reserved_eight/supplemental_source_review.md",
+        "evidence/research/dirac_20270101_reserved_eight/admission_20270101/ADMISSION.json",
+        "evidence/research/dirac_20270101_reserved_eight/admission_20270101/reserved_eight_scientific_readiness.md",
+        "evidence/research/dirac_20270101_reserved_eight/admission_20270101/READINESS_MANIFEST.json",
+        "evidence/research/dirac_20270101_reserved_eight/admission_20270101/optimized_guard_receipts.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_complete_partner_Beta_Schur_resummation.py",
+        "computations/verification/verify_independent_all_order_beta_schur_large_k.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/VariableLabelHookFinite.lean",
+        "formalization/Bgs/RankRectangleFinite.lean"
+      ],
+      "registered_boundary": "All proper colors of the specified balanced primitive library; direct signed response is superlinear on this chosen sector. No transfer of that sign to the full reflected row or full physical complement.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2730",
+      "state": "proved",
+      "title": "Variable-duration hooks and triangular compensation on a balanced primitive library",
+      "source": "mathematics/fixed-map/registration_trace_2730.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/dirac_20270101_reserved_eight.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/dirac_20270101_reserved_eight.tex",
+          "line": 211
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2728",
+        "BGS-TRACE-2729",
+        "BGS-TRACE-768",
+        "BGS-TRACE-1132",
+        "BGS-TRACE-1208",
+        "BGS-TRACE-1210",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1397",
+        "BGS-TRACE-1486",
+        "BGS-TRACE-1508",
+        "BGS-TRACE-1523",
+        "BGS-TRACE-1256"
+      ],
+      "external_dependencies": [
+        "EXT-RAM-REMMEL-1997-FROBENIUS",
+        "EXT-MARIN-2011-HOOK"
+      ],
+      "evidence": [
+        "evidence/research/dirac_20270101_reserved_eight/README.md",
+        "evidence/research/dirac_20270101_reserved_eight/MANIFEST.json",
+        "evidence/research/dirac_20270101_reserved_eight/recovery.json",
+        "evidence/research/dirac_20270101_reserved_eight/adapter_replay_receipt.json",
+        "evidence/research/dirac_20270101_reserved_eight/fresh_adverse_controls.json",
+        "evidence/research/dirac_20270101_reserved_eight/peer/independent_variable_duration_fermionic_triangular_compensation_audit.md",
+        "evidence/research/dirac_20270101_reserved_eight/peer/independent_variable_duration_fermionic_phase_wording_reattestation.md",
+        "evidence/research/dirac_20270101_reserved_eight/supplemental_source_review.md",
+        "evidence/research/dirac_20270101_reserved_eight/admission_20270101/ADMISSION.json",
+        "evidence/research/dirac_20270101_reserved_eight/admission_20270101/reserved_eight_scientific_readiness.md",
+        "evidence/research/dirac_20270101_reserved_eight/admission_20270101/READINESS_MANIFEST.json",
+        "evidence/research/dirac_20270101_reserved_eight/admission_20270101/optimized_guard_receipts.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_variable_label_paired_hook.py",
+        "computations/verification/verify_variable_duration_hook_triangular_seams.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/VariableLabelHookFinite.lean",
+        "formalization/Bgs/HandoffExchangeSeam.lean"
+      ],
+      "registered_boundary": "Arbitrary admissible source durations and two permutation shores on the selected library. The direct sector and its triangular representation differ; the theorem does not evaluate the entire unmatched process.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2731",
+      "state": "proved",
+      "title": "Literal local quantum exchange with a common finite-cylinder endpoint density",
+      "source": "mathematics/fixed-map/registration_trace_2731.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/dirac_20270101_reserved_eight.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/dirac_20270101_reserved_eight.tex",
+          "line": 441
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2728",
+        "BGS-TRACE-2730",
+        "BGS-TRACE-625",
+        "BGS-TRACE-1221",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1486"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_20270101_reserved_eight/README.md",
+        "evidence/research/dirac_20270101_reserved_eight/MANIFEST.json",
+        "evidence/research/dirac_20270101_reserved_eight/recovery.json",
+        "evidence/research/dirac_20270101_reserved_eight/adapter_replay_receipt.json",
+        "evidence/research/dirac_20270101_reserved_eight/fresh_adverse_controls.json",
+        "evidence/research/dirac_20270101_reserved_eight/peer/independent_literal_W6_zero_pressure_common_density_and_spectator_completion_audit.md",
+        "evidence/research/dirac_20270101_reserved_eight/supplemental_source_review.md",
+        "evidence/research/dirac_20270101_reserved_eight/admission_20270101/ADMISSION.json",
+        "evidence/research/dirac_20270101_reserved_eight/admission_20270101/reserved_eight_scientific_readiness.md",
+        "evidence/research/dirac_20270101_reserved_eight/admission_20270101/READINESS_MANIFEST.json",
+        "evidence/research/dirac_20270101_reserved_eight/admission_20270101/optimized_guard_receipts.json",
+        "evidence/research/dirac_20270101_reserved_eight/admission_20270101/cylinder_density.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_dirac_exchange_seam_and_noslide.py",
+        "computations/verification/verify_zero_pressure_auxiliary_cylinder_density.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/HandoffExchangeSeam.lean"
+      ],
+      "registered_boundary": "Physical W6 weights are retained; exchange in the balanced family does not discard an order-one accumulated phase. Local high-mismatch bounds do not control the unmatched complement.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2732",
+      "state": "proved",
+      "title": "Complete matched-spectator convolution in individual unmatched excess profiles",
+      "source": "mathematics/fixed-map/registration_trace_2732.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/dirac_20270101_reserved_eight.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/dirac_20270101_reserved_eight.tex",
+          "line": 547
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2730",
+        "BGS-TRACE-2731",
+        "BGS-TRACE-1210",
+        "BGS-TRACE-1249"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_20270101_reserved_eight/README.md",
+        "evidence/research/dirac_20270101_reserved_eight/MANIFEST.json",
+        "evidence/research/dirac_20270101_reserved_eight/recovery.json",
+        "evidence/research/dirac_20270101_reserved_eight/adapter_replay_receipt.json",
+        "evidence/research/dirac_20270101_reserved_eight/fresh_adverse_controls.json",
+        "evidence/research/dirac_20270101_reserved_eight/peer/independent_exact_spectator_free_duration_thin_cell_prereqs.md",
+        "evidence/research/dirac_20270101_reserved_eight/supplemental_source_review.md",
+        "evidence/research/dirac_20270101_reserved_eight/admission_20270101/ADMISSION.json",
+        "evidence/research/dirac_20270101_reserved_eight/admission_20270101/reserved_eight_scientific_readiness.md",
+        "evidence/research/dirac_20270101_reserved_eight/admission_20270101/READINESS_MANIFEST.json",
+        "evidence/research/dirac_20270101_reserved_eight/admission_20270101/optimized_guard_receipts.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_completed_spectator_shell_graph.py",
+        "computations/verification/verify_dirac_exchange_seam_and_noslide.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/HandoffExchangeSeam.lean"
+      ],
+      "registered_boundary": "All equal-multiplicity spectators, including on primitive names already used, on the selected balanced excess fibers. No assertion that these fibers exhaust the physical coefficient.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2733",
+      "state": "proved",
+      "title": "Three exact diagonal rectangle responses for all free durations",
+      "source": "mathematics/fixed-map/registration_trace_2733.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/dirac_20270101_reserved_eight.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/dirac_20270101_reserved_eight.tex",
+          "line": 706
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2730",
+        "BGS-TRACE-2731",
+        "BGS-TRACE-2732"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_20270101_reserved_eight/README.md",
+        "evidence/research/dirac_20270101_reserved_eight/MANIFEST.json",
+        "evidence/research/dirac_20270101_reserved_eight/recovery.json",
+        "evidence/research/dirac_20270101_reserved_eight/adapter_replay_receipt.json",
+        "evidence/research/dirac_20270101_reserved_eight/fresh_adverse_controls.json",
+        "evidence/research/dirac_20270101_reserved_eight/peer/independent_exact_spectator_free_duration_thin_cell_prereqs.md",
+        "evidence/research/dirac_20270101_reserved_eight/supplemental_source_review.md",
+        "evidence/research/dirac_20270101_reserved_eight/admission_20270101/ADMISSION.json",
+        "evidence/research/dirac_20270101_reserved_eight/admission_20270101/reserved_eight_scientific_readiness.md",
+        "evidence/research/dirac_20270101_reserved_eight/admission_20270101/READINESS_MANIFEST.json",
+        "evidence/research/dirac_20270101_reserved_eight/admission_20270101/optimized_guard_receipts.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_all_free_duration_diagonal_rectangle.py",
+        "computations/verification/verify_dirac_exchange_seam_and_noslide.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/HandoffExchangeSeam.lean",
+        "formalization/Bgs/RankRectangleFinite.lean"
+      ],
+      "registered_boundary": "All free duration lists above the stated lower cutoff in the selected genuine balanced family and all matching spectators, including the strict odd degree shell. No unrestricted profile conclusion.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2734",
+      "state": "proved",
+      "title": "Thin-cell exterior resummation with a strict parity seam",
+      "source": "mathematics/fixed-map/registration_trace_2734.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/dirac_20270101_reserved_eight.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/dirac_20270101_reserved_eight.tex",
+          "line": 792
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2728",
+        "BGS-TRACE-2729",
+        "BGS-TRACE-2730",
+        "BGS-TRACE-2731",
+        "BGS-TRACE-2732",
+        "BGS-TRACE-2733",
+        "BGS-TRACE-1490",
+        "BGS-TRACE-1495"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_20270101_reserved_eight/README.md",
+        "evidence/research/dirac_20270101_reserved_eight/MANIFEST.json",
+        "evidence/research/dirac_20270101_reserved_eight/recovery.json",
+        "evidence/research/dirac_20270101_reserved_eight/adapter_replay_receipt.json",
+        "evidence/research/dirac_20270101_reserved_eight/fresh_adverse_controls.json",
+        "evidence/research/dirac_20270101_reserved_eight/peer/independent_exact_spectator_free_duration_thin_cell_prereqs.md",
+        "evidence/research/dirac_20270101_reserved_eight/supplemental_source_review.md",
+        "evidence/research/dirac_20270101_reserved_eight/thin_completed_replacement_receipt.json",
+        "evidence/research/dirac_20270101_reserved_eight/admission_20270101/ADMISSION.json",
+        "evidence/research/dirac_20270101_reserved_eight/admission_20270101/reserved_eight_scientific_readiness.md",
+        "evidence/research/dirac_20270101_reserved_eight/admission_20270101/READINESS_MANIFEST.json",
+        "evidence/research/dirac_20270101_reserved_eight/admission_20270101/optimized_guard_receipts.json",
+        "evidence/research/dirac_20270101_reserved_eight/admission_20270101/thin_fourier.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_dirac_exchange_seam_and_noslide.py",
+        "computations/verification/verify_thin_completed_exact_parity_replacement.py",
+        "computations/verification/verify_thin_fourier_finite_aperture.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/HandoffExchangeSeam.lean",
+        "formalization/Bgs/RankRectangleFinite.lean"
+      ],
+      "registered_boundary": "Special thinned hard charts in the proved convergence disk, with all selected completions. A superlinear signed subfamily need not have the sign or order of the whole signed observable.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2735",
+      "state": "proved",
+      "title": "Global cross-chart class transform for matched open long flights",
+      "source": "mathematics/fixed-map/registration_trace_2735.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/dirac_20270101_reserved_eight.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/dirac_20270101_reserved_eight.tex",
+          "line": 944
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2728",
+        "BGS-TRACE-2730",
+        "BGS-TRACE-2731",
+        "BGS-TRACE-2732",
+        "BGS-TRACE-2733",
+        "BGS-TRACE-2734",
+        "BGS-TRACE-112",
+        "BGS-TRACE-768",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1486",
+        "BGS-TRACE-1523",
+        "BGS-TRACE-1256",
+        "BGS-TRACE-765"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_20270101_reserved_eight/README.md",
+        "evidence/research/dirac_20270101_reserved_eight/MANIFEST.json",
+        "evidence/research/dirac_20270101_reserved_eight/recovery.json",
+        "evidence/research/dirac_20270101_reserved_eight/adapter_replay_receipt.json",
+        "evidence/research/dirac_20270101_reserved_eight/fresh_adverse_controls.json",
+        "evidence/research/dirac_20270101_reserved_eight/peer/independent_open_flight_cross_chart_global_1403c484_audit.md",
+        "evidence/research/dirac_20270101_reserved_eight/supplemental_source_review.md",
+        "evidence/research/dirac_20270101_reserved_eight/admission_20270101/ADMISSION.json",
+        "evidence/research/dirac_20270101_reserved_eight/admission_20270101/reserved_eight_scientific_readiness.md",
+        "evidence/research/dirac_20270101_reserved_eight/admission_20270101/READINESS_MANIFEST.json",
+        "evidence/research/dirac_20270101_reserved_eight/admission_20270101/optimized_guard_receipts.json",
+        "evidence/research/dirac_20270101_reserved_eight/peer/supplemental_open_flight/open_flight_leaf_and_connection_reattestation_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_open_flight_cross_chart_global.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/OpenFlightColorFinite.lean"
+      ],
+      "registered_boundary": "A fixed return-free chart library, linked permutations, actual quantum endpoint product weights and the physical finite input count. No untruncated global analytic series for all packed charts; no exhaustivity of generic distinct pairs.",
+      "closure_condition": null
+    },
+    {
       "id": "BGS-TRACE-2771",
       "state": "proved",
       "title": "Finite genuine-power obstruction to simultaneous weak Sine2 local statistics",
@@ -126761,6 +127191,13 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/general_variable_label_complete_paired_hook_kernel_and_fermionic_exclusion.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/general_weak_sine_impossible_across_genuine_unheated_power_hierarchy.md",
       "topics": [
         "fixed-map"
@@ -129352,6 +129789,13 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/native_all_free_duration_exact_fermionic_matched_diagonal_rectangle_identity.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_all_harmonic_polylog_winding_and_chronological_transfer.md",
       "topics": [
         "fixed-map"
@@ -129967,6 +130411,13 @@
     },
     {
       "source": "mathematics/fixed-map/native_balanced_square_root_cyclic_sewing.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_balanced_variable_duration_fermionic_hook_exact_triangular_compensation.md",
       "topics": [
         "fixed-map"
       ],
@@ -130940,6 +131391,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1238"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_complete_unmatched_excess_profile_matched_spectators_and_shell_smoothing.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_complex_deck_character_fourier_algebra_contour.md",
@@ -131944,6 +132402,13 @@
     },
     {
       "source": "mathematics/fixed-map/native_every_plateau_test_forced_unmatched_signed_variation.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_exact_W6_local_fermionic_exchange_without_global_scalar_error.md",
       "topics": [
         "fixed-map"
       ],
@@ -135952,6 +136417,20 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/native_open_flight_actual_leaf_and_connection_reattestation.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_open_flight_cross_chart_global_fermionic_profile_completion.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_operator_uniform_heisenberg_dephasing_void_equivalence.md",
       "topics": [
         "fixed-map"
@@ -137474,6 +137953,20 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_return_free_complete_partner_all_order_Beta_Schur_resummation_superlinear_positive.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_return_free_mesochart_complete_physical_partner_cycle_sign_compensation.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_reversible_memory_distributed_patch_signed_deletion.md",
       "topics": [
         "fixed-map"
@@ -138820,6 +139313,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1261"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_thin_cell_all_free_completed_positive_resummation_and_parity_seam.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_three_letter_cyclotomic_density.md",
@@ -153510,6 +154010,78 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-2727"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2728.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2728"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2729.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2729"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2730.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2730"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2731.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2731"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2732.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2732"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2733.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2733"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2734.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2734"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2735.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2735"
       ]
     },
     {
