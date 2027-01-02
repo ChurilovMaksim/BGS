@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "f4270deb05ac663c2410ad01109c259c2d5e0df7bf9b93fb62c9bbf6dcaef8fe",
+  "registry_sha256": "0e223333906227de5d314daefe73ed38d60788413b73ecaead2de37378bae5fe",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -168,6 +168,7 @@
     "manuscript/unified_sections/dirac_20270101_native_frontier_2736_2748.tex",
     "manuscript/unified_sections/dirac_20270101_native_frontier_2749_2759.tex",
     "manuscript/unified_sections/dirac_20270101_native_frontier_2760_2770.tex",
+    "manuscript/unified_sections/dirac_20270102_critical_opposite_2780_2781.tex",
     "manuscript/unified_sections/november_fixed_map_continuation.tex",
     "manuscript/unified_sections/fixed_map_symmetry_crossover_coercivity.tex",
     "manuscript/unified_sections/actual_path_theorems.tex",
@@ -235,15 +236,15 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 2682,
-    "claim_sources": 2441,
-    "claims_with_prose_locator": 2543,
+    "claims": 2684,
+    "claim_sources": 2443,
+    "claims_with_prose_locator": 2545,
     "claims_with_primary_source_breadcrumb": 747,
     "claims_with_editorial_locator": 58,
-    "claims_with_either_locator": 2682,
+    "claims_with_either_locator": 2684,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 3999,
-    "topic_paths_without_direct_registered_claim": 1569
+    "maintained_topic_paths": 4008,
+    "topic_paths_without_direct_registered_claim": 1576
   },
   "claims": [
     {
@@ -5562,6 +5563,10 @@
         {
           "tex": "unified_sections/dirac_signed_and_integrated_mean_secular_2576_2584.tex",
           "line": 8
+        },
+        {
+          "tex": "unified_sections/dirac_20270102_critical_opposite_2780_2781.tex",
+          "line": 404
         },
         {
           "tex": "unified_sections/november_fixed_map_continuation.tex",
@@ -71973,6 +71978,10 @@
         {
           "tex": "unified_sections/grothendieck_bounded_ward_mixture_2430_2436.tex",
           "line": 156
+        },
+        {
+          "tex": "unified_sections/dirac_20270102_critical_opposite_2780_2781.tex",
+          "line": 200
         }
       ],
       "primary_source_locators": [],
@@ -125567,6 +125576,110 @@
       ],
       "registered_boundary": "Fixed literal tau, N=41^n, actual anti-return mean normalized squared trace is o(1) uniformly on every compact positive proportional half-clock band. This deletes any bounded number of selected clocks, not O(N) clocks. Correlated opposite fibres retained; no four-leg gap or full signed Half/J2/Sine2 result.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2780",
+      "state": "proved",
+      "title": "Critical native opposite-strip Gaussian cot coupling at the truncated rare-event scale",
+      "source": "mathematics/fixed-map/registration_trace_2780.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/dirac_20270102_critical_opposite_2780_2781.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/dirac_20270102_critical_opposite_2780_2781.tex",
+          "line": 7
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-113"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/README.md",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/MANIFEST.json",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/peer/review_critical_gaussian_marked_field.md",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/peer/review_critical_gaussian_real_anchor.md",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/peer/review_rare_strip_truncated_transport.md",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/peer/review_physical_majority_generator.md",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/inputs/native_physical_aperture_relative_QE_and_crossing_velocity_law.md",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/inputs/native_opposite_equal_width_doubly_microscopic_conditional_trace_norm_flattening.md",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/inputs/native_opposite_equal_width_double_micro_signed_separated_cluster_flattening.md",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/inputs/native_physical_aperture_majority_flip_first_order_cot_generator_identity.md",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/inputs/independent_physical_majority_flip_first_order_cot_generator_review.md",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/inputs/native_full_determinant_phase_transfer_by_hilbert_weak_L1.md",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/inputs/native_critical_opposite_strip_structured_gaussian_full_cot_equivalence_all_odd.md",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/inputs/native_critical_opposite_strip_structured_gaussian_local_mark_equivalence.md",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/receipts/critical_rare_lean.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_dirac_20270102_opposite_critical_marked_independent.py",
+        "computations/verification/verify_dirac_20270102_opposite_centered_real_anchor.py",
+        "computations/verification/verify_dirac_20270102_opposite_rare_strip.py",
+        "computations/verification/verify_dirac_20270102_opposite_physical_majority.py",
+        "computations/verification/verify_dirac_20270102_opposite_marked_field.py",
+        "computations/verification/verify_dirac_20270102_opposite_source_binding.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/CriticalOppositeGaussianFinite.lean",
+        "formalization/Bgs/CriticalRareThresholdFinite.lean"
+      ],
+      "registered_boundary": "Root-centered actual critical covariance, original inverse-iterated-log width: one coupling controls the truncated first moment for each deterministic real offset, uniformly up to the stated growing window. No supremum across poles in one realization, no unrestricted local first moment, and no ambient independence of the structured probe. Fixed-offset and selected-strip antecedents are explicitly credited.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2781",
+      "state": "proved",
+      "title": "Full cot generator of the root-centered physical majority reflection at the original critical aperture width",
+      "source": "mathematics/fixed-map/registration_trace_2781.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/dirac_20270102_critical_opposite_2780_2781.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/dirac_20270102_critical_opposite_2780_2781.tex",
+          "line": 349
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-113",
+        "BGS-TRACE-2780"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/README.md",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/MANIFEST.json",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/peer/review_physical_majority_generator.md",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/inputs/native_physical_aperture_relative_QE_and_crossing_velocity_law.md",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/inputs/native_opposite_equal_width_doubly_microscopic_conditional_trace_norm_flattening.md",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/inputs/native_opposite_equal_width_double_micro_signed_separated_cluster_flattening.md",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/inputs/native_physical_aperture_majority_flip_first_order_cot_generator_identity.md",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/inputs/independent_physical_majority_flip_first_order_cot_generator_review.md",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/inputs/native_full_determinant_phase_transfer_by_hilbert_weak_L1.md",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/inputs/native_critical_opposite_strip_structured_gaussian_full_cot_equivalence_all_odd.md",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/inputs/native_critical_opposite_strip_structured_gaussian_local_mark_equivalence.md",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/receipts/critical_rare_lean.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_dirac_20270102_opposite_critical_marked_independent.py",
+        "computations/verification/verify_dirac_20270102_opposite_centered_real_anchor.py",
+        "computations/verification/verify_dirac_20270102_opposite_rare_strip.py",
+        "computations/verification/verify_dirac_20270102_opposite_physical_majority.py",
+        "computations/verification/verify_dirac_20270102_opposite_marked_field.py",
+        "computations/verification/verify_dirac_20270102_opposite_source_binding.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/CriticalOppositeGaussianFinite.lean",
+        "formalization/Bgs/CriticalRareThresholdFinite.lean"
+      ],
+      "registered_boundary": "Actual aperture projection onto the complement of the sampled eigenlabel gives the first-order full cot generator for aligned positive ratio products at root-centered population. This evaluates the comparison identity, not its numerical vanishing. No selected-label population extension, stationarity, Heisenberg cancellation, Half, or weak Sine limit asserted.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -133363,6 +133476,55 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1342"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_critical_opposite_gaussian_boundary_rankone_transport.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_critical_opposite_gaussian_full_cot_field.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_critical_opposite_gaussian_marked_field.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_critical_opposite_gaussian_rare_strip_truncated_transport.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_critical_opposite_gaussian_rare_strip_truncated_transport_polylog.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_critical_opposite_gaussian_real_anchor_fluctuation.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_critical_opposite_physical_majority_generator.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_critical_pairing_cross_full_diagonal_localization.md",
@@ -156282,6 +156444,24 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-2774"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2780.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2780"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2781.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2781"
       ]
     },
     {

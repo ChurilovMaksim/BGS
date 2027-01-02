@@ -1087,6 +1087,11 @@ def audit_recent_frontier(claims: dict[str, dict]) -> None:
             if chapter not in row['manuscript'] or i not in winding_w6_anchors(ROOT,prev,chapter):
                 fail(f'{cid}: Dirac next audited chapter lacks its own inline anchor')
             continue
+        if i in {2780, 2781}:
+            chapter='manuscript/unified_sections/dirac_20270102_critical_opposite_2780_2781.tex'
+            if chapter not in row['manuscript'] or i not in winding_w6_anchors(ROOT,'manuscript/unified_sections/dirac_20270101_native_frontier_2760_2770.tex',chapter):
+                fail(f'{cid}: critical native cot chapter lacks its own inline anchor')
+            continue
         if 2760 <= i <= 2770:
             prev='manuscript/unified_sections/dirac_20270101_native_frontier_2749_2759.tex'
             chapter='manuscript/unified_sections/dirac_20270101_native_frontier_2760_2770.tex'

@@ -96122,6 +96122,108 @@
         "mathematics/fixed-map/native_all_triangle_orientation_and_complete_spectral_projector_affine_rigidity.md"
       ],
       "boundary": "Literal 41-primary tower every distinct kick-basis triangle has unequal orientations by exact valuation residue; for each nonzero algebraic t, algebraic full-matrix observables with constant spectral expectation are exactly scalar plus true kick-diagonal coboundary. Full projector-entry algebraic-LINEAR span across finite tower levels dimension 1+sum N(N-1)^2. No quantitative separation, algebraic independence, or spectral limit."
+    },
+    {
+      "id": "BGS-TRACE-2780",
+      "title": "Critical native opposite-strip Gaussian cot coupling at the truncated rare-event scale",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; INDEPENDENT ANALYTIC REVIEW; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2780.md",
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-113"
+      ],
+      "dependency_scope": "Literal system, existing normalized trace control, and the explicitly enumerated original checkpoint prerequisites at the exact scope listed in the proof and independent audit.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/README.md",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/MANIFEST.json",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/peer/review_critical_gaussian_marked_field.md",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/peer/review_critical_gaussian_real_anchor.md",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/peer/review_rare_strip_truncated_transport.md",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/peer/review_physical_majority_generator.md",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/inputs/native_physical_aperture_relative_QE_and_crossing_velocity_law.md",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/inputs/native_opposite_equal_width_doubly_microscopic_conditional_trace_norm_flattening.md",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/inputs/native_opposite_equal_width_double_micro_signed_separated_cluster_flattening.md",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/inputs/native_physical_aperture_majority_flip_first_order_cot_generator_identity.md",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/inputs/independent_physical_majority_flip_first_order_cot_generator_review.md",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/inputs/native_full_determinant_phase_transfer_by_hilbert_weak_L1.md",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/inputs/native_critical_opposite_strip_structured_gaussian_full_cot_equivalence_all_odd.md",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/inputs/native_critical_opposite_strip_structured_gaussian_local_mark_equivalence.md",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/receipts/critical_rare_lean.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_dirac_20270102_opposite_critical_marked_independent.py",
+        "computations/verification/verify_dirac_20270102_opposite_centered_real_anchor.py",
+        "computations/verification/verify_dirac_20270102_opposite_rare_strip.py",
+        "computations/verification/verify_dirac_20270102_opposite_physical_majority.py",
+        "computations/verification/verify_dirac_20270102_opposite_marked_field.py",
+        "computations/verification/verify_dirac_20270102_opposite_source_binding.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/CriticalOppositeGaussianFinite.lean",
+        "formalization/Bgs/CriticalRareThresholdFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/dirac_20270102_critical_opposite_2780_2781.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_critical_opposite_gaussian_marked_field.md",
+        "mathematics/fixed-map/native_critical_opposite_gaussian_real_anchor_fluctuation.md",
+        "mathematics/fixed-map/native_critical_opposite_gaussian_full_cot_field.md",
+        "mathematics/fixed-map/native_critical_opposite_gaussian_boundary_rankone_transport.md",
+        "mathematics/fixed-map/native_critical_opposite_gaussian_rare_strip_truncated_transport.md",
+        "mathematics/fixed-map/native_critical_opposite_gaussian_rare_strip_truncated_transport_polylog.md"
+      ],
+      "boundary": "Root-centered actual critical covariance, original inverse-iterated-log width: one coupling controls the truncated first moment for each deterministic real offset, uniformly up to the stated growing window. No supremum across poles in one realization, no unrestricted local first moment, and no ambient independence of the structured probe. Fixed-offset and selected-strip antecedents are explicitly credited."
+    },
+    {
+      "id": "BGS-TRACE-2781",
+      "title": "Full cot generator of the root-centered physical majority reflection at the original critical aperture width",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; INDEPENDENT ANALYTIC REVIEW; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2781.md",
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-113",
+        "BGS-TRACE-2780"
+      ],
+      "dependency_scope": "Literal system, existing normalized trace control, and the explicitly enumerated original checkpoint prerequisites at the exact scope listed in the proof and independent audit.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/README.md",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/MANIFEST.json",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/peer/review_physical_majority_generator.md",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/inputs/native_physical_aperture_relative_QE_and_crossing_velocity_law.md",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/inputs/native_opposite_equal_width_doubly_microscopic_conditional_trace_norm_flattening.md",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/inputs/native_opposite_equal_width_double_micro_signed_separated_cluster_flattening.md",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/inputs/native_physical_aperture_majority_flip_first_order_cot_generator_identity.md",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/inputs/independent_physical_majority_flip_first_order_cot_generator_review.md",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/inputs/native_full_determinant_phase_transfer_by_hilbert_weak_L1.md",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/inputs/native_critical_opposite_strip_structured_gaussian_full_cot_equivalence_all_odd.md",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/inputs/native_critical_opposite_strip_structured_gaussian_local_mark_equivalence.md",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/receipts/critical_rare_lean.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_dirac_20270102_opposite_critical_marked_independent.py",
+        "computations/verification/verify_dirac_20270102_opposite_centered_real_anchor.py",
+        "computations/verification/verify_dirac_20270102_opposite_rare_strip.py",
+        "computations/verification/verify_dirac_20270102_opposite_physical_majority.py",
+        "computations/verification/verify_dirac_20270102_opposite_marked_field.py",
+        "computations/verification/verify_dirac_20270102_opposite_source_binding.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/CriticalOppositeGaussianFinite.lean",
+        "formalization/Bgs/CriticalRareThresholdFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/dirac_20270102_critical_opposite_2780_2781.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_critical_opposite_gaussian_rare_strip_truncated_transport_polylog.md",
+        "mathematics/fixed-map/native_critical_opposite_physical_majority_generator.md"
+      ],
+      "boundary": "Actual aperture projection onto the complement of the sampled eigenlabel gives the first-order full cot generator for aligned positive ratio products at root-centered population. This evaluates the comparison identity, not its numerical vanishing. No selected-label population extension, stationarity, Heisenberg cancellation, Half, or weak Sine limit asserted."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

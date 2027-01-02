@@ -2167,7 +2167,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2682 registered claims: 2611 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2684 registered claims: 2613 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -2334,7 +2334,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (2572 claims)
+### TRACE family (2574 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -4910,5 +4910,7 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2772` | **PROVED** | Common-power covariance cone, Mellin-zero obstruction and a realizable hyperuniform example |
 | `BGS-TRACE-2773` | **PROVED** | Unconditional literal paired anti-root pulse normal form and closing-swap comparison |
 | `BGS-TRACE-2774` | **PROVED** | Literal anti-root normalized raw trace extinction from structural translation disjointness |
+| `BGS-TRACE-2780` | **PROVED** | Critical native opposite-strip Gaussian cot coupling at the truncated rare-event scale |
+| `BGS-TRACE-2781` | **PROVED** | Full cot generator of the root-centered physical majority reflection at the original critical aperture width |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

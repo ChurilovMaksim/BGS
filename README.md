@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2682 registered claims; latest TRACE: BGS-TRACE-2774.**
-Proved at stated scope: 2611; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**2684 registered claims; latest TRACE: BGS-TRACE-2781.**
+Proved at stated scope: 2613; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,8 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-2781](mathematics/fixed-map/registration_trace_2781.md) | Full cot generator of the root-centered physical majority reflection at the original critical aperture width | proved |
+| [BGS-TRACE-2780](mathematics/fixed-map/registration_trace_2780.md) | Critical native opposite-strip Gaussian cot coupling at the truncated rare-event scale | proved |
 | [BGS-TRACE-2774](mathematics/fixed-map/registration_trace_2774.md) | Literal anti-root normalized raw trace extinction from structural translation disjointness | proved |
 | [BGS-TRACE-2773](mathematics/fixed-map/registration_trace_2773.md) | Unconditional literal paired anti-root pulse normal form and closing-swap comparison | proved |
 | [BGS-TRACE-2772](mathematics/fixed-map/registration_trace_2772.md) | Common-power covariance cone, Mellin-zero obstruction and a realizable hyperuniform example | proved |
@@ -142,8 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-2763](mathematics/fixed-map/registration_trace_2763.md) | Actual all-late-fixed-clock diagonal branch alias separation by bunched slope and growing stationary rank | proved |
 | [BGS-TRACE-2762](mathematics/fixed-map/registration_trace_2762.md) | Exact native equality-partition transversality at every mixed tensor order and integer intensity power | proved |
 | [BGS-TRACE-2761](mathematics/fixed-map/registration_trace_2761.md) | All-order exact native distinct tensor transversality and positive full weak Sine2 sufficient criterion | proved |
-| [BGS-TRACE-2760](mathematics/fixed-map/registration_trace_2760.md) | Complete positive microscopic two-point Stieltjes criterion from literal physical gap pencil | proved |
-| [BGS-TRACE-2759](mathematics/fixed-map/registration_trace_2759.md) | Complete local closure of homogeneous colored Slater projections with Poisson dust | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

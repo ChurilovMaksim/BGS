@@ -1894,6 +1894,8 @@ import Bgs.SparseArrowCycleDefectFinite
 import Bgs.ColoredMatrixFinite
 import Bgs.PositiveGapPencilFinite
 import Bgs.DistinctTensorPencilFinite
+import Bgs.CriticalOppositeGaussianFinite
+import Bgs.CriticalRareThresholdFinite
 import Bgs.AllPartitionDividedDifferenceFinite
 import Bgs.BunchedSlopeRateFinite
 import Bgs.HorizontalCasimirGaussianFinite

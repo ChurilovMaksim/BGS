@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "473363a10f81695d691aa8da1c588996e9f42121",
+  "source_blob_sha": "75ed1c10702f5293ea58e0f8d008df53359e16ca",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -109265,6 +109265,109 @@
         "independent_review",
         "lean_formalization",
         "external_theorem"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_EXACT_PEER_REVIEW_WITH_FINITE_CONTROLS"
+    },
+    {
+      "id": "BGS-TRACE-2780",
+      "title": "Critical native opposite-strip Gaussian cot coupling at the truncated rare-event scale",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; INDEPENDENT ANALYTIC REVIEW; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Root-centered actual critical covariance, original inverse-iterated-log width: one coupling controls the truncated first moment for each deterministic real offset, uniformly up to the stated growing window. No supremum across poles in one realization, no unrestricted local first moment, and no ambient independence of the structured probe. Fixed-offset and selected-strip antecedents are explicitly credited.",
+      "evidence": [
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/README.md",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/MANIFEST.json",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/peer/review_critical_gaussian_marked_field.md",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/peer/review_critical_gaussian_real_anchor.md",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/peer/review_rare_strip_truncated_transport.md",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/peer/review_physical_majority_generator.md",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/inputs/native_physical_aperture_relative_QE_and_crossing_velocity_law.md",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/inputs/native_opposite_equal_width_doubly_microscopic_conditional_trace_norm_flattening.md",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/inputs/native_opposite_equal_width_double_micro_signed_separated_cluster_flattening.md",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/inputs/native_physical_aperture_majority_flip_first_order_cot_generator_identity.md",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/inputs/independent_physical_majority_flip_first_order_cot_generator_review.md",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/inputs/native_full_determinant_phase_transfer_by_hilbert_weak_L1.md",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/inputs/native_critical_opposite_strip_structured_gaussian_full_cot_equivalence_all_odd.md",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/inputs/native_critical_opposite_strip_structured_gaussian_local_mark_equivalence.md",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/receipts/critical_rare_lean.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_dirac_20270102_opposite_critical_marked_independent.py",
+        "computations/verification/verify_dirac_20270102_opposite_centered_real_anchor.py",
+        "computations/verification/verify_dirac_20270102_opposite_rare_strip.py",
+        "computations/verification/verify_dirac_20270102_opposite_physical_majority.py",
+        "computations/verification/verify_dirac_20270102_opposite_marked_field.py",
+        "computations/verification/verify_dirac_20270102_opposite_source_binding.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/CriticalOppositeGaussianFinite.lean",
+        "formalization/Bgs/CriticalRareThresholdFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 15,
+        "verifiers": 6,
+        "formalization": 2
+      },
+      "methods": [
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_EXACT_PEER_REVIEW_WITH_FINITE_CONTROLS"
+    },
+    {
+      "id": "BGS-TRACE-2781",
+      "title": "Full cot generator of the root-centered physical majority reflection at the original critical aperture width",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; INDEPENDENT ANALYTIC REVIEW; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Actual aperture projection onto the complement of the sampled eigenlabel gives the first-order full cot generator for aligned positive ratio products at root-centered population. This evaluates the comparison identity, not its numerical vanishing. No selected-label population extension, stationarity, Heisenberg cancellation, Half, or weak Sine limit asserted.",
+      "evidence": [
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/README.md",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/MANIFEST.json",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/peer/review_physical_majority_generator.md",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/inputs/native_physical_aperture_relative_QE_and_crossing_velocity_law.md",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/inputs/native_opposite_equal_width_doubly_microscopic_conditional_trace_norm_flattening.md",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/inputs/native_opposite_equal_width_double_micro_signed_separated_cluster_flattening.md",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/inputs/native_physical_aperture_majority_flip_first_order_cot_generator_identity.md",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/inputs/independent_physical_majority_flip_first_order_cot_generator_review.md",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/inputs/native_full_determinant_phase_transfer_by_hilbert_weak_L1.md",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/inputs/native_critical_opposite_strip_structured_gaussian_full_cot_equivalence_all_odd.md",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/inputs/native_critical_opposite_strip_structured_gaussian_local_mark_equivalence.md",
+        "evidence/research/dirac_20270102_critical_opposite_2780_2781/receipts/critical_rare_lean.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_dirac_20270102_opposite_critical_marked_independent.py",
+        "computations/verification/verify_dirac_20270102_opposite_centered_real_anchor.py",
+        "computations/verification/verify_dirac_20270102_opposite_rare_strip.py",
+        "computations/verification/verify_dirac_20270102_opposite_physical_majority.py",
+        "computations/verification/verify_dirac_20270102_opposite_marked_field.py",
+        "computations/verification/verify_dirac_20270102_opposite_source_binding.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/CriticalOppositeGaussianFinite.lean",
+        "formalization/Bgs/CriticalRareThresholdFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 12,
+        "verifiers": 6,
+        "formalization": 2
+      },
+      "methods": [
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
