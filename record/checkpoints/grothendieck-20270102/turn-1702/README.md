@@ -1,0 +1,1 @@
+Raw relay checkpoint, 2027-01-02 17:02 EKB. Independent Mehler spectral law receipt, exact bivariate mixed-sector comparator finite checks, native mesoscopic relative radial coefficient concentration, latest bounded Ward and pressure analysis. Canonical and full weak targets OPEN. No main admission claims.
