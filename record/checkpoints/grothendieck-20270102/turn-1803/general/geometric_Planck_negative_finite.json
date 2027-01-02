@@ -1,0 +1,87 @@
+{
+  "checks": {
+    "affine_two_ended": 110,
+    "geometric_trace": 5,
+    "geometric_HS": 5,
+    "geometric_many_modes": 5,
+    "rank_one_negative_count": 2,
+    "negative_mass": 2
+  },
+  "maxerr": {
+    "affine_two_ended": 0,
+    "geometric_trace": 0,
+    "geometric_HS": 0,
+    "geometric_many_modes": 0,
+    "rank_one_negative_count": 0,
+    "negative_mass": 0
+  },
+  "affine_geometric": [
+    {
+      "R": 8,
+      "trace": 44.882280429778625,
+      "HS2": 39.11985370057309,
+      "n_positive_geometric": 122,
+      "n_geometric_above_point15": 64,
+      "affine_sum_HS_22": 32.881605828350395
+    },
+    {
+      "R": 16,
+      "trace": 180.0742043846497,
+      "HS2": 148.29535537405766,
+      "n_positive_geometric": 514,
+      "n_geometric_above_point15": 260,
+      "affine_sum_HS_22": 45.02411755332393
+    },
+    {
+      "R": 32,
+      "trace": 720.3001162537762,
+      "HS2": 574.1014141985311,
+      "n_positive_geometric": 2046,
+      "n_geometric_above_point15": 1034,
+      "affine_sum_HS_22": 71.6195034499976
+    },
+    {
+      "R": 64,
+      "trace": 2881.200490218482,
+      "HS2": 2281.311602534807,
+      "n_positive_geometric": 8212,
+      "n_geometric_above_point15": 4196,
+      "affine_sum_HS_22": 125.37234538008488
+    },
+    {
+      "R": 96,
+      "trace": 6482.701103026657,
+      "HS2": 5130.451422704616,
+      "n_positive_geometric": 18484,
+      "n_geometric_above_point15": 9444,
+      "affine_sum_HS_22": 178.69223343016333
+    }
+  ],
+  "synthetic_C1_means": [
+    {
+      "R": 8,
+      "R_times_leading_mu_norm": 0.5832766536316867,
+      "first_correction_scaled_mean_norm": 0.16454542144941475
+    },
+    {
+      "R": 16,
+      "R_times_leading_mu_norm": 0.3089740527346377,
+      "first_correction_scaled_mean_norm": 0.0803131850527738
+    },
+    {
+      "R": 32,
+      "R_times_leading_mu_norm": 0.18240892109049778,
+      "first_correction_scaled_mean_norm": 0.04409334525861124
+    },
+    {
+      "R": 64,
+      "R_times_leading_mu_norm": 0.11158557806020956,
+      "first_correction_scaled_mean_norm": 0.025113285132390355
+    },
+    {
+      "R": 128,
+      "R_times_leading_mu_norm": 0.06853873727908712,
+      "first_correction_scaled_mean_norm": 0.014378537022892166
+    }
+  ]
+}

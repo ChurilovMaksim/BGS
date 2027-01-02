@@ -1,0 +1,1 @@
+Raw relay checkpoint, 2027-01-02 18:03 EKB. Actual geometric Planck negative directions cN at magnitude c (20873fd1 scoped peer PASS) and full negative mass c23 peer scope5e1; precise same-event weak mixed-loop cutoff derivative entropy bound and root transfer. Current canonical direction still OPEN. No main admission claims.
