@@ -1,0 +1,6 @@
+Bgs.SmallNegativePhysicalSlips.true_moving_axis_box (x ell r r_inv step : Rat) (hh : r * r_inv = 1) (h : step ≤ r)
+  (hr : 0 ≤ r_inv) (hx : 0 ≤ x) (hell : 0 ≤ ell) : step * (r_inv * x * ell) ≤ x * ell
+Bgs.SmallNegativePhysicalSlips.actual_first_negative_implies_long_partner (r s d j : Int) (hj : 0 ≤ j)
+  (hh : 0 < r + s - d - j + 1) : s ≥ d + -r
+Bgs.SmallNegativePhysicalSlips.canonical_antidiagonal_margin :
+  296 / 100 - (148 / 100 + 98 / 100 * (148 / 100 + 1 / 100)) * (1000006 / 1000000) > 197 / 10000
