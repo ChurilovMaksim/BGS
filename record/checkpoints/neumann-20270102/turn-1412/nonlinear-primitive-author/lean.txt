@@ -1,0 +1,6 @@
+Bgs.OriginalNonlinearCalendar.actual_three_middle_points_pull_to_same_input (V U v a b r c : Rat) (hVU : V * U = v)
+  (hUc : U * c = 1) : slide U c { x := V * a * r, b := U * b } = { x := v * a * r, b := b }
+Bgs.OriginalNonlinearCalendar.terminal_rescaling_interchanges_input_magnifications (R r Ninv v u y : Rat)
+  (h : R * v * Ninv = 1) : R * (v * u * Ninv * r) = u * r ∧ v * Ninv * (R * y * Ninv) = y * Ninv
+Bgs.OriginalNonlinearCalendar.exact_calendar_boundary (f : Int → Int) (a : Int) (n : Nat) :
+  S (fun j => f j - f (j + 1)) a n = f a - f (a + ↑n)

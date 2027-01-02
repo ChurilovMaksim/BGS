@@ -1,0 +1,3 @@
+# Exact nonlinear current: evidence and boundary
+
+4d36fddb is frozen. Author Python and optimized replay agree on 9,772 controls including explicitly nonflat cyclic invariant area, independent full initial vs terminal chart quadrature, the real FM001 multiplier pencil through levels with huge logarithms, and adverse sign/incorrect base controls. The 11 strict Lean finite kernels verify actual transport coordinate identities, finite summation by parts and timeline budgets. The oscillatory/Fourier/SRB estimates remain analytic, not fully Lean formalized; finite synthetic charts test the identity, not the output of the full high-dimensional physical unitary.
