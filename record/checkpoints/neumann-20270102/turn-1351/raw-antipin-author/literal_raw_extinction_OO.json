@@ -1,0 +1,65 @@
+{
+  "bernoulli": [
+    [
+      "digits",
+      "raw_F2",
+      "Hellinger_affinity"
+    ],
+    [
+      1,
+      0.625,
+      0.9802379667214028
+    ],
+    [
+      5,
+      0.095367431640625,
+      0.9050187945439597
+    ],
+    [
+      12,
+      0.003552713678800501,
+      0.7870063489548412
+    ],
+    [
+      20,
+      8.271806125530277e-05,
+      0.6708576757498204
+    ],
+    [
+      100,
+      3.872591914849318e-21,
+      0.13587888236041315
+    ]
+  ],
+  "checks": {
+    "actual bare revival has full raw modulus and zero centered matrix": 7,
+    "actual rectangular Gram entry equals signed difference Fourier coefficient": 14120,
+    "actual traceless Ad pair with swap plus scalar yields exactly true squared trace in arbitrary noncommuting charts": 48,
+    "exact finite overlapping-marginal mass Hellinger bound per type": 11475,
+    "explicit ergodic singular product law with all digit lengths": 150,
+    "finite biased repeated spectral classes checked as an actual common-label trace": 32,
+    "genuine arc contains exactly one occurrence of every other chosen label": 1090,
+    "genuine distinct Bernoulli difference and triple convolution first coefficient": 1,
+    "literal FM001 finite physical bare comb scalar versus nonscalar": 38,
+    "literal finite-level kick telescoping may keep raw modulus close to one; no uniform finite cutoff": 46,
+    "literal two-coordinate Fejer joining self-collision, no product marginal substitution": 40,
+    "native date transports preserve the specified signed seam": 2268,
+    "native localized true anti sheet, with opposite second occurrence": 2268,
+    "native scalar anti-clocks in 5N/4..7N/4 full-clock band": 109,
+    "negative: Haar marginal Weyl designs have uniform product barycentre but random Dirac displacements": 74204,
+    "negative: no one-leg mixing leaves identity pairing intact": 3,
+    "physical ordering with arbitrary adapted other arc satisfies positive frame/HS domination": 120,
+    "positive difference law of a true noncommuting two-PVM joining": 20,
+    "true one-copy Weyl design has product barycentre without per-sample independence": 4,
+    "weakly mixing necessity: distinct invariant measures without ergodicity may overlap": 3
+  },
+  "negative": [
+    "Haar/nonergodic structural marginal cannot replace convolution singularity",
+    "arbitrary opposite arc may exactly undo U; forcing independence loses the genuine output",
+    "removing the true one-leg design is invalid",
+    "wrong index sum or equal instead of opposite signed seam",
+    "wrong relative operator order on the paired swap is not a gauge change"
+  ],
+  "scope": "finite seam and joining diagnostics; no finite numerical simulation claimed to establish qualitative infinity limit",
+  "total": 106046
+}

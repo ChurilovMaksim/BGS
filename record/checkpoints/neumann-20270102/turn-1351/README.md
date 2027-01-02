@@ -1,0 +1,3 @@
+# Research checkpoint (2027-01-02, 13:51 EKB)
+
+Exact frozen sources and verification receipts, not an admission to main. No additional manuscript or publication is created. Quantitative anti-pin, complete W6 field and frame-window retain pending independent gates; raw squared trace, positive Laplace and single-anchor results have received independent reviews. The two general power-hierarchy results have received author and independent reviews and are being prepared for canonical repository integration. Literal fixed-strength zero-twist unmarked BGS, J2 and the full signed Half remain open. No scope is promoted by this checkpoint.
