@@ -1,0 +1,6 @@
+# Recovery receipt after executor reset
+
+- Recovered analytic source is a freshly written version of lost 758b4ba5; its SHA is bd92015f6c10174bbee87c6f4754794a28282a765f9f97eb5193a77f2ada9a5a, NOT byte-identical to prior source.
+- Recreated finite script SHA f84263e950947f07a3c7761e6740366c44034d8057bb187781f220d53b73e38c and replay output SHA e74ff352ce2480c2c8c650668fcddfeb406995c885cf2861f0df2d6fd4dd0ff4 are byte-identical to the earlier independently recorded digests. Fresh 1440 test PASS. These are bounded nonlinear model controls, not proof of actual infinite dynamics.
+- Recreated Lean source SHA 83f142fdf1ea9379debbff0cbfedfc2a21536a40237cce1cf2bdef0cca19c745 is byte-identical to the earlier source. Earlier Lean 4.33.1 compilation of these exact bytes passed 4 bounded Int identities, with standard axiom exports only, historical prior log SHA 910892ac072785aad87196f52163b77ca630c04f3149af396f0a821701677d5f. New executor has no Lean executable, so no fresh compilation is claimed; status pending fresh compilation. The previous log itself was lost and has not been fabricated or presented as a fresh result.
+- Pair b9fe9f6e exact source had independent analytic PASS on prior executor, receipt SHA 4595c2185081ea5147fd7c1fc96909c7f37b04c87e47c0fa21e1e4faa84a7115. A reconstructed review may be made explicitly as a new document.

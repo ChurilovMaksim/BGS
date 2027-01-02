@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/2405303300ef/cross_recovery/verify_zero_twist_arithmetic_low_clock_interpolation.py", line 118, in <module>
+    cases.append(quantile_case(N,L,c))
+                 ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/2405303300ef/cross_recovery/verify_zero_twist_arithmetic_low_clock_interpolation.py", line 59, in quantile_case
+    need(dmin>.25,'canonical band separated from increments pole')
+  File "/workspace/scratch/2405303300ef/cross_recovery/verify_zero_twist_arithmetic_low_clock_interpolation.py", line 9, in need
+    raise RuntimeError(why)
+RuntimeError: canonical band separated from increments pole
