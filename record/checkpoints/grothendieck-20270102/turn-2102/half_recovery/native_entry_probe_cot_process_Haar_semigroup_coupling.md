@@ -1,0 +1,33 @@
+# Actual time-extended physical entry probes realize the Haar cot process in bounded microscopic tests
+
+Companion to586f70a3 (global physical entry Gaussian TV equivalence) and root84def7de (Haar cot matrix Poisson transport). This proves an auxiliary physical-to-Haar finite-time semigroup approximation for the particular native time-extended first-entry preparation, not initial spectral stationarity or a same-port inverse comparison. No assertion about a single instantaneous local broad aperture's global TV law is made.
+
+## 1. Physical fresh directions and finite cutoff coupling
+
+Use the actual native open-map observation amplitude and total positive entry POVM of68f691a/586f70a, with its verified deep survival contraction. Let ν_N be the law of the normalized, time-extended physical Gaussian entry direction prepared from fresh independent channels of that fixed native open map. It obeys TV(ν_N,Haar)=δ_N=O_D(N^-D) for every fixed D. Each pulse uses a genuinely fresh direction from this same physical channel family, independent of all previous perturbed matrices and phase choices. The preparation need not be recomputed using a perturbed classical map. Let μ_cot(dφ)=dφ/(2sin²(φ/2)) on symmetric principal angles |φ|≤π, and R_φ(v)=I+(e^{iφ}−1)vv*. For cutoff ε>0, the process is compound Poisson with rate λ_ε=μ_cot{|φ|≥ε}=O(1/ε), each jump left-multiplies the current unitary by R_φ(v). Use identical starting matrix, jump times and phases for the physical and Haar-direction truncated processes, and maximal coupling of their independent fresh direction laws at each jump. With probability at least 1−t λ_ε δ_N all coupled directions agree through time t; then the two matrices agree identically. Thus for any bounded measurable test, the truncated process expectation difference is ≤2||F||∞ t λ_ε δ_N. No small-jump probability count of the full infinite measure is asserted.
+
+## 2. Uniform HS approximation of the full symmetric cot process
+
+For either fixed direction law, construct nested symmetric cutoff processes with the same marked Poisson random measure. Compare cutoff ε' < ε. A shared large jump acts by the same rank-one unitary left multiplication on both matrices, preserving their ordinary HS distance. An extra small jump (ε'≤|φ|<ε) acts only on one matrix U while the other V stays fixed. The exact change is
+
+    ||R_φ(v)U−V||HS²−||U−V||HS²=−2 Re Tr[V* (R_φ(v)−I) U],
+
+since all matrices are unitary and have the same HS norm. Conditional on the current matrices and v, symmetric ±φ averaging replaces R_φ−I by (cos φ−1)P_v. The magnitude of the resulting drift is bounded by 2(1−cos φ), because |Tr(V* P_v U)|≤1 for a rank-one projector and unitary factors. Integrating the omitted cot measure gives
+
+    ∫_(|φ|<ε) 2(1−cosφ) dμ_cot(φ) ≤ C ε,
+
+using exact cancellation of the sin² singularity. Consequently for equal starts the coupled expected squared HS distance at time t is ≤C t ε, uniformly in N, starting spectrum and fixed direction law. The estimate follows directly by the compensator equation for these finite compound Poisson processes. Nested truncations are therefore Cauchy in L² at each fixed time; this gives the full symmetric cot transition limit, and for Haar directions agrees with the maintained registered process (same symmetric truncation definition). The corresponding coupling with cutoff ε has expected squared HS error ≤C t ε. This requires symmetric φ and direction law independent of phase, as here; no unbounded first-order drift estimate is used. It is not a proof of arbitrary pathwise variation or infinite jump count control.
+
+## 3. Fixed-time bounded microscopic tests
+
+Take ε_N=N^-B for any fixed sufficiently large B. The two truncated processes agree with probability 1−O(t N^B δ_N)=1−superpoly, while each full-vs-truncated HS error has mean square O(t N^-B). For fixed positive microscopic heights and common origin Θ, normalized trace resolvent field m_z=N^-1 Tr[zU(I−zU)^−1] satisfies
+
+    |m_z(U)−m_z(V)|≤C_s N^{3/2} ||U−V||HS
+
+via the resolvent identity, ||(I−zU)^−1||op≤C_s N and ||·||1≤√N||·||HS. Thus any bounded Lipschitz test of finitely many such coordinates has expectation difference o(1) between the actual physical fresh-entry cot process and Haar-direction process, uniformly for t in a fixed bounded time interval and all starting matrices (choose B>4). The same conclusion holds for finite bounded Lipschitz spectral point-measure tests of compact Lipschitz microscopic kernels using the unitary Hoffman–Wielandt eigenvalue matching inequality, or direct resolvent approximation. Height-difference fields satisfy the same Lipschitz scale. The uniform common origin Θ may be independently sampled once and used in both processes, and any bounded multiplier depending only on the common initial matrix/origin may be retained. An arbitrary discontinuous cutoff depending on the EVOLVED fields requires its own boundary-mass/continuous approximation condition; total variation coupling controls such tests for the two truncated processes, not automatically for full-vs-truncated small-jump limits.
+
+This provides an actual auxiliary physical realization of Haar cot evolution at bounded local tests using the native time-extended entry channels, with no need to assume deterministic Egorov along perturbed operators. It complements (not replaces) native instantaneous broad-aperture QE stability84def7de. It does NOT prove that the initial fixed native spectrum is unchanged by either process. Markov mixing of fresh Haar-like directions may change a generic initial spectrum; a same-used-port inverse pulse remains correlated with the perturbed operator. No J2 or BGS universality follows from the semigroup approximation alone.
+
+### Uniform finite-time path probability companion
+
+For two nested cutoffs, the nonnegative squared HS difference X_t has conditional drift bounded above Cε, by exactly §2 at every shared or omitted jump. On a fixed time interval [0,T0], Y_t=X_t+Cε(T0−t) is therefore a nonnegative supermartingale (finite jump compensator argument). The nonnegative supermartingale maximal inequality gives P(sup_(t≤T0) X_t>r)≤CεT0/r. Passing to the full limit along a summable cutoff sequence yields uniformly-in-time convergence in probability of the coupled cutoff paths. With fresh TV coupling of the large jumps as in §1 and ε_N=N^-B, this also gives convergence in probability of sup finite-time differences of bounded Lipschitz microscopic trace fields, choosing r and B to pay the polynomial N^{3/2} Lipschitz factor. This is path comparison of two auxiliary fresh-probe processes, not stationarity of the initial deterministic spectrum or convergence of arbitrary discontinuous evolved-law cutoffs.

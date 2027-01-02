@@ -1,0 +1,11 @@
+# Independent scoped analytic review: rank-one phase-averaged microscopic aperture flatness
+
+Exact source 5247ddc6c24ada2a680af0cb3ccd0353bfd19a93213478944675aced09772887: PASS §§1–4.
+
+For the normalized fixed port, v*V_phi=u v*U makes each positive marked Fourier moment a polynomial in u with no constant term. Conjugation gives the negative moments, so exact uniform marked spectral averaging holds as a measure, with multiplicities and noncyclic ports. The overlap identity follows from the separated eigenvalue equation and <v,U f_j>=z'_j ubar <v,f_j>; it is invoked only at positive gaps.
+
+For the leakage expansion each retained pair has gap≥(L-R)/N and origin coverage≤CR/N. Conditional phase averaging of the truncated inverse chord-square against the exact marked measure gives ≤CN/L for every original phase. Summing old port weights exactly one proves CR/L. No counts or eigenbasis choices at coincidences enter. The projection algebra decomposition is exact; its two error terms have HS norm bounded by 2||E||op times the leakage norm. The old-band QE bound uses the lower time-average multiplier at gap≤2L/N and pair origin measure≤CL/N. Thus the perturbed compression estimate follows. One pulse admits L with a^-2≪L≪eta^-2 and LT/N→0 under the actual aperture scale. Fixed finite iteration uses the stronger native inverse-log eta versus log^-o(1) a, as explicitly stated, to permit successively nested band ratios paying a^-2 at each of finitely many steps.
+
+The fresh Gaussian field coupling uses the actual conditional perturbed spectral projection, not the used port. Bounded-rank truncation and the positive square-root trace-vs-HS comparison give joint probability convergence for local tests, and exact trace-one covariance plus small norm variance justify normalization. Uniform origin expectation of the gauge-free integrable tail kernels holds conditionally on the perturbed operator, since the total fresh covariance trace is fixed. Fixed original bounded multipliers are therefore retained.
+
+Scope: uniform phase is a true finite probability here; the singular cot-level phase measure requires a separate weighted argument, and no use of the already correlated port as a fresh independent one is justified. No unheated native stationarity or canonical J2 conclusion follows.
