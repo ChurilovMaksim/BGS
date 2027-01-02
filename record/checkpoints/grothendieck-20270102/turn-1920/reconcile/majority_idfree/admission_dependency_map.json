@@ -1,0 +1,189 @@
+{
+  "status": "ID-free, NOT canonical admission or reservation",
+  "basis": "actual main 43f21c8c and PR731 candidate e25dff60; dynamic registry recheck mandatory",
+  "nodes": [
+    {
+      "key": "single-port-induced-feedback",
+      "source": {
+        "path": "raw/packet-1818/wick/general_induced_single_port_feedback_phase_budget_and_rotated_port_resonance.md",
+        "sha256": "753098670cf46528b889329c5a3107ade131c41978565f8da44c19649169aebb"
+      },
+      "peer_reviews": [
+        {
+          "path": "raw/cross/independent_single_port_feedback_phase_budget_review.md",
+          "sha256": "f7d44458bf9f24159279f4ad1cab4194f258ea9c98ba5ec26f69dd7dca41ea64"
+        }
+      ],
+      "dependencies": [],
+      "prior_admission_dependencies": [
+        "induced phase/hard aperture prerequisites"
+      ],
+      "scope": "General finite induced feedback phase budget, dark-free aperture applies; rotated-port resonance obstruction, not scalar native J2. Independent exact algebra/analytic review pinned.",
+      "peer_gate": "exact peer receipt pinned"
+    },
+    {
+      "key": "majority-Poisson-mixture",
+      "source": {
+        "path": "raw/packet-1818/wick/general_majority_eigenstate_flip_exact_poisson_mixture_reflection_criterion.md",
+        "sha256": "2a1154c403b5f29d26ce1585ee7b71be2dd8447b446d1b5bf253ad35bf3ec739"
+      },
+      "peer_reviews": [
+        {
+          "path": "raw/cross/independent_pair_variance_duality_and_majority_reflection_review.md",
+          "sha256": "30d42a2a12e812779295a8fe67c64a9b82385d8e34e14e7e9dfbb7d0c393a589"
+        }
+      ],
+      "dependencies": [],
+      "prior_admission_dependencies": [],
+      "scope": "General fixed epsilon majority eigenstate reflection realizes Poisson circular full-Haar phase mixture in common-origin interval counts from macro Haar. Native stationarity and density premise not established.",
+      "peer_gate": "exact peer receipt pinned"
+    },
+    {
+      "key": "uniform-quantile-majority",
+      "source": {
+        "path": "raw/packet-1824/cross/general_uniform_majority_eigenstate_flip_quantile_threshold_coupling.md",
+        "sha256": "83b521e9b86f36acf5830fcf598079b2647e3589b5fb120402d5544e44568d59"
+      },
+      "peer_reviews": [
+        {
+          "path": "raw/packet-1830/wick/independent_uniform_majority_flip_quantile_threshold_review.md",
+          "sha256": "35b8abf27eae31e47f13bd2c5062c0f46882c2f85528a1a18f48bc8bd4bbd236"
+        }
+      ],
+      "dependencies": [
+        "majority-Poisson-mixture"
+      ],
+      "prior_admission_dependencies": [],
+      "scope": "General any deterministic spectrum, repeated eigenangles, finite interval counts coupling disagreement <=C(Delta_N+logN/N) uniformly epsilon, o(epsilon) if scale dominates. No raw-count generator conclusion.",
+      "peer_gate": "exact peer receipt pinned"
+    },
+    {
+      "key": "raw-count-log-cusp",
+      "source": {
+        "path": "raw/packet-1830/cross/general_clock_raw_count_Poisson_reflection_levy_cusp.md",
+        "sha256": "bdb5eebf86aa6d11dd9adf61e9f5a58f0578ad7ed8d8074e75352b69d56cf0c9"
+      },
+      "peer_reviews": [
+        {
+          "path": "raw/packet-1830/wick/independent_clock_raw_count_Poisson_cusp_review.md",
+          "sha256": "34f5c7342f89ae9aab7afbd46553bbc5cd3f5ca85cda924cdbe8aa198332a1ff"
+        }
+      ],
+      "dependencies": [
+        "uniform-quantile-majority"
+      ],
+      "prior_admission_dependencies": [],
+      "scope": "Nonnative equally-spaced clock gives raw unit-count expectation Theta(epsilon log(1/epsilon)); no finite first derivative for these rough tests, not obstruction smooth positive ratios.",
+      "peer_gate": "exact peer receipt pinned"
+    },
+    {
+      "key": "physical-majority-first-generator",
+      "source": {
+        "path": "raw/packet-1830/wick/native_physical_aperture_majority_flip_first_order_cot_generator_identity.md",
+        "sha256": "77f805ca0d36470cbf85cd1eeafdf76391d0dbe20d68e36e0db86da30a295f7f"
+      },
+      "peer_reviews": [
+        {
+          "path": "raw/packet-1830/cross/independent_physical_majority_flip_first_order_cot_generator_review.md",
+          "sha256": "1051b6a28006d2d4cf5bc158bb4dca47a2c426e562bdf97e026d3fa64262b585"
+        }
+      ],
+      "dependencies": [
+        "uniform-quantile-majority"
+      ],
+      "prior_admission_dependencies": [
+        "induced hard 62959c7c",
+        "induced rank-one local 758071db",
+        "maintained gauge-free cot generator exact source"
+      ],
+      "scope": "Actual physical hard aperture P relative QE, v_J=sqrt(1-a)e_J+sqrt(a)h_{P,J}; bounded smooth ratios difference from diagonal eJ flip /a equals exact cot-level PV J_N/pi+o1. This is native generator identification, NOT stationarity. No count UI or density premise.",
+      "peer_gate": "exact peer receipt pinned"
+    },
+    {
+      "key": "majority-Woodbury-resonance",
+      "source": {
+        "path": "raw/packet-1830/wick/native_majority_flip_rank_two_Woodbury_exact_resonant_secular_factor.md",
+        "sha256": "d825a5cfa04e977f21ac088067131c72bdb81998b0158a0fc27769ffdf45b206"
+      },
+      "peer_reviews": [
+        {
+          "path": "raw/cross/independent_majority_flip_Woodbury_and_opposite_strip_review.md",
+          "sha256": "6b3337361d2a161c5b242125894bd6e110d2bf28b297879328e72cf3977b3a9b"
+        }
+      ],
+      "dependencies": [
+        "physical-majority-first-generator"
+      ],
+      "prior_admission_dependencies": [],
+      "scope": "Exact rank-two rotation/resolvent ratio 1-a+a H_h/H_e; no eigenvalue simplicity, resonance opposite, not selected-label phase cancellation.",
+      "peer_gate": "exact peer receipt pinned"
+    },
+    {
+      "key": "majority-opposite-strip",
+      "source": {
+        "path": "raw/packet-1830/wick/native_majority_first_order_opposite_mesoscopic_resonance_localization.md",
+        "sha256": "b42418fb64ecaa08f1490422bde5838ebb662243e2418108d9011e7554c59cdd"
+      },
+      "peer_reviews": [
+        {
+          "path": "raw/cross/independent_majority_flip_Woodbury_and_opposite_strip_review.md",
+          "sha256": "6b3337361d2a161c5b242125894bd6e110d2bf28b297879328e72cf3977b3a9b"
+        }
+      ],
+      "dependencies": [
+        "majority-Woodbury-resonance",
+        "physical-majority-first-generator"
+      ],
+      "prior_admission_dependencies": [],
+      "scope": "Actual antipodal mesoscopic strip selected labels |cot((Theta-thetaJ)/2)|<=Ra captures entire signed normalized first order term; complement signed limsup vanishes R\u2192\u221e. Restricted cot-level integral not evaluated, no pointwise absolute tail or native stationarity.",
+      "peer_gate": "exact peer receipt pinned"
+    }
+  ],
+  "raw_assets": {
+    "raw/cross/independent_majority_flip_Woodbury_and_opposite_strip_review.md": "6b3337361d2a161c5b242125894bd6e110d2bf28b297879328e72cf3977b3a9b",
+    "raw/cross/independent_pair_variance_duality_and_majority_reflection_review.md": "30d42a2a12e812779295a8fe67c64a9b82385d8e34e14e7e9dfbb7d0c393a589",
+    "raw/cross/independent_single_port_feedback_phase_budget_review.md": "f7d44458bf9f24159279f4ad1cab4194f258ea9c98ba5ec26f69dd7dca41ea64",
+    "raw/packet-1818/manifest.sha256": "c3c11719cdcded5ea6867772e6e44e4866682f74c362f5839c9bc40b664bebe4",
+    "raw/packet-1818/wick/FeedbackMajorityFinite.lean": "61cc817b1f5c99bf93e018f4bf31d5245f9eef764258ccf7107e7939699805b5",
+    "raw/packet-1818/wick/feedback_majority_finite.json": "564c8bf80fd9416cd97a7cb8d5ad50b52af43336b5bbbfd7feaf15ac3986018b",
+    "raw/packet-1818/wick/feedback_majority_finite_OO.json": "564c8bf80fd9416cd97a7cb8d5ad50b52af43336b5bbbfd7feaf15ac3986018b",
+    "raw/packet-1818/wick/feedback_majority_lean.log": "c1c52c480caba4bb585e820d7e82a2aeb51fcd8e5da4d5661fa4db0d88edd27c",
+    "raw/packet-1818/wick/general_induced_single_port_feedback_phase_budget_and_rotated_port_resonance.md": "753098670cf46528b889329c5a3107ade131c41978565f8da44c19649169aebb",
+    "raw/packet-1818/wick/general_majority_eigenstate_flip_exact_poisson_mixture_reflection_criterion.md": "2a1154c403b5f29d26ce1585ee7b71be2dd8447b446d1b5bf253ad35bf3ec739",
+    "raw/packet-1818/wick/verify_induced_feedback_and_majority_flip.py": "639c22dadc92f1dbfe8eac018fc441c329175f6ad5f5283fa794f1ac4ab79b78",
+    "raw/packet-1824/cross/general_uniform_majority_eigenstate_flip_quantile_threshold_coupling.md": "83b521e9b86f36acf5830fcf598079b2647e3589b5fb120402d5544e44568d59",
+    "raw/packet-1824/manifest.sha256": "f6f4f97c3a0050b5f0696409e3923dcb58e8f710771a66f1f5c52d5ad2624187",
+    "raw/packet-1830/cross/MajorityFlipUniformFinite.lean": "46ea17c5fa85a971eece09b7b3b7f208f2e5c3ed5577c11e9ff5fc075430f6e5",
+    "raw/packet-1830/cross/RawCountClockCuspFinite.lean": "0b6b30bd41bb4c8889076a9b4aa1594358fc69358bfbb6dfba0321559494fa65",
+    "raw/packet-1830/cross/clock_cusp_finite.json": "034263d2c15578728e782b2ba129a35fc92305eb62974a69622e9f284d9a7ecb",
+    "raw/packet-1830/cross/clock_cusp_finite_OO.json": "034263d2c15578728e782b2ba129a35fc92305eb62974a69622e9f284d9a7ecb",
+    "raw/packet-1830/cross/clock_cusp_lean.log": "c7b4de4bba8cebcb98cd8d42de8bd195f27e8cffe0766f4b84548d2cf68b5f7d",
+    "raw/packet-1830/cross/general_clock_raw_count_Poisson_reflection_levy_cusp.md": "bdb5eebf86aa6d11dd9adf61e9f5a58f0578ad7ed8d8074e75352b69d56cf0c9",
+    "raw/packet-1830/cross/independent_physical_majority_flip_first_order_cot_generator_review.md": "1051b6a28006d2d4cf5bc158bb4dca47a2c426e562bdf97e026d3fa64262b585",
+    "raw/packet-1830/cross/majority_uniform_finite.json": "0798993a36d1b22024989624667bb6d9f87fa82d1f7f2150a3acb6fd9e8ed55f",
+    "raw/packet-1830/cross/majority_uniform_finite_OO.json": "0798993a36d1b22024989624667bb6d9f87fa82d1f7f2150a3acb6fd9e8ed55f",
+    "raw/packet-1830/cross/majority_uniform_lean.log": "b7e2d189fb81cd6ed1c1a180e28f56aaf768bc0354170df57a780c758fede4b1",
+    "raw/packet-1830/cross/verify_clock_raw_count_Poisson_reflection_levy_cusp.py": "4b6180d7f04a391425ba3dd05ac63d02c526781121792496f577aefa28ce0270",
+    "raw/packet-1830/cross/verify_uniform_majority_eigenstate_flip_quantile_threshold.py": "67ba60796e69bb3d7d35cc31cbb8fb6d9f9bc6fedcf3ed9ca186c8eb60fbea3b",
+    "raw/packet-1830/manifest.sha256": "777c4bcd91167e00f2ba9681175992de2f4262e7ec172e0d5ea53afe61676a2b",
+    "raw/packet-1830/wick/PhysicalMajorityGeneratorFinite.lean": "32df3b9103410b8fcfd892292647b629ecaa2a983da88c2ad91ee0a6a225f865",
+    "raw/packet-1830/wick/independent_clock_raw_count_Poisson_cusp_review.md": "34f5c7342f89ae9aab7afbd46553bbc5cd3f5ca85cda924cdbe8aa198332a1ff",
+    "raw/packet-1830/wick/independent_uniform_majority_flip_quantile_threshold_review.md": "35b8abf27eae31e47f13bd2c5062c0f46882c2f85528a1a18f48bc8bd4bbd236",
+    "raw/packet-1830/wick/majority_woodbury_resonance_finite.json": "d0fc076ed94cdc11073b8dda42a667d6d2beaf3964a70c289e3c2f19930c93d5",
+    "raw/packet-1830/wick/majority_woodbury_resonance_finite_OO.json": "d0fc076ed94cdc11073b8dda42a667d6d2beaf3964a70c289e3c2f19930c93d5",
+    "raw/packet-1830/wick/native_majority_first_order_opposite_mesoscopic_resonance_localization.md": "b42418fb64ecaa08f1490422bde5838ebb662243e2418108d9011e7554c59cdd",
+    "raw/packet-1830/wick/native_majority_flip_rank_two_Woodbury_exact_resonant_secular_factor.md": "d825a5cfa04e977f21ac088067131c72bdb81998b0158a0fc27769ffdf45b206",
+    "raw/packet-1830/wick/native_physical_aperture_majority_flip_first_order_cot_generator_identity.md": "77f805ca0d36470cbf85cd1eeafdf76391d0dbe20d68e36e0db86da30a295f7f",
+    "raw/packet-1830/wick/physical_majority_generator_finite.json": "909cbaba3f0d4f5253dd174eb1eb25e0bc818f5e9141d7b44a5c5f8b1fc9c56a",
+    "raw/packet-1830/wick/physical_majority_generator_finite_OO.json": "909cbaba3f0d4f5253dd174eb1eb25e0bc818f5e9141d7b44a5c5f8b1fc9c56a",
+    "raw/packet-1830/wick/physical_majority_generator_finite_audit_note.md": "b24be414fb795ac03aceb35af37f61ed9a620243dc4e3f90fa196a2bb462016a",
+    "raw/packet-1830/wick/physical_majority_generator_lean.log": "72e9ab735d64a04c74a1a9b600151757b187b5da39c585cbf92e17f359e56517",
+    "raw/packet-1830/wick/verify_majority_woodbury_resonance.py": "f5c6fb8f3d48f21bc77f7952761db6217b08a318638fe72867f4d3d158dc7979",
+    "raw/packet-1830/wick/verify_physical_majority_first_order_generator.py": "29e71c7d0f298a9bfda238ca1a9d0811145d29f0b2fd73815857a7d1bb6862d9"
+  },
+  "gates_pending": [
+    "fresh independent finite/counterexample/Lean/source/manuscript gates",
+    "exact induced predecessors, registry and external source contracts",
+    "no native generator vanishing or J2/Sine2 claim"
+  ]
+}
