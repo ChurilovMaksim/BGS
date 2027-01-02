@@ -1,0 +1,3 @@
+# Hilbert resumed research, 02.01.2027, 11:14 EKB
+
+Actual main fd8671b0, TRACE2727, 2635 claims. All predecessor custody d60b5f2e retained. PR #727 draft b1e640c5 exact 18/18; #728 and #729 dependent and not eligible for independent merge. Nothing here changes those branches. New root one-Haar-bead strong-Feller local TV source cc12fb3e, author true cyclic eigenroots 2840, residue 2840, raw implicit 3200, Cauchy 800, kernel 2400; 9 bounded Lean propositions, peer pending. New shallow-port gap census source (peer ongoing). Independent lower annulus 11f97d1f receipt 9255e33e: correct joint numerical model; historic FF mismatch documented, analytic PASS scoped. No trace IDs allocated; no unheated native Sine2, J2 or Half closure. New research team five Astra6.2 agents.
