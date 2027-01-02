@@ -1,0 +1,60 @@
+{
+  "scope": "Fresh executions in local canonical checkout: restored author verifier source-locator-only adaptation; independently supplied distinct program; Lean finite kernels only. No hosted CI or whole-analytic-proof claim.",
+  "source_commit": "fd8671b0ac0ce5bf057b6aa3c887b1f2d1163c5e",
+  "checks": [
+    {
+      "path": "computations/verification/verify_genuine_power_sieve.py",
+      "sha256": "becbefdd793948d82c264a16376e4822f9ce8335120aebe664644a5346783cda",
+      "normal_and_optimized_stdout_sha256": "4922160124eb2ff1677fe53e04ee050ceb6e52a2fd3b1dbf80d48d51529f2f4e",
+      "archived_stdout_same_bytes": true
+    },
+    {
+      "path": "computations/verification/verify_common_power_cone.py",
+      "sha256": "7646e91fae25c30b98e2f44ea676432cb6c50b10445fa8de68d1281ee78dfdcd",
+      "normal_and_optimized_stdout_sha256": "b80e30519cac5ef22fe93d3b0412f3a3371fdd0771791b42bf444387b383a981",
+      "archived_stdout_same_bytes": true
+    },
+    {
+      "path": "computations/verification/independent_genuine_power_hierarchy.py",
+      "sha256": "75fb56876adac4414abd6429ec8506abf00b159c4b1dad405948923ea2711617",
+      "normal_and_optimized_stdout_sha256": "56fdaa44cb84693c2e75ec6e2ab5e9d8d33eb5af94fae4a722ff4a695049d4d0",
+      "archived_stdout_same_bytes": true
+    },
+    {
+      "path": "formalization/Bgs/GenuinePowerSieveFinite.lean",
+      "sha256": "1959665e9c026a3b103be697e3a67271e0e59c715444cfae9dd135be6ddb0fee",
+      "lean_4_33_1_strict_stdout_sha256": "a307d7be2eaf585daf5f110c1697303c8f9c0fdce559abf4055043e1ba109b9b",
+      "full_analytic_formalization": false,
+      "strict_declarations": 12,
+      "axiom_dump_sha256": "f1b7944ff73fae23bdd35d466e9d3f4803c8ea39eca2b45b6364b200b0470471",
+      "references_to_unsafe_native_decide": 7,
+      "scope": "Std finite proof, including native_decide reflected arithmetic where used."
+    },
+    {
+      "path": "formalization/Bgs/CommonPowerCovarianceFinite.lean",
+      "sha256": "41ea063eace42af9bb496ddaa472d2ad316221eca17cdbb99613a15d02421782",
+      "lean_4_33_1_strict_stdout_sha256": "68c68e756dd0c09810ef648db53b0a9bc160523d0054229956f901eda6aba603",
+      "full_analytic_formalization": false,
+      "strict_declarations": 12,
+      "axiom_dump_sha256": "004e0af507f29ae9dab70026979f72f8f57132142e32cdefee30b89bb67c4179",
+      "references_to_unsafe_native_decide": 1,
+      "scope": "Std finite proof, including native_decide reflected arithmetic where used."
+    }
+  ],
+  "formal_adverse": [
+    {
+      "module": "GenuinePowerSieveFinite",
+      "mutation": "n == 2491 -> n == 2490",
+      "mutant_sha256": "2b738d5f83c455d90e6b307c7bd82a995f6e7f4fcc8a9070d8798c6bc4091f12",
+      "rejected": true,
+      "first_error": "MUTANT.lean:63:59: error: Tactic `native_decide` evaluated that the proposition"
+    },
+    {
+      "module": "CommonPowerCovarianceFinite",
+      "mutation": "(4-z)-(3-z)=1 -> (4-z)-(3-z)=2",
+      "mutant_sha256": "0df5cd2b089d609650ba9988f01973f2dee99849bec07ddc91bbf4f2fff92a5d",
+      "rejected": true,
+      "first_error": "MUTANT.lean:35:23: error: omega could not prove the goal:"
+    }
+  ]
+}

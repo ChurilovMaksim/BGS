@@ -1,0 +1,4 @@
+Bgs.CommonPowerCovariance.lcm_indicator (d e n : Nat) : mark (d.lcm e) n = mark d n * mark e n
+Bgs.CommonPowerCovariance.two_uniform_polygons_gcd (r k v : Nat) (h : k ∣ r) : k.gcd (1 + r * v) = 1
+Bgs.CommonPowerCovariance.weighted_square_nonnegative (g a : Int) (h : 0 ≤ g) : 0 ≤ g * (a * a)
+Bgs.CommonPowerCovariance.split_intensity_no_dc (a b N : Int) (h : a + b = N) : (a + b) * (a + b) - N * N = 0

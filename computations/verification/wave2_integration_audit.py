@@ -191,11 +191,18 @@ def check_external_epoch(root, epoch):
     allowed.update(recovered_hilbert_pins)
     groth_20270101_grothendieck_20270101_2683_2703_external_pins = {'EXT-NAJNUDEL-VIRAG-2021-BEAD': '55b092ffe739712e715fd9e175fb81921771439c0d0878b9f7aaeb7170396a32'}
     allowed.update(groth_20270101_grothendieck_20270101_2683_2703_external_pins)
+    # DLMF contract scopes for the common-power Mellin continuation only.
+    power_mellin_pins = {'EXT-DLMF-GAMMA-COMMON-POWERS': 'd5f1d37e9154484878e627664d0052ed25383f995e4ea3e979ec4d4670735db6', 'EXT-DLMF-ZETA-COMMON-POWERS': '347dc56bc6aba3cca077a8f4f80371d55a31bfaa0e9a6a0459714038f787c245'}
+    allowed.update(power_mellin_pins)
     declared=extension.get('added_ids',[])
     require(len(declared)==len(allowed) and set(declared)==allowed,
             'external extension requires explicit epoch review')
     require(len(active)==len(rows) and set(active)==set(old)|allowed,
             'duplicate or undeclared external dependency')
+    for key, wanted in power_mellin_pins.items():
+        rec={name:value for name,value in active[key].items() if name!='metadata_audit'}
+        raw=json.dumps(rec,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode('utf-8')
+        require(hashlib.sha256(raw).hexdigest()==wanted,'newly admitted common-power Mellin contract differs: '+key)
     for key, wanted in recovered_hilbert_pins.items():
         rec={name:value for name,value in active[key].items() if name!='metadata_audit'}
         raw=json.dumps(rec,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode('utf-8')

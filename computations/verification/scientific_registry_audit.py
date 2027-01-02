@@ -1057,6 +1057,12 @@ def audit_recent_frontier(claims: dict[str, dict]) -> None:
             if 'manuscript/unified_sections/grothendieck_20270101_2716_2727.tex' not in row['manuscript'] or i not in groth_levy_core_20270101_numbers:
                 fail(f'{cid}: exact selected combined Levy core chapter lacks its own inline anchor')
             continue
+        if i in {2771, 2772}:
+            power_tex = 'manuscript/unified_sections/neumann_20270102_genuine_power_hierarchy.tex'
+            power_numbers = winding_w6_anchors(ROOT, 'manuscript/general_spectra.tex', power_tex)
+            if power_tex not in row['manuscript'] or i not in power_numbers:
+                fail(f'{cid}: full genuine power proof lacks its own inline anchor')
+            continue
         if i >= FRONTIER_START and (FRONTIER_TEX not in row["manuscript"] or i not in numbers):
             fail(f"{cid}: proved recent frontier claim lacks an inline manuscript anchor")
 

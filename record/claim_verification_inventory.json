@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "c3a49466d56bbb9b79eb35bb0e82b7257e83bc0a",
+  "source_blob_sha": "18440b79d86685ca39b9dc9f8260ddae1a412f06",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -107345,6 +107345,96 @@
         "partial_lean_finite_steps_only"
       ],
       "risk_reassessment": "SCOPED_REVIEW_20270101_GENERAL_NATIVE"
+    },
+    {
+      "id": "BGS-TRACE-2771",
+      "title": "Finite genuine-power obstruction to simultaneous weak Sine2 local statistics",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; INDEPENDENT ANALYTIC REVIEW; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Every finite-dimensional unitary admits a bounded continuous local discrepancy from Sine2 at one of a fixed explicit family of genuine powers at most 4096 squared; multiplicities, rare prelimit crowds and dependence of all cyclic origins allowed. Does not determine which power fails or disprove Sine2 for the original map.",
+      "evidence": [
+        "evidence/research/neumann_20270102_genuine_powers/MANIFEST.json",
+        "evidence/research/neumann_20270102_genuine_powers/README.md",
+        "evidence/research/neumann_20270102_genuine_powers/author/power-sieve/SCOPE_AND_GATES.md",
+        "evidence/research/neumann_20270102_genuine_powers/author/power-sieve/author.json",
+        "evidence/research/neumann_20270102_genuine_powers/author/power-sieve/author_OO.json",
+        "evidence/research/neumann_20270102_genuine_powers/author/power-sieve/lean.txt",
+        "evidence/research/neumann_20270102_genuine_powers/independent/independent_power_sieve_cone_review.md",
+        "evidence/research/neumann_20270102_genuine_powers/independent/power_peer.json",
+        "evidence/research/neumann_20270102_genuine_powers/local_replay.json",
+        "evidence/research/neumann_20270102_genuine_powers/metadata_reconciliation.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_genuine_power_sieve.py",
+        "computations/verification/independent_genuine_power_hierarchy.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/GenuinePowerSieveFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 10,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization",
+        "external_theorem"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20270102_GENUINE_POWERS"
+    },
+    {
+      "id": "BGS-TRACE-2772",
+      "title": "Common-power covariance cone, Mellin-zero obstruction and a realizable hyperuniform example",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; INDEPENDENT ANALYTIC REVIEW; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Necessary common-power continuous-covariance cone, equivalence only for all divisor-projection second-order inequalities, conditional Mellin-zero inheritance including multiplicities, and an explicitly realized random two-track positive example. Not a sufficiency criterion for point-process realization, not a result on positions of zeta zeros, and not a native spectral limit.",
+      "evidence": [
+        "evidence/research/neumann_20270102_genuine_powers/MANIFEST.json",
+        "evidence/research/neumann_20270102_genuine_powers/README.md",
+        "evidence/research/neumann_20270102_genuine_powers/author/power-cone/SCOPE_AND_GATES.md",
+        "evidence/research/neumann_20270102_genuine_powers/author/power-cone/author.json",
+        "evidence/research/neumann_20270102_genuine_powers/author/power-cone/author_OO.json",
+        "evidence/research/neumann_20270102_genuine_powers/author/power-cone/lean.txt",
+        "evidence/research/neumann_20270102_genuine_powers/independent/independent_power_sieve_cone_review.md",
+        "evidence/research/neumann_20270102_genuine_powers/independent/power_peer.json",
+        "evidence/research/neumann_20270102_genuine_powers/local_replay.json",
+        "evidence/research/neumann_20270102_genuine_powers/metadata_reconciliation.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_common_power_cone.py",
+        "computations/verification/independent_genuine_power_hierarchy.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/CommonPowerCovarianceFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 10,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization",
+        "external_theorem"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20270102_GENUINE_POWERS"
     }
   ],
   "recovery_upgrade": {
@@ -107690,5 +107780,5 @@
     ],
     "warning": "Risk/SPoF labels on earlier entries are historical and not newly adjudicated; a Lean file link is not proof of the full claim. New rows are provisional. Structured evidence paths verify only that artifacts are registered, not that their conclusions are correct."
   },
-  "last_reconciled": "2027-01-01"
+  "last_reconciled": "2027-01-02"
 }

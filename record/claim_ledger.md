@@ -1,5 +1,11 @@
 # Claim ledger
 
+## 2027-01-02: genuine spectra of fixed unitary powers
+
+**BGS-TRACE-2771 (proved at stated scope):** [Finite genuine-power obstruction to simultaneous weak Sine2 local statistics](../mathematics/fixed-map/general_weak_sine_impossible_across_genuine_unheated_power_hierarchy.md). Every finite-dimensional unitary admits a bounded continuous local discrepancy from Sine2 at one of a fixed explicit family of genuine powers at most 4096 squared; multiplicities, rare prelimit crowds and dependence of all cyclic origins allowed. Does not determine which power fails or disprove Sine2 for the original map.
+
+**BGS-TRACE-2772 (proved at stated scope):** [Common-power covariance cone, Mellin-zero obstruction and a realizable hyperuniform example](../mathematics/fixed-map/general_power_covariance_cone_mellin_zeros_and_realizable_hyperuniform_law.md). Necessary common-power continuous-covariance cone, equivalence only for all divisor-projection second-order inequalities, conditional Mellin-zero inheritance including multiplicities, and an explicitly realized random two-track positive example. Not a sufficiency criterion for point-process realization, not a result on positions of zeta zeros, and not a native spectral limit.
+
 ## 2027-01-01: Exact Beta reflection dual and full Levy generator-core stationarity
 
 **BGS-TRACE-2716 (proved at stated scope):** [Exact central cyclic Jacobi rank-one Beta and Dirichlet duality for all fixed neutral ratios](../mathematics/fixed-map/registration_trace_2716.md). Actual same Haar direction central odd-N Jacobi phase, exact finite Dirichlet moment cancellation, multi-ratio derivative partition formula and adjusted Laurent root factorization. Positive radial homogeneous-character mixture but no unbounded radial UI, no actual native reflected law.

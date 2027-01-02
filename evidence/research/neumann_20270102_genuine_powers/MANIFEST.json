@@ -1,0 +1,39 @@
+{
+  "base": "fd8671b0ac0ce5bf057b6aa3c887b1f2d1163c5e",
+  "raw_source_and_adaptations": [
+    {
+      "id": "BGS-TRACE-2771",
+      "source": "mathematics/fixed-map/general_weak_sine_impossible_across_genuine_unheated_power_hierarchy.md",
+      "source_sha256": "142217ddbabf8bc1a123ae90e48db7c5c27e3ef6d4423aabe9be52cebfdc607e",
+      "raw_verifier": "evidence/research/neumann_20270102_genuine_powers/author/power-sieve/verify_genuine_power_sieve.py",
+      "raw_verifier_sha256": "2ac39a628b4e56f83a3071e0acdd5f7bac343ecff99cbde22ec322ea5cce3c4b",
+      "canonical_verifier": "computations/verification/verify_genuine_power_sieve.py",
+      "canonical_verifier_sha256": "becbefdd793948d82c264a16376e4822f9ce8335120aebe664644a5346783cda",
+      "only_path_adapter": {
+        "old": "P=Path(__file__).parent",
+        "new": "P=Path(__file__).resolve().parents[2]/'mathematics/fixed-map'"
+      },
+      "formalization": "formalization/Bgs/GenuinePowerSieveFinite.lean",
+      "formalization_sha256": "1959665e9c026a3b103be697e3a67271e0e59c715444cfae9dd135be6ddb0fee",
+      "independent_verifier": "computations/verification/independent_genuine_power_hierarchy.py"
+    },
+    {
+      "id": "BGS-TRACE-2772",
+      "source": "mathematics/fixed-map/general_power_covariance_cone_mellin_zeros_and_realizable_hyperuniform_law.md",
+      "source_sha256": "7c6432e46d2f87e9f2bca9f3ab00753848c71a20aa3b1e7b9228b1aafaf310ac",
+      "raw_verifier": "evidence/research/neumann_20270102_genuine_powers/author/power-cone/verify_common_power_cone.py",
+      "raw_verifier_sha256": "a05d0516f47c17f0001f1fb79cb16a9928266a95a1c7396378410f8ea402c844",
+      "canonical_verifier": "computations/verification/verify_common_power_cone.py",
+      "canonical_verifier_sha256": "7646e91fae25c30b98e2f44ea676432cb6c50b10445fa8de68d1281ee78dfdcd",
+      "only_path_adapter": {
+        "old": "(Path(__file__).parent/'general_power_covariance_cone_mellin_zeros_and_realizable_hyperuniform_law.md')",
+        "new": "(Path(__file__).resolve().parents[2]/'mathematics/fixed-map/general_power_covariance_cone_mellin_zeros_and_realizable_hyperuniform_law.md')"
+      },
+      "formalization": "formalization/Bgs/CommonPowerCovarianceFinite.lean",
+      "formalization_sha256": "41ea063eace42af9bb496ddaa472d2ad316221eca17cdbb99613a15d02421782",
+      "independent_verifier": "computations/verification/independent_genuine_power_hierarchy.py"
+    }
+  ],
+  "independent_review_sha256": "da7d7e0e05cc56f196a23e29c4704e6bc9127eea2d47a6946385c4d7f256a67b",
+  "no_foreign_admission": "Foreign 2728 through 2770 are neither registered nor modified here; new self-contained scopes have no dependent edge to them."
+}

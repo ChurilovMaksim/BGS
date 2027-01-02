@@ -1,0 +1,31 @@
+Bgs.GenuinePowerSieve.full_sieve_interval : boundedInterval = true
+Bgs.GenuinePowerSieve.exact_R_upper_gives_negative :
+  19 * (60800792587 / 10 ^ 11) - 1505498101301 / 130310230050 < -1033 / 10 ^ 6
+Bgs.GenuinePowerSieve.arithmetic_margin : -1 / 1000 + 24 / 1000000 < -9 / 10000
+Bgs.GenuinePowerSieve.half_margin (q v e : Int) (h : 2 * v ≤ q) (g : q ≤ v + e) : q ≤ 2 * e
+'Bgs.GenuinePowerSieve.bounded_clamp_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bgs.GenuinePowerSieve.positive_R_lower_is_strict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Bgs.GenuinePowerSieve.positive_R_lower_is_strict._native.native_decide.ax_1_1]
+'Bgs.GenuinePowerSieve.exact_R_upper_gives_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Bgs.GenuinePowerSieve.exact_R_upper_gives_negative._native.native_decide.ax_1_1]
+'Bgs.GenuinePowerSieve.exact_R_lower_gives_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Bgs.GenuinePowerSieve.exact_R_lower_gives_negative._native.native_decide.ax_1_1]
+'Bgs.GenuinePowerSieve.arithmetic_margin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Bgs.GenuinePowerSieve.arithmetic_margin._native.native_decide.ax_1_1]
+'Bgs.GenuinePowerSieve.cutoff_union' depends on axioms: [propext, Quot.sound]
+'Bgs.GenuinePowerSieve.lcm_profiles_are_not_gcd_profiles' depends on axioms: [Bgs.GenuinePowerSieve.lcm_profiles_are_not_gcd_profiles._native.native_decide.ax_1_1]
+'Bgs.GenuinePowerSieve.maximum_power' depends on axioms: [Bgs.GenuinePowerSieve.maximum_power._native.native_decide.ax_1_1]
+'Bgs.GenuinePowerSieve.clipping_transfer' depends on axioms: [propext, Quot.sound]
+'Bgs.GenuinePowerSieve.subset_sum_cost' depends on axioms: [propext, Quot.sound]
+'Bgs.GenuinePowerSieve.half_margin' depends on axioms: [propext, Quot.sound]
+'Bgs.GenuinePowerSieve.full_sieve_interval' depends on axioms: [propext,
+ Quot.sound,
+ Bgs.GenuinePowerSieve.full_sieve_interval._native.native_decide.ax_1_1]

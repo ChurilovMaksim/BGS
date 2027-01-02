@@ -325,9 +325,38 @@ class ExternalEpochPreservation(unittest.TestCase):
                         with self.assertRaisesRegex(RuntimeError,'newly admitted recovered Hilbert contract differs'):
                             check_external_epoch(root,epoch)
 
+    def assert_exact_external_epoch(self,root,epoch):
+        # Keep the original 39/165 boundary independently pinned on both the
+        # maintained registry and the amended scratch registry. Its members,
+        # not just its cardinality, are fixed against predecessor fd8671b0.
+        sealed,added=check_external_epoch(root,epoch)
+        mellin={'EXT-DLMF-GAMMA-COMMON-POWERS','EXT-DLMF-ZETA-COMMON-POWERS'}
+        declared=epoch['external_dependency_extension']['added_ids']
+        self.assertEqual(len(declared),len(set(declared)))
+        self.assertTrue(mellin.issubset(declared))
+        predecessor=sorted(key for key in declared if key not in mellin)
+        self.assertEqual((sealed,added),(39,167))
+        self.assertEqual((sealed,len(predecessor)),(39,165))
+        digest=hashlib.sha256(('\n'.join(predecessor)+'\n').encode()).hexdigest()
+        self.assertEqual(digest,'e31ef494d266e842e74572e307bb069af1df53476a475d5688a389d11dcfa4c3')
+
+    def test_explicit_mellin_contracts_reject_wrong_locators_and_fields(self):
+        for name in ('EXT-DLMF-GAMMA-COMMON-POWERS','EXT-DLMF-ZETA-COMMON-POWERS'):
+            with tempfile.TemporaryDirectory() as temporary:
+                root=Path(temporary);epoch,registry,_=self.fixture(root)
+                for field in ('authors','title','identifier','pinned_version','locator',
+                              'checked_on','mapping','dependency_role','project_sources','source_url'):
+                    with self.subTest(id=name,field=field):
+                        altered=copy.deepcopy(registry)
+                        row=next(item for item in altered['dependencies'] if item['id']==name)
+                        row[field]=['unreviewed-substitute'] if isinstance(row[field],list) else 'unreviewed substitute'
+                        self.save(root,altered)
+                        with self.assertRaisesRegex(RuntimeError,'newly admitted common-power Mellin contract differs'):
+                            check_external_epoch(root,epoch)
+
     def test_current_epoch_preserves_39_contracts(self):
         epoch=json.loads((ROOT/'record/claim_integration_epochs.json').read_text())
-        self.assertEqual(check_external_epoch(ROOT,epoch),(39,165))
+        self.assert_exact_external_epoch(ROOT,epoch)
 
     def test_exact_dr_operator_extension_rejects_all_unreviewed_mutations(self):
         epoch=json.loads((ROOT/'record/claim_integration_epochs.json').read_text())
@@ -415,7 +444,7 @@ class ExternalEpochPreservation(unittest.TestCase):
                  for path in sealed['project_sources']]
             self.save_store(root,[self.amendment(sealed,'project_sources',new)])
             self.save(root,self.relocated_registry(registry,'project_sources',new))
-            self.assertEqual(check_external_epoch(root,epoch),(39,165))
+            self.assert_exact_external_epoch(root,epoch)
 
     def test_tampered_amended_value_rejected(self):
         with tempfile.TemporaryDirectory() as temporary:

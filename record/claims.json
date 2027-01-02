@@ -1,6 +1,6 @@
 {
   "schema": "bgs-claims-v1",
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "status_authority": "record/claims.json",
   "id_policy": {
     "format": "BGS-<AREA>-<serial>",
@@ -94213,6 +94213,85 @@
         "mathematics/fixed-map/general_fixed_positive_microscopic_levy_time_full_ergodic_retrospection.md"
       ],
       "boundary": "Arbitrary finite unitary spectra, weak stationary ergodic output at bounded t_N; fixed inner jump-truncation positive no-jump atom, extremality before L infinity, uniform small-jump determining-probe tail. Input weak same Q; positive limiting t forces deterministic-density Sine2 via true late weak flow. No native ergodicity or pair UI conclusion."
+    },
+    {
+      "id": "BGS-TRACE-2771",
+      "title": "Finite genuine-power obstruction to simultaneous weak Sine2 local statistics",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; INDEPENDENT ANALYTIC REVIEW; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2771.md",
+      "dependencies": [],
+      "dependency_scope": "Exact finite-array and common-origin point-process identities as stated; no assumption on an unproved limit of the original physical map.",
+      "external_dependencies": [
+        "EXT-SOSH-2000"
+      ],
+      "evidence": [
+        "evidence/research/neumann_20270102_genuine_powers/MANIFEST.json",
+        "evidence/research/neumann_20270102_genuine_powers/README.md",
+        "evidence/research/neumann_20270102_genuine_powers/author/power-sieve/SCOPE_AND_GATES.md",
+        "evidence/research/neumann_20270102_genuine_powers/author/power-sieve/author.json",
+        "evidence/research/neumann_20270102_genuine_powers/author/power-sieve/author_OO.json",
+        "evidence/research/neumann_20270102_genuine_powers/author/power-sieve/lean.txt",
+        "evidence/research/neumann_20270102_genuine_powers/independent/independent_power_sieve_cone_review.md",
+        "evidence/research/neumann_20270102_genuine_powers/independent/power_peer.json",
+        "evidence/research/neumann_20270102_genuine_powers/local_replay.json",
+        "evidence/research/neumann_20270102_genuine_powers/metadata_reconciliation.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_genuine_power_sieve.py",
+        "computations/verification/independent_genuine_power_hierarchy.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/GenuinePowerSieveFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/neumann_20270102_genuine_power_hierarchy.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/general_weak_sine_impossible_across_genuine_unheated_power_hierarchy.md"
+      ],
+      "boundary": "Every finite-dimensional unitary admits a bounded continuous local discrepancy from Sine2 at one of a fixed explicit family of genuine powers at most 4096 squared; multiplicities, rare prelimit crowds and dependence of all cyclic origins allowed. Does not determine which power fails or disprove Sine2 for the original map."
+    },
+    {
+      "id": "BGS-TRACE-2772",
+      "title": "Common-power covariance cone, Mellin-zero obstruction and a realizable hyperuniform example",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; INDEPENDENT ANALYTIC REVIEW; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2772.md",
+      "dependencies": [
+        "BGS-TRACE-2771"
+      ],
+      "dependency_scope": "Exact finite-array and common-origin point-process identities as stated; no assumption on an unproved limit of the original physical map.",
+      "external_dependencies": [
+        "EXT-DLMF-ZETA-COMMON-POWERS",
+        "EXT-DLMF-GAMMA-COMMON-POWERS"
+      ],
+      "evidence": [
+        "evidence/research/neumann_20270102_genuine_powers/MANIFEST.json",
+        "evidence/research/neumann_20270102_genuine_powers/README.md",
+        "evidence/research/neumann_20270102_genuine_powers/author/power-cone/SCOPE_AND_GATES.md",
+        "evidence/research/neumann_20270102_genuine_powers/author/power-cone/author.json",
+        "evidence/research/neumann_20270102_genuine_powers/author/power-cone/author_OO.json",
+        "evidence/research/neumann_20270102_genuine_powers/author/power-cone/lean.txt",
+        "evidence/research/neumann_20270102_genuine_powers/independent/independent_power_sieve_cone_review.md",
+        "evidence/research/neumann_20270102_genuine_powers/independent/power_peer.json",
+        "evidence/research/neumann_20270102_genuine_powers/local_replay.json",
+        "evidence/research/neumann_20270102_genuine_powers/metadata_reconciliation.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_common_power_cone.py",
+        "computations/verification/independent_genuine_power_hierarchy.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/CommonPowerCovarianceFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/neumann_20270102_genuine_power_hierarchy.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/general_power_covariance_cone_mellin_zeros_and_realizable_hyperuniform_law.md"
+      ],
+      "boundary": "Necessary common-power continuous-covariance cone, equivalence only for all divisor-projection second-order inequalities, conditional Mellin-zero inheritance including multiplicities, and an explicitly realized random two-track positive example. Not a sufficiency criterion for point-process realization, not a result on positions of zeta zeros, and not a native spectral limit."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

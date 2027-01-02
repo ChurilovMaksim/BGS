@@ -1,6 +1,6 @@
 {
   "schema": "bgs-external-dependencies-v1",
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "dependencies": [
     {
       "id": "EXT-BAB-2013",
@@ -4104,6 +4104,45 @@
         "evidence/research/grothendieck_20270101_2683_2703/raw/frozen_raw_priority_2695_2702/sources/root_chiral/bead_invariance_novelty_and_recent_dlr_boundary_20270101.md"
       ],
       "metadata_audit": "evidence/source_metadata/registry_metadata_20270101_grothendieck_20270101_2683_2703.json#EXT-NAJNUDEL-VIRAG-2021-BEAD"
+    },
+    {
+      "id": "EXT-DLMF-ZETA-COMMON-POWERS",
+      "authors": [
+        "T. M. Apostol"
+      ],
+      "title": "Zeta and Related Functions",
+      "identifier": "NIST Digital Library of Mathematical Functions, Chapter 25",
+      "pinned_version": "DLMF version 1.2.9, released 15 December 2026; official pages checked 2 January 2027.",
+      "locator": "Sections 25.2(i),(ii),(iv), 25.2.1, 25.2.3 and 25.2.11; section 25.10(i) before 25.10.1.",
+      "dependency_role": "Classical analytic input only.",
+      "mapping": "Meromorphic continuation and residue at one, alternating series on the positive real line, Euler product, and existence of nontrivial strip zeros. No RH or claim on their computation.",
+      "source_url": "https://dlmf.nist.gov/25",
+      "checked_on": "2027-01-02",
+      "project_sources": [
+        "mathematics/fixed-map/general_power_covariance_cone_mellin_zeros_and_realizable_hyperuniform_law.md",
+        "evidence/research/neumann_20270102_genuine_powers/metadata_reconciliation.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20270102_genuine_powers.json#EXT-DLMF-ZETA-COMMON-POWERS"
+    },
+    {
+      "id": "EXT-DLMF-GAMMA-COMMON-POWERS",
+      "authors": [
+        "R. A. Askey",
+        "R. Roy"
+      ],
+      "title": "Gamma Function",
+      "identifier": "NIST Digital Library of Mathematical Functions, Chapter 5",
+      "pinned_version": "DLMF version 1.2.9, released 15 December 2026; official pages checked 2 January 2027.",
+      "locator": "Section 5.2(i), Euler integral 5.2.1 and subsequent paragraph on analytic continuation and absence of zeros.",
+      "dependency_role": "Classical analytic input only.",
+      "mapping": "The soft ramp Mellin transform reduces by one integration by parts to Gamma(1-z/alpha)/z. Zero-freeness excludes the ramp in the specified strip.",
+      "source_url": "https://dlmf.nist.gov/5",
+      "checked_on": "2027-01-02",
+      "project_sources": [
+        "mathematics/fixed-map/general_power_covariance_cone_mellin_zeros_and_realizable_hyperuniform_law.md",
+        "evidence/research/neumann_20270102_genuine_powers/metadata_reconciliation.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20270102_genuine_powers.json#EXT-DLMF-GAMMA-COMMON-POWERS"
     }
   ]
 }

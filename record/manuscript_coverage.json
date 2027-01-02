@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "cb9465b5db1782ceab3193a82972c23a409cf79a006b113636c4bb3d44a82b87",
+  "registry_sha256": "556a79b9ed2539ffc3fdd54bad90341b4951874849beb4980bba3b2e0e76a919",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -18,6 +18,7 @@
     "manuscript/unified_sections/cayley_curve_uniform.tex",
     "manuscript/unified_sections/magnetic.tex",
     "manuscript/general_spectra.tex",
+    "manuscript/unified_sections/neumann_20270102_genuine_power_hierarchy.tex",
     "manuscript/unified_sections/pell_blocks.tex",
     "manuscript/unified_sections/pell_harmonic_transition.tex",
     "manuscript/unified_sections/pell_harmonic_returns.tex",
@@ -229,15 +230,15 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 2635,
-    "claim_sources": 2394,
-    "claims_with_prose_locator": 2496,
+    "claims": 2637,
+    "claim_sources": 2396,
+    "claims_with_prose_locator": 2498,
     "claims_with_primary_source_breadcrumb": 747,
-    "claims_with_editorial_locator": 56,
-    "claims_with_either_locator": 2635,
+    "claims_with_editorial_locator": 58,
+    "claims_with_either_locator": 2637,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 3901,
-    "topic_paths_without_direct_registered_claim": 1518
+    "maintained_topic_paths": 3905,
+    "topic_paths_without_direct_registered_claim": 1520
   },
   "claims": [
     {
@@ -123328,6 +123329,101 @@
       ],
       "registered_boundary": "Arbitrary finite unitary spectra, weak stationary ergodic output at bounded t_N; fixed inner jump-truncation positive no-jump atom, extremality before L infinity, uniform small-jump determining-probe tail. Input weak same Q; positive limiting t forces deterministic-density Sine2 via true late weak flow. No native ergodicity or pair UI conclusion.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2771",
+      "state": "proved",
+      "title": "Finite genuine-power obstruction to simultaneous weak Sine2 local statistics",
+      "source": "mathematics/fixed-map/registration_trace_2771.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/neumann_20270102_genuine_power_hierarchy.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/neumann_20270102_genuine_power_hierarchy.tex",
+          "line": 5
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": {
+        "tex": "unified_sections/neumann_20270102_genuine_power_hierarchy.tex",
+        "line": 6,
+        "scope": "Full theorem and proof at registered scope; not proof of single-map Sine2."
+      },
+      "dependencies": [],
+      "external_dependencies": [
+        "EXT-SOSH-2000"
+      ],
+      "evidence": [
+        "evidence/research/neumann_20270102_genuine_powers/MANIFEST.json",
+        "evidence/research/neumann_20270102_genuine_powers/README.md",
+        "evidence/research/neumann_20270102_genuine_powers/author/power-sieve/SCOPE_AND_GATES.md",
+        "evidence/research/neumann_20270102_genuine_powers/author/power-sieve/author.json",
+        "evidence/research/neumann_20270102_genuine_powers/author/power-sieve/author_OO.json",
+        "evidence/research/neumann_20270102_genuine_powers/author/power-sieve/lean.txt",
+        "evidence/research/neumann_20270102_genuine_powers/independent/independent_power_sieve_cone_review.md",
+        "evidence/research/neumann_20270102_genuine_powers/independent/power_peer.json",
+        "evidence/research/neumann_20270102_genuine_powers/local_replay.json",
+        "evidence/research/neumann_20270102_genuine_powers/metadata_reconciliation.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_genuine_power_sieve.py",
+        "computations/verification/independent_genuine_power_hierarchy.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/GenuinePowerSieveFinite.lean"
+      ],
+      "registered_boundary": "Every finite-dimensional unitary admits a bounded continuous local discrepancy from Sine2 at one of a fixed explicit family of genuine powers at most 4096 squared; multiplicities, rare prelimit crowds and dependence of all cyclic origins allowed. Does not determine which power fails or disprove Sine2 for the original map.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2772",
+      "state": "proved",
+      "title": "Common-power covariance cone, Mellin-zero obstruction and a realizable hyperuniform example",
+      "source": "mathematics/fixed-map/registration_trace_2772.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/neumann_20270102_genuine_power_hierarchy.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/neumann_20270102_genuine_power_hierarchy.tex",
+          "line": 42
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": {
+        "tex": "unified_sections/neumann_20270102_genuine_power_hierarchy.tex",
+        "line": 43,
+        "scope": "Full theorem and proof at registered scope; not proof of single-map Sine2."
+      },
+      "dependencies": [
+        "BGS-TRACE-2771"
+      ],
+      "external_dependencies": [
+        "EXT-DLMF-ZETA-COMMON-POWERS",
+        "EXT-DLMF-GAMMA-COMMON-POWERS"
+      ],
+      "evidence": [
+        "evidence/research/neumann_20270102_genuine_powers/MANIFEST.json",
+        "evidence/research/neumann_20270102_genuine_powers/README.md",
+        "evidence/research/neumann_20270102_genuine_powers/author/power-cone/SCOPE_AND_GATES.md",
+        "evidence/research/neumann_20270102_genuine_powers/author/power-cone/author.json",
+        "evidence/research/neumann_20270102_genuine_powers/author/power-cone/author_OO.json",
+        "evidence/research/neumann_20270102_genuine_powers/author/power-cone/lean.txt",
+        "evidence/research/neumann_20270102_genuine_powers/independent/independent_power_sieve_cone_review.md",
+        "evidence/research/neumann_20270102_genuine_powers/independent/power_peer.json",
+        "evidence/research/neumann_20270102_genuine_powers/local_replay.json",
+        "evidence/research/neumann_20270102_genuine_powers/metadata_reconciliation.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_common_power_cone.py",
+        "computations/verification/independent_genuine_power_hierarchy.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/CommonPowerCovarianceFinite.lean"
+      ],
+      "registered_boundary": "Necessary common-power continuous-covariance cone, equivalence only for all divisor-projection second-order inequalities, conditional Mellin-zero inheritance including multiplicities, and an explicitly realized random two-track positive example. Not a sufficiency criterion for point-process realization, not a result on positions of zeta zeros, and not a native spectral limit.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -126429,6 +126525,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/general_power_covariance_cone_mellin_zeros_and_realizable_hyperuniform_law.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/general_prime_tower_full_pair_comb.md",
       "topics": [
         "fixed-map"
@@ -126543,6 +126646,13 @@
     },
     {
       "source": "mathematics/fixed-map/general_unmarked_finite_aperture_transport_from_local_mark_law.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/general_weak_sine_impossible_across_genuine_unheated_power_hierarchy.md",
       "topics": [
         "fixed-map"
       ],
@@ -153284,6 +153394,24 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-2727"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2771.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2771"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2772.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2772"
       ]
     },
     {

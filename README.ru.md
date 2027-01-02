@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2635 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2727.**
-Доказано в заявленном объёме: 2564; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**2637 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2772.**
+Доказано в заявленном объёме: 2566; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,8 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-2772](mathematics/fixed-map/registration_trace_2772.md) | Common-power covariance cone, Mellin-zero obstruction and a realizable hyperuniform example | proved |
+| [BGS-TRACE-2771](mathematics/fixed-map/registration_trace_2771.md) | Finite genuine-power obstruction to simultaneous weak Sine2 local statistics | proved |
 | [BGS-TRACE-2727](mathematics/fixed-map/registration_trace_2727.md) | Ergodic full microscopic Lévy outputs retrospectively identify the original law at any bounded time | proved |
 | [BGS-TRACE-2726](mathematics/fixed-map/registration_trace_2726.md) | Complete positive Lévy generator-core stationarity characterizes the same-density Sine2 mixture | proved |
 | [BGS-TRACE-2725](mathematics/fixed-map/registration_trace_2725.md) | Uniform actual symmetric small-phase Lévy graph norm for complete signed ratios on the regular realization | proved |
@@ -142,8 +144,6 @@ $$
 | [BGS-TRACE-2716](mathematics/fixed-map/registration_trace_2716.md) | Exact central cyclic Jacobi rank-one Beta and Dirichlet duality for all fixed neutral ratios | proved |
 | [BGS-TRACE-2715](mathematics/fixed-map/registration_trace_2715.md) | Actual unweighted fixed-aperture spectral law transport from local matrix marks, including invisible multiplicities | proved |
 | [BGS-TRACE-2714](mathematics/fixed-map/registration_trace_2714.md) | Any fixed Haar unitary aperture is retrospective for weak Sine₂; true common-origin Gram–Schmidt comparison | proved |
-| [BGS-TRACE-2713](mathematics/fixed-map/registration_trace_2713.md) | One genuine independent rank-one reflection is retrospective for weak Sine₂ at every phase, including central phase and mixtures | proved |
-| [BGS-TRACE-2703](mathematics/fixed-map/registration_trace_2703.md) | Complete stationary bead invariant classification with only a finite second positive-mark moment | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

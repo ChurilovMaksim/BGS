@@ -1,0 +1,19 @@
+Bgs.CommonPowerCovariance.lcm_indicator (d e n : Nat) : mark (d.lcm e) n = mark d n * mark e n
+Bgs.CommonPowerCovariance.two_uniform_polygons_gcd (r k v : Nat) (h : k ∣ r) : k.gcd (1 + r * v) = 1
+Bgs.CommonPowerCovariance.weighted_square_nonnegative (g a : Int) (h : 0 ≤ g) : 0 ≤ g * (a * a)
+Bgs.CommonPowerCovariance.split_intensity_no_dc (a b N : Int) (h : a + b = N) : (a + b) * (a + b) - N * N = 0
+'Bgs.CommonPowerCovariance.lcm_indicator' depends on axioms: [propext, Quot.sound]
+'Bgs.CommonPowerCovariance.primitive_convolution_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bgs.CommonPowerCovariance.gram_full_two_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bgs.CommonPowerCovariance.square_nonnegative' depends on axioms: [propext, Quot.sound]
+'Bgs.CommonPowerCovariance.weighted_square_nonnegative' depends on axioms: [propext, Quot.sound]
+'Bgs.CommonPowerCovariance.split_intensity_no_dc' depends on axioms: [propext, Quot.sound]
+'Bgs.CommonPowerCovariance.two_uniform_polygons_gcd' depends on axioms: [propext, Quot.sound]
+'Bgs.CommonPowerCovariance.tail_analytic_left_extension' depends on axioms: [propext, Quot.sound]
+'Bgs.CommonPowerCovariance.beta_Mellin_numerator' depends on axioms: [propext, Quot.sound]
+'Bgs.CommonPowerCovariance.soft_hard_cancellation_guard' depends on axioms: [propext, Quot.sound]
+'Bgs.CommonPowerCovariance.positive_example_rational_normalization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Bgs.CommonPowerCovariance.positive_example_rational_normalization._native.native_decide.ax_1_1]
+'Bgs.CommonPowerCovariance.cubic_profile_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]

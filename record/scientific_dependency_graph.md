@@ -3,7 +3,7 @@
 Generated from [claims.json](claims.json) by `computations/maintenance/render_research_views.py`.
 The [registry](claims.json) controls registered status; the [ledger](claim_ledger.md) explains changes. The JSON view has the same complete adjacency.
 
-**2635 registered nodes; 10019 direct prerequisite edges.**
+**2637 registered nodes; 10020 direct prerequisite edges.**
 
 An edge records a scoped programme prerequisite; it does not discharge a hypothesis.
 “None registered” does not mean unconditional or self-contained.
@@ -2649,3 +2649,5 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-TRACE-2725](../mathematics/fixed-map/registration_trace_2725.md) | proved | `BGS-TRACE-2609`, `BGS-TRACE-2612`, `BGS-TRACE-2614`, `BGS-TRACE-2724` | None registered | 0 |
 | [BGS-TRACE-2726](../mathematics/fixed-map/registration_trace_2726.md) | proved | `BGS-TRACE-2609`, `BGS-TRACE-2612`, `BGS-TRACE-2614`, `BGS-TRACE-2615`, `BGS-TRACE-2683`, `BGS-TRACE-2716`, `BGS-TRACE-2717`, `BGS-TRACE-2723`, `BGS-TRACE-2724` | None registered | 0 |
 | [BGS-TRACE-2727](../mathematics/fixed-map/registration_trace_2727.md) | proved | `BGS-TRACE-2612`, `BGS-TRACE-2614`, `BGS-TRACE-2615` | `EXT-SOSH-2000` | 0 |
+| [BGS-TRACE-2771](../mathematics/fixed-map/registration_trace_2771.md) | proved | None registered | `EXT-SOSH-2000` | 1 |
+| [BGS-TRACE-2772](../mathematics/fixed-map/registration_trace_2772.md) | proved | `BGS-TRACE-2771` | `EXT-DLMF-GAMMA-COMMON-POWERS`, `EXT-DLMF-ZETA-COMMON-POWERS` | 0 |
