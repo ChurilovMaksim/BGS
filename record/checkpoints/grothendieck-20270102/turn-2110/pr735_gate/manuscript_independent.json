@@ -1,0 +1,66 @@
+{
+  "status": "PASS",
+  "head": "7eff8c85b685d8dfa1ef95fd5e841292979de403",
+  "merge_ref": "d75920070251ddd4473986eeb99b5fc76e584818",
+  "tree": "73fe597c376f8f35eacc997119377b32fb232043",
+  "run": 53321243858,
+  "job": 165130321041,
+  "artifact_id": 18475960303,
+  "zip_sha256": "948e35b7a10343e9397ff2bd14512ba95be439c868876d93153e0333b0be0636",
+  "manifest_sha256": "5f99f285dbdb4190c2d65e8aeab404efd7d20277bab46d6c43cf13d14cf2894f",
+  "pdf_sha256": "32637e0db0e52c82a2177a4338fe76bb3a10182e8ca7f80c4a1cd4df302eff08",
+  "page_count": 6991,
+  "source_count": 229,
+  "sources_all_exact": true,
+  "passes": [
+    {
+      "command": [
+        "/usr/bin/pdflatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-output-directory=/home/runner/work/_temp/unified-paper",
+        "BGS_unified.tex"
+      ],
+      "returncode": 0,
+      "log": "pass-1.log",
+      "sha256": "e557b2aa09793fcae76df3afe58e9b0305b7bc4275f471979630f3f8f8687ed4"
+    },
+    {
+      "command": [
+        "/usr/bin/pdflatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-output-directory=/home/runner/work/_temp/unified-paper",
+        "BGS_unified.tex"
+      ],
+      "returncode": 0,
+      "log": "pass-2.log",
+      "sha256": "a36b6572a2474566683f89e764274d74ebe11a954233ff703fb09aeb406187d6"
+    },
+    {
+      "command": [
+        "/usr/bin/pdflatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-output-directory=/home/runner/work/_temp/unified-paper",
+        "BGS_unified.tex"
+      ],
+      "returncode": 0,
+      "log": "pass-3.log",
+      "sha256": "bd6b102a596555e83d66d74a1728971ef8948cb8102ac9b5c5c248cfced60313"
+    }
+  ],
+  "latex_log_sha256": "a5013a0cde1b35d488745d61ce9b8a1373a72361e2cc6823235b098248cf18fc",
+  "forbidden_warnings": [],
+  "visual_page_hashes": {
+    "6319": "31be935fbd63b1eefc3133577045db434cc78a78968a5856b5ec4edbdada513d",
+    "6320": "befbdb91cbcdd40f87acd7bbfa2b396564bf7f24c997d599f4105adebde1d4ae",
+    "6321": "e981bd3c55ace82f6e940e11816cf7f9f2a2f7b8f6102a87e1d4ba2b2c4e4ac9",
+    "6322": "f9344b4de72373d0c461695e0a744511bf963ed2663989e85d241a776ee99619",
+    "6323": "9a3c592552c84aed0cb0fe689046205594659e683b66a0cad0df84d4f2f15609",
+    "6324": "48f8e92b4ee61b63e6b43027282dea456a08e543f3a73956e2cc2a2dc211e74a",
+    "6325": "affdf46f94811f3c94e79cc22cf364a90a30adb018d6b444b4eacdefbd30fac0",
+    "6326": "a3e72adfeeab702045117549c16357e6310d03b42806b63dff73eb9629a1ceac"
+  },
+  "visual_scope": "Eight rendered final hosted proof pages examined individually in four full paired contact sheets: readable, no overflow/cropping, math and equations visible; retained source prose states precise scoped limitations. Historical raw candidate wording preserved verbatim. No scientific inference from PDF alone."
+}

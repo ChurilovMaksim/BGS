@@ -1,0 +1,750 @@
+{
+  "status": "PASS_REMOTE_TREE_BYTE_READBACK",
+  "pr": 735,
+  "draft": true,
+  "exact_remote_head": "7eff8c85b685d8dfa1ef95fd5e841292979de403",
+  "sole_parent": "b6cd38294606d144d2af8f0695c72aa324c2b73e",
+  "tree": "73fe597c376f8f35eacc997119377b32fb232043",
+  "local_equivalent_head": "9a49682c1a927bf1aec294929f7ac3adf94c5374",
+  "actual_main_at_check": "b6cd38294606d144d2af8f0695c72aa324c2b73e",
+  "changed_paths": 104,
+  "unique_git_blobs": 82,
+  "local_gate_receipt_sha256": "8f136ef2e74f4977ed026310695d8a49ae586fa8991cb5a0771f1becf34199ba",
+  "source_manifest_sha256": "25b042558f69bfea3ca521fb772615239f8f26a98758095c07e53c3e891a3b3d",
+  "plan_sha256": "29b79f8a1c25291aa57710bc1d67c399545a964d30ed571c21fde1868398b7a4",
+  "hosted_runs": [
+    53321243897,
+    53321243858
+  ],
+  "scope": "Remote Git object tree and all path bytes authenticated via independently fetched immutable tree + local readback matching exact remote content-address IDs. Hosted scientific gates pending.",
+  "paths": [
+    {
+      "status": "M",
+      "path": "README.md",
+      "git_blob_sha": "f3ff05b9271cb72b3e3f82afb8b55d2f682018a2",
+      "sha256": "4b9512b74d71d85d00772ffb26cf9a22dc9be6f8cf03fb13494b57b9b6e50068",
+      "bytes": 39968
+    },
+    {
+      "status": "M",
+      "path": "README.ru.md",
+      "git_blob_sha": "72765450991351e5fe4f1d4414d6a2c98e57131b",
+      "sha256": "afd982f2d7963d9f282234b9bc18965cdf4aed187420a07f645b8d962252ddc0",
+      "bytes": 62935
+    },
+    {
+      "status": "M",
+      "path": "RESULTS.md",
+      "git_blob_sha": "b12a5efc686ff353b579c444bb61f5140ab2ce66",
+      "sha256": "76e1dcbeed636e9c6e6ed55322c89fe97e008def9dabbd8dfc045debf5df9b7c",
+      "bytes": 78455
+    },
+    {
+      "status": "M",
+      "path": "STATUS.md",
+      "git_blob_sha": "47f1bc3a175ba1c44dff812487361e042d920498",
+      "sha256": "3553c59d1d51bc90bf61790e576299a8c39b56734b5aa2bccf451c8e60235589",
+      "bytes": 12964
+    },
+    {
+      "status": "M",
+      "path": "computations/maintenance/tests/test_external_epoch_preservation.py",
+      "git_blob_sha": "f145837c3f98066076a2472b79c8efd51ad8eb75",
+      "sha256": "a0ba9e142518d1e85d8e93d45ac4baa161130983be84700a41b24c55b4577bbe",
+      "bytes": 36171
+    },
+    {
+      "status": "M",
+      "path": "computations/maintenance/verify_workspace.py",
+      "git_blob_sha": "67e38d65d1c743a21f721ddcb30a5b3b86280758",
+      "sha256": "019d9c5fda73e5984eed561d35a07d6205d33aed44fc85c45411a0b6d2f67877",
+      "bytes": 89900
+    },
+    {
+      "status": "M",
+      "path": "computations/verification/scientific_registry_audit.py",
+      "git_blob_sha": "1ce4cc1b66db7fca7644d28153e47e395b58960e",
+      "sha256": "f07d87496e2622230d803915627c73bf7f1e51312e5c224af07dee729866929a",
+      "bytes": 155915
+    },
+    {
+      "status": "A",
+      "path": "computations/verification/verify_neumann_20270102_2782_author.py",
+      "git_blob_sha": "6923ffe108e7ae82eaafde85db9856814a39777c",
+      "sha256": "21e40102c363293da2f50c9da7a2e53c9161950202cf8a968c390f48ee6bce33",
+      "bytes": 989
+    },
+    {
+      "status": "A",
+      "path": "computations/verification/verify_neumann_20270102_2782_peer.py",
+      "git_blob_sha": "03f71a31edbefe9da5c768b0520d9627a9bd3a07",
+      "sha256": "fa594c0790bbf53ca0f19fb30b905d3d08ff2eaeab78382b50e54af24ad2f406",
+      "bytes": 1564
+    },
+    {
+      "status": "A",
+      "path": "computations/verification/verify_neumann_20270102_2783_2786_independent.py",
+      "git_blob_sha": "c3b268bee5613d6ed0a567a29893255597e7f27f",
+      "sha256": "3f9603833fa031a450728aa23b08d226ba8b0ac7bf967c0f937124bf182b8865",
+      "bytes": 3613
+    },
+    {
+      "status": "A",
+      "path": "computations/verification/verify_neumann_20270102_2784_grid.py",
+      "git_blob_sha": "b16102cd1f4f7c31c61520fa81a7817fb6e2a5c5",
+      "sha256": "51359cd72470440100e3da22f83f320278d38f0d7b4b007ae5371986bf862272",
+      "bytes": 2487
+    },
+    {
+      "status": "A",
+      "path": "computations/verification/verify_neumann_20270102_2785_diagonal.py",
+      "git_blob_sha": "237fec2f938365a7835dafbb6b9df8b191d0fe8b",
+      "sha256": "f399d5320b2d7b3f43996c16216bc849ee688d6cd21919681416c8eef52641f6",
+      "bytes": 2185
+    },
+    {
+      "status": "A",
+      "path": "computations/verification/verify_neumann_20270102_2786_first_entry.py",
+      "git_blob_sha": "5102a188668116b2ed2894dcceef02e9d3daa212",
+      "sha256": "54011e13120d2f4b0569682da5cdffe622bc7b3ec851ee6b083b4e5b47cf76f2",
+      "bytes": 1463
+    },
+    {
+      "status": "M",
+      "path": "computations/verification/wave2_integration_audit.py",
+      "git_blob_sha": "b62a155ff8bb9bbab714acb1bdb15f7529fb6b3f",
+      "sha256": "ef6caceedf3ccd141be12b4d1126afea127637c87047197b46c2379495ccaa52",
+      "bytes": 46816
+    },
+    {
+      "status": "M",
+      "path": "docs/corpus_atlas.md",
+      "git_blob_sha": "76f89fffa34a405f614e3d52d8107e4a6fefbac4",
+      "sha256": "83782b044a4c7daa14a231daf13d48f897037107aa1ac66f24e1da03ab3acc28",
+      "bytes": 801755
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_20270102_single_ball_2782_2786/2782/raw/native_boolean_occupancy_logarithmic_resolution_certificate.md",
+      "git_blob_sha": "beb61942613248cad70a79a24cf43fefe12f4d02",
+      "sha256": "ef6d1d7fdf677e18fd8e9949321187357ce3647d6d44d212dbf074056dc99081",
+      "bytes": 12026
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_20270102_single_ball_2782_2786/2782/rendered_proof.tex",
+      "git_blob_sha": "e3eb888b6fc2f4d19ec5b03e29d58e474425b03b",
+      "sha256": "142b11f38ee3c813465026b3f6da3d87cb93eb2a718e0a3878cab6c4a0a48f0d",
+      "bytes": 3550
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_20270102_single_ball_2782_2786/2782/review.md",
+      "git_blob_sha": "dcafc8901418f58568e224e555c323e3a8a1119c",
+      "sha256": "8c5974c4731c981fef78898fa2ad8d80a40a94300dcec2732577534fe629ce88",
+      "bytes": 6487
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_20270102_single_ball_2782_2786/2782/scope_edit_receipt.json",
+      "git_blob_sha": "d1ed72e1b6df486a598a9b6210fe97936cacccec",
+      "sha256": "eebf81cf877379aca4a53210119e007d5f87494d53e24d4cc85935f47fc29cc7",
+      "bytes": 685
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_20270102_single_ball_2782_2786/2782/scoped/heat_majority_plateau_core.md",
+      "git_blob_sha": "a190ddd29bae3f7346dbfd9cc72fabfac993f00c",
+      "sha256": "1760f23d3e25e18dacf389dd62ed18e0f3ad7b4ff1e77acfe5f58a7185f6cb56",
+      "bytes": 3281
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_20270102_single_ball_2782_2786/2783/raw/native_quantitative_shrinking_hole_one_body_observation_fourth_log.md",
+      "git_blob_sha": "89fd64a337842789ded4ef669d589875ad73bd09",
+      "sha256": "f0f0c22afd4c07e2b77ec14f3307d9905df1b06f654cdf1e7c7a628de48f1699",
+      "bytes": 18059
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_20270102_single_ball_2782_2786/2783/rendered_proof.tex",
+      "git_blob_sha": "4b888247c6b4eb59b89976ff948f4b0e3611f6eb",
+      "sha256": "d8caa73f21c41a96cf3dafa0b4bf01b631d36532772443448a7017acc72cf3fb",
+      "bytes": 20648
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_20270102_single_ball_2782_2786/2783/review.md",
+      "git_blob_sha": "f82c2b3e173dcfb652649566df2b7b1102c52048",
+      "sha256": "2918b138598a16507f7685ddd71520301a705dfa895fa0aca6525562260418fc",
+      "bytes": 7007
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_20270102_single_ball_2782_2786/2784/raw/native_near_logarithmic_every_cell_clock_windows.md",
+      "git_blob_sha": "82f03f343aee439eb3d869e5c7f2c78dd78484d3",
+      "sha256": "19c1797662158198d60a45f16b6a21a9706adc143d232e768a7d2ed464ac8e33",
+      "bytes": 3066
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_20270102_single_ball_2782_2786/2784/rendered_proof.tex",
+      "git_blob_sha": "6a2d632f8f01c998c1ff79d7176917eabc5552e7",
+      "sha256": "e1b6a9ff603435764634610579fd80aea0c42c84d8d89f326f72d1ab99c4d543",
+      "bytes": 2589
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_20270102_single_ball_2782_2786/2784/review.md",
+      "git_blob_sha": "4e67e3cfb465b333a6dfc4a03ca4479c265de914",
+      "sha256": "5520e0fc420f075077919b873da052775ce020b3daec1dbb86721bada5bad1b4",
+      "bytes": 3532
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_20270102_single_ball_2782_2786/2784/scope_edit_receipt.json",
+      "git_blob_sha": "7695edea19ad42b4b5e0effd5f2a88979200509b",
+      "sha256": "3f66beb61b4eaa4ef3ebc183e27b3b5097e6db4924c99b53a20a544c8e699e1e",
+      "bytes": 860
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_20270102_single_ball_2782_2786/2784/scoped/near_log_clock_core.md",
+      "git_blob_sha": "169e7fecb9cb9218bb35391651c357aebf108331",
+      "sha256": "234cf44f02ed821a7303cac2d815b03291764fbe8bbe022a62c05477d632eaa9",
+      "bytes": 2041
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_20270102_single_ball_2782_2786/2785/raw/native_moving_near_log_clock_windows_preserve_canonical_diagonal.md",
+      "git_blob_sha": "afbf3626664aac00b1412e7f1e71e5b8b9857f05",
+      "sha256": "3480e0142d74c64de8cd24b5a6f91aade6bb2fb321c6865748293bda2d654274",
+      "bytes": 7873
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_20270102_single_ball_2782_2786/2785/rendered_proof.tex",
+      "git_blob_sha": "926b1c7e5df66d0d0f14b4a97c39c14ff4f3dde4",
+      "sha256": "ce3a599f8a5e09e10f6a3570ea0921036cf8b4a7f67f7b994ff8d5180da3b346",
+      "bytes": 4919
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_20270102_single_ball_2782_2786/2785/review.md",
+      "git_blob_sha": "4e67e3cfb465b333a6dfc4a03ca4479c265de914",
+      "sha256": "5520e0fc420f075077919b873da052775ce020b3daec1dbb86721bada5bad1b4",
+      "bytes": 3532
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_20270102_single_ball_2782_2786/2785/scope_edit_receipt.json",
+      "git_blob_sha": "b91d1f8860626fd28f42334453258114089ec3fa",
+      "sha256": "b6e6798ca7baebc7aebcd24f4f244adde755a83cfc91e0b1908f46c60825a49e",
+      "bytes": 443
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_20270102_single_ball_2782_2786/2785/scoped/moving_positive_no_hit_core.md",
+      "git_blob_sha": "f4c50a7090550abfefb56a4a17a2a1acadc633e2",
+      "sha256": "c2ee319cdc0328dbbf2e5d0db212d951cc6fb0bc7d675353a25a29cb57c6a4ab",
+      "bytes": 3695
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_20270102_single_ball_2782_2786/2786/raw/native_original_J2_single_prescribed_moving_ball_first_entry.md",
+      "git_blob_sha": "27a7f4fda9942a1ddfcff6ccf977b2cf7b8d250c",
+      "sha256": "7e21bfeeaa95a246d706ceb5f4597fddcea2b637d5feb75af64e1593f97ded8a",
+      "bytes": 5721
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_20270102_single_ball_2782_2786/2786/rendered_proof.tex",
+      "git_blob_sha": "4977f3dce2e1956c9c7643d3682e270d746a0e2e",
+      "sha256": "5bf6239dc256800611cab9cd66419b66b902332d8fe2756d441ca014fd0de786",
+      "bytes": 8893
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_20270102_single_ball_2782_2786/2786/review.md",
+      "git_blob_sha": "6b30c8fb6dedec829eb0d1dab0bb72c29371ac81",
+      "sha256": "b6414d6e2aee0fc3583b233390e57123bca07d1d6bdfcc46088455e5ce153cc6",
+      "bytes": 2629
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_20270102_single_ball_2782_2786/MANIFEST.json",
+      "git_blob_sha": "7cd43c1f8d2e494efc38be961922673c606ece09",
+      "sha256": "166539c89820c2f8262c36023d4fac8396144f7e97406eb58d5dc8543aab4a07",
+      "bytes": 12690
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_20270102_single_ball_2782_2786/README.md",
+      "git_blob_sha": "37dd90f19262627ee002d0e24d10aed463ab2bbf",
+      "sha256": "8f97763df51ce5099f2ff16cf312be0959f49ac52112b634748d064cd0339787",
+      "bytes": 1159
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_20270102_single_ball_2782_2786/admission_manifest.json",
+      "git_blob_sha": "03fc2bda506e4c17aed1afafe3c55d1743761f0e",
+      "sha256": "c54205b442de74925955c324f321155d94fc3b6492a723996295d423f3edcde5",
+      "bytes": 25145
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_20270102_single_ball_2782_2786/existing_external_semantic_readback.json",
+      "git_blob_sha": "b069a3addd2c10e2b4bfdb095ec788536bc40d36",
+      "sha256": "509564ec382ea1db07e18373aa5dcdc4d61d2669acc43f8664d6e2671131f477",
+      "bytes": 3880
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_20270102_single_ball_2782_2786/finite/verify_neumann_20270102_2782_author_OO.json",
+      "git_blob_sha": "db4054bfdeb345f069b0104cc04bf0168680baab",
+      "sha256": "7480d33230dbb09c17c4bc0923b32595ec71507ab3c358d92a36a404106eb4b0",
+      "bytes": 78
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_20270102_single_ball_2782_2786/finite/verify_neumann_20270102_2782_author_normal.json",
+      "git_blob_sha": "db4054bfdeb345f069b0104cc04bf0168680baab",
+      "sha256": "7480d33230dbb09c17c4bc0923b32595ec71507ab3c358d92a36a404106eb4b0",
+      "bytes": 78
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_20270102_single_ball_2782_2786/finite/verify_neumann_20270102_2782_author_source.py",
+      "git_blob_sha": "6923ffe108e7ae82eaafde85db9856814a39777c",
+      "sha256": "21e40102c363293da2f50c9da7a2e53c9161950202cf8a968c390f48ee6bce33",
+      "bytes": 989
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_20270102_single_ball_2782_2786/finite/verify_neumann_20270102_2782_peer_OO.json",
+      "git_blob_sha": "922c389002c5313a3b7e45363cd1754e9b8c4e24",
+      "sha256": "e30349300dd4e19cf8de1ffe2e54160abdd88c136fd838a9a3cdf93ef398276b",
+      "bytes": 121
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_20270102_single_ball_2782_2786/finite/verify_neumann_20270102_2782_peer_normal.json",
+      "git_blob_sha": "922c389002c5313a3b7e45363cd1754e9b8c4e24",
+      "sha256": "e30349300dd4e19cf8de1ffe2e54160abdd88c136fd838a9a3cdf93ef398276b",
+      "bytes": 121
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_20270102_single_ball_2782_2786/finite/verify_neumann_20270102_2782_peer_source.py",
+      "git_blob_sha": "03f71a31edbefe9da5c768b0520d9627a9bd3a07",
+      "sha256": "fa594c0790bbf53ca0f19fb30b905d3d08ff2eaeab78382b50e54af24ad2f406",
+      "bytes": 1564
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_20270102_single_ball_2782_2786/finite/verify_neumann_20270102_2783_2786_independent_OO.json",
+      "git_blob_sha": "b5614e079176b2c454df26d364088ebf9cd44351",
+      "sha256": "052063c6fbed2288f06e9309e201b1dce89be95ac144e3caa209a076638f3e66",
+      "bytes": 160
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_20270102_single_ball_2782_2786/finite/verify_neumann_20270102_2783_2786_independent_normal.json",
+      "git_blob_sha": "b5614e079176b2c454df26d364088ebf9cd44351",
+      "sha256": "052063c6fbed2288f06e9309e201b1dce89be95ac144e3caa209a076638f3e66",
+      "bytes": 160
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_20270102_single_ball_2782_2786/finite/verify_neumann_20270102_2783_2786_independent_source.py",
+      "git_blob_sha": "c3b268bee5613d6ed0a567a29893255597e7f27f",
+      "sha256": "3f9603833fa031a450728aa23b08d226ba8b0ac7bf967c0f937124bf182b8865",
+      "bytes": 3613
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_20270102_single_ball_2782_2786/finite/verify_neumann_20270102_2784_grid_OO.json",
+      "git_blob_sha": "86e0541aade9f6ea15f83bf0b033585551723bb5",
+      "sha256": "d79742d0e55358b38205d15d908c1bbbed1a368e1e0999bf1787f3aec558a1aa",
+      "bytes": 96
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_20270102_single_ball_2782_2786/finite/verify_neumann_20270102_2784_grid_normal.json",
+      "git_blob_sha": "86e0541aade9f6ea15f83bf0b033585551723bb5",
+      "sha256": "d79742d0e55358b38205d15d908c1bbbed1a368e1e0999bf1787f3aec558a1aa",
+      "bytes": 96
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_20270102_single_ball_2782_2786/finite/verify_neumann_20270102_2784_grid_source.py",
+      "git_blob_sha": "b16102cd1f4f7c31c61520fa81a7817fb6e2a5c5",
+      "sha256": "51359cd72470440100e3da22f83f320278d38f0d7b4b007ae5371986bf862272",
+      "bytes": 2487
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_20270102_single_ball_2782_2786/finite/verify_neumann_20270102_2785_diagonal_OO.json",
+      "git_blob_sha": "ac33eb42967187c7cb14f754bb3b08fc7bd6a49c",
+      "sha256": "190ae75743a1dfef1527298b5833e48027691bbf8c69c76d3ede32ccdf92fae8",
+      "bytes": 283
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_20270102_single_ball_2782_2786/finite/verify_neumann_20270102_2785_diagonal_normal.json",
+      "git_blob_sha": "ac33eb42967187c7cb14f754bb3b08fc7bd6a49c",
+      "sha256": "190ae75743a1dfef1527298b5833e48027691bbf8c69c76d3ede32ccdf92fae8",
+      "bytes": 283
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_20270102_single_ball_2782_2786/finite/verify_neumann_20270102_2785_diagonal_source.py",
+      "git_blob_sha": "237fec2f938365a7835dafbb6b9df8b191d0fe8b",
+      "sha256": "f399d5320b2d7b3f43996c16216bc849ee688d6cd21919681416c8eef52641f6",
+      "bytes": 2185
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_20270102_single_ball_2782_2786/finite/verify_neumann_20270102_2786_first_entry_OO.json",
+      "git_blob_sha": "352204503c4f41c5aa5e1b477a9beb7777089765",
+      "sha256": "19fb18b461891c055bd58068e301d934b7e7e35cec53d9b9ad844c49377eb7d5",
+      "bytes": 84
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_20270102_single_ball_2782_2786/finite/verify_neumann_20270102_2786_first_entry_normal.json",
+      "git_blob_sha": "352204503c4f41c5aa5e1b477a9beb7777089765",
+      "sha256": "19fb18b461891c055bd58068e301d934b7e7e35cec53d9b9ad844c49377eb7d5",
+      "bytes": 84
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_20270102_single_ball_2782_2786/finite/verify_neumann_20270102_2786_first_entry_source.py",
+      "git_blob_sha": "5102a188668116b2ed2894dcceef02e9d3daa212",
+      "sha256": "54011e13120d2f4b0569682da5cdffe622bc7b3ec851ee6b083b4e5b47cf76f2",
+      "bytes": 1463
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_20270102_single_ball_2782_2786/fresh_current/source_replay_receipt.json",
+      "git_blob_sha": "8d1c490dce8e6dc2f76f6b6a729b78b467ac4a5b",
+      "sha256": "1c10bdc978cd84e15264b55881e39294762bd18f694dd5ff673d9c4dc5971191",
+      "bytes": 3387
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_20270102_single_ball_2782_2786/lean/BooleanOccupancyFinite.lean",
+      "git_blob_sha": "d5f8801358f810b29aeab5bab450d59eae408924",
+      "sha256": "168efe66db2c185cd67961f275e9f1cdf42b57f36a4aa640efc909cbd612fa43",
+      "bytes": 642
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_20270102_single_ball_2782_2786/lean/BooleanOccupancyFinite.lean.log",
+      "git_blob_sha": "01820bad4a2d27ff860304c410af7d2b121b7381",
+      "sha256": "f7a07fd963fd6613686bc464d60167afc5d4fadf0a62c94b91b5b3438f1b0a99",
+      "bytes": 239
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_20270102_single_ball_2782_2786/lean/LocalBlockGridFinite.lean",
+      "git_blob_sha": "f15d7b3457a1308638520be39c01ef0245dd9582",
+      "sha256": "652f2ff13d1c67161232329907fba1fdfdb0f2fd59ed70ede3bc6168cd39c600",
+      "bytes": 560
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_20270102_single_ball_2782_2786/lean/LocalBlockGridFinite.lean.log",
+      "git_blob_sha": "9f99da17d028d0056b3d6259b964384b17058bcb",
+      "sha256": "73197de244e442f1e9c2a46c9572e74c0cd5b6f426b19ee5ebd7ae50d057b285",
+      "bytes": 211
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_20270102_single_ball_2782_2786/lean/SingleBallFirstEntryFinite.lean",
+      "git_blob_sha": "c828a7e8889f8e518dea82a6324aa29ab860ed85",
+      "sha256": "623c8a6fa83de226bc784000d6c08fbe5475655c719515a2d77626e1f9d52a17",
+      "bytes": 404
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_20270102_single_ball_2782_2786/lean/SingleBallFirstEntryFinite.lean.log",
+      "git_blob_sha": "0b128f955107438e7392b91b6310885a129217f9",
+      "sha256": "1a5fd45c6eb3868c682ffdfd63fa22dc36a8a916f8efee5efedc2d682b36ad67",
+      "bytes": 112
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_20270102_single_ball_2782_2786/lean/SingleBallScopedBoundsFinite.lean",
+      "git_blob_sha": "3a2c42e7799952370be364d2df0732b7e537d12d",
+      "sha256": "3d3f56d44eeafd67ed414754856eab4a89dfc84dd2e3dd09085e9d385653635c",
+      "bytes": 805
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_20270102_single_ball_2782_2786/lean/SingleBallScopedBoundsFinite.lean.log",
+      "git_blob_sha": "aa597f06e875daa57c21f06e0e2024126e5bac01",
+      "sha256": "10a6e55ed3c9e09a5e4c149738c446827f4fc38a6bfc0507882721b43368b677",
+      "bytes": 380
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_20270102_single_ball_2782_2786/metadata_reconciliation.md",
+      "git_blob_sha": "922908c4288fb189cb8d275559cafd0e5cde4813",
+      "sha256": "fc5598647a03eab4ee4696d3c4e9e073a7f981e6e7799c9eff89a5ffc3caab9c",
+      "bytes": 755
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_20270102_single_ball_2782_2786/primary_contracts.md",
+      "git_blob_sha": "b373295b9502eb0dc762625257d4005a69188130",
+      "sha256": "a145016bd2044a2623f59413475d0194d93e7dfaf44cc75fad5e77214f760a94",
+      "bytes": 4148
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_20270102_single_ball_2782_2786/rendering_receipt.json",
+      "git_blob_sha": "a68a16a66323c720819a338f6d06987ac0103d24",
+      "sha256": "a1abbfd450935cc5beaaa68bf1b4fa46b2f51c0c941016b8cf48668fdb38017d",
+      "bytes": 1595
+    },
+    {
+      "status": "A",
+      "path": "evidence/source_metadata/registry_metadata_20270102_single_ball_2782_2786.json",
+      "git_blob_sha": "4e30ec3f70eaac04531b3ceb20987e1bd89eb4d3",
+      "sha256": "3e2cfe786c8e4f0a6a7606371569eb53a888bb46922a2abb4590472571c279f3",
+      "bytes": 3517799
+    },
+    {
+      "status": "A",
+      "path": "evidence/source_metadata/registry_metadata_20270102_single_ball_2782_2786.sha256",
+      "git_blob_sha": "95e23c79c7a6e63181fa4bd35deb3795f72b5448",
+      "sha256": "f59eee05a4207737a0e269315562fe63f6c4a83454c149dc8fe90a82379cb0da",
+      "bytes": 120
+    },
+    {
+      "status": "M",
+      "path": "formalization/Bgs.lean",
+      "git_blob_sha": "33b48e00c2bf8556e1641aa502733e1111ed348a",
+      "sha256": "5d8fda2823943b50d82a34601e331b1765d90df895a3d554a0c3d05b9450fb4a",
+      "bytes": 69345
+    },
+    {
+      "status": "A",
+      "path": "formalization/Bgs/BooleanOccupancyFinite.lean",
+      "git_blob_sha": "d5f8801358f810b29aeab5bab450d59eae408924",
+      "sha256": "168efe66db2c185cd67961f275e9f1cdf42b57f36a4aa640efc909cbd612fa43",
+      "bytes": 642
+    },
+    {
+      "status": "A",
+      "path": "formalization/Bgs/LocalBlockGridFinite.lean",
+      "git_blob_sha": "f15d7b3457a1308638520be39c01ef0245dd9582",
+      "sha256": "652f2ff13d1c67161232329907fba1fdfdb0f2fd59ed70ede3bc6168cd39c600",
+      "bytes": 560
+    },
+    {
+      "status": "A",
+      "path": "formalization/Bgs/SingleBallFirstEntryFinite.lean",
+      "git_blob_sha": "c828a7e8889f8e518dea82a6324aa29ab860ed85",
+      "sha256": "623c8a6fa83de226bc784000d6c08fbe5475655c719515a2d77626e1f9d52a17",
+      "bytes": 404
+    },
+    {
+      "status": "A",
+      "path": "formalization/Bgs/SingleBallScopedBoundsFinite.lean",
+      "git_blob_sha": "3a2c42e7799952370be364d2df0732b7e537d12d",
+      "sha256": "3d3f56d44eeafd67ed414754856eab4a89dfc84dd2e3dd09085e9d385653635c",
+      "bytes": 805
+    },
+    {
+      "status": "M",
+      "path": "literature/external_dependencies.json",
+      "git_blob_sha": "338f87225f5be4f42d05bf54636b771fe2bce301",
+      "sha256": "9300d87c680e677f48b746103bc0a156f6289be00cadba261e06b34688601e84",
+      "bytes": 300532
+    },
+    {
+      "status": "M",
+      "path": "literature/metadata_audit.json",
+      "git_blob_sha": "a2cac06486e18a2297385b8f737a7dddcb8f5988",
+      "sha256": "4dba6524f2645e8971feb1761aced22399d3a86be66c32a8d7ad24a567c9f8db",
+      "bytes": 447
+    },
+    {
+      "status": "M",
+      "path": "manuscript/BGS_unified.tex",
+      "git_blob_sha": "f62e7b2c787077f7c53ce5ba126deb40f5d3c6a5",
+      "sha256": "2f06fc438229ac23e214c7cc396a59c62beb15a2259e3a1229c4dd94e512ea67",
+      "bytes": 21458
+    },
+    {
+      "status": "M",
+      "path": "manuscript/appendix_a_claim_index.tex",
+      "git_blob_sha": "87157ec6b05b58c6c9fcdab832b290cbf81816b5",
+      "sha256": "26c04b195bd3ec0333f0c494d53d3e739770b7ea237648dcb3e568320d82e609",
+      "bytes": 1088616
+    },
+    {
+      "status": "M",
+      "path": "manuscript/appendix_c_scope_concordance.tex",
+      "git_blob_sha": "2b159cb48b6b2d061ae8efd94be1e6231d70d2dd",
+      "sha256": "4550e5e1db3a7119efef8efad2becaa8e207736c9d46d7df9613288a21e4779a",
+      "bytes": 2122077
+    },
+    {
+      "status": "M",
+      "path": "manuscript/registry_snapshot.tex",
+      "git_blob_sha": "4a415f5dd1fe03d32ecd8d7284ab10c17e53f1f4",
+      "sha256": "a9f7e8581124f7033404f748770f9991545b2c08c47d17ee55eefab81d9dd335",
+      "bytes": 381
+    },
+    {
+      "status": "A",
+      "path": "manuscript/unified_sections/neumann_20270102_single_ball_2782_2786.tex",
+      "git_blob_sha": "dd8a50baafd9da881d13113f43350524008f0e8a",
+      "sha256": "cf7573c54e2f477557e4ce6c4b0da479ceaa8151fb41617933090aa2d0fa26dd",
+      "bytes": 42410
+    },
+    {
+      "status": "A",
+      "path": "mathematics/fixed-map/native_original_J2_single_prescribed_moving_ball_first_entry.md",
+      "git_blob_sha": "27a7f4fda9942a1ddfcff6ccf977b2cf7b8d250c",
+      "sha256": "7e21bfeeaa95a246d706ceb5f4597fddcea2b637d5feb75af64e1593f97ded8a",
+      "bytes": 5721
+    },
+    {
+      "status": "A",
+      "path": "mathematics/fixed-map/native_quantitative_shrinking_hole_one_body_observation_fourth_log.md",
+      "git_blob_sha": "89fd64a337842789ded4ef669d589875ad73bd09",
+      "sha256": "f0f0c22afd4c07e2b77ec14f3307d9905df1b06f654cdf1e7c7a628de48f1699",
+      "bytes": 18059
+    },
+    {
+      "status": "A",
+      "path": "mathematics/fixed-map/native_scoped_heat_majority_plateau_and_mark_class.md",
+      "git_blob_sha": "a190ddd29bae3f7346dbfd9cc72fabfac993f00c",
+      "sha256": "1760f23d3e25e18dacf389dd62ed18e0f3ad7b4ff1e77acfe5f58a7185f6cb56",
+      "bytes": 3281
+    },
+    {
+      "status": "A",
+      "path": "mathematics/fixed-map/native_scoped_moving_positive_no_hit_diagonal.md",
+      "git_blob_sha": "f4c50a7090550abfefb56a4a17a2a1acadc633e2",
+      "sha256": "c2ee319cdc0328dbbf2e5d0db212d951cc6fb0bc7d675353a25a29cb57c6a4ab",
+      "bytes": 3695
+    },
+    {
+      "status": "A",
+      "path": "mathematics/fixed-map/native_scoped_near_logarithmic_single_hole_clock_windows.md",
+      "git_blob_sha": "169e7fecb9cb9218bb35391651c357aebf108331",
+      "sha256": "234cf44f02ed821a7303cac2d815b03291764fbe8bbe022a62c05477d632eaa9",
+      "bytes": 2041
+    },
+    {
+      "status": "A",
+      "path": "mathematics/fixed-map/registration_trace_2782.md",
+      "git_blob_sha": "6459df46065859a4572a52617b31cd504bac0f2a",
+      "sha256": "8b20ae644506ed149049c8a96d210d31cdc3b850e60f0f07362ca36689736828",
+      "bytes": 1134
+    },
+    {
+      "status": "A",
+      "path": "mathematics/fixed-map/registration_trace_2783.md",
+      "git_blob_sha": "56fdf08279448f2eac7d4e8e13d0a48fe914e9b5",
+      "sha256": "c0d7c36ce9fd0af1c5e55b1f72947bc889f08eb48a3db6ac98261f5fd276aaad",
+      "bytes": 1232
+    },
+    {
+      "status": "A",
+      "path": "mathematics/fixed-map/registration_trace_2784.md",
+      "git_blob_sha": "2f5bc934c26214121a5bbd8815c316cb4439e112",
+      "sha256": "b160d7b163e5939a3f78c5f9d1fe6b37d109e9e2cfe51cd5621d0491bda5fe23",
+      "bytes": 1121
+    },
+    {
+      "status": "A",
+      "path": "mathematics/fixed-map/registration_trace_2785.md",
+      "git_blob_sha": "feb54a2a3ce926a82d3b2076821d149108247683",
+      "sha256": "bb3bc69b81cc467e4e6bfdbc71acdc453849e42263caf5e93b908d0a97e4e1c2",
+      "bytes": 1101
+    },
+    {
+      "status": "A",
+      "path": "mathematics/fixed-map/registration_trace_2786.md",
+      "git_blob_sha": "d7a6fe670e9afcb3c8eac14367c941046ba9e0c8",
+      "sha256": "19d0772f69d97649d73414139f5fc95be9abf10efa7700bab89455bb933ffa6e",
+      "bytes": 1303
+    },
+    {
+      "status": "M",
+      "path": "mathematics/results.md",
+      "git_blob_sha": "af70abb7749580b77ff238f9c157198d77145e39",
+      "sha256": "07be81045ec8b850c729a6a98af430d3c231839f5a17e029a59a575ea6cbdc12",
+      "bytes": 766737
+    },
+    {
+      "status": "M",
+      "path": "record/claim_integration_epochs.json",
+      "git_blob_sha": "bd90e4d44a9a9f75767dc6d19e8f32618e0f5781",
+      "sha256": "e6eca246eb04522793a61a8c174e5d6490eedbd2f4df93f9a63e04f8f2c22078",
+      "bytes": 2335001
+    },
+    {
+      "status": "M",
+      "path": "record/claim_ledger.md",
+      "git_blob_sha": "b4f0d681c499b64e268ecebd09db8cb8160e04bc",
+      "sha256": "6a68c35c7381da893da415aed7e1ab217199e99662734a42f63626ac8e121b55",
+      "bytes": 1971562
+    },
+    {
+      "status": "M",
+      "path": "record/claim_registry.md",
+      "git_blob_sha": "11355a80f08dc3848c9d64e5c586b973e21359ab",
+      "sha256": "caa90441c850b97c57d886b6f690b1023b36274287ff0ee85baf80e3030b6c1a",
+      "bytes": 2241554
+    },
+    {
+      "status": "M",
+      "path": "record/claim_verification_inventory.json",
+      "git_blob_sha": "77828516b26c57f968df9ccf4502d19f89417452",
+      "sha256": "a967dfab1c6039a280574d82d29091e354f2e246baca722039fae28fc154c2fe",
+      "bytes": 6440464
+    },
+    {
+      "status": "M",
+      "path": "record/claims.json",
+      "git_blob_sha": "eecda4ca7d50bcfe96a0f95d1784484dc6d84ad0",
+      "sha256": "9ca908a36f49707ae47126486901edc2072fafd3a6d61f425edab081347a17d3",
+      "bytes": 7013310
+    },
+    {
+      "status": "M",
+      "path": "record/manuscript_coverage.json",
+      "git_blob_sha": "1a1b91d943148a38aec9a88628bccb43f6bdfe05",
+      "sha256": "ef834e9f90788d0cc29b4ed1b887a51d4449c35b54316f1f45710894862cbb77",
+      "bytes": 7472099
+    },
+    {
+      "status": "M",
+      "path": "record/mathematics_topics.json",
+      "git_blob_sha": "917c9c30cfade9ed6acdd6f3cb102b5ac89fd754",
+      "sha256": "5b7eabbd1c6ff0d8d1b623bf9c1ec5b92d8b558e45cefa71772820043e9a62f2",
+      "bytes": 311076
+    },
+    {
+      "status": "M",
+      "path": "record/scientific_dependencies.json",
+      "git_blob_sha": "52aa4ef9e5cf6b1f4a86b02bf14fda5d9b7c4669",
+      "sha256": "5741f729be73ed4c47e64037a4e6ebc8812cbe8077b7f6e588e9feac4470867b",
+      "bytes": 1207520
+    },
+    {
+      "status": "M",
+      "path": "record/scientific_dependency_graph.md",
+      "git_blob_sha": "3916631004e8dbd653add8bad7b0fc98b6385a23",
+      "sha256": "166d931f049c514ddf2308f2e03909405cb4e1359fef031a34ab5bd52b5913a6",
+      "bytes": 505089
+    }
+  ]
+}

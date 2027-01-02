@@ -1,0 +1,13 @@
+# Fresh unchanged original Mathlib sources and named bounded scope
+
+Exact restored Lean v4.33.1 commit819816b2 and Mathlib v4.33.1 source commit0df444a... with official verified cache. Three unchanged original files (`LocalizedContactFilterFinite.lean`, `GaussianStationaryDegreeFinite.lean`, `StationaryWardFinite.lean`) each exited status0. Separate named replay concatenates EXACT original theorem bodies into one import Mathlib and prints 7 scopes, only `[propext, Classical.choice, Quot.sound]`, no sorry. New RankOneMatrixPoissonFinite general Ring finite power insertion sum compiled and printed standard axioms only. This is bounded exact algebra, not the analytic stationary or semigroup proof. Prior Std companions and harmless existing linter warnings preserved.
+6d32b3ad9feaad04cd921c186acba535c99c88fa8969d0c05b58f9458ceda54c  root_recovery/LocalizedContactFilterFinite.lean
+4c3984df0a57fe72453e2958749fed0d7fb5ac26cc36093e8eb70b967b4ee32b  root_recovery/GaussianStationaryDegreeFinite.lean
+de45e2e2c3fe0286bd88dba5c530eebbe869c1f72ba16a6d426a9394e0648f25  root_recovery/StationaryWardFinite.lean
+9d39aa45db8943c4c4b5029e8a10ee4923f1851ff26039a52c73a47f6be586ad  root_recovery/RootRecentScalarNamedReplay.lean
+4e2dd556c9f76ded84a3729acf79579ae8684c65fd23633eaa2b65c2c24be845  root_recovery/RankOneMatrixPoissonFinite.lean
+c9252d34e11759c1cb9b1c09889db0c86f7446a2830ef8200362c86ecfe4ecd5  root_recovery/GaussianStationaryDegreeFinite.lean.mathlib_fresh.log
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  root_recovery/LocalizedContactFilterFinite.lean.mathlib_fresh.log
+70fbaa17cf6b86dc84e750371e5bb9fd7bcac083c5901e7b1b2e854a43745de7  root_recovery/RankOneMatrixPoissonFinite.lean.mathlib_fresh.log
+4a6de23a4113aebbc2ddbaa3c318b6e94bf2e361432906a1688cb7f5beb6e3dc  root_recovery/RootRecentScalarNamedReplay.lean.mathlib_fresh.log
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  root_recovery/StationaryWardFinite.lean.mathlib_fresh.log
