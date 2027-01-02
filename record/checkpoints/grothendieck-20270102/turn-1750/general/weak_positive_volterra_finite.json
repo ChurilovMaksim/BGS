@@ -1,0 +1,103 @@
+{
+  "checks": {
+    "volterra_product": 48,
+    "volterra_remainder": 48,
+    "accretivity_identity": 48,
+    "accretivity_lower": 48,
+    "inverse_cap": 48,
+    "remainder_op": 48,
+    "HS_L": 48,
+    "ordered_overlap_remainder": 48,
+    "overlap_remainder_bound": 48,
+    "incomplete": 216,
+    "bad_mass": 48,
+    "bad_row": 48,
+    "bad_col": 48,
+    "good_block": 48,
+    "exact_QE_Bsum": 7,
+    "exact_QE_weak_corridor": 7
+  },
+  "maxerr": {
+    "volterra_product": 8.881784197001252e-16,
+    "volterra_remainder": 2.220598509946676e-15,
+    "accretivity_identity": 9.992007221626409e-16,
+    "accretivity_lower": 9.43689570931383e-16,
+    "inverse_cap": 0,
+    "remainder_op": 0,
+    "HS_L": 0,
+    "ordered_overlap_remainder": 2.6655430730066473e-15,
+    "overlap_remainder_bound": 0,
+    "incomplete": 0,
+    "bad_mass": 0,
+    "bad_row": 0,
+    "bad_col": 0,
+    "good_block": 0,
+    "exact_QE_Bsum": 3.177563427915437e-15,
+    "exact_QE_weak_corridor": 0
+  },
+  "noncommuting_T_much_larger_than_r": [
+    {
+      "b": 3,
+      "T": 10,
+      "N": 30,
+      "r": 6,
+      "T_over_r": 1.6666666666666667,
+      "T_over_N": 0.3333333333333333,
+      "scaled_block_error": 0.017547929438644534
+    },
+    {
+      "b": 5,
+      "T": 26,
+      "N": 130,
+      "r": 10,
+      "T_over_r": 2.6,
+      "T_over_N": 0.2,
+      "scaled_block_error": 0.012698238024235788
+    },
+    {
+      "b": 8,
+      "T": 65,
+      "N": 520,
+      "r": 16,
+      "T_over_r": 4.0625,
+      "T_over_N": 0.125,
+      "scaled_block_error": 0.006913798464303889
+    },
+    {
+      "b": 11,
+      "T": 122,
+      "N": 1342,
+      "r": 22,
+      "T_over_r": 5.545454545454546,
+      "T_over_N": 0.09090909090909091,
+      "scaled_block_error": 0.005547391732423999
+    },
+    {
+      "b": 14,
+      "T": 197,
+      "N": 2758,
+      "r": 28,
+      "T_over_r": 7.035714285714286,
+      "T_over_N": 0.07142857142857142,
+      "scaled_block_error": 0.004176516177463634
+    },
+    {
+      "b": 17,
+      "T": 290,
+      "N": 4930,
+      "r": 34,
+      "T_over_r": 8.529411764705882,
+      "T_over_N": 0.058823529411764705,
+      "scaled_block_error": 0.0037139386266129967
+    },
+    {
+      "b": 20,
+      "T": 401,
+      "N": 8020,
+      "r": 40,
+      "T_over_r": 10.025,
+      "T_over_N": 0.05,
+      "scaled_block_error": 0.003040919117494813
+    }
+  ]
+}

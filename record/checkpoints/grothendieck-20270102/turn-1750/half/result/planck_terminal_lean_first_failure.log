@@ -1,0 +1,10 @@
+PlanckTerminalFinite.lean:7:4: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  4*a - b ≥ 1
+where
+ a := p * q
+ b := 4 * p * q
+'symmetricDyadDet' depends on axioms: [propext, sorryAx]
+'terminalDegreeParity' depends on axioms: [propext, Quot.sound]
+'terminalFeedbackDegreeParity' depends on axioms: [propext, Quot.sound]
+'positiveEvenDiagonalOrder' depends on axioms: [propext, Quot.sound]
