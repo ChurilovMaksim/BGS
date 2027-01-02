@@ -1,0 +1,14 @@
+groth-20270102/general/PhaseWeightedLongOccupationFinite.lean:8:2: error: Tactic `apply` failed: could not unify the type of `Int.mul_le_mul_of_nonneg_left ?m.60 hc`
+  c * ?m.57 ≤ c * ?m.58
+with the goal
+  c * (delta * mass + lam * old) ≤ c * (delta + lam) * old
+
+mass old delta lam c : Int
+hm : mass ≤ old
+hd : delta ≥ 0
+hc : c ≥ 0
+hh : delta * mass ≤ delta * old
+⊢ c * (delta * mass + lam * old) ≤ c * (delta + lam) * old
+'weighted_piece_recurrence' depends on axioms: [propext, sorryAx]
+'memory_drift_three' depends on axioms: [propext, Quot.sound]
+'product_split' depends on axioms: [propext, Quot.sound]
