@@ -1,0 +1,110 @@
+{
+  "actual_map_scope": "exact mesh controls use actual bare L; thermodynamic windows are an independent primitive four-state proxy, not a native pressure estimate",
+  "checks": {
+    "actual-bare-grid-membership": 80768,
+    "directed-row-col-Schur": 63,
+    "exact-proof-hash-syntax": 2,
+    "full-period-subgroup-order": 12,
+    "grid-inverse-exact": 12,
+    "joint-mask-centered-third": 180,
+    "joint-mask-zero-product": 180,
+    "narrow-window-may-be-empty": 48,
+    "quadratic-mask-control": 126,
+    "rate-1-2-deltas": 1,
+    "raw-rooted-vs-two-block": 12,
+    "reject-swapped-structural-axes": 3,
+    "row-stochastic-not-iid": 1,
+    "strict-Chernoff": 1,
+    "strict-freezing-curvature": 1,
+    "tangent-rate": 1,
+    "tilted-crossover-bounded": 48,
+    "tilted-tail-nonnegative": 30,
+    "two-thermal-rates-meet": 1,
+    "wide-window-lattice-positive": 30,
+    "wrong-one-degree": 3,
+    "wrong-primitive-only": 12
+  },
+  "finiteRatePrefactorSamples": [
+    [
+      0.15,
+      [
+        0.7912,
+        0.78998,
+        0.784559,
+        0.809814,
+        0.85116,
+        0.904452,
+        0.95689,
+        0.989879
+      ]
+    ],
+    [
+      0.33128887,
+      [
+        0.601407,
+        0.594655,
+        0.563766,
+        0.553351,
+        0.543749,
+        0.534564,
+        0.526301,
+        0.519432
+      ]
+    ],
+    [
+      0.48,
+      [
+        0.624592,
+        0.642896,
+        0.676593,
+        0.720517,
+        0.767355,
+        0.81132,
+        0.847274,
+        0.871438
+      ]
+    ],
+    [
+      1.0,
+      [
+        0.515458,
+        0.556721,
+        0.618773,
+        0.664885,
+        0.696296,
+        0.712204,
+        0.716768,
+        0.71506
+      ]
+    ],
+    [
+      2.0,
+      [
+        0.222842,
+        0.253724,
+        0.280716,
+        0.299773,
+        0.312006,
+        0.318318,
+        0.320804,
+        0.321277
+      ]
+    ],
+    [
+      3.0,
+      [
+        0.077961,
+        0.096124,
+        0.107078,
+        0.114857,
+        0.119912,
+        0.122659,
+        0.123914,
+        0.124365
+      ]
+    ]
+  ],
+  "qStarProxy": 0.4969333045895675,
+  "status": "PASS",
+  "total": 81535
+}

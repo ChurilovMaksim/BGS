@@ -1,0 +1,78 @@
+AntiRootCrossoverFinite.lean:11:76: error: `grind` failed
+case grind
+R : Type
+inst : Ring R
+T a b x : R
+h : a + T * b = (1 + T) * x
+h_1 : ¬a - b = (1 + T) * (x - b)
+⊢ False
+[grind] Goal diagnostics
+  [facts] Asserted facts
+    [prop] a + T * b = (1 + T) * x
+    [prop] ¬a - b = (1 + T) * (x - b)
+  [eqc] False propositions
+    [prop] a - b = (1 + T) * (x - b)
+  [eqc] Equivalence classes
+    [eqc] {a + T * b, (1 + T) * x}
+  [linarith] Linarith assignment for `R`
+    [assign] T := 2
+    [assign] a := 0
+    [assign] b := 0
+    [assign] x := 3
+AntiRootCrossoverFinite.lean:22:25: error: `grind` failed
+case grind
+R : Type
+inst : Ring R
+u v ui vi c : R
+h : u * v = c * v * u
+hu : u * ui = 1
+hv : v * vi = 1
+h_1 : ¬c * v * vi = c
+⊢ False
+[grind] Goal diagnostics
+  [facts] Asserted facts
+    [prop] u * v = c * v * u
+    [prop] u * ui = 1
+    [prop] v * vi = 1
+    [prop] ¬c * v * vi = c
+  [eqc] False propositions
+    [prop] c * v * vi = c
+  [eqc] Equivalence classes
+    [eqc] {1, u * ui, v * vi}
+    [eqc] {u * v, c * v * u}
+  [linarith] Linarith assignment for `R`
+    [assign] u := 1
+    [assign] v := 2
+    [assign] ui := 3
+    [assign] vi := 4
+    [assign] c := 5
+[grind] Issues
+  [issue] `grind linarith` term with unexpected instance
+        1
+  [issue] `grind linarith` term with unexpected instance
+        1
+  [issue] `grind linarith` term with unexpected instance
+        1
+  [issue] `grind linarith` term with unexpected instance
+        1
+AntiRootCrossoverFinite.lean:37:53: error: `grind` failed
+case grind
+q : Int
+h : q * q + 1 ≤ 0
+⊢ False
+[grind] Goal diagnostics
+  [facts] Asserted facts
+    [prop] q * q + 1 ≤ 0
+  [eqc] True propositions
+    [prop] q * q + 1 ≤ 0
+  [ematch] E-matching patterns
+    [thm] Nat.pow_pos: [@HPow.hPow `[Nat] `[Nat] `[Nat] `[instHPow] #2 #1]
+    [thm] Nat.div_pow_of_pos: [@HPow.hPow `[Nat] `[Nat] `[Nat] `[instHPow] #2 #1]
+  [cutsat] Assignment satisfying linear constraints
+    [assign] q := 0
+    [assign] 「q ^ 2」 := -1
+'AntiRootCrossover.fold_signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntiRootCrossover.fold_lift' depends on axioms: [sorryAx]
+'AntiRootCrossover.cancel_one_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntiRootCrossover.crossing_residual' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'AntiRootCrossover.expanding_separator' depends on axioms: [propext, Quot.sound]

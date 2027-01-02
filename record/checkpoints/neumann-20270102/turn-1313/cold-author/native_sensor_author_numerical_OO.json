@@ -1,0 +1,107 @@
+{
+  "checks": {
+    "analytic-norm-decay": 36,
+    "binary-vs-multiprecision-fidelity": 36,
+    "even-floor-block": 100595,
+    "finite-arcsine-law": 204,
+    "literal-rational-gain": 3,
+    "mutation-angle-only-readout": 12,
+    "mutation-omit-complex-compensation": 36,
+    "mutation-single-harmonic": 24,
+    "negative-float-unresolved": 1,
+    "nonnormal-extrema": 1890,
+    "nonnormal-trace-vs-pole": 1890,
+    "synthetic-positive-density": 4,
+    "synthetic-positive-spectrum-echo": 54,
+    "synthetic-spectral-direct-profile": 148,
+    "synthetic-true-quantile": 4,
+    "true-complex-eigenvalue-vs-return": 84,
+    "true-fm001-Hermitian": 3,
+    "true-fm001-coupling-resolved": 3,
+    "true-fm001-unitary": 3,
+    "true-open-nuclear-rank": 12,
+    "true-polynomial-aperture-stability": 12,
+    "true-telescope": 84,
+    "uniform-exponent-block": 100595,
+    "waveform-field-bound": 36,
+    "weak-law-not-mean": 3,
+    "weyl-haar-two-character": 320
+  },
+  "native_nuclear_witnesses": [
+    [
+      3,
+      1,
+      0,
+      "1.732050807569"
+    ],
+    [
+      3,
+      1,
+      1,
+      "1.732050807569"
+    ],
+    [
+      3,
+      2,
+      0,
+      "2.732050807569"
+    ],
+    [
+      3,
+      2,
+      1,
+      "2.732050807569"
+    ],
+    [
+      5,
+      1,
+      0,
+      "1.843908891459"
+    ],
+    [
+      5,
+      1,
+      1,
+      "1.843908891459"
+    ],
+    [
+      5,
+      2,
+      0,
+      "3.294331700197"
+    ],
+    [
+      5,
+      2,
+      1,
+      "3.294331700197"
+    ],
+    [
+      7,
+      1,
+      0,
+      "1.889822365046"
+    ],
+    [
+      7,
+      1,
+      1,
+      "1.889822365046"
+    ],
+    [
+      7,
+      2,
+      0,
+      "3.532688470161"
+    ],
+    [
+      7,
+      2,
+      1,
+      "3.532688470161"
+    ]
+  ],
+  "scope": "finite kernels and true small cold matrices only; no astronomical native echo computation",
+  "status": "PASS",
+  "total": 206092
+}
