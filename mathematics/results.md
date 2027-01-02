@@ -2167,7 +2167,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2671 registered claims: 2600 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2682 registered claims: 2611 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -2334,7 +2334,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (2561 claims)
+### TRACE family (2572 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -4895,6 +4895,17 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2757` | **PROVED** | Exact sparse-arrow finite determinant exclusion and restricted uniform-coset hook support |
 | `BGS-TRACE-2758` | **PROVED** | Matrix Fourier fermion half-Heisenberg budget enforces internal-channel collapse |
 | `BGS-TRACE-2759` | **PROVED** | Complete local closure of homogeneous colored Slater projections with Poisson dust |
+| `BGS-TRACE-2760` | **PROVED** | Complete positive microscopic two-point Stieltjes criterion from literal physical gap pencil |
+| `BGS-TRACE-2761` | **PROVED** | All-order exact native distinct tensor transversality and positive full weak Sine2 sufficient criterion |
+| `BGS-TRACE-2762` | **PROVED** | Exact native equality-partition transversality at every mixed tensor order and integer intensity power |
+| `BGS-TRACE-2763` | **PROVED** | Actual all-late-fixed-clock diagonal branch alias separation by bunched slope and growing stationary rank |
+| `BGS-TRACE-2764` | **PROVED** | Clipped true horizontal Casimir yields diffuse Gaussian approximate Lie-word Ward closure |
+| `BGS-TRACE-2765` | **PROVED** | Conditional actual correlated repeated and rotated Lie-word Ward closure with fixed-depth noncollapse |
+| `BGS-TRACE-2766` | **PROVED** | Exact full native multicopy binary-charge coincidence Kac degree at every tensor order |
+| `BGS-TRACE-2767` | **PROVED** | Full symmetric actual incidence-aligned tensor minors and total nonsingularity of mixed Schur powers |
+| `BGS-TRACE-2768` | **PROVED** | Complete cross-tower algebraic affine rigidity of literal physical intensity tables |
+| `BGS-TRACE-2769` | **PROVED** | Actual logarithmic stationary intensity lower rank via uniform relative analytic type and contiguous clock block |
+| `BGS-TRACE-2770` | **PROVED** | Every actual kick-basis metaplectic triangle is oriented and full spectral projector affine rigidity |
 | `BGS-TRACE-2771` | **PROVED** | Finite genuine-power obstruction to simultaneous weak Sine2 local statistics |
 | `BGS-TRACE-2772` | **PROVED** | Common-power covariance cone, Mellin-zero obstruction and a realizable hyperuniform example |
 | `BGS-TRACE-2773` | **PROVED** | Unconditional literal paired anti-root pulse normal form and closing-swap comparison |

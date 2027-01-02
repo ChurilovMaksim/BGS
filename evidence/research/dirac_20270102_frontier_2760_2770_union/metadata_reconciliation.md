@@ -1,0 +1,3 @@
+# Exact January 2 union impact review
+
+Exact union of two reviewed inputs: all prior source observations and accepted identity/application fields retained, graph-only direct and transitive impacts recalculated over combined registry. The eleven previously reviewed January 1 claims are inserted without changing their proof or dependency rows. The new combined cache has 209 rows and covers 2682 claims. The expected historical 39 plus 165 reference set and its membership digest remain pinned; the two Mellin, two character, and one Type-A contracts each retain independent pin and negative controls. This reconciliation changes no scientific scope or source observation.

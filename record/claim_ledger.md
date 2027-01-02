@@ -11,6 +11,21 @@
 **BGS-TRACE-2771 (proved at stated scope):** [Finite genuine-power obstruction to simultaneous weak Sine2 local statistics](../mathematics/fixed-map/general_weak_sine_impossible_across_genuine_unheated_power_hierarchy.md). Every finite-dimensional unitary admits a bounded continuous local discrepancy from Sine2 at one of a fixed explicit family of genuine powers at most 4096 squared; multiplicities, rare prelimit crowds and dependence of all cyclic origins allowed. Does not determine which power fails or disprove Sine2 for the original map.
 
 **BGS-TRACE-2772 (proved at stated scope):** [Common-power covariance cone, Mellin-zero obstruction and a realizable hyperuniform example](../mathematics/fixed-map/general_power_covariance_cone_mellin_zeros_and_realizable_hyperuniform_law.md). Necessary common-power continuous-covariance cone, equivalence only for all divisor-projection second-order inequalities, conditional Mellin-zero inheritance including multiplicities, and an explicitly realized random two-track positive example. Not a sufficiency criterion for point-process realization, not a result on positions of zeta zeros, and not a native spectral limit.
+## 2027-01-01: complete positive joint pencils, native Galois intensities and logarithmic rank
+
+- **BGS-TRACE-2760**: proved at stated scope. Complete positive microscopic two-point Stieltjes criterion from literal physical gap pencil. [Scope and sources](../mathematics/fixed-map/registration_trace_2760.md).
+- **BGS-TRACE-2761**: proved at stated scope. All-order exact native distinct tensor transversality and positive full weak Sine2 sufficient criterion. [Scope and sources](../mathematics/fixed-map/registration_trace_2761.md).
+- **BGS-TRACE-2762**: proved at stated scope. Exact native equality-partition transversality at every mixed tensor order and integer intensity power. [Scope and sources](../mathematics/fixed-map/registration_trace_2762.md).
+- **BGS-TRACE-2763**: proved at stated scope. Actual all-late-fixed-clock diagonal branch alias separation by bunched slope and growing stationary rank. [Scope and sources](../mathematics/fixed-map/registration_trace_2763.md).
+- **BGS-TRACE-2764**: proved at stated scope. Clipped true horizontal Casimir yields diffuse Gaussian approximate Lie-word Ward closure. [Scope and sources](../mathematics/fixed-map/registration_trace_2764.md).
+- **BGS-TRACE-2765**: proved at stated scope. Conditional actual correlated repeated and rotated Lie-word Ward closure with fixed-depth noncollapse. [Scope and sources](../mathematics/fixed-map/registration_trace_2765.md).
+- **BGS-TRACE-2766**: proved at stated scope. Exact full native multicopy binary-charge coincidence Kac degree at every tensor order. [Scope and sources](../mathematics/fixed-map/registration_trace_2766.md).
+- **BGS-TRACE-2767**: proved at stated scope. Full symmetric actual incidence-aligned tensor minors and total nonsingularity of mixed Schur powers. [Scope and sources](../mathematics/fixed-map/registration_trace_2767.md).
+- **BGS-TRACE-2768**: proved at stated scope. Complete cross-tower algebraic affine rigidity of literal physical intensity tables. [Scope and sources](../mathematics/fixed-map/registration_trace_2768.md).
+- **BGS-TRACE-2769**: proved at stated scope. Actual logarithmic stationary intensity lower rank via uniform relative analytic type and contiguous clock block. [Scope and sources](../mathematics/fixed-map/registration_trace_2769.md).
+- **BGS-TRACE-2770**: proved at stated scope. Every actual kick-basis metaplectic triangle is oriented and full spectral projector affine rigidity. [Scope and sources](../mathematics/fixed-map/registration_trace_2770.md).
+
+The untouched original unheated Sine2 and full zero-twist J2 remain open. No finite-width or structural-model result is promoted to the native asymptotic law.
 
 ## 2027-01-01: actual full intensity, Hermitian gap readout, semisimple escape and matrix-color rigidity
 
