@@ -1,0 +1,286 @@
+\subsection{The ordinary Wick phase is a single physical W6 potential:
+complex calibration and all-character trace
+approximation}
+
+Use the positive oriented position kernel of the actual odd,
+zero-characteristic \(U_N=e^{iN\tau A_N}M_N\), \(\tau=10^{-80}\), its
+physical classical map \(F=C_\tau L,\ L=(3,-4;-2,3)\), geometric root
+actions \(S_{d,X}\) including the genuine odd deck sign,
+\(w_{d,X}=|\det(I-DF_X^d)|^{-1/2}\), and
+\(C_{d,N}=e(3Nd/8)e^{-i\pi d/4}\) of d8239f9c/f0638529. Denote by
+\(\beta_{N,d,X}\) the \textbf{exact} W6 root coefficient (not its
+principal ground approximation),
+\(n_X\in G_d=\mathbb Z^2/(L^d-I)\mathbb Z^2\) its proper winding label,
+and \(\nu\) physical invariant area. There is a single real Hölder
+function \(v\) on the physical torus, explicitly specified by
+bi-infinite connected nearest-neighbor contractions below. Put
+\(\mu=\int v\,d\nu\) and \(S_dv(X)=\sum_{j=0}^{d-1}v(F^jX)\) (do not
+confuse this Birkhoff-sum notation with the orbit action \(S_{d,X}\)).
+For every fixed \(D>0\), uniformly in \(1\le d\le DN\), one has:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  With the directly computable \textbf{finite-cycle} coefficient
+  \(\Gamma_{d,X}\) of f0638529, the actual root satisfies \PhaseFitDisplay{\left|\frac{\beta_{N,d,X}}{C_{d,N}e(NS_{d,X})w_{d,X}\exp(\Gamma_{d,X}/N)}-1\right|
+   \le C_D\,d/N^2.}{(1)}
+\item
+  On \emph{every} periodic point, for every period including
+  repetitions, \PhaseFitDisplay{|\Gamma_{d,X}-iS_dv(X)|\le Cde^{-cd},\qquad
+   i S_dv(X)=\frac1{2\pi}\sum_{j<d}
+      \frac{\gamma_1(F^j X)}{\gamma_0(F^j X)} .}{(2)} Here \(\gamma_1\) is the actual coefficient of \(h\) in the exact
+  W6 ground scalar, \(h=(2\pi N)^{-1}\), not the odd transverse spectral
+  band, and \(\gamma_0>0\). Thus the finite W6 hierarchy's first phase
+  has the same periodic data as an explicit ordinary position-space
+  potential. In particular all these comparisons retain the imaginary
+  part, not just its zero real part. Replacing \(\Gamma_{d,X}\) in (1)
+  by \(iS_dv\) costs an additional \(Cde^{-cd}/N\). Equality in (2) is
+  for sums, not necessarily pointwise equality of the two
+  representatives.
+\item
+  At actual Heisenberg clocks \(aN\le d\le DN,\ a>0\), the entire
+  \textbf{character-indexed vector of complex physical traces} is
+  approximated, in normalized mean square over every compatible Bloch
+  return character, by the bare-geometric periodic orbit sum with a
+  \emph{single deterministic phase}, not a separate fitted phase for
+  each character: \PhaseFitDisplay{\frac1{|G_d|}\sum_{\chi\in\widehat G_d}
+   \left|T_{N,d}(\chi)-C_{d,N} e^{i\mu d/N}
+   \sum_{F^dX=X}\chi(n_X)e(NS_{d,X})w_{d,X}\right|^2
+      \le C_{a,D}\,d/N^2.}{(3)} \(T_{N,d}(1)=\operatorname{Tr}U_N^d\), but (3) does \textbf{not}
+  isolate that one coordinate. With the actual quasilocal
+  \(e^{iS_dv/N}\) inside the sum instead of its common phase the right
+  hand side is \(C_{a,D}d^2/N^4\). Neither result is obtained by taking
+  absolute values over an exponentially large orbit library. They give
+  the ordinary unheated per-character trace on all but a vanishing
+  fraction at any threshold larger than the respective RMS error. They
+  do not prove Sine\(_2\), the full zero-character residual, or equality
+  with the separately constructed 31-coordinate TRACE765 feedback.
+\end{enumerate}
+
+\subsubsection{The exact phase convention and
+reduction}
+
+Use the exact amplitude, odd trace and Gaussian cocycle in the original
+research-continuation sources: EA 491b1872 §§1--3,6--9, OT ec642c65
+§§4--9 and GC 96822adf §§1,4,7--10, together with the maintained
+conjugacy/character calibration 499e05e7 §§1--3. EA's quantum variable
+is \(h=1/(2\pi N)\) and its Hamilton time \(t_*=\tau/(2\pi)\); hence
+\(t_*/h=N\tau\), the plane shifts \(2\pi h\ell\) are the ordinary
+\(\ell/N\), and the midpoint is \(\ell/(2N)\). At the physical map its
+one-edge kernel is \PhaseFitDisplay{C_h e^{iF(Q,q)/h} B_h(Q,q),\qquad C_h=e^{i\pi/4}\sqrt N/2.}{} \(F(t_*)\) is exactly the same HJ solution as the ordinary position
+phase, by time conversion and the shared initial quadratic action. By EA
+(22)--(30) the amplitude and its first two \textbf{real \(h\)}
+derivatives are bounded in a fixed spatial complex tube, with
+\(B_0=2\sqrt{F_{Qq}}\) and \(\partial_hB_0\) imaginary on the real
+slice. Its Taylor expansion in \(1/N\), divided by two, has exactly the
+same \(a_0,a_1\) as f0638529: the factored initial amplitude is \(1/2\),
+and comparing the exact finite-shift transport coefficients gives the
+same two initial value problems. In particular the \(N^{-1}\) edge term
+is \((4\pi)^{-1}\partial_hB_0\), \emph{not} \(\frac12\partial_hB_0\).
+The \(O(N^{-2})\) remainder with the required finite spatial derivatives
+follows by the Cauchy bound in a smaller spatial tube. No analyticity in
+complex Planck parameter is assumed.
+
+OT (4.4),(7.8),(8.5) give separately, for each winding class, its actual
+full sector as a Gaussian-regulated full-cover integral of this kernel.
+The external plane-to-finite calibration is \(\zeta_N^d=e((3N-1)d/8)\);
+the one-edge \(e^{i\pi/4}\) inside \(C_h\) then makes the ordinary
+four-branch prefactor \(e(3N/8)\) per step. The Gaussian from the
+\textbf{negative} position Hessian gives back \(e^{-i\pi d/4}\). In the
+winding convention the remaining scalar is
+\((-1)^{n_qn_p}e(N\mathcal S_n)\) with
+\(\mathcal S_n=\sum F-n_p(q_0+n_q/2)\). In ordinary cyclic position
+lifts this is exactly \(e(NS_{d,X})\) by 499e05e7 §3 / OT (9.2)--(9.6);
+no independently adjustable phase per root or per twist is allowed.
+Subtract the constant and first edge jets: the linear pieces telescope
+against the boundary momentum term, exactly GC (1.1),(1.6). All the
+centered edge phases are therefore the same ones as in f0638529 on the
+whole real cover, including after analytic continuation to its fixed
+tube. An off-center Abel regulator gives the same integral by OT's
+kernel representation or the summable box argument of d8239f9c. The
+proof of f0638529 §§1--3 now applies verbatim with the \emph{exact
+amplitude}: it used the uniform expansion of the edge logarithm to
+degree \(N^{-1}\) with spatial control and \(O(N^{-2})\) remainder, not
+any higher coefficient of the selected parametrix. This proves (1); here
+\(\sum_X\beta=\operatorname{Tr}U_N^d\) is an identity without the
+parametrix trace remainder. Current priority is not an all-time
+stability-modulus estimate: GC (9.6) already gives that. It is the
+explicit finite-cycle \emph{complex} phase and its calibrated physical
+potential.
+
+\subsubsection{Connected contraction on the physical doubly infinite
+orbit}
+
+There is a useful equivalent unrectified expression for the unique
+coefficient (f0638529 (2)). Set \(C=-iB^{-1}/(2\pi)\), where \(B\) is
+the positive cyclic precision \(-\Phi''\). Write
+\(W_{a_1\ldots a_{2k}}(C)\) for the sum over all perfect matchings of
+the labels of the products of \(C_{a_i a_j}\). Put \(g=\sum g^e\) for
+the real log leading half-densities, \(T=\sum T^e\) and \(V=\sum V^e\)
+for the third/fourth centered phase derivatives, and
+\(u=\sum (a_1/a_0)^e\), where edge \(e\) joins dates \(e,e+1\). With all
+repeated inner indices summed the expression is \PhaseFitDisplay{u+\tfrac12(g_{ab}+g_a g_b)C_{ab}
+ +\tfrac{2\pi i}{24} V_{abcd} W_{abcd}(C)
+ +\tfrac{2\pi i}{6}g_a T_{bcd} W_{abcd}(C)
+ +\tfrac{(2\pi i)^2}{72}T_{abc}T_{def} W_{abcdef}(C).}{(4)} For fixed \(d,X\), expand at a straight \(45^\circ\) contour through
+orders \(N^{-1/2},N^{-1}\). The Gaussian has the stated bilinear
+covariance, and parity leaves exactly (4): in particular half the cubic
+square remains. This finite-dimensional Taylor calculation can be
+localized at fixed radius and radius \(N^{-2/5}\) as in d8239f9c, with
+constants allowed to depend on this fixed \(d\), giving coefficient
+equality by uniqueness with (1). For a Taylor remainder \(o_d(1/N)\) at
+this one step, expand one further order on an \(N^{-1/2}\log N\) core
+(the omitted Gaussian/clipped tail is \(O_d(N^{-\infty})\)); no
+dimensional uniformity of that coefficient identification is used.
+Alternatively the substitution \(u\mapsto u+q(u)\) in f0638529 gives (4)
+by centered Gaussian integration by parts. The potentially extensive
+products in (4) are connected: a single first derivative must connect to
+the opposite group, and two triples must have at least one cross
+pairing, despite their integral possibly having one or three such
+connections.
+
+On a bi-infinite genuine trajectory \(x_j=F^j x\), use the same local
+tensors in the plane position lifts; the centered jets and amplitude
+jets are deck invariant by GC (1.2)--(1.4) and EA. Take \(B_\infty\) the
+resulting tridiagonal matrix on \(\mathbb Z\). Uniform strict row
+diagonal dominance gives \(B_\infty=D(I-P)\), \(D\) the positive
+diagonal, \(P\) a nearest-neighbor matrix with
+\(\||P|\|_{\infty}\le\theta<1\). Both signs of time are allowed. The
+inverse \(\sum_{k\ge0}P^kD^{-1}\) has absolutely summable rows and
+columns; it is symmetric, and its row sums over paths of length at least
+\(K\) are \(O(\theta^K)\). Define \(iv(x)\) by (4) in infinite volume,
+anchoring the edge of the \textbf{first} local factor in each displayed
+term at edge 0, summing all other edge indices: in \(g_ag_b\) anchor the
+first \(g\); in \(gT\) anchor \(g\); in \(TT\) anchor the first \(T\).
+The constant single-edge \(u\) and single-edge derivative terms stay at
+0. Put \(C=-iB_\infty^{-1}/(2\pi)\). Every term is imaginary since each
+covariance contributes \(-i\) times a real matrix and the edge \(u\) is
+imaginary.
+
+These series converge absolutely with exponential locality. Each term
+has at most two edge vertices, finitely many local index choices at
+each, and at most three Green lines. If two vertices occur, one of the
+lines connects them and its absolute row sum bounds the unrestricted
+second-edge sum; all remaining Green entries have uniformly bounded
+suprema. Replacing one line by its path-length-\(\ge K\) tail costs
+\(O(\theta^K)\), even if it is the only connector, by the absolute
+row-tail estimate; if another line is the connector, use the tail sup.
+For the one-vertex terms the same bound follows immediately. With all
+paths shorter than \(K\), the expression uses only the orbit block
+within \(2K+5\) dates of the anchor. For a finite cyclic period \(d\)
+choose \(K=\lfloor d/10\rfloor-2\). The truncated neighborhoods lift to
+the genuine line without any ambiguity or wrap-around, so their anchored
+expressions are identical. The coincident-index cases \(d=1,2\), or
+small \(d\), are covered by increasing the fixed constant; in the finite
+formula derivatives there are genuinely added with their multiplicities.
+This yields \(|\Gamma-iS_dv|\le Cde^{-cd}\).
+
+For completeness \(v\) is Hölder \textbf{on phase space}, not just on a
+symbolic coding. All the finitely many one-edge coefficient tensors and
+nearest-neighbor matrix entries are smooth functions of the real
+physical base by EA/GC, with bounded first derivatives on the torus. The
+truncated expression varies by at most
+\(C e^{C K}\operatorname{dist}(x,y)\): each of its \(O(K)\) factors
+along a walk uses a date at distance at most \(2K+5\); the number of
+bounded-valence walks in any of the at most three lines is at most
+\(e^{C K}\), each product obeys the telescoping bound, and \(F^{\pm1}\)
+have bounded Lipschitz norm. Balancing this with \(C\theta^K\) gives a
+positive fixed Hölder exponent. No differentiability of a
+stable/unstable foliation is used.
+
+\subsubsection{Calibration with the true transverse W6 ground
+phase}
+
+For a fixed actual orbit (any period \(d\)), strip its calibrated odd
+action and global phase from its exact coefficient. GC
+(4.8),(5.11),(9.3)--(9.5) give the identity \PhaseFitDisplay{\lambda^{-d/2}\bigl(g_d(h)+R_d(\sqrt h)\bigr),\quad
+  g_d(h)=\prod_{j<d}\gamma_h(F^jX),\quad
+  w=\lambda^{-d/2}(g_d(0)+R_d(0)).}{} Here \(\gamma_h=\gamma_0+h\gamma_1+O(h^2)\),
+\(g_d(0)\ge(1-.0002)^d\), and its scalar expansion is even in
+\(\sqrt h\). The residual trace \(R_d\) is likewise even; GC (10.1)
+gives \(|R_d''(0)|\le C(1+d)^2(.174)^{d-2}\), while
+\(|R_d(0)|\le C(.174)^{d-1}\). Differentiating the normalized exact
+identity at \(h=0\) is justified separately at every fixed \(d\), or by
+uniqueness of the same first coefficient along the positive native
+sequence \(N=41^n\). Since \(N^{-1}=2\pi h\), (1) yields exactly \PhaseFitDisplay{2\pi\Gamma_{d,X}
+ =\frac{g_d(0)\sum_{j<d}\gamma_1(F^j X)/\gamma_0(F^j X)+R_d''(0)/2}
+        {g_d(0)+R_d(0)}.}{(5)} The denominator is positive and uniformly comparable to \(g_d(0)\) by
+(9.3)--(9.5), in fact the ratio is \(1/(1-\Lambda_d^{-1})\) for true
+unstable multiplier \(\Lambda_d\). Thus the difference from
+\(\sum\gamma_1/\gamma_0\) on the right is \(O((1+d)^2(.18)^d)\). Apply
+the resulting bound and the first assertion in (2) to clocks \(rd\) on
+the \emph{same} repeated true orbit. Divide by \(r\) and let
+\(r\to\infty\). Both genuine Birkhoff sums repeat exactly; all errors
+vanish, proving (2), without needing an \(N\)-uniform differentiation of
+a varying period. The single-step scalar graph has Hölder first
+coefficient: the zeroth order and its successive fixed Taylor jets are
+obtained by a uniformly contracting graph transform; the analytic base
+kernel jets through degree two from GC (7.1) have bounded first base
+derivatives in a smaller physical strip (differentiate under the same
+Gaussian domination as 3f4db4cf §2's spatial-strip estimates in the
+maintained Wiener-sector source). Induct the differentiated graph
+equations in the Hölder norm using
+\(.172\,\mathrm{Lip}(F^{-1})^\delta<1\) for a sufficiently small
+positive \(\delta\). Terms involving lower jets are already Hölder, with
+all scalar divisions away from zero.
+
+In particular \(iv-(2\pi)^{-1}\gamma_1/\gamma_0\) is a Hölder
+coboundary. Here is a direct proof that avoids assuming a smooth
+conjugacy. The map is Hölder conjugate by a bi-Hölder conjugacy to the
+mixing hyperbolic integral \(L\). A return within distance \(\epsilon\)
+in \(d\) steps is shadowed by a \(d\)-periodic orbit within
+\(C\epsilon^\delta(\vartheta^j+\vartheta^{d-j})\) at dates
+\(0\le j\le d\) for some \(\delta>0,\vartheta<1\): in the linear
+coordinates correct the initial lift by \(-(L^d-I)^{-1}\) applied to its
+small closing discrepancy, split into stable/unstable components, then
+use the two Hölder bounds for the conjugacy. The sum of any Hölder
+observable with zero periodic sums on this nearly closed segment is
+\(O(\epsilon^{\delta'})\). Define its transfer on a dense forward orbit
+by running partial sums from date zero. This last estimate gives a
+single Hölder bound between any two orbit points at small separation;
+compactness and a finite net give boundedness and continuous Hölder
+extension. Shifting that dense orbit by one then proves the coboundary
+identity everywhere. The conclusion concerns \textbf{this specific GC
+ground cocycle}.
+
+\subsubsection{Weighted full Bloch vector, without a zero-character
+inference}
+
+By the exact comb formula (499e05e7 §1),
+\(T_{N,d}(\chi)=\sum_X\chi(n_X)\beta_{N,d,X}\). Also
+\(w^2=\Lambda_d^{-1}(1-\Lambda_d^{-1})^{-2}\) with \(\Lambda_d\ge 5^d\);
+the full \(\sum_X w^2\) stays bounded. Here are the variance details
+needed to replace the actual Birkhoff phase by the single scalar. The
+potential \(p_0\) of the real ground modulus satisfies
+\(S_dp_0=-\log\Lambda_d\), its equilibrium measure on the physical torus
+is area, and its pressure is zero (weighted\_periodic\_equidistribution
+fcd2a0e6 and 4d0ab803 §1). For small real \(t\), the weighted periodic
+sums of \(p_0+t(v-\mu)\) are bounded by \(C\exp(Cdt^2)\), uniformly over
+all \(d\). Indeed on the fixed mixing Markov code the normalized
+transfer for \(p_0\) has simple isolated top eigenvalue with exponential
+Hölder gap. Multiplication by \(\exp[t(v-\mu)]\) after future-cohomology
+gives a locally analytic transfer family on a fixed Hölder space. The
+Riesz projection Neumann series keeps this eigenvalue simple and
+isolated; its logarithm is \(O(t^2)\), since its derivative is the
+equilibrium expectation of \(v-\mu\), zero. The same Gibbs
+distortion/periodic-cylinder bound as in 4d0ab803 §1 gives the asserted
+upper bounded partition relative to the leading eigenvalue, with uniform
+constants on that real neighborhood. The actual nonunique-code boundary
+has exponentially small \(p_0\)-weighted mass by fcd2a0e6 §§4--5; its
+penalty \(e^{d|t|\|v-\mu\|_\infty}\) is absorbed by taking a smaller
+fixed neighborhood. This argument requires no assertion of strict
+positive variance.
+
+At \(t=\pm d^{-1/2}\) (reduce the constant in \(t\) for finitely small
+\(d\)), using \(x^2\le C(e^x+e^{-x})\), it follows that \PhaseFitDisplay{\sum_X w_{d,X}^2\,[S_dv(X)-d\mu]^2\le Cd.}{(6)} In each true root component,
+\(|e^{iS_dv/N}-e^{id\mu/N}|\le |S_dv-d\mu|/N\). Use (1),(2),(6), the
+square mass bound, \(d\asymp N\), then the exact finite winding Parseval
+identity with no root-count multiplier. This proves (3) and the
+higher-accuracy version with the true local phase. In particular the
+geometric approximation also recovers the \emph{magnitude} of a typical
+characteristic trace without applying any phase. No multiplication of a
+typical-character error by the full character count is legitimate to
+deduce a single selected pin. For matched observables or grouped signed
+kernels a separate operator-norm or conditioning estimate is still
+required.

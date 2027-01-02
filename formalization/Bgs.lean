@@ -1868,3 +1868,8 @@ import Bgs.GenuinePowerSieveFinite
 import Bgs.CommonPowerCovarianceFinite
 import Bgs.ScopedAntiPulseFinite
 import Bgs.LiteralRawAntiExtinctionFinite
+import Bgs.GlobalClippedSaddleFinite
+import Bgs.QuadraticAllClockSaddleFinite
+import Bgs.HeisenbergExtensiveWickFinite
+import Bgs.ExactW6WickDensityFinite
+import Bgs.BlochVarianceRigidityFinite

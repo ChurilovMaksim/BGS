@@ -1,5 +1,17 @@
 # Claim ledger
 
+## 2027-01-02: independently reviewed literal odd saddle and Wick phase calibration chain
+
+**BGS-TRACE-2775 (proved at stated scope):** [Literal odd global clipped saddle unfolding and bounded-power parametrix](../mathematics/fixed-map/registration_trace_2775.md). Core eq(1)–(2) literal ordinary rooted odd saddle component and actual third-order parametrix operator error d≤c N^.2. Specific inverse calendar Eq(3), weighted readout and all unregistered downstream corollaries 226ed/0c3/0950/2a75 remain only in immutable raw, not admitted. No full Heisenberg signed trace approximation.
+
+**BGS-TRACE-2776 (proved at stated scope):** [Actual quadratic contour for odd rooted saddles through fixed fraction clocks](../mathematics/fixed-map/registration_trace_2776.md). Actual cubic-canceling quadratic contour and O(d/N) relative saddle errors up to c_*N; no full signed sum.
+
+**BGS-TRACE-2777 (proved at stated scope):** [Extensive computable odd Wick phase at each real Heisenberg saddle](../mathematics/fixed-map/registration_trace_2777.md). Pure imaginary directly computable extensive Wick phase |Gamma|≤Cd, relative O_D(d/N²) for every genuine unfolded rooted saddle through d≤DN, actual parametrix trace error separately; no componentwise-to-full-signed summation.
+
+**BGS-TRACE-2778 (proved at stated scope):** [Exact W6 Wick density and common-character Heisenberg trace calibration](../mathematics/fixed-map/registration_trace_2778.md). True winding amplitude and odd scalar calibration for all compatible characters. Gamma close to a real bi-infinite Wick Birkhoff cocycle; identification with actual W6 ground phase by repetitions. Mean-square all-character approximation, with no transfer to a single selected zero character.
+
+**BGS-TRACE-2779 (proved at stated scope):** [Bloch variance rigidity identifies feedback and canonical Wick trace energy](../mathematics/fixed-map/registration_trace_2779.md). Exact periodic identification of physical correction B2 and Wick cocycle using calibrated common-character variance, exponential error in finite Gamma, additive original zero-character tent-energy transfer O((log N)^-1/2), individual complex trace O(1/N) with B4 retained, scalar-refit strictly positive variance. Full Wick interference not evaluated; no native BGS/Half/J2.
+
 ## 2027-01-02: independently reviewed literal paired anti-root trace extinction
 
 **BGS-TRACE-2773 (proved at stated scope):** [Unconditional literal paired anti-root pulse normal form and closing-swap comparison](../mathematics/fixed-map/registration_trace_2773.md). True opposite-fibre paired holonomy pulse product with retained endpoint decks and exact swap trace; any fixed compact proportional band, sufficiently long logarithmic separation and polynomial label radius. Reconstructed unconditional comparison only; original four-leg gap premise G and its conditional estimates are not established.

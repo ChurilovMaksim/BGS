@@ -1,0 +1,279 @@
+\subsection{A Heisenberg variance-rigidity principle identifies the two
+physical feedback phases and recovers the original canonical energy with
+finite Wick
+data}
+
+Keep the physical ordinary packet orientation, odd \(N=41^n\),
+\(\tau=10^{-80}\), rooted winding group and exactly calibrated scalar in
+7b8de371. Let \(B_{2,d,X}\) be the actual purely imaginary cyclic
+feedback of the finite 31-coordinate lift TRACE765, and \(B_{4,d,X}\)
+the second feedback of the higher lift TRACE1539 (904daba8 (10)). Write
+\(\Gamma_{d,X}\) for the \emph{finite, ordinary, position-space} Wick
+contraction in f0638529 (2) or 7b8de371 (4), and \(v\) for the real
+bi-infinite Wick potential there. Then for \textbf{every} true periodic
+root \(X\) and every \(d\), including arbitrary repetitions, \PhaseFitDisplay{\boxed{\quad B_{2,d,X}= i S_d v(X)
+   =\frac{1}{2\pi}\sum_{j<d}\frac{\gamma_1(F^jX)}{\gamma_0(F^jX)},\qquad
+   |\Gamma_{d,X}-B_{2,d,X}|\le C(1+d)^2(.18)^d .\quad}}{(1)} The two first phases are Hölder-cohomologous, not asserted to agree
+pointwise in their different gauges. Neither differentiating an
+approximate band norm at changing period nor dividing a small absolute
+Fourier error by one exponentially small orbit weight would prove this
+identity.
+
+Put
+\(Z^{\rm Wick}_d=\sum_X C_{d,N}e(NS_{d,X})\, w_{d,X}e^{\Gamma_{d,X}/N}\).
+Its only inputs are the ordinary classical roots, actions, one-edge
+transport jets and cyclic Hessian inverse; there is \textbf{no vertical
+extension, contour-kernel graph or fitted constant} in this sum. For the
+original squared tent \(w_{\rm tent}(u)=16(1-4|u-\tfrac32|)_+^2\) one
+has the direct, zero-character, fixed-coupling, additive estimate \PhaseFitDisplay{\left|\mathcal V_N(U_N)-
+   \frac1{N^2}\sum_d w_{\rm tent}(d/N)|Z^{\rm Wick}_d|^2\right|
+       \le C(\log N)^{-1/2}.}{(2)} In particular a value (or nonconvergence) of either side's tested
+sequence is equivalent to one for the other. The full interference in
+\(Z_d^{\rm Wick}\) is \textbf{not} evaluated here. With the actual
+TRACE1539 \(B_4\) retained there is even an individual unnormalized
+complex trace estimate, uniform in every compatible characteristic
+\(\chi\) and every clock on the fixed proportional native window: \PhaseFitDisplay{\left|T_{N,d}(\chi)-
+ \sum_X\chi(n_X) C_{d,N}e(NS_{d,X})\,w_{d,X}
+                    \exp(\Gamma_{d,X}/N+B_{4,d,X}/N^2)\right|\le C/N .}{(3)} Equation (3) includes the exact physical unmarked \(\chi=1\) at each
+such date. Equation (2), unlike (3), requires \textbf{no} \(B_4\) in its
+final expression. This does not turn the componentwise \(O(d/N^2)\)
+saddle remainders into a valid triangle bound by themselves.
+
+Finally the scalar-refit version of 7b8de371 (3) is sharp. If
+\(G_{d,N}(\chi)=\sum_X\chi(n_X) C_{d,N}e(NS_{d,X})w_{d,X}\), then on the
+same proportional window \PhaseFitDisplay{\frac{N^2}{d}\inf_{|\lambda|=1}
+       \mathbb E_{\chi}\,|T_{N,d}(\chi)-\lambda G_{d,N}(\chi)|^2
+       \longrightarrow \sigma_v^2>0 .}{(4)} The strictly positive thermodynamic variance is for physical area.
+Its positivity at the fixed literal parameter is an analytic consequence
+of (1) and the independently established true finite-lift fixed-point
+separation, not a numerically guessed nonzero variance. The optimal
+error pertains to a \textbf{common scalar on the full vector of
+characters}, not to an optimally selected unit phase at a single
+\(\chi\).
+
+\subsubsection{1. Aligning the two true winding
+transforms}
+
+The comparison needs \textbf{complex} transforms on the same rooted
+group, not two moduli or two unrelated choices of fibre phases. We
+detail this point. Use \(\sigma(x,y)=x\cdot Jy\), \(J(q,p)=(p,-q)\),
+\(L=(3,-4;-2,3)\), and \(B=L^{-T}\). The physical plane operator step
+and its odd scalar are OT ec642c65 §§2,4,5, EA 491b1872. Its comb with
+\(R_n=e(\theta\cdot n)\) carries the physical output of the
+corresponding plate; the characteristic moves by \(B\). The W6 transform
+in 499e05e7 §1 is \(\chi_\theta(n)=e(\theta\cdot n)\) at an invariant
+\(\theta=B^d\theta\bmod1\).
+
+In the flat-section convention for TRACE765/1527,
+\(u(x+n)=g_n(x)e(\xi\cdot n)u(x)\),
+\(g_n(x)=(-1)^{N n_qn_p}e^{-i\pi N\sigma(n,x)}\). Its pure guiding
+translation is \(G_z u(x)=e^{-i\pi N\sigma(x,z)}u(x+z)\). For \(z=n\) it
+acts by \((-1)^{Nn_qn_p}e(\xi\cdot n)\). In the ordinary Schrödinger
+factor \(G_z=e((-NJz)\cdot X_0)\) is the OT Weyl translation
+\(\mathcal T_{-z}\): its position shift is \(+z_q\), and its midpoint
+phase has momentum \(-z_p\). Thus the signed lattice \(R_n\) in the
+guiding factor has \(\theta=-\xi\). The characteristic multiplier of the
+corrected graph in 80e31c03 (2), at \(k=v_{\rm displacement}=0\), is
+\(e(-(B^d\xi)\cdot n)=\chi_\theta(n)\). Its winding is literally
+\(F^d x=x+n\) on the same lift, not a bare relabeling on a quotient.
+
+There is also a single plane calibration across characteristics. One can
+perform the guiding/transverse split of TRACE765 §B first on
+\(L^2(\mathbb R^2,dq\,dp)\), without imposing any lattice relation:
+multiplication by \(e^{i\pi N qp}\), continuous Fourier transform in
+\(q\), and the linear shear of the remaining real \(p\) yield an
+ordinary guiding Schrödinger pair for \(X_0=x-Z\) and a commuting
+ordinary transverse pair for \(Z=-i\hbar J\nabla\) with opposite
+commutator. More explicitly after the gauge and Fourier transform in
+\(q\) with frequency \(s\), put \(r=s/N,\ t=p-r\): the transverse pair,
+before fixed linear adaptation, is \((-i\hbar\partial_t,t)\); the
+guiding pair is unitarily the ordinary positive-commutator Schrödinger
+pair on the other real coordinate (or Fourier-transform that coordinate
+as in §B). This is a joint irreducible two-pair system since each
+continuous Schrödinger Weyl family is irreducible on its own factor. The
+connection-preserving bare linear lift intertwines both systems with
+\(L\). Thus it is a single tensor of the plane guiding metaplectic map
+and the fixed transverse metaplectic map, up to one scalar
+\textbf{before} the comb is imposed. Restriction to its signed-lattice
+characteristics cannot create a new relative metaplectic scalar on a
+closed characteristic cycle: any change of local bases cancels between
+neighboring maps. The guiding one-step factor is the same
+\(\zeta_N\mu_L\) as OT, since its calibration at zero is \(M_N\). The
+real kick in every such guiding factor is exactly the same finite
+ordinary \(K_{\xi,\tau}\), by the midpoint Fourier shifts. This
+identifies the actual \(T_{N,d}(\chi)\) on the right of TRACE1539 (11),
+\(k=0\), with the unmodified physical characteristic trace in 7b8de371,
+in the same Fourier convention. It is not a statement that the full
+prequantum transfer equals the physical operator.
+
+For completeness the remaining geometric scalar on the \textbf{left} of
+that graph formula can be checked without any phase inference from
+moduli. Along the real Hamiltonian characteristic, the prequantum
+multiplier from generator \(iNg-\nabla_X\) is the exponential of
+\(iN\int(g\,ds-\pi(q\,dp-p\,dq))\) in physical kick time \(s\). The real
+HJ action along this characteristic is \(\int(p\,dq+g\,ds/(2\pi))\). The
+bare quadratic generator has \(F_0=(QP-qp)/2\) on its linear graph. Thus
+the product of bare and kick factors is \(e(N[\sum F-\Delta(qp)/2])\)
+times the common bare step scalar to power \(d\). Reducing the terminal
+lift \(x+n\) by \(g_n(x)^{-1}\) gives
+\((-1)^{n_qn_p}e(N[\sum F-n_p(q_0+n_q/2)])\), exactly the root action of
+OT (8.5),(9.3), i.e.~\(e(NS_{d,X})\) in the four-branch convention. This
+derivation in particular retains the odd half winding; there is no
+\(\tau\)-dependent scalar because both generators include the identical
+constant Fourier mode.
+
+The only common step calibration left in this calculation is the bare
+scalar \(C_{1,N}=e((3N-1)/8)\). One way to audit it explicitly is in the
+bare system just identified. At zero kick all vertical/packet maps are
+the same fixed maps at every site and independent of the root/fibre; the
+vacuum factors exactly with its guiding metaplectic matrix. For fixed
+\(N\) its full bare trace is \((1+o(1))T^{\rm bare}_{N,d}(\chi)\) as
+\(d\to\infty\): the common complementary transverse and vertical map has
+exponentially decaying powers, is compact trace class after a step
+(TRACE765 §§D,F), and the rank-one vacuum has eigenvalue 1. Its genuine
+bare graph trace differs from the common bare step scalar to the
+\(d\)-th power times the action/stability sum only by the
+\textbf{multiplicative} \(1+O(.2^d)\) from TRACE765 §G: here \emph{all}
+bare vertical determinants and unstable multipliers are identical at
+every root. The scalar is therefore determined by comparison with the
+exact OT bare Gaussian sectors, which have scalar \(C_{1,N}^d\). At each
+\(d\) at least one such characteristic trace is nonzero, by finite
+Parseval and the positive geometric weights, so it can be canceled in
+this exact common-factor comparison without any estimate of the size of
+one twist. The quotient of the two unit scalars to the \(d\)-th power
+tends to 1 at successive integers \(d\), forcing their equality at this
+fixed \(N\). This bare check has no uniform-\(N\) differentiation or
+restriction \(d\sim N\): it uses the exact factorized bare linear power
+and graph trace. All group, scalar and source conventions are now
+identical.
+
+\subsubsection{2. A threshold below which thermodynamic variance enforces
+exact equality on all periodic
+orbits}
+
+Let \(b\) be the real one-step TRACE765 feedback integral divided by
+\(i\), evaluated on the genuine forward attracting real graph of its
+vertical lift. This defines a single bounded Hölder potential on the
+base. Indeed the vertical bare step and physical kick contract its small
+invariant polyball by \(<.2\); the coefficient functions have bounded
+base derivatives there. The backward iterates of the fixed \(F\) have
+exponential Lipschitz bound, and balancing exponential truncation in
+vertical history against those bounds gives a positive Hölder exponent.
+Equivalently use \(.2\,\mathrm{Lip}(F^{-1})^\delta<1\). On a true
+periodic base the global graph is exactly its unique cyclic graph by
+contraction, so \(B_{2,d,X}=iS_db(X)\) identically. Reality is TRACE765
+§J. The fourth term of the higher lift only requires
+\(|B_{4,d,X}|\le Cd\) from TRACE1539; we do not need its orientation,
+reality or equality with any \(N^{-2}\) ordinary Wick coefficient.
+
+For every \(\chi\), the \(k=0\) term of the \textbf{unnormalized}
+squared sum (11) in 904daba8 gives
+\(|\widehat c^\sharp_0(\chi)-T_{N,d}(\chi)|\le C/N\). Average its square
+over the whole character group. Exact mean-normalized Parseval and §1
+identify the resulting winding coefficients as the differences between
+the true \(\beta_X\) and \PhaseFitDisplay{C_{d,N}e(NS_{d,X})w_X\exp\{iS_db(X)/N+B_{4,d,X}/N^2\}.}{} The \(\ell^2\) norm of deleting the final term \(B_4/N^2\) on this
+proportional window is \(O(d/N^2)=O(N^{-1})\) since \(\sum w_X^2=O(1)\).
+Also 7b8de371 (1),(2) bounds the distance from the true \(\beta\) to
+\(C_{d,N}e(NS_{d,X})w_X e^{iS_dv/N}\) by \(O(N^{-1})\) in that same
+norm. Hence for \(f=v-b\), \PhaseFitDisplay{\sum_X w_X^2\big|e^{i S_df(X)/N}-1\big|^2\le C/N^2 .}{(5)} This controls neither individual rare orbits nor the unweighted
+maximum directly. Its crucial feature is that it is of strictly smaller
+order than the natural variance scale \(d/N^2\).
+
+Here are details of the rigidity implication including the potential
+phase alias. Normalize the geometric squared weights by
+\(M_d=\sum_X w_X^2=1+O(e^{-c d})\), which follows from
+\(w_X^2=\Lambda_d^{-1}(1-\Lambda_d^{-1})^{-2}\) and 4d0ab803 §1 at
+\(h=0\). For any fixed real Hölder \(f\), with \(X\) drawn from this
+law, put \(Y=S_df(X)\). The characteristic partition on a fixed complex
+disk near zero satisfies \PhaseFitDisplay{\frac1d\operatorname{Var}(Y)\longrightarrow \sigma_f^2,\qquad
+ \mathbb E|Y-\mathbb E Y|^3=O(d^{3/2}),\qquad
+ \mathbb E Y=d\mu_f+O(1),\quad \mu_f=\int f\,d\nu .}{} For explicit inputs use the actual weighted-periodic coding fcd2a0e6
+and its complex analytic representative-cylinder proof, as applied in
+c1dd4a92 (6); with \(p_0+zf\) the same proof gives normalized partition
+\(e^{d[P(p_0+zf)-P(p_0)]}+O(e^{-cd})\) on a sufficiently small fixed
+disk (uniform analytic error at the unperturbed scale). The proof uses a
+spectral gap on the one-sided Hölder space, exponential real distortion
+at \(z=0\), and dominance of the exceptional boundary by its
+exponentially small unperturbed weights times \(e^{d|z|\|f\|_\infty}\).
+This justifies two derivatives at zero by Cauchy and gives
+\(\sigma_f^2=\partial_z^2 P(p_0+zf)|_{0}\); the replacement
+\(\Lambda_d^{-1}\to w_X^2\) is exponentially small with any fixed
+polynomial factor. Alternatively the third moment bound follows already
+from the real partition at \(\pm c/\sqrt d\), as in 7b8de371 (6), and
+bounded centering. Both facts also hold for any fixed Hölder observable
+used below.
+
+Taylor's bound \(|e^{iu}-1-iu+u^2/2|\le |u|^3/6\) for real \(u\) now
+shows \PhaseFitDisplay{\frac{N^2}{d}\inf_{|\lambda|=1}\mathbb E
+     |e^{iY/N}-\lambda|^2
+ =\frac{2N^2}{d}(1-|\mathbb E e^{i(Y-\mathbb EY)/N}|)
+       \longrightarrow \sigma_f^2 .}{(6)} Indeed the linear centered term vanishes, and the scaled cubic error
+is \(O(\sqrt d/N)\to0\). This limit and (5) imply \(\sigma_f^2=0\),
+\textbf{before any unwrapping of individual phases}. The zero-variance
+criterion for a mixing Hölder Gibbs transfer makes \(f-\mu_f\) a
+coboundary. For example on the one-sided mixing shift normalize the
+transfer \(L1=1\); after taking a future-cohomologous representative
+\(f_+\) centered at zero, \(\sum_{j\ge1}L^j f_+=h\) converges in Hölder
+norm. Then \(g=f_++h-h\circ s\) obeys \(Lg=0\), by the normalized
+pullout property. Its distinct forward shifts are orthogonal under the
+equilibrium law, so its asymptotic variance is \(\int g^2\); the bounded
+coboundary does not change it. If this vanishes, continuity and full
+support give \(g=0\) everywhere. Thus all symbolic periodic sums vanish
+after centering. Every physical periodic point has a periodic lift of
+some multiple of its period (a shift power on its nonempty uniformly
+finite fibre has a periodic cycle), yielding the same periodic
+conclusion on \textbf{every} physical orbit, not just almost every root.
+The dense-orbit closing argument of 7b8de371 gives a Hölder transfer on
+the physical torus itself.
+
+Consequently \(S_df=d\mu_f\) on every root. Equation (5) now forces
+\(e^{is\mu_f}=1\) for every \(s\) in the interior of the allowed
+proportional interval: take integers \(d_N/N\to s\) on \(N=41^n\). An
+interval cannot be contained in the periods of a nonzero frequency.
+Hence \(\mu_f=0\). This proves the first equality of (1); 7b8de371
+supplies the second. Its exact residual derivative formula (5), using
+\(.174/(1-.0002)<.18\), gives the \emph{numerical} exponential rate in
+(1). A generic unquantified exponential modulus of dependence of the
+bi-infinite Wick potential would not suffice in the next step.
+
+\subsubsection{3. Absolute erasure of the feedback discrepancy even in the
+full signed
+trace}
+
+There are fewer than \(\lambda^d\) roots and their unstable multipliers
+are at least \(5^d\); thus \(\sum_Xw_X\le C(\lambda/\sqrt5)^d\), not a
+constant. Nevertheless \(.18\,\lambda/\sqrt5<.47\). The replacement
+\(B_2\mapsto\Gamma\) in the sum of \emph{all} roots therefore costs at
+most \PhaseFitDisplay{C(1+d)^2 N^{-1}(.47)^d}{} in absolute complex trace, with arbitrary characteristic factor; the
+same holds with the extra \(e^{B_4/N^2}\) on \(d\asymp N\). This uses
+the trace-class damped residual's uniform derivative rate and the newly
+proved exact periodic equivalence, not the mere \(O(N^{-1})\) orbital
+error of an ordinary one-term expansion. Apply the original uniform
+TRACE1539 (11) at \(k=0\) to get (3). For (2) apply the already proved
+actual fixed \(\chi=1\) squared-tent comparison of TRACE765 §§H,K to its
+sum with \(B_2\). The replacement just obtained is exponentially small
+even after squaring and summing: either use that the original
+\(B_2\)-sum on this window is \(O(N)\) by its physical trace comparison,
+or use Cauchy--Schwarz and its proven weighted \(\ell^2\) bound. This
+proves (2). The absolute error in (3) is new as an expression with the
+\emph{ordinary} explicit finite \(\Gamma\); the \(1/N\) for the previous
+high-lift representation and the additive energy for the previous
+31-variable sums are credited to their original proofs.
+
+For (4), the root-vector error in replacing \(\beta\) by the true
+geometry times \(e^{iS_dv/N}\) is \(O(d/N^2)\) in \(\ell^2\). After
+multiplying by \(N/\sqrt d\) this goes to zero, uniformly in the
+optimizing scalar; thus it does not change the limiting optimal RMS. Use
+Parseval, \(M_d\to1\), and (6) for \(f=v\). Finally §I of 04603021
+evaluated the \emph{finite-lift} sums at the two true equilibria
+\((0,0)\), \((1/2,0)\) with an explicit \(3\cdot10^{37}\tau^2\) error at
+each and \(|B_{2,1,(0,0)}-B_{2,1,(1/2,0)}|>9000\tau\). By (1) this is
+now also a genuine period-one difference of \(iv\) and of the exact GC
+phase jet divided by \(2\pi\). Thus \(v\) is not cohomologous to a
+constant and the same zero-variance criterion gives \(\sigma_v^2>0\).
+The variance can be extremely small, and (4) makes no numerical onset
+assertion. The known first physical linear-response harmonic on the
+finite lift, and prior local-jet calculations, are not new here; the
+identification of the actual periodic phases, the signed aggregate
+substitution with an adequate .18 rate, and the sharp optimal
+approximation of all compatible returns are the conclusions.
