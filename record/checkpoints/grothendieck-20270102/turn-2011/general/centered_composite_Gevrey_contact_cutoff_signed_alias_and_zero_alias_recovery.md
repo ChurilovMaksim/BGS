@@ -1,0 +1,54 @@
+# Composite centered Gevrey contact cutoff: signed aliases and zero-alias recovery
+
+This is a conditional extension of Cross 8871df48a37c364ebbf989961d68c6c2046b860ddf8f272a170aae227cc7ceb4 to the actual shape of the contact guard in root 96b6ccab68601c1d06cbe29679268cfa53d59e48777f4e71918f86a8ec00b031 after exact joined-target relabeling. It closes the cutoff mismatch as an analytic theorem, not the actual amplitude/history premises. In particular g(w(Z,u)) is NOT replaced by a fictional fixed Fourier character in the target variables.
+
+## 1. Input and closer-to-analytic Gevrey exponent
+
+Use the centered S, leading contact phase phi, and genuine relative amplitude F_N=a_N exp(iNS)c^T of 8871df48 on its fixed complex chart, with T comparable to L=N^(1-a'), 0<a'<a, ordinary Wiener weight rho=N^-a, fixed strip and localized-date norms as there. In particular its fundamental bound on the smaller fixed complex u chart is
+    ||F_N(x+iy)||_rho ≤ N^C exp(C log²N)
+                         exp(-c L |x|²+C L|y|²+C N|y|(|x|+|y|)),
+with genuine fixed-complex-neighborhood pointwise bound exp(CN). Suppose the actual complete target reindexing has the affine quantized alias anchor and signed functional of that source. Let w(X,u) be the actual small joining displacement, real on real variables, analytic on the same fixed complex chart and fixed date strip, with localized date tail ||w−P_R w||≤C e^-cR, uniformly there. Its centered identity w(X,0)=0 holds in the actual analytic representation, and derivative is uniformly bounded and locally invertible, giving the real fixed-chart support margins and ||w(X,u)||≤C|u|. These are precisely the centered actual analytic geometric conditions which must be supplied by the true target inverse branch; no analytic property of an arbitrary discontinuous selector is assumed.
+
+Take a compact real periodic plateau g_r on the seam torus, equal one in |w|≤r and zero outside |w|<2r, with r fixed sufficiently small or a fixed logarithmic shrink. Unlike choosing a fixed s_g=6/5 independently of a, choose
+    s_g=1+kappa,  0<kappa<min(a/10,1/20),   K=1+2kappa.
+Then K/s_g>1, K(1−1/s_g)<a, and (1+b)/s_g>1 with b=1/4. The standard explicit Gevrey bump exp(-1/t^(1/kappa)) on t>0 gives fixed order s_g by the Cauchy/optimization proof of 8871df48, using an integer reciprocal exponent if desired. Its Fourier decay is
+    |g_hat(l)|≤polylog(N) C exp(-c(r|l|)^(1/s_g)).
+Truncation g^tr at |l|≤N^K discards real uniform tail exp(-N^(K/s_g-o(1))), beating the actual unsigned rooted entropy exp(CN) on the compact clock corridor. For every fixed C0, the retained coefficients satisfy
+    Σ_(|l|≤N^K) |g_hat(l)| exp(C0 rho |l|) ≤ polylog(N),
+with any fixed degree of |l| allowed at polynomial-log cost, since rho N^(K(1−1/s_g))=o(r^(1/s_g)). A reserved fraction of the original Gevrey decay remains for estimates of large retained l. This is a finite truncate-and-discard argument; the full infinite Gevrey Fourier series does not have positive exponential weighted norm.
+
+## 2. Analytic nonlinear cutoff characters
+
+At fixed complex u=x+iy in the common chart, split the actual relative w into its finite core w_R plus tail, R=C1 log N. The core imaginary variation on |Im X|≤2rho satisfies
+    |Im w_R(X,x+iy)|≤C(rho+|y|),
+by real symmetry, fixed-strip first moment and analytic u derivative bounds; the tail has ordinary norm ≤C exp(-cR). Thus for each retained l,
+    ||e(l·w(X,x+iy))||_rho ≤ exp(C log²N+C |l|(rho+|y|)).
+Indeed the finite core Fourier contour shifts cost exp(C log²N), and the exact tail exponential has norm at most exp(C |l| e^-cR), bounded by taking C1 large relative to K. This argument uses the actual nonlinear w, not a pure external seam character in the target family. In particular on real u, after weighting by retained g_hat(l), its ordinary norm is harmless apart from exp(C log²N).
+
+## 3. Moderate and large aliases
+
+By actual support margin, the original zero-extended lattice cutoff in each target fibre is integrated over a fixed real centered box D_out inside the valid chart. For moderate nonzero aliases 1≤|n|≤N^b expand g^tr(w) there. The error between original g and g^tr on this real domain is uniformly exp(-N^(K/s_g-o1)) times the actual real integrand bound, hence harmless even against unsigned root mass and the polynomial alias count. The alias phase exp(-2pi i N n·xi_*(Z)) alone is a true external integer character of the two seam coordinates; no l character is asserted external after composition. Its expense is exp(C sqrt(N)|n|)≤exp(C N^3/4).
+
+The exterior ring of a smaller fixed centered box gives relative signed norm exp(-cL+O(log²N)) by the product of §2 on real u and the fundamental Gaussian bound. The retained Gevrey weights absorb rho |l|, and the alias external expense is beaten by L≍N^(1-a') with a'<1/8.
+
+For the central box split l into |l|≥c0 N|n| and the complement, c0 small fixed. For the former no contour is required: the reserved Gevrey decay exp(-c(rN|n|)^(1/s_g)) beats the external exp(C sqrt(N)|n|) uniformly for moderate n, using (1+b)/s_g>1/2+b with strict polynomial margin.
+
+For |l|<c0 N|n| translate the central u box by -i t n/|n|, t fixed small. The analytic product F_N e(l·w) has imaginary growth C N t(|x|+t)+CLt²+C|l|t. Choose the fixed box radius, t and c0 so that this uses only a strict fraction of the Fourier alias damping 2pi N|n|t. All side integrals of the translated box are retained as in Banach Stokes: on each side face |x|≥r0 fixed, so the real Gaussian costs exp(-cLr0²) and the imaginary-direction exponent is nonincreasing outward. The horizontal translated face gives exp(-c N|n|). The retained rho-l expansion weights have already been absorbed. Summing these actual signed moderate aliases is arbitrary inverse-power small.
+
+For large |n|>N^b revert to the ORIGINAL compact composite g_r(w(X,u)) on each actual real fibre. The support margin is uniform, and composition with the bounded analytic w is Gevrey of order s_g with rescaling constants polylog(N). For clarity, in a real unit derivative direction the analytic w Taylor coefficients through order m are bounded by C^m, while the Gevrey Taylor coefficients of g_r of degree k are bounded by (C/r)^k (k!)^(s_g−1). Composition by the finite-dimensional Faà di Bruno coefficient formula is bounded by (C'/r)^m (m!)^(s_g−1) times a fixed exponential count of compositions (k≤m); multiply by m! for the derivative. This proves the claimed all-order bound directly. Leibniz with the genuine analytic F_N pointwise exp(CN) gives
+    ||D_e^m [g_r(w)F_N]||_1 ≤ exp(CN)(polylog(N))^(m+1)(m!)^s_g.
+True zero extension has no boundary terms because of the uniform support margin. Optimize nonstationary integration by parts over m to obtain exp(CN-c (N|n|)^(1/s_g)/polylog(N)). Its large-alias shell sum is exp(-N^((1+b)/s_g-o1)), beating the unsigned root entropy since (1+b)/s_g>1. Thus all nonzero aliases are deleted in the same actual signed normalization. Fixed Gevrey seam chart masks are still handled by their separate true external Fourier expansion as in 8871df48.
+
+## 4. Remove the composite cutoff in the zero alias, in the signed norm
+
+We must not infer the result from a small real pointwise exterior. For the zero alias first discard g−g^tr by its strong uniform real exponential as above. Claim that on a uniform inner region |u|≤c_* r, the full ordinary joint norm ||g^tr(w(X,u))−1||_rho is smaller than every prescribed exp(-B0 log² N), up to a change in fixed constants. Here c_* is small enough that the real w is strictly inside the plateau, with margin comparable to r. The same holds for the real core w_R, by its tiny tail.
+
+Proof of the claim: at every real w0 in the smaller plateau, g_r≡1 on a neighborhood, so all Taylor coefficients of g^tr−1 through degree M=ceil(B1 log² N) are just the derivatives of the discarded Fourier tail. They are uniformly exp(-N^(K/s_g-o1)), since the additional |l|^M factor is negligible against that Fourier exponent. On a complex w strip of width any fixed multiple of rho the truncated polynomial has uniform polylog bound by §1. Complex increments of size C rho from such real w0 therefore admit a Taylor polynomial through M plus a remainder bounded by polylog(N) exp(-c M), by Cauchy on a larger fixed multiple of rho and a fixed ratio less than one for the Taylor radius. This proves superpolynomial smallness on the complex core |Im X|≤2rho, and also on an additional w-parameter ball of radius c rho about each such core value, taking larger fixed strip multiples in the preceding estimate.
+
+Do NOT drop the distant-date tail merely by multiplying its polynomial smallness by the core entropy. Expand the analytic function g^tr(w_R+w_tail)−1 at w_R in that additional w-parameter ball. Its finite-dimensional multilinear Taylor norm there is bounded by exp(-cM)(C/rho)^j (polarization or componentwise Cauchy). The coefficient functions on the finite core pay exp(C log² N) by the same vector Fourier contour shift. The full tail has ||w_tail||_rho≪rho; increase C1 so the ratio including C is <1/2. Summing all Taylor terms geometrically proves the claimed full ordinary norm exp(-cM+C log² N). Choose B1 large enough to beat any prescribed B0. This is the localized Banach-algebra step essential to the conclusion.
+
+On the inner region this estimate times the actual F_N norm makes the zero-alias cutoff difference negligible in signed norm. On the complement in D_out, |u|≥c_*r, the fundamental relative Gaussian bound gives exp(-c L r²+O(log²N)); the g^tr composite ordinary norm follows from §2 and the weighted coefficient sum, so this is negligible in signed norm as well. Hence, after the exact signed transfer, one may replace the composite cutoff in the zero alias by the constant one on the fixed valid integration cube, with arbitrary inverse-power error. Any other fixed smaller centered cube differs only by a further Gaussian-damped exterior ring. The centered continuum theorem43e5ceca is now applicable to the zero alias, provided its actual phase/amplitude E-valued hypotheses hold.
+
+## 5. Scope
+
+This proof requires the genuine actual centered analytic w, uniform chart support, the localized fixed-strip and centered phase assumptions, actual relative amplitude hypotheses, calibrated affine alias anchor, corrected coefficient signed marked-word estimate, and the stated absolute entropy bound. In particular one may combine it with the factored finite guard strengths of the fixed-divergence stationary proof, uniformly for T/L in a fixed compact positive interval. It does not supply these actual analytic phase or history inputs. No arbitrary nonanalytic masks, literal W6 ratio removal, or exceptional scalar equality is inferred. It closes the specific composite Gevrey cutoff technical mismatch within the conditional stationary-transfer chain.
