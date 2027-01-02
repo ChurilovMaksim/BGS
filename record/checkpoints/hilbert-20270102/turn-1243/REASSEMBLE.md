@@ -1,0 +1,3 @@
+# Exact 80-result ZIP in two parts
+
+Each part has 6,632,090 bytes. Concatenate part-00 then part-01, e.g. `cat jan2-provisional-80.zip.part-00 jan2-provisional-80.zip.part-01 > jan2-provisional-80.zip`. Full file: 13,264,180 bytes; SHA256 1be0414761d52fc0c604cc7ef0c2580506a831283d7c102b0deac42a2a785441. Part 00 SHA256 3120bea7faa1c79fae61ffa504392c921ef03a0810162862da43afe422ee4ca6; part 01 SHA256 7274f5ec7e31e288808e5e9105613acf122af66775b55cf3325e85c180af8997. Concatenation locally verified before upload; individual Git blob shas verified. 234 pages, 64 Lean modules, 675 files. The full-text MD/manifest and ID-free queue are in parent 76765257.
