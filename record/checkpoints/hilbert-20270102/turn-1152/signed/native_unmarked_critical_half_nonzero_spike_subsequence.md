@@ -1,0 +1,71 @@
+# The full unmarked critical half sector is genuinely nonzero on an explicit infinite native subsequence
+
+Write U_m(t) for the actual *once-counted union* of one or more genuine maximal mutual runs of length ceil(m/2), between **distinct primitive geometries**, in the zero-characteristic signed pair at coupling t. No radical exclusion is imposed in this note (the known smallness of the optional exclusions at the literal coupling does not preserve exact nonzero). The geometric masks use the fixed bare labels and their true hard projected displacements, so are the very same finite subsets at zero and at the literal coupling. Set λ=3+2√2. For every sufficiently large fixed integer B choose integers
+
+    d_j = 5·41^j,       n_j = floor((d_j−B)/(2 log_λ 41)),       N_j = 41^{n_j}.
+
+For all sufficiently large j, SIMULTANEOUSLY at every canonical band clock, the bare comparator satisfies
+
+    −C_B (m²/N_j²)(log N_j)² ≤ Re U_m(0)
+                              ≤ −c_B (m²/N_j²)(log N_j)² .                        (1)
+
+At the actual physical τ=10^−80, we deduce the exact finite conclusions
+
+    Re U_m(τ) ≠ 0 on every one of these clocks;
+    Σ_m v_m Re U_m(τ) ≠ 0 for any nonzero nonnegative real algebraic clock weights;
+    Re b_{N_j} ≠ 0 for any two actual parity representatives, and the original
+    nonnegative tent-square canonical half contribution is not exactly zero.          (2)
+
+Here b_N=(N/2)(U_{m_0}/m_0²+U_{m_1}/m_1²). Each quantity in (2), *if algebraic*, must equal its exact negative bare value (multiply the rational normalizations as appropriate). This does **not** give a magnitude lower bound on the literal τ value or its sign, nor exclude convergence to zero. Even the bare canonical response in (1) is only of order limsub (log N)²/N. The nonvanishing is for the full unmarked isolated half-flight sector, not a single prescribed flag, individual orbit, or merely the entire unrelated nonradical complementary signed remainder of TRACE1958.
+
+## 1. Why the actual half-window reduction is valid for this bare comparison
+
+The bare-root weights are a common scalar times D_m^−1/2 e(N A_m(x)), D_k=λ^k(1−λ^−k)², with genuine odd deck phases. For the unmarked once-counted large-flag reduction at t=0 we must not reuse a nonlinear dynamical gap that could vanish at the bare map. Here are the needed replacements.
+
+* The all-character pressure bounds needed for **free** orbit segments follow either from the genuine bare finite Bloch matrices or the perfect finite Gaussian pairing in the bare-anchor comparator: for every character, the normalized charge-one period-j field has modulus ≤N. For the **repeated same-sign** size-two core the normalized squared-amplitude field has modulus ≤2N D_j^−1/2 (analogous minus charge by conjugation): on squaring its unnormalized Gaussian sum, ordinary character orthogonality leaves the 2N-torsion group, of size ≤(2N)^2. The twisted radical may kill the sum, never enlarge this bound. For every ≥3-fold star, even exactly neutral, the total absolute cost of the common root is D_j^{1−s/2} (or λ^{j(1−s/2)} up to a fixed per-star factor). The principal bare half-density per date is exactly λ^−1/2; the full-time versus piece scalar (1−λ^{−m})^−1 or (1−λ^{−j})^{±1} costs no more than a fixed factor per block. The joint Green and hard-register geometry of 97add2b9, c1fa9edf, d224f2b7 and 2292b08a is unchanged. The physical true connection calculus becomes the exact linear area-rectangle with its SAME odd deck; its joint Fourier multipliers are polynomial with constants independent of core length, indeed smoother than needed. Derived deep torus coordinates, the finite hard arrangement and bounded conflict selection are purely the labelled bare torus construction. These substitutions prove the d224f2b7 logarithmic overbooking estimate and the 2292b08a conditional-isolates extension also for the bare equal-absolute amplitudes, **without** a nonzero-kick spectral or radical suppression premise. Per-star polynomial prefactors are absorbed by the same C log N base block.
+
+* The sum over one fixed offset of the entire nonzero half-run event is exactly zero on bare full roots: C_0(v) vanishes outside G_m[N] by perfect polarization; a nonzero v in G_m[N] cannot have an m/2 clean segment, because its middle value is within O(λ^{−m/4}) of 0 while it is a nonzero 1/N-grid point. The all-zero displacement is excluded. On least-period roots the change is exponentially small. For a proper divisor e<m, the bare charge times a character restricted to G_e is the Gaussian with frequency Nm/e and amplitude D_m^−1/2. Its absolute total after this sum is ≤(Nm/e) sqrt(D_e/D_m)=poly(m)exp(−cm), uniformly in the character. Combine divisor Möbius with the all-root cap and the fixed-flag Fourier lemma; the one-offset half-register is at most one maximal flag and its indicator is the sum of at most m² individual polynomial-Wiener masks. Same-geometric pairs in this one-offset statistic require a positive nonzero self run of length ≥m/2 on a common orbit. The elementary uniform-root proof of 64a61c97 §2 gives exponentially small squared weight for any such self run (equivalently the bare periodic reference of lag e is shadowed for e+m/4 dates and the pressure of the uniform squared weight is zero). The at most polynomial reroot choices are harmless.
+
+* Put K equal to the number of qualifying different offsets, each with at most one qualifying run. At K≥3 the full list has length sum ≥3m/2, hence has a macroscopic overbooking on one circle; the extension 2292b08a with l=ceil(m/2), D=C_M log N controls every bounded test of the entire half list there to arbitrary power. On K≤2 the exact Boolean identity is 1_{K>0}=K−binom(K,2); the discrepancy for K≥3 is bounded by m² times its indicator and is covered. For the pair products, if the two intersection counts on either shore exceed C_M log N up to fixed constants, a reported consecutive overlap exists at scale D (at most two components). Thus the entire unbalanced part, including its polynomial pair multiplicity, is negligible by the same signed bound. The balanced profiles lie in d≤R, |r|,|s|≤R for R=C'_M log N (494ebb8d §3's elementary calendar proof). Enlarge to the entire box, with any larger fixed R/log N if needed: the added pairs again satisfy a reported overlap and are negligible. These overbooking estimates can initially be used on all primitive pairs; on the support of a reported B and same geometry there is a positive nonzero macroscopic or D-long self-run; its bare squared weight ≤poly(m)e^(−cD) per the preceding argument. Alternatively retain the distinct-geometry exclusion using §3 of 2292b08a. For each of the near-half two-flag products proper/same-geometric pruning costs exponentially; for proper roots there are only N^{O_M(1)} possible other roots per fixed root by the two-switch Green solver in either orientation, and the number of proper roots is ≤poly(m)λ^{m/2}. This does not claim that arbitrary subsets of small signed mass may be removed.
+
+Consequently the negative reflected-profile identity of 45f85dec (2) with the genuine bare endpoint formula (3)–(4) of the bare-anchor comparator applies to the *unmarked* U_m(0). This is an argument in the exactly linear comparator; it does not identify any nonlinear endpoint integral with an arithmetic Gaussian sum.
+
+## 2. Dilating the annuli telescopes the bare cumulative field exactly
+
+Write the two true symmetric annuli in a fixed positively oriented Darboux eigenframe as U={u_0/λ≤|x|≤u_0}, V={v_0/λ≤|y|≤v_0}, modulo null endpoints. Set A=2πu_0 v_0>0 and c_d=1/(1−λ^−d). In the normalization that absorbs the bare constant half-density length correction λ^{d/2}, the field is
+
+    a_d(r) = λ^{d/2} S_{d,N}/D_d · ∫_{λ^{−r}U × V} exp(±2πi c_d N xy) dx dy .
+
+A harmless *single* common phase per slip cancels in every Gram product. A negative orientation gives the same real rectangle integral by symmetry. The annuli λ^{−r}U with r≥v cover exactly [−u_0 λ^−v, u_0 λ^−v] up to endpoints and 0. First integrate over x, then use both signs in V. Thus for the infinite cumulative field
+
+    F_d(v) = (2 λ^{d/2} S_{d,N})/(π D_d c_d N) · H(A c_d N λ^−v),
+    H(z)= ∫_{z/λ}^z (sin t)/t dt .                                                 (3)
+
+The actual bare odd-comb short field satisfies |S_{d,N}|²=D_d K_{d,N}, K_{d,N}=|G_d[N]|, not just the previously sufficient upper bound. Indeed squaring the charge-N Gaussian leaves the radical K. On this odd-order subgroup its quadratic phase is a character by vanishing polarization, and it is even under v↦−v. An even character of an odd-order group is trivial: its values have both square and odd order. Evenness also follows immediately from the actual formula (w_q w_p+σ(w,v))/2, w=(L^d−I)v, with both signs reversed. This uses the genuine deck scalar and no linear-character twist. Because D_d=λ^d(1−λ^−d)^2, the prefactor in the product of two fields (3) is exactly 4K_{d,N}/(π²N²), positive and independent of any remaining d-dependent hyperbolic normalization.
+
+Let T_d=log_λ(A c_d N), π=π_m=m mod 2. The complete result, for every clock in the original band and all large levels, is
+
+    U_m(0) = −4m²/(π_const² N²) Σ_{d≥1} K_{d,N} J_d(π) + O_M(N^(−M)),
+    J_d(π)=Σ_{v∈Z} H(λ^{T_d−v}) H(λ^{T_d−d−π+v}).                                (4)
+
+Here π_const is the ordinary circle constant; π in J_d is only the 0/1 parity. Formula (3) was written with the circle constant. To justify infinite extensions, |H(z)|≤C min(z,z^−1): the small bound is elementary, the large one follows by integration by parts on [z/λ,z]. In the finite r,s box, replacing truncated cumulative fields by their infinite versions over v,d+π−v≤R costs a multiple of |F_d(R+1)| in each contributing factor. Here v≥d+π−R>−R so the opposite truncation wall does not enter. The algebraic prefactors have polynomial bounds and |H(λ^{T_d−R−1})|=O(N λ^−R). Outside that v range one of the two arguments has the summable small geometric tail. Choose the fixed R/log N as large as required, also absorbing all schedule errors before m² placements. The d>R tail is negligible by K_{d,N}≤C(1+d)^2 from the elementary valuations in the bare comparator and the convolution bound below. This proves (4), including the offered absolute precision for each full clock sum. The two independent origin choices produce exactly m²; slips use only the positive orientation.
+
+## 3. A dominant positive spike in the complete signed sum
+
+For L=d+π−2T_d, summing the product of the two two-sided geometric majorants gives
+
+    |J_d(π)| ≤ C(1+|L|) λ^{−|L|}.                                                 (5)
+
+For L≥L_0, uniformly in the noninteger T_d, there is also a signed lower bound
+
+    J_d(π) ≥ [c(L−1)−C] λ^{−L} .                                                 (6)
+
+Indeed for ceil(T_d)≤v≤floor(d+π−T_d) both arguments are ≤1, where H(z)≥c_1 z. Thus each product is ≥c_1² λ^−L. Outside this middle region use |H(λ^{T−v})H(λ^{T−d−π+v})|≤Cλ^−L λ^{−2dist(v,[T,d+π−T])} when L≥0, so no opposite sign can cancel more than a fixed number of interior terms. This is a genuine sign estimate for the *sum over all mirrored offsets* at the selected d, not a single positive diagonal cell. Equations (4)–(5) also imply U_m(0)=O((m/N)²(1+log N)²) on the full tower without any selected subsequence.
+
+Use the maintained exact elementary arithmetic: K_{d,N}=1 for 5∤d, otherwise 41^{2min(n,1+v_41(d/5))}. At d*=d_j, n_j≫j and K_{d*,N_j}=41^{2(j+1)} ≍ d*². Since 1≤c_d≤(1−λ^−1)^−1, the floor in n_j and both clock parities give L_*=d*+π−2T_{d*} in [B−C_0,B+C_0] with an absolute constant C_0 depending only on the fixed annuli. Choose B so large that (6) is strictly positive on this entire compact range. Therefore J_{d*}(π)≥c_B>0 uniformly in j and parity.
+
+For EVERY other positive slip, K_{d,N_j}≤C(1+|d−d*|)² with a universal constant. If 0<|d−d*|<41^j, then when 5|d its 41-adic valuation equals that of d−d*, since d* is divisible by 41^j and the difference is not. Otherwise d*≤5|d−d*| and the general polynomial bound K_{d,N}≤C(1+d)² suffices. For all d, L=(d−d*)+O_B(1). The absolute total of all terms in (4) except d* is now bounded by a fixed C_B from (5), not by an additional large logarithmic loss. As j grows the positive d* term dominates with total order d*²; the outer sign in (4) is NEGATIVE. Since log N_j≍d*, (1) follows. This does not rely on treating H as nonnegative for arbitrarily large arguments.
+
+## 4. What the bare witness really implies for the literal model
+
+For each fixed N,m the geometric pairs in U_m(t) are a fixed finite set of bare labels, giving at t=τ exactly the desired physical sector under the established conjugacy. TRACE1958 §1 used the exact all-character Bloch transform: each continued coefficient at a given bare label is a finite linear combination of exp(i t α) with real algebraic α and algebraic coefficients, via the actual finite rational-twist plane matrices and their generator spectra. No continuation of the nonlinear stationary action for arbitrary complex t is required. The same applies to products and their real parts on the real axis, since conjugation negates frequencies and conjugates the algebraic coefficients. Hard support membership, primitive and distinct-geometry exclusions do not vary with t in this definition. The genuine evaluations coincide at both t=0 and t=τ. The Lindemann–Weierstrass linear independence theorem for exponentials of distinct algebraic numbers (EXT-POPESCU-2023, [primary proof, Theorem 3.2](https://arxiv.org/pdf/2306.14352)) shows that attaining any algebraic value at nonzero algebraic τ forces a collected finite exponential polynomial of this class to be that constant identically. Its bare value is then the same constant. Hence the strictly negative full witness at every band clock and in every indicated nonnegative nonempty algebraic sum yields (2). In particular no pair of parity representatives can give a literally zero real b_N on this subsequence. For magnitude this leaves the full distinction intact: algebraic exact zero is excluded, even when the real part could decay faster than every power or have the opposite sign. This is a fixed-phase exact constraint, not a proof of a universal limiting statistic.

@@ -1,0 +1,2318 @@
+# Local probes, genuine resonances, and deterministic clock estimates
+
+**BGS research programme · 2 January 2027 · provisional full-text chapter**
+
+The chapters below reproduce reviewed source texts in full. They concern three different objects: a closed spectrum after an explicitly specified probe; deterministic signed configurations of the original map; and an operator-valued clock on opposite Bloch fibres. The distinctions matter: a result for one observable is not automatically a local spectral law for another. No result here establishes the unheated, common-origin Sine₂ law or closes the signed global residual.
+
+This edition is not a canonical registration or a merge recommendation. Its semantic section keys deliberately do not consume TRACE identifiers: #727–729 already reserve 2728–2759 in an unresolved stack. The original source SHA-256, independent mathematical review, finite counterexamples/replays, and finite Lean constituents are linked for each section in the edition manifest. No full formalization of the analytic theorems is claimed.
+
+## Reading map
+
+1. **A single genuine Haar rank-one reflection upgrades weak simple-input universality to local total variation**. Weak simple rooted input and a single Haar reflection: local total-variation output. Not an unconditional native Sine law.
+2. **Exact conditional bead density, sharp multiplicity depth, and a vanishing-dither extension of the native design interface**. Finite cotangent chart density, genuine rank-one output with multiplicities, and scoped dither. No fixed-phase theorem.
+3. **A finite, dimension-free square-gap law for genuine shallow resonances**. Closed gaps versus actual Haar-port compression poles; repeated sites retain protected boundary poles. No native gap-count estimate.
+4. **A single frozen semicircle rotor as a microscopic Dyson probe, with one-frame transfer of count tails back to the unheated source**. One frozen rotor as a microscopic Dyson probe; conditional count-tail transfer in the direction specified by the theorem.
+5. **Exact foliated corner transfer and signed deletion of the entire long self-contact shore**. Exact foliated transfer for specified genuine self-contact contributions. Foreign contacts and unresolved signed mass stay open.
+6. **Two native hard-edge waves, and an exact short-trace criterion in the critical logarithmic chamber**. Two prescribed full-root flags; a lower logarithmic region and a marked trace criterion on one symmetric schedule. Not once-counted. The old floating phase/amplitude mismatch is replaced by a consistent independent test; originals remain exact.
+7. **The native mixed clock is coercive on every Ehrenfest panel and illuminates every mesoscopic Floquet arc**. Uniformly positive spectral density, stable short panels and mesoscopic arc mass for the centered mixed four-leg clock. Not a one-body closed-spectrum assertion.
+8. **The exact one-port boundary flux equals the squared closed Dyson force**. Exact depth derivative at zero, taken before any dimension limit, equals a clock baseline plus the squared deterministic Dyson drift. Native boundedness remains open.
+9. **A one-port tangent law for collapsed physical multiplets: orbital corners and one common width scale**. Joint true compression centers and second-order widths, including colliding input shapes and the 36/41 varying-coupling arithmetic corridor. Not an eventual fixed-strength theorem.
+10. **The genuine open-width census quantitatively controls cold point-count tails**. Inverse shallow-depth moment controls give unheated count-moment UI under the stated assumptions; no native moment estimate is asserted.
+11. **A microscopic spectral-boundary sieve: one static time-coboundary is invisible through the fourth-root corridor on the actual cold map**. Physical weak-observable stability under the one static time-coboundary perturbation in the stated quartic regime. Not a fixed-strength no-crossing theorem.
+12. **Rare curvature cannot cross a small Schmidt cut: operational decoupling of the genuine unheated opposite shores**. Weighted Schmidt tail barrier and independent-shore Ward comparison, not a bound for the entire unknown exceptional space.
+13. **Phase-free reconstruction of a uniformly separated deterministic unitary spectrum from polylogarithmically many passive ports**. Finite simultaneous shallow-only localization from enough independent true passive openings under its separation/precision conditions; not a single-cold-chart theorem.
+14. **Opposite-fibre Bott charge in an entire singular tail: uncancelled positive-ray gap, graph erasure and full product holonomy**. Opposite Bott sign obstruction and the scoped product-holonomy singular tail, not a closed native Sine result.
+15. **The actual anti-compatible sector relaxes: character bounds and whole CUE spectra across the tower on one exponentially thin root grid**. The exceptional tied anti-root grid enters with its actual shared chronology. No assertion that this supplies the untreated fixed-pin law.
+16. **A squared-logarithmic hard sieve on the full native self-register, at every lag**. An all-lag self-register sieve at squared-log scale under the stated primitive/same-sign conditions; not control of the signed opposite-charge remainder.
+17. **Logarithmic complete hard self-flight sieve on the genuine W6 shore: two CRT calendars, sparse conflict extraction, and deep-anchor graph lifts**. Sparse CRT calendar for the logarithmic self-sieve. The same one-shore assertion has a second proof in the next chapter; these are not two theorem claims.
+18. **The full logarithmic native self-register sieve and the exact exceptional two-shore charge**. A different proof of the preceding one-shore result and the fixed nonresonant two-shore extension. Neutral opposite charges are not controlled.
+19. **Phase-free reconstruction of the entire cold spectrum, multiplicities and nonvacuum escaped tag from passive interior resonances**. All finite orders of genuine conditionally replicated interior zeros identify the arbitrary nonvacuum limiting input law and its tag. Not single-realization inversion.
+20. **The unit-Sine boundary-flux floor and crystallization at the passive minimum**. Weak unheated Sine gives a one-sided flux floor without pair UI; near the clock minimum yields clock crystallization, not Sine recognition at the Sine floor.
+21. **Two passive interior spectra suffice: exact finite inversion, and a cold triple-return theorem with multiplicities**. Two genuine independent opening spectra identify arbitrary cold input laws and the nonvacuum tag by triple returns; multiplicities are identified in law. Special Sine-target recognition with one port is prior TRACE-2036.
+22. **Polynomial-precision two-port reconstruction without a single gap hypothesis**. Two complete complex compression lists give a polynomial-precision estimator of all finite closed labels, multiplicities allowed. Not a stability result from two local vague zero limits.
+23. **Two physical absorption levels on one fixed port recover the arbitrary cold law: complex Gamma inversion of the escaped tag**. One calibrated field from two attenuation levels at one common port recovers the arbitrary environment and its tag in joint law. A nonvacuum pathwise multiplicity theorem is not asserted.
+24. **Deterministic filtered Dyson repulsion from refreshed time-coboundaries: global Fourier-design attraction and a finite-time spacing-entropy bound**. Refreshed time-coboundary echo has a filtered Dyson transition and design-attraction criterion, with the FM-008 input rider. No identification with the unmodified unheated spectrum.
+25. **A genuine cold environment with an atomless posterior for the shared tag, and the sharp number of probes needed to read a window**. Exact sharp replica threshold for reading the block multiplicities of a true nonnative cold example; conditional tag is still nonatomic with every finite set of calibrated fields.
+26. **A single full passive spectrum law determines every finite projective closed spectral law: exact representation-theoretic inverse**. Fourier inversion of a single opening’s full finite spectral law, including boundary eigenvalues. Different from pathwise inversion of just its interior cold zero chart.
+27. **At the direct microscopic Dyson strength a single static time-coboundary is locally invisible out to almost square-root time lags**. Actual static echo under a transported uniform origin on the half-square lag scale; the original numerical origin can disagree even at k=1.
+28. **The genuine opposite-sign pinned sum: complete overbooked mutual flights at logarithmic length**. The true opposite-sign pin with three-site overbooking. This does not control every isolated neutral contact.
+29. **The entire mesoscopic opposite-charge register at the cold pin: resolving the unobserved neutral flags on an overloaded pair**. Mesoscopic true opposite-register overloading and bounded conditional isolated data under the stated masks. Not unconditional small-area isolation.
+30. **The actual neutral two-seam kernel is positive of rank one throughout the logarithmic annulus**. Neutral two-seam Gram kernel and its reflected profile in the indicated critical configuration. No estimate of all signed mass.
+31. **The literal half-clock sector on the entire canonical band is determined by only two pin clocks**. Two parity clocks give exact scoped quadrature for the indicated critical term; the tilted remainder remains separate.
+
+
+---
+
+**Study 1 · bead-continuity**
+
+# A single genuine Haar rank-one reflection upgrades weak simple-input universality to local total variation
+
+**General theorem.** Let $U_N$ be arbitrary deterministic or random finite unitary spectra, with a single independent uniform common spectral origin and unfolding to intensity one on the circle of length $N$. Suppose the rooted counting measures $X_N$ converge vaguely in law to a **simple** spatially stationary point law $X$ of ergodic-component density one almost surely. Let the independent genuine Haar rank-one reflection be
+$$
+ U'_N=(I+(e^{i\varphi_N}-1)vv^*)U_N,
+$$
+where $v$ is an independent complex Haar unit vector and $\varphi_N$ is either deterministic convergent to some $\varphi\in(0,2\pi)$ or independently sampled with laws converging weakly to a measure on the phase circle giving zero mass to the identity. Write $Y_N$ for its unfolded spectrum at the SAME common origin. For **every** bounded window $I$ with deterministic endpoints, the law of $Y_N|_I$ converges in total variation to the restriction of the canonical Exp-mark bead transform of $X$ at phase $\varphi$, or its corresponding independent phase mixture.
+
+This is strong local smoothing by **one** genuine rank-one perturbation. No second-count moments, prelimit local densities, eigenangle rigidity, or convergence of input in total variation are assumed. In particular for every deterministic spectral family,
+$$
+ X_N\Rightarrow {\rm Sine}_2
+ \quad\Longleftrightarrow\quad
+ \forall\,R<\infty:\ 
+ {\rm TV}(\mathcal L(Y_N|_{[-R,R]}),{\rm Sine}_2|_{[-R,R]})\longrightarrow0.
+ \tag{A}
+$$
+In the implication from right to left no prior density-one or simplicity of input limits is required: that is the already established one-reflection retrospective theorem of the project, cited below. In the new forward implication even if the original rooted local law is supported on finitely many one-dimensional translation orbits, its singly reflected marginal has genuine local TV convergence. This is not joint TV of the input and output and is not full-circle TV.
+
+The simplicity and genuine mark-density hypotheses are material: neither arbitrary non-simple limiting inputs nor fixed-degree exact designs can replace them, even though weak bead continuity still holds. Precise countermodels below. In the native BGS problem (A) identifies a new equivalent **actual auxiliary law** whose density is locally testable; its convergence has not been proved, and neither unheated BGS nor the signed canonical $J_2$ is inferred here. The project already proved canonical unit-density bead continuity in [rooted rank-one interlacing continuity](https://github.com/ChurilovMaksim/BGS/blob/fd8671b0ac0ce5bf057b6aa3c887b1f2d1163c5e/mathematics/fixed-map/rooted_rank_one_interlacing_continuity_and_escaped_hilbert_barrier.md) (maintained source); and backward uniqueness in [one true rank-one reflection retrospective](https://github.com/ChurilovMaksim/BGS/blob/fd8671b0ac0ce5bf057b6aa3c887b1f2d1163c5e/mathematics/fixed-map/general_one_rank_one_reflection_retrospective_sine2_all_phases.md). The new direction proved here is the stronger topology of the singly reflected **output marginal**, and its exact obstacle for merely moment-matched marks.
+
+## 1. Condition on the genuine exterior field, not on the normalized local marks
+
+Write the finite old unfolded poles $x_j$ in one period. Their Haar weights have the exact representation $w_j=E_j/\sum_\ell E_\ell$, where the $E_j$ are iid mean-one exponential variables independent of the old spectrum and common origin. At a point $u$ the genuine new spectral root equation is
+$$
+ \sum_j E_j k_N(u-x_j)-\frac{c_N}{N}\sum_j E_j=0,\qquad
+ k_N(z)=N^{-1}\cot(\pi z/N),\quad c_N=\cot(\varphi_N/2).             \tag{1}
+$$
+Multiplying the original equation by the Haar normalization thus leaves the dependence on every raw mark EXACTLY linear. This matters when conditioning: normalized Dirichlet marks themselves are not independent. In the limit $k_N(z)\to (\pi z)^{-1}$ and $c_N\to c=\cot(\varphi/2)$.
+
+Fix a bounded window $I=(a,b)$ with deterministic finite endpoints. For a realization of simple density-one $X$, there are finitely many old points in $I$, neither endpoint is an atom almost surely by stationarity and finite intensity, and there is a strictly preceding and a strictly succeeding point almost surely. Enumerate these consecutive distinct points
+$$
+ x_1<a<x_2<\cdots<x_k<b<x_{k+1}
+$$
+with the evident convention when the interior is empty ($k=1$). The labels $x_1,\ldots,x_k$ are our **free** marked poles. Thus all $k$ original gaps intersecting the window get one free mark, even if a particular output will later fall outside the window. Select the corresponding finite labels by this same rule; on a joint convergence of old configurations to the simple limiting one they are eventually unique and distinct, ordered, and converge. In a sufficiently long period there is no wrap ambiguity for these finitely many labels. Atypical finite selections can be defined arbitrarily and discarded at probability tending to zero. No free labels are chosen using their marks.
+
+Condition on the old configuration, phase, and the raw marks of all the nonfree labels; in the finite spectrum this includes all remote modes. Then the $k$ free raw marks are independent Exp(1) with density $e^{-\sum_i e_i}$ on $(0,\infty)^k$, **even jointly with the selected exterior data**. In the finite equation separate
+$$
+ \sum_{j=1}^k e_j C_{N,j}(u)+G_N(u)=0,\quad
+ C_{N,j}(u)=k_N(u-x_{j,N})-c_N/N,\quad
+ G_N(u)=\sum_{\ell\notin{\rm free}}E_\ell k_N(u-x_{\ell,N})
+       -\frac{c_N}{N}\sum_{\ell\notin{\rm free}}E_\ell .             \tag{2}
+$$
+The limiting coefficients are $C_j(u)=1/(\pi(u-x_j))$; $G$ is the canonical exterior marked field minus $c$. The $E_j$ in this limiting exterior field are independent of the free marks, by the construction of the canonical iid marking.
+
+We justify joint convergence of the environment $(X_N,c_N,G_N)$ to $(X,c,G)$ in locally $C^1$ topology away from the limiting exterior poles, for the use of (2) inside the selected gaps. The maintained unit-density continuity proof (its equations (4)--(9)) gives joint convergence of the full locally marked configuration and the full *normalized* cot field uniformly on compact sets off poles. Passing to the raw field costs the common factor $\sum E_\ell/N\to1$ in probability (Chebyshev); subtracting the finite free summands then gives exactly (2) and the limiting exterior. The phase may converge deterministically or be coupled almost surely from its independent weakly convergent law on the circle off identity. For the derivative, direct differentiation gives
+$$
+ k'_N(y)=-\frac{\pi}{N^2}\csc^2(\pi y/N).
+$$
+For real $u$ in a fixed bounded set, the derivative of the omitted far part is bounded in absolute value by the sum of nonnegative raw marks times a constant times the inverse square of circular unfolded distance from that set. Averaging over the one common uniform origin, and using the first raw-mark mean one, the expectation of the tail beyond unfolded distance $L$ is $O(1/L)$, uniformly for $N$ large relative to the set; the same bound holds in the limiting stationary intensity-one process for its derivative tail. The local part converges with its first derivative on compact subsets off poles by local marked convergence and the explicit kernel. This gives the claimed additional joint $C^1$ convergence (convergence in probability of uniform tail errors, then fixed compact exhaustion). Removing finitely selected free terms preserves it. This argument uses no second count moment and no independent choice of spectral origins. The limiting external field is indeed independent of the free vector conditional on the old process: the canonical field is the symmetric compensated linear sum of iid marks, and the fixed free contributions can be subtracted exactly as in the maintained construction.
+
+One can realize these environment laws on a common probability space along any subsequence with almost sure convergence on the needed compact portions of all selected gaps, passing if necessary to a further subsequence. For explicit measurability, recenter the open gap coordinate affinely to $(0,1)$ using its endpoints, and restrict to the countable compact intervals $[1/r,1-1/r]$, $r\ge3$. The finite gap count is a countable discrete variable stable under the old vague convergence; the field on these affine gap interiors and its derivative is a countable product of separable continuous-function spaces. The preceding joint convergence implies the usual representation there. We henceforth analyze one fixed converging environmental realization. Crucially we have **not** conditioned on the original output or on its count inside $I$.
+
+## 2. Cauchy differential inverse: a genuine positive-dimensional density after one bead
+
+For every free vector $e\in(0,\infty)^k$, let $T_N(e)=(y_{1,N},\ldots,y_{k,N})$ be the unique roots of (2) in the consecutive open gaps, and similarly $T(e)$ for the limiting equation. The level term in (2) is constant in $u$; all marks are positive, so each gap field is strictly decreasing with infinite opposite endpoint signs. In the limiting canonical field the same holds, and its derivative is
+$$
+ -\frac1\pi\sum_\ell E_\ell(u-x_\ell)^{-2}<0
+$$
+on the gap; the finite-rank variables add their own terms to the conditioned exterior. Thus each root exists uniquely and the maps are $C^1$ in the free marks by the implicit function theorem. For each compact subset of $(0,\infty)^k$, convergence $T_N\to T$ in $C^1$ is uniform: the limiting roots range in compact subintervals of their gaps (continuity on the free-mark compact); uniform field convergence gives the roots' convergence by strict monotonicity and a common derivative floor on these subintervals. Implicit differentiation, joint field-derivative convergence, and the positive lower bound for the derivative magnitude on the compact give derivative convergence. There is no estimate on inter-pole gaps uniformly over all environmental realizations, nor is one needed.
+
+The limiting Jacobian has entries
+$$
+ \frac{\partial y_i}{\partial e_j}
+ =-\frac{1}{\pi(y_i-x_j)}
+    \left(\frac{\partial F^e}{\partial u}(y_i)\right)^{-1},                  \tag{3}
+$$
+where $F^e$ is the full conditioned limiting field with this free vector. The $y_i$ are strictly ordered and distinct; the $x_j$ are strictly ordered and distinct; none of the $y_i$ is any free pole. The Cauchy matrix on these $k$ by $k$ pairs is invertible:
+$$
+ \det\left[\frac1{y_i-x_j}\right]_{i,j=1}^k
+ =(-1)^{k(k-1)/2}
+   \frac{\prod_{i<i'}(y_{i'}-y_i)\prod_{j<j'}(x_{j'}-x_j)}
+   {\prod_{i,j}(y_i-x_j)} .
+$$
+Only nonvanishing matters, not the sign convention. A direct proof without invoking any determinant formula: a linear relation among its columns would give the rational function $\sum_j a_j/(z-x_j)$ vanishing at $k$ distinct $y_i$. Its numerator after multiplying by $\prod_j(z-x_j)$ has degree at most $k-1$, hence is identically zero; residues force every $a_j=0$. Each derivative row scale in (3) is nonzero and finite. Therefore $\det DT(e)\ne0$ for every free vector. Notice that the exact finite coefficients are shifted by $-c_N/N$ due to Haar normalization; no assertion of an identical nonzero finite Cauchy formula for the shifted matrix is used. Uniform $C^1$ convergence on compact free-mark sets suffices.
+
+## 3. A finite-dimensional pushforward lemma in total variation
+
+We include the needed analytic lemma. Let $O\subset\mathbb R^k$ be open, $\nu$ a probability density in $L^1(O)$, $T:O\to\mathbb R^k$ a $C^1$ map with nonsingular derivative everywhere, and $T_n\to T$ in $C^1_{\rm loc}(O)$. Then
+$$
+ {\rm TV}((T_n)_*\nu,T_*\nu)\to0.
+$$
+No global inverse or uniform inequality on the determinant is needed. It is enough to approximate $\nu$ in $L^1$ by a smooth nonnegative compactly supported density of mass arbitrarily close to one (or use a general smooth approximation and triangle). Cover its compact support by finitely many small open balls with closures in $O$ on each of which $DT$ is uniformly close to a fixed invertible matrix. By shrinking each ball choose a strictly smaller concentric ball; choose a smooth partition of unity subordinate to these small balls. On the bigger balls each $T_n$ and $T$ are injective diffeomorphisms onto their open images for large $n$: write the difference of the maps along a segment and compare to the fixed invertible linear map. Local inverse functions and their derivatives converge on compact subimages. Each partition-weighted density is supported strictly in the corresponding bigger ball; its image lies within a compact subimage of $T$, and by uniform convergence and local inverse stability the finite pushforward densities converge pointwise there, with the density outside that compact (slightly enlarged inside the image) eventually zero. The change-of-variables formula gives the density $\nu_j(T_n^{-1}y)/|\det DT_n(T_n^{-1}y)|$ on this common subimage; denominators are bounded below. Dominated convergence gives $L^1$ convergence for each piece. Alternatively Scheffé's lemma uses their equal masses and pointwise convergence. Sum finitely many pieces and send the input approximation error to zero. Pushforward by any map contracts TV, so the discarded density contributes at most its $L^1$ error on either side. This proof works in any dimension $k\ge1$ including random $k$ held fixed for a particular environmental realization.
+
+Apply the lemma to $e^{-\sum e_j}$ on the positive orthant and the maps $T_N,T$ from Section 2. We obtain convergence in TV of the **conditional whole vector of gap roots**, given this converging environment. Restriction of the resulting counting measure to $I$ is one *fixed* measurable map on that vector (independent of the old finite endpoints), and contracts TV. All output points in $I$ come from these $k$ gaps, since the finite selected old poles and limiting neighbor poles bracket $I$ and are simple. Hence conditional TV of the output restriction tends to zero for almost every coupled environment. The error is bounded by one; integrate it by dominated convergence. Mixtures with different environmental laws may be compared by integrating the conditional TV under any coupling of those laws, so this gives the desired **marginal** TV conclusion. Every subsequence has such a further subsequence, hence convergence holds along the original full sequence. The same proof treats any finite union of windows by applying it to one larger enclosing interval. For a variable independent phase law giving zero limiting mass to identity, couple the phases almost surely or include them in the joint environment; near any limiting interior phase the preceding argument applies with $c_N$ finite and convergent. There is no claim of uniform convergence as phases tend to the identity.
+
+Sine-two is fixed by the genuine Haar operation by finite Haar invariance and unit-density continuity. This proves the forward direction of (A). The reverse direction follows because local TV implies weak output Sine-two; the prior retrospective theorem applies for deterministic interior phases or their arbitrary independent mixtures and rules out all non-Sine input limits. No original pair UI follows just from this weak equivalence; the original canonical signed statistic is a separate obligation.
+
+## 4. Sharp limitations: collisions and finite-support designs
+
+**Multiplicity obstruction.** Take even $N=2m$ and the deterministic simple spectra unfolded as the periodic pairs $(2j,2j+\epsilon_N)$, $0\le j<m$, where $\epsilon_N\downarrow0$, with one common uniform root. Their limit is the stationary double clock of intensity one, each point of a period-two clock having multiplicity two, with uniform shift on $[0,2)$. The limiting one-reflection bead output keeps exactly one label at each old double pole. In every window of length greater than four it therefore has a pair of labels at *exact* distance two almost surely. Each finite simple input instead has almost surely simple reflected output with absolutely continuous distribution in the $N-1$ dimensional cyclic interlacing chamber with determinant fixed. In particular any specified pair of finite output labels has no atom at exact unfolded distance two, as the following direct local rank proof shows. At each strictly positive weight vector the new roots are strictly interior to their respective circular old gaps and their angle sum is fixed modulo $2\pi$. On local real lifts the map from the positive simplex has a smooth left inverse on its image via determinant residues: each $w_j$ is a fixed nonzero constant times the product of the differences $(e^{iy_\ell}-e^{ix_j})$ divided by the product over old poles other than $j$ (here $x_j,y_\ell$ denote angle radians). The map is itself smooth by the scalar implicit root equation. Differentiating the left inverse shows rank $N-1$ on the $(N-1)$-dimensional simplex, and hence it is locally a diffeomorphism to a patch of the smooth constant-sum hyperplane. The pair difference on chosen angle lifts is a nonconstant linear functional on that hyperplane for $N\ge3$; an exact circular separation is a finite union of such hyperplanes modulo angle period. The input positive simplex has an ordinary continuous Dirichlet density, so the exact-distance event has probability zero. The common rotation does not change distances. The difference in probabilities of this local event is one. This shows the simplicity hypothesis cannot simply be dropped even though the same weak bead transfer remains valid with multiplicities. For odd $N=2m+1$ use the same pairs with centers $jN/m$ instead of $2j$ and one additional distinct label; spacing $N/m$ tends to two, and the extra label affects a proportion $O(1/N)$ of fixed common-origin windows. The same simple finite laws, double-clock input limit and exact-distance obstruction hold.
+
+**Fixed-degree mark designs.** Even on deterministic simple input families whose weak rooted limit is Sine-two, fixed-degree balanced unitary (or vector) designs do not suffice for the TV statement. For each $N$ and any finite desired degree $d_N\to\infty$, the Haar collection of real and imaginary balanced polynomial moments through degree $d_N$ lies in the convex hull of their evaluation vectors on the compact unitary group. The convex hull of a compact set in finite dimensions is compact; Carathéodory gives a finitely supported probability reproducing all these moments exactly. Apply it to unitary matrices and a fixed vector; the moment errors for every fixed degree are eventually identically zero. For any deterministic old spectrum and phase, its finitely many possible reflected spectra, before the independent uniform root, form a finite list. On the event of at least two local points, their rooted restriction lies on a finite union of one-dimensional translation traces in the ordered configuration spaces, equivalently the possible pair distances belong to a finite set. The simple Sine-two process restricted to a compact interval has absolutely continuous factorial two-point measure, so assigns probability zero to any such prescribed finite distance set, even when it varies with $N$. Thus the local output law has TV distance at least its probability of count at least two from Sine-two. Its actual weak output is Sine-two by the maintained fixed-design weak continuity theorem, so this lower bound tends to the Sine probability of at least two (arbitrarily close to one on a sufficiently large fixed window). Deterministic weak-Sine input arrays exist: take a typical stationary ergodic Sine-two realization, cut expanding intervals of length $N$, periodize and adjust the $o(N)$ excess or missing labels to exactly $N$ distinct labels (the proportion of altered common-origin windows tends to zero). The spatial ergodic theorem on a countable determining class yields the deterministic weak limit. The construction is an adverse comparator, not a statement that the genuine native bridge has finite support. It demonstrates why the present strong-Feller theorem uses the honest Haar mark-density law, not solely fixed-degree balanced designs.
+
+**Credit and scope.** The rank-one determinant formula, Dirichlet marks and canonical weighted interlacing are classical and receive the precise credit given in the maintained project sources (Najnudel--Virág, arXiv:1904.00848, and Kieburg--Li--Zhang--Forrester, arXiv:2012.11993). The finite-dimensional inverse/density lemma is elementary change of variables, not a new general analysis theorem. The contribution here is local TV continuity of the true once-reflected point law from merely weak simple unit-component-density input, the resulting strengthened BGS retrospective equivalence, and the sharp topological barriers. Neither a new law of cold BGS nor a direct proof of the actual reflected native universality is claimed.
+
+
+---
+
+**Study 2 · bead-density**
+
+# Exact conditional bead density, sharp multiplicity depth, and a vanishing-dither extension of the native design interface
+
+This companion to [single Haar bead local total variation](general_one_haar_bead_strong_feller_local_total_variation.md) proves three further general facts. It uses the same canonical spatial origin, physical reflection convention, and stationary unit-component-density hypothesis. The exact finite minor argument and multiplicity observation were supplied and independently stress-tested in the peer review of the preceding theorem, source 213be564040daa36a7dd21225ab1d35f337387ec82893a9c85f20dcc094d6ff2. They are included here to make the practical native statistical test explicit. The Gaussian dither argument is a new extension, not a pure fixed-design total variation assertion.
+
+1. For any **proper** set of distinct moving gaps in the finite cyclic rank-one update, conditional on the old eigenangles and all other raw exponential marks, the local coordinate map obtained by freeing exactly the left-pole weight of each selected gap is a global smooth injective chart. Its conditional output density is given explicitly by a signed-shifted cot matrix inverse and a positive Jacobian. This holds before any approximation and with the exact finite Haar normalization. For the limiting canonical infinite process the corresponding real Cauchy formula is equally explicit.
+2. If the limiting canonical input has multiplicities uniformly bounded by an integer $r\ge1$, exactly $r$ consecutive independent genuine nonidentity Haar reflections suffice for local TV convergence of the final output under weak unit-density input convergence. This multiplicity-depth bound is sharp as a uniform theorem: a stationary $(r+1)$-fold clock limit is an obstruction after $r$ steps, even from simple finite arrays. No orthogonal rank-$r$ single-port equivalence in TV is asserted.
+3. Suppose the independent auxiliary unit vector $v_N$ has the maintained superpolynomial fixed-degree balanced design accuracy (in every deterministic basis); it includes the actual native closed short bridge with any prescribed deterministic reference vector. Enlarge it by a genuine independent isotropic Gaussian vector $\gamma_N\in\mathbb C^N$ whose entries are independent standard proper complex normals, and define
+$$
+ \widetilde v_{N,\delta}
+ =\frac{\sqrt{1-\delta^2}\,v_N+\delta\,\gamma_N/\sqrt N}
+        {\|\sqrt{1-\delta^2}\,v_N+\delta\,\gamma_N/\sqrt N\|},
+ \qquad 0<\delta\le1.                                            \tag{1}
+$$
+For each fixed $\delta>0$, if the original rooted law converges weakly to a simple unit-density stationary $X$, then the genuine rank-one-reflected output made with (1) converges in **local TV** to the same canonical Haar bead law as in the undithered Haar theorem. There exists a diagonal sequence $\delta_N\downarrow0$, possibly arbitrarily slow depending on the input family, for which this local TV conclusion still holds. Conversely, if the actual dithered reflected output of such a native or approximate-design vector has weak Sine₂, the original weak law is Sine₂ (no density-one premise for this reverse direction). In particular we obtain an equivalent auxiliary local-TV test of the original BGS weak universality using a little genuine extra isotropic noise on an otherwise native vector, **not** an unconditional claim about the native undithered vector law, nor about the original $J_2$.
+
+## 1. Exact finite conditional density, including the normalization shift
+
+Consider a simple finite old spectrum (or group positive marks at repeated poles; the statement then applies to the distinct moving gaps). Let $X_j=e^{2\pi i x_j/N}$ denote old eigenvalues and $Y_i=e^{2\pi i y_i/N}$ the chosen new roots, each in its original gap following its left pole. Flows around the circle are measured positively in their own gaps. With $\eta=e^{i\varphi}$, the determinant equation is
+$$
+ (\eta-1)\sum_j E_j X_j/(Y_i-X_j)-\sum_j E_j=0.
+$$
+This is the same normalized raw linear system as the real cot equation (2) in the preceding source, up to a common nonzero (possibly imaginary) scalar. Take a proper nonempty set of $k$ moving gaps and free the $k$ raw marks of their left poles. The complex minor with those columns has entries
+$$
+ C_{ij}=(\eta-1)X_j/(Y_i-X_j)-1 .
+$$
+It is invertible at every genuine positive-mark collection. Indeed if $Ca=0$, put $S=\sum_j a_j$ and
+$$
+ R(z)=(\eta-1)\sum_j a_j X_j/(z-X_j)-S.
+$$
+If $S=0$, the numerator has degree $\le k-1$ and vanishes at $k$ distinct $Y_i$; residues then give $a=0$. Otherwise its numerator has degree $k$ and leading coefficient $-S$, so
+$$
+ R(z)=-S\prod_i(z-Y_i)/\prod_j(z-X_j).
+$$
+At $z=0$, $R(0)=-\eta S$, and hence $\prod_iY_i/\prod_jX_j=\eta$. This is impossible for a proper set of moving gaps: the sum of ALL positive displacements measured along their original gaps is strictly between zero and $2\pi$ and is congruent to $\varphi$ by the true determinant of the rank-one operation; it is therefore precisely $\varphi$ for $0<\varphi<2\pi$. The proper subset sum is strictly between zero and $\varphi$. This argument also applies if there are stationary dark labels at repeated old poles, since only the moving labels contribute to the determinant displacement. Notice the deliberate proper-subset restriction; the full set is singular by determinant conservation.
+
+In real unfolded variables let $C_j(u)=N^{-1}\cot(\pi(u-x_j)/N)-\cot(\varphi/2)/N$ and $G(u)$ the exact exterior field including its exterior mark normalization term, as in the previous source. For a root vector $y=(y_1,\ldots,y_k)$ in the product of its designated gaps, define
+$$
+ M(y)_{ij}=C_j(y_i),\quad e(y)=-M(y)^{-1}(G(y_i))_{i=1}^k.
+$$
+On the actual image, $M$ is invertible by the preceding minor argument and $e(y)\in(0,\infty)^k$. Conversely any such solved positive vector gives exactly these roots by uniqueness in each gap. The real map from the independent raw free vector to the chosen roots is therefore globally injective, smooth and locally invertible. Differentiating the linear equations gives
+$$
+ D_y e=-M(y)^{-1}\operatorname{diag}\big(F'_{e(y)}(y_i)\big),
+$$
+where $F_e(u)=G(u)+\sum_j e_j C_j(u)$ is the complete real equation field. Its derivative never vanishes at a gap root. The exact conditional density on the product of gaps, with zero elsewhere and zero when the solved vector is not positive, is
+$$
+ \boxed{f(y\mid{\rm exterior})
+   =\exp(-\sum_j e_j(y))
+     \frac{\prod_i |F'_{e(y)}(y_i)|}{|\det M(y)|}.}                 \tag{2}
+$$
+Outside the image (including possible zero determinant with no positive solution) it is zero. This uses the genuine independent Exp density, not an independence assumption for normalized Haar weights. With coinciding old labels one may either select one raw Exp mark of each free group and condition on the other marks in the group, or free grouped Gamma marks and replace their factor in (2) by the corresponding product Gamma density. The same exact minor proof holds for distinct named gaps.
+
+For the infinite canonical law in the simple case, use $C_j(u)=1/(\pi(u-x_j))$, $G$ the exterior canonical marked field minus the finite level; the matrix is the ordinary invertible real Cauchy matrix for **all** choices of one root per selected gap. The same argument yields (2) literally for the limiting conditional law. The local-TV theorem can thus be viewed as an exact density continuity result; the compact-root-map proof is more robust near gap boundaries and avoids any unproved integrable uniform bound on (2).
+
+## 2. Bounded multiplicities: exact sharp number of independent updates
+
+Let the initial weak stationary limit have unit ergodic-component density, and almost surely every multiplicity be at most $r$. The maintained weak bead continuity theorem allows all multiplicities and preserves component density, with the exact update rule: an old multiplicity $m$ retains $m-1$ points at that atom, and each open gap between successive distinct atoms receives one simple point strictly inside. Thus all output multiplicities are at most $\max(1,r-1)$, regardless of the positions of the old and new points. Iterating $r-1$ times with fresh independent Haar directions and fixed nonidentity phases (or phases independently drawn off identity) gives joint weak transfer, and the limit after $r-1$ updates is simple. Apply the single-step strong-Feller theorem to the $r$th update. The prelimit spectra may themselves have multiplicities; this is allowed by its hypotheses as long as the input limit to the final step is simple.
+
+Sharpness: take deterministic simple finite clusters of $r+1$ very close unfolded points around each center of spacing $r+1$, one common uniform origin. For instance use $N$ multiple of $r+1$ and cluster offsets $j\epsilon_N$ for $0\le j\le r$, $\epsilon_N\to0$. For unrestricted integer dimensions one may adjust at most $r$ extra labels using centers at spacing $N/\lfloor N/(r+1)\rfloor$; the bounded-window law has the same limit. The limit is a stationary $(r+1)$-fold clock of component intensity one. In the limit each of the $r$ genuine updates removes exactly one retained label at every original cluster center, leaving after $r$ steps one label at each evenly spaced original center. Every interval of length greater than $2(r+1)$ therefore contains an exact pair distance $r+1$ almost surely. All prelimit initial spectra are simple and all genuine reflections keep simplicity almost surely by strict interlacing; conditional on the entire spectrum before the last update, the latter spectrum after the independent last Haar update has a local angle density by (2) for proper collections of moving gaps, or the full simplex-inverse argument of the preceding proof for the complete class. Any exact pair distance has conditional probability zero, hence also unconditionally after the finite updates. This is a local TV discrepancy of one on that interval. Thus the number $r$ in the uniform bounded-multiplicity conclusion cannot be reduced to $r-1$ for inputs of multiplicity $r$ (apply the same construction with one fewer update). For $r=1$, the necessity of at least one regularizing perturbation is evident even from deterministic simple weak-Sine spectra whose rooted local laws are supported on translation curves. No assertion about a **single** simultaneous orthogonal rank-$r$ perturbation follows by replacing the independent sequence.
+
+## 3. Gaussian dither of a native vector: conditioned density smoothing with genuine phase normalization
+
+For clarity apply an independent common uniform complex phase to $v_N$ before (1); this changes $v_Nv_N^*$ not at all. The dither law is rotation invariant, so multiplying its entire input vector by an independent common phase also leaves the law of (1)'s projector unchanged. In the old eigenbasis let $a_{j,N}=\sqrt N\langle e_j,v_N\rangle$. These complex amplitudes have exactly $\sum_j|a_{j,N}|^2=N$. Uniform balanced fixed-degree design accuracy implies that on every fixed list of distinct labels they converge jointly to independent standard proper complex Gaussians: mixed moments of unequal total holomorphic/antiholomorphic degrees vanish after the independent uniform scalar, and equal-degree moments converge by the design and the exact Haar-vector moment formula. Their next higher even moments ensure uniform integrability; the proper Gaussian joint moment law is determinate by its exponential moment around zero. This works for every fixed choice of labels, uniformly over basis and label list, and in particular for labels selected by the old configuration and common origin. The independent random vector $\gamma_N$ in this basis is still independent standard proper complex Gaussian conditional on the old configuration and the entire native vector.
+
+The raw new marks before normalization are
+$$
+ E_{j,N}=\left|\sqrt{1-\delta^2}\,a_{j,N}+\delta G_j\right|^2.
+$$
+Their sum divided by $N$ tends to one uniformly in the source and $0\le\delta\le1$: expand the square, use the exact base norm and $\sum |G_j|^2/N\to1$, while the cross term divided by $N$ has conditional second moment at most $1/N$. Their first means converge uniformly to one with superpolynomial error. For any fixed list the joint pairs $(a_{j,N},G_j)$ converge to independent pairs $(A_j,G_j)$ of proper complex normals, marks then converge to iid Exp(1) because $\sqrt{1-\delta^2}A_j+\delta G_j$ is a proper variance-one normal. The same assertions hold for any deterministic $\delta_N\to\delta\in[0,1]$; at $\delta=0$ they are weak, not mark-density convergence.
+
+We also need the exact local field and its exterior derivative. Conditional on $a$, two distinct raw marks depend on independent $G_j$, and their means are $(1-\delta^2)|a_{j,N}|^2+\delta^2$. The centered conditional covariance of distinct marks is zero, while the mean conditional variance is uniformly bounded (Gaussian quadratic moments and the uniform base fourth moments). Therefore the unconditioned covariance of their linear combination satisfies, uniformly for deterministic coefficients,
+$$
+ \mathbb E\left|\sum_j b_j(E_{j,N}-1)\right|^2
+ \le C\sum_j|b_j|^2+O_A(N^{-A})(\sum_j|b_j|)^2
+ \quad\text{for every fixed }A.                                  \tag{3}
+$$
+Indeed the off-diagonal covariance is $(1-\delta^2)^2$ times that of the native squared amplitudes, whose covariance differs from Haar by superpolynomial error; the Haar centered amplitude covariance form is bounded by the identity. Mean errors have the same arbitrarily small polynomial contribution. The added conditional diagonal variance is uniform by the elementary complex Gaussian variance formula. Thus the marked far-field and derivative estimates of the maintained original bead-continuity result apply verbatim to these raw marks: near terms converge jointly by marking convergence, the unmarked conjugate Poisson gauge disappears under unit component density, centered remote marks satisfy (3), and differentiating the far kernel has integrable inverse-square tails. The random normalization just proved permits exactly the finite raw equation of the preceding source. Importantly, the convergence can include the *unperturbed* finitely many complex $a_{j,N}$ as well: fixed local marking is by the full pair $(a,G)$, and the same remote gauge estimates go to zero in probability, also jointly with any such local coordinates.
+
+Fix $\delta>0$ now. For a simple limiting old process choose the consecutive free left poles of the gaps intersecting the window exactly as in the preceding strong-Feller proof. Condition on the old spectrum, the entire base native vector (with the randomized scalar), and the outside dither $G_j$ only. The free *raw* marks then are independent, with distributions
+$$
+ \mathcal L\left(\left|\sqrt{1-\delta^2}\,a_{j,N}+\delta G\right|^2\right),
+ \quad G\text{ standard proper complex Gaussian}.
+$$
+Each has a probability density on $(0,\infty)$ by polar-coordinate change of variables, even when the base value is zero. More importantly the distribution depends continuously in TV on the base complex value: the translated two-dimensional Gaussian measures have density convergence in $L^1$ under translation (for example approximate by a compact smooth density and use its gradient), and squaring the modulus contracts TV. Thus convergence of the finitely selected base values gives TV convergence of the joint independent free-mark densities on the positive orthant.
+
+From the preceding exterior field convergence, after subtracting free raw terms, the environments now include both the selected base complex values and the exterior field. They couple convergently exactly as in Section 1 of the previous proof (the free dither variables are independent of these environments conditional on the base vector and selection). On each convergent realization the finite root maps still converge locally in $C^1$ with nondegenerate limiting Cauchy Jacobian. Apply the finite-dimensional pushforward lemma to the limiting positive free-mark density; the difference between the finite free-mark density and the limiting one already converges in TV, and pushes forward contractively. Conditional output restrictions converge in TV, and integrate against the environment coupling by bounded convergence. In the limit, conditional on the old process, the base complex values in the free set are independent proper normals, independent of all exterior pairs (the canonical exterior field is determined by the exterior marks and no escaped gauge). Their independent dithers give exactly independent Exp(1) marks as stated. Thus the limiting *marginal* output is the ordinary canonical Haar bead law. The proof never assumes the native undithered finite mark law itself has a density, nor does it perturb the original $U_N$ before defining the auxiliary reflection.
+
+## 4. Vanishing noise, reverse test, and the sharp absence of a universal speed
+
+For a fixed input family satisfying the forward hypotheses, take a fixed sequence $\delta_\ell\downarrow0$ of positive dither strengths. The preceding fixed-$\delta_\ell$ theorem gives one common limiting output. Choose increasing dimensional thresholds so that for all $N$ beyond the $\ell$th threshold its output TV error on each of the first $\ell$ integer-radius windows is $\le1/\ell$ when using $\delta_\ell$. This standard diagonal choice defines a possibly very slowly decreasing $\delta_N$, and gives the promised local-TV conclusion on every fixed compact window. This is an existence statement conditioned on actual weak simple input convergence, not a constructive quantitative speed independent of the family.
+
+For the reverse implication, if the dithered output has weak Sine₂ (in particular if its local restrictions tend there in TV), interlacing gives input component density one exactly as in the prior retrospective theorem. For every convergent input subsequence the local marks of the dithered vector have the same canonical iid Exp weak transfer by the estimates above, including $\delta_N\to0$ and also fixed $\delta$. Hence its weak output is exactly the same canonical bead transform as a genuine independent Haar reflection. The prior retrospective result identifies the input law with Sine₂. The native short bridge fits the assumed **fixed-degree** moments. This equivalence gives a genuine auxiliary experiment; it does not prove that the experiment attains Sine₂ for the actual native deterministic spectrum.
+
+No universal arbitrarily fast vanishing speed follows solely from fixed-degree moment accuracy. Indeed take the finite-support exact growing-degree design comparators of the previous source on deterministic weak-Sine arrays. At zero dither the list of reflected spectra is finite for each $N$; whenever two points lie in a fixed window, their distance is drawn from a finite list. For each $N$ choose an open small neighborhood of that list whose corresponding pair-distance event has Sine probability less than $1/N$ (absolutely continuous factorial two-point measure on the compact window). For that finite $N$, as $\delta\downarrow0$, the ordinary finite matrices and their spectra converge to their undithered versions in probability, and restriction counts away from window endpoints converge almost surely in a common-root coupling. The common origin gives probability zero to hitting endpoints. Thus one may choose $\delta_N>0$ as small as desired, tending to zero, so that the probability of the neighborhood event differs from its undithered probability of having at least two points by at most $1/N$. The undithered weak output is Sine₂ by the fixed-design weak theorem, so the dithered TV distance is bounded below asymptotically by the Sine probability of at least two points in that window. This can be made arbitrarily close to one by a large fixed window. Therefore the slow diagonal choice in the positive result has a real logical purpose and cannot be replaced by an arbitrary prescribed vanishing schedule from only the fixed-degree assumptions.
+
+No full-circle TV or joint input-output TV statement is made. Neither the repeated-reflection chart nor Gaussian dither supplies an independent unmeasured BGS perturbation; it is an auxiliary positive-measure comparison to an equivalent local target.
+
+
+---
+
+**Study 3 · closed-square-gap**
+
+# A finite, dimension-free square-gap law for genuine shallow resonances
+
+**Physical input and scope.** Take any deterministic circle unitary of degree $N\ge2$, including the literal unheated BGS matrix at fixed nonzero coupling. We give the proof first for simple spectra and handle all multiplicities in §3a; simplicity in particular holds on the native $41^n$ tower by BGS-FM-008. Open it by deleting ONE genuinely Haar unit vector, not by drawing a new matrix or replacing its time series. In the simple case use radian angles $\theta_j$ for the boundary points of the scalar Schur field (the conjugation convention only reflects all angles). Set $e_j=Nw_j$ with $w_j$ the port spectral weights in the closed eigenbasis. Write $g_j=N(\theta_{j+1}-\theta_j)$ in cyclic order and $F_N(s)=N^{-1}\#\{j:g_j\le s\}$. For every inner zero $a$, denote its depth by $b=-N\log |a|$; count also the obligatory center zero at infinite depth, so there are $N$ zeros. The others are the conjugate true compression eigenvalues. Put $D_{N,v}(d)=N^{-1}\#\{a:b\le d\}$ and $D_N(d)=\mathbb E_vD_{N,v}(d)$. All estimates below are finite. They concern actual eigenvalues, not singular values of a nonnormal matrix.
+
+**Theorem.** Uniformly in the matrix and dimension, for $0<s\le1,d>0$,
+\[
+ F_N(s)\,[1-C m(s+s^2/d)]\le D_N(d),\qquad
+ m(x)=\min\{1,x(1+\log_+(1/x))\}.                                      \tag{1}
+\]
+For $0<d\le s^2$,
+\[
+                   D_N(d)\le F_N(s)+C(d/s^2)^{1/3}.                     \tag{2}
+\]
+Both sides have coefficient one on the raw empirical fraction. In particular for any moving $d\downarrow0$, $F_N(s_-)\,(1-o(1))\le D_N(d)\le F_N(s_+)+o(1)$ whenever $s_-\ll\sqrt d\ll s_+\le1$; no averaging of dimensions, TI, moment assumption on original gaps or uniform integrability of original counts. Thus absence of a positive fraction of arbitrarily shallow poles and absence of a positive fraction of vanishing actual gaps are equivalent with explicit two-parameter bounds. Applied with the actual half-plane census and late absorption of d67a6082 (Neumann, turn-2355), this gives a deterministic CLOSED-spacing test for that speed/no-loss clause of the unheated criterion. Its *conditional odd phase* remains a separate unsolved requirement, and no small-gap estimate for the actual map is inferred.
+
+## 1. Two exact marginal identities
+
+Write $H(z)=\sum_j w_j(\zeta_j+z)/(\zeta_j-z)$, $S=(H-1)/(H+1)$, $\zeta_j=e^{i\theta_j}$. Its finite Blaschke zeros are the above $a$'s with multiplicity; indeed partial fractions/cofactors of the original rank-one compression identify the $N-1$ nontrivial factors, with conjugation determined by the choice of boundary points. At each zero $H(a)=1$, so for $P_a(t)=(1-|a|^2)/|e^{it}-a|^2$
+\[
+               A_{aj}=w_j P_a(\theta_j),\qquad
+               \sum_j A_{aj}=1,\qquad\sum_a A_{aj}=1.                    \tag{3}
+\]
+For the last equality the argument derivative of the finite product is $W(t)=\sum_aP_a(t)$; the residue at the simple point $S(\zeta_j)=1$ gives $W(\theta_j)=1/w_j$ by angular differentiation. Positive weights make the field cyclic. In particular each term of (3) is at most one. Every actual adjacent closed gap $I_j$ carries exactly one turn $\int_{I_j}W(t)dt/(2\pi)=1$: between consecutive 1-crossings the phase increases by $2\pi$. Finally at a uniformly chosen boundary angle $S(e^{it})$ has Haar circle law, since $S(0)=0$, and all nonconstant positive powers have zero mean by analyticity. Thus $|H|$ has the absolute standard Cauchy law there, in particular $\Pr_t(|H|>L)\le C/L$. This last statement is exact for every fixed positive-weight realization, not a phase-independence assumption.
+
+## 2. Each small gap demands a shallow pole in summed winding mass
+
+For an arc $I$ of angular length $u=g/N$, $g\le1$, with left endpoint $t_0$, one has for every $b\ge d$
+\[
+ \int_I P_a(t)\frac{dt}{2\pi}\le \frac{C}{N}(g+g^2/d)P_a(t_0).         \tag{4}
+\]
+Here $a=0$ is included. To see it put $l=|e^{it_0}-a|$. If $l\ge2u$, the integrand is at most four times its left value. Otherwise $l<2u$, $1-|a|\le l<2u\le1$, and $1-|a|^2\ge c\min(b/N,1)$. Hence $P_a(t_0)\ge c\min(b/N,1)/u^2$. If $b/N\le1$ this gives $1\le C(g^2/(bN))P_a(t_0)$; if $b/N>1$, $1\le C u^2P_a(t_0)\le C uP_a(t_0)$. Use total integral one. This proves (4), including the harmless possible equality $2u=1$.
+
+Write $a_0=s+s^2/d$. By (3),(4) broad poles carry at most $C a_0/e_j$ turns in $I_j$ if $g_j\le s$. We may include $b=d$ in the upper bound on the broad complement. Disjointness and positivity give $ND_{N,v}(d)\ge\sum_{g_j\le s}(1-Ca_0/e_j)_+$. For a true complex Haar port the marginal $e_j$ has density $(N-1)/N\,(1-e/N)^{N-2}$ on $0<e<N$, bounded by one (also for $N=2$). Splitting $e<a_0$, $a_0\le e\le1$, $e>1$ yields $\mathbb E\min(1,Ca_0/e_j)\le C' m(a_0)$. This proves (1); disjointness of the marked weights is not asserted or needed.
+
+## 3. Long gaps cannot absorb a positive amount of shallow winding for free
+
+Write $z=d/s^2\le1$. Large fixed $z$ is covered by increasing the universal constant in (2), so take $z\ll1$. Pick $\alpha=z^{1/3}\le1$, $r=\sqrt{\alpha d}\ll s$. A long gap $I$ has length at least $s/N$. Call its endpoints good if both $e_j\ge\alpha$. For any zero of depth $0<b\le d$, (3) at any good label forces the radian-unfolded circular distance $q=N\operatorname{dist}(\arg a,\theta_j)$ to satisfy
+\[
+        q\ge c\sqrt{\alpha b}.                                         \tag{5}
+\]
+Indeed $P_a(\theta_j)=\sinh(b/N)/(\cosh(b/N)-\cos(q/N))\ge cNb/(b^2+q^2)$; (3) and $b/\alpha\le z^{2/3}\ll1$ give (5). Such a zero cannot have center exactly at a good label.
+
+Suppose a good long gap contains the center of some shallow zero. About that center take the subarc of radius $c'\sqrt{\alpha b}/N$, entirely in $I$ by (5), and of diameter at most $s/(2N)$. Integration of the Poisson tail outside this arc gives this zero's winding mass there at most $C\sqrt{b/\alpha}$: for angular distance $q/N$, $0<b\le1$, $P_a\le CNb/(b^2+q^2)$, $0\le q\le\pi N$. Hence on the part of $I$ outside that subarc the *total* winding mass is at most $C\sqrt{d/\alpha}$, since the gap carries exactly one and this single zero already accounts for the rest. On either of those two remaining intervals the phase of $S$ is within $2\pi C\sqrt{d/\alpha}$ of 1 in angular distance by integrating from its corresponding closed endpoint. Thus $|H|$ is at least $c\sqrt{\alpha/d}$ on this complement of length at least $s/(2N)$. Distinct such gaps are disjoint, and the exact boundary Cauchy estimate gives at most $CN\sqrt{d/\alpha}/s$ such good long gaps. Bad long gaps are at most $2\#\{e_j<\alpha\}$. Their winding cost (and that of the preceding exceptional good gaps) is at most one per gap.
+
+In every other long gap there is no shallow center and both endpoints are good. On the two edge strips of length $r/N$, $P_a(t)\le P_a(t_{\rm left})+P_a(t_{\rm right})$ for any shallow $a$, since a circle Poisson profile without its center on the arc can attain its maximum only at the boundary. By (3) the edge strips cost at most $C r/\alpha$ turns per gap. In the remaining central pieces every shallow center is at circular angular distance at least $r/N$ from every point of the piece, including centers in other gaps or at bad labels. Integrating their tails over the **union** of pieces costs at most $C d/r$ times the total number of shallow poles, hence at most $CNd/r$, not that cost per gap. All gaps with $g_j\le s$ in aggregate cost at most $NF_N(s)$. Altogether for this fixed port
+\[
+ D_{N,v}(d)\le F_N(s)+2N^{-1}\#\{e_j<\alpha\}
+       +C\{s^{-1}\sqrt{d/\alpha}+r/\alpha+d/r\}.                      \tag{6}
+\]
+Averaging and using $\Pr(e_j<\alpha)\le\alpha$ proves (2). The proof never replaces the closed spectrum by a random one. Finite (4),(6) apply to other cyclic probes with their own weight costs; without control of those weights one must NOT import the Haar estimate for arbitrary fixed probes.
+
+## 3a. Multiple eigenvalues, dark states, and the normalization
+
+Suppose there are $q$ distinct sites of multiplicities $m_j$. In the actual compression $m_j-1$ dark copies at site $j$ have depth zero. Indeed their within-eigenspace directions orthogonal to the port are invariant, and the remaining $q$-dimensional closed problem is the simple-site one with grouped weights $W_j$ (positive almost surely). The reduced inner function has only $q$ zeros, including its obligatory center zero. The *original* empirical gap list likewise has exactly $N-q$ zero gaps, then the $q$ gaps between successive distinct sites. In $D_{N,v}$ count the dark compression eigenvalues in addition to the reduced inner zeros. Both displayed estimates hold with **original** $N$ in all lengths, depths, $e_j=NW_j$, and normalizers. Indeed (3) and one complete turn between sites hold on the reduced cyclic system; (4)--(6) charge only the corresponding $q$ gaps/zeros, use $q\le N$ in cost estimates, and one then adds the identical $(N-q)/N$ on the two sides. Each grouped Haar weight dominates the weight of any chosen original label at that site, so its lower tail and expected $\min(1,Ca_0/e_j)$ cost are no worse than the individual ones already proved, without assuming independent groups. For $q=1$ the only reduced zero is central and both empirical fractions equal $(N-1)/N$ for $s\le1$. This distinction is essential: a reduced inner zero process alone does not count the genuine protected boundary eigenvectors.
+
+## 4. Why the exponent two in the scale cannot be improved
+
+Fix any $N\ge2$, any distinct spectator angles away from 1, any positive weights summing to one, and close two original simple labels $\lambda_{\pm}=e^{\pm i g/(2N)}$ while keeping the rest fixed. We use the compression variable here, without the conjugation of the Schur chart; depths are identical. Its cofactor polynomial is $p(z)=\sum_j w_j\prod_{k\ne j}(z-\lambda_k)$; at $g=0$ it has precisely a simple zero at 1, with nonzero derivative there proportional to $w_-+w_+$. The nearby root $\zeta$ obeys, at first order,
+\[
+ \zeta=(w_-\lambda_+ + w_+\lambda_-)/(w_-+w_+)+O(g^2)
+\]
+for this fixed configuration: multiply the secular equation by $(z-\lambda_-)(z-\lambda_+)$; the analytic spectator sum enters multiplied by both small differences. For $g>0$ this is a genuine open disk eigenvalue, and from the conjugate of (3), $1-|\zeta|^2=(\sum w_j/|\zeta-\lambda_j|^2)^{-1}$. The two distances have leading magnitudes $w_{\pm}g/(N(w_-+w_+))$, each with its OWN weight. Therefore its depth satisfies
+\[
+           \lim_{g\downarrow0} b/g^2
+             =\frac{e_-e_+}{2(e_-+e_+)^3}>0.                            \tag{7}
+\]
+This holds almost surely with genuinely Haar marks too; the other spectrum does not occur in the leading coefficient. In particular neither going to one full power of $g$ nor arbitrarily changing the square on either side is a sharp microscope. For the explicit fixed example of $N=2q$ points $e^{2\pi i j/q\pm ig/(2N)}$ and equal port weights, periodic summation gives $S(z)=u(c-u)/(1-cu)$, $u=z^q,c=\cos(g/4)$. Exactly half the poles have depth $-2\log\cos(g/4)\sim g^2/16$; the rest are central. This is a comparator, not a new identity for BGS. The cofactor computation works in odd dimensions including 41.
+
+**Prior scope.** The true infinite-width census and the no-loss/late-survival equivalence are already d67a6082 and its frozen-port successor; the native-prefix obstruction BGS-TRACE-1065 already permits extremely near closed/near-boundary clusters. The new conclusions here are the uniform finite *two-sided square-gap inequalities at arbitrary moving scales*, plus the actual doublet coefficient (7), not merely the existence of ill-conditioned examples. Nothing here proves unheated Sine, canonical signed cancellation, a small-gap upper for native fixed coupling, or sign symmetry conditioned on the interior poles.
+
+
+---
+
+**Study 4 · frozen-rotor**
+
+# A single frozen semicircle rotor as a microscopic Dyson probe, with one-frame transfer of count tails back to the unheated source
+
+**General theorem and genuine deterministic BGS interface, not a proof of BGS.** No walk, resampling of a kick, large global heat time, or randomization of the physical matrix is part of the input test. At one fixed microscopic age the perturbed readout is obtained by left multiplying the prescribed matrix by a single frozen matrix with a prescribed, centered, deterministic logarithmic spectrum. Its local weak law agrees with that of genuine circular Dyson heat for almost every choice of its initial orientation. Even cubic-count uniform integrability of this one-frame readout suffices almost surely for genuine unheated pair integrability. This last assertion does not follow by applying a weak-law concentration estimate to unbounded counts.
+
+## 1. Single-time all-label comparison
+
+Angles are radians before multiplying by N/(2π). Let q_j be the j/N quantiles of the standard semicircle density (2π)⁻¹√(4−x²) on [−2,2], j=1,…,N, with q_N=2. Put Q=diag(q_j−2/N), which is exactly traceless by q_(N−j)=−q_j, 1≤j<N. Let V be Haar on U(N), chosen independently of any prescribed deterministic input U=U_N. Set
+
+    R_s(V)=V exp(i√t Q) V*,       t=4π²s/N.                                  (1)
+
+Let B_t be true unitary Brownian motion from identity with physical generator Δ_HS/(2N) for the real unnormalized Hilbert–Schmidt metric. Thus the eigenangles of B_t U unfolded by N/(2π) have the repository microscopic Dyson time s. For every ε>0 and deterministic 0≤s=s_N≤N^(1/3−ε) there is a coupling of B_t and Haar V such that, with probability 1−O_D(N^(−D)) for every D, **the same event works simultaneously for every input U**: the N eigenangles of B_t U and R_s(V) U admit a cyclic matching with each unfolded displacement at most
+
+    d_N = C [ s^(3/2) / √N  +  √s N^(−1/6+o(1)) ].                           (2)
+
+The o(1) is deterministic and independent of s,U. This is a one-endpoint statement. It does not couple true Brownian paths by a commuting one-parameter subgroup. The event in (2) is simultaneous over U because it is an event for the increment itself; it says nothing about Haar concentration of a test with an adversarial V-dependent U.
+
+**Proof.** In angular units couple the increasing ordered circular Dyson lifts Θ_j and the increasing real Hermitian Dyson eigenvalues X_j synchronously, with diffusion coefficients N⁻¹/² and drifts respectively
+
+    bᶜ_j(θ) = (2N)⁻¹ Σ_(k≠j) cot((θ_j−θ_k)/2),
+    bˡ_j(x) = N⁻¹ Σ_(k≠j) 1/(x_j−x_k).
+
+These are the classical radial equations; e.g. the logarithmic derivatives of the circular and ordinary squared Vandermonde are respectively Σ cot((θ_j−θ_k)/2) and 2Σ1/(x_j−x_k), multiplied by 1/(2N) in the generators. To start at the common multiple origin one may first use the same increasing distinct start in [−δ,δ]. The eigenvalue SDEs are locally Lipschitz on the respective collision-free chambers, with no collision in their interiors for beta two. A direct justification when starting distinct: for the real and circular processes h=∏_(j<k)(x_k−x_j) or ∏_(j<k)sin((θ_k−θ_j)/2) is positive until a collision and is a Laplacian eigenfunction (alternant determinant of monomials for the harmonic real Vandermonde, or equally spaced exponentials for the circular one). For the real polynomial, its Laplacian is alternating of degree two less than its minimal alternating degree, hence zero. The drift is N⁻¹∇log h. Its generator sends 1/h to a constant multiple of 1/h. The resulting exponential-in-time multiple of 1/h is a positive local martingale; stopped before the positions leave any compact chart, hitting h↓0 has probability zero by the maximal inequality. Patching the charts gives the ordered equations up to any needed exit; the real process has the eigenvalue law of Hermitian Brownian plus its deterministic initial diagonal by the standard radial formula, and the circular one of B_t times the initial unitary. Finite-matrix endpoint laws are continuous in those initial matrices; pass δ↓0 by endpoint coupling compactness (see below). No infinitesimal simplicity assumption at the common origin enters.
+
+There are constants C,c>0 independent of N,t such that with probability ≥1−C exp(−cN), on 0≤u≤t all real eigenvalues have magnitude at most δ+C√t. Indeed x↦x*H_u x for each fixed unit x is a real Brownian motion of variance u/N for normalized Hermitian matrix Brownian motion; the reflection bound and a 1/4-net of the complex sphere of size at most 9^(2N) bound sup ||H_u||op by C√t. The deterministic initial diagonal costs δ. For |y|≤1, |(1/2)cot(y/2)−1/y|≤C|y| by the removable Taylor expansion. While the circular coordinates have magnitude ≤2(δ+C√t), with δ small and N large, the coordinatewise error |bᶜ_j(Θ)−bˡ_j(Θ)| is at most C'(δ+√t). For the difference of the two linear drifts, at an index j maximizing Θ_j−X_j the ordered differences Θ_j−Θ_k and X_j−X_k have the same sign, the former is at least the latter, and reciprocal is decreasing on that sign interval. Thus bˡ_j(Θ)−bˡ_j(X)≤0, with the reverse at a minimizing index. The Brownian noises cancel, so the upper Dini derivative bound for a finite maximum yields max_j |Θ_j−X_j|≤ C't(δ+√t). This prevents the putative first exit when t=o(1), so holds through t. Taking weak limits of the coupled finite endpoint laws as δ↓0, for each fixed N,t, preserves the probability of the closed discrepancy bound by Portmanteau (one may first use slightly enlarged bounds). On the good event the lifts lie in the same fixed small chart; modulo 2π and using a bounded ordered-chart extension elsewhere is equally sufficient. At zero start X_j(t) are exactly √t times normalized GUE eigenvalues in increasing order.
+
+For this normalized GUE (total variance in each row one), use Erdős–Yau–Yin, *Rigidity of Eigenvalues of Generalized Wigner Matrices*, Adv. Math. 229 (2012), 1435–1515, DOI 10.1016/j.aim.2011.12.010, [arXiv:1007.4652v7](https://arxiv.org/pdf/1007.4652v7), Theorem 2.2, (2.25), PDF p.8. In particular with overwhelming probability max_j |X_j(t)/√t−q_j|≤N^(−2/3+o(1)), with polylogarithmic-to-subpower loss, and the stronger indexed bound has the further factor min(j,N+1−j)^(−1/3). All variance and tail hypotheses hold for Gaussian entries. Coupling an independent Haar V to these ordered lists, V diag(e^{iΘ_j}) V* has exactly the central B_t distribution, even if an arbitrary measurable convention was used outside the small chart. The centered rotor has determinant one; the discarded deterministic shift 2√t/N is included in the bound. On the good event the two increments share their eigenframe and their maximum angular discrepancy is O(t^(3/2)+√t N^(−2/3+o(1))). Interpolating their increments by the common diagonal angular straight line before any U gives a unitary path of Hermitian generator of operator norm at most this maximum. Every angle can be matched along the path with speed at most its operator norm, including at multiplicities (local Hermitian logarithm and min-max; first variations are the eigenvalues of the compressed generator). Multiplication by N/(2π) proves (2). The zero time is exact.
+
+Consequently any fixed tuple of interval counts of these two systems at the *same* uniform origin differs with probability O(number of endpoints times d_N) plus the exceptional probability: a crossing requires at least one original label within unfolded distance d_N of an endpoint, whose probability is at most 2d_N per endpoint by exact common-origin first intensity. The complete weak laws have asymptotically identical limits, for arbitrary inputs without moment assumptions. Moreover annealed local pth-count UI transfers in either direction for every fixed finite p≥1: on the good event a count on I is bounded by the other count on I+[−1,1] for all sufficiently large N. On the bad event counts are at most N in any fixed subperiod interval, costing at most N^p Pr(bad)=o(1). Uniform UI on unit intervals gives UI on fixed enlarged intervals by a finite covering and the convexity bound on a sum. This is not TV comparison for continuous positions.
+
+## 2. Freezing the whole orientation for bounded local tests
+
+For a fixed tuple of k interval counts and any real function with absolute value ≤1, write F_U(V) for its expectation over the *single* common origin of R_s(V)U. All rotation dependence is solely in the one now frozen V. For two inputs A,B the root-averaged bounded count test differs by at most Ck ||A−B||₁, the unnormalized nuclear norm. Indeed diagonalize AB* and interpolate by its shortest eigenphases. One angular rank-one factor of phase a moves total absolute angular length ≤|a| (all phase velocities have the same sign and their sum is one for unit speed). Union bound over labels, interval endpoints, and all factors gives the claim since Σ|a|≤(π/2)||AB*−I||₁. This also follows from the separately established finite-aperture transport lemma on current main.
+
+For V,W, subtract the identity in D=exp(i√t Q) and telescope the two conjugations. This bounds ||VDV*−WDW*||₁ ≤ 2√N ||D−I||op ||V−W||HS ≤ C√(Nt)||V−W||HS. Hence F_U has Hilbert–Schmidt Lipschitz constant Ck√(Nt). Haar logarithmic Sobolev with constant 6/N for the unnormalized HS distance (Elizabeth and Mark Meckes, *Spectral measures of powers of random matrices*, ECP 18 (2013) no.78, [arXiv:1210.2681](https://arxiv.org/abs/1210.2681), Theorem 15 and Corollary 17) gives
+
+    Pr(|F_U(V)−E F_U(V)|>a) ≤ 2 exp(−c a²/(k²t)).                         (3)
+
+Together with (2) this compares a typical single frozen rotor directly to the true heat expectation. For each fixed finite collection of observables at a fixed s>0, it holds uniformly on any prescribed finite family of inputs with log cardinality o(N). More generally use log cardinality o(1/t) for a moving deterministic schedule in (2). For any countable *fixed* set of s and of tests, for the one given input sequence, the errors tend to zero almost surely under **any coupling across dimensions** of the Haar V_N, by (3), Borel–Cantelli and a countable intersection. A countable determining class of bounded tests of counts in rational intervals suffices for the full weak law by tightness from the exact first intensity and absence of deterministic boundary atoms of stationary limits. If the frame is chosen after seeing the input family, it must come from the full-measure set for that prescribed family; (3) is not uniform over V-adaptive inputs.
+
+## 3. A one-frame unbounded-tail transfer unavailable from weak concentration
+
+Fix s>0 and finite p≥1. For the passive input sequence and **any joint coupling** of Haar frames V_N across dimensions,
+    
+    Pr(the single-frame rooted unit counts are p-UI) > 0
+       ⇒ the Haar-annealed unit counts are p-UI.                            (4)
+
+Equivalently, if the annealed family fails p-UI, its one-frame count family fails p-UI with probability one. In particular the implication needed for a single frozen typical row holds almost surely. We do **not** assert the reverse almost-sure limsup implication from an annealed bound of arbitrarily slow rate.
+
+Here is the quantitative mechanism. On the length-N circle use the periodic exponential test g_N(u)=Σ_(m∈Z) exp(−|u+mN|) and the strictly positive count Z(X)=Σ_i g_N(x_i−X) with one common root X. Its value lies in (0,CN], and translating any point by unfolded distance at most d changes each kernel term, and hence Z, by a factor between e^(−d) and e^d. For K≥1 put
+
+    H_(p,K)(Z)=Z^p min(1,Z/K),        T_(N,K)(V)=E_X H_(p,K)(Z).
+
+The functions are positive, and |log H_(p,K)(z')−log H_(p,K)(z)|≤(p+1)|log z'−log z|. For a variation of V, the relative increments differ in operator norm by ≤2||D−I||op ||V−W||HS. The shortest relative generator has operator norm at most (π/2) times that norm. The path matching from §1, followed by unfolding, gives matching distance d≤CN√t||V−W||HS. Thus log T_(N,K) is Lipschitz with constant C(p+1)N√t, independently of K and of the input. The same Haar log-Sobolev inequality and Herbst's bound give
+
+    E exp[u(log T−E log T)] ≤ exp[C(p+1)²Nt u²],  u∈R,
+    E log T ≥ log E T−C(p+1)²Nt.                                         (5)
+
+All logarithms integrable at each N,K by positivity/compactness. Since Nt=4π²s fixed, (5) gives a UNIFORM lower-tail tightness: if E T≥a>0 along any subsequence, then sup Pr(T≤b)→0 on that subsequence as b↓0. Unbounded observables need their logarithms here; applying (3) at a growing cap would not yield this inference.
+
+For completeness unit-count p-UI is equivalent to Z^p UI, both when freezing the frame and under annealing. One direction is C_[X,X+1]≤e Z(X). For the other, cover the full real line by consecutive unit bins around X for the periodic point measure. There are deterministic nonnegative weights c_k of finite sum c, bounded by C exp(−|k|), with Z≤Σ c_k C_k; every C_k has the same rooted marginal. Jensen gives Z^p≤c^p Σ(c_k/c)C_k^p. The right side is a convex average of a UI family times a constant and remains UI: splitting each C_k^p at M leaves a bounded part ≤M and a remainder of uniformly vanishing expectation, independently of its dependence across bins. UI of Z^p is equivalent to lim_(K→∞) sup_N E H_(p,K)(Z)=0: this follows from H≥Z^p 1_{Z≥K} and splitting Z≤√K versus Z>√K in the other direction. Finite dimensions cause no obstruction.
+
+If annealed UI fails, there are N_j→∞, K_j→∞ with E_V T_(N_j,K_j)≥a>0. If the single-frame UI holds on some event, T_(N_j,K_j)(V)→0 there. For each b>0 its probability is therefore at most liminf_j Pr(T_(N_j,K_j)≤b), by Fatou for eventually-small events. Taking b↓0 and (5) gives probability zero. This proves (4), with no independence across dimensions and no uniform bounded moments postulated before the implication.
+
+## 4. Native retrospective use and limits
+
+Prescribe the actual deterministic unheated family U_N. At one fixed s>0, for almost every frozen frame sequence, weak common-origin Sine₂ of R_s(V_N)U_N implies weak Sine₂ of U_N, by §§1–2 and the fixed-positive-microscopic-time retrospective Dyson theorem on main (fixed_positive_microscopic_dyson_time_retrospective_sine2.md). If this **same** one-frame readout additionally has unit-bin third-power UI, then §3, the all-label comparison in §1 and the exact whole-bin backward transport on main (whole_bin_replica_free_backward_moment_transport.md, q=3) give unit-bin squared-count UI for the original unheated U_N. Its genuine canonical V_N then tends to 8/3, and on the 41-power tower the signed remainder tends to −4/3 by the established exact direct subtotal. No native frame criterion is verified by the theorem. Neither approximate angle matching nor weak convergence alone controls the original unbounded statistic.
+
+The auxiliary rotor has exactly prescribed deterministic eigenvalues, a single post-freeze eigenbasis and fixed determinant; no assertion applies to every orientation. For example, when U is a clock and the rotor eigenvalues are arranged in the U eigenbasis in quantile order, almost all consecutive microscopic gaps still converge to one at fixed s: the unfolded perturbation of a gap is (N√t/(2π))(q_(j+1)−q_j), whose total absolute over all gaps, divided by N, is O(√t) including wrap. Thus the root law remains the translated clock (outside arbitrarily few intervals whose total length is controlled by the same L¹-gap error), not an automatically relaxed Sine law. A finite deterministic spectrum rooted by one real shift does not have local total variation distance tending to zero from any reference having a positive absolutely continuous two-point Janossy sector: two-point differences of a given finite spectrum belong to a finite set. Finally one commuting rotor used at multiple times is not the true matrix Brownian path (its relative increments commute); all one-time statements above stay separate.
+
+
+---
+
+**Study 5 · foliated-self-contact**
+
+# Exact foliated corner transfer and signed deletion of the entire long self-contact shore
+
+**Model and statement.** The original fixed \(\tau=10^{-80}\), \(N=41^n\), \(m\in[5N/4,7N/4]\), \(L=S^{-1}\), \(F=HLH^{-1}\), \(G_j=\operatorname{Fix} L^j\), with the original W6 coefficients \(\beta_j(q)\) at the physical root \(Hq\) (write \(b_j=|\beta_j|\)). No random phases, cutoffs in the quantum propagator, fitted orbit weights, altered level, or averaging over maps. Set \(\lambda=3+2\sqrt2\), \(h_0=\log\lambda\), \(C_\square=[-1/2,1/2)^2\). The complete self-register \(\mathcal R_D(Y,Y)\) consists of all genuine maximal, coherently centered zero-carry flights of at least \(D\) edges over all relative offsets, with no report for an all-zero circle. A primitive \(Y\) has no all-zero displacement at a nonzero offset. The cross-register \(\mathcal R_u(X,Y)\) has the same convention. Roots, not independent path descriptions, are counted.
+
+1. For a prescribed start, a nonzero lag and \(1\le D\le m/4\), the actual one-shore sum on the event \(I\) that the indicated \(D\) edges are coherently centered satisfies
+\[
+  \sup_{\chi\in\widehat G_m}
+  \left|\sum_{Y\in G_m}\beta_m(Y)\chi(Y)\mathbf 1_I(Y)\right|
+                      \le (2m)^C e^{-.15D}.                                      \tag{1}
+\]
+The guard is on the raw prescribed edges, not a random close-return probability. Imprimitive inputs, including zero displacement, are allowed in (1). A primitive restriction or a polynomial-Wiener multiplier costs its normalized Fourier algebra norm. The exponent is not optimized.
+
+2. In particular at **any fixed positive fraction** \(D/m\), the entire once-counted primitive shore with *any* self-report is exponentially negligible against an arbitrary primitive other shore, even on the empty cross-register, with an arbitrary bounded joint function of the two indicated complete registers. There is no adjacency, planted coding, template cleanliness, lag-to-duration ratio, or restriction on the other orbit. This holds for every \(u/\sqrt{m\log(2m)}\to\infty\), in particular every fixed positive fraction. More generally put
+\[
+ A(m,s)=C m^{4/3}s^{-2/3}\log^{1/3}(2m)
+\]
+in the range \(s/\sqrt{m\log(2m)}\to\infty\) of the native complete-register estimate fe16e2a2. The same signed sum is \(O(e^{-cD})\) when the **separate** self and cross tests have absolute value at most one, the self-test vanishes on the empty list, and \(A(m,D)+A(m,u)=o(D)\). For the joint test at these moving thresholds the same conclusion follows from the joint record proof in §5. In particular \(D=u\gg m^{4/5}\log^{1/5}(2m)\) suffices. Without a cross-test only \(A(m,D)=o(D)\) is needed. Distinct geometry and rooted or all-reroot radical exclusions are admissible. For \(D>m/4\) use the longer-register test as a function of the register at \(\lfloor m/4\rfloor\). Polynomial factors from all placements and the canonical \(N^{-2}\sum_m w(m/N)\) leave the asserted savings. These estimates do not establish the full \(C\log N\)-threshold union, or evaluate the no-common-flight remainder with two otherwise unrestricted self-avoiding shores, the cold \(J_2\), or Sine₂.
+
+The mechanism is an exact finite-branch calculus for arbitrary separated orbit pieces using one common *physical* leaf chart: **both** the phase and the principal half-density become factors each depending on just two affine scalar coordinates of all long-period anchors. Their full Fourier cost is polynomial, independently of how long the free pieces are. This removes positive-pressure losses from summing all the free anchors. The intrinsic adjacent \(17m/50\) theorem proposed in Neumann c391beb3, and its planted precursor 1706ce54, instead use an isolated loop, a long private collar and positive summation on the residual short anchor. Neither their unsigned large-mass claims nor their unreviewed candidate premises are needed here.
+
+## 1. Canonical periodic sources on every prescribed self-contact
+
+Rotate the start to zero. Reverse the ordered two passages if necessary so their separation is \(1\le b\le m/2\). Interchanging the passages reroots by a fixed amount and changes \(C_\square\) to \(-C_\square\); keep this reflected half-open convention exactly rather than identifying boundary signs. Denote the selected square by \(D_\square\). On the selected event let \(w=[(L^b-I)Y]_{D_\square}\). The original predicate is precisely \(w,L^D w\in D_\square\): for \(0<t<D\), \(L^t w\) is the linear combination of \(w,L^Dw\) with coefficients \(\sinh((D-t)h_0)/\sinh(Dh_0),\sinh(th_0)/\sinh(Dh_0)\), positive with sum at most one. This handles the actual half-open square in both orientations.
+
+First suppose \(b\ge D/2\); put \(d=\min(b,D)\), so \(D/2\le d\le b\). Take the cyclic list of blocks
+\[
+        (q,d),\quad (z,b-d),\quad(q,d),\quad (z',m-b-d)                        \tag{2}
+\]
+omitting zero-length gaps and giving each remaining gap its own independent anchor. The independent variables range over \(q\in G_d,\ z\in G_{b-d},\ z'\in G_{m-b-d}\), as applicable; their lifts lie in one fixed fundamental square. For any length \(k>0\) gap starting at \(y\), define its unique canonical displacement and anchor by
+\[
+ v=(L^k-I)^{-1}[(L^k-I)y]_{C_\square},\qquad Q=y-v\bmod\mathbb Z^2.
+\]
+Use the same rule on the first repeated block for \(q,v_1\). Both \(v,L^kv\) are uniformly bounded, since the unstable and stable eigenvalues are \(\lambda,\lambda^{-1}\). Use \(v_2=v_1+w\) on the other \(q\)-block; \(v_2,L^dv_2\) are bounded because \(w,L^dw\in D_\square\). At each block end with successor \(j+1\) write
+\[
+ v_{j+1}=L^{k_j}v_j+h_j,\qquad h_j=Q_j-Q_{j+1}+n_j,\quad n_j\in\mathbb Z^2.    \tag{3}
+\]
+The integer jumps range over a *fixed finite* set by these bounds. There is no requirement that the jump integers sum to zero. Conversely for any such jumps and anchors, (3) has a unique cyclic real solution since \(1\notin\sigma(L^m)\). Every displacement and endpoint is affine over \(\mathbb R\) in the anchors. They are uniformly bounded even off the accepted cells: solve the stable recurrence by summing past impulses and the unstable recurrence by summing future impulses on the bi-infinite periodic impulse list. The sums are bounded by a fixed geometric series since all nonempty blocks have length at least one. Also the intermediate displacements are bounded by hyperbolic interpolation. Formula (3) constructs one genuine \(Y=Q_1+v_1\bmod\mathbb Z^2\) in \(G_m\). Accept precisely
+* \((L^{k_j}-I)v_j\in C_\square\) for each canonical block (the first \(q\) and all gaps), and
+* \(v_2-v_1,\ L^D(v_2-v_1)\in D_\square\).
+The second test is at the original \(D\), including when \(d=b<D\). The first tests recover the canonical anchors, the second tests recover the unique coherent difference and hence \(v_2\); then (3) recovers all jump integers. Thus this is a bijection on each prescribed event after summing the mutually exclusive branch values. There is no primitivity assertion about the anchors.
+
+If \(b<D/2\), put \(p=1+\lfloor D/b\rfloor\ge3\), \(k=pb>D\). There are just two blocks: \(q\in G_b\) repeated \(p\) times on length \(k\), and one free \(z\in G_{m-k}\). Now \(v=(L^b-I)^{-1}w\). Its stable component is bounded, its unstable component is \(O(\lambda^{-D-b})\); in particular \(v,L^kv\) are bounded. The gap is canonical as before. Use (3) on these two blocks, accepting \((L^b-I)v,\ L^D(L^b-I)v\in D_\square\) on the first, the canonical test on the gap. This again is an exact bijection, not a replacement of an overlap by independent dates. Here \(k\le D+b<3m/8\), so the gap exists. All branch guards, including fundamental-box conventions, are a bounded number of affine halfspaces on a fixed product of the original finite root groups.
+
+## 2. Passing affine corners through the finite Fourier algebra
+
+Use the normalized Fourier \(\ell^1\) algebra. In any fixed product of at most three of these root groups the following costs are polynomial in \(2m\), uniformly in coefficients and thresholds:
+
+(a) One *off-grid* factor \(e^{i(\ell(x_1,\ldots,x_s)+c)}\) of any real affine linear form in the chosen representatives. Embed every \(G_j\) into the common ambient coordinate grid with denominator \(M=\prod|\det(I-L^j)|\) over distinct slots; \(\log(2M)=O(m)\). In each cyclic coordinate the normalized Dirichlet bound of the sampled off-grid exponential is \(O(\log(2M))\), uniform in frequency, by the geometric series and harmonic sum including the nearest mode. Tensor and restrict (restriction does not increase the norm).
+
+(b) Any affine open/closed halfspace in these representatives, including exact ties. On the finite integer grid \(v\in\{0,\ldots,M-1\}^n\), a real cut can first be moved by strictly less than the finite gap between the last accepted and the first rejected score so as to obtain a strict separator. Constant sets cause no problem. There is then an integer separator with coefficients \(M^{O_n(1)}\) and positive integral margin: append a constant to \(v\); rescale the strict positive and negative inequalities to margins \(\ge1\); a rational basic solution of this fixed-dimensional rational system has polynomial-size numerator and denominator by determinants. To allow lineality, write unrestricted unknowns as nonnegative differences and minimize their sum. A nonempty optimal compact face has an extreme point. Clearing denominators preserves the signs. The resulting integer score is bounded by \(M^{O_n(1)}\) on the grid, so its ordered sign is a cyclic interval test with period larger than twice the score range. Expand that interval with \(\ell^1\) cost \(O(\log(2M))\) and use (a) on every score Fourier atom. This also proves the bounded polytope and off-grid pullback bounds needed for (3).
+
+(c) If \(J(\xi,\sigma)\) on a bounded rectangle has bounded individual Hölder increments and rectangular increments
+\[
+ |\Delta_\xi\Delta_\sigma J|\le K|\Delta \xi|^\gamma|\Delta\sigma|^\gamma,
+       \qquad \gamma>1/2                                                        \tag{4}
+\]
+(with the same single-coordinate exponent), any factor \(J(\ell_1,\ell_2)\) with bounded real affine arguments on the whole branch has Wiener norm \(O(K(2m)^C)\), including its sup in \(K\). Reflect the axes to extend periodically on twice the rectangle without destroying (4) (split at reflection points). On a dyadic frequency rectangle \(2^i\times2^j\), integrate the squared two translation differences with shifts of sizes \(2^{-i},2^{-j}\); orthogonality bounds its Fourier \(\ell^2\) norm by \(C K2^{-\gamma(i+j)}\). Choose uniform intervals of such shifts to have a uniform positive lower bound for the mean squared multipliers throughout the shell. Cauchy gives a summable \(2^{(1/2-\gamma)(i+j)}\) bound in \(\ell^1\). Use one difference on axis frequencies. The resulting absolutely convergent Fourier series is valid pointwise; apply (a) uniformly to each atom. The identical one-variable assertion uses only its Hölder increments. Independent tensors are not assumed: \(\ell_1,\ell_2\) may each mix *all* anchor representatives.
+
+## 3. Exact physical phase and principal amplitude on switched finite pieces
+
+There is one bounded lifted region, of size independent of all durations, containing every entrance, exit, short axis path and anchor under discussion; use a fixed enlargement. The equivariant lift of \(H\) takes the two bare linear foliations onto the two true foliations. Use the ancestor's physical leaf regularity (82698a05 §1, bb7a85f5 §1; alternatively its explicit differentiated narrow-cone slope transform at \(\alpha=.9\)). The two orientable unit tangent fields \(E,G\) are uniformly \(C^{1,.9}\), with angle bounded away from zero. On the plane form product coordinates \(\Psi(u,s)\) by the intersections of the stable leaf from an arclength point \(u\) of the unstable axis through \(H0\) and the unstable leaf from an arclength point \(s\) of its stable axis. These are \(C^{1,.9}\) coordinates with bounded direct and inverse norms on the required compact rectangle: transverse \(C^{1,.9}\) flows give this in a local box, finitely many local holonomies cover each bounded crossing (global unique intersection follows from \(H\)). For a bare point with linear eigen-coordinates \((U,V)\) in this region,
+\[
+                 \Psi^{-1}(H(U,V))=(u(U),s(V)).
+\]
+The two functions are strictly monotone and individually \(C^\beta\), \(\beta>.99\), since \(H\) is Hölder and the fixed physical inverse chart is Lipschitz. No derivative or area-preservation of \(H\) is assumed.
+
+**Genuine prequantum transport.** Trivialize the lifted level-one line by parallel transport from the fixed base first on the unstable axis and then on the stable plaque. Transport on each stable segment is identity in this frame. If \(a(u,s)>0\) denotes physical area density, the transport from \((u_0,s)\) to \((u_1,s)\) on an unstable segment is, with the single fixed curvature-sign convention,
+\[
+ e\big(\pm [B(u_1,s)-B(u_0,s)]\big),\qquad B(u,s)=\int_0^u\int_0^s a(v,t)\,dt\,dv.  \tag{5}
+\]
+This follows by Stokes on the genuine chart rectangle. For each of the finitely many actual integer deck moves at joints, the multiplier in this frame is independent of \(s\): deck translation carries each stable segment to a stable segment and preserves the connection. Along a fixed unstable plaque it is Lipschitz in \(u\), either by comparing (5) on the original and translated plaques, whose coordinate derivatives are bounded, or by comparing transports along short links. Its constant at the origin is the actual deck scalar, not chosen freely. The \(N\)-th powers, including all odd comb signs, are kept in every multiplication. In bare scalar arguments \(e(\pm NB)\) satisfies (4) for any \(\gamma<\beta\) with \(K=C(1+N)^2\), by the rectangle area bound and the product rule for finite differences; the one-dimensional deck phase has the corresponding bound \(C(1+N)\). Reversing transports conjugates the corresponding factors; no phase sign choice affects these bounds.
+
+For block \(j\), use the fixing lift of \(F^{k_j}\) at \(\bar Q=HQ_j\). Its image of the path from \(\bar Q\) to the entrance \(\bar A\), first along the unstable then the stable plaque, is the path in that same order to the exit \(\bar B\) in this lift, because it preserves these complete leaves and their orientation. Both paths lie in the bounded region even if the whole power map does not preserve the region. Functoriality of the **actual** connection gives, on torus fibres,
+\[
+ T_{\bar A}^{k_j}=\Pi_{C_{\bar B}}\,T_{\bar Q}^{k_j}\,\Pi_{C_{\bar A}}^{-1}.       \tag{6}
+\]
+Here the scalar at \(\bar Q\) is the original period action, or its \(p\)-th power in the overlap case. Formula (6) does not use a bounded lift of the central iterate's winding: its large winding is already in \(T_{\bar Q}^{k_j}\). On a cyclic product of (6), the only remaining identifications are the **bounded jump** deck moves of (3) between endpoints in the chosen lifts. This is easiest to see by expressing each short path in the chosen plane frame and projecting its two endpoint frames to the genuine torus fibres; the two images at a junction differ by exactly that bounded deck scalar. In (5) the two arguments of every corner are individual unstable and stable coordinates taken from an anchor or its entrance or exit. Each is a monotone function of one bare affine scalar by (3). Equations (4)–(6) prove a polynomial joint Wiener cost for the *exact* total phase after the true anchor actions have been taken out. No long-collar action approximation or unaccounted stationary phase remainder occurs.
+
+**Actual unstable density, without the \(e^{.001m}\) bulk loss.** Write \(\partial_u\Psi=P E\), \(\partial_s\Psi=Q G\) for positive speeds, with fields evaluated at \(\Psi\). The fixed chart density \(a=PQ\,|\omega(E,G)|\) and its inverse and square roots satisfy (4) in bare axes, e.g. with \(\gamma=.8\). Here is a justification stronger than joint \(C^{.9}\), which alone would *not* suffice for (4). Regard \(u,s\) as coordinate functions on the physical plane, so \(P=1/du(E)\). Along the stable flow \(\phi_t\), \(u\circ\phi_t=u\), hence \(du_{\phi_t x}=du_x(D\phi_t(x))^{-1}\). Differentiating in \(t\) shows that the derivative along \(G\) of \(du(E)\) is \(du([G,E])\), a \(C^{.9}\) function; this directional differentiation needs no second derivative of \(u\). Thus \(\partial_s P= -Q P^2\,du([G,E])\) is \(C^{.9}\). Likewise \(\partial_u Q\) is \(C^{.9}\). Integrating the first derivative over a stable increment after differencing in \(u\), and the second over an unstable increment after differencing in \(s\), gives rectangular bounds \(C|\Delta u|^{.9}|\Delta s|\), respectively \(C|\Delta u||\Delta s|^{.9}\). The determinant of the two fields composed with \(\Psi\) is \(C^{1,.9}\) and satisfies the same estimate, using one derivative. The three factors also have ordinary single-coordinate \(C^{.9}\) bounds. Product differences, reciprocals away from zero, and smooth functions of positive arguments preserve (4), first in physical then, by separated Hölder substitution, in bare coordinates; \(.9\beta>.8\).
+
+In the fixed chart the fixing iterate at \(HQ_j=(u_0,s_0)\) acts by separated monotone functions \((U_j(u),S_j(s))\) wherever the required plaques are compared. It fixes both coordinates at the anchor. Its longitudinal derivative there is precisely \(\Lambda_j=J^u F^{k_j}(HQ_j)\); the stable derivative there is \(\Lambda_j^{-1}\). For endpoints along the horizontal plaque through \(s_0\), physical area invariance gives **exactly**
+\[
+ U'_j(u_{\rm in})=\Lambda_j\,a(u_{\rm in},s_0)/a(u_{\rm out},s_0).              \tag{7}
+\]
+Indeed \(U_j(u_{\rm in})=u_{\rm out}\), and the same derivative applies at every stable coordinate. Only the bounded endpoint chart germs are needed for this identity on the invariant plaque; no estimate of \(DF^{k_j}\) on a large uniform neighborhood is used. At the deck change between two blocks, insert the longitudinal derivative of the true deck-coordinate change, a positive \(C^{.9}\) function of the one coordinate on a bounded interval, with bounded inverse. Multiplying the chronological derivatives and the deck derivatives yields exactly \(\Lambda_m(Y)\), since the cyclic initial and final coordinate frames coincide. Any equivalent arclength frame factors telescope. Consequently the ratio \(\Lambda_m(Y)^{-1/2}/\prod_j\Lambda_j^{-1/2}\) consists only of bounded rank-two factors from (7) and bounded one-dimensional deck derivative factors, all of polynomial joint Wiener cost by §2(c). This step is essential for arbitrarily small fixed positive fractions and the moving thresholds in the theorem.
+
+**Remaining exact finite-Planck factors.** On \(G_k\), GC(9.5) gives \(\lambda^{-k/2}\exp(S_k a_0)=\Lambda_k^{-1/2}\), an exact identity, not a replacement of the true finite-Planck amplitudes by a leading term. W4–W6 of TRACE625 give
+\[
+ C_{N,k}=\exp(S_k(a_h-a_0))(1+R_{N,k}),\qquad
+ \max(\|C_{N,k}\|_{\mathcal A},\|C_{N,k}^{-1}\|_{\mathcal A})
+            \le \exp(C(k/N+.22^k))\le C'
+\]
+for \(1\le k\le 7N/4\). Thus, up to a common unit scalar, \(\beta_k(Q)=\operatorname{action}_k(Q)^N\,\Lambda_k(Q)^{-1/2} C_{N,k}(Q)\). Pulling back \(C_{N,m}(Y)\) and a test character by affine (3) costs at most a polynomial by expanding the original finite-group Fourier coefficients and applying §2(a) on the fixed branch. Reciprocal factors on independent anchor groups cost the displayed constants. In the high-power case we leave the full classical \(q\)-factor, including its true phase, untouched at fixed \(q\); in particular no \(C_{N,b}^{-p}\) or growing-harmonic estimate is needed.
+
+## 4. Cancellation with every free anchor retained
+
+In the first case (2), after the preceding exact factorizations the branch weight is a polynomial joint Wiener mask times
+\[
+                     \beta_d(q)^2\,\prod_{\rm gaps}\beta_{k_j}(z_j).
+\]
+The mask includes all exact acceptances and external characters and only boundedly many nodes. For a free gap use the ordinary all-character unitary cap \(C N\) for \(\beta_k\). This is the finite integer-level cap D §1 of TRACE625 (A5) for any positive clock, not a macroscopic-only asymptotic. For the double anchor write \(\beta_d^2=b_d(b_d\zeta_d^2)\); W1 at 2 and the same all-clock cap at level \(2N\) cost \(C N\) for each tested Fourier character of \(b_d\zeta_d^2\) since \(d\le7N/4\). From W4–W6, \(\|b_d\|_{\mathcal A(G_d)}\le C\exp[-(h_0/2-.001)d]\), by the real logarithm of the modulus of the transverse correction. Expanding the single joint mask in Fourier characters of the product group now gives \((2m)^C\exp[-(h_0/2-.001)d]\). This is valid for macroscopic, microscopic and even bounded free gaps. It never uses the false assertion that the actions of torus roots are probabilistically independent.
+
+In the second case the two branches instead carry the actual \(p\)-th anchor phase times \(\Lambda_b(q)^{-p/2}\), beside the ordinary free \(\beta_{m-k}(z)\) and a polynomial joint mask. Bound the latter sum over \(z\) by its one-character cap and the same mask norm, uniformly in \(q\). The elementary physical cone bound is \(\Lambda_b(q)\ge5^b\), while \(|G_b|\le C\lambda^b\). Thus the entire bound is polynomial times
+\[
+  \exp[h_0 b-(\log5)\,p b/2]\le \exp[-((\log 5)/2-h_0/3)\,pb],
+\]
+where the constant in parentheses exceeds .21. Since \(pb>D\), and in the first case \(d\ge D/2\), a bounded sum over the actual branches proves (1).
+
+## 5. From a single anchor to the original hard union
+
+A primitive self-register with any report at threshold \(D\) determines the first prespecified-order eligible anchored \(D\)-edge pair: these pairs are precisely all the contained \(D\)-subsegments of its reported maximal intervals. Use that selector **on \(G_m\) before** applying (1), by restricting the complete-record finite Fourier algebra on \(G_m^2\) to the diagonal. The predicate of the selected fixed start/lag remains exactly the one in (1). There are at most \(m^2\) positions. The primitive multiplier on each shore has divisor-count norm by Möbius inversion; the full other shore has cap \(CN\). For separate bounded register tests the remainder of the proof is ordinary Fourier inversion with total log norm at most \(A(m,D)+A(m,u)+O(\log m)\).
+
+For clarity the same order bound (with an absolute enlarged constant) for an arbitrary *joint* bounded function of these two registers is not a consequence of tensoring two arbitrary \(\ell^\infty\) functions. It follows by taking the finite atomic interpolation **in both records at once** in the proof of fe16e2a2 §1 (and d2cb7525 §§2–5). For each register use independently its grid of bins, one expansion with the possible simple labels, first two heavy witnesses, finite strata and compact template assignments. Categorical Boolean-difference coefficients for the joint function are bounded by the same per-cell product (a difference in each active cell costs a factor two), with the sets of cells concatenated. Nonempty joint products in particular have nonempty product in each subsystem, so discarding unrealizable products leaves at most the *product* of the two original counts of allowed witness/label/template choices. On \(G_m^2\) the self multipliers are pullbacks by \((X,Y)\mapsto(Y,Y)\); their norms do not grow, and other atom norms multiply. This uses exactly the positive count/upper bound on the **sum of norms of all surviving interpolation terms** in fe16e2a2, not a conversion from a bounded norm on an abstract function space by a dimension-independent tensor claim. Include the first self-witness condition in the same bounded input function. This proves the claimed total log-norm before factorizing the characters between (1) and the arbitrary other shore. One can omit this paragraph and use only independent tests for the unweighted no-common-flight consequence.
+
+For optional geometric/radical subtraction fix \(j\) and \(t\in G_m[N]\) so \(X=L^jY+t\). The native positive squared mass of \(Y\)'s with any nonzero-lag \(D\)-self-flight is at most \((2m)^C e^{-c_0D}\) on primitive roots, by 31188025 §2 (the direct affine closing proof for possibly overlapping self-windows: a \(b\)-periodic anchor shadowed over at least \(b+D/2-O(1)\) dates gives extra uniformly contracting \(2f\)-weight beyond its pressure-zero \(b\)-sum). The total \(\sum_X b_m(X)^2\) is bounded by the same positive periodic normalization. The above translate is a permutation of \(G_m\), so Cauchy–Schwarz bounds its deleted absolute weight by \((2m)^C e^{-c_0 D/2}\). Summing at most \(mN^2\) translates treats even all-reroot exclusion, including identical geometric orbits. This subtraction, unlike a pointwise upper bound on the unrestricted positive \(Y\) mass, works at shrinking \(D/m\). For the indicated thresholds the two Fourier costs are \(o(D)\); reduce the positive exponent \(c\) if necessary. The theorem includes even a nonlinear complete-record mask; it does not assert absolute cancellation before summing the actual native root phases.
+
+**Source priority.** Main fd8671b0: TRACE625 W1, W4–W6 (physical_native_exact_wiener_sector_harmonics.md), GC(9.5) (gaussian_cocycle_and_modulus.md), the actual integer-level plane character cap in physical_native_actual_phase_encounter_array.md and physical_primitive_diagonal_phase_modulus_joint_20261208.md. Neumann custody d60b5f2e: 31188025 native_once_counted_all_relative_half_clock_w6_flights.md §2 (self-shift squared-mass tail); fe16e2a2 native_mesoscopic_full_record_wiener_budget_and_phase_columns.md §1 with d2cb7525 (complete-record interpolation); native_canonical_small_log_balanced_seam_power_saving.md §1 and native_normalized_anchor_chronological_trace_and_large_log_annulus.md §1 (physical foliations and true section transport). The present proof uses their stated scoped inputs and the exact clock; it does not claim that a finite check certifies a new infinite-dimensional estimate. Formal and numerical companions test only the discrete branch/corner and rate apparatus.
+
+
+---
+
+**Study 6 · short-flag-annulus**
+
+# Two native hard-edge waves, and an exact short-trace criterion in the critical logarithmic chamber
+
+Use bd53b09d and the normalized-chart/axis transfer of bb7a85f5, always on the **physical** fixed nonzero-$\tau$ model. Put $L_N=\log_\lambda N$, $t_1=o_1$, $t_2=o_0+d$, $E=t_1+t_2-d\ge0$. This proof does not need cancellation between different short anchors for its low-annulus bound.
+
+**Two results.** (i) If $0\le t_1,t_2\le .74L_N$, the two prescribed native maximal-flag coefficient obeys $|S|\le C N^{-1.015}$ before the two free rotations. In particular its entire canonical chamber with bounded flag-label weights is $O(N^{-.01})$. This is an explicit lower-logarithmic region, not all $0<d\le1.48 L_N$ at arbitrary overhangs. Separately bb7a proves the upper chamber $1.55 L_N\le t_i\le100 L_N$, $d\le100L_N$. (ii) Even in the central **symmetric** schedule $d=2t$, $o_1=t$, $o_0=-t$, $.8 L_N\le t\le1.4 L_N$, the native coherent field is, to $O(N^{-.58})$, a finite-frequency **explicitly marked short trace** (7). Thus vanishing of the positive-weight, canonically summed symmetric prescribed-flag product is *equivalent* to an $o(N^{-1/2})$ bound on that single calibrated trace. We do not prove this last bound, discard its physical phase, infer an unmarked trace bound, or resolve the full critical cutoff.
+
+## 1. Exact native rescaled geometry with a nearly flat longitudinal density
+
+Keep $X=H\xi\in\mathrm{Fix}F^d$, $X_i=F^iX$, $r_s=J^u F^s$, $r=r_d(X)$, $j=\lfloor t/2\rfloor$. Use bb7a's normalized true product charts and $\alpha=.99$. All assertions below are valid also when the nonnegative integer $t$ is bounded: use charts on the **universal cover** containing the relevant fixed-size disks, not a single embedded torus chart. Briefly, the lifted stable/unstable foliations of fixed bounded length have unique global intersections by $H$ and their cone graphs. Holonomy on such a fixed-size box and its inverse are uniformly $C^{1,.995}$, by finitely many compact patches or the long-holonomy argument of 82698a05 §1 at a fixed radius. Normalize the two axes by integrating their strictly positive area densities; on any such bounded original box all chart and density bounds and inverse bounds remain uniform in the center by deck equivariance/compactness. Choose that fixed radius large enough for all the bounded intermediate bare rectangles, as their physical size is bounded by the equivariant near-identity lift of $H$. Source charts are translated to compatible lifts under iteration. Pulling back area on the two axes gives the *same* coordinate rules $(u,s)\mapsto(r_e u,s/r_e)$ on every such compatible rectangle; no extension to a universal torus coordinate is used.
+
+Set
+$$
+ V=r_{t-j}(X_j)^{-1},\qquad U=r_j(X)^{-1},\qquad VU=r_t(X)^{-1}=l .
+$$
+In (2) of bb7a use rescaled variables $v=V a$, $s=U b$. For each of the two signs on either axis the permitted $a$ and $b$ are intervals of uniformly bounded length and with both endpoints' magnitudes bounded above and separated from zero. Denote the full two-sign sets by $I_u(X_t;c_d),I_s(X;c_d)$ with $c_d=(1-\lambda^{-d})^{-1}$. These are the individual physical signed fixed-scale intervals in bb7a (3), not merely their lengths. To keep their location as well as width, carry each axis endpoint relative to the zero axis; its normalized coordinate transforms by the *same* pure linear factor as lengths. For bounded $t<2a_0$, the fixed number $a_0$ of forward/backward steps used to put the ends in uniformly small charts in bb7a (3) can just be traversed in the opposite direction where necessary. All intermediate charts then have one fixed maximum size. In either case the signs, upper lengths, inner radii and interval widths are uniform by the two-sided continuous monotone axis labels at a fixed nonzero bare displacement.
+
+Actual area invariance along $j$ steps gives the key exact sharpening
+$$
+ a_{X_j}(V w,U y)=a_X(lw,y)                                               \tag{1}
+$$
+for all bounded $w,y$ in the integration strips, with $a$ now the product chart density. Indeed pull the rectangle backward $j$ dates: its unstable size contracts by $r_j(X)$, its stable size grows by that same factor, with unit area Jacobian in normalized coordinates. The intermediate bare cross-rectangles all remain bounded (including the entire interval to either axis). Thus $a_X(0,y)=1$ gives sup error $O(l^\alpha)$ from one, and the same $O(l^\alpha)$ Hölder seminorm *in $w$* for $a_X(lw,y)-1$, uniformly in bounded $y$. This is stronger than the local isotropic $O(\lambda^{-.49t})$ in bb7a. It needs no mixed second derivative of an invariant density.
+
+At fixed $a,b$ let $\phi$ be the true real ribbon area after division by $l$, with its value 0 when $a=0$. Up to a global orientation sign the exact formula is
+$$
+ \phi(a,b)=\int_0^a\int_{b/r}^b a_X(lw,y)\,dy\,dw,\qquad K=Nl.              \tag{2}
+$$
+This is bd53's actual strip-flux identity integrated from the stable axis, then (1), not a bare product-area replacement. A simultaneous time slide does not affect the short prequantum anchor. The amplitude relative to $r^{-1/2}l$ in these coordinates is
+$$
+        A(a,b)=\sqrt{a_X(la/r,b)\,a_X(la,b)}.                              \tag{3}
+$$
+The true $h$-dependent imaginary W6 insertion has modulus one and may in this **one-endpoint** estimate be replaced by 1 at absolute cost bounded by the positive majorant times $O(N^{-1}(d+t+\log N))$. This follows from full bd53 §3; it is not a first-order loss for a two-ended final sum when both one-endpoint estimates are small. The common diagonal real correction remains present later in (2) of bd53.
+
+## 2. Integrate the hard face instead of differentiating the density twice
+
+Write $c=1-1/r\ge 1-1/5$. For each fixed $b$ in one of the true sign intervals,
+$$
+ \partial_a\phi=bQ(a,b),\quad
+ Q(a,b)=\frac1b\int_{b/r}^b a_X(l a,y)\,dy .
+$$
+The function $Q$ is positive, bounded above and below uniformly, and $Q-c$ has sup and $C^\alpha_a$ seminorm $O(l^\alpha)$ by (1). The same holds for $A-1$ in (3). Change variable $z=\phi(a,b)/b$; its derivative is $Q$, with uniformly Lipschitz inverse on the exact $a$ interval. Consequently the transformed amplitude is *exactly* $c^{-1}+w(z,b)$ where $\|w(\cdot,b)\|_{C^\alpha}\le C l^\alpha$. On an interval of bounded length the integral of $w(z,b)e(\pm K b z)$ is $O(l^\alpha(1+K)^{-\alpha})$ by translating by half a wavelength and including the two uncovered boundary strips; $|b|$ is separated from zero. This argument only uses one directional Hölder control.
+
+For the constant term integrate in $z$ **exactly** when $K\ge1$. It produces two real edge terms with phases $\pm K\phi(a_*,b)$ at the two hard endpoints $a_*$ and amplitude proportional to $1/(Kb)$. There is no assumption of smoothing of those faces. The derivative in $b$ on each such boundary has a clean intrinsic sign:
+$$
+ \partial_b\phi(a_*,b)
+  =\int_0^{a_*}\![a_X(lw,b)-r^{-1}a_X(lw,b/r)]\,dw
+  =\int_{a_*/r}^{a_*}a_X(lw,b)\,dw .                                    \tag{4}
+$$
+The second equality uses $a_X(lw,b/r)=a_X(lw/r,b)$ under the true period-$d$ map in the same centered normalized chart. All relevant intermediate bounds still hold: over $0\le i\le d$, $r_i(X)/r_d(X)\le5^{-(d-i)}$; the bounded initial stable coordinate contracts, and the growing unstable coordinate never exceeds its bounded final value. A box large enough in physical coordinates is justified also directly by the original bare drift plus bounded equivariant $H$, as in §1. The derivative (4) has magnitude $\ge c_0|a_*|>0$ and uniformly bounded $C^\alpha_b$ norm. Changing variable to $\phi(a_*,b)$ and using the same fractional Fourier bound therefore costs $O(K^{-\alpha})$ on the smoothly bounded face amplitude $1/b$. Including its explicit prefactor gives $O(K^{-1-\alpha})$. For $K<1$ use the trivial constant bound. Summing finite sign choices,
+$$
+ \left|\int_{I_u\times I_s} A(a,b)e(\pm K\phi(a,b))\,da\,db\right|
+ \le C\{(1+K)^{-1-\alpha}+l^\alpha(1+K)^{-\alpha}\}.                      \tag{5}
+$$
+The second term is always $\le N^{-\alpha}$ since $K=Nl$. No regularity of a sharp indicator, global integration by parts across cube lifts, or generic two-dimensional oscillatory theorem has been assumed.
+
+Use bb7a's actual positive anchor weight sum $\le C\lambda^{d/2-t}e^{10^{-5}(d+t)}$ and $|\log r_t-t\log\lambda|\le10^{-5}t$. For $d,t\le100 L_N$, this proves the useful general low-side envelope
+$$
+ |G_{d,h}(t)|\le C N^{.004}\lambda^{d/2-t}
+ \big[(1+N\lambda^{-t})^{-1.99}+N^{-.99}+N^{-1}\log(3N)\big].              \tag{6}
+$$
+For $t_1,t_2\le.74L_N$, $d=t_1+t_2-E\le1.48L_N$, so each bracket is $O(N^{-.5174})$. Multiplying (6) at the two genuine endpoints and using $\lambda^{d-t_1-t_2}=\lambda^{-E}\le1$ leaves $O(N^{-1.0268})$. On this chamber bd53's positive remainder is $O(N^{-2+.002}\operatorname{polylog}N)$ and the common real factor is bounded. This proves (i) with margin after all bounded label counts and actual clock normalization. For other positive-overhang pairs the minimum of (6), the positive bound, and bb7a (6) whenever $t\le d$ is valid separately at each end. This is not a uniform assertion in the uncovered central region.
+
+## 3. The actual surviving finite-frequency short trace, not an unmarked scalar
+
+By (1)–(3), $\phi=cab+O(l^\alpha)$ and $A=1+O(l^\alpha)$ uniformly on these fixed rescaled intervals. Thus *without* assuming $Nl\to0$ define
+$$
+ \mathcal T_{d,t,N}=
+ \sum_{F^dX=X}a_{d,X}(N)^{-1}r_d(X)^{-1/2}r_t(X)^{-1}
+   \int_{I_u(F^tX;c_d)\times I_s(X;c_d)}
+       e\left(\pm(1-r_d(X)^{-1})\frac{N}{r_t(X)}a b\right)\,da\,db.          \tag{7}
+$$
+Here $e(x)=\exp(2\pi i x)$; use the one physical orientation from (2) consistently, not free signs by root. The calibrated anchor orbit uses the original prequantum odd comb. Replacing the integrand by this *true-frequency* aperture integral costs at most $C((1+Nl)l^\alpha+(d+t+\log N)/N)$ times the positive envelope, uniformly with no sign cancellation required. At $d=2t$, $.8L_N\le t\le1.4 L_N$, that envelope is $O(N^{.00003})$. The worst comparison exponent before the tiny model losses is $.8\cdot .99-(1-.8)=.592$; the scalar error $O(N^{-1}\log N)$ is smaller. Therefore
+$$
+                       G_{2t,h}(t)=\mathcal T_{2t,t,N}+O(N^{-.58}).           \tag{8}
+$$
+
+To state precisely the implication, for each $N$ choose one such integer $t(N)$ and for every even canonical $m$ set $\ell_1=\ell_2=m/2$, $k=m/2-t$, $d=2t$. Sum the prescribed two-flag product over $m^2$ independent common rotations without subsequently dividing it a second time; this is a label-counted full-root observable, not the once-counted existence indicator on distinct primitive configurations. For any fixed bounded Riemann-integrable nonnegative canonical weight with positive weighted integral, $N^{-2}\sum_{m\ {\rm even}}w(m/N)m^2 b_{m,h}\asymp N$ with a positive limiting proportionality constant. By bd53 the sum of all remainders after the same canonical factors is $o(1)$. The resulting signed subtotal vanishes **if and only if** $G_{2t,h}(t)=o(N^{-1/2})$, and by (8) if and only if $\mathcal T_{2t,t,N}=o(N^{-1/2})$. This equivalence at the required scale does not assert an *absolute* $o(1)$ difference of the two rescaled squares if neither field obeys the required bound. The weights and the oscillatory function of $N/r_t$ in (7) are essential. In particular at the core $t\sim L_N$ it would be incorrect to replace that integral by its area, to promote a full-vector Parseval bound to its fixed pin, or to import the linear-cat Gauss value. This is a true short-clock criterion on one symmetric sector only.
+
+
+---
+
+**Study 7 · four-clock-floor**
+
+# The native mixed clock is coercive on every Ehrenfest panel and illuminates every mesoscopic Floquet arc
+
+**Physical observable; no averaging of the closed map.** Use the actual clock and conventions of Neumann source 4b9793691bd31fd0574436cfa28d462a0f9852752bf95f2093910217c57de0a1, §§1–3, custody d60b5f2e. For the tower cleanly treated there, let Y_t(x)=X_t(x)−μI be its opposite-fibre mixed-traceless clock gate in normalized Hilbert–Schmidt geometry, μ=|m|⁴, m=∫χ dν, χ the fixed unit structural character. Let σ_NO be the centered four-leg orbit spectral measure on any true periodic base orbit O with the predecessor's returning bundle shift. Denote by dm_c(θ)=dθ/(2π) normalized circle measure. Constants below are independent of base, starting clock, orbit and tower index, but may depend on the fixed map and character. This is not a statement about one-body closed eigenangles, arbitrary codes or the signed BGS remainder.
+
+**Exact inherited input.** For M=⌊a log N⌋ and all actual bases and absolute clocks with |t−s|≤M,
+ (A)  |tr_D(Y_s(x)* Y_t(x))−c(t−s)| ≤ C N^(−δ),
+where R_k=E[conj(χ_0) χ_k] for the actual stationary structural character process, c(k)=|R_k|⁴−|m|⁸. The same coefficient error holds for σ_NO after taking its defining orbit average. Replacing the structural clock by its reversal reflects Fourier variables and changes none of the conclusions. Exponential two-cylinder mixing and Hölder approximation give |R_k−|m|²|≤Cρ^|k|, ρ<1; full support gives |m|<1. Absolutely summable c, upper-only panel and arc bounds and existence of a continuous power spectrum are already in the predecessor, not claimed here. Our proof uses precisely those covariance/mixing statements, not its polynomial bad-tail assertion or modular period lemma. Where (A) is used before its parent is admitted, the native conclusions have that dependency.
+
+**Result.** With density s(θ)=∑ c(k) exp(−ikθ), there exist κ,K>0 such that κ≤s(θ)≤K for all θ. For every set of dates in a panel of span at most M (including arbitrary absolute starts), all complex coefficients satisfy
+ (1) (κ/2) ∑|u_t|² ≤ ‖∑ u_t Y_t(x)‖²_{2,D} ≤ 2K ∑|u_t|²
+for sufficiently large N. Coefficients may be chosen after observing the actual panel. In particular every new date in a panel stays at normalized-HS distance ≥√(κ/2) from the complex span of all other chosen dates. This is a minimum-singular-value result; a trace/stable-rank lower bound would not imply it. Moreover, uniformly in O and every circle arc I (either convention at its endpoints),
+ (2) |σ_NO(I)−∫_I s dm_c| ≤ C/M.
+Consequently σ_NO(I)≍|I| whenever |I|≥C'/M, and relative discrepancy against its generally nonconstant limiting density tends to zero if M|I|→∞. In particular every such returning clock sees each arc of this size with *positive physical spectral weight*, not simply the presence of a possible quasienergy; this includes the opposite four-leg transport at x=0. No statement about any prescribed individual atom, all one-body eigenangles, or a terminal small code.
+
+**1. The source of a floor.** The centered function ξ=χ−m has nonzero variance. Its one-copy stationary spectral measure has real-analytic density f(θ)=∑ (R_k−|m|²) exp(−ikθ): the coefficient bound gives absolute convergence in a strip. Its nonnegativity follows without extra dynamical hypotheses from integration against squared trigonometric polynomials, whose values are variances of the corresponding time sums (or equivalently by Fejér convolution). Since ∫ f dm_c=1−|m|²>0, real analyticity makes f positive almost everywhere (in fact at all but finitely many circle points). Let f̌(θ)=f(−θ). The convolution f*f̌ is continuous and strictly positive for every θ: the integrand is positive almost everywhere, for *each* translate. Compactness gives a positive minimum and the same is true of H=f*f̌*f̌*f.
+
+To locate this actual summand and not just infer it from positivity of c(0), work on the four independent *classical* copies used to represent the limiting covariance only. The observable B=χ⊗conj(χ)⊗conj(χ)⊗χ with simultaneous true clock has mean |m|⁴ and centered correlation |R_k|⁴−|m|⁸. Decompose each factor into its constant and mean-zero components. Distinct nonempty active subsets are orthogonal invariant subspaces, so their autocovariance spectral measures add as positive measures. The all-four-active component is ξ⊗conj(ξ)⊗conj(ξ)⊗ξ and its measure has density precisely H by multiplication of Fourier coefficients. No small nonzero Fourier mean is needed here; the all-four component also survives m=0. It follows that s≥H>0 *pointwise* by continuity and that s has a finite upper bound by summability. Neither a single positive analytic density (which may have isolated zeros) nor an arbitrary mixed signed combination of phases allows this inference. The use of independent initial variables represents a scalar fourth power already arising in the native two-time trace; no independent eigenphases, fake independent dates or extra quantum sampling are introduced. Tensor-product convolution itself is standard Fourier theory, not a novel spectral theorem for arbitrary dynamical systems.
+
+**2. Every true panel, not just average rank.** For a vector u on L≤M+1 consecutive dates, u*Toeplitz(c)u is ∫|∑ u_j exp(ijθ)|²s(θ)dm_c with a harmless possible reflection. It is between κ‖u‖² and K‖u‖². By (A) the perturbation norm is ≤CLN^−δ by absolute row sums. It is <min(κ/2,K) uniformly for large N. Inserting zero coefficients proves (1) for every subset of that panel. Taking coefficient one at a specified date proves the linear prediction claim without any restriction on coefficients elsewhere in the panel. In particular, for a unit-amplitude test modulation the normalized average squared panel norm is comparable to 1/L for every modulation, not only bounded from above. Longer panels are not covered by this lower bound, since separated windows can cancel.
+
+**3. At the full short-time resolution.** Let h=⌊M/2⌋; use the Fejér kernel F_h(t)=h⁻¹|∑_{j=0}^{h−1} exp(ijt)|². Its convolution with σ_NO is uniformly bounded, either by (A) and ∑|c(k)|+CMN^−δ or the predecessor. As F_h≥c h on |t|≤1/h, σ_NO(J)≤C(|J|+1/h) for all arcs, including points. Define J_h=F_h²/∫F_h²dm_c; nonnegative mass one, Fourier support |k|≤2(h−1)≤M, all normalized Fourier coefficients ≤1. The direct bound F_h(t)≤C min(h,1/(h|t|²)) for |t|≤π, together with F_h≥c h near 0, gives ∫F_h²≍h and J_h≤C h/(1+h|t|)^4. Hence ∫|t|J_h dm_c≤C/h. If ρ=σ_NO or s dm_c, its arc upper bound gives |ρ(I+v)−ρ(I)|≤C(|v|+1/h) by the two boundary strips, even for short/wrapping arcs. Integration against J_h shows that replacing ρ by J_h*ρ in any arc changes mass by O(1/h). On the other hand sup |J_h*(σ_NO−s dm_c)|≤CMN^−δ by (A) and its finite Fourier support. Applying these facts on both sides gives (2) because MN^−δ=O(1/M). For closed versus open endpoints charge the atoms by O(1/M). This elementary squared-Fejér argument gives no bound below the 1/M resolution, and a fine atomic grid can satisfy all the estimates.
+
+**Priority and scope.** No new generic convolution/Toeplitz/Jackson theorem is claimed. The improvement over 4b979369 is the everywhere-positive floor for this actual centered field, minimum conditioning/innovation for *each* actual panel, and matching lower and asymptotically resolved weighted Floquet-arc laws. The stronger pointwise normalized-trace control of the uncentered clock is a predecessor result; the polynomial exceptional-rank addendum 615f651c is not used. Neither (1) nor (2) proves uniform operator mixing at fixed rank or the cold, unmarked, common-origin Sine₂ law.
+
+
+
+---
+
+**Study 8 · zero-height-flux**
+
+# The exact one-port boundary flux equals the squared closed Dyson force
+
+Fix any **simple** deterministic circle unitary with $N\ge2$ (in particular the unheated literal $N=41^n$ tower, by FM-008). The opening is the genuine orthogonal deletion of a complex Haar unit vector. In the actual compression eigenvalue chart let $b=-N\log|\zeta|$, $D_N(d)=N^{-1}\mathbb E\#\{\zeta:b\le d\}$. An optional central Schur zero does not affect this observable. Take the positive depth derivative at zero with **$N$ fixed**. Write $\lambda_j=e^{i\theta_j}$ and $C_j=\sum_{k\ne j}\cot((\theta_k-\theta_j)/2)$. Then
+\[
+ \boxed{\quad D_N'(0+)
+  =\frac{(N-1)(2N-1)}{3N^2}+\frac1{N^3}\sum_j C_j^2
+  =\frac{(N-1)(N-2)}{3N^2}
+       +\frac1{N^3}\sum_{j\ne k}\csc^2((\theta_k-\theta_j)/2).\quad}       \tag{1}
+\]
+The sharp minimum is attained exactly at a rotated $N$-clock. Thus this unheated passive scalar reads out the *squared deterministic closed Dyson drift*, without a curvature/differential estimate of any nonnormal eigenvalue at a multiple closed input. No dimension limit is used in the exact identity. A prior shallow radial census at fixed positive height cannot simply be differentiated at a limiting boundary.
+
+## 1. Which actual resonances contribute, including joint angular mark
+
+The joint Haar weights are Dirichlet$(1,\dots,1)$. Fix one coordinate $j$, let $x=w_j$ and let $v_k=w_k/(1-x)$, $k\ne j$. The vector $v$ is uniform on the $(N-2)$-simplex independently of $x$ with density $(N-1)(1-x)^{N-2}$ for $x$. In the eigenvalue chart the cofactor polynomial of the actual compression is $\sum_\ell w_\ell\prod_{m\ne\ell}(z-\lambda_m)$, so near $\lambda_j$ its zero equation is exactly
+\[
+ x+(1-x)(z-\lambda_j)A_j(z)=0,\qquad
+ A_j(z)=\sum_{k\ne j}v_k/(z-\lambda_k).
+\]
+Here $\lambda_j A_j(\lambda_j)=(1+iK_j(v))/2$, where $K_j(v)=\sum_{k\ne j}v_k\cot((\theta_k-\theta_j)/2)$ is real. In particular $|\lambda_j A_j(\lambda_j)|\ge1/2$ uniformly, even on the closed spectator simplex. At fixed simple spectrum choose small disjoint disks about its sites. The analytic expression and derivatives of $A_j$ are uniformly bounded there over $v$. Shrink these disks (depending on this spectrum) so that $|A_j|\ge1/4$. For small positive $x$, Rouché at the fixed circle gives a unique near-site root. It has a uniform Taylor expansion in $x$ over the whole simplex:
+\[
+ \zeta_j/\lambda_j=1-\frac{2x}{1+iK_j}+O_U(x^2),\quad
+ b_j=\frac{2Nx}{1+K_j^2}+O_U(x^2),\quad
+ \frac{N(\arg\zeta_j-\theta_j)}{b_j}=K_j+O_U(x).                        \tag{2}
+\]
+The last angular difference is in the local oriented chart. The errors (and the derivative of the first remainder) are uniform at fixed $U$, by a uniform small complex disk for $x$ and Cauchy's bounds; $|K_j|$ is bounded with the same scope. The positive leading derivative of $b_j$ is separated from zero at this fixed spectrum, so the boundary cutoff $b_j\le d$ for small $d$ is exactly $0\le x\le d(1+K_j^2)/(2N)+O_U(d^2)$.
+
+No further pole contributes as $d\downarrow0$. Otherwise take a converging subsequence of weight vectors in the closed simplex and boundary limiting compression eigenvalues. The compression of a unitary can have a unimodular eigenvalue only in an original eigendirection orthogonal to the port: equality in the projection contraction forces $Uu=\lambda u$. Equivalently, on the face the cofactor polynomial factors off precisely the zero-weight simple closed labels, and its remaining positive-site block has no boundary eigenvalue. Thus the near-boundary poles must tend to some $\lambda_j$ with $w_j\to0$, already counted. Within the disk about each such site the unique branch just proved works even when several distinct weights tend to zero; expectations sum the actual distinct poles and do not subtract a duplicate event. This argument is NOT a uniform lower bound on the away-from-zero depth for moving $N$.
+
+More precisely, for a bounded continuous test $h(\theta,u,v)$ and the nearest closed angular parent of each pole near the boundary,
+\[
+ \lim_{d\downarrow0}\frac1{Nd}\mathbb E
+  \sum_{b\le d} h\!\left(\theta_{\rm parent},b/d,
+                  N(\arg\zeta-\theta_{\rm parent})/b\right)
+ =
+ \frac{N-1}{2N^2}\sum_j
+  \mathbb E_v (1+K_j(v)^2)\int_0^1 h(\theta_j,u,K_j(v))\,du.             \tag{3}
+\]
+Use the independent marginal density of $x$ and the monotone change $b_j/d=u$ in (2), or scaled dominated convergence with the uniform cutoff. Thus, conditionally on the parent, the microscopic normal mark is uniform on $[0,1]$ and the tangential-to-normal slope has the **$1+K_j^2$ biased** Dirichlet mean law, not its unbiased law. This also fixes the angular orientation/sign convention.
+
+## 2. Integrate the exact face; algebraic force square and sharpness
+
+For $m=N-1$, the standard simplex integral gives $\mathbb E v_kv_l=(1+{\bf1}_{k=l})/[m(m+1)]$, also for $m=1$. Hence $\mathbb E K_j^2=[C_j^2+\sum_{k\ne j}c_{jk}^2]/[N(N-1)]$, $c_{jk}=\cot((\theta_k-\theta_j)/2)$. For every unordered triple $i,j,k$, $c_{ij}c_{jk}+c_{jk}c_{ki}+c_{ki}c_{ij}=1$ by the sine addition formula on a three-edge angular cycle; the products with a common initial label enter with the opposite sign. Therefore
+\[
+ \sum_j C_j^2=\sum_{j\ne k}c_{jk}^2-2{N\choose3},\qquad
+ \sum_{j\ne k}\csc^2((\theta_k-\theta_j)/2)
+           =N(N^2-1)/3+\sum_j C_j^2 .
+\]
+Substitute into (3) at $h=1$ to obtain (1). For equality in the minimum all $C_j=0$. Let $p(z)=\prod_k(z-\lambda_k)$; the cot identity says $\lambda_j p''(\lambda_j)=(N-1)p'(\lambda_j)$ at every root. The polynomial $z p''-(N-1)p'$ has degree less than $N$ and therefore vanishes identically; coefficient comparison leaves $p(z)=z^N-c$, $|c|=1$. Conversely a clock has canceling opposite cotangent contributions. For $N=2$ this gives $D_2'(0+)=\tfrac14\csc^2((\theta_2-\theta_1)/2)$ as independently follows by uniform interpolation along the chord. The inverse-square energy/force trigonometric identity is classical in form; the identification with the genuine rank-one open boundary flux and its marked law (3) is the result here.
+
+## 3. What one positive native flux bound would buy
+
+Assume only $\limsup_N D_N'(0+)<\infty$ on a simple unheated sequence. By (1), the mean inverse-square energy is bounded there. Since $\csc^2(g/(2N))\ge4N^2/g^2$ for a positive adjacent radian-unfolded gap $g=N(\theta_{j+1}-\theta_j)$, its empirical small-gap fraction obeys $F_N(s)\le C s^2$, uniformly in the tail. The finite two-sided square-gap census then yields $\lim_{d\downarrow0}\limsup_N D_N(d)=0$. This last limit controls the no-loss/complete-late-absorption condition of Neumann d67a6082, NOT its independent conditional odd-phase symmetry.
+
+The very same scalar bound also controls unheated **third moments** in every fixed window. In the radian-unfolded circle of length $2\pi N$ partition using a uniform common translated origin into $N$ bins of length $2\pi$. For a bin of count $r\ge2$ the $r-1$ internal successive positive gaps $g_i$ satisfy $\sum g_i\le2\pi$ and by convexity
+\[
+   \sum_{\rm internal}g_i^{-2}\ge (r-1)^3/(2\pi)^2 .
+\]
+Different bins charge disjoint physical adjacent pairs. By (1), $N^{-1}\sum_jg_j^{-2}\le C(1+D'_N(0+))$. Summing over the bins, averaging the common origin and treating $r=0,1$ separately yields $\mathbb E_X r^3\le C(1+D'_N(0+))$. Finite coverings prove the same bounded-moment conclusion at any fixed window length. Thus original second-count powers are uniformly integrable. Bounded third moments do NOT imply third-power UI, nor are they necessary for the weak Sine limit. It follows that if this native flux is bounded **and** the actual independent conditional odd-fiber criterion in d67a6082 holds on all sublimits, the weak unheated law follows by the prior bead-uniqueness theorem and the original canonical pair value $8/3$ (with signed $-4/3$ on the tower) follows by the established pair-UI bridge. The native flux bound is not established by this identity; a single exceptionally close pair can make it diverge. The clock actually minimizes the flux but fails the odd-phase requirement. In particular there is no claim of unheated Sine from flux minimization or from absence of pileup by itself.
+
+
+---
+
+**Study 9 · multiplet-widths**
+
+# A one-port tangent law for collapsed physical multiplets: orbital corners and one common width scale
+
+Use radian angles before multiplying by $N$. The unitary $U_N$ is deterministic, simple, and **not heated**. Its true codimension-one compression is formed with one complex Haar unit vector per dimension, frozen thereafter; coupling across dimensions can be arbitrary. The theorem describes a jointly angle-and-width marked population, not just its number. The multiplicative marks within one multiplet are NOT independent.
+
+**Setup.** Choose pairwise disjoint, deterministic clusters $p$, each with a fixed $k\ge2$ labels. A center $c_p$ lies within $B\epsilon_p/N$ of each of its labels, written $c_p+\epsilon_p x_{pj}/N$ with $|x_{pj}|\le B$. A center is at circular angular distance at least $r_N/N$ from every exterior label, and distinct centers are at least $r_N/N$ apart. Here $B$ is fixed, $0<r_N\le1$, and $0<\epsilon_p\le\epsilon_N=o(r_N)$. There is NO positive lower bound on internal normalized spacings, and no global regularity, short-trace, rigidity or count-moment hypothesis. All but $o(N)$ clusters have precisely $k-1$ genuine compression poles in $|\zeta-e^{ic_p}|<(B+2)\epsilon_p/N$. Assign a fixed dummy answer to exceptional clusters. Assertions about $o(N)$ clusters hold almost surely, not merely in port expectation. Match the $k-1$ pole marks as an unordered multiset.
+
+For each cluster independently draw $G_1,\dots,G_k\sim\mathrm{Exp}(1)$ for the **comparison law**, not as a physical redraw. Define the $k-1$ ordered zeros $y_\ell$ of
+\[
+ P_{x,G}(y)=\sum_{j=1}^k G_j\prod_{m\ne j}(y-x_m),\qquad
+ v_\ell=\left[2\sum_{j=1}^k\frac{G_j}{(y_\ell-x_j)^2}\right]^{-1}.       \tag{1}
+\]
+At a contact $y_\ell=x_j$ put $v_\ell=0$; this gives the continuous extension from distinct shapes. Then the actual marks
+\[
+ \left(\frac{N(\arg\zeta-c_p)}{\epsilon_p},
+             \frac{-N\log|\zeta|}{\epsilon_p^2}\right)                   \tag{2}
+\]
+obey (1) empirically. Precisely, for any prescribed sequence of deterministic tests on the cluster outputs, bounded by one and uniformly Lipschitz for multiset matching distance truncated at one (arbitrary bounded deterministic cluster tags/weights are allowed), the difference between the sum of the actual tests and the sum of their individual (1) expectations, divided by **$N$**, tends to zero almost surely. Positive spatial density is needed to divide instead by the number of clusters; no inference for an individually specified exceptional multiplet. A countable prescribed test family works on one event. The same holds for finitely many fixed cluster sizes.
+
+## 1. Typical transparent windows for the actual exterior
+
+Let $w_j$ be the true Dirichlet spectral weights and $e_j=Nw_j$. The exterior Cauchy transform is not independent of the cluster. Set
+\[
+ K_p=\sum_{j\notin p}w_j\cot((c_p-\theta_j)/2),\qquad
+ L_p=N^{-1}\sum_{j\notin p}w_j/|e^{ic_p}-e^{i\theta_j}|^2 .
+\]
+By circular packing, $\sum_pL_p\le C N/r_N^2$: at any label angle discard the possible own cluster and order the remaining centers in the two directions up to the antipode. Each annulus of width $r_N/N$ contains at most a constant number and the first distance is at least $r_N/N$. Sum inverse squared angular distance using chord comparability, then sum the weights of total one. Consequently at most $CN\epsilon_N/r_N$ centers violate $L_p\le(\epsilon_Nr_N)^{-1}$.
+
+Temporarily restrict to cluster marks in a fixed compact interval $a\le e_j\le A$ with $a>0$. Put $T=(\epsilon_N r_N)^{-1/2}$; then $T r_N\to\infty$ while $T\epsilon_N\to0$. For $K_p>T$ go to the arc at distances between $r_N/(8N)$ and $r_N/(4N)$ immediately **left** of the center; for $K_p<-T$ use the right arc. There is no exterior eigenangle across that interval or between it and the center. The real exterior cotangent is decreasing, so has magnitude at least $T$ of the indicated sign throughout. The cluster's own contribution on that arc is bounded by $Ck A/r_N<T/2$ eventually. All such chosen arcs are disjoint by separation. The full actual cotangent has an exact Cauchy value distribution under uniform angle since the Schur map $S=(H-1)/(H+1)$ is inner and $S(0)=0$ (see the square-gap census §1). Hence at most $CN/(T r_N)=o(N)$ restricted centers fail $|K_p|\le T$. This is a geometric weak bound on the signed exterior, not an unsigned absolute-field estimate.
+
+In the local complex variable $z=e^{ic_p}(1+i\epsilon_p u/N)$, throughout $|u|\le B+3$ and for the retained centers,
+\[
+ \left|i\epsilon_p e^{ic_p}\sum_{j\notin p}
+                  \frac{w_j}{z-e^{i\theta_j}}\right|
+   \le C_B\epsilon_N\,\bigl(1+T+\epsilon_N L_p\bigr)=o(1).              \tag{3}
+\]
+At $z=e^{ic_p}$ the real part before multiplication by $i\epsilon_p$ is one half the exterior mass and the imaginary part is $\pm K_p/2$. For the change in $z$, all exterior distances stay comparable to their center values, so the resolvent difference costs at most $C_B\epsilon_N L_p$. This proves (3) and preserves its analytic dependence on $u$.
+
+## 2. Simultaneous eigenvalue and width limit, including colliding input shapes
+
+The exact secular equation of the compression in the original eigenvalue chart is $\sum_jw_j/(z-e^{i\theta_j})=0$. Define $\chi_j=N(e^{i\epsilon_p x_{pj}/N}-1)/(i\epsilon_p)=x_{pj}+O_B(\epsilon_N/N)$. Multiplying its scaled version (3) plus the cluster terms by $\prod_{j\in p}(u-\chi_j)$ gives a holomorphic function uniformly within $o(1)$ on $|u|\le B+3$ of $P_{x,e}(u)$. The multiplication introduces no extraneous zero at a simple closed label: there the remaining term has nonzero weight and all its other factors are nonzero. Uniformity here is also in the compact set of shapes and retained marks. Every $P_{x,e}$ has degree $k-1$ with leading coefficient $\sum e_j\ge ka$, and all its roots are real between the extreme $x_j$: the rational sum $\sum e_j/(u-x_j)$ strictly decreases in each distinct gap, with the appropriate exact multiplicities at repeated sites after clearing factors. Thus on $|u|=B+2$ the polynomial modulus is bounded below. Rouché gives precisely $k-1$ roots there. Matching to the corresponding polynomial roots with $o(1)$ errors follows uniformly by compactness, Rouché on disjoint circles about the limiting distinct roots with their full multiplicities, and continuity of roots of the bounded-degree polynomial.
+
+Now for EACH such true eigenvalue the Schur zero identity yields
+\[
+ \frac{\epsilon_p^2}{N(1-|\zeta|^2)}
+       =\sum_{j\in p}\frac{e_j}{|u-\chi_j|^2}
+                      +O_B(\epsilon_N^2 L_p).                           \tag{4}
+\]
+This follows from the real part of the spectral Herglotz transform at the conjugate zero, not from a nonnormal eigenvalue/singular-value identification. The error tends to zero since $\epsilon_N/r_N\to0$. On compact retained marks the internal sum is bounded below positively. At an output root converging to a limiting input site its internal sum diverges, because at least one mark is bounded below; therefore the scaled true width tends to zero there. At a root away from all input sites, (4) and $-\log|\zeta|=(1-|\zeta|^2)(1+o(1))/2$ yield precisely $v_\ell$ with $G$ replaced by $e$. Also $N(\arg\zeta-c_p)/\epsilon_p=\Re u+O_B(\epsilon_N/N)$. These subsequence arguments show uniform multiset matching on the full compact set, **including** nested shape collisions. In particular no positive numerical lower bound for every $P'_{x,e}$ was used.
+
+## 3. Freezing the whole port; explicit joint law
+
+Realize $e_j=G_j/\bar G_N$ with independent unit exponentials within each dimension, $\bar G_N=N^{-1}\sum_{j=1}^NG_j$. Any cross-dimensional coupling of the true ports admits this extension: multiply each Dirichlet vector by an auxiliary independent Gamma$(N,1)$ total. The usual exponential tail bound from the exponential moment and Borel--Cantelli gives $\bar G_N\to1$ almost surely regardless of cross-dimensional dependence. By bounded independent-variable concentration within disjoint clusters, the fraction divided by $N$ of clusters containing some $G_j$ outside $[2a,A/2]$ has limsup at most $k(2a+e^{-A/2})$ almost surely. For example, apply the elementary Hoeffding mgf estimate for variables in $[0,1]$ to their sum: for every fixed deviation $hN$ the bound is $2e^{-c h^2 N}$ because at most $N$ clusters occur. On the compact marks, the map to (1) is uniformly continuous as proved in §2; replacing $e$ by $G$ changes the output by $o(1)$ there. The same bounded concentration applied directly to the independent comparison tests shows their empirical sum divided by $N$ differs from its conditional-on-deterministic-shapes expectation by $o(1)$ almost surely. Send rational $a\downarrow0,A\uparrow\infty$ and intersect countably many full events. This proves the claimed quenched law and the negligible exceptional count even when the expected fraction of prescribed clusters has no limit.
+
+For distinct $x_1<\cdots<x_k$ define $R_j=G_j/\sum G$, $S_0=\sum G$. Then $R$ is uniform on the simplex independently of $S_0\sim\Gamma(k,1)$. The $y$'s are the ordinary orbital principal-minor interlacers (this part is classical, see [Baryshnikov, GUEs and queues, isotropic flag/GC-polyhedron identity](https://pure.tue.nl/ws/files/2815124/531277.pdf)). Explicitly
+\[
+ R_j=\frac{\prod_\ell(x_j-y_\ell)}{\prod_{i\ne j}(x_j-x_i)},\qquad
+ p(y\mid x)=(k-1)!\,\frac{\Delta(y)}{\Delta(x)}
+                     {\bf1}_{x_1<y_1<x_2<\cdots<y_{k-1}<x_k}.
+\]
+The first formula follows by evaluating the monic secular numerator at $x_j$. Its derivative in $y_\ell$ for $j<k$ is $-R_j/(x_j-y_\ell)$; the Cauchy determinant, after canceling the factors in the $R_j$, has modulus $\Delta(y)/\Delta(x)$. Positive interlacers give a positive simplex vector of sum one by the same Lagrange interpolation, so this is the full density. Conditional on $x,y$, *all* widths in (1) equal their deterministic factors $[2\sum_jR_j/(y_\ell-x_j)^2]^{-1}$ times the **same** independent $1/S_0$. When $k=2$ and $x_1<x_2$, the relative interlacer rescaled to $[0,1]$ is uniform, and the absolute width at the cluster scale is $(x_2-x_1)^2R(1-R)/(2S_0)$, $S_0\sim\Gamma(2,1)$. This is a second-order loss law for one physical opening, not $k-1$ independent complex shifts.
+
+## 4. Genuine arithmetic corridor, with the actual kick as a resolved Hamiltonian
+
+For the true family $U=e^{i\tau_N N A_N}M_N$, take $N=41^n$, $0\ne\tau_N$ algebraic with $\epsilon_N=N^2|\tau_N|\to0$. This is a real varying-coupling corridor, NOT the eventual fixed-strength $10^{-80}$ limit. The bounded literal Hermitian kick has uniformly bounded operator norm. The bare angles are teeth with fixed unfolded separation $2\pi\,41/5$; their multiplicities are the actual valuation multiplicities $8\sum_{j=0}^{n-1}{\bf1}_{41^j\mid l}+{\bf1}_{l=0\bmod(5\cdot41^{n-1})}$ in the established bare law (Neumann turn-2302, frozen-actual-port arithmetic leak §2; odd-prime-tower local law). On the tower simplicity of the perturbed family follows from BGS-FM-008. On each tooth $c$ of multiplicity $k$ write $P_c$ for the **original bare spectral projection** and use as tangent input $x$ the actual eigenvalues of $\mathrm{sgn}(\tau_N)P_c A_NP_c$ on this range. They are uniformly bounded. No conjecture about the distribution or minimal internal gaps of these $x$ is needed.
+
+Indeed with $t=N\tau_N$, the unitary path bound matches every closed label within $C|t|$ of its own bare tooth, hence equally many remain in each disjoint tooth cluster. For accuracy at a fixed bounded $k$, join the kick to its $P_c$-block diagonal by multiplying both off-block components by $v\in[0,1]$, leaving the diagonal fixed. For a spectral parameter within $C|t|$ of the bare $\lambda=e^{ic}$, the complementary block of $U_v-z$ is invertible with norm of inverse $O(N)$ by the true bare tooth gap and $N|t|\to0$. Its Schur complement on $P_c$ is $(\lambda-z)P_c+i t\lambda P_c A_NP_c+O(Nt^2)$ uniformly in $v$. The leading matrix is normal, so each actual cluster eigenvalue is within $O(Nt^2)$ of some $\lambda(1+i t a_j)$, with $a_j$ the eigenvalues of the restricted kick. At $v=0$ the exact values are $\lambda e^{it a_j}$. Through the path each count in each connected component of the union of those slightly enlarged disks stays constant; a chain of at most $k$ disks has diameter $O(kNt^2)$. This proves multiplicity-respecting matching. The actual unfolded input positions divided by $\epsilon_N$ thus differ by $O_k(\epsilon_N)$ from the specified signed kick eigenvalues. Apply §§1--3 with (say) $r_N=1$ and the uniform continuity at repeated shapes just proved.
+
+Consequently in this actual corridor the shallow $36/41$ proportion already counted in the prior open-width census is RESOLVED in joint center and width, empirically with true tangent Hamiltonian inputs and common Gamma factors per bounded multiplicity class. More precisely each admissible tooth contributes $k-1$ marked poles in the stated disk up to $o(N)$ total labels for any fixed cutoff $k\le K$. Removing that cutoff costs $O((J+1)41^{-J})$ of original labels for valuations above $J$ (plus $O(n/N)$ at the exceptional tooth), by summing their actual multiplicities. Sending $J\to\infty$ accounts for $N-5\cdot41^{n-1}$ of the $N$ normalized widths. We make **no** assertion that the other $5/41$ form a specified new law, or that the empirical spectra of all the kick compressions have a known limit. The same one-port theorem §§1--3 is valid at fixed literal strength on any actual separated collapsing clusters that are found, but it does not establish that the nonlinear fixed-strength spectrum has such a population. Nor is the closed conditional odd-phase law proved.
+
+
+---
+
+**Study 10 · shallow-count-ui**
+
+# The genuine open-width census quantitatively controls cold point-count tails
+
+Use the actual finite two-sided square-gap law of [spectral shallow-port census](../spectral/native_shallow_port_square_gap_census.md), exact d55dee8b7fcf37127e9bfa6d2608c2c32b4a2c0969cc70e50dc64289baba975a, with its independent review 59a05536. This is a result about an arbitrary deterministic unitary, in particular the exact fixed-strength native matrix, with one genuine independent complex Haar opening. The opening is not a new randomization of the original spectrum. Count dark multiplicities and the extra infinitely deep central zero exactly as in that source. Put
+$$
+ g_j=N(\theta_{j+1}-\theta_j)_{\rm cyc}\quad\text{(radians)},\qquad
+ b_\ell=-N\log|a_\ell|,\quad
+ F_N(s)=N^{-1}\#\{g_j\le s\},\quad
+ D_N(d)=N^{-1}\mathbb E_v\#\{b_\ell\le d\}.
+$$
+Write $C_{N,I}$ for the actual CLOSED original number of labels in a fixed unfolded interval $I$ of length $L$ (unfolding in turns, intensity one), with the original single uniform common origin.
+
+**Theorem.** In all sufficiently large finite dimensions relative to $L$ the following statements hold uniformly over all deterministic inputs.
+
+(i) There are absolute constants $s_0>0$, $A>1$ such that
+$$
+ F_N(s)\le2D_N(A s^2)\quad(0<s\le s_0),\qquad
+ \mathbb E[C_{N,I}1_{C_{N,I}\ge K}]\le4L D_N(A s^2)
+ \quad\big(K\ge2(1+2\pi L/s)\big).                              \tag{1}
+$$
+This explicit finite UI test uses the actual shallow widths; it does not depend on comparing a limiting analytic field or on a second-count moment hypothesis.
+
+(ii) For every $p>0$, define extended inverse moments with $0^{-q}=+\infty$, $\infty^{-q}=0$:
+$$
+ M_g(p)=N^{-1}\sum_j g_j^{-p},\qquad M_b(q)=N^{-1}\mathbb E_v\sum_\ell b_\ell^{-q}.
+$$
+Then
+$$
+ M_g(p)\le C_p(1+M_b(p/2)),\qquad
+ \mathbb E C_{N,I}^{p+1}\le
+ C_p[1+L^{p+1}(1+M_b(p/2))].                                   \tag{2}
+$$
+Conversely if $M_g(p)$ is uniformly bounded in a family, then
+$$
+ D_N(d)\le C_p d^{p/(3p+2)}\quad(0<d\le1),\qquad
+ \sup_N M_b(q)<\infty\quad\text{for }0<q<p/(3p+2).               \tag{3}
+$$
+No optimality of the converse moment exponent is claimed, and a count moment bound alone does not force inverse gaps to have a finite moment.
+
+(iii) In the asymptotic weak common-origin setting, exclusion of a positive fraction of arbitrarily shallow true resonances,
+$$
+ \lim_{d\downarrow0}\limsup_N D_N(d)=0,
+$$
+is equivalent to ALL original subsequential weak local laws being simple with exactly total intensity one. In particular it gives uniformly integrable first local counts. This does not by itself give component density one (a nonergodic mixture can have different positive component densities); that distinction is essential in the bead/weak law criteria. The earlier Neumann true_resonance_depth_census_and_last_passive_phase.md d67a6082 explained the same absence-of-loss boundary using expected winding speed and open pole limit; (1) and the elementary equivalence below recover its simple/intensity content directly at moving finite scales, with no passage through the analytic field. The moment bound (2) is a stronger quantitative consequence.
+
+For the literal BGS application, a uniformly bounded actual Haar-port inverse width moment of order $q>1/2$ gives the original local squared-count UI. If the original weak Sine-two law is established independently (e.g. by the genuine odd-phase mechanism or the retrospective bead test), this UI yields the canonical statistic $V_N\to8/3$, hence the original signed residual $J_2\to-4/3$ by the maintained decomposition. Neither the bounded inverse width moment nor the original weak Sine-two premise has been proved here.
+
+## Proof
+
+The lower direction of the finite square-gap census is
+$$
+ F_N(s)[1-Cm(s+s^2/d)]\le D_N(d),\qquad
+ m(x)=\min(1,x(1+\log_+(1/x))).
+$$
+Choose a fixed large $A$ and then sufficiently small fixed $s_0$ so $C m(s_0+1/A)\le1/2$. This gives the first inequality of (1). When $I$ contains $m$ old labels, the $m-1$ adjacent gaps between them have total radian-unfolded length at most $2\pi L$. At most $2\pi L/s$ of those gaps can have length greater than $s$; thus for $m\ge2(1+2\pi L/s)$ at least $m/2$ are short. Mark each old label whose next cyclic gap is short. The expected number of marked old labels in $I$ is exactly $L F_N(s)$ by the single uniform common origin. Therefore the original actual count on the tail event is at most twice the number of short-marked old labels in $I$. Taking averages proves the second inequality of (1). This works with repeated labels and zero gaps too.
+
+For any finite multiset, the layer-cake identity gives
+$$
+ g^{-p}=p\int_g^\infty s^{-p-1}\,ds
+$$
+for $g\in[0,\infty]$ with the specified conventions. The first inequality of (1) and Tonelli therefore bound
+$$
+ M_g(p)\le s_0^{-p}+2p\int_0^{s_0}s^{-p-1}D_N(A s^2)\,ds
+ \le C_p(1+M_b(p/2)).
+$$
+The last step is the exact substitution $d=As^2$ followed by the layer-cake integral for $b^{-p/2}$. There is no assumption of independence between neighboring ports. On a window containing $m\ge2$ labels, Jensen for the positive convex function $x^{-p}$ gives
+$$
+ \sum_{j\,:\,\text{both consecutive labels in }I}g_j^{-p}
+ \ge \frac{(m-1)^{p+1}}{(2\pi L)^p}.
+$$
+If a gap vanishes interpret the inequality as extended-valued. Bound $m^{p+1}\le 2^p(1+(m-1)^{p+1})$ and average over the one common origin. The expected sum of $g_j^{-p}$ over all left endpoints in $I$ is exactly $L M_g(p)$, again also as an extended nonnegative identity. This proves (2). For (3), Markov gives $F_N(s)\le s^p M_g(p)$. Use the upper square-gap bound $D_N(d)\le F_N(s)+C(d/s^2)^{1/3}$ with $s=d^{1/(3p+2)}$. Both terms then have order $d^{p/(3p+2)}$, and $d\le s^2$ for $p>0,d\le1$. Integrate the positive-layer formula at zero, using $D_N(d)\le1$ at $d\ge1$. The inverse moment is uniformly finite for every stated $q$.
+
+For (iii), the two-sided finite census implies no shallow mass if and only if $\lim_{s\downarrow0}\limsup_N F_N(s)=0$: use (1) in one direction, and fix $s$ then send $d\downarrow0$ in the upper bound in the other. If this condition holds, (1) proves uniform integrability of local counts (finitely many initial dimensions do not affect the limit and can be absorbed). Every weak subsequential limit is stationary and finite-intensity, and its deterministic endpoints are almost surely nonatoms. Thus convergence of interval counts plus UI gives intensity one. Simplicity follows directly too: on any compact interval a pair of finite labels at distance $\le s/(2\pi)$ forces a short-marked left endpoint in a slightly larger fixed interval. Its probability is bounded by the expected number of such labels, at most $(L+2)F_N(s)$ if the interval is enlarged by one each way. If the limiting process had a double atom in the interior, local vague convergence on a representation would force arbitrarily small such finite spacings in a slightly larger compact interval. Sending $s\downarrow0$ proves simplicity.
+
+Conversely, on any subsequence whose rooted weak limit is simple with total intensity one, interval counts in every fixed compact window are UI by convergence in distribution and equality of their means. On a bounded window a short-marked label requires a pair within distance $s/(2\pi)$ in the window enlarged by one each way. Under a coupling of the weak point laws and local count UI, as $s\downarrow0$ after $N\to\infty$ the expected count of such labels tends to zero: a simple locally finite limiting configuration has strictly positive minimum spacing between its finitely many distinct points in the larger bounded interval. On a compact with no limiting endpoint atoms, its finite approximants eventually have the same counts with each point close to its corresponding limiting point. To justify expectations, first restrict counts to $\le K$, then use UI. The marked-label expected count is exactly $L F_N(s)$, so the double limit is zero on that subsequence. If every weak sublimit is simple of intensity one, the same statement holds on the full sequence by subsequence extraction; tightness is supplied by the exact original finite mean count $L$.
+
+### Scope of the canonical pair consequence
+
+The moment conclusion of (2) at $p=2q>1$ is a uniform bound of order $p+1>2$ on the unheated local counts. For any stationary common-origin weak Sine₂ sequence this provides uniform integrability of squared counts on fixed windows. The canonical windowed form-factor test has an integrable inverse Fourier weight with polynomially decaying tails (the given compactly supported piecewise-quadratic $w$ has finite signed measure as its second distributional derivative, so the inverse Fourier decay is O(|x|^{-2})). Fixed local factorial two-point measures then converge by UI, and their translated unit-interval mass bounds give the tail summability of the kernel; equivalently use the maintained weak-plus-count-UI transfer theorem for $V_N$. One recovers $8/3$ and the exact native decomposition gives the corresponding signed residual only under the two precise premises stated. No implication from total intensity one alone to density-one ergodic components, or from mere shallow mass exclusion to second-count UI, is made.
+
+
+---
+
+**Study 11 · cold-cayley**
+
+# A microscopic spectral-boundary sieve: one static time-coboundary is invisible through the fourth-root corridor on the actual cold map
+
+**Unheated result, all sufficiently large odd dimensions.** Let U=U_N be the literal deterministic map. Choose ONE independent Haar orientation for a deterministic traceless Hermitian rotor G=VQV* with sign-symmetric spectrum, ||Q||op≤C. For example take the centered symmetric (j−1/2)/N semicircle quantiles; do not resample the rotor as the kick varies. There is also the same conclusion for one normalized GUE G. For an integer k≥1 and real parameter h put
+
+    Z_k(h) = exp[ih(G−U^k G U^(−k))] U.
+
+Take k=k_N≤c log N with c>0 sufficiently small (any fixed k is allowed), and any a_N>0 with
+
+    k a_N = o(N^(−1/4)/sqrt(log N)).                                         (1)
+
+At one uniform common origin, for any fixed finite list of bounded unfolded intervals, with probability tending to one the counts of the original closed U in every interval are **exactly unchanged for all |h|≤a_N at once**. Probability is over the one independent frame and common origin. Conditional on the frozen frame the common-origin error probability tends to zero in probability, uniformly over h in this sense. If k a_N≤N^(−1/4−ε) for fixed ε>0, the conditional actual count comparison tends to zero almost surely on the 41-power tower under any joint coupling of frames across dimensions. No local rigidity, spectral simplicity, eigenspace distribution, count-UI, positive-time relaxation, or independently random return phases are assumed. This does not evaluate the unchanged law or its signed pair statistic.
+
+Trace input: main BGS-TRACE-113, fixed_kick_uniform_trace_bound.md, supplies |Tr U_N^j|≤C_0 b^j, 1<b<sqrt(3+2sqrt2), for all sufficiently large odd N. More generally the theorem applies to any prescribed U with (1) and (k a_N)² max_(1≤j≤k)|Tr U^j|→0. For the native claim choose c log b<1/2. For the almost-sure geometric-tower assertion under the power margin one also requires polynomial decay of this mean term, as the chosen native c ensures. A generic full rotor without a time coboundary acts already at scale h≍N^(−1/2): the companion single-rotor theorem compares a full semicircle rotor at that scale to genuine positive microscopic Dyson time. The distinction here is the coherent time correlation in a *single static* nonlinear kick, not just trace covariance of a refreshed noise. We give no sharpness claim for the log factor or for the specific GUE-coboundary exponent.
+
+## 1. Exact no-crossing test, requiring no independence of the perturbation entries
+
+For Hermitian A denote C(A)=(I+iA)(I−iA)⁻¹. Fix a boundary ζ=e^(iθ) not in spec U, where θ is the common uniform origin plus a fixed unfolded endpoint. In any eigenbasis U=diag(e^(iθ_j)), let T=i(ζ+U)(ζ−U)⁻¹, the Hermitian diagonal with entries cot((θ−θ_j)/2). Multiplying the characteristic matrix on the left by I−iA gives
+
+    (I−iA)(ζ−C(A)U) = ζ−U−iA(ζ+U).
+
+It is invertible when 1 is not an eigenvalue of AT. Because T=|T|^(1/2)sign(T)|T|^(1/2), the nonzero spectrum of AT equals that of |T|^(1/2)A|T|^(1/2)sign(T) by cyclic permutation of finite matrix factors. Thus
+
+    || |T|^(1/2) A |T|^(1/2) ||op < 1                                  (2)
+
+guarantees no boundary crossing, including along the whole homotopy A→rA, 0≤r≤1. A continuous family A_h issuing from zero which satisfies (2) uniformly in h likewise has constant arc counts when (2) holds at each endpoint. The signs in T are immaterial for the sufficient norm test, but (2) is not a trace condition and diagonal cancellations are not assumed.
+
+For any deterministic N points and a uniform θ,
+    
+    max_j |T_j| = O_P(N),       S=Σ_j |T_j| = O_P(N log(2N)).                  (3)
+
+Each marginal cotangent has the standard Cauchy tail, regardless of the initial eigenvalues. The first bound is a union bound. For the second, the event max|T_j|>N² has probability O(1/N), whereas EΣ_j min(|T_j|,N²)≤CN log(2N). Markov gives tightness in the stated scale; the untruncated first absolute moment is infinite and is never used. Both statements are uniform over inputs and any finitely many endpoints translated by the same uniform origin.
+
+For a complex matrix P on this eigenbasis, independent of the origin but not necessarily of U if U is prescribed, if max_(i,j) E |P_ij|²≤b_N² then conditional on θ,
+
+    E || |T|^(1/2) P |T|^(1/2) ||HS²
+       = Σ_ij |T_i||T_j| E|P_ij|² ≤ b_N² S².                              (4)
+
+Thus the weighted norm is O_P(b_N N log(2N)), even with arbitrarily dependent entries and without a mean-zero requirement. For a remainder known only in operator norm use instead max|T_j| ||P||op. In particular any independent Hermitian Cayley field with the entry bound and b_N N log(2N)→0 leaves all fixed-window counts **unchanged with probability tending to one**, for its whole linear turn-on. A matched operator comparison of different spectra at the output is not needed. Power scale cannot in general be improved beyond b_N≍1/N from an entry-second-moment bound alone: on a clock take diagonal entries ±d/N with iid fair signs (small fixed d>0); the Cayley phases have unfolded shifts tending to ±d/π. A positive limiting fraction of adjacent gaps changes to 1±2d/π, changing the local law. This elementary example is not an example of a genuine time coboundary.
+
+## 2. Turning the actual time-coboundary into a small Cayley field
+
+Let F=Σ_(l=0)^(k−1) U^l G U^(−l), B=UFU*. Then F−B=G−U^k G U^(−k). Actual unitary conjugation by exp(−ihF) reduces the spectrum of Z_k(h) **exactly** to that of W_h U with
+    
+    W_h= exp(−ihF) exp(ih(F−B)) exp(ihB).
+
+Earlier BGS-FLOW-002 (coboundary_spectral_flow_bound.md) gives this k=1 normal form and its second-order commutator; BGS-FLOW-003 and 012–017 treat related quadratic noise/refreshed chains. The new input here is microscopic original-window no-crossing for a single frozen kick on the whole corridor, not the invention of that normal form. On ||G||≤C', for |h| k≤c₀, W_h−I=O((hk)²) in operator norm. Its Hermitian Cayley field A_h=−i(W_h−I)(W_h+I)⁻¹ is well-defined and has
+    
+    A_h=h² P₂ + h³ P₃ + E_h,         ||E_h||op ≤ C (k|h|)^4,                 (5)
+    P₂=(i/4)[F,B].
+
+For completeness write D₁=−iF, D₂=i(F−B), D₃=iB. The degree-m coefficient of W is Σ_(a+b+d=m) D₁^a D₂^b D₃^d/(a!b!d!). Their first sum vanishes. The quadratic coefficient is one half the sum of pair commutators, equaling −[F,B]/2; multiplying by −i/2 gives P₂. The cubic coefficient times −i/2 is P₃; the inverse (W+I)⁻¹ correction starts only at fourth order since W−I has no linear term. Thus P₃ is a fixed homogeneous self-adjoint degree-three matrix polynomial; after expanding F,B its total monomial coefficient mass is O(k³), with deterministic unitary powers between copies of G. The remainder is uniform in the whole parameter interval by the exponential and inverse series norm bounds. The rotor has bounded norm surely; for normalized GUE one fixed norm bound holds except with exp(−cN) probability by a Gaussian sphere-net bound and all fixed higher norm moments are uniformly finite.
+
+The sign symmetry of Q (or GUE) gives E P₃=0. For the orbital rotor its second moment is
+    
+    E(G X G)=c_N[Tr(X) I−X/N],   c_N=Tr Q²/(N²−1) ≤ C/N.                    (6)
+
+Indeed conjugation equivariance gives the scalar and traceless summands of the second tensor, equivalently E G_ij G_kl=c_N(δ_ilδ_jk−δ_ijδ_kl/N). This follows by diagonal/permutation invariance and two-coordinate unitary rotations, or the scalar commutant of conjugation on the traceless matrix algebra: diagonal phase weights distinguish off-diagonal matrix units, permutations give their common scalar, and a 2×2 rotation relates traceless diagonal differences. Tr G=0 and Σ_ij E G_ij G_ji=Tr Q² then determine the two coefficients. For normalized GUE, use E(G X G)=Tr(X) I/N instead. In a product of G_i=U^i G U^(−i) and G_j, (6) gives c_N Tr(U^(j−i)) U^(i−j) plus a scalar, which cancels on taking the commutator. For i=j the entire commutator is zero. Therefore E P₂ commutes with U and
+    
+    ||E P₂||op ≤ C k² max_(1≤j≤k) |Tr U^j|/N .                              (7)
+
+For r=2,3 the variance of EVERY complex entry in ANY prescribed basis is ≤C_r k^(2r)/N, uniformly over U. Indeed variation of any ⟨e,P_r f⟩ in one factor G is bounded by the HS variation times C_r k^r ||G||op^(r−1), by monomial telescoping and unitary contractions. For Haar V with bounded Q, G=VQV* is 2||Q||op-Lipschitz from HS to HS, giving the variance bound by the Haar Poincaré consequence of Meckes–Meckes, *Spectral measures of powers of random matrices*, [arXiv:1210.2681](https://arxiv.org/abs/1210.2681), Theorem 15 (or its concentration corollary). For normalized GUE the Euclidean Gaussian Poincaré inequality gives 1/N times the expectation of the squared real HS gradient; uniform operator norm moments give the same result. For a complex entry apply to its two real parts. This does not assert entry independence or a Gaussian limiting distribution of the quadratic field.
+
+## 3. Uniform in kick parameter and genuine native readout
+
+In (4) apply P=P_r−E P_r, with b_N=C_r k^r/√N. For any one of the translated spectral boundaries, (3)–(7) show that the supremum of the weighted Cayley norm over |h|≤a_N is bounded in probability by the sum of the following orders:
+
+    (k a_N)² √N log(2N),     (k a_N)³ √N log(2N),
+    (k a_N)² max_(1≤j≤k)|Tr U^j|,        N(k a_N)^4.                       (8)
+
+Precisely, divide each contribution by its displayed deterministic bound to obtain a tight family (omit zero terms). In the mean and remainder terms use the operator/max rather than HS/sum form. The remainder in (5) holds uniformly for all h on the *same* norm-bounded event, and there are just two random polynomial coefficients in the centered terms. Thus NO uncountable union of failure probabilities is taken. By (1) and the true prefix bound each quantity vanishes. With probability tending to one all finitely many boundaries avoid every continuous W_h U, in both signs of h. Their exact counts are then identical to those of U for ALL h in the interval. This is stronger than pointwise expectation of a bounded continuous test. It implies equality of weak limits through these local count tests; it does not assert TV for unrounded continuous positions, mean-square motion of every eigenvalue, or transfer of a count moment without tail control.
+
+For the a.s. geometric-tower assertion impose the power margin in the statement. In (3) require max|T_j|≤N^(1+δ) and S≤N^(1+δ) for any sufficiently small fixed δ>0. The union/truncated-mean proof costs O(N^(−δ)log N+N⁻¹). On those events (4) and Markov give polynomially decaying error for the centered terms by taking δ<ε; (7) and the fourth-order remainder vanish deterministically there (GUE also has the exp(−cN) exceptional norm event). Summing those joint error probabilities on N=41^n gives a finite sum. Fubini implies the conditional probabilities of a common-origin error, given the frozen sequence of frames, tend to zero in the following precise sense: for any coupling of frame marginals, summing the individual-frame common-origin error probabilities has finite mean and hence is finite almost surely. No cross-dimension independence is used.
+
+The symmetric midpoint-quantile rotor is itself a legitimate nondegenerate direct microscopic Dyson probe from the preceding source: replacing the j/N quantiles there by midpoint ones changes every rotor eigenangle at t=O(1/N) by O(√t N^(−2/3)), giving o(1) maximum unfolded displacement. The quantile gap bound follows since among intervals of fixed short length ℓ in [−2,2] the least semicircle mass is at an edge and is bounded below by cℓ^(3/2). Thus genuinely the SAME frozen generator class that reveals nontrivial local heat under one direct multiplication is invisible as a temporally correlated difference to dramatically greater single-kick strength on the actual native family. No claim follows about replacing those correlated kicks by independent ones at the physical fixed map.
+
+
+---
+
+**Study 12 · rare-schmidt-barrier**
+
+# Rare curvature cannot cross a small Schmidt cut: operational decoupling of the genuine unheated opposite shores
+
+**Native conclusion.** At every good base of the extensive actual opposite-winding singular-rank failure (78661f36 §4, exact transcription in Neumann d60b5f2e turn-0059/portable-receipt-restoration/diffusion-review/paired_antecedent_exact.md), there is a *single* subcode of rank (1−o(1))r on which the following holds for every unit vector, not only its normalized projector. For the genuine paired geometric curvature and the whole supplied growing pure-Lie hierarchy (d60b5f2e: turn-0027/hierarchy-author/paired_hierarchy_and_geometric_mirror_clipping.md §§1–3), write A=(A₊,A₋) for a jointly drawn refreshed real field, normalized by total quadratic mass E tr_N(A₊²+A₋²)=1. Use 1,2,3,4=(H₊,conjugate H₊,H₋,conjugate H₋) with local signed Hermitian actions L₁=A₊, L₂=−A₊ᵀ, L₃=A₋, L₄=−A₋ᵀ on the indicated slot. Define S₊=L₁+L₂, S₋=L₃+L₄. There is a native η>0 with E Σσ (tr_N |Aσ|)²≤ N^(−η), uniformly at all retained depths (shrink η below the prior rarity exponent once). For every fixed 0<θ<η let d=floor(N^θ), and write T_d^nat(ψ) for the *squared* Schmidt mass outside the top d coefficients across the natural 12|34 cut. Independently of the Schmidt eigenvalue ratios, labels and phases,
+
+    E[ ||S₊ψ||²+||S₋ψ||² ] ≤ C sqrt(T_d^nat(ψ)) + N^(-(η−θ)/3+o(1)) + O(N^(-.98)).       (1)
+
+In particular every genuinely *charged* state, of separate energy at least a fixed c, must leave Ω(c²) squared Schmidt mass beyond N^θ on this previously unresolved natural cut, so its natural-cut entropy is Ω(c² θ log N). Alternatively every state captured there in d directions with o(1) squared tail is separately nearly horizontal on **each** of the two independently sampled marginal curvatures (and remains so under arbitrary unit complex weights on each sample). This independent-test conclusion follows from an estimate on the ORIGINAL coupled law; it does not place independent pulses into the physical cycle. The low-Schmidt and nearly curvature-neutral branch has not been ruled out. On any such branch the two *same-fibre* local signed actions instead cancel one another. The result is not the previous PPT gap on natural rays or the separate crossed-cut Bott and structural entropy estimates. It controls arbitrary unknown Schmidt subspaces with neither Lie nor compact rounding.
+
+## 1. Rare fields across any bipartition, including non-flat Schmidt spectra and arbitrary private spectators
+
+We prove the underlying finite-dimensional inequality. Let ψ be a unit pure bipartite state, with a distinguished physical n-dimensional register i on the left and j on the right, and arbitrary other local registers. Write ψ=Σ_l √b_l f_l⊗h_l in Schmidt coordinates, b decreasing, Σ b=1. Suppose the ordinary reduced densities of EACH of the two registers satisfy ρ_i,ρ_j ≤K I/n. Let A,B be coupled random Hermitian matrices acting on i,j. Define v=max(||E A²||op,||E B²||op), L=E[(tr_n|A|)(tr_n|B|)]. No conditional independence, mean zero, or bound on individual sample op norms is required. Then for 0<δ≤1,
+
+    |E <ψ,A_i B_j ψ>| ≤ 2v sqrt(T_d+δ) + (d/δ) K² L .                              (2)
+
+Indeed keep the indices I={l≤d: b_l≥δ/d}, dropping squared norm ≤T_d+δ. Since A_i,B_j commute and their mean square operators separately have op norm ≤v, Cauchy on the SAME ensemble gives |E<x,A_i B_j y>| ≤v||x|| ||y|| for all deterministic x,y; removing the tail in both factors costs ≤2v sqrt(T_d+δ). No pointwise bound on a rare spike is spent here.
+
+For the remaining vector, put F:l↦f_l, G:l↦h_l over I as isometries, D=diag(b_l^(1/4)). The contribution for each sample is the Hilbert–Schmidt bilinear contraction of D F* A_i F D and D G* B_j G D (a transpose of the second factor appears). Its modulus is bounded by the product of their Frobenius norms. The first is at most its nuclear norm, at most Tr(D F* |A_i| F D): decompose A into positive/negative parts and use triangle. Now the reduced positive operator Σ_(l∈I)√b_l ρ_i(f_l) is ≤√(d/δ) Σ_l b_l ρ_i(f_l)=√(d/δ)ρ_i(ψ), in PSD order, even after including arbitrary other registers. Thus the first Frobenius norm is ≤K√(d/δ) tr_n|A|. The same holds for B. Average to prove (2). The weighted b^(1/4) sandwich is essential: a uniform lower bound on all nonzero Schmidt weights was not assumed. With K²dL/v≤1 and v>0 choose δ=(K²dL/v)^(2/3) (take a limit at L=0). This gives
+
+    |E <ψ,A_i B_j ψ>| ≤2v sqrt(T_d)+3 v^(2/3)(K² d L)^(1/3).                         (3)
+
+In particular for a maximally entangled state on d levels and appropriately tracial marginals, rare measurements do not evade the Schmidt pricing merely by reallocating invisible frequencies. The trace normalization is that of the individual distinguished physical n-registers, not the dimension of either entire side. As an adverse boundary example take n→∞, p=1/n, a coherent binary flag choosing the same small or large physical subspace on the two sides, and on each side locally purify the corresponding tracial state in private spectators. The physical marginals are I/n, Schmidt rank is 2. A fixed observable √n times the rank-one flag has L=1/n but v=n and correlation one. It defeats (3) if one drops the bounded-row variance hypothesis; the genuinely refreshed native fields do have that hypothesis. Conversely with Haar-random common rank-one A=√n P, B=√n conjugate(P) and a maximally entangled pair of physical n-registers, K=v=1, L=1/n and the correlation is exactly 1. The crossover d~1/L cannot be improved without further input. These examples are not physical BGS counterexamples.
+
+## 2. Native specialization and choice of one subcode for every field law
+
+The physical antecedent supplies an isometry F:C^r→00 on Haar base mass 1−o(1), with mean one-step squared defect e²=N^(−1+o(1)) against each designated one-copy test (genuine paired words, each marginal with its all-base one-copy gap). The nearcritical actual rectangle tuple is normalized with ONE denominator √(t₊+t₋), not separately renormalized while keeping the same Ward. Neumann paired-hierarchy §1 gives, for its true jointly refreshed seed and every pure-Lie stage up to its stated d_N, E Aσ² within N^(-5) in op of pσ I, pσ=E tr_N Aσ², p₊+p₋=1. Each has v≤2; the sum over the marginal squared nuclear moments is ≤N^(−η) for the same fixed η>0, after decreasing it, and F's normalized-trace mean squared total Ward E||Σ_i L_i F||²_F/r≤N^(-.99) from the actual source. The root has stronger .9996. There are N^o(1) such stage laws; this concerns pure-bracket stages only, not a purported additive Ward for an arbitrary Jordan recipe. One may also take any prescribed N^o(1) family having these same uniform hypotheses.
+
+First remove the high spectrum of F*E|R_g−I|² F above N^(−1+o(1)), choosing the threshold larger than its mean by a diverging subpower factor (e.g. log N times the actual common upper on the mean). Remove also the high spectrum above N^(-.98) of the *sum* of the positive compressions of the squared total Ward operators for all retained laws. The omitted fractions are o(1) by normalized trace, subadditivity of codimension and their subpower count; no simultaneous diagonalization is needed. On the common intersection C, the squared displacement for every vector against the genuine marginal-design test is N^(−1+o(1)) and each total Ward costs ≤N^(-.98). The native one-site Hellinger proof of 78661f36 §4 applies to each vector: E||g_i√ρ_i g_i*−√ρ_i||²_F≤2e². The fixed strict gap on traceless matrices and the unit Frobenius norm give ||√ρ_i−I/√N||²_F≤Ce², hence ρ_i≤(1+C√(N e²))² I/N. Thus K=N^o(1) simultaneously for all physical sites and all unit vectors of this same subcode.
+
+For S=12, testing each of its four crossed single-slot pairs in (3) has L≤N^(−η) by the true paired nuclear rarity and scalar Cauchy even when both sites use the same draw. On C the identity
+
+    E(||S₊ψ||²+||S₋ψ||²)=E||Σ_i L_i ψ||²−2 Re Σ_{i∈12,j∈34} E<L_iψ,L_jψ>
+
+and (3) give (1). For independent marginal draws use the separate energies already computed; the sum of independently weighted actions has squared energy at most twice their sum by the vector triangle. This is a legal derived diagnostic on this class of states, not identification with the original physical anti-root.
+
+**Correlated-pair formulation on the whole code.** More generally for every bipartition, every separated slot pair with |E<L_iψ,L_jψ>|≥c enforces T_d≥c'(c) by (3). There always is such a physical pair with fixed c: choose i on a mass pσ≥1/2 so E||L_i ψ||²≥1/2−N^(-5) by the true variance refresh. Its inner product with the total sum has modulus ≤C N^(-.49). Thus at least one j≠i has |E<L_iψ,L_jψ>|≥1/7 for large N. Accordingly every such state has a fixed positive tail beyond N^θ on BOTH balanced two-versus-two cuts separating that witness pair, without prespecifying the pair. If T_d^nat=o(1), every one of its four mixed-shore pair correlations is o(1), so a witness for that high-energy i must be its partner on the very same fibre. The Schmidt-subspace neutral alternative still leaves arbitrary traceless almost-commutants of the one-fibre rare-curvature family; no o(N) full rank, signed cancellation, or zero-temperature universality is deduced.
+
+
+---
+
+**Study 13 · finite-passive-tomography**
+
+# Phase-free reconstruction of a uniformly separated deterministic unitary spectrum from polylogarithmically many passive ports
+
+Let $U$ be ANY deterministic $N$-dimensional simple unitary, $N\ge2$, with angular eigenvalues $\lambda_j=e^{i\theta_j}$. Measure circular distances in radian unfolded units $q=N\,{\rm dist}_{\mathbb S^1}(\theta,\phi)$. Suppose the actual closed adjacent gaps are at least $s>0$ (so necessarily $s\le2\pi$). Open $K$ independent genuinely Haar rank-one ports on the SAME fixed closed $U$. In each trial observe only the $N-1$ complex eigenvalues of the actual nonnormal rank-one compression; do not observe the direction, the closed eigenvectors, the Schur phase, the missing determinant, or its residues. Use the same angular origin for every observation (it may be unknown and common).
+
+**Finite theorem.** For $0<\epsilon\le \min(1,s/10)$ and $0<\eta<1/2$, there is an explicit phase-free estimator that, from
+$$
+ K=\left\lceil C\,\epsilon^{-2}\log^2\!\left(\frac{2N}{\epsilon\eta}\right)\right\rceil
+$$
+independent ports, recovers all $N$ original eigenangles, up to the one common origin, with a matching of maximum radian-unfolded error at most $\epsilon$, with probability at least $1-\eta$. The constants can be chosen absolute uniformly in the source, dimension, separation and precision. In particular for fixed nonzero separation and fixed accuracy it costs only $O(\log^2N)$ independent passive measurements, despite absence of any measured phase.
+
+The same proof supplies a local uniform reconstruction guarantee on any arc for which every nearest closed site's nonlocal reciprocal-square energy, defined in Section 4, is at most $c_0\epsilon^{-2}$. The algorithm may run globally and the guarantee only concerns the designated arc. Bad or nearly colliding input sites need not be reconstructed by this finite estimate; arbitrary-multiplicity and weak-limit passive replica identifiability is the distinct theorem in the spectral lane. For literal cold native BGS the requisite separation or energy control is not known. This is a whole finite-source tomography statement, not a proof of native Sine₂ and not a replacement of the true unobserved signed chronology by independent ports.
+
+## 1. Exact opening equations and a Haar weight envelope
+
+In a closed eigenbasis the port spectral weights are $w_j$, the normalized iid exponential variables, and put $e_j=Nw_j$. The compression cofactor polynomial has the secular equation
+$$
+ \sum_{j=1}^N \frac{w_j}{z-\lambda_j}=0.
+ \tag{1}
+$$
+This follows by the complementary minor identity or by multiplying by the closed characteristic polynomial. For positive weights and simple input all compression eigenvalues lie strictly in the disk (a unit-modulus compression eigenvalue would be an eigenvector of the normal closed matrix orthogonal to the port). At any interior zero $z=r e^{i\alpha}$ of (1), the real part of $\sum_jw_j(z+\lambda_j)/(z-\lambda_j)=-1$ gives the exact normalized identity
+$$
+ 1=\sum_j w_j\frac{1-r^2}{|z-\lambda_j|^2}
+   =\sum_j \frac{e_j}{N}P_z(\theta_j).
+ \tag{2}
+$$
+This is also the positive row identity of the prior shallow square-gap census. A zero at the center is not used in the estimator. Put $b=-N\log r$. For $0<b\le1$ and $0\le q=N\,{\rm dist}(\alpha,\theta_j)\le\pi N$,
+$$
+ P_z(\theta_j)=\frac{\sinh(b/N)}{\cosh(b/N)-\cos(q/N)}
+             \le C\frac{Nb}{b^2+q^2}.
+ \tag{3}
+$$
+Indeed $\sinh(b/N)\le C b/N$, $\cosh v-1\ge v^2/2$, and $1-\cos t\ge 2t^2/\pi^2$ for $|t|\le\pi$.
+
+For $K$ independent genuine ports define the good mark event $\max_{a\le K,j\le N}e_{a,j}\le B$, with
+$$
+ B=4\log(4NK/\eta).
+ \tag{4}
+$$
+The exact single marginal $w_j\sim{\rm Beta}(1,N-1)$ gives $\Pr(e_j>B)\le e^{-B/2}$ when $B<N$, and zero otherwise. The union bound yields probability of failure at most $\eta/2$ with room to spare. No within-port independence is used. Conversely for $0<u\le1$ there is an absolute $c>0$ such that
+$$
+ \Pr(e_j\le u)=1-(1-u/N)^{N-1}\ge c u.
+ \tag{5}
+$$
+We will use independence across genuine different ports for the same fixed label.
+
+## 2. A shallow eigenvalue cannot be a spurious spectral site on the mark event
+
+Select the observed compression centers whose depth satisfies
+$$
+ 0<b\le d,\qquad d=c_*\epsilon^2/B,
+ \tag{6}
+$$
+where $c_*>0$ is a sufficiently small fixed absolute number. This observed selection does not use any unknown weights. For arbitrary angle $\alpha$, if its nearest closed site's distance is at least $\epsilon$, separation of the actual closed spectrum implies
+$$
+ \sum_j (N\,{\rm dist}(\alpha,\theta_j))^{-2}
+ \le C(\epsilon^{-2}+s^{-2})\le C'\epsilon^{-2}.
+ \tag{7}
+$$
+For example order the points separately on each side of $\alpha$ in a half circle; after the first on each side distances are bounded below by the integer multiples of $s$ up to an immaterial constant. Sum the inverse squares. This accounts for circular wrap by taking the shorter arcs. On event (4), a selected zero whose center were at least $\epsilon$ from every site would, by (2),(3),(7), obey
+$$
+ 1\le C B b \sum_j (b^2+q_j^2)^{-1}
+   \le C' B d/\epsilon^2<1 .
+$$
+Thus every selected observed center is within $\epsilon$ (in fact we could use a smaller fixed tolerance by adjusting $c_*$) of a true closed site. This is deterministic on the global mark envelope event, not an independence statement between the zero's location and its marks.
+
+## 3. Every true site is found with high probability through one sufficiently small mark
+
+Fix a genuine label $\lambda_j$ and write
+$$
+ A_j(z)=\sum_{k\ne j}\frac{w_k}{z-\lambda_k}.
+$$
+At the old site,
+$$
+ \Re(\lambda_j A_j(\lambda_j))=(1-w_j)/2
+$$
+exactly because $\Re[1/(1-e^{it})]=1/2$ for nonzero $t\bmod2\pi$. Let
+$$
+ \rho=d/(16N).
+$$
+All other closed sites are at chord distance at least $cs/N$ from $\lambda_j$, and $\rho\ll s/N$. In the closed complex disk $|z-\lambda_j|\le\rho$ one has on the mark event
+$$
+ |A'_j(z)|\le C N B\sum_{k\ne j}q_{jk}^{-2}
+            \le C N B/s^2 ,
+ \qquad q_{jk}=N\,{\rm dist}(\theta_j,\theta_k).
+ \tag{8}
+$$
+Here chord distances on the disk remain comparable to their distances at the center by the triangle inequality and the separation, and reciprocal squares of angular separation sum at most $C/s^2$ by the same ordered packing. Consequently
+$$
+ \sup_{|z-\lambda_j|\le\rho}|A_j(z)-A_j(\lambda_j)|
+       \le C\rho NB/s^2\le C d B/s^2
+       =C c_*\epsilon^2/s^2 .
+$$
+Take $c_*$ small enough that this is at most $1/8$.
+
+If the raw mark of this site satisfies $e_j\le d/256$, equivalently $w_j\le\rho/16$, then $\Re(\lambda_j A_j(\lambda_j))\ge (1-\rho/16)/2>3/8$ and $|A_j|\ge1/4$ on the whole disk. On its boundary $|(z-\lambda_j)A_j(z)|\ge\rho/4>w_j$. Rouché's theorem applied to
+$$
+ w_j+(z-\lambda_j)A_j(z)
+$$
+therefore gives exactly one zero in that disk, since $(z-\lambda_j)A_j(z)$ has one and $A_j$ has none. It is not the old pole since $w_j>0$, and so it is an actual compression eigenvalue by (1). Its modulus is strictly below one, radial deficit at most $\rho$, and depth at most $2N\rho\le d$; its radian-unfolded angular separation from $\lambda_j$ is at most $2N\rho\le d/8<\epsilon/4$. Thus it is among the observations in (6). The mark-bound event was used only as a deterministic implication; it is not being reconditioned on and no independence from $e_j$ is needed.
+
+For each fixed label, by (5), the probability no trial has $e_j\le d/256$ is at most $\exp(-cKd)$. Union bound over all $N$ labels and add probability of failure of (4). With
+$$
+ L_*=\log(2N/(\epsilon\eta)),\quad
+ K=\lceil C_*\epsilon^{-2}L_*^2\rceil
+$$
+we have $B=4\log(4NK/\eta)\le C'_{C_*}L_*$, with $C'_{C_*}=O(1+\log C_*)$. Thus $Kd\ge (c_* C_*/C'_{C_*})L_*$. Choose the fixed $C_*$ large enough that $N e^{-cKd}\le\eta/2$. This proves simultaneous good detection of all old labels and absence of false centers off their $\epsilon$-neighborhoods with probability at least $1-\eta$.
+
+**Estimator:** union all the selected observed centers on the circle, and join two by an edge if their radian-unfolded circular distance is at most $2\epsilon$; use connected components. On the proved event every label has a selected center in its $\epsilon$-neighborhood, any two centers in one such neighborhood are joined, and any centers in different neighborhoods are at least $s-2\epsilon\ge8\epsilon$ apart. There are exactly $N$ components; select any center in each (or its circular average within that component). They match the original labels bijectively to maximum error $\epsilon$. The procedure uses only complex compression eigenvalues and the common angle coordinate; no measured port vector, scalar spectral argument, phase link between vector choices or determinant is required. If the event fails no guarantee is asserted. For a finite number of omitted center zero eigenvalues the depth is infinite, hence they never enter the selected list.
+
+## 4. Local energy formulation, and distinction from the unresolved native claim
+
+The proof in fact uses only the individual old-site energy
+$$
+ H_j=\sum_{k\ne j} [N\,{\rm dist}(\theta_j,\theta_k)]^{-2}.
+$$
+For any old label with $H_j\le H$, its minimum nonzero separation to the rest is at least $H^{-1/2}$. Section 3 applies with $s^{-2}$ replaced by $H$, as long as $\epsilon^2 H$ is bounded by a small fixed constant; in particular this detects all such labels, simultaneously with the same $K,B,d$, even if the remaining spectrum clusters elsewhere. The derivative estimate is by the true full old spectrum in (8), not by the cropped arc. On an angle whose closest old site $j$ has this same energy bound, let $q_{\min}$ be its distance to that site in unfolded units. For $k\ne j$ the triangle inequality and nearest-site property give $q_k\ge q_{jk}/2$, so
+$$
+ \sum_k q_k^{-2}\le q_{\min}^{-2}+4H_j.
+$$
+Thus the no-false-center conclusion of Section 2 applies throughout that site's Voronoi arc if $q_{\min}\ge\epsilon$ and $\epsilon^2H_j$ is small enough. In particular on an arc whose every nearest site has bounded $H_j$ the observed selected centers recover the good true sites to the stated tolerance, with the understood boundary collar and using the global independent trials. No assertion is made for bad-site Voronoi arcs; such arcs can be long, so it would be incorrect to infer globally small error simply from a small fraction of bad labels without checking this geometry.
+
+A uniform bound on $H_j$ for ALL actual native labels would be a strong inverse-square spacing statement not yet available. This theorem therefore gives a conditional efficient finite reconstruction interface and a genuine positive spectral tomography result for separated deterministic inputs; it is complementary to the general passive-replica weak-limit inverse using arbitrarily shallow joint laws, and does not identify any unobserved native residual as independent port noise.
+
+
+---
+
+**Study 14 · opposite-bott-tail**
+
+# Opposite-fibre Bott charge in an entire singular tail: uncancelled positive-ray gap, graph erasure and full product holonomy
+
+**Native scope.** Same literal unheated tower N=41^n, τ=10^-80, true matched pair (u_l,v_l)=(W_l(x),W_{-l}(-x)). Unweighted integer square l∈l_*+Q_R, every original base x, any translate l_*. Enlarge the fixed polynomial side constant/exponent so all the inner broad tests specified below fit in Q_{R/2}. Work projectively (unitaries modulo a scalar). Fix ζ=1−(1+10^-70)^(-1). At e.g. s=.0001, or any sufficiently small fixed s>ζ, put k=floor(N^(1/2−s)), a=k²/N, M=C N^ζ k/√N; C depends only on the native constants and M→0. Uniformly in independent source and target unitary charts A,B, set
+
+    n_t(l)=min_{|z|=1} #{j: s_j(v_l−z A conjugate(u_l) B)>t}/N .
+
+Here s_j are singular values, and the conjugation is entrywise in compatible charts, not just reversal of a label. For a fixed sufficiently small absolute t0>0,
+
+    E_l n_t(l) ≥ c a/(M+t),           0<t≤t0.                            (1)
+
+In particular even after label-dependent two-sided discarding of o(k²) bad singular directions on average, there is a fixed operator-norm anti-intertwining obstruction. At the vanishing threshold t=M, the necessary number is Ω(k²/M). The squared-projective-HS distance to this graph is ≥c a in mean; the mean *unsquared* normalized trace distance is ≥c a log(1/M). On the inner graph v_l≈z A u_l B the same fixed-threshold mean fraction is at least a constant. These results do not presuppose a near-Lie subspace, a compact model, polynomial dimension of an unknown tangent, or matching of a distinguished input ray.
+
+As a physical consequence on the harder positive pair (slots 13), for arbitrary moving source and target rays f,h and even unobserved, label-dependent phases,
+
+    sup_{||f||=||h||=1} E_l |<h,(u_l⊗v_l)f>| ≤ 1−c a .                 (2)
+
+This is the single true square, not a phase-averaged law or a same-ray finite-atom test. In the actual four-body problem (2) does not give a four-body contraction: a product of an operator and its conjugate has extra sectors. Prior 17dc6750 obtained N^(-4s) on a same-ray positive mixed probe law; 3441f6b9 gives c N^(-2ζ)/[log N max(d,N^(2s))] for invariant d-planes on a multiscale probe law. Neither is the singular-tail/erasure claim (1). The previously stronger *constant* crossed-conjugate gap fc91fa18 applies to 14 only, and is used below with credit.
+
+## 1. Rank-localized conservation of the integer
+
+B(X,Y)=Tr Log(XYX*Y*)/(2πi), unnormalized. For a pair of generating pairs X_i,Y_i, i=1,2 (index i labels the *two compared systems*), suppose both commutators lie within operator radius M≤1/8 of I. Let r_X(t),r_Y(t) count the singular values above t of X_2−X_1 and Y_2−Y_1; independent scalar phases in each comparison do not affect its index. Then
+
+    |B(X_2,Y_2)−B(X_1,Y_1)| ≤ C(M+t)[r_X(t)+r_Y(t)]   (0<t≤t0).       (3)
+
+Proof: diagonalize X_2 X_1*, replace eigenvalues satisfying |λ−1|≤t by 1, keep the others, then multiply on the right by X_1; call the result X'. It is unitary, ||X'−X_2||op≤t, rank(X'−X_1)=r_X(t). Do the same for Y'. Short arc paths from X_2,Y_2 to X',Y' stay within t of the corresponding starting generators, including the scalar rephasings. By four-factor telescoping their commutators stay in the ball of radius M+4t≤1/2. Their trace-log in turns is a continuous integer by determinant one; it is constant. C'=[X',Y'] and C_1=[X_1,Y_1] are consequently at distances ≤M+4t and M from I. Telescope the four factors for rank: rank(C'−C_1)≤2r_X+2r_Y. On this ball the Log power series gives ||Log C'−Log C_1||_1≤2||C'−C_1||_1 by telescoping each power, for the ordinary UNnormalized trace norm. The latter is ≤rank(C'−C_1)(2M+4t). No small operator-norm path from system 1 to system 2 is supposed. This proves (3). In particular the 1/(M+t) profile is additional to an op gap or a mean squared cap; the optimized scalar in each n_t may vary with threshold and draw. For all individual phases, the ordinary layer cake for singular values of the difference bounds its trace norm below by N∫ n_t dt, so taking the infimum of the trace norm does not interchange an infimum in the wrong direction.
+
+## 2. Transfer of the entire bad-direction count to a single genuine broad square
+
+At each actual shifted base β put X_2=v_{k e1}(−β) and Y_2=v_{k e2}(−β), meaning the two true negative-labelled second-fibre gates, and let X_1,Y_1 be a common unitary conjugate of the conjugates of the true positive-labelled first-fibre pair. At these labels their physical commutators obey ||C_i−I||op≤M, and their integer indices are opposite, each of modulus k². The geometric input is precisely 17dc67507d4433202e764fdb8b2e96ec1a76e4e38c930c4def36ff4381d1e717 §1, repeated explicitly in 3441f6b97bdcc758db950074794a98b81776cc6065f40ebc3e551948762a03c7 §1 (Neumann custody d60b5f2e). The scalar-calibrated TRACE1297 all-label error at radius O(k) is O((1+k)N^(.5−bτ)+k²/N), bτ=1−ζ; actual bounded-base transfer costs O(k(1+log N)² N^(-b)), b>.99. Both fit M. The native primitive index induction is an integer identity at each intermediate scale, not a claim that the kth power approximates the kth true gate with small accumulated error. Reversing *both* axial labels on the negative fibre preserves the original physical sign; complex conjugation alone reverses the integer. No Wilson rectangle is substituted for this two-unitary commutator.
+
+For clarity the notation v_j at a shifted pair always means W_{−j} at the actual negative shifted base. By (3), for ANY same comparison chart and any scalar choices the sum of the two bad fractions at threshold 2t is ≥c a/(M+t), reducing t0. To pass to arbitrary two charts and a single unweighted broad square, choose c uniform on l_*+Q_{floor(R/2)}, so c,c+k e1,c+k e2 lie in l_*+Q_R. The true two-sided leaf composition, fc91fa18424577802d06060f0781821c8cf6f7059e7a98d8bb98f02160746d62 §3 and 78661f3606eb60f089657ec06679a598fe76ce10945231fa61b206d7cdadc5ce §1, projectively transports the two gates at c+j to the gates at j at β=x+P_s c and −β, with fixed left and right transports separately on each physical fibre. Applying these transports to the original graph charts thus gives new A',B', independent of j, and exactly the same projective counts at c+j. At j=0 the transported gates are I, so the count at c is the bad fraction of I−z A' B'. Replace B' by (A')* for j∈{k e1,k e2}. The bad count at 2t for the resulting single chart is ≤N[n_t(c+j)+n_t(c)]: singular-value counting is subadditive at summed thresholds, as seen by intersecting the two good right subspaces after the required unitary transport. Scalars may multiply and matrix order need not commute. Sum over the two j and average over c. Each center law has density at most |Q_R|/|Q_{floor(R/2)}|≤C relative to the original square. This proves (1), with constants uniform over x, both charts, and square translate. In particular at fixed t the individual axial comparison *in the recentered chart* has at least one error >2t, so if one measures only projective OPERATOR error (and not the fraction of bad directions), the same center argument gives a dimension-independent positive mean squared error for the outer graph; it does not multiply this op-gap by a.
+
+For the inner graph one uses the already proved opposite mixed 14 broad projective gap fc91fa18 §1 and its allowed broad law as inner subbox at β (it can be used after the same recentering if the original square is translated). Vectorizing a unitary in normalized HS gives a unit Bell vector: a two-chart intertwining relation v_l≈A u_l B would identify a fixed source and target Bell ray under u_l⊗conjugate(v_l). For unshifted inner test boxes its mean *squared normalized HS projective error* inf_z ||v_l−z A u_l B||²_{2,N}=2−2|tr_N[(A u_l B)*v_l]| is bounded below by the constant gap. Since singular values of a difference of two unitaries are ≤2, for every phase and t≤t0, ||v_l−z A u_l B||²_{2,N}≤t²+4 #{s_j>t}/N. This gives a constant mean bad fraction under the inner test; transfer to a larger arbitrary translated square by averaging c and j in the full inner test, using chart transports alone (independent source/target charts are allowed; on the same-chart version use the j=0 comparison as above).
+
+## 3. No model or special form of a ray assumed in (2)
+
+Use a square broad enough that each true one-copy marginal has a strict traceless HS-to-HS singular norm q<1 (centered and arbitrary translate, the latter by the exact recentering identity and unitary chart invariance applied to a full centered subbox). Alternatively apply the following entirely inside a centered subbox containing the positive fraction of the big square and then recenter all charts. For normalized tracial-HS matrix rays F,H, set ε=1−E |<H,u_l F v_l^T>|. Pick phases realizing E||u_l F v_l^T−z_l H||²_{2,N}=2ε. Left moduli P=√(FF*),Q=√(HH*) have tr_N P²=tr_N Q²=1 and E||u_l P u_l*−Q||²_{2,N}≤4ε, by the rectangular absolute-value dilation inequality (Hilbert-Schmidt on two blocks). Writing p=tr_N P,q'=tr_N Q and separating scalar parts, this same mean is at least (p−q')²+(1−q)[(1−p²)+(1−q'²)]. Thus full unitary polar extensions F0,H0 satisfy ||F−F0||²_{2,N}+||H−H0||²_{2,N}≤Cε, including singular matrices. The resulting near equality u_l F0 v_l^T≈z_l H0 is exactly a two-chart OUTER intertwining relation with averaged squared normalized HS error O(ε): conjugate/transposing and multiplying unitaries only changes the charts. Apply fixed t in (1), using the labelwise elementary lower t² n_t(l), to give ε≥c a, proving (2). For any label-dependent complex coefficient modulus≤1 this bounds the operator norm of the corresponding weighted positive-pair unitary mean by 1−c a; similarly it gives a gap in its adjoint or conjugate. For k=floor(N^(.5−ζ)/log(2N)) the same pinned physical estimates still give M=O(1/log N), a~N^(-2ζ)/log²N, and all intermediate physical commutators in the SAME proof of the integer induction are uniformly o(1). Thus this one schedule is also valid, with the positive ray gap ≥c N^(-2ζ)/log²N. It is not a constant even though ζ is very small.
+
+## 4. Every proper joint projective group and fixed-dimension consequence
+
+For this original single square the mean squared maximum of the two projective-op errors from any left/right translate of ANY proper closed subgroup of PU(N)×PU(N) is ≥c(log N)^(-C). If both coordinate projections are surjective this lower bound improves to a constant. Indeed for a proper projection invoke the existing one-fibre theorem, mathematics/fixed-map/native_inverse_polylogarithmic_escape_from_every_proper_closed_projective_subgroup.md, on that projection with its two true charts (the negative square is another translate), tiling if enlarged. If both are surjective the two coordinate kernels are closed normal subgroups of PU(N), hence trivial or full: the Lie algebra is simple, the center is trivial, and a discrete normal subgroup is central by connectedness. A full kernel would make the subgroup the whole product by the other surjection. Both kernels are therefore trivial, and compactness shows it is the graph of a continuous group automorphism. The familiar A_{N−1} classification gives an inner automorphism or one composed with complex conjugation. For the standard fact see Wolfgang Ziller, *Lie Groups, Representation Theory and Symmetric Spaces*, §4.5, Proposition 4.43, Lemma 4.44 and Example 4.45, https://www2.math.upenn.edu/~wziller/math650/LieGroupsReps.pdf ; equivalently fix a Cartan and Weyl chamber by inner conjugation, then the simple A chain allows only identity/reversal, the complex conjugation realizes reversal modulo the longest Weyl element, and phases on simple-root vectors are removable by a diagonal inner. A group automorphism of this connected adjoint group is determined by its differential. Two-sided translates of either graph have the A,B form above; graph distances in the product and chart-relation distances differ by at most factor two (each automorphism is isometric for this metric). Section 2's mean constant op gaps finish the proof. In particular the matched positive/negative library has FULL product projective closure at every base for all sufficiently large fixed N. Under independently sampled repeated true *paired labels*, an added identity atom and symmetrization give convergence to the product Haar twirl in every fixed finite-dimensional unitary projective representation: the positive selfadjoint averaging operator has eigenspace at eigenvalue 1 exactly the invariants of the support, hence of the closure. No dimension-uniform finite-word rate or physical identification of these independent repetitions is made. Weak Sine2, signed Half and r=o(N) on the traceless four-leg representation remain open.
+
+
+---
+
+**Study 15 · late-tied-anti-root**
+
+# The actual anti-compatible sector relaxes: character bounds and whole CUE spectra across the tower on one exponentially thin root grid
+
+This result is about the ORIGINAL unheated, genuine signed anti-root, not just a walk with independent pulses. Fix any finite set of distinct sufficiently large n=41^j, M=max n, B a fixed common exponent and R=floor(C M^B) sufficiently broad for 201efdcdec2c535859e47b7871ea8e7529c2b342ecfb2f1f2608163abbde798b. Use the same literal τ=10^-80, L and common half-clock h. All levels share one uniform point p of K_h=ker(L^h+I), optionally conditioned to one torus rectangle I with both side lengths ≥w>0. Write V_n(p) for the actual projective monodromy of the physical 2h-return there, including its true deck seams. The ensemble K_h is generally an exponentially small fraction, of order λ^(−h), of all 2h-compatible twists, so one may NOT obtain its class law by conditioning an established absolute-error result on all twists. The stronger-in-clock estimates for the *unrestricted* compatible ensemble and its tower are due to fad43f2b, e03ef005, a246d19e on main, not new here.
+
+**Quantitative statement.** With a finite literal-map constant define
+
+    T_M=exp exp(Cτ M^(7+4B) log³(2M)).                                             (1)
+
+There is a dimension-effective actual four-leg gap (indeed a gap for every balanced tensor order, (3) below), without assuming any shape for a near-fixed state. In particular with one level N and unconditioned anti-root intensity E₊(h)=E_{K_h}|Tr V_N(p)|²,
+
+    |E₊(h)−1| ≤ C N⁴ exp(−c sqrt(h/T_N))                                        (2)
+
+whenever sqrt(h/T_N)≥C log(2+hNR). Thus at every sufficiently large fixed tower dimension the ORIGINAL unheated anti-root trace intensity relaxes to one with stretched-exponential error; no unknown spectral gap is hidden in the displayed scale. This is not relaxation on h≈N, nor a solution of canonical Half or J₂.
+
+More strongly fix x≥C log(2M). When h≥T_M² exp(40x)(1+log(1/w))², the projective eigenphase arrays of the actual anti-returns at all these levels can be coupled simultaneously to independent Haar-unitary spectra with, except probability C exp(−4x), a permutation and *one common rotation per entire spectrum* giving maximum angular matching error C√M exp(−2x) in turns. This allows conditional boxes shrinking toward any prescribed origin subject to that clock inequality; it does not identify a fixed point with a box average. At resolution x≥C log M this gives the usual common-origin local Sine₂ limit for a growing level (and independent comparison spectra projectively for any fixed list). Relative scalar phases across levels are NOT asserted. The exponential in x and the square on the rectangle cost are sufficient rather than sharp.
+
+## 1. Uniform bounds on the full joint tensor complement
+
+Work in G=∏_n PU(n), P=G×G. Each label is a SINGLE integer l in a true uniform square and gives one matched (g₊,g₋) at all dimensions, with the negative label at −β. For any proper closed subgroup of P at least one projection to the two isomorphic physical factors of some single n is proper. To see it, if all pair projections are surjective so are the pair projections of the identity component (finite index, closed image, connected target). Its Lie algebra is subdirect in the simple su(n)'s, each occurring exactly twice. Induct one factor at a time: after full surjection onto the preceding direct sum the kernel there is either the whole last simple algebra or zero; in the zero case the last projection is a surjective Lie homomorphism from that direct sum. The commuting images of its simple summands are ideals, so it is an isomorphism on ONE isomorphic summand. That is a diagonal constraint on the equal-size pair, contradicting full pair projection. Thus the group is the full connected product. Applying the rank-tail paper's §4 to a proper pair projection gives mean squared max-operator distance at least c(log M)^(-C) from any proper group, under ALL independent input/output frames. Enlarge the single square by tiling using all-base translates at each n; independent labels across levels or signs are never used.
+
+Here are details on the imported general quantitative stabilizer bound, to avoid reading fixed dimension only. The equal-weight tuple has k=(2R+1)^2=O(M^(2B)) elements. For a balanced degree tuple s_t over the 2|J| distinct physical factors, set s=Σ s_t; the dimension D of its tensor is ≤M^(2s), with realification costing a factor two. Outside the product-Haar invariants, the integral basis, energy determinant and integer height separation in e03ef005 §1 and fad43f2b §§1–3 apply verbatim **to the independent group variables**, not to independent sampling of labels: product invariants are tensor products of the independent Schur–Weyl fixed spaces, with the same integral zero-one spanning vectors even for isomorphic factors. ∑_t n_t²≤C M² despite duplication. One bad tuple fixes an outside vector and hence lies in one proper joint stabilizer; total unnormalized Frobenius distance ≤1/M from it would contradict the just proved every-two-frame op escape. Thus its two quantified coordinate blocks still have O(k M²) reals each, degree/bit costs those in fad43f2b §2, giving the self-gap inverse E₂(C M^(4+4B)(s+1)log(2M)), E₂(y)=exp exp(y). The fixed-radius covering character is now the product over 2|J| factors, with its product-Haar mean ≥exp(−C M² log(2+t)). At t=C M³log(2M) it gives the same E₂(Cτ M^(7+4B)log³(2M)) common-word net length. The coordinatewise, dimension-uniform balanced commutator refinement of a246d19e §2 approximates the whole product to 1/(16s) in O(L₀(1+log(1+s))⁴) letters. Its prior Haar test and its self-to-common-target argument on translated tuples therefore give, uniformly in β and charts,
+
+    || E_l ρ_bal(g₊,g₋) |outside product-Haar ||op
+            ≤1−[T_M(1+log(2+s))⁸]^(-1).                                         (3)
+
+The conversion from squared vector deficiency to singular norm pays only an absolute factor in T_M. No claim to improve the algebraic geometry or word approximation exponents, nor to prove (3) from density without a quantified separation. In particular this exact estimate applies on the original traceless⊗traceless four physical slots (an actual positive gap even for an arbitrary vector), but its size is far below the required near-Heisenberg gap.
+
+## 2. A chronological, conditional anti-grid bound for each nontrivial character
+
+Fix a nontrivial irreducible π of G occurring in a balanced tensor of total degree s≥1, of dimension d≤M^(2s). As a representation of P, π⊗π has NO Haar invariant: each copy is nontrivial on the entire G and the two G variables in this invariant calculation are independent group coordinates. Its actual evaluation on the physical label tuple is still tied. Choose J≥1 with h≥8J+8; use k_h≥c h/(J+1) pairwise disjoint pulse dates, all cyclically at distance ≥J+1 from the clock seam 0 and spacings ≥2J+2. The true pulse perturbation at l_i adds L^(−t_i)(L^h+I)^(-1)l_i to p on the anti-grid. The independent random labels describe invariance of that true uniform root measure; conditionally at one fixed background root their instantaneous matrices have the means in (3).
+
+In the true 2h-product V_n(p), the individual-coordinate estimate before taking traces in `native_antiperiodic_root_independent_pulse_factorization.md` §2 (local original fe88b69d9a638015b22415ac3c03e85351af27cd7344ee7d94bb40ca258d31e2, §§1–3; same actual geometric argument as antiperiodic factorization 4c2334ea) is O(h R λ^(−J)+k_hRJ λ^(−(h−J))) in projective op at each level, by its actual stable/unstable displacement, global unitary telescoping and exact deck jumps. For J≤h/4 the second term is O(hR λ^(−J)); the proof there does not require h proportional to n to obtain this finite bound. Choose the seam in the protected gap so no root-dependent cyclic matrix permutation is needed; any cyclic permutation common to the return only conjugates its spectrum. In π the normalized character error of this substitution is ≤Cs hR λ^(−J) by its balanced tensor Lipschitz bound and unitarity, with no d loss.
+
+To justify rectangle conditioning, the total translation at the protected origin has torus distance ≤C R λ^(−J) for *every* label array, by the separated cyclic tail (5) in that same proof. The exact K_h is a union of one or eight translates of a full square q_h-grid with q_h≈λ^(h/2) (2829570e §1, even/odd factorization of L^h+I). In each full grid, any coordinate interval count differs from q_h times its length by ≤2. Provided q_h w≥10 and CR λ^(−J)≤w/10, the relative symmetric-difference count for the rectangle and its translate is consequently ≤C(Rλ^(−J)+λ^(−h/2))/w by the four boundary strips; toral wrap may merely split a strip. Reindexing each label tuple therefore changes the conditional normalized character by at most this bound, not an inverse probability of the exponentially thin grid inside all periodic twists. Without a rectangle this term is zero.
+
+Finally cut the two genuine halves at their actual opposite bases. The trace of π on their rejoined return equals Tr[Swap (π(P_+)⊗π(P_-)) times the two physical deck factors] in synchronized order. Label averages in this d²-dimensional space are exactly the means from (3) interleaved by genuine unitary backgrounds; conditional averages over different dates factor, the two legs at each date do not. Boundary matrix is a unitary, so division of its trace by d costs at most d in front of the product norm. This yields
+
+    |E_{K_h∩I} χπ(V(p))/d|
+       ≤ d exp{−c h/[(J+1)T_M(1+log(2+s))⁸]}
+          +C s hR λ^(−J)+C(Rλ^(−J)+λ^(−h/2))/w.                                 (4)
+
+The last term may be omitted unconditioned. Formula (2) follows by choosing the single-level traceless adjoint π (d=N²−1, χπ(V)=|Tr V|²−1) and J=ceil(sqrt(h/T_N)). The logarithmic guard absorbs h R in the geometric remainder. Thus (2) concerns the actual unmarked anti-root energy, not the group walk's own trace.
+
+## 3. From character control to the entire conditional spectrum
+
+For definiteness t=ceil(exp(8x)), Q_t(g)=∏_n |tr_n(g_n)|^(2t), and I_t=∫_G Q_t≥exp(−C_1 M² log(2+t)); outside the projective max ball of radius exp(−2x), Q_t≤exp(−c t exp(−4x)/M). These are the normalized character and elementary product-Haar ball estimates of fad43f2b §3. Every nontrivial constituent has s≤|J_levels|t≤C log(2M)t and d≤M^(2s). Use J=ceil(sqrt(h/T_M)); under the sufficient displayed bound on h, J≫log(hR)+log(1/w)+M²x and h/[(J+1)T_M(1+log(2+s))⁸]≫s log M+M²x, with any fixed constants needed for all sufficiently large M (enlarge the map constant for finitely many levels). Indeed h≥T_M² gives J≥h^(1/4) and h≥T_M² exp(40x)(1+log(1/w))² gives J≥sqrt(T_M)exp(20x)(1+log(1/w)). Therefore every nontrivial normalized character in this kernel has expectation O(I_t exp(−6x)) in (4), simultaneously. No assumption of dimension-free trace error for the closing swap was needed.
+
+Centralize the projective class law by independent Haar conjugations **only as representatives of its spectra**. By Schur orthogonality the deviation from 1 of the convolution density with Q_t/I_t in sup norm is ≤I_t^(-1) times the maximum nontrivial normalized character error: its character dimension weights mπ dπ/∏ n^(2t) sum to one, and normalized characters have modulus ≤1. Independently sample the kernel increment, which has probability ≤e^(−5x) of exceeding exp(−2x) in projective max distance by the outside bound and x≥C log(2M). Maximal coupling of the smoothed law to product Haar therefore gives the stated simultaneous projective-op error with probability 1−Ce^(−4x). The unitary eigenvalue matching inequality in ordinary Frobenius norm transfers this to maximum matching error C√M exp(−2x) after a separate scalar choice on each entire spectrum. If ordinary Haar representatives or marginal local point processes are desired, take a fresh uniform scalar/common origin on each entire circle, never independent shifts per eigenphase. This is not a determination of the relative physical scalar between levels. The original fixed-U_N one-step pin, short-time signed residual and logarithmic W6 windows remain untouched.
+
+
+---
+
+**Study 16 · squared-log-star**
+
+# A squared-logarithmic hard sieve on the full native self-register, at every lag
+
+Let \(\beta_m(Y)\), \(L,F,H,G_m\), \(C_\square\), \(N=41^n\), \(\tau=10^{-80}\), and \(5N/4\le m\le7N/4\) be the original W6 model in the companion *Exact foliated corner transfer*, SHA256 97add2b9478ad6b0c8cd8524218600bed7bee361e1f04a4ae6a98ff85ee7e293. No arithmetic time averaging. On primitive roots \(Y\), \(\mathcal R_D(Y,Y)\) records the exact starts and durations of **all maximal** centered carry-free intervals of length at least \(D\), at every nonzero relative date; the identically zero circle has no entering flag. Write \(e(t)=\exp(2\pi i t)\).
+
+**Theorem.** There are absolute model constants \(A,C,c>0\) such that, for \(A\log^2(2m)\le D\le m/4\), every complex \(H\) of this entire register, \(\|H\|_\infty\le1,\ H(\varnothing)=0\), satisfies
+\[
+ \sup_{\xi\in\widehat G_m}
+ \left|\sum_{Y\ {\rm primitive}}\beta_m(Y)\xi(Y)\,H(\mathcal R_D(Y,Y))\right|
+       \le C\exp[-cD/\log(2m)].                                                    \tag{1}
+\]
+Thus every prescribed inverse power is attained at \(D=C_P\log^2(2m)\). The once-counted existence indicator is included, with no phase reweighting, frame restriction, or predetermined lag. Pair with a completely unrestricted primitive \(X\) at the same clock, imposing distinctness and (optionally) all-reroot nonradicality, to get the same conclusion with a harmless polynomial prefactor or a decreased exponent after increasing \(A\). The unmarked same-clock sum is therefore unchanged to arbitrary inverse-power precision if both shores are required to have *empty self-register* at \(C_P\log^2(2m)\): for the intersection of two bad shores use the product of their one-shore caps, and for exclusions use §6. This is an actual hard condition on both full individual orbits in the original cold sum, not a phase-annealed comparison. It does **not** condition the two-shore sum on an arbitrary fine cross-register, remove the no-common-flight sector with otherwise self-avoiding shores, prove a \(C\log m\) all-lag cutoff, or compute the residual \(J_2\). The stronger decay at fixed macroscopic fraction supplied by the single-event companion remains separately valid.
+
+The key is to recover every unsynchronized, even highly overlapping, long self-contact from a *disjoint* set of dates. Möbius inversion on occupied **date vertices**, not on the \(\asymp m^2\) potential edges, and a spanning star cover then force a repeated true anchor everywhere the expansion is supported. Long-lag relays also recover short lags; no additional \(e^{Cd}\) chart penalty is paid at those short lags.
+
+## 1. One sparse calendar that observes every sufficiently long paired interval
+
+Use an integer core scale \(d\), a small fixed constant \(0<\epsilon<1/20\) to be chosen after the estimates in §5, and \(\Delta=\lfloor\epsilon d\rfloor\ge1\). There is a deterministic subset of dates \(P\subset\mathbb Z/m\), pairwise at cyclic distance \(>4d\), with the following simultaneous property. For every signed lag \(b\) with cyclic distance \(\|b\|_m\ge20d\), every interval \(I\) of length at least \(K_\epsilon d\log(2m)\) contains an entire \(d\)-edge subinterval with start \(r=i+\alpha\) and its corresponding target start \(r+b=j+\beta\) for two distinct \(i,j\in P\) and \(0\le\alpha,\beta\le\Delta\). All constants used here are independent of \(m,d\), except for the indicated fixed \(\epsilon\).
+
+Here is a direct existence proof, not randomization of the physical map. Mark dates independently with probability \(1/(20d)\); retain a mark only if no other mark is within cyclic distance \(4d\). For a possible source box \([a,a+\Delta]\) and its \(b\)-translate, demand exactly one initial mark in each small box and none elsewhere in their two \(4d\)-neighborhoods. These enlarged neighborhoods are disjoint at the given lag, and the event has probability bounded below by \(c\epsilon^2\) when \(\epsilon d\ge2\) (use the explicit binomial probability). The two survivors have discrepancy in relative lag at most \(\Delta\); set \(r\) to the later of their two aligned start dates \(i,j-b\). Choose \(a\)'s inside \(I\) with room for \(d+2\Delta\). Greedily select at least \(c|I|/d\) of them with all enlarged pairs mutually disjoint: after choosing one \(a\), only \(O(d)\) source starts near \(a,a+b,a-b\) are lost on the circle. Their events are independent, so failure for this \(I,b\) has probability at most \(\exp(-c\epsilon^2|I|/d)\). Union-bound over at most \(m^3\) choices of intervals/lags, and choose \(K_\epsilon\). Fix a successful calendar; constants in all subsequent estimates are uniform over its placement. No decorrelation assumption is made for native orbit labels.
+
+For \(i,j\in P\), \(i\ne j\), observe the directed geometric records at every buffered pair \((i+\alpha,j+\beta)\), \(0\le\alpha,\beta\le\Delta\), if their next \(d\) edges have coherent difference. For ease of both signs, store the unique centered lift \(w\) of target minus source using both opposite half-open squares as separate tests; require \(w,L^dw\) in the chosen square. These observations are used only for the finite reconstruction below. We do **not** test arbitrary functions of these real-valued lifts, which would invalidate a Fourier bound. On a subset \(T\subset P\), keep the same buffered observations only when both endpoint vertices lie in \(T\).
+
+## 2. Recovering the actual full register, including the smallest lags
+
+Take \(D\le m/4\) and \(D/4\ge K_\epsilon d\log(2m)\), \(D\ge1000d\) (enlarge the eventual fixed asymptotic threshold). At \(\|b\|_m\ge20d\) a genuine \(D\)-interval contains one of the observed buffered \(d\)-windows by §1. From its established real lift \(w\), testing \(L^e w\) against the original square for the finitely many offsets \(-m\le e\le m\) recovers its entire maximal run in that direction, including the adjacent failed edges. By the positive two-endpoint interpolation of the companion, alternatively only the endpoints and neighbors need be tested. Deduplicate identical reports; the direction and original half-open convention are kept. Conversely every report passing these checks is a genuine maximal run. A zero lift does not yield an entering flag.
+
+For \(0<\|b\|_m<20d\) choose a signed integer representative \(b\), and \(k=\lceil20d/|b|\rceil\). Both \(\|kb\|_m,\|(k+1)b\|_m\) are between \(20d\) and \(60d\) for all sufficiently large \(m\) here. Use the group identity on actual dates, with \(v_a(t)=Y_{t+a}-Y_t\),
+\[
+                   v_b(t)=v_{(k+1)b}(t)-v_{kb}(t+b).                       \tag{2}
+\]
+To implement it on any selected vertex subset, run over the two observations at these lags and dates \(t\). Propagate the observed \(d\)-window lifts by *unreduced* \(L\)-powers to \(t,t+b\) respectively, using cyclic representatives with each propagation length of magnitude at most \(m\) (try both signs when needed). Require these propagated lifts to lie in the relevant centered square; require their real difference there to be in the requested square as well. If it is, it is exactly the original centered representative of \(v_b(t)\) by (2). Extend it both ways by the same measured inequalities as above and retain only true maximal records of length \(\ge D\). This procedure cannot manufacture a false hit even if the two known probes came from unrelated orbits of dates within the same \(Y\); the checked congruence and half-open selection are exact.
+
+Conversely, inside the middle third of a genuine \(D\)-run at signed lag \(b\), the actual centered difference \(v_b(t)\) has size \(O(\lambda^{-D/4+O(1)})\), also after moving \(t\) by any of \(0,b,\dots,(k+1)b\), if necessary using a slightly smaller middle interval of length \(D/4\). This follows by stable/unstable interpolation from its two bounded ends; the loss \(60d\) is absorbed by \(D\ge1000d\). Summing at most \(k+1\le20d+2\) of these near-zero lifts gives the genuine unwrapped \(v_{(k+1)b}(t)\) and \(v_{kb}(t+b)\); both have a coherent \(D/4\)-window around the same central date, with room for a \(d\)-subwindow. (For instance take the central quarter interval for \(t\), and its \(b\)-translate for the second probe.) By §1 each has a buffered witness inside its interval. Propagating the two known lifts from their own witness dates to any common central \(t,t+b\) obtains those genuine tiny lifts; their difference is the true small \(v_b(t)\), including its orientation. Extending recovers the original entire hard interval exactly. If \(H\) uses target minus source with the opposite square, reflect the recovered lift prior to the original half-open test; testing both orientations at the probe level also handles ties. This proves completeness for the full calendar. Let \(\mathcal Q(T)\) denote the reported collection made from the vertices of any \(T\), with small-lag reconstruction using only its present edges. On all \(P\) it is the actual complete self-register on primitive \(Y\). On smaller subsets there are still no false reports; what matters for interpolation is that deleting an isolated vertex does not change \(\mathcal Q(T)\).
+
+## 3. Vertex inversion forces a star cover with no unused active vertex
+
+On the entire finite group define \(h(T)=H(\mathcal Q(T))\), extending the bounded \(H\) to unobserved, possibly imprimitive lists arbitrarily with \(H(\varnothing)=0\). For each \(S\subset P\), \(j=|S|\), set
+\[
+       B_S(Y)=\sum_{T\subseteq S}(-1)^{|S|-|T|}h(T).
+\]
+Then \(\sum_{S\subseteq P} B_S(Y)=h(P)\) and \(|B_S|\le2^j\). If some vertex in \(S\) has **no buffered \(d\)-window with any other vertex of \(S\)**, the sum is zero by pairing \(T\)'s differing there. This uses neither probabilistic independence nor a product assumption on \(H\). Thus nonzero terms have \(j\ge2\) and are supported on graphs with no isolated vertices. Every such undirected graph has a spanning forest of stars, each of size at least two: take an inclusion-minimal edge cover. Each edge must have a degree-one end (otherwise delete it), which forces each component to be a star. Choose one cover and center by a fixed lex rule, and for every cover edge one actual directed buffered observation, including its offsets and orientation, by a fixed rule. Splitting by these choices costs \(m^{O(j)}\), since a forest has at most \(j\) edges, each vertex/label/offset takes at most a polynomial number of values. The selector for a *given* choice is retained in the signed sum, not replaced by an upper bound on the positive root mass.
+
+Within each star take the center core starting at \(i+\Delta\), of length \(a=d-\Delta\). Every chosen incident \(d\)-window at this vertex covers that same core. At a leaf \(j_0\) with center offset \(\alpha\), leaf offset \(\beta\), the aligned core starts at \(j_0+\beta+\Delta-\alpha\), between \(j_0\) and \(j_0+2\Delta\). Consequently all the \(j\) physical core intervals in all stars are pairwise disjoint, including their relevant port neighborhoods, since the port spacing is greater than \(4d\). Distinct physical clock orders can be arbitrary. On each star choose the canonical \(a\)-periodic root \(q\) from the center core as in the companion §1; use the **same \(q\)** on each leaf core, adding its true bounded coherent difference at the aligned core start to the center displacement. All these entrance and exit displacements are absolutely bounded independently of the star size (they are one edge from its center). Use an independent canonical periodic anchor on every intervening free gap. There are exactly \(j\) gaps if \(j>0\), all positive. Formula (3) of the companion gives affine entrances/exits from the anchors and \(O(1)^j\) possible integer jumps, preserving the original chronological order. Bounds on *all* displacements are independent of \(j\) by summable stable and unstable impulse tails and at most one jump per date; the same fixed physical chart and constants work. Conversely impose the canonical square checks on each center/gap and the actual centered core differences on the leaves according to their indicated sign; for each leaf compare its displacement minus the center displacement, requiring it equal the unreduced propagation of the selected \(d\)-window lift to the core start. One may express this through its original branch integer; it is uniquely fixed by the actual half-open square. Exact buffered and lex predicates are also imposed in §4. These tests give the same one-to-one reconstruction as in the companion; no artificially identified leaf lifts gain extra multiplicity.
+
+## 4. Cost of an arbitrary induced register table when the number of sources grows
+
+For fixed \(S\), star/offset choices and jumps, all the functions just used (including \(B_S\) and lex selection) are **constant on the faces of one arrangement** of at most \(K=m^{C}\exp(C\Delta)\) real affine hyperplanes in \(s\le4j\) real variables, apart from the canonical smooth corner factors handled separately. The constants \(C\) here and below are absolute, independent of \(j,\epsilon,d\). Indeed the lift of any buffered date in a participating vertex lies within \(2\Delta\) time steps of its known core entrance; take the bare plane iterate of that affine entrance, allowing \(O(\lambda^{2\Delta})\) in magnitude. For each tested pair its centered difference is that affine difference plus one integer in a box of size \(O(e^{C\Delta})\). Test its half-open square and every power \(L^e w\) needed for \(d\)-window or maximal extension. Propagations over long \(e\) change coefficients of an affine inequality, **not** the number of its sheets: the coherent difference is never reduced again. For (2) enumerate the two buffered pairs, their branch integers, lag, common date, signed propagation choices and run-end powers; all choices cost \(m^{C}e^{C\Delta}\), even allowing two independent integers, since the number of inputs to one such test is at most two edges, not \(j\). Add the finitely many core/center/gap/leaf ownership and cube tests for every prescribed vertex. The list determines the finite reported labels for every \(T\subset S\) simultaneously; do not model an arbitrary continuous function of the lifts. Changing \(T\) merely selects which of the already determined tests are consulted, not new hyperplanes. A sharply chosen lex rule using only this list adds no hyperplanes.
+
+A bounded table \(\le2^j\) on this arrangement has joint Fourier cost \(\exp[Cj(\log(2m)+\Delta)]\), uniformly even in growing dimension; the distinction between individual pullback and the following simultaneous bound matters. Upon adding the bounding cube, subdivide all faces by their barycentric flags. An arrangement of \(K\) hyperplanes in dimension \(s\) has at most \((C(K+2s))^{s}C^s\) simplices in this full face subdivision, up to changing absolute \(C\): a complete flag determines an ordered list of \(s\) independent hyperplanes, one selecting each next codimension in its flag of affine spans. For each fixed list the vertex is fixed, and going up the flag in the prescribed next span there are at most two incident faces: the current face has codimension one there, and at its relative interior all further hyperplanes either contain it or have fixed local sign. Select the side in that span. Count at most \(2^s\) flags per list and an additional \(2^{s+1}\) for subflags. This proof includes non-simple intersections and all tie faces. One can first enlarge the bounding cube so the relevant bounded face complex and all its lower faces extend to full flags. A relative simplex requires at most \(O(s)\) strict or nonstrict halfspaces including its affine hull. The table is a sum on the disjoint relative simplex interiors.
+
+Use a common denominator \(M\) for the anchor grids with \(\log(2M)\le Cm\), since the distinct slot lengths counted with multiplicity sum to at most \(m\). A single halfspace on the integer representative grid in dimension \(s\) has a separating integer score with bit length \(O(s\log(Ms))\): the margin and Cramer's-rule proof in companion §2(b) gives this also for growing \(s\) (use Hadamard, nonnegative variable splits and dimension at most \(2s+2\)). Its sign is consequently an off-grid exponential series on the original real representatives with **sum of coefficient moduli** at most \(Cs\log(2Ms)\le m^{C}\), by the normalized Fourier expansion of one cyclic interval. Do not separately pay an off-grid Dirichlet cost at every coordinate for *each* of the \(O(s)\) factors. Multiply all series on one simplex first, including the physical factors below; the result is still a sum of single off-grid exponentials of affine functions of the whole variable. Only then bound each such exponential on the finite product, once, at cost \((C\log(2M))^{s}=m^{O(j)}\), tensoring in ambient cyclic coordinates and restricting. The simplex coefficient cost is \(m^{O(j)}\); the simplex count gives the additional \(\exp[Cj(\log(2m)+\Delta)]\). Arbitrary off-grid frequencies and large slopes \(L^e\) do not enlarge this cost. Multiplication by the output root character or the original full-planck \(C_{N,m}(Y)\) costs only their single affine Fourier pullback in the same calculation.
+
+## 5. True phases beat the complete vertex expansion
+
+At each of the \(O(j)\) block entrances/exits use the exact finite line identity, cross-Hölder principal density and affine-corner Fourier representation of companion §§2–3. The physical inputs always lie in the same bounded charts, so their pre-pullback Fourier coefficient costs are \((C(1+N)^2)^{O(j)}=m^{O(j)}\). Deck sign constants and unstable derivatives are included. Combine these series before the single product-grid Dirichlet payment of §4. The residual W5–W6 factors at the full period and at the individual free gaps and double-anchor cores also obey the same uniform constants; no exponentially inaccurate long-collar substitutions are used.
+
+For each of the \(j\) free anchors use its genuine all-clock \(CN\) cap. A star of size two uses \(\beta_a(q)^2\); one additional \(b_a\)-factor and the integer-level W1 cap for charge 2 give \(CN\exp[-(h_0/2-.001)a]\). For a star of size \(s_0\ge3\) leave its classical \(\Lambda_a(q)^{-s_0/2}\operatorname{action}_a(q)^{Ns_0}\) as is and bound absolutely in this **single** variable; independent Fourier characters have modulus one. Its sum is at most \(C\exp[h_0 a-(\log5)s_0 a/2]\le C e^{-.21s_0a}\) by the true cone estimate and \(|G_a|\le C\lambda^a\). This avoids a high-power transverse multiplier. Every vertex belongs to such a star exactly once and \( (h_0/2-.001)/2>.21\). Summing the joint Fourier coefficients, then choices of jumps, forests, centers, witnesses and subsets \(S\), costs in total at most
+\[
+ \sum_{j=2}^{m} \exp[-.21j(d-\Delta)+C_1j\{\Delta+\log(2m)\}].                 \tag{3}
+\]
+A factor \(2^j\) from vertex inversion, and one divisor-count for projecting the original output to primitive roots by finite characters, are harmless. Importantly no factor \(e^{Cj^2\log m}\) or \(e^{Cdj}\) with uncontrolled \(C\) occurs here. The soft \(\Delta\)-overhead is paid only for bounded lead/lag within the buffered ports; the propagation of measured displacements in (2) is exact and unreduced even over longer times.
+
+Fix \(\epsilon>0\) so \(C_1\epsilon<.02\), then choose \(d\ge C_2\log(2m)\) to absorb the remaining logarithmic factors. Formula (3) is \(O(e^{-c_0 d})\). Finally take \(d=\lfloor D/(8K_\epsilon\log(2m))\rfloor\), increasing the absolute lower threshold \(A\) as required. This both secures the calendar/reconstruction windows and proves (1); the arbitrary inverse-power corollary simply chooses a larger \(C_P\). No uniform small numerical value for these absolute thresholds is claimed.
+
+## 6. Scientific boundary and checks
+
+The unrestricted second shore has all-character cap \(CN\) times the divisor-count for primitivity; multiply (1) before taking optional geometric/radical exclusions. For a translate \(X=L^jY+t\) with \(t\in G_m[N]\), the existing positive squared weight of any nontrivial self-flight of length \(D\) on primitive \(Y\) is \((2m)^C e^{-c'D}\) by the direct overlapping closing proof in 31188025 §2. Cauchy and bounded total second-shore square mass give the same faster-than-polynomial error for all at most \(mN^2\) translates. The same applies with both self-registers nonempty. If the threshold of interest exceeds \(m/4\), reports at it are computable from the full \(m/4\) register. There is no assertion that a fine **two-shore** cross-register has small enough Wiener norm to insert for free: opposite-sign doubletons can be neutral, whereas every active star in (3) has genuine *same-sign* multiplicity. Nor is the residue of the cold unmarked sum known after the self-avoiding restriction.
+
+Source priority: original W1/W4–W6 in TRACE625 and ancestor bundle/leaf inputs are identified in the companion. fe16e2a2's mesoscopic full joint register interpolation and 31188025's single-alignment/collision estimates are different: no \(\exp(A(m,D))\) whole-field loss is used to get (1). The sparse calendar, recovery of all small lags from two coherent large-lag observations, vertex rather than edge inversion, and a growing but bounded-cost rank-two physical star expansion are what permit a **squared-logarithmic, unsynchronized, once-counted, raw signed** result. The finite companion controls verify particular calendar and reconstruction, not the native asymptotic theorem.
+
+
+---
+
+**Study 17 · log-star-CRT-proof**
+
+# Logarithmic complete hard self-flight sieve on the genuine W6 shore: two CRT calendars, sparse conflict extraction, and deep-anchor graph lifts
+
+**Theorem.** In the original literal physical W6 coefficients β_m(Y) at τ=10^-80, N=41^n, 5N/4≤m≤7N/4, with G_m=Fix L^m and the complete all-offset maximal self-flight register R_D(Y,Y) of the signed sources 97add2b9 and 12f5dbf2, there exist model constants A,C,c>0 such that, for A log(2m)≤D≤m/4, every bounded function H of the *entire* true register with ||H||∞≤1 and H(empty)=0 satisfies
+
+    sup_{ξ∈dual(G_m)} |Σ_{Y primitive} β_m(Y) ξ(Y) H(R_D(Y,Y))| ≤ C exp(−cD).            (1)
+
+Thus arbitrary inverse powers are obtained at D=C_P log(2m), with all nonzero lags, intersections, short offsets and exact maximality included once. The original unmarked primitive two-shore sum can impose empty self-registers on BOTH shores at this logarithmic threshold with arbitrary inverse-power error, including optional distinct-geometric and rooted/all-reroot nonradical restrictions as in 12f5dbf2 §6. This is not a two-*shore* no-common-flight theorem at logarithmic thresholds: opposite-sign paired cores need not have the same-sign gain used here. It does not evaluate the self-avoiding native canonical remainder, J₂ or Sine₂.
+
+The companion 97add2b9478ad6b0c8cd8524218600bed7bee361e1f04a4ae6a98ff85ee7e293 supplied the exact bounded affine physical corner transport. The actual all-lag two-large-lag relay, vertex Möbius sieve, disjoint-star phase cancellation and growing-dimensional arrangement in 12f5dbf2ff53cb4ff3342a19a788d88e7b626275fdf888ec86c1c65a71ab741a reduce the unsynchronized threshold to squared logarithm. Its calendar is truly >4d separated; a bounded multiple of d does not follow by deleting its union-bound logarithm. Here the two auxiliary calendars have occasionally close pairs, with uniformly bounded conflict degree independent of their arbitrarily fine buffer. Dropped vertices' exact record predicates are retained, using periodic anchor coordinates at **deep times** without exponentially expensive wrapping cuts. These are the new points that actually remove that logarithm.
+
+## 1. Deterministic all-interval coverage at O_ε(d), bounded conflict degree independent of ε
+
+Choose d, Δ=floor(εd)≥1, 0<ε<1/20, eventually d≥2/ε. Put q=ceil(8d/Δ), p=qΔ, p'=(q+1)Δ. In the fixed representatives [0,m) let P be the union of the multiples of p and of p', merged as date *vertices* if equal. Define two distinct vertices in conflict when their cyclic distance is ≤4d. Every cyclic arc of length 8d splits into at most two ordinary intervals, each grid individually has spacing ≥8d in the representatives, thus meets this arc at most 4 times; take degree bound B₀=8, absolute, also near the wrap seam. We use only observed edges whose true signed lag has cyclic absolute value ≥20d. Their starts are i+α and j+β respectively, 0≤α,β≤Δ. Consequently their vertices are never in conflict. Observe both half-open sign conventions and both directions, as in 12f5dbf2; no function of an unquantized lift is inserted in H.
+
+For every such lag b and every cyclic interval of length ≥K_ε d there is a source start r giving an entire d-edge subwindow in the interval, of the aligned form r=i+α, r+b=j+β. To prove this, remove the last d dates for the subwindow and split source dates where either the chosen source representative or its target representative crosses the fundamental seam. Exclude also distances ≤2Δ+2 from these two seams; the loss is O(d) and the remaining number of intervals is absolutely bounded. On a remaining interval of size ≥q(q+1)Δ+2Δ+4, the target displacement in ordinary integer representatives is one fixed b'=b or b±m, with no wrap. Such an interval exists by taking K_ε≥C/ε sufficiently large: q(q+1)Δ≤C d²/Δ≤C'd/ε. Let s=Δ ceil(b'/Δ) and α=s−b'∈[0,Δ), β=0. Pick i divisible by qΔ and with i+s divisible by (q+1)Δ. After dividing by Δ this is the usual two-modulus CRT (q and q+1 coprime); the possible i form one progression of step q(q+1)Δ. There is such an i with r=i+α in the selected interval. Both i and j=i+s are valid original representatives; in particular this construction does not require either grid period to divide m. If an interval is defined by a discrete start and number of edges, the fixed endpoint slack absorbs the two possible last-date conventions.
+
+At b with 0<||b||_m<20d use the very same exact d60b/12f5dbf2 §2 two-large-lag relay for the signed representative b and k=ceil(20d/|b|). Namely v_b(t)=v_{(k+1)b}(t)−v_{kb}(t+b) on the torus. Inside the middle quarter of a true D-run, shifts up to 60d preserve a centered difference O(λ^(−D/4)) when D≥1000d. Thus both large-lag differences genuinely remain centered sums there. The two aligned d-windows derived above may have distinct witness times; unreduced L-powers bring them to that same central t and t+b. Subtract, check the half-open lift, propagate to the true maximal endpoints, discard zero-circle and duplicates. Conversely every report passing these checks is genuine even for an arbitrary retained vertex subset T. Require D≥C_* K_ε d, increasing K_ε to absorb 1000 and the quarter/splitting constants. Since D≤m/4 all relay lags are nonwrapping in cyclic absolute size, between 20d and 60d. Thus Q(P) is the original full register on primitive roots, and Q(T) depends only on the buffered observations internal to T. In particular removing a vertex isolated in the graph of *long-lag observations* changes nothing. Short-lag access requires no exceptional short-range edge in this graph.
+
+## 2. A constant fraction of all active vertices still produces disjoint same-sign stars
+
+Apply vertex Möbius inversion on P as in 12f5dbf2 §3 to H(Q(T)). For fixed S, j=|S|, its signed coefficient B_S has |B_S|≤2^j and is zero if any vertex in S lacks a long-lag buffered edge internal to S. In the complementary case choose one incident neighbor w(v) of each vertex (only for existence). Mark each vertex independently with probability 1/2 and retain a marked vertex if no conflict neighbor is marked. For every v the event v and w(v) are retained has probability at least 2^(-(2+2B₀)): the two ends are not in conflict and there are at most 2B₀ other neighbors whose marks must be absent. Therefore for some outcome at least c₀ j vertices retain their chosen neighbor, c₀=2^(-(2+2B₀)) independent of ε,d,m. The union of these vertices with their retained partners is conflict-free and has no isolated vertex in its own actual observation graph. Choose a deterministic largest such S'⊆S, breaking ties lexicographically; its size j'≥c₀j. All randomness above is an elementary finite existence proof, not sampling/altering the physical coefficients.
+
+Choose a deterministic spanning star cover of the observation graph on S' by a minimal edge cover. Select one buffered witness per star edge. The aligned star cores at the center i+Δ and leaf j₀+β+Δ−α have length a=d−Δ and are disjoint over S', including a positive intervening free gap, by the conflict-free property. The physical branch parametrization and the same-sign gain for these j' vertices are exactly 12f5dbf2 §§3,5: one true periodic anchor per star, one per free gap; fixed finite jumps at the cyclic boundaries; the exact four-step core chart multiplier for each entrance/exit; one physical all-clock character cap for each free anchor, and the extra integer-level charge 2 or the actual p≥3 classical gain for each repeated anchor. Its exponential factor is at most exp[−.21 j'(d−Δ)]. The disjoint core/gap cyclic durations sum to m. Selection of S', forest, center/leaf orientation, individual witness offsets and integer jumps has at most m^(Cj) possibilities. We do NOT discard B_S, or the observed windows of vertices in S\S', when testing a branch of this selection.
+
+## 3. Every nonselected port deep inside a block uses one derived coordinate, not exponentially many sheets
+
+Fix S,S', all selected cores, their actual chronological order and all bounded jumps and geometric branches. Bare physical block b starts at Q_b+v_b in the bounded coherent lift, has duration t_b≥1, and Q_b belongs to G_{t_b}; star leaf and center share their root in G_a. The displacement v_b is the real affine function on the independent representatives from 97add2b9 §1. On the ENTIRE bounded source cube the stable/future impulse sums give ||v_b||+||L^{t_b}v_b||≤C with constant independent of block count. Consequently ||L^t v_b||≤C uniformly for 0≤t≤t_b by positive hyperbolic interpolation. Large coefficients of these real affine functions do not imply large sheet counts.
+
+For **each** participating vertex i∈S, locate its time in the known cyclic order inside one block b, at offset 0≤t<t_b (half-open selection at a block joint). This is determined before varying anchor values. Introduce a new slot Z_i∈G_{t_b} and at the end restrict it to
+
+    Z_i=L^t Q_b mod Z².                                                           (2)
+
+This is a genuine group homomorphism in Q_b since L preserves G_{t_b}, including when the same Q_b already supplies other slots. Use the fixed fundamental representative of Z_i, and the **bounded** affine vector L^t v_b. On graph (2), Z_i+L^t v_b projects to the exact original bare orbit at date i. Outside the graph, on the full expanded cube this expression remains bounded by the same uniform constant. Thus every buffered date i+α is tested using L^α(Z_i+L^t v_b), of size O(λ^Δ), even if i was in the middle of a huge free gap or deep inside a shared core. Using L^(t+α)Q_b in the original representative instead would cost e^{Ct} and is NOT allowed. The same formula works if the buffer crosses a core/gap or 0 boundary, because L^α of a congruent representative still yields the correct torus date. It does not reevaluate the quantum phase or advance a true winding pulse.
+
+There are now O(j) real coordinates: the independent anchors and at most one two-coordinate derived slot per participating vertex. Their denominators are among those of the original anchors. The common integer grid denominator M_0 can be taken as the product of the original block orders (or of distinct source group orders); log(2M_0)=O(m) because original durations counted with multiplicity sum to m. Repetition of the same denominator in new slots does not change it. Even in the auxiliary independent variables, the complete list of affine cuts in 12f5dbf2 §4 has cardinality m^C exp(CΔ), now for *all* S, including each graph-edge/witness/relay/lex predicate. One tests i,j, integer offsets, bounded sheets for the two buffered starting lifts, and the finitely many unreduced propagated differences and their two-lag sums. No unrecorded independent winding sheet is created along a long extension. Any new maximality comparison is one of these bounded-arity tests; selectors among subsets S', or the whole bounded table on Q(T) for any T⊆S, depend only on this common sign pattern. The size of an algorithm to select S' among subsets is not a count of new hyperplanes. On the expanded cube define the bounded table by these tests (unrealizable or inconsistent auxiliary labels may be given any bounded extension fixed per face). On (2) it gives exactly the desired full B_S times the branch selectors. The original true branch/corner constraints and phase corrections are functions of the old source coordinates alone.
+
+The arrangement proof of 12f5dbf2 §4 now gives the SAME exp[C j(Δ+log(2m))] total Wiener budget on the expanded finite product. More explicitly: its number of subdivided flags is ≤(C m^C exp(CΔ))^(C j); each disjoint relative simplex uses O(j) halfspaces with integer separators of bit size O(j log(M_0 j)), of single off-grid coefficient cost m^C apiece. Combine these with the O(j') independent exact two-scalar foliated-corner Fourier series before paying the single M_0-grid Dirichlet cost (C log(2M_0))^(Cj). Physical chart constants and all exponents C here are independent of ε. Finally restrict to graph (2): each finite Fourier character of the big product pulls back to one actual source-group character, so the normalized Wiener cost can only decrease. All remaining tested characters of different genuine independent source variables still split. In particular there is NO estimate m^(Cj²), no hidden cost e^{Cdj} for arbitrary deep port offsets, and no free cancellation assumption on the abandoned vertices' phases.
+
+## 4. Balance and original two-shore consequence
+
+Combining the uniform (3)-type star gain with the full graph-restricted table and summing all S, sizes and branches bounds the original primitive signed sum by
+
+    (2m)^C Σ_{j≥2} exp[−.21 c₀ j(d−Δ) + C₁ j(Δ+log(2m))].                       (3)
+
+An optional input character costs a single exact affine pullback; primitivity costs one divisor sum. The constants c₀,C₁ are independent of ε; the CRT coverage length is where K_ε appears. Choose ε with C₁ ε<.02 c₀ and then d≥C₂ log(2m) sufficient for (3)≤C exp(−c' d), absorbing the external polynomial as well. Choose d=floor(D/(C_* K_ε)) with C_* as above, and then A large enough so these requirements, Δ≥1, 2/ε≤d are met. This proves (1). For D>m/4 the larger register can instead be read from the m/4 register, if desired.
+
+Finally for the original unmarked pair sum use inclusion-exclusion between its two bad shores. Unrestricted primitive other-shore caps cost O(poly(m)); the intersection factors into the two one-shore bad-register bounds before geometric/radical subtraction. The pre-existing positive square-mass tail for a primitive nontrivial self-flight (31188025 §2) and Cauchy on each of at most mN² rerooted radical translates control the removed subsets at O(poly(m) exp(−cD)). Thus choose C_P depending on the requested power and this unmodified primitive W6 self-contact portion is negligible. The stringent constants are not practical and the true sign cancellation of the remaining cross-shore sector is distinct. No external classification/complexity assumption is introduced.
+
+
+---
+
+**Study 18 · log-star-difference-proof-and-two-shores**
+
+# The full logarithmic native self-register sieve and the exact exceptional two-shore charge
+
+**Main quantitative improvement.** Use the exact native W6 notation and canonical clocks of the companion *Exact foliated corner transfer* (SHA256 97add2b9478ad6b0c8cd8524218600bed7bee361e1f04a4ae6a98ff85ee7e293). There are fixed \(C,c>0\) such that at every such clock and \(C\log(2m)\le D\le m/4\), the actual full self-register \(\mathcal R_D(Y,Y)\) of the primitive \(Y\)-orbit satisfies
+\[
+ \sup_{|H|\le1,\ H(\varnothing)=0}\ \sup_{\xi\in\widehat G_m}
+ \left|\sum_{Y\ {\rm primitive}}\beta_m(Y)\xi(Y)H(\mathcal R_D(Y,Y))\right|
+                                          \le C e^{-cD}.                         \tag{1}
+\]
+For \(D>m/4\) use the longer-register test on the register at \(\lfloor m/4\rfloor\). For any requested power \(M\), \(D\ge C_M\log(2m)\) gives \(O_M(N^{-M})\). Thus in the actual **unrestricted original signed opposite-shore sum**, at a logarithmic threshold now, one can require both primitive shores to be *individually self-avoiding* with this precision. One other unrestricted shore, distinctness/rooted/all-reroot radical deletions, and the canonical normalization are as in §6 of the squared-logarithmic predecessor (SHA256 12f5dbf2ff53cb4ff3342a19a788d88e7b626275fdf888ec86c1c65a71ab741a). This is not deletion of all *mutual* contacts for the original opposite signs.
+
+**Different statement for actual cross registers.** Let \(X,Y\) be independent *summation variables* in the two original primitive root sets (no probabilistic independence of phases). Fix nonzero integers \(h,k\) with \(h+k\ne0\). Denote \(b=|\beta_m|\), \(\zeta=\beta_m/b\). For any joint bounded function of all three complete registers
+\[
+       \mathcal L_D=(\mathcal R_D(X,X),\,\mathcal R_D(Y,Y),\,\mathcal R_D(X,Y)),
+\]
+vanishing at three empty lists, the pair sum obeys
+\[
+ \sup_{\xi,\eta}
+ \left|\sum_{X,Y\ {\rm primitive}}
+    b(X)b(Y)\zeta(X)^h\zeta(Y)^k\,\xi(X)\eta(Y)\, H(\mathcal L_D)\right|
+                                    \le C_{h,k} e^{-c_{h,k}D}                      \tag{2}
+\]
+when \(D\ge C_{h,k}\log(2m)\). Characters are arbitrary. One may omit any of the three arguments of \(H\) with the corresponding empty-value convention. For just the empty cross-register, write \(H=1-\mathbf1_{\rm has\ cross}\): its actual nonresonant sum equals the unrestricted product of character sums to the same precision. The register excludes identically zero circles, even if the two summation roots agree. When distinctness or all-reroot nonradicality is wanted in (2), see §5. Crucially, integer charges \((1,-1)\), or any \(h=-k\), are **not** included in (2); distinct-shore doubletons then have true charge zero. No estimate for the actual unmarked all-log *cross*-flight complement or \(J_2=-4/3\), nor a weak Sine₂ law, is inferred. This identifies the sharp algebraic exception of this mechanism, not the numerical value of the remaining signal.
+
+The innovation beyond the preceding squared-logarithmic theorem is a difference-cover array with a constant number of buffered probes in each macrocell. The probes' own physical positions need not be disjoint. Only a fixed fraction of a selected star cover needs to give disjoint repeated cores. To read all other probes without an uncontrolled \(e^{CjD}\) cost, use extra **group-homomorphic intermediate anchor coordinates** and restrict their characters only *after* analyzing the affine arrangement. This eliminates the random-calendar \(\log m\) factor in the observing length.
+
+## 1. Deterministic buffered difference cover
+
+Choose a fixed integer \(K\ge3\), to be set sufficiently large using absolute constants below. Let \(P=K^2 a\) with integer \(a\ge1\). On each physical time circle, use all complete consecutive macrocells of size \(P\) in \([0,m)\); ignore the last incomplete macrocell when observing. In each complete cell with start \(i\), include the subports \(i+r\) with
+\[
+ R=a\big(\{0,\ldots,K-1\}\cup\{0,K,2K,\ldots,(K-1)K\}\big).
+\]
+Each permits every start \(i+r+\delta,\ 0\le\delta\le a\). These lie in the closed macrocell (in fact below its end for \(K\ge3\)). For *every integer* \(b\), there are two such within-cell start coordinates whose difference is \(b\bmod P\): represent every residue modulo \(K^2\) by \(tK-s\) with \(0\le s,t<K\), then use one of the buffers for the remainder modulo \(a\). Hence for either direction of any lag, every sufficiently long true interval contains at least one pair of allowed starts in exact relative position and with a full \(3P\)-edge subwindow inside the interval. One can take interval length \(100P\): in the cyclic source and target time lists remove the \(O(P)\) collars at their respective wrap and incomplete-cell seam (each loses at most \(8P\) including space for the subwindow); the remainder has a consecutive piece of length at least \(5P\) on which both dates lift with a fixed unwrapping. Apply the difference cover to the lifted lag, which can differ from \(b\) by \(m\). On ordinary paired shores wrap each separately as well. If the two times belong to the *same* shore we initially observe only \(\|b\|_m\ge20P\), so the incident macrocells are physically far apart. Cross-shore probes may have any lag, even zero, since two separate circles have no same-slot conflict.
+
+For every allowed directed pair of starts keep its true centered target-minus-source lift when it is coherently centered for \(3P\) edges, using both sign conventions when required. For a subset \(T\) of macrovertices observe only pairs whose two macrocells belong to \(T\). The output table is not an arbitrary function of these real-valued lifts. Large-lag and all cross-shore data recover the *original* projected labels of length \(\ge D\) from a witnessed lift by testing its unreduced past and future powers out to \(\pm m\). Identically zero lifts do not report maximal runs. For small nonzero same-shore \(b\), use the exact reconstruction of the squared-log predecessor §2, now with threshold \(20P\) and above observing length \(100P\). Namely \(t=\lceil20P/|b|\rceil\) gives large lags \(tb,(t+1)b\), and
+\[
+             v_b(s)=v_{(t+1)b}(s)-v_{tb}(s+b),\qquad v_b(s)=Y_{s+b}-Y_s .
+\]
+On a true \(D\)-run, take its central quarter interval and the \(b\)-translate. For \(D\ge2000P\) their coherent differences at the two large lags are sums of at most \(20P+2\) exponentially small shifts of the same original displacement. Each has a buffered true probe within its own interval. Propagating both unwrapped lifts to the common dates and testing that their difference is in the requested square therefore recovers the small-lag orbit record with correct adjacent failures. Conversely these checked lifts, even from arbitrary trial probes, are congruent to the genuine small-lag displacement; the actual centered and extension checks cannot add spurious reports. Primitive inputs are sufficient. In other words the reconstruction is exact on all macrocells, and deleting an isolated macrovertex in an induced observation changes none of the reconstructed lists. The small-lag test is never performed using a fresh unrestricted lift \(L^bY_s\) with exponentially many sheets.
+
+## 2. Positive fraction of disjoint true repeated cores despite heterogeneous port phases
+
+Apply the vertex-subset Möbius difference to the whole bounded reconstructed table as in predecessor §3, extending by zero on unobserved table combinations. For \(S\) of \(j\) macrovertices the coefficient is \(\le2^j\) and vanishes unless every vertex of \(S\) has at least one true \(3P\)-edge with another vertex in \(S\). Omit full zero circles as probes if they are unnecessary for primitive data; alternatively retain them in the observing graph, but they produce no report. Use a fixed lex inclusion-minimal edge cover of the undirected witness graph and choose one true buffered comparison (and directions) on each edge. It is a forest of stars, each of size at least 2. The count of all discrete choices is \(m^{Cj}\) with an absolute constant; the full lex condition goes into the common finite table. A center in macrocell starting at \(i\) uses the **same** core \([i+P,i+2P)\) of length \(P\) for all incident edges. The buffered \(3P\)-windows include it even when their starts range throughout that whole macrocell. On a leaf with start cell \(i'\), center/leaf offsets \(s_c,s_\ell\in[0,P]\), use the core at \(i'+s_\ell+P-s_c\), contained in \([i',i'+3P)\) together with its length. It matches the center *with the original displacement*. In a two-vertex star choose a deterministic center. Every vertex therefore has one tentative physical core.
+
+Two vertices conflict if their tentative \(P\)-cores have a common edge on the same physical time circle. Each vertex has **absolutely bounded** conflict degree, say at most 12: every start lies between its own distinct complete macrocell start and that start plus \(2P\), and the complete starts have cyclic spacing at least \(P\), even across the incomplete end cell. No center and its own leaf conflict, by the lag-\(20P\) restriction on native same-shore probes; different shores cannot conflict. Thus there is a simultaneous choice of \(\ge c_* j\) retained tentative vertices, each in a retained star of size at least two, with globally disjoint cores on each shore, for an absolute \(c_*>0\) independent even of \(K\). Indeed mark vertices independently with probability \(1/20\); retain initially each marked vertex with no marked conflict neighbor. Each original cover edge has both ends retained with probability \(\ge (1/20)^2(19/20)^{24}\). There are at least \(j/2\) cover edges. Some outcome retains at least a constant times \(j\) edges; take their union, deleting isolated retained centers/leaves. A forest with \(e\) edges has at least \(e\) non-isolated vertices when considered as their union. For a specified discrete configuration choose such a deterministic outcome; this thinning concerns constraint intervals only and is never applied to the signed measure. Nonretained vertices of \(S\) are **not** deleted from the register or from its test.
+
+For every retained star choose one canonical \(q\in G_P\) at its center, used also for all its leaves, adding the bounded true coherent core displacement there exactly as in the predecessors. Insert one independent canonical anchor for each nonzero free gap between retained cores on each physical circle. If a physical circle has no retained core, use one whole-clock free anchor \(Q\in G_m\) with displacement zero (read its true initial root); this is just a free summation variable. For a circle having only one retained core and no gaps the same cyclic formula remains valid, although the present size bounds leave room. Solve the exact bounded-jump affine Green system separately on each circle and keep the original physical orbit ordering and signs: number of possible jump tuples \(C^{O(j)}\), all displacements at entrances/exits and also throughout each piece uniformly bounded, independent of \(j,K,P\). A cluster with many leaves still uses a one-edge displacement relative to its center, not a drift accumulated along a long tree. Accept the exact center/gap canonical cube tests and equality of leaf displacement minus the center displacement with the appropriate propagated lift of its selected buffered witness. These conditions give bijectivity for fixed calendars/choices as in 97add2b9 §§1,3. Opposite half-open boundary orientations are separately retained.
+
+## 3. Virtual intermediate coordinates eliminate long unwrapping costs
+
+This is required precisely because nonretained macrocells and the \(O(K)\) probe locations in each cell need not be near any retained core boundary. In the chosen physical circuit decomposition, each subport clock \(p=i+r\) belongs deterministically to a reference block with periodic source \(Q\), say \(s\) dates after its entrance of displacement \(v\). Introduce the extra finite coordinate
+\[
+                         Z_p=L^s Q\bmod\mathbb Z^2\ \in G_{\mathrm{per}(Q)}              \tag{4}
+\]
+(one uses the declared anchor *clock*, not its least period). On the true diagonal of these extra coordinates a legitimate lift at the subport is \(\bar Z_p+L^s v\), where \(\bar Z_p\) is the bounded fundamental representative. This formula is affine in the primary bounded anchor representatives and the newly independent representative of \(Z_p\). Its size is uniformly bounded because **the true Green displacement** \(L^sv\) is bounded at every date even before acceptance, by bounded endpoints and hyperbolic interpolation. One can now read every buffered start at this subport by at most \(a=P/K^2\) further dates, choosing any lift \(L^\delta(\bar Z_p+L^sv)\), \(0\le\delta\le a\). Crossing a later circuit junction in these few dates creates no change of the actual torus iterate. No large quantity \(\lfloor L^sQ\rfloor\) occurs. If an observation compares two such endpoint lifts, its centered difference involves only \(e^{C a}\) choices of bounded-size branch integer rather than \(e^{Cs}\). Labels and original full maximal durations are decided using unreduced subsequent powers of the observed difference. The recovered short lags each involve at most two such observations; the numbers of needed affine inequalities remain at most \(m^{C}e^{C a}\), with absolute \(C\) **independent of K** (the number of subports is \(O(Kj)\le Cm^2\)). Include both square conventions, tie strata, \(\pm m\) propagation tests and all acceptance/lex terms. This same arrangement determines every induced vertex difference simultaneously. Real-valued microscopic observables beyond this discrete table are not included.
+
+The dimension of the enlarged arrangement is \(\le C_0 K j\), including at most \(2K\) virtual points for each participating macrocell and at most \(Cj\) primary anchors; the first nonzero \(j\) is at least two. A common ambient denominator \(M_0\) still has \(\log(2M_0)\le Cm\), since all additional groups use *the same* original anchor denominators, whose primary clock sum is at most \(2m\). The bounded-table arrangement, simplex and pre-Dirichlet expansion proof in 12f5dbf2 §4 thus has total cost
+\[
+                           \exp[C_1 K j\{a+\log(2m)\}] ,                         \tag{5}
+\]
+with absolute \(C_1\) independent of \(K\). Explicitly, \(n\le C_0Kj\), the hyperplane count \(J\le m^{C}e^{Ca}\), the simplicial flags number \(\le (C(J+2n))^n C^n\), each simplex uses \(O(n)\) halfspaces with integer separator bit size \(O(n\log(nM_0))\), hence each score's pre-pullback interval expansion costs only \(O(n\log(nM_0))=m^{O(1)}\). After multiplying these expansions, the single off-grid character cost on the full product is \((C\log(2M_0))^n\); \(K\le m\). The same multiplication can include the \(O(j)\) fixed-chart physical corner factors and original transverse \(C_{N,m}(Y)\) from 97add2b9, at \(m^{O(j)}\) extra pre-pullback cost.
+
+**Order of operations matters.** Only after expanding to *ordinary finite characters of the enlarged product* restrict all virtual points to the graph (4). This graph is a group homomorphism of the original finite anchor groups, including if many powered copies of a common \(q\) occur. Restriction therefore does not increase the finite Wiener norm and sends each Fourier character to a bona fide character in the primary anchors. Substituting \(L^s Q\) into an arbitrary off-grid exponential before this step is not justified; replacing the virtual \(Z_p\)'s by physically independent anchors would also be incorrect. The fixed-degree curvature and half-Jacobian argument, root/gap bijection and native analytic inputs are otherwise unchanged.
+
+## 4. Paying (5), and the native signed loss
+
+In (1) every retained two-vertex star gives true equal-sign \(\beta_P(q)^2\); W1 at integer level 2 and the extra \(b_P\) Wiener factor yield \(CN\exp[-(h_0/2-.001)P]\), \(h_0=\log(3+2\sqrt2)\). Any retained star of size \(s\ge3\) costs \(C\lambda^P 5^{-sP/2}\le Ce^{-.21sP}\) by the true cone, even with arbitrary phases. Each free gap retains its own original \(CN\) cap, never its positive exponential mass. Thus all choices and the enlarged exact mask leave the geometric series
+\[
+                      \sum_{j\ge2}\exp[-c_1 jP+C_2 K j\{P/K^2+\log(2m)\}],           \tag{6}
+\]
+where \(c_1>0,C_2\) are absolute, independent of \(K\). Only the disjoint retained vertices paid a gain; the cost includes all qualifying nonretained vertices. Choose \(K>4C_2/c_1\) fixed, then \(P>4C_2K\log(2m)/c_1\); (6) is \(O(e^{-c_2P})\). Set \(P=K^2\lfloor D/(4000K^2)\rfloor\), after increasing absolute \(C\) so this is comparable to \(D/4000\) and positive, and \(D\ge2000P\). All calendar and short-lag guards hold, even when \(D\) is merely a sufficiently large multiple of \(\log(2m)\). This proves (1).
+
+In (2) retain the original one-shot weight \(b_m\zeta_m^\nu\) at each of the two integer charges \(\nu=h,k\). In (6) of the first companion this changes the genuine prequantum level to \(N\nu\) with its sign and the exact transverse factor to \(|C_{N,m}|(C_{N,m}/|C_{N,m}|)^\nu\) (up to a common unit scalar). Its and its inverse's Wiener norms are bounded in terms of the fixed charges by W4–W6; the principal half-density remains \(\Lambda_m^{-1/2}\). In a two-vertex star the inherited charge is one of \(2h,2k,h+k\), all nonzero. After factoring the exact bounded transverse correction the anchor is \(b_P(q)^2\zeta_P(q)^{\nu_1+\nu_2}\); W1 and the integer-level cap cost \(C_{h,k}N\) for \(b_P\zeta_P^{\nu_1+\nu_2}\), and the additional \(b_P\) has the same exponential Wiener norm. Free anchors have nonzero charge too, so are tested by W1 at their actual clocks \(1\le k'\le m\), where its stated cost is bounded in terms of the fixed frequencies. Stars of size \(\ge3\) need no nonresonance regardless of their total charge. For a cross-shore star its different cores live in different physical orbit decompositions but the one common source \(q\) is kept on the diagonal; (6) is an identity of line transports on each actual trajectory and the products multiply with their genuine signed frequencies. The number of groups/vertices and chart constants is still within (5) with at most a fixed two-shore multiplier. The same choice argument proves (2). For \(\nu_1+\nu_2=0\) the doubleton is simply \(b_P^2\) with positive total of order one; the additional exponential gain cannot be asserted.
+
+## 5. Exclusions and exact residual scope
+
+Each primitive selector is a divisor-Möbius sum of subgroup indicators on its own \(G_m\) with norm \(\le m\), inserted before the indicated root-character result. For (1) paired with a free shore, same-geometry/all-reroot exclusions cost a polynomial times \(e^{-c'D}\) by the self-flight squared-mass tail and Cauchy, as in 97add2b9 §5. If both shores have nonempty self-register, the joint indicator required in inclusion-exclusion for the *unrestricted* (unmarked) cold sum is a product of the two individual indicators; use the two separate character/signed estimates. These statements do not estimate the bad shore under an arbitrary phase-reading function of the other orbit.
+
+For optional geometric/radical removal in (2), a same-geometric pair \(X=L^jY\) with any report in the three lists forces a genuine nonzero self-flight of \(Y\) (or, on swapping the order, in the opposite half-open square). Any perfectly aligned zero displacement has no entering flag. Such pairs have total positive weight \(\mathrm{poly}(m)e^{-c'D}\) by 31188025 §2. For distinct-geometric nonzero radical translates use the native positive two-shore bound of TRACE1958 (5), \(\mathrm{poly}(m)\exp[-c_\tau m/\log(2N)]\), summed over the polynomially many reroots; it is not obtained by bounding a raw Fourier character on that set. Thus (2) for the optionally restricted set has the additional explicit error \(\mathrm{poly}(m)e^{-c_\tau m/\log(2N)}\) (which suffices for every fixed inverse-power conclusion); no uniform exponential-in-\(D\) claim for this extra pruning at \(D\asymp m\) follows from that positive estimate. Formula (2) as displayed is for full primitive shores. The main opposite-sign pin remains open even there.
+
+Inputs: the two exact accompanying proofs, original TRACE625 and GC(9.5), 31188025 §2, and TRACE1958 (5) only for the optional final nonzero-radical deletion. Neither an arbitrary deterministic self-avoiding *positive* measure nor a complete opposite-sign chronology is identified with a product.
+
+
+---
+
+**Study 19 · passive-replica-law**
+
+# Phase-free reconstruction of the entire cold spectrum, multiplicities and nonvacuum escaped tag from passive interior resonances
+
+**Theorem.** In any genuine common-origin cold subsequential experiment, use arbitrarily many independent true Haar ports on the *same* prescribed unheated unitary, with the *same* common origin. Observe from each port only the point measure of its strictly interior complex resonances; do not observe the multiplicative Schur phase, the first-return field, residues, or closed eigenangles. The joint law of these arrays for all finite numbers of ports determines the full limiting unmarked point-process law, including atom multiplicities, even after possible loss of local mean density. On every nonempty underlying configuration it also determines the entire augmented unmarked meromorphic field, in particular its additive real Hilbert tag in any fixed regularization. A vacuum's additive constant is observationally invisible (all interior arrays are empty), and no hidden mass that escaped local weak convergence is claimed recovered.
+
+This is an identification from *replica laws*, not an inference from the one-port marginal or from a sign test on a single port. The reconstruction has an explicit local small-depth statistic. Throughout work in the upper half-plane with radian-unfolded $\Re z$, inward depth $\Im z$. Take dimension limits first, then boundary depth $d\downarrow0$. This order is not exchanged with differentiation of a finite resonance density.
+
+## 1. Conditional model actually supplied by the cold experiment
+
+Use the true marked compactification/Schur-field representation of Neumann d67a6082 (true resonance depth census), 63e45eb4 (frozen port with escaped scalar), and the centered exponential series in turn-0008 (quenched depth extremum, §2). Write the original locally finite unmarked limit as $X=\sum_{t\in S}m_t\delta_t$ with positive finite integer multiplicities. One has $\sum_t m_t/(1+t^2)<\infty$ almost surely by stationarity and mean intensity at most $1/(2\pi)$. Conditional on this configuration and its escaped scalar, the true one-port Herglotz field is
+\[
+ H(z)=H^0(z)+2i\sum_{t\in S}\frac{G_t-m_t}{z-t},\qquad
+ H^0(z)=i c + 2i\sum_{t\in S}m_t
+       \left[\frac1{z-t}+\frac{t}{1+t^2}\right],                       \tag{1}
+\]
+where $c$ is real in this regularization and $G_t\sim\Gamma(m_t,1)$ are independent. In particular removing a pole from $H$ does NOT introduce an independent random imaginary constant. The centered series is conditionally $L^2$ off the sites, its derivative has absolutely summable local tails almost surely, and (1) gives a meromorphic extension across the finite real line. These statements also follow directly by summability just noted; the sole unmarked ambiguity is the imaginary additive constant supplied by the compactification, not a linear term. The observed points are the zeros of $H-1$ in the open upper half-plane, equivalently the zeros of $(H-1)/(H+1)$. Their multiplicity is their analytic order. No boundary zeros are observed.
+
+With $r$ independent Haar ports at each finite $N$ these are $r$ independent mark arrays conditional on the SAME augmented closed data in the limit. To check rather than assume this extension, restrict first to a bounded list of closed labels in a common compact window. Each row has the genuine normalized independent-exponential representation throughout this window; its normalizing full-dimension variance is $1/N$, and rows are independent conditional on the actual finite input and origin. Truncation by label number costs arbitrarily little by exact common-origin first intensity. The existing one-row centered Hilbert-tail comparison with the *unmarked* anchor extends by a union bound for fixed $r$, not by independently sampling an escaped tag. Pass to the tagged base sublimit and then let the cutoff grow. Local field convergence gives interior zero convergence by Hurwitz on interior continuity compacts; a nonempty field is not identically 1 and a vacuum field is a purely imaginary constant. This verifies the actual annealed finite-replica statement. Countably many limiting rows are specified by these consistent finite-dimensional laws; no claim that one finite row equals the replica ensemble.
+
+## 2. Boundary detector: empty intervals cost faster than any power, a true site has its multiplicity as its exact power
+
+All following probabilities are conditional on $(X,c)$ (fixed for this proof). For a compact nondegenerate interval $I$ disjoint from the support, the positive random variable
+\[
+ A_I=2\sum_t G_t/\operatorname{dist}(I,t)^2
+\]
+has a finite exponential moment for some positive parameter depending on the configuration and interval. Indeed the coefficients are bounded, their multiplicity-weighted sum is finite, and the product of Gamma mgfs converges for sufficiently small parameter by the logarithm series. Since $\Re H(u+ib)=2b\sum_tG_t/[(u-t)^2+b^2]$, an interior zero over $I$ with $0<b\le d$ requires $A_I\ge1/d$. Its probability is $\le C_{I,X}e^{-c_{I,X}/d}$ (zero on vacuum). No uniformity of these constants in $X$ is needed.
+
+Now suppose $I$ has exactly one site $t$ in its interior and no endpoints in $S$, with multiplicity $m$. Let
+\[
+ E(z)=H(z)-\frac{2iG_t}{z-t},\qquad E(t)=iK .
+\]
+This exterior field is independent of $G_t$ conditional on $(X,c)$, including its value at $t$. Use $A_I$ defined as above summing **only exterior** sites. On the rectangle $\Re z\in I$, $0\le\Im z\le1$, we have $\Re E(z)\le(\Im z)A_I$, $|E'(z)|\le A_I$. Also $K$ has all polynomial moments: its centered random term is $\sum_{x\ne t}2(G_x-m_x)/(t-x)$ with bounded coefficients and summable multiplicity-weighted squares, so its two-sided exponential mgf is finite near zero by the centered Gamma product. Its conditional mean is the finite-part imaginary value of $H^0$ at $t$. Therefore $B=1+|K|+C_I A_I$ has all moments and bounds $|1-E(z)|$ on this rectangle.
+
+A solution $H(z)=1$ in the rectangle with $0<b=\Im z\le d$ obeys the exact two identities
+\[
+    (z-t)(1-E(z))=2iG_t,\qquad
+    G_t=\frac{b\,|1-E(z)|^2}{2(1-\Re E(z))}.                            \tag{2}
+\]
+The second follows by taking the imaginary part of $z-t=2iG_t/(1-E(z))$. On $dA_I\le1/2$ existence forces $G_t\le d B^2$. Thus the conditional-on-exterior probability of any such zero is bounded by $C_m d^m B^{2m}$ there, by the near-zero Gamma CDF. The complementary $dA_I>1/2$ has probability $O_{I,X}(e^{-c/d})$.
+
+For a fixed exterior realization, as $g=G_t\downarrow0$ there is exactly one nearby root, by the analytic implicit function theorem at $z=t$, since $1-E(t)=1-iK\ne0$. It satisfies
+\[
+ z=t+2i g/(1-iK)+O_E(g^2),\quad
+ b=2g/(1+K^2)+O_E(g^2),\quad
+ (\Re z-t)/b=-K+O_E(g).                                                 \tag{3}
+\]
+For small $d$ the cutoff enforces $g=O_E(d)$ by (2), and **every** qualifying root is actually in this unique disk: $|1-E(z)|\ge1-\Re E(z)\ge1/2$ gives $|z-t|\le4g$. The positive linear derivative in (3) makes the small-$g$ depth cutoff monotone. These are pathwise arguments before integrating over the unbounded exterior.
+
+Write $L_I(d)$ for the event of at least one such observed zero. On it select any one of the finite points in this strip measurably (e.g. the deepest, then the leftmost). Finiteness down to the real boundary holds on compact intervals by the meromorphic extension, with poles of $H$ not zeros of $H-1$. Then for every bounded continuous $h$,
+\[
+ \lim_{d\downarrow0} d^{-m}\mathbb E\!\left[
+ {\bf1}_{L_I(d)}\,h\!\left(b/d,(\Re z-t)/b\right)\mid X,c\right]
+ =
+ \frac1{2^m(m-1)!}\,
+ \mathbb E\!\left[(1+K^2)^m\int_0^1 u^{m-1}h(u,-K)\,du\mid X,c\right].
+                                                                         \tag{4}
+\]
+For fixed exterior, change variables using (3) in the Gamma density $g^{m-1}e^{-g}/(m-1)!$ at zero. The uniform integrable domination after dividing by $d^m$ on the retained exterior is $C_m\|h\|_\infty B^{2m}$; the rejected probability is superpolynomial. This proves (4), with no unconditional local moment premise. In particular
+\[
+ \Pr(L_I(d)\mid X,c)\sim
+        d^m\,\mathbb E[(1+K^2)^m\mid X,c]/(2^m m!)>0 .
+\]
+A raw union of the supports of infinitely many weakly constrained port fields could falsely see empty intervals through rare huge exterior marks. The distinction between exponential and polynomial here is essential.
+
+## 3. Reconstruction from only the replicated interior zeros
+
+The empirical probability law of the countably many conditionally iid interior zero measures determines almost surely their conditional probability measure $\Lambda=\mathcal L(\mathcal Z\mid X,c)$: apply the bounded iid strong law to a countable convergence-determining class on the space of locally finite point measures on the open half-plane. In particular $\Lambda(L_I(d))$ is known for rational $I,d$; these events are Borel via increasing compact tests away from the boundary. The reconstructed conditional measure is available for further Borel tests chosen from itself, not just for a new independent scalar observation.
+
+Almost surely no deterministic rational endpoint is a site, by stationarity. Disjoint rational compact intervals have superpolynomial probabilities by §2; any rational interval containing a site has at least polynomial probability, by a smaller compact isolating interval and (4). The complement of the union of interiors of empty rational intervals therefore reconstructs the closed locally finite support $S$. In any rational interval isolating one recovered $t$, its integer weight is the observable limit
+\[
+              m_t=\lim_{d\downarrow0}\frac{\log\Lambda(L_I(d))}{\log d},
+\]
+for example along $d=2^{-j}$. Hence $\Lambda$ determines ALL of $X$ measurably; local enumeration/isolation of the reconstructed set is possible with a countable rational grid. Vacuum is recognized exactly by empty support.
+
+On each nonempty configuration (4) also gives the law of $-K$ at one recovered site. Indeed the selector's tilted tangential distribution is proportional to $(1+K^2)^m$ times the original law; multiply by $(1+v^2)^{-m}$ and normalize to undo this strictly positive bias. The resulting signed first moment is finite by §2. Thus $\Im\operatorname{FP}_t H^0=\mathbb E K$ is determined. Formula (1) gives the imaginary constant $c$ by subtracting
+\[
+    2m_t\,t/(1+t^2)
+      +2\sum_{x\ne t}m_x[1/(t-x)+x/(1+x^2)]
+\]
+from this value. Both regularized sums converge absolutely and no phase reconstruction on one individual row has been asserted. When $X$ is empty no $K$ can be read; any purely imaginary constant yields identical empty zero arrays. This proves the claimed information boundary.
+
+**Unheated implication.** For any prescribed simple physical family, including the actual BGS tower, if for every fixed $r$ the jointly rooted passive interior zero-array law of $r$ independent genuine openings tends to that of a reference augmented cold spectrum with iid true ports, then the original unheated rooted weak law tends to that reference's unmarked law. Indeed extract any augmented base sublimit using the existing scalar-tag compactification; the shared-tag representation above gives its consistent infinite-replica law. This law equals the reference one by equality of all finite marginals; the measurable reconstruction gives equality of the original unmarked laws. In particular a genuine CUE/Sine reference supplies a strictly phase-free sufficient test; it requires jointly correct open replicas, NOT merely the one-port radial law, equal one-port interior correlations, or stationarity. Neither native joint agreement nor uniform pair integrability follows here. Compared with prior conditional-odd-phase criteria, the new result is recovery from zero arrays alone for arbitrary non-Sine/multiple/lost-density inputs and explicit boundary exponents, not a proof of universal local statistics for the actual map.
+
+
+---
+
+**Study 20 · closed-flux-floor**
+
+# The unit-Sine boundary-flux floor and crystallization at the passive minimum
+
+Companion to exact finite d55dee8b square-gap census and 217f1d91 closed force/flux identity. Work on any deterministic simple circular spectra, radian unfolding $g=N\Delta\theta$, common uniform origin, $N\to\infty$. Let $B_N=D_N'(0+)$ be the one-port flux (dimension fixed in taking each derivative). Then:
+
+* Weak convergence of the unheated local process to unit Sine$_2$ forces $\liminf_N B_N\ge1$, without any pair/UI or no-loss assumption beyond that weak convergence.
+* If $B_N-(N-1)(2N-1)/(3N^2)\to0$, the unheated local process instead converges to the randomly translated clock of radian spacing $2\pi$. This is an asymptotic stability result, not only the exact static minimizer or a claim that weak clock alone forces minimal flux.
+
+The word "floor" in the first assertion is sharp for ensembles/suitable deterministic representatives; it does not assert a deterministic source converging weakly to Sine has finite or convergent boundary flux.
+
+## 1. Positive truncation is enough for the Sine obstruction
+
+For a compactly supported nonnegative continuous $0\le \chi\le1$ of nonzero integral in the radian-unfolded line, and an even nonnegative continuous $f$ of compact support away from 0 with $f(u)\le u^{-2}$, the uniformly translated point process $\Xi_N$ satisfies, for $N$ large relative to these fixed supports,
+\[
+ \mathbb E\sum_{x\ne y\in\Xi_N}\chi(x)f(y-x)
+   =\frac{\int\chi}{2\pi N}\sum_{j\ne k} f\bigl(N\,\operatorname{princ}(\theta_k-\theta_j)\bigr).
+\]
+Here the sum on the line is over distinct labels of the periodic process; the compact support of $f$ prevents comparisons to a different lift of the same label. By $\csc^2(d/(2N))\ge 4N^2/d^2$, the positive pair term in (1) of 217f1d91 dominates this quantity times $8\pi/\int\chi$. On the configuration space the quadratic compact probe is continuous where the limit is simple (indeed a product-integral minus a diagonal integral) and nonnegative. Truncating its value and applying weak convergence thus gives the requisite liminf with no unbounded moment exchange. The Sine$_2$ two-point density in radian units is $(2\pi)^{-2}(1-[2\sin(u/2)/u]^2)$. Increase the compact cutoffs to $1/u^2$ off the diagonal to obtain the pair-energy lower bound
+\[
+  \frac{2}{\pi}\int_{\mathbb R}
+      \frac{1-[2\sin(u/2)/u]^2}{u^2}\,du=\frac23 .
+\]
+Indeed the squared sinc is the characteristic function of the difference of two independent uniform $[-1/2,1/2]$ variables. This difference has mean absolute value $1/3$, and $\int_{\mathbb R}(1-\cos(vu))du/u^2=\pi|v|$ by elementary integration (Abel damping or one integration by parts). Tonelli applies. Add the finite flux constant $(N-1)(N-2)/(3N^2)\to1/3$.
+
+For sharpness on a Haar circle ensemble, the normalized determinantal pair intensity in raw angular difference is $[N^2-|\sum_{j=0}^{N-1}e^{ij\theta}|^2]/(2\pi)^2$. Substituting it into the exact finite flux identity gives $\mathbb E B_N=(N-1)/N$: expand the squared modulus, and use that the angular average of $(1-\cos(j\theta))/\sin^2(\theta/2)$ is $2j$ (squared Dirichlet polynomial). The same ensemble has rooted unheated weak unit-Sine law. To see the asserted deterministic sharpness without a global eigenvalue concentration assumption, the rooted bounded local CUE tests self-average: for any finite set of compact-window tests, the two independent common origins are, after rotation, separated by a uniformly random raw angle. With probability $1-o(1)$ it is at raw distance $\ge N^{-1/2}$ from zero; on fixed radian-unfolded windows all off-block normalized CUE kernels are $O(N^{-1/2})$ and each block converges to the Sine kernel up to harmless row/column phases. On bounded unions the correlation-series Laplace functionals converge by dominated determinant/Hadamard bounds. This gives vanishing variance for each bounded local Laplace test. Thus for each fixed tolerance a large-probability subset of CUE samples matches any finite list of rooted Sine tests. The liminf floor just proved implies that on such increasingly accurate tests the probability $B_N<1-\epsilon$ tends to zero (otherwise select a deterministic countersequence by diagonalization). Nonnegativity and $\mathbb E B_N\to1$ then yield $B_N\to1$ in probability. Select a deterministic representative with convergence of a growing determining list and $B_N\to1$. No claim that all individual realizations share every infinitesimal tail.
+
+## 2. At the minimal flux almost every rooted neighborhood is a clock
+
+For every forward cyclic label lag $1\le l<N$, the raw increasing angular differences $\Delta_{j,l}\in(0,2\pi)$ have mean $2\pi l/N$. The function $f(t)=\csc^2(t/2)$ is strictly convex there (two derivatives, or $f''=f\cot^2(t/2)+f^2/2>0$). Thus the nonnegative excess over the clock in each separate lag sum is controlled by the total inverse-square energy excess. If the flux tends to the minimum, this total divided by $N^3$ tends to zero by the finite identity; the $l=1$ contribution alone implies
+\[
+ \frac1N\sum_j 4/g_j^2\le
+ \frac1{N^2} f(2\pi/N)+o(1)\longrightarrow \frac1{\pi^2}.
+\]
+Jensen gives the reverse inequality since the mean $g$ is exactly $2\pi$. The positive strictly convex tangent-plane gap
+$h(g)=4/g^2-4/(2\pi)^2+8(g-2\pi)/(2\pi)^3$
+therefore has vanishing empirical mean. It is uniformly positive away from a neighborhood of $2\pi$, tends to infinity at zero, and grows linearly at infinity. It follows that $N^{-1}\sum_j|g_j-2\pi|\to0$ (away from a fixed small neighborhood $|g-2\pi|\le C_\eta h(g)$; inside it use the neighborhood radius).
+
+For any fixed finite run of neighboring label gaps, the exceptional fraction of starting labels with at least one deviation exceeding $\eta$ tends to zero by the union bound. Under a **uniform spatial root**, the enclosing gap is length-biased, not uniform in label. For any exceptional index set $E$ its root probability is at most $|E|/N+(2\pi N)^{-1}\sum|g_j-2\pi|$, still negligible. Given the occupied interval its within-gap fraction is uniform. Choose the run long enough for any prescribed compact observation window when all gaps are within a fixed small tolerance of $2\pi$. On its good event couple to a $2\pi$-clock with that same uniform within-gap fraction; the bounded number of nearby locations differ by $O(\eta)$. Let $\eta\downarrow0$ to obtain the weak common-origin clock law. In particular approach to the passive minimum is incompatible with weak native Sine. A sparse exceptionally small gap can preserve a clock weak law while destroying the flux converse; the one-sided nature is necessary.
+
+
+---
+
+**Study 21 · two-cold-passive-rows**
+
+# Two passive interior spectra suffice: exact finite inversion, and a cold triple-return theorem with multiplicities
+
+Use TWO independent genuine complex Haar rank-one openings of the **same prescribed unheated unitary**, at the same common angular origin. Observe their compression eigenvalues, not either port's eigenvectors, weights or transfer phase. We give two different theorems with different proofs:
+
+1. In finite dimension $N\ge2$, the two full complex compression spectra determine the exact original characteristic polynomial almost surely, with no spacing or precision hypothesis in the exact-data statement. One exact compression need not suffice even up to a common rotation.
+2. In an arbitrary genuine common-origin cold subsequential limit, observing just the joint law of TWO **strictly interior resonance point measures** determines the complete original unmarked point-process law and, off vacuum, its shared escaped Hilbert tag jointly. This is not a continuous-limit inference from finite polynomial coefficients; the finite formula involves information at depths or distances not retained on a single local chart. No small-gap/no-loss assumption is used. On simple configurations the support is reconstructed pathwise from the two rows. At a multiple site the integer weight is in general identified *in distribution* by deconvolution, not from two individual Gamma samples at that one site.
+
+## 1. Finite exact inversion by paraorthogonal completion
+
+Write $\lambda_j$ for the original eigenvalues with multiplicity, $P(z)=\prod_j(z-\lambda_j)$, $p=P(0)=(-1)^N\det U$. For $Q$ of degree at most $N-1$ let $Q^*(z)=z^{N-1}\overline{Q(1/\bar z)}$, using the SAME reversal degree even for differences with vanishing leading coefficient. In a true port $a$ the monic compression polynomial is $Q_a(z)=\sum_j w_{a,j}Q^{(j)}(z)$, $Q^{(j)}=P/(z-\lambda_j)$, by the complementary minor/cofactor identity. For every $j$,
+\[
+ p (Q^{(j)})^*=-\lambda_j Q^{(j)},\qquad
+                   P=z Q_a+p Q_a^*.                                    \tag{1}
+\]
+Indeed $1-\bar\lambda_m z=-\bar\lambda_m(z-\lambda_m)$ and the weights are real of sum one. For $D=Q_1-Q_2\ne0$, one has $zD+pD^*=0$, determining $p$ uniquely by any nonzero reversed coefficient. The following simpler observable version requires only one full spectrum and the trace and determinant of the other:
+\[
+ \det U =
+ \frac{\det C_1-\det C_2}{\overline{\operatorname{Tr}C_2-\operatorname{Tr}C_1}}.
+                                                                         \tag{2}
+\]
+Indeed $s_a=\langle v_a,Uv_a\rangle=\sum w_{a,j}\lambda_j$, $\operatorname{Tr}C_a=\operatorname{Tr}U-s_a$, $\det C_a=\det U\,\overline{s_a}$. If $U$ is not scalar a real projection of its spectral values is nonconstant; the corresponding nonconstant linear image of the Haar weight simplex has a nonatomic distribution. Thus $s_1-s_2\ne0$ almost surely. If $U=\lambda I$ all observed eigenvalues equal $\lambda$ and recovery is immediate, for $N\ge2$. The expressions are equivariant under rotation of the shared coordinate.
+
+One port is genuinely insufficient for an almost surely correct exact single-observation procedure uniformly over deterministic sources. For Haar $U(2)$ and a fixed (equivalently independent Haar) port, left multiplication by $I+(e^{i\phi}-1)vv^*$ leaves its entire compression fixed and preserves the Haar law, while rotating the missing determinant. In fact for the scalar compression $\mu\ne0$ a.s., (1) gives $P=z^2-(\mu+p\bar\mu)z+p$. The magnitude of the trace varies with the free determinant phase on a set of full conditional support, so even the relative gap is not identifiable from that single sample. A uniformly correct deterministic-source decoder would also work after averaging the source over Haar, a contradiction. This is not a claim that the **probability law** of a single opening at every common-origin ensemble is noninjective.
+
+The finite determinant phase is not automatically well-conditioned if $U$ nearly scalar or two observed returns coincide closely. There is a native finite scale for successful pairs: put $\sigma^2=1-|\operatorname{tr}_N U|^2$. Choose a real projection of the centered spectral labels with variance at least $\sigma^2/2$ under the uniform label law, with projected values $a_j$ of mean zero. For $Z=\sum_j w_j a_j$, simplex integration gives $\mathbb E Z^2=\sum a_j^2/[N(N+1)]$ and
+\[
+ \mathbb E Z^4=\frac{3(\sum a_j^2)^2+6\sum a_j^4}
+                         {N(N+1)(N+2)(N+3)}\le9(\mathbb E Z^2)^2 .
+\]
+These formulas follow by expanding powers and using $\mathbb E\prod w_j^{k_j}=(N-1)!\prod k_j!/(N-1+\sum k_j)!$. For two independent rows, $\mathbb E(Z_1-Z_2)^4\le24(\mathbb E Z^2)^2$ and $\mathbb E(Z_1-Z_2)^2=2\mathbb E Z^2$. Paley--Zygmund at half the second moment yields probability at least $1/24$ of $|s_1-s_2|\ge\sigma/\sqrt{2(N+1)}$. With $O(\log(1/\eta))$ independent pairs this scale is attained with probability $1-\eta$. For the literal native map the maintained fixed first-trace bound gives $\sigma^2=1-O(N^{-2})$. This is a conditioning guarantee for the determinant phase, not a simultaneous perturbation bound on all polynomial roots and not a replacement of robust shallow-only/noisy estimators.
+
+## 2. Why the unknown two cold phases are observable from interior zeros alone
+
+Use the true canonical marked-field compactification in the cold passive-replica theorem and Neumann d67a6082/63e45eb4. Write $X=\sum_{t\in S}m_t\delta_t$ and let $c$ be the common escaped scalar in the regularization there. Conditional on $X,c$, independent Haar rows have independent fields
+\[
+ H_i(z)=H^0(z)+2i\sum_{x\in S}(G_{i,x}-m_x)/(z-x),
+       \qquad G_{i,x}\sim\Gamma(m_x,1),\qquad W_i=(H_i-1)/(H_i+1).       \tag{3}
+\]
+The strictly interior observed zeros are those of $W_i$. The two-row conditional independence holds with a single shared origin and tag, by the finite-list normalized exponential representation and the fixed-row union bound on the centered Hilbert tails, as in the passive-replica source §1. The locally meromorphic inner field $W_i$ has zero exponential carrier by d67a6082; in particular this uses genuine continuous labels, not just analyticity of an arbitrary inner map. Therefore its interior zero measure determines a normalized Blaschke boundary function $B_i$ up to one constant unit multiplier, since there is no other singular factor. One may normalize at the standard height $i$ (almost surely not a zero); convergence of normalized products is measurable and their real boundary values are continuous by meromorphic extension across the finite real line. The precise choice of multiplier never affects equalities of values at different real times.
+
+Consider the continuous curve
+\[
+               t\ \longmapsto\ (B_1(t),B_2(t))\in\mathbb T^2 .
+\]
+Every true site maps to the *same* pair of values since $W_i(t)=1$ precisely when $t\in S$, by the positive nonzero pole residues in (3). Off $S$ each field is finite in the Herglotz coordinate, and its Cayley value cannot be 1. The decisive assertion is that, conditionally almost surely, **no three distinct real times off $S$ have the same pair value**.
+
+To prove this fix $X,c$ with at least two distinct sites $a,b$. Condition also on all marks except the four independent, absolutely continuous variables $G_{i,a},G_{i,b}$, $i=1,2$. At three different off-site times $t_1,t_2,t_3$, equal values of each $W_i$ are equivalent to equal $H_i$ since the Cayley map is injective. Subtract the actual boundary values, so the common additive constants and regularizers cancel. One obtains for each row and each $h=2,3$ the linear equations
+\[
+       \sum_{x\in S}\frac{G_{i,x}}{(t_1-x)(t_h-x)}=0.                   \tag{4}
+\]
+These sums and their time derivatives converge locally uniformly off the support: $\sum_x G_{i,x}/(1+x^2)<\infty$ almost surely, conditionally by the finite mean-intensity summability of $\sum m_x/(1+x^2)$. The $2$-by-$2$ coefficient block for $a,b$ is invertible: in the column for $x$ the row-2/row-3 ratio is $(t_3-x)/(t_2-x)$, different at $a,b$ since $t_2\ne t_3$. Thus the four unconditioned marks must be equal to a specified vector depending locally $C^1$ on **just three real parameters** $t_1,t_2,t_3$. Its image has four-dimensional Lebesgue measure zero: exhaust the open admissible time triples by countably many compact small cubes with bounded derivatives, then cover each image by $O(\delta^{-3})$ balls of radius $O(\delta)$. The four-mark density charges no such image. This deals with the uncountable triple choice and uses neither pointwise-null-event union nor imaginary degrees of freedom mistaken for independent real ones. A triple containing one site and a nontarget time is impossible already by the exact $W_i=1$ test.
+
+A stationary locally finite point process cannot have a finite **nonempty** support with positive probability: conditioning on this translation-invariant event would give a translation-invariant probability law for the leftmost point of that finite set. Thus off vacuum there are infinitely many distinct sites. It follows pathwise that $S$ equals the complete set of times belonging to some triple return of this two-row curve. Measurability needs no enumeration of uncountably many equalities: on three bounded closed intervals with pairwise positive distance, take the minimum of the continuous sum of squared pair discrepancies; it is zero exactly when a triple exists. Rational compact windows and their enlargements/separations test the closed hit set, and recover the locally finite support. Any measurably selected site $t$ in it gives $W_i=B_i/B_i(t)$, hence both full true $H_i$ and their residues without ever measuring either Schur phase. On vacuum both zero lists are empty; conversely nonempty support produces nonconstant $W_i$ (the zero exponential factor prevents nonconstant zero-free alternatives). To implement the reconstruction, first declare a pair of empty zero lists vacuum, not the spurious triple returns of two constant normalized Blaschke functions.
+
+## 3. Multiplicity-law deconvolution, the escaped tag, and the actual unheated criterion
+
+Given recovered $(S,H_1)$, the second recovered row still equals its **true** independently marked field, not a re-sample biased by an external calibration. Its recovered residues give $G_{2,t}$ for every site. For any finite measurably $S$-enumerated distinct sites and $0<z_j<1$,
+\[
+ \mathbb E\!\left[\exp\!\left(-\sum_j(z_j^{-1}-1)G_{2,t_j}\right)
+                 \,\middle|\,S,H_1\right]
+    =\mathbb E\!\left[\prod_j z_j^{m_{t_j}}\,\middle|\,S,H_1\right].    \tag{5}
+\]
+Use conditional independence given $X,c$ and the Gamma Laplace transform, then condition down. The multivariate generating function on an open cube determines all its integer-mass coefficients; rational arguments and uniqueness suffice. Measurable enumeration by increasing distance to zero and a sign tie rule, or by rational windows, then determines the **joint law** of $X,H_1$ on the entire nonvacuum event. In particular no pair moment, no no-loss prior, and no simplicity of the limiting array are necessary. Having only one Gamma draw per row at an individual site does not rationally determine its integer shape pathwise; the distributional conclusion is deliberate.
+
+In the regularization
+\[
+ H^0(z)=ic+2i\sum_x m_x\big[(z-x)^{-1}+x/(1+x^2)\big]
+\]
+one has
+\[
+ c=\Im H_1(i)+2\sum_x(G_{1,x}-m_x)x/(1+x^2).                           \tag{6}
+\]
+Given $X,c$ the centered independent residue sum converges almost surely in increasing $|x|$ by its summable conditional variances. It is consequently a measurable function of the identified joint $X,H_1$, up to null sets; its law jointly with $X$ is determined. On vacuum an arbitrary purely imaginary constant gives exactly the same empty observations, so it cannot be claimed recovered. Formula (5), not a claim that two regularized residue sums have the same hidden value, is essential.
+
+**Unheated implication.** If the common-origin JOINT two-port interior resonance law of the actual $U_N$ tends to the corresponding genuine CUE/Sine two-port law, then the original unheated rooted weak law tends to unit Sine. For any tagged base sublimit, the two actual rows have (3), and their interiors converge on compact subsets by Hurwitz. Apply the reconstruction above to identify the unmarked sublimit. The same implication holds for any other reference true cold law. This test is strictly about two jointly rooted interior point processes from independent probes of the same matrix; comparing two independently rooted one-port marginals, two histograms of radial depths, or an arbitrarily chosen pair of mathematical fields does not qualify. The actual equality of the native two-port limiting law, and the extra tail integrability needed for its unbounded signed canonical observable, are NOT established. Prior TRACE-2036 already recognizes the specific Sine reference from the one-port open law $\mathcal D_1$ (including deterministic ports). The two-row novelty is identification of **arbitrary** cold input laws and their nonvacuum augmentations, not a new one-port Sine recognition claim or a necessity of two rows for that special target. The all-replica boundary detector remains useful because it reads multiplicities via probabilities on vertical layers rather than exact triple equality. The finite exact polynomial argument and the continuous real-time triple-return mechanism should not be conflated.
+
+
+---
+
+**Study 22 · two-port-stability**
+
+# Polynomial-precision two-port reconstruction without a single gap hypothesis
+
+Let $N\ge2$ and let $U$ be any deterministic unitary, multiplicities allowed. Two independent true complex Haar openings yield $N-1$ complex compression eigenvalues in each row. Suppose an observer is given only two unordered lists, each admitting a bijection to the corresponding true list within **absolute complex error $\delta$** in the unit disk, with no probabilistic restriction on the errors or their relation to the ports. Points initially outside the disk can be projected into it first. Use one common angular coordinate. This paper is an all-label noisy theorem; the exact two-port character/Blaschke identity is in the companion, and the separated-spectrum *shallow-only* coupon theorem uses substantially less data per port.
+
+**Theorem.** For $0<\epsilon,\eta\le1/2$, there is an explicit estimator from these two lists which, with probability at least $1-\eta$, recovers the complete original closed angle multiset with maximum matched **radian-unfolded** error at most $\epsilon$, whenever
+\[
+                        \delta\le c\,\eta\epsilon^2/N^4.                 \tag{1}
+\]
+Absolute constants, all spectra, no a priori separation, no Vandermonde inversion, no exponential coefficient precision. If $\sigma^2=1-|\operatorname{tr}_N U|^2$ is bounded below (as for the true unheated native family at large odd $N$ by its maintained first-trace bound), the usual non-scalar estimator without fallback works already under
+\[
+       \delta\le c\min\{\epsilon^2/N^3,\ \eta\,\sigma\epsilon/N^{5/2}\}. \tag{2}
+\]
+A deterministic, observed-contrast version, an explicit fixed two-site port dictionary, and actual native closed-pulse witnesses are given below. The exponents in (1),(2) are upper accuracy requirements, not claimed optimal.
+
+## 1. Stable extraction of the missing boundary phase
+
+Radially clip observed compression eigenvalues to the closed disk of radius $1-\delta$ (for $\delta>0$); this costs at most an additional $\delta$ after projection to the unit disk. Denote the two new lists by $\widehat a_{i,\ell}$. On each compute the trace and determinant as sum and product of its points. By telescoping products of factors of modulus at most one, the individual sum and product errors are at most $2N\delta$. Let
+\[
+ r=\operatorname{Tr}C_2-\operatorname{Tr}C_1=s_1-s_2,\qquad
+ b=\det C_1-\det C_2=\det U\,\bar r,
+\]
+where $s_i=\langle v_i,Uv_i\rangle$. These identities are exact by the complementary minor formula. When the observed $|\hat r|\ge 10N\delta$ the normalized estimate $\widehat{\det U}=\operatorname{phase}(\hat b/\overline{\hat r})$ has angular error
+\[
+       \operatorname{dist}_{\mathbb S^1}(\arg\widehat{\det U},\arg\det U)
+                         \le C N\delta/|\hat r|.                         \tag{3}
+\]
+Indeed $|\hat b-(\det U)\overline{\hat r}|\le8N\delta$, so the relative unit directions lie on a chord disk of the indicated radius; increasing the fixed threshold gives any desired margin. This bound is a fully deterministic certificate from the recorded data.
+
+For exactly TWO independent Haar directions we need a genuine small-ball estimate, not the use of a positive-probability fourth-moment estimate at arbitrary confidence. If $\sigma>0$, project the centered labels onto a real axis such that their uniform-label second moment is at least $\sigma^2/2$; write their real projections as $a_j$ with sum zero. The projected $r$ is the difference of two independent uniform-simplex linear functionals $\sum w_j a_j$, with exact variance $2\sum a_j^2/[N(N+1)]\ge\sigma^2/(N+1)$. It is a nonconstant real linear projection of uniform measure on the product of two simplices. Its density is symmetric and log-concave: the sections normal to that linear functional have $(2N-3)$-dimensional volumes whose $1/(2N-3)$ powers are concave by applying the ordinary Brunn--Minkowski inequality to pairs of parallel sections. Symmetry is exchange of the two simplices. For completeness an even log-concave probability density of variance $v$ and peak $M$ satisfies $M\le C/\sqrt v$. Let $l$ be the right endpoint of the level set $f\ge M/e$. Then $l\le e/(2M)$; beyond $l$ log-concavity bounds $f(x)\le M e^{-x/l}$ (trivial when the support ends there), so $v\le C M l^3\le C/M^2$. Consequently
+\[
+     \Pr(|r|\le h\,\sigma/\sqrt{N+1})\le C h\quad(0<h\le1).             \tag{4}
+\]
+No Gaussian approximation or assumption that the complex variable has a two-dimensional density: a collinear two-eigenvalue input is covered. With probability at least $1-\eta$, $|r|\ge c_0\eta\sigma/\sqrt N$, with a fixed sufficiently small $c_0$.
+
+## 2. A stable comparison of all winding-level roots
+
+For an interior disk point define its unwrapped, degree-one boundary phase
+\[
+        \phi_a(t)=t+2\arg(1-ae^{-it}),\qquad -\pi/2<\arg(1-ae^{-it})<\pi/2.
+\]
+It is nondecreasing (derivative the Poisson kernel), and $\phi_a(t+2\pi)=\phi_a(t)+2\pi$. For a row $a=(a_1,\ldots,a_{N-1})$ put $\Phi_a(t)=t+\sum_j\phi_{a_j}(t)$. Its extra linear term gives $\Phi_a(t')-\Phi_a(t)\ge t'-t$ for $t'\ge t$ even if the opening is very ill-conditioned. With $p=(-1)^N\det U$, the true (or predicted) paraorthogonal roots are the successive real levels $\Phi_a(t)=\arg(-p)+2\pi m$, by $P=zQ+pQ^*$ for $Q(z)=\prod(z-a_j)$. Use the same rule with the measured row and estimate (3) for the non-scalar estimator. In particular it may be evaluated by monotone bisection on unwrapped phases rather than noisy expanded polynomial coefficients.
+
+Suppose two lists of **interior** disk points match at distance $\Delta$. For $0<L\le1/8$ and any $t$, each factor admits its own point $v_j\in[t,t+2L]$ with $|e^{iv_j}-a_j|\ge cL$: the endpoints of this short arc themselves have chord distance comparable to $L$. If $\Delta\le cL/2$, the canonical arguments for the two factors at that point differ by at most $C\Delta/L$. This follows along the line between $1-a_j e^{-iv_j}$ and $1-\widehat a_j e^{-iv_j}$ in the right half-plane, which stays at distance $\ge cL/2$ from zero. By monotonicity on each side,
+\[
+ \phi_{\widehat a_j}(t)\le\phi_{\widehat a_j}(v_j)
+             \le\phi_{a_j}(v_j)+C\Delta/L
+             \le\phi_{a_j}(t+2L)+C\Delta/L.
+\]
+Apply the same reasoning on $[t-2L,t]$ for the lower bound. **It is not necessary to choose a common nonsingular point for all factors.** Summing gives
+\[
+ \Phi_a(t-2L)-CN\Delta/L
+       \le\Phi_{\widehat a}(t)\le\Phi_a(t+2L)+CN\Delta/L .
+\]
+Compare using the same level index $m$ and any pair of real phase representatives with angular difference $\gamma\le\pi$. Since $\Phi_a^{-1}$ is 1-Lipschitz, the corresponding consecutive roots match to RAW angular error $2L+CN\Delta/L+\gamma$. Choose $L$ a fixed multiple of $\sqrt{N\Delta}$ when $N\Delta$ is sufficiently small. If the true list includes protected boundary points, first move every true $a_j$ to $(1-h)a_j$, holding $p$ fixed. The resulting paraorthogonal polynomials converge coefficientwise at fixed $N$ to the exact polynomial (including its dark roots); their root multisets converge counting multiplicity. Apply the just-proved comparison with $\Delta+h$ and then let $h\downarrow0$. This limit invokes no quantitative polynomial-root estimate. We conclude the deterministic, noise-adversarial bound
+\[
+ d_{\max,\mathrm{unfolded}}\le C N\sqrt{N\delta}+C N^2\delta/|\hat r|    \tag{5}
+\]
+whenever the empirical contrast passes the fixed threshold, with constants absorbing clipping. A scalar with vanishing phase contrast is handled next.
+
+## 3. Uniform fallback even when all labels nearly coincide
+
+For (2), (3)--(5) and the good event of (4) give (2) directly. For a completely uniform decoder use the observable threshold $T=c_1\eta\epsilon/N^2$ with absolute $c_1>0$ sufficiently small compared with $c_0$. If $|\hat r|>T$, (1) ensures $T\ge10N\delta$ and makes both terms of (5) at most $\epsilon$ in sum after choosing $c$ small. If $|\hat r|\le T$, (4) implies $\sigma\le (T+4N\delta)\sqrt N/(c_0\eta)\le c_2\epsilon/N^{3/2}$, where $c_2$ can be made arbitrarily small. For a scalar this holds outright. Every original $\lambda_j$ lies within $\sqrt N\,\sigma$ of $\operatorname{tr}_N U$ by the exact variance identity. Every true compression eigenvalue lies in the same disk because it is a numerical-range point of the original normal matrix (evaluate on a compression eigenvector). Thus any measured row point and every original eigenvalue differ by at most $2\sqrt N\,\sigma+2\delta$. This small chord disk is far from zero; return $N$ copies of the argument of any one such observed point. Its maximum unfolded angular error is at most $\epsilon$. No decision requires knowing $\sigma$, original weights or the minimum gap.
+
+## 4. A deterministic physical library, and certified truly native pulse choices
+
+The phase-certificate argument (3),(5) uses **no randomness** once two observably contrasting spectra are supplied. There is also a fixed elementary $O(N^2)$ probe dictionary for any prescribed basis $(e_j)$: use its coordinate rays and the two-site states $(e_j\pm e_k)/\sqrt2,(e_j\pm i e_k)/\sqrt2$, $j<k$. For every non-scalar $U$ the dictionary contains two directions with Rayleigh contrast at least $c\sigma/\sqrt N$. Indeed the Frobenius square of $U-\operatorname{tr}_N U\,I$ is $N\sigma^2$, hence some centered matrix entry has modulus at least $\sigma/\sqrt N$. If diagonal, a difference of two diagonal values attains at least this magnitude since the center is their average. If off-diagonal, differences for the two sign pairs give $U_{jk}+U_{kj}$ and $i(U_{jk}-U_{kj})$, one at least $|U_{jk}|$. Selecting the largest observed trace contrast in the library preserves this lower bound up to the $O(N\delta)$ errors. These are deterministic coordinates and two-site superpositions, **not asserted** to each be available as a literal closed translated word.
+
+A separate genuinely native conclusion follows on $41^n$ using the actual closed subpower pulse from TRACE-2011, §1 equation (2), based on TRACE-2006: for every fixed balanced degree $j$, the moment tensor differs from Haar by $O_{j,A}(N^{-A})$ in operator norm for any fixed $A$. For any fixed deterministic initial ray and a fixed input with $\sigma\ge c>0$ (including the literal native map), choose the real projection $a$ used above. Its second and fourth single-state Rayleigh moments under the actual pulse agree with the corresponding Haar ones up to $O_A(N^{-A})$. To see why operator-norm tensor error is sufficient, pair the fixed input tensor with the vectorized observable tensor of squared HS norm at most $C_jN^j$ since the observable operator norm is bounded; any polynomial factor is absorbed by the available errors. For two independent actual pulses, the expansion through degree four of the real Rayleigh difference has the matching moment bounds. The Paley--Zygmund calculation of the exact two-port theorem then implies uniformly positive probability of an observable contrast $c'/\sqrt N$, up to adjusting constants for sufficiently large $N$. It is **not** legitimate to transfer the continuous-Haar small-ball estimate (4) to a discrete design without such a separate argument.
+
+Thus among $O(\log(1/\eta))$ independent pairs of authentic short closed pulses there is, with probability at least $1-\eta$, a pair giving the deterministic noise certificate (5) with contrast $\gtrsim N^{-1/2}$ at the required input accuracies. Operators are never modified when choosing the two diagnostic directions. Taking $O(\log N)$ pairs makes failures summable on $41^n$, so their selected pair may be frozen under any coupling across dimensions. Equivalently a truly native successful pair **exists** at each sufficiently large native size, selectable by the observable trace contrast by enumeration of the finite allowed pulse support (no claim of an efficient search over all words). The $O(N^2)$ explicit two-site dictionary and the existential/finite-trial native closed-pulse selection are distinct. Neither gives a universal predetermined pair independent of all possible spectra, nor an estimate on the actual native unheated Sine or signed pair law.
+
+
+---
+
+**Study 23 · same-port-two-absorptions**
+
+# Two physical absorption levels on one fixed port recover the arbitrary cold law: complex Gamma inversion of the escaped tag
+
+Use the original closed deterministic unitary, one common uniform origin, and one genuine Haar unit vector \(v\). The same vector is used at two **fixed distinct attenuation levels** \(0\le r<s<1\). These are actual nonunitary spectra, not independent mark samples. The joint law of their strictly interior local resonance point measures determines the arbitrary cold unmarked limiting law, with integer multiplicities, and the escaped real Hilbert tag jointly off vacuum. In fact one full point measure and one selected interior zero of the other suffice for pathwise reconstruction of the marked analytic field. The latter's law alone then suffices for the joint unmarked/tag law; no second independent row is needed. This complements the independent-two-row triple-return mechanism of the current spectral companion, and TRACE2036's earlier one-port CUE recognition. No actual equality of the original BGS resonance law to CUE is established here.
+
+## 1. Exact physical attenuation spectra and finite inverse
+
+For \(N\ge2\) let \(P(z)=\det(zI-U)\), \(p=P(0)\), and let \(Q(z)\) be the monic polynomial of \(P_{v^\perp}U|_{v^\perp}\), of degree \(N-1\). Use \(Q^*(z)=z^{N-1}\overline{Q(1/\bar z)}\). The exact rank-one cofactor identities of TRACE2036 give \(P=zQ+pQ^*\) and \(W=-zQ/(pQ^*)\) after cancellations. For the actual attenuation matrix
+\[
+ A_a=U[I-(1-a)vv^*],\qquad 0\le a\le1,
+\]
+its characteristic polynomial \(P_a\) is affine in \(a\), since the determinant is affine in the changed column of the block matrix in a basis starting with \(v\). At \(a=0\) the matrix has zero first column and lower-right block equal to the compression, so \(P_0=zQ\); at \(a=1\) it is \(P\). Thus
+\[
+ P_a=zQ+apQ^*,\qquad P_a=(a-W)pQ^*.
+\tag{1}
+\]
+The rightmost equality is rational before cancellation; \(Q^*\) has no roots strictly inside the disk because all compression eigenvalues lie in the closed disk. Consequently the nonzero interior eigenvalues of \(A_a\) are the exact interior zeros of \(W-a\) with analytic order; zero at the disk center when \(a=0\) is outside the local chart. Dark factors on the boundary do not interfere. For any one \(a>0\), the entire finite spectrum (with multiplicities, including boundary eigenvalues) already determines the original polynomial by \(p=P_a(0)/a\) and reversal in degree \(N\):
+\[
+           P=\frac{P_a+pP_a^*}{1+a}.
+\tag{2}
+\]
+Indeed \(pP_a^*=pQ^*+azQ\). Formula (2) also holds when \(v\) is a deterministic noncyclic vector or \(U\) is scalar. Conversely a one-level full compression at \(a=0\) in general loses its determinant phase. The following microscopic inverse does not use (2), whose full coefficient information need not survive a local limit.
+
+## 2. At every fixed attenuation there is almost surely no invisible exponential factor
+
+Use the shared cold tagged compactification (Neumann d67a6082, 63e45eb4 and the centered exponential series in the passive-replica companion). In radian-unfolded upper half-plane coordinates the genuine Haar field is
+\[
+ H(z)=ic+2i\sum_{x\in S}m_x[(z-x)^{-1}+b_x]
+       +2i\sum_{x\in S}(G_x-m_x)/(z-x),
+ \quad b_x=x/(1+x^2), \quad G_x\mid(X,c)\sim\Gamma(m_x,1)
+\tag{3}
+\]
+independently, \(X=\sum m_x\delta_x\) stationary with \(\sum m_x/(1+x^2)<\infty\) almost surely. We use exactly the inherited common-origin compactification, not a random independent imaginary offset. The centered series has summable conditional variance at a nonreal point, and differentiated tails converge absolutely on compact sets disjoint from the support; hence the field has genuine simple meromorphic poles with nonzero residues \(2iG_x\), even at multiple sites. Its real part is positive off vacuum in the upper half-plane. Write \(W=(H-1)/(H+1)\), and \(B_a=(W-a)/(1-aW)=(H-h_a)/(H+h_a)\) with \(h_a=(1+a)/(1-a)>0\). Thus \(B_a\) is a meromorphic inner function, unimodular and analytic across the real line. Its zeros are precisely the observed local spectrum at attenuation \(a\), by (1) and compact-open convergence of the actual cold field. The same field is used at both levels, so joint limit follows directly by Hurwitz since neither analytic function is identically zero (on vacuum \(H=ic\) is purely imaginary).
+
+The usual meromorphic-inner factorization is \(B_a=\omega e^{i\alpha z}B\) with \(|\omega|=1,\alpha\ge0\), and the normalized Blaschke product \(B\) determined by the interior zeros; see A. Poltoratski, *Toeplitz Order*, §2.1, pp.4–5, https://people.math.wisc.edu/~poltoratski/ToeplitzOrder.pdf. We need to exclude \(\alpha>0\) at the **shifted** level, not just at complete compression \(a=0\).
+
+On any nonempty \(X\), condition on \((X,c)\) and on all marks except one at a measurably chosen site \(q\). At \(z=iy\), \(y\ge1\), the real part of \(H\) depends affinely on the remaining \(G_q\) with coefficient \(2y/(q^2+y^2)>0\). The density of every integer-shape \(\Gamma(m,1)\) is bounded by one (convolution with exponential probability densities). If \(|B_a(iy)|\le \delta<1/2\), the triangle inequality gives
+\[
+        |H(iy)-h_a|\le 2h_a\delta/(1-\delta)\le4h_a\delta.
+\tag{4}
+\]
+The conditional probability of (4), for \(y\ge\max(1,|q|)\), is therefore at most \(8h_a y\delta\). It is summable for integer \(y\) with \(\delta=e^{-\epsilon y}\), for each rational \(\epsilon>0\). Conditional Borel–Cantelli, followed by averaging, gives \(|B_a(iy)|>e^{-\epsilon y}\) eventually along these integers almost surely for each such \(\epsilon\). A positive singular exponential \(\alpha\) would force \(|B_a(iy)|\le e^{-\alpha y}\) for all \(y>0\), since the Blaschke product is contractive. This is impossible. The argument works simultaneously at any finite or countable fixed collection of levels. It does not cover adversarial levels chosen after inspecting the whole field or arbitrary deterministic marks without the density condition. In particular every \(B_a\) is nonconstant off vacuum (a pole of \(H\) and nearby nonpole give different values), and hence has an interior zero: a nonconstant zero-free factor would have to be the excluded exponential. On vacuum all levels have empty zero sets.
+
+## 3. One full zero set and one fiducial zero, not two independent mark rows
+
+From the full zero set at \(r\), form its normalized Blaschke product \(L_r\). When the list is empty declare vacuum, as justified above; its unknown tag is unobservable. Otherwise \(B_r=\omega L_r\) for an unknown unit scalar. Take any one measurable zero \(\lambda\) at attenuation \(s\) (use a countable compact exhaustion and lexicographic selection). There \(W(\lambda)=s\), so
+\[
+        \omega L_r(\lambda)=\frac{s-r}{1-rs}\ne0.
+\tag{5}
+\]
+Hence \(\omega\) is determined exactly. Both zero sets are genuine spectra on the same origin and the same vector; using independent vectors in (5) would be invalid. Invert the Möbius map to \(W\) and then to \(H\). Normalized products can use a fixed countable list of standard nonreal normalization points and the first one not a zero, with locally normal convergence. Thus this is a measurable observation-to-field map. The support \(S\) is the set of real poles of \(H\) (equivalently \(W=1\)), and every residue \(G_x\) is read exactly by the limiting analytic residue. On a simple configuration this reconstructs the full unmarked process already. At a multiple site one Gamma draw is not a pathwise integer multiplicity observation.
+
+## 4. A single recovered field law identifies the *joint* integer weights and original tag
+
+This step also applies to any genuinely marked field (3) whose law is known, independently of how it was observed. It removes the need to recover a second independent field to undo its own Hilbert tag fluctuation. Define \(J=\Im H(i)\); (3) gives exactly
+\[
+             J=c-2\sum_x b_x(G_x-m_x).
+\tag{6}
+\]
+The series converges conditionally in \(L^2\) and almost surely in increasing \(|x|\) since \(\sum_x m_x b_x^2<\infty\). For any real \(u\) define the nonzero, modulus-at-most-one canonical product
+\[
+ K_u(m)=\prod_x \left(\frac{e^{2iu b_x}}{1+2iu b_x}\right)^{m_x}.
+\tag{7}
+\]
+Indeed the principal logarithms of \(1+2iu b_x\) are well defined (positive real part), the linear terms cancel in their log difference, and the remaining absolutely summable log series is \(O_u(\sum m_x b_x^2)\). For finitely many distinct measurably \(S\)-enumerated sites \(x_j\) and real \(0<z_j<1\) use the actual bounded complex test
+\[
+ e^{iuJ}\exp[-\textstyle\sum_j (1+2iu b_{x_j})(z_j^{-1}-1)G_{x_j}].
+\tag{8}
+\]
+Its modulus is at most one. Conditional on the original tagged data its expectation is exactly
+\[
+         e^{iuc}K_u(m)\prod_j z_j^{m_{x_j}} .
+\tag{9}
+\]
+To see it first truncate the centered series, keeping the listed sites, and use the genuine complex Gamma Laplace transform \(\mathbb E e^{-wG}=(1+w)^{-m}\) for \(\Re w\ge0\). The factor \(1+w\) at a listed site is \((1+2iu b_x)/z_j\); at every other site it is \(1+2iu b_x\). Pass to the limit by dominated convergence and the absolute log-series argument. Formula (9) is not a product of annealed tag and mark marginals.
+
+Since \(S,J,G\) are read from \(H\), conditioning (8) on \(S\) gives the finite-dimensional probability generating functions of the **complex finite measure**
+\[
+ d\nu_{S,u}(m)=K_u(m)\,\mathbb E[e^{iuc}\mathbf1_{dm}(m)\mid S].
+\tag{10}
+\]
+Complex measure uniqueness follows exactly as for ordinary joint PGFs: the absolutely convergent multivariate series on the unit polydisk determines its coefficients by analytic uniqueness on the real open cube, or iterated one-variable uniqueness. Countably many finite cylinder choices and rational \(z_j\) identify the complex measure on the sequence of all weights; finite \(S\) is covered as well. In particular at \(u=0\) this also recovers the conditional integer law. All quantities are measurable under a countable enumeration of the locally finite support. Because \(K_u\) never vanishes on the almost-sure summability set, one can recover \(\mathbb E[e^{iuc}\mathbf1_{dm}(m)\mid S]\) by division on \(\{|K_u|\ge1/L\}\), then \(L\to\infty\). No inverse boundedness, conditional moment bound on \(c\), or prior sign assumption is needed. Rational \(u\) suffice by continuity of Fourier transforms of finite measures. Their uniqueness recovers the entire conditional joint law of \((m,c)\), hence the original augmented unmarked law off vacuum. On vacuum the raw resonances are empty at both levels although a separately supplied \(H\) would reveal its constant; the resonance inverse does not claim that tag.
+
+## 5. Scope for universality
+
+For every genuine deterministic common-origin cold sequence on which the stated tagged compactification applies, convergence of its jointly rooted same-port two-attenuation **interior laws** to the corresponding reference cold experiment identifies every unmarked sublimit by the preceding proof. In particular matching the true CUE experiments at two prescribed distinct attenuation levels gives weak Sine₂ for the original unheated spectrum, allowing multiplicities and local mean-density loss a priori. One full zero list plus the one fiducial point is sufficient *at the limit*: convergence of a prelimit selection itself should not be assumed without a continuity and tightness check on that selection. No convergence premise for the native BGS map is proved; no bound on its canonical signed Half or J₂, or its squared-count uniform integrability, follows from the inversion alone. The singular factor argument is a fresh direct density mechanism and the complex Gamma transform recovers arbitrary joint tag distributions; they are not a relabeling of the finite paraorthogonal identity or independent-port transpose of the companion's theorem.
+
+
+---
+
+**Study 24 · refreshed-filtered-design**
+
+# Deterministic filtered Dyson repulsion from refreshed time-coboundaries: global Fourier-design attraction and a finite-time spacing-entropy bound
+
+Start with any prescribed unitary, in particular the **unheated, literal** U_N of BGS. At each discrete step use one fresh independent Haar orientation G=V Q V* of a fixed nonscalar traceless Hermitian spectrum Q with bounded op norm, or a fresh normalized complex GUE (entry covariance E G_ij G_lm=δ_im δ_jl/N). For k≥1 an integer, apply the actual nonlinear update
+
+    X ↦ exp(ih [G−X^k G X^(−k)]) X.                                                    (1)
+
+The square brackets in this exponent are just grouping, not a commutator. Both terms use **the same** G; refreshing the two terms independently gives a different law. On the h² clock the eigenphases do not follow Dyson *noise*. As h→0, they converge to a deterministic interaction with the *full explicit repulsive sine-filtered Dyson kernel*
+
+    θ̇_j=γ F_µ(θ_j),   µ=N⁻¹ Σ_j δ_θj,
+    F_µ(θ)=∫ [1−cos(k(θ−φ))] cot((θ−φ)/2) dµ(φ).                                   (2)
+
+At coincidence the integrand takes its continuous value zero. γ=N Tr Q²/(N²−1)>0 for the bounded rotor, γ=1 for normalized GUE. This is an induced dynamics with refreshed orientations and adaptively recomputed **current** X^k. It is not the physical time sequence X=U_N^m, Dyson heat, or persistence of the same single frame through successive steps. The new conclusions concern a true response kernel of the native spectrum and a general phase-gradient theorem; the raw Sine₂ and signed Half stay open.
+
+**Global consequence.** More generally choose any positive weights w₁,…,w_k and replace the force by `F_µ(θ)=Σₗ wₗ ∫sin(l(θ−φ))dµ(φ)`. Formula (2) has w_l=2 for l<k and w_k=1. Write B=Σl w_l, H=Σ1/(l w_l), C₃=Σl³ w_l. With arbitrary finitely supported initial probability, retain each distinct phase's positive mass as it moves. Let p be the largest initial atom mass. If
+
+    p [ k(k+1)+2k sqrt(B H) ] < 1 ,                                                (3)
+
+then **every initial condition** of that mass profile tends to a limit with m₁=…=m_k=0, m_l=∫e^(ilθ)dµ. This is a circular Fourier k-design, not necessarily equally spaced. There is no generic-initial-state assumption; initial collisions are allowed with their true total masses. For equal-weight labelled particles, if (3) holds with p=1/N, *every nonglobal critical point of the potential in §2 has a genuinely negative Hessian direction*, including critical points with repeated phases. For the physical weights B=k², H≤1+log k. Thus for k²sqrt(1+log k)=o(N) all simple initial spectra tend to exact k-designs. For literal BGS, the established BGS-FM-008 simplicity theorem supplies this full k²sqrt(1+log k)=o(N) range for **every odd N with 7∤N, including the complete tower N=41ⁿ, and every nonzero power of the actual U_N** used as input. For all odd dimensions without excluding multiples of 7, a weaker but unconditional k²sqrt(1+log k)=o(log N) range follows from the actual U_N trace prefix. The conclusions are in the order: first h→0 on compact physical-time intervals for each fixed N,k, then t→∞ in the resulting deterministic equation. No simultaneous-in-N physical clock or claim of instant design formation is implicit.
+
+## 1. Conditional matrix expansion and the exact filtered force
+
+Put G_j=X^jGX^(−j), F=Σ_(j=0)^(k−1) G_j, B₀=XFX*. Conjugating the output of (1) by exp(−ihF) preserves its spectrum and gives W_h X, where W_h=e^(−ihF)e^(ih(F−B₀))e^(ihB₀). This normal form for a time coboundary was already recorded in BGS-FLOW-002 (and in the single-static-kick companion `510a70ba`); the exact average force, its refreshed small-step law and the global design theorem here are different. Conditional on the current eigenvalue class, isotropy of the next fresh G makes the next class depend only on this class (an adapted eigenbasis is allowed). Thus one may run the *matrix chain* X↦W_h X from the original X₀ to recover exactly the joint law of successive eigenvalue classes of (1). We do not identify their eigenvectors. Expansion in the stated order gives W_h=I−h²[F,B₀]/2+O(h³) in op, uniformly over X at fixed k,N for bounded Q. For GUE the Taylor remainder has expectation O_k(|h|³) and the squared size of W_h−I is O_k(h⁴) in expectation: real-parameter derivatives of exponentials are polynomially bounded in k||G|| at fixed order and all GUE norm moments exist. Thus no sign symmetry of Q is required in this theorem.
+
+For bounded Q, E(G A G)=c_N[Tr(A) I−A/N], c_N=Tr Q²/(N²−1), by conjugation invariance, the scalar/traceless decomposition and the trace/second moment (see the finite derivation in `510a70ba` §2). For GUE use c_N=1/N and omit the subtractive scalar. In E G_i G_j the nonscalar term is c_N Tr X^(j−i) X^(i−j). Contributions to the commutator from equal lags cancel except multiplicities `2` at j−i=1,…,k−1 and `1` at k: compare the multiplicities of l and −l for (i,j)∈{0,…,k−1}×{1,…,k}. On an eigenvalue e^(iθ) this yields
+
+    −½ E[F,B₀] = i γ Σ_(l=1)^k w_l Im(e^(ilθ) conjugate(m_l)).                      (4)
+
+In particular the drift is not the unfiltered singular cotangent. The finite identity `2Σ_(l<k,l≥1) sin(lu)+sin(ku)=(1−cos ku) cot(u/2)` follows by multiplying by sin(u/2) and telescoping; it also holds by extension at u=0. The sign of (4) makes the interaction repulsive at short distances. The matrix ODE Ẋ=−½E[F,B₀]X is a smooth vector field on compact U(N), and starts and stays in the commutative algebra of X₀. Diagonalizing once gives (2) even for multiplicities. To pass to the ODE, split each matrix increment into its conditional mean h² times this field plus O_k(h³), and a martingale difference of expected squared Frobenius norm O_(N,k)(h⁴). Summed over ≤T/h² steps, Doob's L² inequality gives O_(N,k,T)(|h|) maximal martingale RMS; the summed bias is O_(k,T)(|h|). The Euler local error is O_(N,k)(h⁴) by smoothness; discrete Gronwall gives convergence uniformly on compact time intervals in probability. Hence simultaneous unlabeled eigenphases converge in matching distance (normal-matrix Frobenius matching suffices at fixed N). The eigenphases of the *ungauged* physical update have the same joint class law and therefore converge to that deterministic curve as well. If the G terms in (1) commute with X, no such repulsion is present; scalar Q would give γ=0.
+
+## 2. Dissipation and convergence to one configuration
+
+Let the distinct initial atoms have masses v_i>0 summing to one and angles θ_i. The finite trigonometric kernel is smooth, bounded and globally Lipschitz. All particles solve the same nonautonomous positional vector field along a given solution. Distinct trajectories cannot meet in finite time by uniqueness backwards, and their cyclic order is preserved. Repeated angles move together, justifying the aggregation by masses. Define
+
+    E(µ)=Σ_(l=1)^k (w_l/l)|m_l|²,       A(µ)=Σ_(l=1)^k l w_l |m_l|².
+
+Direct differentiation gives ∂_(θ_i) E=−2v_i F_µ(θ_i) and dE/dt=−2γ Σ v_i F_µ(θ_i)². Thus the finite ODE is negative gradient flow of E with respect to a *constant positive diagonal metric*, up to overall scale. Since E is real analytic on a compact torus, the trajectory converges to a **single critical configuration**. Precisely, in local angular coordinates rescale by sqrt(v_i) to obtain the Euclidean gradient inequality near a limit point; the inequality bounds remaining local path length by a constant times a positive power of E(t)−E(∞), preventing exit for late entries and giving convergence. This is the classical Łojasiewicz input; see Kurdyka, Mostowski and Parusiński, [*Proof of the gradient conjecture of R. Thom*, Annals 152 (2000), pp.763–764 and §1](https://arxiv.org/pdf/math/9906212). Compactness, dissipation and uniform continuity give F=0 at every limiting occupied site. No convergence rate follows just from analyticity.
+
+Multi-harmonic phasor energies and repulsive gradient controls are classical; for comparison [Paley–Leonard–Sepulchre, *Oscillator Models and Collective Motion: Splay State Stabilization of Self-Propelled Particles* (CDC 2005), §II, Theorem 1, (4)–(7)](https://cdcl.umd.edu/papers/cdc05a.pdf) uses differently weighted harmonics to stabilize the splay state and establishes attraction to the critical set. We do not claim first use of Fourier phase potentials. Here the weights are dictated by the true noncommutative echo, and (3) gives an explicit all-initial-data test excluding nondesign limits for **truncated arbitrary positive harmonics**, not an assertion of uniqueness of the splay state.
+
+## 3. Stable directions, number of sites, and a moment-rank contradiction
+
+At any critical law with m_l not all zero, the real trigonometric polynomial f=F_µ is nonzero (Fourier coefficient uniqueness, positive weights). Its degree is ≤k and its zero set has at most 2k roots counted with multiplicity: multiply its Laurent polynomial by z^k. In particular any equilibrium with more than 2k occupied sites must be a design. The number of roots with f'>0 is ≤k (they are positive-direction simple crossings, balanced by at least as many negative-direction crossings). Separately, the number of roots with f'≤0 is also ≤k. For an explicit count, let u,d be counts of simple positive/negative crossings and M the list of multiple zeros with orders m≥2. The signed crossing balance gives d−u≤#{odd m in M}≤Σ_M(m−2). Consequently 2(d+|M|)≤u+d+Σ_M m≤2k. This count includes stationary inflections; just counting strict maxima and minima would not suffice.
+
+Suppose two *distinct initial* particle branches both converge to one positive-slope root θ_* of the limiting force f. On a fixed short arc about it, for all sufficiently late times the derivative F'_µ(t) is uniformly positive by convergence of the moments. Lift the two angles to that arc. Their absolute distance is then strictly increasing with derivative at least a positive constant times their distance, contrary to convergence to the same point. Thus every such positive-slope root carries at most p mass in the limit. In the equal-weight stationary landscape the same property holds with p=1/N at any point with nonnegative Hessian: splitting two coincident labels by +δ and −δ changes all m_l only to second order, and the Hessian of E in this direction equals `−4 f'(θ_*)/N`. Thus a multiply occupied positive-slope root is a strict negative direction.
+
+The identity and Cauchy bound
+
+    ∫ f' dµ = A,                     ||f'||∞ ≤ sqrt(B A)                              (5)
+
+are exact, since ∫cos l(θ−φ) dµθ dµφ=|m_l|². If f≠0, A>0. All positive contributions on the left come from ≤k roots of mass ≤p. Hence sqrt(A)≤k p sqrt(B). But form the (k+1)-by-(k+1) Hermitian Toeplitz moment matrix T_ab=m_(a−b), m_(−l)=conjugate(m_l). Its difference from identity has op norm ≤2Σ|m_l|≤2sqrt(AH), by maximum absolute row sum and Cauchy. The part supported on f'≤0 consists of at most k rank-one Vandermonde vectors times their masses; choose a unit vector in its kernel. The remaining positive-root mass is ≤kp, each Vandermonde vector has squared norm k+1, giving λ_min(T)≤k(k+1)p. Combining with λ_min(T)≥1−2kp sqrt(BH) contradicts (3). Therefore f≡0 in the limit. The Hessian argument gives the stated global stationary-landscape theorem; the equally spaced N-clock attains energy zero when k<N. Severe initial coincidence is a necessary qualification: the completely coincident input remains fixed with every |m_l|=1.
+
+## 4. A quantitative finite-time bound without minimal-spacing hypotheses beyond the initial entropy
+
+Order the distinct branches around the circle and let Δ_i(t) be the positive angular gap following θ_i(t); in the single-atom case set Δ₁=2π. The cyclic gap entropy
+
+    D(t)=Σ_i v_i log(2π v_i/Δ_i(t)) ≥ 0
+
+is an ordinary discrete relative entropy. Its derivative is `−γ Σ_i v_i [F(θ_i+Δ_i)−F(θ_i)]/Δ_i`. By (5), Taylor's theorem and Σv_i Δ_i≤2πp, one has
+
+    D' ≤ −γ A+γ π p ||F''||∞ ≤ −(γ/2) A + (γ/2)π² p² C₃,
+    E(T) ≤ 2 D(0)/(γ T)+π² p² C₃ .                                                (6)
+
+The last step uses monotonicity of E and E≤A. Thus (6) does not assume uniformly regular spacing; ill-conditioned initial gaps incur the indicated actual entropy cost. It is conditional on no artificial resetting of the physical origin within a step. For a smooth positive circle density evolving by the same smooth mean field continuity equation, the continuum analogue is exact: the density is pushed forward by the smooth characteristic circle diffeomorphism on finite intervals, and differentiation along it gives `d Ent(µ|uniform)/dt=−γ∫F' dµ=−γ A`. Hence E(T)≤Ent(µ₀|uniform)/(γT), without a discretization floor. This is a law-level model, not an entropy hypothesis on the atomic native spectrum.
+
+For the unramified native conclusion, main’s [BGS-FM-008, *Algebraic spectral simplicity of the frozen propagator away from 7*](https://github.com/ChurilovMaksim/BGS/blob/fd8671b0ac0ce5bf057b6aa3c887b1f2d1163c5e/mathematics/fixed-map/frozen_algebraic_spectral_simplicity.md), SHA `326a42c03a0a9f11b59e4b92c0fcc2d30fcf8c7dfbb3f597878f50c944db5640`, §“Theorem and precise limits”, item 1 explicitly gives simplicity of *every nonzero integer power* of U_N(t) when 7∤N and t is nonzero real algebraic. Apply at t=10^(−80)N to give p=1/N even for a dimension-dependent nonzero input power. This supplies no rate and no spectral-gap lower bound. On the other hand, for literal U_N itself at **all** odd dimensions, BGS-TRACE-113 `fixed_kick_uniform_trace_bound.md` gives `|Tr U_N^l|≤C b^l`, all sufficiently large odd N. In the positive Fejér kernel of order J≈c log N with peak J at an atom, positivity gives `p J≤1+2Σ_(1≤l<J)|m_l|≤1+O(b^J/N)`. Choose c log b<1. Hence p=O(1/log N), as required for the native range following (3). This uses no unproved simplicity or local law. Different zero-energy limits can have wholly different microscopic spacings: for N divisible by q>k, a q-clock each repeated N/q times has exactly zero E. The claim is explicit finite-harmonic equilibration under the specified perturbative dynamics, not a microscopic sine-law assertion for it or for the unchanged native matrix.
+
+
+---
+
+**Study 25 · true-cold-replica-threshold**
+
+# A genuine cold environment with an atomless posterior for the shared tag, and the sharp number of probes needed to read a window
+
+Two genuine independent opening spectra determine the arbitrary cold environment **in distribution** (the two-row triple-return theorem); measuring two attenuation levels at one port can calibrate a whole marked field. Can the true integer multiplicities or the nonvacuum escaped Hilbert tag of one realization be read *pathwise* from any fixed finite number of such probes? In general, no. We give deterministic finite unitary input arrays with no loss of limiting mean density, uniformly bounded block counts, and a stationary nonvacuum cold limit in which even the complete calibrated fields leave the tag's conditional law atomless. For reading many integer multiplicities there is an exactly solvable sharp replica threshold. This concerns arbitrary prescribed unitary arrays, not the specific native propagator or the Sine target.
+
+## The arrays and the observable experiment
+
+Use the unwrapped radian coordinate of circumference $2\pi N$. Take $L=2^d+1$, $N=3L$ (thus odd). Place two sites in each length-$6\pi$ block, at $6\pi j$ and $6\pi j+2\pi$. Give them respective multiplicities $(2,1)$ for bit $+$ and $(1,2)$ for bit $-$. This supplies exactly $N$ labels, realized as a diagonal unitary. Choose cyclic binary de Bruijn words of order $d$ and insert one additional prescribed symbol to reach length $L$. For completeness the order-$d$ words are edges in the balanced, connected directed graph of $(d-1)$-words, prefix to suffix; an Euler tour reads each such word once. Inserting one symbol changes frequencies of fixed-length windows by $O_h(2^{-d})$ (and the length normalizer by the same order). A common uniform origin thus yields in the limit a uniform block phase $V\bmod 6\pi$ independent of fair iid block bits. The two gap lengths $2\pi,4\pi$ distinguish the ordered sites pathwise from the support itself. Conditional on $V$ write the ordered sites $x_j=V+6\pi j$, $y_j=x_j+2\pi$, for $j\in\mathbb Z$. The intensity, with multiplicity, is $1/(2\pi)$.
+
+Let $k\ge1$ independent complex Haar openings of the same matrix be made at the shared origin. At a site of multiplicity $m$ its unnormalized weight in row $i$ is $G_{i,t}\sim\Gamma(m,1)$, mutually independent conditional on the sites and bits. In this example the whole limiting calibrated row $H_i$ is a measurable function of **just** the visible residue array $G_i$ and $V$; there is no further boundary scalar carrying a code for the bits. To see the point, put $\mu=3/2$. Exactly in the limit,
+\[
+ H_i(z)=H_*(z)+2i\sum_{j\in\mathbb Z}\left[
+        \frac{G_{i,x_j}-\mu}{z-x_j}+\frac{G_{i,y_j}-\mu}{z-y_j}\right],
+ \qquad H_*(z)=\frac i2\left[\cot\frac{z-V}{6}+\cot\frac{z-V-2\pi}{6}\right].
+ \tag{1}
+\]
+Sum symmetrically in whole blocks. To check this from the finite arrays, the unfolded normalized angular kernel is $K_N(w)=(i/N)\cot(w/(2N))$. In each row the entire unnormalized sum $\sum G_{i,t}K_N(z-t)$ is divided by $\sum G_{i,t}/N\to1$ in probability. The uniform baseline $\mu$ on both period-$6\pi$ lattices sums *exactly* to $H_*$ by the finite cotangent sum. Subtract the baseline and split $G-\mu=(G-m)+(m-\mu)$. The random centered tail outside circular block distance $R$ has conditional variance $O(\sum_{j>R}j^{-2})=O(1/R)$ uniformly in $N$, using $m\le2$ and $|K_N(z-t)|\le C/(1+|j|)$ for distant blocks indexed by their signed circular representatives. The two deterministic coefficients $m-\mu$ in a block are opposite. Their paired tail is therefore $O(\sum_{j>R} j^{-2})$ by the derivative bound on $K_N$, including the antipodal region (choose a whole-block lift, shifting by one full circumference costs zero). The bounds are uniform on fixed compact subsets of the upper half-plane; Cauchy's integral formula on slightly larger sets controls the centered supremum in mean square. Convergence of any fixed finite block window, then $R\to\infty$, proves (1) jointly for any fixed row count and any subsequence of the chosen dimensions. The infinite centered sum converges conditionally in mean square and almost surely at each argument, with meromorphic continuation across finite off-site intervals by summable derivative tails. These arguments avoid conditioning on a hypothetical independent escaped constant.
+
+Conversely, calibrated $H_i$ exhibits the full site set as its boundary poles and returns $G_{i,t}$ by its residues $2iG_{i,t}$. Hence observing $k$ calibrated fields is exactly equivalent, up to null events in the limit experiment, to observing $V$ and the $k$ arrays of independent Gamma marks with the indicated hidden common bits. For $k\ge2$ the phase-free interior zeros of the $k$ actual openings are equivalent here too: the two-row triple-return theorem calibrates the first two (or any other jointly rooted pair) and the site set, and evaluating each remaining row's normalized Blaschke function at one recovered site calibrates its phase. The observation of the original closed boundary eigenvalues or finite compression boundary multiplicities is **not** permitted; those could reveal the hidden bits directly. The equivalence is a result after the genuine local cold limit, not a simultaneous limit in $k,N$.
+
+## Exact decoding risk and its threshold
+
+At one block the log likelihood ratio of bit $+$ against $-$ given $k$ rows is
+\[
+         D_k=\sum_{i=1}^k(\log G_{i,x}-\log G_{i,y});
+ \qquad \Pr(+\mid\mathcal H_k)=(1+e^{-D_k})^{-1}.
+ \tag{2}
+\]
+Indeed $\Gamma(2,1)$ density is $u e^{-u}$, and $\Gamma(1,1)$ density is $e^{-u}$. Even given the fields on the **entire real line** the posterior bits are independent across blocks, conditionally on the observations, with probabilities in $(0,1)$.
+
+Write $p_k$ for the unconditional one-block MAP error, $\rho=\pi/4$, $v=\pi^2-8$ and $\lambda=\log(4/\pi)>0$. Then
+\[
+ p_k=\frac{\rho^k}{4\pi}\int_{\mathbb R}
+      \frac{[(1+4s^2)/\cosh(\pi s)]^k}{s^2+1/4}\,ds
+ \sim \frac{2}{\sqrt{2\pi v k}}\,\rho^k .
+ \tag{3}
+\]
+In particular $p_1=1/4$. For the proof, the geometric-mean density of the two one-row hypotheses integrates to $\Gamma(3/2)^2=\rho$, and after normalization both coordinates have independent $\Gamma(3/2,1)$ laws. Under this tilted law the characteristic function of the single-row log ratio is
+\[
+ \phi(s)=|\Gamma(3/2+is)/\Gamma(3/2)|^2=(1+4s^2)/\cosh(\pi s).
+\]
+The last identity is Euler's reflection formula at $1/2+is$ and the gamma recurrence. The smaller of the two likelihoods equals their geometric mean times $e^{-|D_k|/2}$. Fourier inversion of $e^{-|d|/2}$ yields (3). Since the tilted log ratio has a continuous positive density, $|\phi(s)|<1$ off zero; its tails decay exponentially. Near zero $\phi(s)=1-vs^2/2+O(s^4)$. Dominated Gaussian scaling for $s=O(k^{-1/2})$, and exponentially small tails beyond any fixed neighborhood, give the stated prefactor. For one row, $\Pr(\Gamma(2,1)<\Gamma(1,1))=\mathbb E e^{-\Gamma(2,1)}=1/4$ independently.
+
+For any $M$ prescribed distinct whole blocks (their indices may depend on $V$, not the marks), the optimal probability of exact simultaneous decoding is **exactly** $(1-p_k)^M$: the posterior maximum factors and its expectation factors across blocks. Let $M\to\infty$. Below or above the threshold according as $k\lambda-\log M+\tfrac12\log\log M\to-\infty$ or $+\infty$, the success probability tends to zero or one, respectively. If this centered quantity tends to finite $b$ along an integer subsequence, success tends to
+\[
+      \exp\!\left[-\frac{2\sqrt\lambda}{\sqrt{2\pi v}}e^{-b}\right].
+\]
+This is an exact simultaneous-reading threshold for the specified cold model, not an obstruction to recovery of its *law* by two probes.
+
+## Nonvacuum tag: a diffuse posterior even when every marked analytic phase is known
+
+In the standard regularization the unmarked Herglotz field is $H^0(z)=ic+2i\sum_t m_t[(z-t)^{-1}+t/(1+t^2)]$, so $c=\Im H^0(i)$. Take (1) with $G=m$ to obtain, writing $B_j=+1$ for $(2,1)$ and $-1$ otherwise, and $f(t)=t/(1+t^2)$,
+\[
+       c=\Im H_*(i)-\sum_{j\in\mathbb Z} B_j[f(x_j)-f(y_j)] .
+       \tag{4}
+\]
+The sum converges absolutely by block cancellation. For all sufficiently large positive $j$ its coefficients are nonzero, of order $j^{-2}$. For fixed $k$, the independent block observations have positive probability that the posterior parameter (2) belongs to a fixed interval $[a,1-a]$ with $0<a<1/2$. Almost surely infinitely many positive blocks have this property. Conditional on all observations choose a measurable increasing subsequence of those blocks such that the absolute value of each next coefficient is less than one quarter of its predecessor's. This is possible because the coefficients tend to zero through nonzero values. The absolute tail after each chosen coefficient is then at most one third of it. Conditional additionally on every unselected bit, each value of the remaining series therefore has at most one sequence of chosen signs, by the first differing term. That sequence has conditional probability at most $\lim_n(1-a)^n=0$, since the posterior remains a product even after this observation-dependent choice of *indices*. Conditioning down gives a nonatomic conditional distribution of $c$ given the full calibrated fields. Consequently no measurable pathwise tag decoder can be correct with positive probability. The distinction between joint-law identifiability and realization-wise recovery is thus strict on a genuine, full-intensity, nonempty stationary cold example, not merely on vacuum.
+
+
+---
+
+**Study 26 · one-port-full-law-fourier**
+
+# A single full passive spectrum law determines every finite projective closed spectral law: exact representation-theoretic inverse
+
+This is a distributional, not pathwise, theorem. It complements the two-port exact sample reconstruction of the current companion, and TRACE2036's earlier weak-local recognition of Sine by a single open spectrum. At any finite \(N\ge2\), for an arbitrary closed spectral distribution with one uniform common rotation (or an arbitrary deterministic spectrum modulo rotation), the probability law of **one true complete rank-one compression spectrum with a genuine independent Haar port** determines the entire original closed spectral law modulo common rotation. No separation, simplicity, or conditioning of individual cofactor roots is required. More generally the exact observable and invisible irreducible character modes for a non-rotational conjugacy law are classified. We prove an exact \(L^2\) inverse spectrum under finite Haar comparison and a uniform bound in balanced sublinear degrees. This is not an inverse assertion from merely weak local convergence of strictly interior zeros.
+
+## 1. Observable phase integration and the exact scalar multiplier
+
+Let \(U\in U(N)\), let \(Q_v\) be the complete monic characteristic polynomial of the genuine compression to \(v^\perp\), including any zero or dark eigenvalues, and \(Q^*\) its degree-\((N-1)\) reversal. With \(p=P(0)\), TRACE2036 gives \(P=zQ+pQ^*\). For any phase \(a\in\mathbb T\) define the actual rank-one reflector \(R_v(a)=I+(a-1)vv^*\). Its left multiplication of \(U\) preserves the compression and replaces the determinant by \(a\det U\). Consequently all polynomials
+\[
+       P_b=zQ+bQ^*,\qquad |b|=1,
+\tag{1}
+\]
+are genuine closed polynomials of that actual one-port phase orbit. This statement remains true at dark or repeated eigenvalues and does not rely on inverting an arbitrary nonunitary input. For an irreducible unitary representation \(\rho_\lambda\) of \(U(N)\), signature \(\lambda_1\ge\cdots\ge\lambda_N\) integral, its character \(\chi_\lambda\) and dimension \(d_\lambda\), form the measurable bounded function
+\[
+       F_\lambda(Q)=\int_{\mathbb T}
+          \chi_\lambda(\operatorname{roots}(zQ+bQ^*))\,db .
+\tag{2}
+\]
+The integrand is the character of a diagonal unitary with those unordered eigenvalues. Phase integration is not a phase-annealing claim about the original source; it defines an observable of the single realized open spectrum.
+
+For the subgroup \(H=\{\operatorname{diag}(a,1,\dots,1):|a|=1\}\) let \(E_\lambda=\int_H\rho_\lambda(h)\,dh\), the orthogonal projection onto its invariant space. The Haar-random unit vector \(v\) is the conjugation of the first basis vector by a Haar unitary. By (1), Schur's lemma and normalization,
+\[
+ \mathbb E_v F_\lambda(Q_v)
+ =\operatorname{Tr}\left(\mathbb E_g[\rho_\lambda(g)E_\lambda\rho_\lambda(g)^*]\rho_\lambda(U)\right)
+ =a_\lambda\chi_\lambda(U),\quad
+ a_\lambda=\frac{\dim V_\lambda^H}{d_\lambda}.
+\tag{3}
+\]
+This is exact for every prescribed \(U\), not only after averaging it over Haar. No independence of different spectral weights beyond the actual Haar direction is stipulated.
+
+## 2. Observable modes and the classification of the kernel
+
+By the ordinary type-A interlacing branching identity,
+\[
+ \chi_\lambda(z_1,\ldots,z_{N-1},a)
+   =\sum_{\lambda_1\ge\mu_1\ge\lambda_2\ge\cdots\ge\mu_{N-1}\ge\lambda_N}
+      \chi_\mu(z_1,\ldots,z_{N-1})a^{|\lambda|-|\mu|}.
+\tag{4}
+\]
+Here \(|\lambda|=\sum_j\lambda_j\) is the signed sum, including negative entries; the formula for integer signatures follows by determinant twist from the ordinary Schur branching identity. See Borodin–Olshanski, *The boundary of the Gelfand–Tsetlin graph: a new approach*, Adv. Math. 230 (2012), 1738–1779, §2.3 finite branching rule (preprint https://bibos.math.uni-bielefeld.de/preprints/11-10-391.pdf). Thus
+\[
+      d_\lambda a_\lambda=
+            \sum_{\mu\prec\lambda,\,|\mu|=|\lambda|}d_\mu.
+\tag{5}
+\]
+The integer sums \(|\mu|\) run through every integer in \([|\lambda|-\lambda_1,|\lambda|-\lambda_N]\): the intervals for the entries of \(\mu\) are independent, and their sumset is the full integer interval; the descending order is automatic from interlacing. Since each dimension is positive, \(a_\lambda>0\) **if and only if** \(\lambda_1\ge0\ge\lambda_N\). In particular all characters with zero central charge \(|\lambda|=0\) have a strictly positive multiplier. This proves identifiability of the projective class law: central characters linearly span the symmetric Laurent polynomials by the irreducible character basis, which are uniformly dense in continuous class functions by Stone–Weierstrass. Averaging over common rotation retains precisely the characters with zero central sum. A closed rotation-invariant class law is therefore determined by its \(F_\lambda\) expectations divided by \(a_\lambda\). This is compatible with an individual complete compression not determining the original relative gaps; it uses the full observable probability law.
+
+For a general central probability law, its observed open law depends exactly on the observable character modes. To verify the converse kernel assertion, let \(U\) be Haar with a fixed vector \(e_1\) and \(Q\) its compression spectrum. The phase \(p=P(0)\) is conditionally uniform given \(Q\): left multiplication by \(R_{e_1}(a)\) preserves Haar and \(Q\), and hence all nonconstant conditional phase Fourier coefficients vanish. By (1) the conditional expectation of the closed character given \(Q\) is exactly \(F_\lambda\). If \(a_\lambda=0\), \(E_\lambda=0\) and the phase integral vanishes identically on every actual \(Q\). For any continuous function \(g(Q)\), averaging \(g(Q_v(U))\) over the independent port gives a continuous class function \(G(U)\). Its Haar inner product with \(\chi_\lambda\) is zero for invisible modes, by the conditional Haar identity and conjugation invariance. To upgrade this to arbitrary singular source laws, use a central heat or other positive central approximate identity on \(U(N)\); smooth \(G\) uniformly by convolution and its Fourier series converges uniformly after a fixed positive time (or use finite character polynomial approximate identities from Peter–Weyl). Convolution leaves the zero coefficients zero. Thus \(G\) can be uniformly approximated by finite sums of observable characters. Equality of all observable character integrals implies equality of open laws, by testing all continuous \(g\) on the compact space of complete eigenvalue multisets in the closed disk. The invisible set is exactly the signatures lying entirely strictly above or entirely strictly below zero. For example Haar densities \(1\pm \epsilon\Re\det U\) (\(0<\epsilon<1\)) are positive distinct central laws with identical complete compression spectra, and projectively identical closed laws.
+
+## 3. Exact singular values and stable sublinear degree comparison
+
+With Haar reference \(U\) and the fixed port above, define \(T f=\mathbb E[f(U)\mid Q]\) on the central \(L^2(U(N),dU)\) space. By (2), \(T\chi_\lambda=F_\lambda\). Matrix-coefficient orthogonality (or (3) and conjugation invariance) gives
+\[
+       \langle F_\lambda,F_\nu\rangle_{L^2(Q)}
+             =\delta_{\lambda\nu}a_\lambda .
+\tag{6}
+\]
+Indeed \(\langle Tf,Tg\rangle=\langle f,Tg\rangle\), and averaging the port before computing the central inner product replaces \(T\chi_\nu\) by \(a_\nu\chi_\nu(U)\). Thus \(T^*T\) is diagonal in this complete orthonormal central character basis, with eigenvalues \(a_\lambda\); the exact nonzero singular values are \(\sqrt{a_\lambda}\). For a finite character combination \(f=\sum c_\lambda\chi_\lambda\) of observable modes, the unbiased single-open-spectrum estimator
+\[
+                 \widehat f(Q)=\sum_\lambda c_\lambda F_\lambda(Q)/a_\lambda
+\tag{7}
+\]
+has conditional expected value \(f(U)\) for every \(U\), and Haar-reference squared norm \(\sum_\lambda |c_\lambda|^2/a_\lambda\). No other square-integrable function of \(Q\) unbiased against every closed conjugacy class has a smaller Haar norm: its inner product against \(F_\lambda\) must equal \(c_\lambda\) (with the same convention for the complex inner product), so its projection onto the span of the orthogonal functions (6) is (7). This is a minimum reference variance, not a uniform-in-source variance bound.
+
+For any zero-central-charge signature let \(k=\sum_{\lambda_j>0}\lambda_j=-\sum_{\lambda_j<0}\lambda_j\). The representation is a subrepresentation of \((\mathbb C^N)^{\otimes k}\otimes (\overline{\mathbb C^N})^{\otimes k}\): choose the positive and negative Schur components and their tensor highest-weight vector, which yields the stated highest weight (zeros in between allowed). All its torus weights have total absolute coordinate magnitude at most \(2k\) by the displayed tensor, and their multiplicities are permutation invariant by Weyl symmetry. Under the dimension-normalized weight law, the fraction with last coordinate nonzero is at most \(\mathbb E[\#\{j:w_j\ne0\}]/N\le2k/N\). This proves
+\[
+                  a_\lambda\ge 1-2k/N.
+\tag{8}
+\]
+Therefore for every fixed \(0<\alpha<1/2\), (7) for any combination with \(k\le\alpha N\) costs at most \((1-2\alpha)^{-1}\) its closed Haar-reference \(L^2\) norm squared. The operator bound is nonasymptotic, uniform over the entire indicated band, and applies to moving combinations and arbitrarily high dimensions. For \(k=o(N)\) there is no asymptotic reference \(L^2\) loss. It does not by itself control the band \(m/N\in[1.25,1.75]\) of the native canonical variance: extending (8) or exploiting its actual character support remains a separate problem. Nor is the convergence of these finite full-spectrum statistics on the native matrix supplied by a local zero-process hypothesis. The exact finite injectivity supplies a new representation-theoretic route for passive spectral inverse problems, not the desired cold Sine law itself.
+
+
+---
+
+**Study 27 · static-echo-intrinsic-origin**
+
+# At the direct microscopic Dyson strength a single static time-coboundary is locally invisible out to almost square-root time lags
+
+For **every** prescribed unitary U=U_N, choose one independent Haar orientation G=V Q V* of a **fixed deterministic Hermitian** Q=Q*, ||Q||op≤C (no sign symmetry of its spectrum is needed), or one normalized GUE. Use one and the same G for the entire sweep |h|≤a. Consider the actual closed matrix Z_h=exp(ih(G−U^k G U^(−k)))U. Let k=k_N≥1 and suppose that
+
+    ka→0,                   k a² sqrt(N) log(2N)→0.                             (1)
+
+There is a deterministic orientation-preserving calibration f_h of the angular circle for each h with f₀=id,
+
+    ||f_h−id||∞≤Ck h²,       Lip(f_h−id)≤C k² h²                                (2)
+
+(using lifts), for which the following holds for any fixed finite list of bounded unfolded intervals. Draw **one** uniform origin θ. With probability tending to one over θ,G, simultaneously for *all* |h|≤a the raw interval counts of U at θ and those of Z_h at f_h(θ) agree exactly. If desired the output origins of the comparison can be made *exactly uniform* and independent of G at every h, still with agreement of all counts for the entire sweep off one o(1) event. Every one spectrum has only one common origin, never an independent origin per point. We do not promise the same **numerical** origin at input and output, or closeness of their actual individual microscopic phase locations. The source-independent result needs no short-trace bound, density, simplicity, or uniform integrability. Its finite-list count-law conclusion is uniform over all prescribed U.
+
+At the true direct rotor strength h≈N^(−1/2), condition (1) permits **every k=o(sqrt(N)/log N)**. In particular every physical all-odd BGS U_N has this unconditional stability against the single correlated difference. Direct semicircle rotation at that strength instead implements positive microscopic Dyson time by `680807fb`. The no-calibration native theorem `510a70ba` treats the stronger same-numerical-origin conclusion but only logarithmically growing lags via true short-trace control. Neither law is evaluated by this stability theorem; weak Sine₂, count-UI and signed compensation stay open. The proof uses the *exact* nonlinear conditional Cayley mean and both endpoint cancellations, not a fourth-order operator remainder.
+
+## 1. Uniform analytic two-endpoint cancellation
+
+In the notation of `510a70ba` §2 put X=k⁻¹Σ_(j<k,j≥0) U^j G U^(−j) and D=G−U^k G U^(−k). Then ||X||≤||G||, ||D||≤2||G||, and the spectrum of Z_h is exactly that of W_h U with
+
+    W_h=e^(−i x X)e^(i y D)e^(i(x X−y D)),       x=kh, y=h.
+
+For bounded G fix a small absolute polydisc in x,y (depending on its norm bound) on which W_h+I is invertible. Define the Cayley field A_h=−i(W_h−I)(W_h+I)⁻¹, Hermitian for real h. If x=0 **or** y=0 then W=I. Therefore exactly A_h=x y K(x,y,X,D), where K and its first derivatives in x,y and first Fréchet derivatives in X,D of all those quantities are uniformly bounded on a smaller closed polydisc. Dimension-free justification: exponential power series and the Neumann inverse series converge absolutely with their needed derivatives in the Banach algebra op norm when ||X||,||D||≤C; divide by xy after deleting the absent zero-exponent coefficient rows/columns. Telescoping one matrix factor with a Hilbert–Schmidt increment bounds the corresponding output in HS, using `||P H Q||HS≤||P||op ||Q||op ||H||HS`; the same series majorants apply. Consequently A_h is O(kh²) in op, is Ckh²-Lipschitz in X,D, and ∂_h A_h is Ck|h|-Lipschitz in X,D in either metric. No one term with derivative of an exponential is estimated without the two cancellations. These estimates hold uniformly for |h|≤a under (1).
+
+For the GUE case replace G in defining the calibration by its spectral clipping to the ball {||G||op≤C₀}, for a fixed sufficiently large constant C₀. This projection is nonexpansive in real HS geometry (unitarily invariant projection onto a closed convex set), conjugation-equivariant, and agrees with the actual GUE except probability O(exp(−cN)) by the ordinary Gaussian sphere-net bound. Therefore on one event it gives the same physical family at all h, without requiring the untruncated Cayley mean to exist. For both ensembles write M_h(U)=E A_h. The two linear maps G↦(X,D) have HS Lipschitz constants at most 1 and 2. Frobenius concentration/Poincaré of a bounded Haar orbit (Meckes and Meckes, [*Spectral measures of powers of random matrices*, Theorem 15](https://arxiv.org/abs/1210.2681), applied separately to real/imaginary parts after the Lipschitz map V↦VQV*) or the ordinary Euclidean normalized Gaussian Poincaré bound on the clipped functional gives
+
+    max_(i,j) Var((∂_h A_h)_ij) ≤ C k² h²/N                                     (3)
+
+in any deterministic basis. The variance concerns the full field, not independent entries. Differentiation commutes with the expectation by the uniform polydisc bounds.
+
+## 2. An intrinsic smooth-enough change of origin for arbitrary inputs
+
+The equivariance of M_h(U) under simultaneous unitary conjugation shows it is scalar on each eigenspace and diagonal in any eigenbasis U_jj=e^(iθ_j); let its entries be d_j(h). For two diagonal U,U', telescoping the unitary powers in X,D gives op variation ≤Ck||U−U'||op of each input to K, uniformly for the clipped/bounded G. The Lipschitz result of §1 yields `||M_h(U)−M_h(U')||op≤C k² h² ||U−U'||op`. Interchange the diagonal angles θ_i,θ_j by a permutation to obtain |d_i−d_j|≤C k² h² |e^(iθ_i)−e^(iθ_j)|. This avoids any assumption of an eigenangle separation or a smooth interpolation of divided spectral differences.
+
+Add to each θ_j the displacement 2 arctan d_j and linearly interpolate the *displacement* on every intervening circular gap, including the wrap gap; take the constant interpolation for a single site. This constructs f_h, yields (2), and C(M_h)U has exactly the angles f_h(θ_j) for C(M)=(I+iM)(I−iM)⁻¹. The derivatives of the lift lie in [1−η,1+η] with η=Ck²a²→0. Thus the image of normalized Lebesgue measure is not presumed equal to itself, but its density is everywhere a.e. ≤1/(1−η). The construction is deterministic given U and continuous in h.
+
+## 3. Exact conditional boundary comparison with a moving diagonal background
+
+Fix a boundary angle β not at an angle of C(M_h)U. At fixed h, take A=M_h+r(A_h−M_h), 0≤r≤1. Multiplying the characteristic matrix of C(A)U by I−iA gives `(ζ−U)−iA(ζ+U)` at ζ=e^(iβ). Factoring out the commuting diagonal background yields the Hermitian real diagonal
+
+    T_h=i(ζ+U)[(ζ−U)−i M_h(ζ+U)]⁻¹.
+
+Its jth absolute entry is at most 2/|ζ−e^(if_h(θ_j))| since the denominator is (1−id_j)(ζ−C(d_j)e^(iθ_j)). Its reality follows by dividing the scalar numerator and denominator by 2i exp(i(β+θ_j)/2), or by continuity from `cot((β−θ_j)/2)/(1−d_j cot((β−θ_j)/2))`. There is no singularity at the *old* point if the new denominator is nonzero. As in `510a70ba` §1 (cyclic permutation of |T|^(1/2), sign(T), and matrix factors), `|| |T_h|^(1/2)(A_h−M_h)|T_h|^(1/2) ||op<1` prevents any crossing of this boundary throughout 0≤r≤1, including on kernels of T_h.
+
+Take β=f_h(θ+2πu/N) at a deterministic bounded unfolded endpoint u=u_N and uniform θ. By (2), for all h simultaneously |T_(h,j)|≤C Q_j, with Q_j=1/dist_circle(θ+2πu/N,θ_j). The two arc lengths defining circular distance are EACH preserved up to factors 1±η. Q is independent of the frame. For every deterministic input, ΣQ_j=O_P(N log(2N)) by the 1/t marginal tail, truncation at N² and union bound, exactly as for cot in `510a70ba` §1. Conditional on θ, in the chosen U eigenbasis write E_h=A_h−M_h. Then
+
+    E_G sup_(|h|≤a) ||Q^(1/2) E_h Q^(1/2)||HS
+    ≤∫_(−a)^a [Σ_ij Q_i Q_j Var((∂_h A_h)_ij)]^(1/2)dh
+    ≤ C k a² (ΣQ_j)/sqrt(N).                                                       (4)
+
+Fundamental theorem of calculus uses E₀=0; Cauchy and (3) bound the HS norm inside the integral. The random upper bound in (4) tends to zero **in probability** by (1); conditional Markov truncated at probability one gives the corresponding joint assertion, with no nonexistent expectation of an untruncated inverse distance. Since left/right multiplication by the diagonal contractions sqrt(|T|/(C Q)) cannot increase HS norm, one obtains the strict no-crossing certificate simultaneously in all h for any fixed number of endpoints. No uncountable probability union or eigenvalue matching through collisions is needed.
+
+At transformed endpoints the baseline C(M_h)U counts coincide exactly with the corresponding old counts. An ordinary fixed unfolded endpoint at the output is f_h(θ)+2πu/N rather than f_h(θ+2πu/N). Use the two latter transformed endpoints at `u±α_N`, with α_N=2(1+max|u|)η. The Lipschitz displacement in (2) puts the former between them for every h. The expected number of old points in each original endpoint shell is exactly 2α_N by the one uniform origin. With probability 1−O(α_N) all shells are vacant. Apply the preceding no-crossing simultaneously to all these endpoints, including the shells as intervals; then the actual output counts in every listed fixed interval equal the original ones for all h. The proof compares each fixed h through its own straight Cayley homotopy; it does not pretend the curved output boundaries are constant as h varies.
+
+Finally draw an additional single Bernoulli event with success probability 1−η independent of θ,G. On success set Y_h=f_h(θ) for all h. On failure let Y_h have the residual probability `[Leb−(1−η)(f_h)_*Leb]/η` for each h, for example via its left-quantile function of the same additional uniform variable. This is a genuine probability by §2 and gives exact uniform marginals, independent of the rotor, at all h; at η=0 no correction is needed. The success event is common, so simultaneous count agreement loses at most η, not a discretization-dependent union bound. This proves the claimed finite-list common-origin distributional stability. It neither supplies TV of the unrounded continuous point process nor a count-moment bound for spectra with rare heavy clusters.
+
+## 4. Why the same numerical origin can genuinely fail
+
+At the single strength h=N^(−1/2), choose normalized GUE, or bounded semicircle Haar rotors with γ_N=N Tr Q²/(N²−1)→1. There exist deterministic input spectra for which the probability that the *same numerical uniform origin* sees **different** counts in one fixed microscopic interval for the original spectrum and its one static time-coboundary kick remains bounded below by an absolute positive constant. The spectra still have the same possible weak common-origin limits by the calibrated theorem. This counterexample is not the literal BGS family.
+
+Take n=floor(N/2), add N−n copies of angle 0 to a full n-clock. The first normalized moment is m₁=(N−n)/N→1/2. At k=1, uniformly in the input eigenangle θ_j the background angle f_h(θ_j) from §2 is
+
+    f_h(θ_j)=θ_j + h² γ_N Im(e^(iθ_j) conjugate(m₁)) + O(h³) .
+
+Indeed W_h=I−h²[F,B]/2+O(h³), its Cayley field is i h²[F,B]/4+O(h³), and the physical expansion (4) of `009dbf23` fixes the sign and factor of 2. Bounded Q gives a uniform remainder; for GUE use its equivariant convex norm clipping as in §1, noting that the polynomial second moments differ from the true GUE ones by O(exp(−cN)) by the norm tail and Cauchy–Schwarz. This is a fixed k and the exponential-derivative moment bounds are dimension uniform. For every clock tooth θ_j∈[π/3,2π/3] its displacement therefore lies between 0.35/N and 0.7/N for all sufficiently large N. All angles move by at most 0.7/N, far less than the clock spacing 2π/n≈4π/N. Original interval length in radians is 1/(20N), i.e. fixed unfolded length 1/(40π). If the uniform origin lies in `(θ_j−1/(20N),θ_j)` then that old tooth belongs to the interval and no shifted clock tooth does; the multiple site is far away before and after the shift. These old-origin intervals are disjoint and there are asymptotic to n/6 of them, so the probability is asymptotic to 1/(480π).
+
+Finally for this **single** h the actual count agrees with the deterministic shifted-background count at the *same numerical uniform origin* off an o(1) event. Indeed at each ordinary boundary β use the §3 moving-background Cayley certificate with Q_j=1/dist(β,f_h(θ_j)); since the deterministic background is fixed and β uniform, its sum is O_P(N log N). The variance bound integrated in h (or §1 Lipschitz bound and direct Poincaré) gives each centered A_h entry O(h²/√N) in RMS, and hence the weighted HS norm O_P(h²√N log N)=o_P(1). The distortion argument is not needed for this fixed-h actual-to-background link. The lower bound survives. This illustrates both why a calibrated coupling can be strong and why it must not be reported as a general same-origin physical identity.
+
+
+---
+
+**Study 28 · opposite-overbooking**
+
+# The genuine opposite-sign pinned sum: complete overbooked mutual flights at logarithmic length
+
+**Original observable.** Let \(X,Y\) be the actual primitive bare labels at the same native clock with coefficients \(\beta_m(X)\overline{\beta_m(Y)}\), as in 97add2b9. Take the original oriented, half-open, all-relative register of positive maximal zero-carry intervals in \(X-L^bY\) (the same convention as 31188025); a full zero circle does not count. Define \(\mathcal O_D(X,Y)\) to report **every pair of distinct-offset flags whose source calendars share at least \(D\) consecutive edges, or whose target calendars share at least \(D\) consecutive edges**. Keep the two original *complete* start/length/lag labels and the shore of the overlap, with a fixed set convention for duplicates. Thus neither the starts nor the ends of the reported flags need agree, and all choices of relative dates are admitted. Define the combined list
+\[
+       \mathcal B_D=(\mathcal R_D(X,X),\,\mathcal R_D(Y,Y),\,\mathcal O_D(X,Y)).
+\]
+There are fixed constants \(C,c>0\) such that at literal \(\tau=10^{-80}\), \(N=41^n\), \(5N/4\le m\le7N/4\), \(C\log(2m)\le D\le m/4\), for every bounded \(|B|\le1\) vanishing on three empty lists and every pair of original characters,
+\[
+ \left|\sum_{X,Y\ {\rm primitive}}\beta_m(X)\overline{\beta_m(Y)}\,
+          \xi(X)\eta(Y)\,B(\mathcal B_D)\right|\ \le C e^{-cD}.                  \tag{1}
+\]
+For \(D\asymp m\) this is exponential, before the clock sum. At \(D\ge C_M\log(2m)\) it is \(O_M(N^{-M})\), also for native distinct-geometric and rooted/all-reroot nonradical pairs by §4. In particular the unweighted cold signed sum can require **simultaneously** that both individual orbits are self-avoiding at that threshold and that no two distinct mutual alignments share that many consecutive dates on either shore. Any surviving collection of mutual long flights is therefore an *approximately disjoint partial matching*: the claim is a bound on each overlapping consecutive interval and does not say that the total number of short overlap dates is small. Completely isolated mutual flags can survive and are **not reported in** \(\mathcal O_D\), even if another distant overbooking is present. The theorem does not allow an arbitrary additional mark reading isolated mutual flags, their absence in the actual no-cross sector, or the value of the remaining canonical \(J_2\). The opposite-sign neutral doubleton from c1fa9edf has not been suppressed by itself.
+
+The new step after the logarithmic self-sieve is to force three-site support in the nonlinear inversion. This is native *opposite-sign* two-shore cancellation even with arbitrarily many genuine overbookings. A true class of signed pins is removed, not inferred from the fact that its pairs lie inside a self-recurrent shore with small signed sum.
+
+## 1. Synchronized triples on three sparse CRT calendars
+
+Use the independently derived two-calendar argument of bd5f0b3a (geometry/native_logarithmic_full_self_register_CRT_sparse_conflict_sieve.md), with the affine-corner/vertex framework of 97add2b9 and 12f5dbf2. On each circle take the merged date vertices from the three ordinary grids of spacings \(q\Delta,(q+1)\Delta,(2q+1)\Delta\), \(q=\lceil 8d/\Delta\rceil\), \(\Delta=\lfloor\epsilon d\rfloor\), small fixed \(\epsilon>0\). Include all starts with forward buffer \(0,\ldots,\Delta\). The three moduli \(q,q+1,2q+1\) are pairwise coprime. On a consecutive source interval, after splitting at the source and two target wrap seams and dropping their \(O(d)\) end collars, the two ordinary lifted lags \(b',c'\) are fixed. Choose \(i/\Delta\equiv0\bmod q\), \(i/\Delta\equiv-\lfloor b'/\Delta\rfloor\bmod(q+1)\), \(i/\Delta\equiv-\lfloor c'/\Delta\rfloor\bmod(2q+1)\). Then source \(i\) is a port, and its two **exact** target dates \(i+b',i+c'\) lie in the two allowed target buffers. The possible source ports have step \(q(q+1)(2q+1)\Delta=O_\epsilon(d)\), even though this constant may be large. Thus whenever a common aligned interval has length \(\ge K_\epsilon d\), we may place an entire \(d\)-window simultaneously in three actual buffered ports anywhere in an eligible such interval. A cyclic interval loses only a bounded number of seams on the three circles. The two-calendar conclusion for same-shore pairs continues to hold as well. The three grids can be shared by both physical circles, but vertices on different shores remain different objects even at identical absolute dates. Two same-shore grid vertices conflict if their cyclic distance is \(\le4d\); the conflict graph has absolute degree at most 12, independent of \(\epsilon\) and also at the wrap seam.
+
+In addition to the earlier large-lag same-shore pair probes (and their two-large-lag reconstruction), record simultaneous cross observations of two target intervals against one common source interval, on either taking \(X\) or taking \(Y\) as source, with the following guard: the two target start dates have cyclic distance at least \(20d\). There is no lower distance requirement across distinct physical circles. Each observation consists of its allowed absolute dates and the two genuine centered differences \(w_1,w_2\) of target minus the common source in the chosen oriented squares, each satisfying \(w_\ell,L^d w_\ell\) in its square. Test both reflected square conventions as needed when exchanging source and target; at output stick to the original convention for the original pair flags. Every support triangle for these data consists of three distinct vertices with no internal physical conflict. One may require both individual differences nonzero for the original positive-maximal reports; retain full-zero probes as observational auxiliaries if desired and never promote them to a maximal flag.
+
+## 2. Every true pair of overlapping original raw flags is recovered
+
+If the target lags are well separated and the two original maximal intervals overlap for \(D\ge C K_\epsilon d\) consecutive source dates, choose a synchronized \(d\)-window in the overlap by §1. From each of the two measured lifts propagate *unreduced* \(L\)-powers to either side to recover its **individual** maximal positive-length interval and adjacent failures. Retain the pair only when their original offsets differ and those intervals have at least \(D\) consecutive common dates on the specified shore. This recovers the full labels even if the overlap is a strict subinterval of both flags, or the wrapped intersection of two large arcs has two components. Conversely the checked propagation on the true differences cannot invent a report.
+
+Here is why no short difference of the two target offsets is lost. At source date \(s\) write target dates \(s+b,s+b+g\) with \(0<|g|<20d\) a signed representative. For any common \(D\)-interval, shrink to its central quarter. On this interval, enlarged by shifts of size \(60d\), the two true source-to-target differences have norms \(O(\lambda^{-D/4+O(1)})\) when \(D\ge1000d\) (reduce the exponent to \(1/5\) if necessary). Their difference is the true unwrapped \(g\)-step target self-displacement. Fix \(k=\lceil20d/|g|\rceil\). Along the central subinterval telescope at most \(k+1\le20d+2\) small \(g\)-steps on that *same* target. There are consequently two bona fide, well-separated-target triple runs throughout this interval, with the same source \(X_s\), at the offset pairs
+\[
+             (b,\ b+kg),\qquad (b+g,\ b+(k+1)g).                       \tag{2}
+\]
+Their two target gaps each have size \(k|g|\ge20d\) and at most \(40d\), far below \(m/2\) here. Both extra targets are within the correct centered square on the central interval under either orientation; no independent winding choice is made. Apply §1 separately to (2); the two synchronized triple witnesses need NOT occur at the same source date. Propagate the first target difference of each witness to a common central source date and read the original centered \(X/Y\) differences there. Extend separately to their maximal intervals and test the original required overlap. Conversely, for reconstruction on any chosen vertex subset, run over the two observations, relevant offsets and dates and require the propagated candidates to be in the actual centered squares before any extension; the resulting two genuine original labels, if nonzero with the required overlap, cannot be false. Interchanging \(X,Y\) with the reflected square proves the same statement for target-overlapping flags. For the individual self-registers the original small-lag formula \(v_g(s)=v_{(k+1)g}(s)-v_{kg}(s+g)\) is used, not (2) with an imaginary second orbit.
+
+Thus there is an exact deterministic register decoder \(\mathcal Q(T)\) for any selected subset of date vertices, equalling \(\mathcal B_D\) on the full calendars, which reads solely from complete large-lag original *same-shore* pair observations and *cross-triple* observations supported in \(T\). On deleting a vertex in no such supported edge/triple, the decoded list does not change. This crucial property would fail for a functional observing single isolated opposite-shore pairs as well.
+
+## 3. Vertex inversion has no uncancelled neutral doubletons
+
+Take the entire bounded output table, apply vertex-subset Möbius inversion as in 12f5dbf2 §3, and fix \(S\) of cardinality \(j\). Its difference coefficient has modulus \(\le2^j\) and vanishes unless every vertex of \(S\) occurs in at least one supported same-shore edge or cross triple. The real lifts are not themselves observable arguments of the final \(B\). For each active vertex choose one such supporting face of size two or three. It has no internal conflicts. Mark all \(S\)-vertices iid with probability \(1/2\), and retain marked vertices with no marked conflict neighbor. Any chosen face survives with probability at least \(2^{-3(1+12)}\), by the absolute conflict bound. Some outcome leaves at least \(c_*j\) vertices each with a surviving face. Their union with the other endpoints of those faces is a conflict-free subset with at least \(c_*j\) vertices, all supported internally on same-shore edges or triples. Choose a deterministic largest such subset, ties broken lexicographically. No probability in this argument is applied to native phases.
+
+If at least half the retained vertices belong to supported triangles, take the auxiliary *graph* on the union of those triangles, joining every two vertices of each supporting triple. Its minimum degree is at least two. The edge between the two targets means their coherent **bounded** difference, inferred by subtracting the two source-to-target lifts. Trim a fixed collar \(c_2\) at each end of the observation if desired: positive hyperbolic interpolation makes both primary differences arbitrarily small there, so their difference is centered through the trimmed interval as well. For two incident source-target vertices use their original difference. Source, leaf or target positions lie in their assigned port buffers even for an inferred target-target edge. There is a disjoint family of stars of size at least three covering at least a quarter of this auxiliary graph's vertices. Proof: take a maximal collection of vertex-disjoint length-two stars (one center, two leaves). If the used set \(U\) has at least one quarter of all vertices, it suffices. Otherwise the remaining induced graph has maximum degree one by maximality, and every remaining vertex has a neighbor in \(U\) because its full degree is at least two. Assign each remaining vertex to one such neighbor. Discard owners with fewer than two assigned leaves: their discarded leaf count is at most \(|U|\). The remaining owners and their private leaves are disjoint stars of size at least three, and cover more than half of all vertices. This is a covering-budget lemma; one does not need a large packing by disjoint *triangles* (which may all share a hub).
+
+If fewer than half belong to triangles, at least half occur in the union of the genuine **same-shore** edges. On that union an inclusion-minimal edge cover is a star forest whose size-two stars have the same shore; all its stars are monochromatic. In either case a bounded-below fraction \(c_3 j\) of the original active vertices now have disjoint true repeated cores such that **every used size-two star has equal signs, and every other used star has at least three occurrences**. In the triangle case choose one supporting actual triple to witness each selected geometric edge (not necessarily the same triple on the entire large star). All witnesses, choices of covers and subsets and even the branch of this combinatorial dichotomy can be lexicographically decided from the actual finite observation table. Their total number is \(m^{Cj}\), since only \(O(j)\) selected faces each require at most polynomially many vertex/offset labels. Graph predicates about unselected faces are paid in the arrangement, not enumerated as an exponential number of arbitrary edge subsets.
+
+As in the squared-logarithmic star construction, on every retained star use the single common center core beginning at its vertex plus \(\Delta+c_2\) and length \(a=d-\Delta-2c_2\). Every one of its different incident buffered observations contains that same trimmed center interval. The corresponding leaf starts lie within \(2\Delta+c_2\) of their buffers' base dates. The original conflict-free choice makes all these physical cores disjoint on each shore. At the center take its true canonical \(a\)-periodic anchor \(q\); at every leaf use that very \(q\) and the bounded **one-edge** core displacement read from the chosen pair/triple. This includes the target-target edge derived as an exact difference of original lifts. It is not a new random holonomy. Use the independent canonical free anchors in every complementary gap on each physical circle; a completely untouched second circle is one free periodic anchor as in c1fa9edf. Solve the exact two clock Green systems, impose center/gap ownership and all leaf/tie checks. These give the earlier one-to-one fixed-branch representation. Retain all inactive or unselected vertices of \(S\) in the testing table.
+
+Introduce the derived finite coordinate \(Z_i=L^{t_i} Q_i\bmod \mathbb Z^2\) at each participating port, where \(Q_i\) is its actual containing block anchor and \(t_i\) its known date within that block (bd5f0b3a §3). Expand on the temporarily independent finite product then restrict to this exact homomorphism in the true sources; the denominator cost remains \(O(m)\) in logarithms. Each buffered date lies at most \(\Delta\) beyond a bounded representative plus a bounded Green displacement. The table for the entire decoded joint register on every \(T\subset S\) and all combinatorial branches is therefore determined by \(m^{C}e^{C\Delta}\) affine halfspaces in \(O(j)\) scalar coordinates: a primitive observation involves at most three positions and two bounded-buffer integers, the small-lag decoder at most two such observations, and after centering all further propagations are unreduced powers including the individual maximality tests. Comparing two original labels and their cyclic overlaps is a finite decision on these predicates, not a new complex observable. The arrangement-count/one-final-Dirichlet and exact physical corner proofs of 12f5dbf2 and 97add2b9 give total cost \(\exp[C j(\Delta+\log(2m))]\), with constants independent of \(\epsilon\).
+
+Crucially for the **actual opposite signs**, a mixed star of size \(s\ge3\), even of zero total charge, costs absolutely in the one native common anchor at most \(C\lambda^a 5^{-sa/2}\le Ce^{-.21sa}\). This uses the genuine \(s\) powers of the principal half-density and one anchor count, leaving bounded Fourier masks for the exact transverse corrections at the two *original* full periods; no artificial independence is imposed on the replicated anchor. Every retained doubleton is instead same-shore, so W1 at integer charge \(\pm2\) and the extra \(b_a\) Wiener factor give \(CN e^{-(h_0/2-.001)a}\) as before. Each free piece has the true one-character cap. Hence after summing choices the raw total is bounded by
+\[
+ (2m)^C\sum_{j\ge2}\exp[-.21c_3 j(d-\Delta-2c_2)+C_1j\{\Delta+\log(2m)\}].  \tag{3}
+\]
+Choose fixed small \(\epsilon\) after \(c_3,C_1\), then \(d\ge C_4\log(2m)\), and let \(d=\lfloor D/(C_5 K_\epsilon)\rfloor\) with sufficient fixed \(C_5\) for the calendar, common-quarter and collar guards. This proves (1); constants in the final logarithmic threshold can be large. Root characters and the two primitive masks precede the Fourier factorization as in the companions.
+
+## 4. Native exclusions and comparison to prior claims
+
+For equal geometric orbits, every positive maximal cross flag except the unreported perfect alignment is a genuine nonzero self-flight (using the appropriate reflected square when changing direction). A reported triple or one of the individual self-reports on such a pair therefore costs \(\mathrm{poly}(m)e^{-c'D}\) in squared mass by 31188025 §2. For distinct-geometric nonzero-radical translates use the original positive TRACE1958 (5) with polynomially many reroots, giving extra \(\mathrm{poly}(m)e^{-c_\tau m/\log(2N)}\). Thus the optional exclusion has super-polynomial precision at the present logarithmic threshold, without asserting a uniform exponential-in-\(D\) improvement to that latter separate bound. Wider thresholds are recovered from the complete lower-threshold register where the requested predicate is determined by its actual full labels.
+
+Neumann d60b5f2e predecessors showed macroscopic hard overbooking and localization at the critical half-clock, along with a full-record but only subexponential Wiener bound on shrinking windows (d2cb7525 / fe16e2a2). The present logarithmic three-clock sieve uses the latter team's actual W6, line bundle, cone and primitive conventions but pays the raw signed two-shore sum on an *all-lag logarithmic nonlinear overbooking register*, not just normalized phase equidistribution. Square-log and simple self-sieves are credited above. The only omitted kind of elementary charge in (3) is a size-two opposite-shore isolated matching; resolving its native contribution, and the full no-common-flight remainder, is separate.
+
+
+---
+
+**Study 29 · conditional-isolates**
+
+# The entire mesoscopic opposite-charge register at the cold pin: resolving the unobserved neutral flags on an overloaded pair
+
+**Original observable and bound.** Take the unchanged literal coupled W6 pin on the tower and canonical band, with precisely the bare rooted orbits, actual physical amplitudes, directed half-open conventions, genuine enters/exits and no full-circle-zero flag as in 31188025 and d224f2b7. The two simultaneous charges are EXACTLY +1,-1. Write B_D=(the two complete D-self lists, the complete list of all distinct-offset mutual flag pairs sharing D consecutive edges on either original time circle). Write R_l for the **whole** set of mutual maximal flags of length at least l, including the neutral isolated ones, irrespective of how many other flags or overbookings occur. The combined datum contains exact starts, offsets and full endpoints, not just counts.
+
+There are native constants C,c>0 such that, if C log(2m)≤D≤m/4, D<l≤m, K=floor(m/(l−D)), for every |F|≤1 of **both** registers with F(empty,R)=0 and arbitrary original root characters ξ,η,
+\[
+ \left|\sum_{X,Y\ {\rm primitive}}\beta_m(X)\overline{\beta_m(Y)}
+             \xi(X)\eta(Y)\,F(B_D(X,Y),R_l(X,Y))\right|
+       \le C\exp[-cD+C K\log(2m)].                                      \tag{1}
+\]
+The term on the right is useful when the positive read budget is smaller than the negative cost; the result does not call the large positive raw total a probability. The unknown neutral flights on a second, possibly remote part of the clock may now be read by the test. For a fixed finite cap s on the number of unreported flags which a test has polynomial interaction order in (see §2), replace K by s. In particular for every fixed rho>0 the *entire* rho m mutual list is available under one logarithmic overbooking or self report, at any fixed inverse-power precision by increasing D/log(2m). In all cases the tableau is still a finite geometric-label mark, not access to the complex amplitudes of individual pairs.
+
+**Full mesoscopic overbooking theorem.** Let γ>0 (allowed to vary) and a=γ/(1+γ). If l≤m and a l²≥C m log(2m), then for every bounded function H of the *whole* R_l of norm at most one, vanishing unless its sum of flag lengths counted with multiplicity is at least (1+γ)m, the actual above opposite-charge sum with H(R_l) is at most
+\[
+                            C\exp[-c a l].                               \tag{2}
+\]
+For any fixed overload fraction the result applies already for l≥C_γ sqrt(m log(2m)), with all relative offsets counted only once as a pair and **arbitrary bounded nonlinear marks of ALL long flags**, not just the offending overlap. Optional geometric/all-reroot radical deletions add the explicit separate bound in §3. Earlier d60b5f2e: d2cb7525 / native_all_scale_macroscopic_overbooking_by_joint_template_arrangements.md proves this notion with fixed positive macroscopic scale and fractional margin, using its own differentiated limited-dimensional argument. Result d224f2b7a52cf0740aa3185e3a82e8e8658f0e408803d48c4e71679736d76f36 reaches logarithmic overlap lengths for the *reported* full overbooking/self list, but expressly cannot mark untouched isolated flags. We apply that actual theorem as a black box, along with the predecessor's ordinary single-flag Wiener bound, with independent character summation; this yields (1)-(2) also for strictly submacroscopic l and actual nonlinear joint marks. It is not a second proof of the log-self sieve or a claim that every isolated neutral flight cancels alone.
+
+## 1. Recover precisely the free labels at a fixed observed register
+
+A potential mutual flag f=(a,i,t), t≥l, has indicator P_f(X,Y). There are at most m³ choices (a,i,t). The fixed single-flag lemma in 31188025 §2, itself the two adjacent nonzero edge indicators times its entire full-length clean window in physical_logarithmic_blank_winding_suppression_2026-12-04.md §§5–6, gives finite-group Wiener norm ≤Cm^18 uniformly in the full t, not e^{Ct}. It includes the two strict adjacent failures. Pull back along the bare homomorphism (X,Y)↦X−L^a Y of G_m². Restriction retains the same norm; any product of j P_f has ordinary normalized Wiener norm ≤(Cm^18)^j. No test of the actual phase, arbitrary extra real meeting point, or unrestricted physical path is being pulled back.
+
+For a fixed realized B let C(B) be the set of length≥l mutual flags explicitly present in an overbooked pair named by B. Because these are the two COMPLETE original labels, one need not infer its length from the duration of a derived common core. Some such flag can appear together with a shorter partner not reported in R_l; it still belongs to C(B). The remaining I=R_l\C(B) includes only flags having no D-long overlap with ANY other mutual flag on either shore. Distinct flags at its own offset already have disjoint edges by genuine maximality. On each I source arc trim its first and last r=floor(D/2) edges. If two remaining arcs shared an edge e, both original arcs would contain the full 2r+1 consecutive edges centered at e. Since 2r+1≥D, their distinct-lag pair would have been reported. This contradicts membership in I. The argument is cyclic, works on both sides of the wrap and does not assume the entire two-arc overlap is connected. Full-circle-zero flags are absent. Therefore
+\[
+    \sum_{f\in I} (t_f-2r)\le m,\qquad
+    |I|\le\left\lfloor m/(l-2r)\right\rfloor\le K.                 \tag{3}
+\]
+We only need source disjointness. No bound of this sort was claimed for the number of *reported* flags or for the total positive mass of all isolated flights.
+
+## 2. Conditional finite differences over the genuinely missing labels
+
+Define, for A any subset of the universe of potential long flags,
+\[
+ D_A(B)= {\bf1}_{A\cap C(B)=\varnothing}
+     \sum_{T\subset A}(-1)^{|A|-|T|}\,F(B,C(B)\cup T).
+\]
+On impossible data extend F by arbitrary values of modulus ≤1, with F(empty,·)=0; also define C for such B by the stated deterministic label operation. Then |D_A|≤2^{|A|} and D_A(empty)=0. Ordinary subset inversion at a specific actual pair gives the exact pointwise equality
+\[
+  F(B_D,R_l)=\sum_{|A|\le K}D_A(B_D)\prod_{f\in A}P_f .
+                                                                    \tag{4}
+\]
+Indeed if the product is nonzero and the prefactor not killed, A⊆I, so (3) makes the truncation exact; summing the differences over A⊆I telescopes to the claimed value. The choices A are universal and are made BEFORE using the signed measure. We do not extrapolate the small signed mass of B to a subset selected by an arbitrary base-phase mark. This exact conditional identity is needed for that reason.
+
+For a fixed A, normalize D_A by 2^{-|A|}, expand the ordinary finite character series of the product P_f, and use d224f2b7 (1) on every resulting pair of characters. This costs ≤Ce^{-cD}(2Cm^18)^{|A|}. Only here do we take the absolute sum of coefficients. The number of subsets of order j is at most m^{3j}, and summing j≤K proves (1), with a new absolute constant. More generally if the extension may be chosen so that for each actually realized B the set function T↦F(B,C(B)∪T) has all mixed differences of orders >s equal to zero on subsets of I, then (4) stops at min(K,s). This includes any fixed-degree bounded statistic, with coefficients allowed to depend arbitrarily on the full B. It does NOT include an arbitrary nonlinear mark of many isolated logarithmic flags.
+
+## 3. Overload forces an observed overlap without guessing which flag won
+
+Take D=floor(a l/4). The hypothesis in (2), given a sufficiently large native constant and l≤m, implies D≥C₀ log(2m), D≤m/4 and K≤2m/l. If B has no reported overlap, (3) holds for ALL of R_l. Its total duration is ≤m+2r |R_l|≤m/(1−D/l)≤m/(1−a/4)<(1+γ)m. Thus any actual pair selected in (2) has a nonempty overbooking list (not merely a self-contact). Insert the indicator of its nonemptiness when extending F in (1). The assumed a l²≥C m log(2m) makes C K log(2m)≤cD/2, proving (2). For an original fixed normalization the per-clock statement simply sums with its actual coefficients.
+
+For optional removal of same-geometric pairs, a nonempty B forces a true positive maximal nonzero self-flight of length at least D on one common primitive geometry (use the reversed half-open box when swapping the two shores). Its polynomially many reroots cost only poly(m)e^{-c'D} in squared modulus by 31188025 §2. For distinct geometries, the nonzero-radical positive two-shore bound TRACE1958 (5) plus at most m² reroots costs poly(m)e^{-c_tau m/log(2N)}, independent of l,K and of the values of the original |F|≤1. Do this pruning on the physical observable AFTER the identity; one need not multiply the radical loss by the potentially large Wiener budget in (4). It would be false to announce a uniform e^{-c l} radical bound for l near m from this input.
+
+**What remains.** For the full unread nonlinear mutual union at the logarithmic scale with a macroscopically large free neutral family, (1) need not be small. Even a completely isolated single mutual flag is outside (1) if both shores are self-avoiding and there is no D-overbooking. No claim follows here about this remaining ordinary partial matching, its complement, canonical −4/3, typical full spectrum or weak Sine₂.
+
+
+---
+
+**Study 30 · critical-neutral-gram**
+
+# The actual neutral two-seam kernel is positive of rank one throughout the logarithmic annulus
+
+**Scope and result.** Use the literal physical W6 coefficients at the original fixed kick and original common pin, in the tower and canonical band of 494ebb8d. Use actual maximal zero-carry flags, not symbolic label coincidences. Independently reroot so flag 1 starts at 0 on both rails, flag 2 at k on the positive shore and k+d on the negative shore. Order the two named flags to have positive signed slip d. Set
+
+    r = length(1) − k,       s = k + length(2) − m + d.
+
+Thus the old-rail continuation counts at the positive and negative switches are respectively r and s−d; either number can be negative. Denote by B_m(d;k,r,s) the original sum of beta_X conjugate(beta_Y) on the *product* of these two prescribed genuine maximal flags, not yet excluding a third. For every fixed C, for 1≤d≤C log(3N), |r|,|s|,|k−m/2|≤C log(3N), there is a SINGLE complex profile a_{N,d}(r), **independent of k and m**, such that for every M,
+
+    B_m(d;k,r,s) = exp(m P_N) a_{N,d}(r) conjugate(a_{N,d}(s)) + O_{C,M}(N^(−M)).    (1)
+
+Here P_N is the genuine real ground-modulus pressure in TRACE1249 / the exact scalar-pressure source; it is bounded by O(N^−2) and is retained. The focus is unmodified full-root coefficients. On these two near-half flags the known proper-root, same-geometric and nonzero radical deletions change the answer superpolynomially; apply them before any original critical-pair conclusion. No independent physical phases are chosen in (1). In particular even asymmetrical nonlinear maps and extensive root amplitudes give a Hermitian, approximately positive rank-one matrix; it is not merely an unknown product of two unrelated endpoint fields. Diagonal near-half cells are nonnegative up to errors of every inverse power. The near-half extension with lengths just *below* threshold is needed when discussing all Gram diagonals.
+
+For every M choose a sufficiently large fixed box R=ceil(C_M log(3N)), with d≤R, |r|,|s|≤R. Write h=ceil(m/2), π_m=2h−m, and F_{N,d}(v)=Σ_{|r|≤R, r≥v}a_{N,d}(r). The unweighted original once-counted *union* of critical half-clock common flights on distinct primitive pairs satisfies per clock
+
+    U_m = −m² exp(m P_N) Σ_{d=1}^R Σ_{t∈Z} F_{N,d}(−t) conjugate(F_{N,d}(d+π_m+t))
+          + O_M(N^(−M)).                                                          (2)
+
+The sum is finite because at least one factor vanishes beyond the indicated box. Formula (2) is a reflected correlation of one genuine scalar profile at each slip, not the squared norm of that cumulative profile: the reflection is indispensable. This is a fixed-phase resummation of the still troublesome isolated neutral pair, at **all fixed logarithmic coefficients**, not an evaluation of its eventual size. In particular there is no claimed sign for U_m or for its full Hankel wedge, no exclusion of generic no-mutual-flight pairs, and no cold Sine or J2 value.
+
+## 1. Superpolynomial two-window comparison with the exact real tilted law
+
+Use the explicitly verified two-switch bare periodic Green solver and maximal-flag endpoint predicates from ec72fcc2, corrected by cafca502; the growing logarithmic chart bounds in 82698a05 §§1–4; and the all-log bare maximality bookkeeping of the bare-anchor comparator (no Gauss sum or constant physical area density from that comparator is used). The linear labels and conjugacy F=HLH^−1 are unchanged. At a switch of exponent e=+d or −d, take original reference p, new reference q=F^e p using its actual assigned deck lift, and actual crossing z=[p,q], on the unstable leaf of p and stable leaf of q. The finite roots of the two rails are exponentially close to their isolated models in windows ±m/10, up to factors exp(O_C(log N)), and exponentially close to one another on the free middles therewith. For matching the hard predicates use the *bare* difference coordinates h=p_bare−q_bare in the appropriate chosen lifts. At each switch independently the stable component satisfies h_s∈V and the unstable component satisfies λ^o h_u∈U, with the hard annuli and orientation as in the bare-anchor comparator. Here o=r or s−d. These linear-label constraints are still exactly the asymptotic endpoint tests at nonzero physical coupling. At most N^{O_C(1)} branch regions/cut lines and boundedly many fundamental charts per lift suffice. All nontrivial face normals and relevant finite errors have polynomial condition numbers. Conversely the centered mid-rail fixes are automatic on these tests, and each true pair of hard flags is counted once, including all branches. These facts require just lengths m/2+O_C(log N), not length≥m/2: positivity of the sinh interpolant and the exponential tails only require the two bulk gaps of order m.
+
+Use the actual complex one-step log ground amplitude a_h in W4–W6 (h proportional to 1/N), on physical or conjugated bare points consistently. Uniform positive Hölder regularity, the uniform nonvanishing branch of log, and exponentially small transverse relative error at m are in W3–W6 and the exact scalar-pressure source. Up to the common unit phase the original root is
+
+    exp(S_m a_h(X)) · exp(2π i N Action_m(X)) · (1+O(e^(−cm))).
+
+In particular do not replace the exact real log potential p_h=2 Re a_h by its m/N² or any finite Taylor approximation. Let μ_h be its genuine probability equilibrium measure and P_N=P(p_h). The normalized positive periodic measure exp(−mP_N) Σ exp(S_m p_h(Y)) δ_Y may be used for all two-window quadratures below, with absolute errors smaller than any prescribed power of N. We detail this point, since a fixed finite-order replacement of μ_h by physical area would not prove (1).
+
+The common symbolic normalization, uniform Hölder constants, Gibbs/cylinder bounds, transfer spectral gap and boundary-coding pressure deficit are those of TRACE1249, §§1–2, in the uniform neighborhood of p_0. For two fixed polynomial-Hölder-norm smooth tests at gaps ≍m, approximate them by centered cylinders of radius J=C' log N, chosen for arbitrary required accuracy and multiplied sup norms. The uniform transfer gap gives the product of their two one-window μ_h integrals with exponentially small error up to exp(O(J)): e.g. close the normalized symbolic period within a second copy of its initial word of length j0=εm as in TRACE1249 §1 (S_m normalization error O(θ^j0)); insert both cylinder indicators in the two gap transfer powers and their rank-one projections, with Hölder-norm and word counts exp(O(J+j0)). Choose ε small once for the fixed positive gap proportions. Equivalently first do this on each longer pinned cyclic word and use the relative W14 two-window proof with its uniform normalized operators. The boundary correction from Markov coding is exponentially small times the finite polynomial sup. The same proof covers a one-window strip majorant. To transfer sharp polygon cells use collars of width N^(−K) in normalized **bare** normal distance, with K arbitrarily large. For cylinders of radius O_K(log N), μ_h and μ_0 masses are comparable by a fixed constant: their periodic/Gibbs potentials differ in sup by O(N^−2), their pressures by O(N^−2), and their uniform Gibbs constants and the finite coding are the same type. The union of cylinders hitting a collar lies in a fixed multiple of its width by increasing the radius constant. The H-image of a bare line strip has area O(N^(−.9K)) by the proven .98-Hölder image covering and ordinary area at p_0. Multiply by N^{O_C(1)} faces and branch weights. The same bound with arbitrary inverse power holds for the actual positive periodic samples including on a half-open tie. First replace finite hard tests by the limiting ones, cut off/smooth on these collars, use the product comparison, then remove the collars under the stationary measures. The real potential may therefore be kept exact, without claiming that the tilted law equals area or even is absolutely continuous.
+
+Write the convergent complex defect at a chosen switch as
+
+    E_e(p) = lim_{A,B→∞} [Σ_{j=−A}^{B−1} a_h(F^j z)
+                         − Σ_{j=−A}^{B+e−1} a_h(F^j p)].                         (3)
+
+For e<0 take B>|e|. Equivalently sum past differences to p and future differences to q, and subtract the signed short sum to F^e p. The displacement may have length N^{O_C(1)} in the chosen lift; after O_C(log N) steps the relevant past/future tails decay exponentially uniformly. Thus |E_e|=O_C(log N), with a fixed positive Hölder exponent and N^{O_C(1)} Hölder seminorm on each branch. The latter follows by comparing finite T cutoffs with errors N^{O_C(1)}e^(−cT) and Hölder constants N^{O_C(1)}e^(CT). Both finite-rail log differences split as E_d+E_{−d} to exponential accuracy: each isolated source window has reference length A+B+e, and the two slips sum to zero. This argument includes ALL of a_h and all mixed subprincipal terms, not only its first imaginary jet. The two genuine holonomies at level one are b_e(p)=(T_p^e)^−1 Π^s_{z→q} Π^u_{p→z}, using the exact connection and odd-comb lift of ec72fcc2 §3. They split the ratio of the two original orbit phases with errors N^{O_C(1)}e^(−cm) at level N; their Hölder norms on these polynomially many branches are polynomial, by the same cutoff argument. Set w_e=exp(Re E_e)>0, φ_e=exp(i Im E_e) b_e^N. In particular w_e is bounded above AND below by powers of N.
+
+For an old-end hard-annulus integer o, sum the allowed deck charts and integrate w_e φ_e against μ_h (and the indicated two original local annulus tests) to obtain the complex single-window integral I_e(o). With the same tests and w_e but dropping φ_e let L_e(o) be its real positive counterpart. These are functions only of e,o,N, not of period, remote position or second-window data. The branch description is intrinsic: sum over all lifted choices of q relative to a fixed lift of p and keep exactly those obeying the hard annulus predicates. A different fundamental representative merely permutes the deck terms.
+
+The arguments above give
+
+    exp(−mP_N) B_m(d;k,r,s) = I_d(r) I_{−d}(s−d) + O_{C,M}(N^(−M)).             (4)
+
+Exactly the same argument gives the corresponding product with either or both intrinsic phases left out, on the **positive** measure of actual pairs |β_X β_Y| when only the phases φ actually inserted are desired. Thus one may test the positive pair weight by one local seam rotor alone. This is not a claim that arbitrary base-dependent phases can be inserted for free: the single-end rotor itself has the controlled Hölder/chart bounds just proved. Matrix elements in (4) are numbers of size at most N^{O_C(1)}, so the accuracy exponent in each preparatory comparison may be increased by any necessary fixed offset.
+
+## 2. Exchange the shores within a switch, with its exact real normalization
+
+On the isolated positive switch (p,q=F^d p,z=[p,q]), exchange the two orbit histories. The new negative switch is at date d of the old source: its old smooth input is p'=F^d z, new endpoint is q'=z, and crossing is z'=F^d p=q. The unstable piece joins F^d z to F^d p and the stable piece joins F^d p to z. The chosen deck moves are the true translates of the original connection paths. In particular
+
+    b_{−d}(F^d z) = b_d(p)^−1.                                                  (5)
+
+Indeed if P=Π^u_{p→z}, Q=Π^s_{z→q}, then the reversed unstable segment has transport T_p^d P^−1 (T_z^d)^−1. The reversed stable segment has Q^−1. The conjugated product is the inverse scalar to (T_p^d)^−1 QP on the one-dimensional fibres. No branch-dependent sign or bare quadratic action was discarded. Likewise E_{−d}(F^d z)=−E_d(p) **exactly**: compare the direct cutoff (3) at (A,B) with the reverse cutoff at (A+d,B). The numerator and denominator sums interchange after j↦j+d. Hence φ_{−d}(F^d z)=conj φ_d(p). This step uses the full complex log ground weight, not unitarity of an arbitrary product of endpoint transfers.
+
+For actual finite rooted pairs, exchange the two circles and rename the two flags so the prescribed forward slip is again +d. Then
+
+    (k,r,s) ↦ (m−k−d, s,r),
+
+with the two near-half lengths interchanged. The previous positive switch is the new negative one. The intrinsic local φ_d on the first pair and the conjugate negative-switch rotor on the exchanged pair differ by at most N^{O_C(1)}e^(−cm), outside arbitrarily narrow face collars of negligible **positive** pair mass. Indeed the new actual reference at the corresponding switch is F^d of the exponentially accurate finite crossing, on the branch obtained by the path reversal (5). The actual finite integer lifts coincide with those of the old exact histories at their separated mid-rail, so the deck used here is the geometrically reversed one, not a gratuitous reset to an unrelated representative. Reflecting the half-open square changes only ties, already covered by the positive periodic collar estimate. The two-root magnitude is precisely unchanged by this exchange.
+
+Apply the one-phase-removed version of (4) on the schedule (k,r,s) and on its exchanged counterpart. For ALL these logarithmic r,s, also at lengths slightly below half, this proves
+
+    I_d(r) L_{−d}(s−d) = L_d(s) conjugate(I_{−d}(r−d)) + O_{C,M}(N^(−M)).       (6)
+
+It is important that this is a **positive-weight** symmetry with a known rotor inverse; a transpose symmetry of the signed matrix alone would allow an undetermined negative rank-one form. The actual equilibrium may have two very different transverse conditionals, but no unproved identification of their densities is needed.
+
+Normalize (6) at s=0. Uniformly for d≤C log N, both L_d(0) and L_{−d}(−d) are at least N^{−O_C(1)}. For each sign choose the bare branch centered on the zero short anchor in the plane. In coordinates u,s along the two straight eigendirections of the input relative to that anchor, the two strict tests ask (1−λ^{−e})s in a fixed nonempty stable-annulus interval and λ^o(1−λ^e)u in a fixed nonempty unstable-annulus interval (up to the fixed global sign). This defines an open rectangle with small side at least N^−O_C(1) and large side at most N^{O_C(1)}. Inside is a bare ball of negative-power radius; project it into the torus, translating the local deck chart when needed, or subdivide it into fundamental charts. A slightly smaller ball still passes with strict slack. The H-image contains a polynomial-radius physical ball by the Hölder inverse, or simply condition on a bare cylinder within the bare ball. A centered cylinder of length O_C(log N) through an interior coded point fits in the ball by uniform hyperbolicity; its positive tilted probability is ≥exp(−O_C(log N)) by the uniform Gibbs lower bound. On this branch w_e≥N^−O_C(1). This proves the claimed lower bound, even though o=−d for the negative normalization. All these real normalization factors also have polynomial upper bounds.
+
+Put c_{N,d}=L_{−d}(−d)/L_d(0)>0 and a_{N,d}(r)=sqrt(c_{N,d}) I_d(r). Their definition does not depend on the clock, the accuracy M, or artificial cutoffs outside the two actual local annuli. Equations (6) and (4), with exponent increased to absorb the polynomial division and remaining factor, give (1).
+
+## 3. Count the wedge once, and distinguish its reflection from a norm
+
+Use 494ebb8d's inclusion–exclusion with the actual one-offset quantum cancellation. At the exact half threshold its only surviving distinct-primitive contributions are the negative of the exactly-two balanced subtotal up to arbitrary inverse powers, and every contributing balanced pattern has d, |r|, |s|, |k−m/2|≤C_M log N. The source also bounds the signed two-flag subtotal of every prescribed nonbalanced pair at sufficient log overlap, with polynomially many choices; any ≥3 tails of these fixed macroscopic products are negligible by the previously proved bounded-mark overload bound. Thus we may choose one box R covering all balanced patterns and sum the *products* of the two prescribed flags throughout the box, inserting no mark on remote isolated labels. If choices enter the box from outside the surviving balance threshold, those same original two-flag bounds delete them. The proper-root, same-geometry and all-reroot nonzero radical prunings in 494ebb8d, §§2–3, or 64a61c97/W17 suppress the fixed hard schedules superpolynomially; their two lengths still exceed, say, .49m when using the near-half extension of (1). For same geometry at least one of the two distinct offsets is a nonzero self run (positive squared weight); for a radical single out its nonzero displacement before the positive bound. No uniformity for arbitrary individual geometry marks is claimed.
+
+The positive slip orientation names each near-complementary unordered pair of flags once (d≪m/2). The absolute origin choices on the two circles give exactly m² identical pair sums. For fixed r,s,d in the box put k=h+t. The requirements length(1)=h+t+r≥h and length(2)=h−π_m−t+s−d≥h hold for exactly
+
+    max(0, r+s−d−π_m+1)
+
+values of t. These automatically have |k−m/2|=O(R). Multiplying (1) by these integer counts, inserting the negative sign from 494ebb8d, and exchanging finite sums gives exactly (2), with the requested remaining precision after all polynomial factors. Another useful display at each d is the difference of the squared norms of the even and odd components of t↦F_{N,d}(−t) under the reflection t↦−d−π_m−t, on any symmetric finite cut containing its interacting region (outside this cut the undecomposed product is zero). The wedge need not be positive: the small Hankel block (max(0,r+s−2+1)) on r,s∈{0,2} already has negative determinant. Each individual diagonal in (1), by contrast, is nonnegative to every inverse power and every offdiagonal is dominated by the geometric mean of its two near-half diagonal witnesses, up to errors smaller than any power. In particular an unsuppressed critical signal cannot consist solely of offdiagonal shape interference while **all** (including slightly subthreshold) self-dual two-seam shapes are negligible. Large conditional mirrored short-return profiles are not bounded here.
+
+**Prior scope.** ec72fcc2 supplied the true two-endpoint holonomy at fixed balance; 82698a05 proved two independent endpoint integrals with a small-log coefficient and an actual N^−3/2 gain there, enough for canonical power saving. The bare-anchor 0-coupling comparator sums physical-comb short returns coherently in a different model and solves that model's all-log bound. The present positive conjugate-rank-one identity, reflected wedge, and true tilted single-rotor exchange are literal nonzero-coupling statements at arbitrary log coefficient; they neither transfer the linear Gauss estimate nor improve the predecessor's small-log rate by themselves.
+
+
+---
+
+**Study 31 · critical-parity-clocks**
+
+# The literal half-clock sector on the entire canonical band is determined by only two pin clocks
+
+This is a consequence of 45f85decb1aa37660399422e488d7684a57a1a2b1c0eafd71b1451ff920d7e07, using the stronger already-maintained **exact** normalization, not merely a small scalar correction. BGS-TRACE-1249, native_exact_quantum_modulus_pressure_zero_bloch_transfer.md, Theorem (1), proves P(p_h)=0 at every sufficiently large fixed odd N for the literal nonzero coupling. Thus exp(mP_N) in both formulas of that source is identically 1; the corresponding nontrivial tilted equilibrium μ_h still cannot be replaced by area. Credit the pre-existing pressure-zero theorem, not this application.
+
+Let U_m be the signed original once-counted existence of a genuine maximal common flight at length ceil(m/2) for distinctly orbiting primitive pairs; any of the stated rooted/reroot radical choices is allowed. At the same dimension N=41^n, choose ANY even and ANY odd representative m_0,m_1 in the original band [5N/4,7N/4]. Then, simultaneously for every band clock and every M,
+
+    U_m/m² = U_{m_{m mod 2}} / m_{m mod 2}² + O_M(N^(−M)).                        (1)
+
+These are the actual unheated signed geometric sums with the real original phase and no mark substitution. In particular at fixed odd level the full band of this particular unmarked sector has at most two independent response values up to every inverse power. The claim does not say the two parities agree, that the two representative values vanish, or that other sectors of the full trace have this rigidity.
+
+Indeed for each desired accuracy choose a common cutoff C_M log(3N) for all clocks. The entire signed reflected sum in (2) of 45f85dec then depends only on N and π_m=2ceil(m/2)−m=m mod 2. Radius, intrinsic signed profiles, reflection indices, and allowed r,s,d are the same within each parity. Subtract the same expression for the representative clock and increase the preliminary exponent if necessary. This argument does not treat the accuracy-dependent cutoffs as a fixed definition of the two physical numbers in (1).
+
+Consequently for any bounded array of deterministic clock weights w_m the original N^−2 canonical statistic on this sector has the following two-clock quadrature with arbitrary inverse-power error:
+
+    N^−2 Σ_m w_m U_m =
+       Σ_{ε=0,1} [U_{m_ε}/m_ε²] · Σ_{m≡ε (mod 2)} (m/N)² w_m  + O_M(||w||∞ N^(−M)).    (2)
+
+The weights on the right are the EXACT finite sums, including the native tent-square, so this statement does not require boundedness of the unknown profile times N. In particular every bounded signed filter having zero quadratic moment separately on the two parity grids cancels the entire isolated critical contribution to arbitrary inverse-power accuracy. Equivalently a persisting response nonquadratic on either parity cannot be produced by this precisely defined sector. For scale only, the native tent-square has ∫t²w(t)dt=6+1/60=361/60 (no replacement with that integral in (2) without separate error control). The open issue is the value of the two genuine scalar responses, plus the completely independent generic remainder. No inference of cold Sine₂ or J₂.
+
+
+---
+
+## Supporting derivation: the short-lag physical covariance
+
+# Directly checking the covariance input used for the native spectrum floor
+
+The covariance (A) in a1e0be06 is the predecessor's substantive physical bridge. This dependency note verifies only its needed short-lag, full normalized-trace part, from four exact files already on main fd8671b0. It is not a wholesale admission of 4b979369 or 615f651c. We credit 4b979369 §§1–3 for deriving the physical covariance and its upper bounds.
+
+1. The actual scalar-free holonomy routing at 74d30afcc1b2d4a277622b7d8bc3913035fb04a6243f9fb828055dffdc1179d3 §1 reads H_{Lz}(Lx)=U(x)H_z(x)U(x)* for every integer iterate and every lift; projective phases disappear in adjoints. Hence the trace of the product of two mixed four-leg clock values at s,t can be evaluated after transport through s clocks at the single new actual base. The two labels are l and R^{s−t}l and their simultaneous negatives on the opposite physical fibre, exactly as defined in the physical source (coordinate reflection Z is fixed, not a basis averaged over clocks). Shrink a so |R^{s−t}l|≤C N^{1/8} for |t−s|≤M. No approximation in either long absolute clock.
+2. On each actual translated physical grid, BGS-TRACE-1308 98bb92bdab3946962a003714cc5999ad033f331027d88131b32d3c1a8f7a533c supplies W_k=unit_scalar·A(e(k·h))+O_HS(N^−γ) uniformly for these labels, in normalized HS. Products inside normalized trace have the same error by Cauchy–Schwarz and contraction of A. The exact coherent Gaussian overlap from BGS-TRACE-1297 533631ed85ce6a2fa07563ff4d5a025de32e19109c0fa73fb0eb29fe37e181b3 is unchanged on translated grids (TRACE1308). Indeed tr(A(f)*A(g)) is a convex sum of conj(f(u))g(v), where u is uniform mesh and the conditional row distribution in v has all Hölder moments d(u,v)^β ≤O(N^−β/2) in expectation. Thus replacing g(v) by g(u) costs O(|k|N^−β/2), β>1/2. Spreading the one remaining mesh into equal-area cells costs O((1+|k|)N^−β) uniformly in translation. The integral is the actual Fourier coefficient z(k−l). The bivariate trace modulus differs from |z(k−l)| by O(N^−δ) for one δ>0, also on the opposite grid with simultaneous negatives. No control of a phase chosen separately for each fibre is needed. A single gate similarly has one-body trace modulus |m|+O(N^−δ).
+3. For an N-dimensional unitary V the exact normalized trace of Ad₀(V) is (|Tr V|²−1)/(N²−1). Taking V=W_l*W_k, and multiplying the two opposite factors, yields |z(k−l)|⁴+O(N^−δ). Both one-date means are |m|⁴+O(N^−δ), real, so subtracting μI on both dates gives |z(k−l)|⁴−|m|⁸+O(N^−δ). No independent quantum limbs are postulated. The Koopman correlation of χ is z(k−l) or its complex conjugate under reversed time; |·| is unchanged. For β=.5+ this choice of bandwidth 1/8 leaves a power margin and suffices.
+4. The relative Gibbs block mixing and exponentially accurate finite-cylinder approximation used in d9a99265c65c80137c633c1c1e861afb5c4a51cd4b4ad16d7e784b28ed1dce61 §1 imply genuine complex one-character exponential decorrelation: truncate both observables to radius floor(|k|/4), leaving gap ≥|k|/2−2, and split their real and imaginary parts into bounded positive functions for the relative estimate (or its complements). The error bound is independent of cylinder length. The normalized measure ν is the pushforward of full-support area under a homeomorphism, and the nonconstant fixed character cannot have modulus-one mean. This gives exactly the analytic and variance inputs for the floor.
+5. The returning orbit time-shift is unitary on the direct sum of actual HS fibres; the vector of all centered fixed-label gates has Fourier moments equal to the orbit average of the transported two-time trace; use the full doubled period for an antipodal return. This step invokes only unitary transport, not independent samples. It passes the same O(N^−δ) moment estimate to each periodic orbit separately.
+
+Consequently the floor/arc theorem uses no unresolved polynomial-tail addendum, empirical native extrapolation or global Sine assumption. The four pinned main inputs and this short-lag bridge suffice. The original 4b979369 additionally contains a modular-period observation, global upper arbitrary-length estimates and an uncentered rank obstruction; those are not needed for this proof.
+
