@@ -1,0 +1,9 @@
+JacobiWickCriticalFinite.lean:9:13: warning: Variable name `hR` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hR
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'wronskian_jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'finite_green_homogeneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'van_vleck_homogeneous_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
