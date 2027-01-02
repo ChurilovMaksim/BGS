@@ -1,0 +1,27 @@
+EscapePressureFinite.lean:59:31: error: This simp argument is unused:
+  e
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [marker, ih]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+EscapePressureFinite.lean:66:22: error: Possibly looping simp theorem: `av_const`
+
+Hint: You can disable a simp theorem from the default simp set by passing `- theoremName` to `simp`.
+EscapePressureFinite.lean:66:3: error: Tactic `simp` failed with a nested error:
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+'BGS.EscapePressureFinite.av_const' depends on axioms: [propext]
+'BGS.EscapePressureFinite.av_mono' depends on axioms: [propext, Quot.sound]
+'BGS.EscapePressureFinite.av_scale' depends on axioms: [propext]
+'BGS.EscapePressureFinite.dependent_joint_bound' depends on axioms: [propext, Quot.sound]
+'BGS.EscapePressureFinite.second_marginal_bound' depends on axioms: [propext, Quot.sound]
+'BGS.EscapePressureFinite.exact_zero_hit' depends on axioms: [propext, Quot.sound]
+'BGS.EscapePressureFinite.pg_at_one' depends on axioms: [propext, sorryAx]
+'BGS.EscapePressureFinite.different_orientation' does not depend on any axioms
+'BGS.EscapePressureFinite.reversed_same_pair' depends on axioms: [propext]
+'BGS.EscapePressureFinite.exact_two_temperature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BGS.EscapePressureFinite.no_complementary_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BGS.EscapePressureFinite.row_weight_is_not_joint_product' does not depend on any axioms
+'BGS.EscapePressureFinite.raw_schur_gauge' depends on axioms: [propext, Classical.choice, Quot.sound]

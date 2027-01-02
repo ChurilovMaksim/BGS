@@ -1,0 +1,136 @@
+{
+  "bare_or_deformed_native_low_clock_geometry_examples": [
+    [
+      2,
+      2,
+      "bare",
+      0.05859375,
+      0.0625,
+      0.0584843872,
+      1.99046
+    ],
+    [
+      2,
+      2,
+      "nonuniform",
+      0.0625106244,
+      0.0899643848,
+      0.0620878834,
+      2.12352
+    ],
+    [
+      3,
+      3,
+      "bare",
+      0.0150978759,
+      0.0153061224,
+      0.0150957737,
+      2.9893
+    ],
+    [
+      3,
+      3,
+      "nonuniform",
+      0.0165013698,
+      0.0214571921,
+      0.0164795531,
+      3.26719
+    ],
+    [
+      4,
+      3,
+      "bare",
+      0.1053692853,
+      0.1145833333,
+      0.1049817833,
+      20.86259
+    ],
+    [
+      4,
+      3,
+      "nonuniform",
+      0.1055376362,
+      0.1294911495,
+      0.1051096264,
+      20.89592
+    ],
+    [
+      4,
+      4,
+      "bare",
+      0.0034209828,
+      0.0034722222,
+      0.0034208885,
+      3.94781
+    ],
+    [
+      4,
+      4,
+      "nonuniform",
+      0.0037288077,
+      0.0049118497,
+      0.0037277336,
+      4.30304
+    ]
+  ],
+  "checks": {
+    "HS physical escape mass": 20,
+    "Perron positive real": 72,
+    "all cycle law sums to one": 30,
+    "all differences exact": 1366560,
+    "all rooted count coefficients nonnegative": 240,
+    "all small eigenvalues": 3183,
+    "all-circle exact orbit": 1366560,
+    "analytic complete cyclic normalization": 36,
+    "birthday finite no-hit inequality": 16,
+    "exact cyclic generating polynomial positive": 6352,
+    "exact two-temperature pressure including v=m": 12216,
+    "explicit cycle versus polynomial": 10,
+    "finite cycle TV budget": 24,
+    "isolated Perron residual": 8,
+    "literal uniform zero hit": 36,
+    "nontrivial thin cyclic TV envelope": 36,
+    "normalized genuine complex return trace": 30,
+    "one-point Schur squared": 20,
+    "oriented Schur norm comparison": 72,
+    "oriented relative, not additive, error": 69,
+    "original same geometry always bad": 5425728,
+    "raw link first moment": 4,
+    "required negative complete graph and cycle scale differ": 1,
+    "required negative inhomogeneous adjacent collisions are not independent": 1,
+    "required negative matrix need not be Hermitian": 1,
+    "required negative opposite edges share a pair": 1,
+    "required negative ordinary entropy does not equal collision pressure": 1,
+    "required negative original Z cannot be omitted": 1,
+    "required negative rank-one deletion first order not exact": 1,
+    "root-label graph sum": 4,
+    "rotations close": 1384,
+    "signed two-pin open chain normalization": 20640,
+    "toral group size": 10,
+    "true leading gap in Schur interval": 8,
+    "uniform all target Gibbs at last seam": 165
+  },
+  "max_errors": {
+    "HS physical escape mass": 2.9976021664879227e-15,
+    "Perron positive real": 0.0,
+    "all cycle law sums to one": 1.3322676295501878e-15,
+    "analytic complete cyclic normalization": 6.661338147750939e-16,
+    "explicit cycle versus polynomial": 3.885780586188048e-16,
+    "normalized genuine complex return trace": 2.2204535549090698e-15,
+    "raw link first moment": 4.440892098500626e-16,
+    "root-label graph sum": 2.220446049250313e-16,
+    "signed two-pin open chain normalization": 1.7764180364765426e-14
+  },
+  "negative_mutation_witnesses": {
+    "complete graph and cycle scale differ": 2,
+    "inhomogeneous adjacent collisions are not independent": 18,
+    "matrix need not be Hermitian": 72,
+    "opposite edges share a pair": 6,
+    "ordinary entropy does not equal collision pressure": 165,
+    "original Z cannot be omitted": 30,
+    "rank-one deletion first order not exact": 72
+  },
+  "scope": "native small toral root masks, bare and nonuniform orbit weights; exact Bernoulli Gibbs seam, toy oriented perturbation and graph Poisson controls; not a computation of fixed-tau large-clock universality",
+  "status": "PASS",
+  "total": 8203540
+}
