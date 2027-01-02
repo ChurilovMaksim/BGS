@@ -1,0 +1,3 @@
+Bgs.FrozenPowerLanes.two_tracks_gcd (r k v : Nat) (h : k ∣ r) : k.gcd (1 + r * v) = 1
+Bgs.FrozenPowerLanes.equal_opposite_leaves_slope (a h : Int) : h * a + -h * (1 - a) = h * (2 * a - 1)
+Bgs.FrozenPowerLanes.filler_two_track_conservation (N r b : Int) (h : N = r + 2 * b) : N - 2 * b = r
