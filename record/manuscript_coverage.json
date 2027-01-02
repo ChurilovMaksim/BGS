@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "a7d342bafb342684f4a50db78f74e2ca2e4540b6ab55eaad902fe1c1ba70f338",
+  "registry_sha256": "f4270deb05ac663c2410ad01109c259c2d5e0df7bf9b93fb62c9bbf6dcaef8fe",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -167,6 +167,7 @@
     "manuscript/unified_sections/dirac_20270101_reserved_eight.tex",
     "manuscript/unified_sections/dirac_20270101_native_frontier_2736_2748.tex",
     "manuscript/unified_sections/dirac_20270101_native_frontier_2749_2759.tex",
+    "manuscript/unified_sections/dirac_20270101_native_frontier_2760_2770.tex",
     "manuscript/unified_sections/november_fixed_map_continuation.tex",
     "manuscript/unified_sections/fixed_map_symmetry_crossover_coercivity.tex",
     "manuscript/unified_sections/actual_path_theorems.tex",
@@ -234,15 +235,15 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 2671,
-    "claim_sources": 2430,
-    "claims_with_prose_locator": 2532,
+    "claims": 2682,
+    "claim_sources": 2441,
+    "claims_with_prose_locator": 2543,
     "claims_with_primary_source_breadcrumb": 747,
     "claims_with_editorial_locator": 58,
-    "claims_with_either_locator": 2671,
+    "claims_with_either_locator": 2682,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 3975,
-    "topic_paths_without_direct_registered_claim": 1556
+    "maintained_topic_paths": 3999,
+    "topic_paths_without_direct_registered_claim": 1569
   },
   "claims": [
     {
@@ -2748,6 +2749,30 @@
         {
           "tex": "unified_sections/dirac_20270101_native_frontier_2749_2759.tex",
           "line": 184
+        },
+        {
+          "tex": "unified_sections/dirac_20270101_native_frontier_2760_2770.tex",
+          "line": 124
+        },
+        {
+          "tex": "unified_sections/dirac_20270101_native_frontier_2760_2770.tex",
+          "line": 128
+        },
+        {
+          "tex": "unified_sections/dirac_20270101_native_frontier_2760_2770.tex",
+          "line": 221
+        },
+        {
+          "tex": "unified_sections/dirac_20270101_native_frontier_2760_2770.tex",
+          "line": 960
+        },
+        {
+          "tex": "unified_sections/dirac_20270101_native_frontier_2760_2770.tex",
+          "line": 972
+        },
+        {
+          "tex": "unified_sections/dirac_20270101_native_frontier_2760_2770.tex",
+          "line": 1003
         },
         {
           "tex": "unified_sections/actual_seven_primary_commutant.tex",
@@ -124874,6 +124899,473 @@
       "closure_condition": null
     },
     {
+      "id": "BGS-TRACE-2760",
+      "state": "proved",
+      "title": "Complete positive microscopic two-point Stieltjes criterion from literal physical gap pencil",
+      "source": "mathematics/fixed-map/registration_trace_2760.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/dirac_20270101_native_frontier_2760_2770.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/dirac_20270101_native_frontier_2760_2770.tex",
+          "line": 7
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2751",
+        "BGS-TRACE-2753",
+        "BGS-TRACE-2754",
+        "BGS-TRACE-824",
+        "BGS-TRACE-1005",
+        "BGS-TRACE-1115"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_20270101_native_frontier_2760_2770/README.md",
+        "evidence/research/dirac_20270101_native_frontier_2760_2770/MANIFEST.json",
+        "evidence/research/dirac_20270101_native_frontier_2760_2770/maintained_replays.json",
+        "evidence/research/dirac_20270101_native_frontier_2760_2770/lean_replay.json",
+        "evidence/research/dirac_20270101_native_frontier_2760_2770/peer/independent_merged_positive_gap_pencil_stieltjes_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_dirac_20270101_next2_native_positive_gap_pencil_stieltjes.py",
+        "computations/verification/verify_dirac_20270101_next2_exact_source_binding.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/PositiveGapPencilFinite.lean"
+      ],
+      "registered_boundary": "Full literal native ordered-pair gap readout: weighted compactification and positive physical trace height tests on any accumulating set inside positive heights, exact conditional second factorial and signed Abel/all admissible smooth and tent clock consequences. Actual response convergence, pair UI without the criterion, full weak Sine2 not asserted.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2761",
+      "state": "proved",
+      "title": "All-order exact native distinct tensor transversality and positive full weak Sine2 sufficient criterion",
+      "source": "mathematics/fixed-map/registration_trace_2761.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/dirac_20270101_native_frontier_2760_2770.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/dirac_20270101_native_frontier_2760_2770.tex",
+          "line": 96
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FM-008",
+        "BGS-TRACE-2751",
+        "BGS-TRACE-2754",
+        "BGS-TRACE-2760"
+      ],
+      "external_dependencies": [
+        "EXT-POPESCU-2023"
+      ],
+      "evidence": [
+        "evidence/research/dirac_20270101_native_frontier_2760_2770/README.md",
+        "evidence/research/dirac_20270101_native_frontier_2760_2770/MANIFEST.json",
+        "evidence/research/dirac_20270101_native_frontier_2760_2770/maintained_replays.json",
+        "evidence/research/dirac_20270101_native_frontier_2760_2770/lean_replay.json",
+        "evidence/research/dirac_20270101_native_frontier_2760_2770/peer/independent_complete_joint_pencil_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_dirac_20270101_next2_native_distinct_tensor_joint_pencil.py",
+        "computations/verification/verify_dirac_20270101_next2_peer_complete_joint_pencil_independent.py",
+        "computations/verification/verify_dirac_20270101_next2_exact_source_binding.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/DistinctTensorPencilFinite.lean"
+      ],
+      "registered_boundary": "Every order 2<=k<=N at the literal family odd 7 not dividing N and nonzero algebraic t, exact distinct tuple transfer and common commuting physical joint pencil; one radius countable dense positive joint Poisson sensor convergence suffices full common-origin weak Sine2 without prior factorial UI. Simultaneous rank-o(N) forms surgery stable at fixed k, using genuinely positive noncommuting compressed tests. Actual convergence or advantageous surgery not proved.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2762",
+      "state": "proved",
+      "title": "Exact native equality-partition transversality at every mixed tensor order and integer intensity power",
+      "source": "mathematics/fixed-map/registration_trace_2762.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/dirac_20270101_native_frontier_2760_2770.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/dirac_20270101_native_frontier_2760_2770.tex",
+          "line": 195
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FM-008",
+        "BGS-TRACE-2751",
+        "BGS-TRACE-2761"
+      ],
+      "external_dependencies": [
+        "EXT-POPESCU-2023"
+      ],
+      "evidence": [
+        "evidence/research/dirac_20270101_native_frontier_2760_2770/README.md",
+        "evidence/research/dirac_20270101_native_frontier_2760_2770/MANIFEST.json",
+        "evidence/research/dirac_20270101_native_frontier_2760_2770/maintained_replays.json",
+        "evidence/research/dirac_20270101_native_frontier_2760_2770/lean_replay.json",
+        "evidence/research/dirac_20270101_native_frontier_2760_2770/peer/all_partition_transversality_independent.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_dirac_20270101_next2_native_all_partition_schur_power.py",
+        "computations/verification/verify_dirac_20270101_next2_all_partition_transversality_independent.py",
+        "computations/verification/verify_dirac_20270101_next2_exact_source_binding.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/AllPartitionDividedDifferenceFinite.lean"
+      ],
+      "registered_boundary": "Any finite tensor order k, including k>N provided partition has b<=N nonempty blocks, independent prescribed ordinary/transposed slots, actual equality-pattern physical and spectral subspace overlap invertible at nonzero algebraic t and odd 7 not dividing N. Includes every integer Hadamard power of full actual intensity. No inverse conditioning or asymptotic law.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2763",
+      "state": "proved",
+      "title": "Actual all-late-fixed-clock diagonal branch alias separation by bunched slope and growing stationary rank",
+      "source": "mathematics/fixed-map/registration_trace_2763.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/dirac_20270101_native_frontier_2760_2770.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/dirac_20270101_native_frontier_2760_2770.tex",
+          "line": 230
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-113",
+        "BGS-TRACE-433",
+        "BGS-TRACE-434",
+        "BGS-TRACE-1258",
+        "BGS-TRACE-2751",
+        "BGS-TRACE-2756"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_20270101_native_frontier_2760_2770/README.md",
+        "evidence/research/dirac_20270101_native_frontier_2760_2770/MANIFEST.json",
+        "evidence/research/dirac_20270101_native_frontier_2760_2770/maintained_replays.json",
+        "evidence/research/dirac_20270101_native_frontier_2760_2770/lean_replay.json",
+        "evidence/research/dirac_20270101_native_frontier_2760_2770/peer/independent_growing_native_stationary_overlap_bunched_slopes_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_dirac_20270101_next2_check_native_bunched_slope_and_quantitative_rank.py",
+        "computations/verification/verify_dirac_20270101_next2_exact_source_binding.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/BunchedSlopeRateFinite.lean"
+      ],
+      "registered_boundary": "Exact all fixed-clock alias decomposition and uniform incoherent classical diagonal mass; true C1 bunched endpoint slopes eliminate all sufficiently late fixed-clock within-clock aliases at unchanged literal tau. Diagonal dimension-first sequence K_N growing to infinity satisfies beta_(K_N)>=c/N; no effective rate, Heisenberg-time or extensive lower count in these two sources.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2764",
+      "state": "proved",
+      "title": "Clipped true horizontal Casimir yields diffuse Gaussian approximate Lie-word Ward closure",
+      "source": "mathematics/fixed-map/registration_trace_2764.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/dirac_20270101_native_frontier_2760_2770.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/dirac_20270101_native_frontier_2760_2770.tex",
+          "line": 444
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2670",
+        "BGS-TRACE-2650"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_20270101_native_frontier_2760_2770/README.md",
+        "evidence/research/dirac_20270101_native_frontier_2760_2770/MANIFEST.json",
+        "evidence/research/dirac_20270101_native_frontier_2760_2770/maintained_replays.json",
+        "evidence/research/dirac_20270101_native_frontier_2760_2770/lean_replay.json",
+        "evidence/research/dirac_20270101_native_frontier_2760_2770/peer/clipped_gaussian_horizontal_lie_independent.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_dirac_20270101_next2_clipped_gaussian_lie_independent.py",
+        "computations/verification/verify_dirac_20270101_next2_horizontal_casimir_gaussian_lie.py",
+        "computations/verification/verify_dirac_20270101_next2_exact_source_binding.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/HorizontalCasimirGaussianFinite.lean"
+      ],
+      "registered_boundary": "Conditional on extensive genuine actual horizontal frame TRACE2670, clipped traceless Hermitian Gaussian with matrix variance O(1), diffuse covariance and growing prescribed independent-leaf Lie-word Ward error and tangent leakage. No frame existence, nonzero bracket lower, bracket covariance rank, compact approximation or Half.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2765",
+      "state": "proved",
+      "title": "Conditional actual correlated repeated and rotated Lie-word Ward closure with fixed-depth noncollapse",
+      "source": "mathematics/fixed-map/registration_trace_2765.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/dirac_20270101_native_frontier_2760_2770.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/dirac_20270101_native_frontier_2760_2770.tex",
+          "line": 564
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2650",
+        "BGS-TRACE-2670",
+        "BGS-TRACE-2764"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_20270101_native_frontier_2760_2770/README.md",
+        "evidence/research/dirac_20270101_native_frontier_2760_2770/MANIFEST.json",
+        "evidence/research/dirac_20270101_native_frontier_2760_2770/maintained_replays.json",
+        "evidence/research/dirac_20270101_native_frontier_2760_2770/lean_replay.json",
+        "evidence/research/dirac_20270101_native_frontier_2760_2770/peer/independent_correlated_repeated_gaussian_lie_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_dirac_20270101_next2_peer_correlated_repeated_gaussian_lie_independent.py",
+        "computations/verification/verify_dirac_20270101_next2_horizontal_casimir_gaussian_lie.py",
+        "computations/verification/verify_dirac_20270101_next2_exact_source_binding.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/HorizontalCasimirGaussianFinite.lean"
+      ],
+      "registered_boundary": "Under same actual extensive-frame and clipped covariance hypothesis, repeated/correlated Gaussian leaves and prescribed true rotations independent of draws retain growing absolute Ward bounds. Actual uniform subpower Lie dispersion ensures fixed derived depth noncollapse and normalized narrow tangent leakage. No growing-depth noncollapse, bracket diffuse rank or native frame existence.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2766",
+      "state": "proved",
+      "title": "Exact full native multicopy binary-charge coincidence Kac degree at every tensor order",
+      "source": "mathematics/fixed-map/registration_trace_2766.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/dirac_20270101_native_frontier_2760_2770.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/dirac_20270101_native_frontier_2760_2770.tex",
+          "line": 620
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1005",
+        "BGS-TRACE-1115",
+        "BGS-TRACE-2750",
+        "BGS-TRACE-2751",
+        "BGS-TRACE-2762"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_20270101_native_frontier_2760_2770/README.md",
+        "evidence/research/dirac_20270101_native_frontier_2760_2770/MANIFEST.json",
+        "evidence/research/dirac_20270101_native_frontier_2760_2770/maintained_replays.json",
+        "evidence/research/dirac_20270101_native_frontier_2760_2770/lean_replay.json",
+        "evidence/research/dirac_20270101_native_frontier_2760_2770/peer/independent_incidence_affine_multicopy_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_dirac_20270101_next2_native_multicopy_binary_charge.py",
+        "computations/verification/verify_dirac_20270101_next2_peer_incidence_affine_multicopy_independent.py",
+        "computations/verification/verify_dirac_20270101_next2_exact_source_binding.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/MulticopyBinaryChargeFinite.lean"
+      ],
+      "registered_boundary": "Every true native tower finite tensor order k>=2, exact binary integer physical gap powers retain simple nonstationary tuples and stationary multiplicity N, rank-N all-coincident aperture has full N^k cyclic degree and coherent echo r mean r N^(k-1). Any b sites containing certified cyclic coordinate degree N^k-N+b. No microscopic tail or joint Sine law.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2767",
+      "state": "proved",
+      "title": "Full symmetric actual incidence-aligned tensor minors and total nonsingularity of mixed Schur powers",
+      "source": "mathematics/fixed-map/registration_trace_2767.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/dirac_20270101_native_frontier_2760_2770.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/dirac_20270101_native_frontier_2760_2770.tex",
+          "line": 645
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FM-008",
+        "BGS-TRACE-1743",
+        "BGS-TRACE-2751",
+        "BGS-TRACE-2762",
+        "BGS-TRACE-2766"
+      ],
+      "external_dependencies": [
+        "EXT-POPESCU-2023"
+      ],
+      "evidence": [
+        "evidence/research/dirac_20270101_native_frontier_2760_2770/README.md",
+        "evidence/research/dirac_20270101_native_frontier_2760_2770/MANIFEST.json",
+        "evidence/research/dirac_20270101_native_frontier_2760_2770/maintained_replays.json",
+        "evidence/research/dirac_20270101_native_frontier_2760_2770/lean_replay.json",
+        "evidence/research/dirac_20270101_native_frontier_2760_2770/peer/independent_incidence_affine_multicopy_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_dirac_20270101_next2_native_incidence_aligned_tensor_minors.py",
+        "computations/verification/verify_dirac_20270101_next2_peer_incidence_affine_multicopy_independent.py",
+        "computations/verification/verify_dirac_20270101_next2_exact_source_binding.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/IncidenceAlignedTensorFinite.lean"
+      ],
+      "registered_boundary": "Literal native tower in exact TRACE1743 certificate scope and every nonzero algebraic t; arbitrary finite tensor order, rows any subset, spectral columns its image by ONE common permutation. Every ordinary eigenvector minor and every integer mixed-Schur power minor nonzero, every physical coordinate cyclic. No incompatible incidence or independent-slot permutations, no inverse conditioning or native spectral limit.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2768",
+      "state": "proved",
+      "title": "Complete cross-tower algebraic affine rigidity of literal physical intensity tables",
+      "source": "mathematics/fixed-map/registration_trace_2768.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/dirac_20270101_native_frontier_2760_2770.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/dirac_20270101_native_frontier_2760_2770.tex",
+          "line": 686
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1743",
+        "BGS-TRACE-2050",
+        "BGS-TRACE-2751"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_20270101_native_frontier_2760_2770/README.md",
+        "evidence/research/dirac_20270101_native_frontier_2760_2770/MANIFEST.json",
+        "evidence/research/dirac_20270101_native_frontier_2760_2770/maintained_replays.json",
+        "evidence/research/dirac_20270101_native_frontier_2760_2770/lean_replay.json",
+        "evidence/research/dirac_20270101_native_frontier_2760_2770/peer/independent_incidence_affine_multicopy_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_dirac_20270101_next2_native_complete_affine_intensity_rigidity.py",
+        "computations/verification/verify_dirac_20270101_next2_peer_incidence_affine_multicopy_independent.py",
+        "computations/verification/verify_dirac_20270101_next2_exact_source_binding.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/CompleteAffineIntensityFinite.lean"
+      ],
+      "registered_boundary": "Any finite distinct native tower levels at literal fixed coupling; only algebraic additive row and column masks yield algebraic-valued combined linear contrast. Exact algebraic-LINEAR span dimension 1+sum(N-1)^2, not algebraic independence or eigenvector distribution. Single-level nonzero algebraic time in exact TRACE1743 scope.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2769",
+      "state": "proved",
+      "title": "Actual logarithmic stationary intensity lower rank via uniform relative analytic type and contiguous clock block",
+      "source": "mathematics/fixed-map/registration_trace_2769.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/dirac_20270101_native_frontier_2760_2770.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/dirac_20270101_native_frontier_2760_2770.tex",
+          "line": 726
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-113",
+        "BGS-TRACE-433",
+        "BGS-TRACE-434",
+        "BGS-TRACE-1258",
+        "BGS-TRACE-2751",
+        "BGS-TRACE-2756",
+        "BGS-TRACE-2763"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_20270101_native_frontier_2760_2770/README.md",
+        "evidence/research/dirac_20270101_native_frontier_2760_2770/MANIFEST.json",
+        "evidence/research/dirac_20270101_native_frontier_2760_2770/maintained_replays.json",
+        "evidence/research/dirac_20270101_native_frontier_2760_2770/lean_replay.json",
+        "evidence/research/dirac_20270101_native_frontier_2760_2770/peer/independent_native_contiguous_sqrtlog_stationary_rank_review.md",
+        "evidence/research/dirac_20270101_native_frontier_2760_2770/peer/logarithmic_uniform_relative_type_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_dirac_20270101_next2_check_native_bunched_slope_and_quantitative_rank.py",
+        "computations/verification/verify_dirac_20270101_next2_check_logarithmic_relative_type.py",
+        "computations/verification/verify_dirac_20270101_next2_relative_analytic_stationary_rank.py",
+        "computations/verification/verify_dirac_20270101_next2_exact_source_binding.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/BunchedSlopeRateFinite.lean",
+        "formalization/Bgs/RelativeAnalyticStationaryRankFinite.lean"
+      ],
+      "registered_boundary": "Literal unchanged tower eventually at least c2 log N nonconstant stationary physical intensity Gram modes >=c1/N. Independently reviewed contiguous sqrtlog relative-gap estimate is included as supporting analytical intermediate; uniform complex normalized slope family removes growth-dependent derivative type. Constants and onset ineffective; no actual extensive mode fraction or Heisenberg signed law.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2770",
+      "state": "proved",
+      "title": "Every actual kick-basis metaplectic triangle is oriented and full spectral projector affine rigidity",
+      "source": "mathematics/fixed-map/registration_trace_2770.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/dirac_20270101_native_frontier_2760_2770.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/dirac_20270101_native_frontier_2760_2770.tex",
+          "line": 950
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FM-008",
+        "BGS-TRACE-1005",
+        "BGS-TRACE-1354",
+        "BGS-TRACE-1743",
+        "BGS-TRACE-2050",
+        "BGS-TRACE-2751",
+        "BGS-TRACE-2768"
+      ],
+      "external_dependencies": [
+        "EXT-POPESCU-2023"
+      ],
+      "evidence": [
+        "evidence/research/dirac_20270101_native_frontier_2760_2770/README.md",
+        "evidence/research/dirac_20270101_native_frontier_2760_2770/MANIFEST.json",
+        "evidence/research/dirac_20270101_native_frontier_2760_2770/maintained_replays.json",
+        "evidence/research/dirac_20270101_native_frontier_2760_2770/lean_replay.json",
+        "evidence/research/dirac_20270101_native_frontier_2760_2770/peer/triangle_orientation_projector_affine_independent.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_dirac_20270101_next2_native_triangle_orientation_affine_projector.py",
+        "computations/verification/verify_dirac_20270101_next2_triangle_orientation_independent.py",
+        "computations/verification/verify_dirac_20270101_next2_exact_source_binding.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeTriangleAffineFinite.lean"
+      ],
+      "registered_boundary": "Literal 41-primary tower every distinct kick-basis triangle has unequal orientations by exact valuation residue; for each nonzero algebraic t, algebraic full-matrix observables with constant spectral expectation are exactly scalar plus true kick-diagonal coboundary. Full projector-entry algebraic-LINEAR span across finite tower levels dimension 1+sum N(N-1)^2. No quantitative separation, algebraic independence, or spectral limit.",
+      "closure_condition": null
+    },
+    {
       "id": "BGS-TRACE-2771",
       "state": "proved",
       "title": "Finite genuine-power obstruction to simultaneous weak Sine2 local statistics",
@@ -130879,6 +131371,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_all_fixed_clock_diagonal_overlap_exact_alias_frontier.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_all_fixed_critical_eulerian_component_signed_deletion.md",
       "topics": [
         "fixed-map"
@@ -131006,6 +131505,13 @@
     },
     {
       "source": "mathematics/fixed-map/native_all_order_distinct_geometric_sparse_networks.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_all_order_distinct_tensor_transversality_positive_joint_pencil.md",
       "topics": [
         "fixed-map"
       ],
@@ -131187,6 +131693,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-2045"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_all_triangle_orientation_and_complete_spectral_projector_affine_rigidity.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_all_twist_quadratic_determinant_fourier_closure.md",
@@ -132360,6 +132873,13 @@
     },
     {
       "source": "mathematics/fixed-map/native_complementary_connected_logical_tomography.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_complete_affine_intensity_rigidity_all_tower.md",
       "topics": [
         "fixed-map"
       ],
@@ -133613,6 +134133,13 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/native_exact_all_partition_tensor_transversality_schur_power.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_exact_averaged_chord_determinant_compensation_rate.md",
       "topics": [
         "fixed-map"
@@ -134828,6 +135355,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_full_multicopy_coincidence_kac_binary_charge.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_full_off_integer_cluster_profile_and_sharp_ramp_void_threshold.md",
       "topics": [
         "fixed-map"
@@ -135065,6 +135599,13 @@
     },
     {
       "source": "mathematics/fixed-map/native_full_symbol_pressure_first_return_and_canonical_excision.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_full_symmetric_incidence_aligned_tensor_minors.md",
       "topics": [
         "fixed-map"
       ],
@@ -135621,6 +136162,13 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/native_growing_stationary_overlap_via_bunched_slope_separation.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_growing_transposition_long_track_invariant_area_deletion.md",
       "topics": [
         "fixed-map"
@@ -136040,6 +136588,20 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1247"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_horizontal_casimir_clipped_gaussian_lie_word_closure.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_horizontal_casimir_gaussian_repeated_lie_words_and_noncollapse.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_hyperbolic_rectangle_and_long_clock_noncentral_holonomy.md",
@@ -136671,6 +137233,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1426"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_logarithmic_contiguous_stationary_rank_uniform_relative_analytic_type.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_logarithmic_denominator_only_hardcore_deletion.md",
@@ -138237,6 +138806,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_positive_gap_pencil_stieltjes_pair_universality.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_positive_half_heisenberg_budget_quantitative_stability.md",
       "topics": [
         "fixed-map"
@@ -138741,6 +139317,13 @@
     },
     {
       "source": "mathematics/fixed-map/native_quantitative_resonance_depth_and_angular_window.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_quantitative_sqrtlog_stationary_intensity_rank.md",
       "topics": [
         "fixed-map"
       ],
@@ -155564,6 +156147,105 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-2759"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2760.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2760"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2761.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2761"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2762.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2762"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2763.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2763"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2764.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2764"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2765.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2765"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2766.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2766"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2767.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2767"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2768.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2768"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2769.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2769"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2770.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2770"
       ]
     },
     {
