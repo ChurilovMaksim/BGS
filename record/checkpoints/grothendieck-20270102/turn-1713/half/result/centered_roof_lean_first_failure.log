@@ -1,0 +1,9 @@
+CenteredRoofFinite.lean:5:43: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  2*b - c ≤ -1
+where
+ b := a * hp * d
+ c := 2 * a * hp * d
+'centeredMixedCancellation' depends on axioms: [sorryAx]
+'traceWardCoeff' depends on axioms: [propext, Quot.sound]
+'covarianceExpansion' depends on axioms: [propext, Quot.sound]
