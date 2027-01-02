@@ -1,0 +1,48 @@
+{
+  "radial_derivative_checks": 500,
+  "max_derivative_relative": 1.6898045652918365e-10,
+  "max_formula_error": 1.3500311979441904e-13,
+  "balanced": [
+    {
+      "n": 16,
+      "ordered_product_error_op": 0.0006230593166693779,
+      "diagonal_balanced_max": 8.32418055961419e-11,
+      "noncommuting_fixture_l1": 0.014582915338807071
+    },
+    {
+      "n": 32,
+      "ordered_product_error_op": 0.0001546470452291299,
+      "diagonal_balanced_max": 1.0977444446817639e-10,
+      "noncommuting_fixture_l1": 0.008055637246533999
+    },
+    {
+      "n": 64,
+      "ordered_product_error_op": 3.8523932008442635e-05,
+      "diagonal_balanced_max": 1.9186637089176185e-10,
+      "noncommuting_fixture_l1": 0.004323100241207846
+    },
+    {
+      "n": 128,
+      "ordered_product_error_op": 9.613871774142005e-06,
+      "diagonal_balanced_max": 2.3298220392687425e-10,
+      "noncommuting_fixture_l1": 0.002436811778788857
+    }
+  ],
+  "mixed_radius": [
+    {
+      "n": 16,
+      "total_chord": 0.0125,
+      "L1": 0.045914266782862395
+    },
+    {
+      "n": 64,
+      "total_chord": 0.003125,
+      "L1": 0.013302838872491153
+    },
+    {
+      "n": 128,
+      "total_chord": 0.0015625,
+      "L1": 0.007088660687751646
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+Raw relay checkpoint, 2027-01-02 17:22 EKB. Independent complex outer readout receipt, structured native coboundary/finite phase redistribution, latest bounded signed frontiers and finite controls. Actual full weak and canonical J2 remain open. No main admission claims.
