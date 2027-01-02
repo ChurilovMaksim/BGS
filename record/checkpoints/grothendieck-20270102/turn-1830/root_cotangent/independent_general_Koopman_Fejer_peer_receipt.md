@@ -1,0 +1,5 @@
+# Independent scoped analytic review of 36bdfa48
+
+At 18:27 EKB independent pair reviewer reported PASS for complete source SHA 36bdfa489e9d7fa90dfbe7634be5096fe46aebe441ae0f4b7a6585a5d5f3607b. Checked: left torus translation op calculus and adjoint, finite input rank for x-dependent compact-frequency symbols, transported support/seminorm cost exp(C_p L), Schur norm Taylor and lift estimates, trace rank/Riemann errors, zero-measure nontrivial fixed sets, Anosov closing and expansivity separation, sublogarithmic word accumulation, adapted cotangent annular visit bound, positive fiber rank-one limit and dominated moment convergence, diagonal test extension plus negative rank-one interlacing. No claim follows for actual quantum long-time return or BGS universality.
+
+Root finite normal and -OO runs are byte-identical: 54 exact closed-word trace tests in dimensions 2 and 4, 180 PSD, 120 annular visits, 90 rank-one convergence controls; worst relative word trace error 1.0141e−14. Three scoped bounded Lean identities depend only on standard axioms as in log; these do not formalize the full asymptotic theorem.

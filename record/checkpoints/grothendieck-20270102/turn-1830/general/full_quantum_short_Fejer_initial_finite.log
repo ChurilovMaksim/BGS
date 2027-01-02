@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/2405303300ef/groth-20270102/general/verify_full_centered_quantum_short_Fejer_spectral_bridge.py", line 46, in <module>
+    upper("affine_square_limit",abs(mom2/N-limit2),.012)
+  File "/workspace/scratch/2405303300ef/groth-20270102/general/verify_full_centered_quantum_short_Fejer_spectral_bridge.py", line 13, in upper
+    if np.any(np.asarray(x)>np.asarray(y)+tol):raise RuntimeError((k,x,y))
+                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: ('affine_square_limit', np.float64(0.013347491627809793), 0.012)
