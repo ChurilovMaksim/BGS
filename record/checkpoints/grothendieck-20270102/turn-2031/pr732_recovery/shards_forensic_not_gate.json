@@ -1,0 +1,70 @@
+{
+  "status": "FORENSIC_ONLY_GATE_BLOCKED",
+  "head": "baed0d387cb0f4f1d939e1c939dd503c4ea71909",
+  "merge_ref": "784729b347a3ebc9a34f66169096dce5eafe5cf4",
+  "source_sha": "2609cab17fb5996f62bc6bad3934b31c9f91c5ba722814b52de25d9a9cbf9310",
+  "source_paths": 47076,
+  "plan_sha": "25ee73adb64f0d24e2f4b902a2af56d889726511ee1b6719b67d7b6548772535",
+  "shards": [
+    {
+      "index": 0,
+      "checks": 49,
+      "receipt": "f0657bae543059ff39903c377fccbd9302d1ba3d8d670f61e8580e4d8368e0a1"
+    },
+    {
+      "index": 1,
+      "checks": 414,
+      "receipt": "8172c1ad100d0e235861961603bac3f849a6e3426f9f7f3f5d7765a5645a4aa9"
+    },
+    {
+      "index": 2,
+      "checks": 358,
+      "receipt": "4c0df2b0c16edbc62b17b6b58bb167270885feb1a72bc0414e2e0bea966361c5"
+    },
+    {
+      "index": 3,
+      "checks": 365,
+      "receipt": "8f4b6025f915043afe3a0b9f64be8da3566c713133581a93999d17bd724195f1"
+    },
+    {
+      "index": 4,
+      "checks": 360,
+      "receipt": "5b057a0a4cf2e470744fdcc4133d36aebc167aed42b7a9ca22f99f676e664d12"
+    },
+    {
+      "index": 5,
+      "checks": 443,
+      "receipt": "de544eec3623e8f76a4a61889b4ab2891c1b09254f3c326d943745e42310db34"
+    },
+    {
+      "index": 6,
+      "checks": 331,
+      "receipt": "38707711a84060d0706821644d0aa4e58921a69e28cb043323d57152900ddaef"
+    },
+    {
+      "index": 7,
+      "checks": 361,
+      "receipt": "db75ddec6ff7fd6e63772926f988f4b60a3a25d3dd2cbd4d513ee854b748e2dd"
+    }
+  ],
+  "checks": 2681,
+  "file_count": 3136,
+  "all_pins": true,
+  "golden_mismatches": [
+    {
+      "name": "verify_neumann_20270102_2777_author",
+      "required_golden_sha": "9f86ef337346bbef751681e1b58e0546a79774b560d10f52916e6b070b9aac24",
+      "actual_log_sha": "7ca6bbe408f6095a9b07a79c7b8b9f07a20521ba11f9370d0352a1b031627833"
+    },
+    {
+      "name": "verify_neumann_20270102_2779_author",
+      "required_golden_sha": "16d4d3f580e991226e63a5dbb911c24f4859ab5a906bf2dacc0752539d978401",
+      "actual_log_sha": "04eaea30cbf0b4f9271a841008dc6b4c7472617bcd0943616919409bbeb0078d"
+    },
+    {
+      "name": "verify_neumann_20270102_2778_author",
+      "required_golden_sha": "6bc8bbb10989f2986a19b1215992cbfa7225b481db9ffc19ed84319aee34c22b",
+      "actual_log_sha": "0b178b38206a259269bae270532de52119770aa1e9cc9b461d75e0c01955d8b8"
+    }
+  ]
+}

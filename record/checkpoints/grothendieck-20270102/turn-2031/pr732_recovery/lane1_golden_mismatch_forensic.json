@@ -1,0 +1,38 @@
+{
+  "status": "GATE_BLOCKED_EXACT_GOLDEN_SHA_MISMATCH",
+  "scope": "No source/tolerance/contract change. Original exact byte comparison failed; forensic structural diagnostic comparison only.",
+  "head": "baed0d387cb0f4f1d939e1c939dd503c4ea71909",
+  "merge_ref": "784729b347a3ebc9a34f66169096dce5eafe5cf4",
+  "shard": 1,
+  "zip_sha256": "959ba84240d917d892e7c167b4d4b32aa2150fb4ae43ad8efb9d26984a1fb03b",
+  "differences": [
+    {
+      "verifier": "2777_author",
+      "raw_golden_sha256": "9f86ef337346bbef751681e1b58e0546a79774b560d10f52916e6b070b9aac24",
+      "hosted_log_sha256": "7ca6bbe408f6095a9b07a79c7b8b9f07a20521ba11f9370d0352a1b031627833",
+      "exact_source_sha256": "ef3820ed64692b7b9ac46b514540059eb3274b0007304b12ad80aa6eedf80619",
+      "single_leaf_diff": [
+        "/heisenberg_size_product_system/6/4",
+        4.3805592e-05,
+        4.3805593e-05
+      ],
+      "unchanged_original_threshold": 0.002185379412282981,
+      "original_check": "round(abs(unc-pred),12); original strict check abs(unc-pred)<2.1*length/N**2",
+      "all_other_structural_fields_identical": true
+    },
+    {
+      "verifier": "2779_author",
+      "raw_golden_sha256": "16d4d3f580e991226e63a5dbb911c24f4859ab5a906bf2dacc0752539d978401",
+      "hosted_log_sha256": "04eaea30cbf0b4f9271a841008dc6b4c7472617bcd0943616919409bbeb0078d",
+      "exact_source_sha256": "a4fa0643d265dc7e57d792951b02753efa78d8c37034b3e596d697df0ad2ef98",
+      "single_leaf_diff": [
+        "/max_errors/full DFT optimal complex scalar discrepancy equals winding weighted variance",
+        2.0144476364780672e-16,
+        2.220446049250313e-16
+      ],
+      "unchanged_original_threshold": 1e-14,
+      "original_check": "eq(...,tol=1e-14), strict er<tol",
+      "all_other_structural_fields_identical": true
+    }
+  ]
+}
