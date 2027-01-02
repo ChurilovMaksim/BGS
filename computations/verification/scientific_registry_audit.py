@@ -1063,6 +1063,12 @@ def audit_recent_frontier(claims: dict[str, dict]) -> None:
             if power_tex not in row['manuscript'] or i not in power_numbers:
                 fail(f'{cid}: full genuine power proof lacks its own inline anchor')
             continue
+        if i in {2773, 2774}:
+            anti_tex = 'manuscript/unified_sections/neumann_20270102_antiroot_2773_2774.tex'
+            anti_numbers = winding_w6_anchors(ROOT, 'manuscript/unified_sections/grothendieck_20270101_2716_2727.tex', anti_tex)
+            if anti_tex not in row['manuscript'] or i not in anti_numbers:
+                fail(f'{cid}: exact native anti-root proof lacks its own inline anchor')
+            continue
         if i >= FRONTIER_START and (FRONTIER_TEX not in row["manuscript"] or i not in numbers):
             fail(f"{cid}: proved recent frontier claim lacks an inline manuscript anchor")
 

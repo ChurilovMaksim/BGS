@@ -1,5 +1,11 @@
 # Claim ledger
 
+## 2027-01-02: independently reviewed literal paired anti-root trace extinction
+
+**BGS-TRACE-2773 (proved at stated scope):** [Unconditional literal paired anti-root pulse normal form and closing-swap comparison](../mathematics/fixed-map/registration_trace_2773.md). True opposite-fibre paired holonomy pulse product with retained endpoint decks and exact swap trace; any fixed compact proportional band, sufficiently long logarithmic separation and polynomial label radius. Reconstructed unconditional comparison only; original four-leg gap premise G and its conditional estimates are not established.
+
+**BGS-TRACE-2774 (proved at stated scope):** [Literal anti-root normalized raw trace extinction from structural translation disjointness](../mathematics/fixed-map/registration_trace_2774.md). Fixed literal tau, N=41^n, actual anti-return mean normalized squared trace is o(1) uniformly on every compact positive proportional half-clock band. This deletes any bounded number of selected clocks, not O(N) clocks. Correlated opposite fibres retained; no four-leg gap or full signed Half/J2/Sine2 result.
+
 ## 2027-01-02: genuine spectra of fixed unitary powers
 
 **BGS-TRACE-2771 (proved at stated scope):** [Finite genuine-power obstruction to simultaneous weak Sine2 local statistics](../mathematics/fixed-map/general_weak_sine_impossible_across_genuine_unheated_power_hierarchy.md). Every finite-dimensional unitary admits a bounded continuous local discrepancy from Sine2 at one of a fixed explicit family of genuine powers at most 4096 squared; multiplicities, rare prelimit crowds and dependence of all cyclic origins allowed. Does not determine which power fails or disprove Sine2 for the original map.
