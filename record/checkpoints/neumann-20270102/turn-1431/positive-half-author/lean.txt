@@ -1,0 +1,12 @@
+Bgs.EntireNonnegativeHalf.interior_hinge (r s k : Int) :
+  hinge r s k - hinge (r - 1) s k - hinge r (s - 1) k + hinge (r - 1) (s - 1) k = atLevel (r + s) k
+Bgs.EntireNonnegativeHalf.one_sided_abel (w p : Nat → Int) (n : Nat) :
+  sumF (fun k => w k * (p k - p (k + 1))) (n + 1) =
+    w 0 * p 0 + sumF (fun k => (w (k + 1) - w k) * p (k + 1)) n - w n * p (n + 1)
+Bgs.EntireNonnegativeHalf.first_transverse_speed (v w c : TwoVector) (dv dw : Rat) (hx : dv * v.x - dw * w.x = c.x)
+  (hy : dv * v.y - dw * w.y = c.y) : dv * det2 v w = det2 c w
+Bgs.EntireNonnegativeHalf.mixed_product (a au av auv b bu bv buv : Rat) :
+  (a + au + av + auv) * (b + bu + bv + buv) - (a + au) * (b + bu) - (a + av) * (b + bv) + a * b =
+    auv * (b + bu + bv + buv) + (a + au + av) * buv + au * bv + av * bu
+Bgs.EntireNonnegativeHalf.per_slip_antidiagonal_margin :
+  196 / 100 - (97 / 100 + 98 / 100 * (97 / 100 + 2 / 100)) * (1000006 / 1000000) > 197 / 10000

@@ -1,0 +1,5 @@
+# Author gates for the full physical nonnegative hinge
+
+Scientific original 806af14a5367ef666335080e6dce63d7d7254105fa588f1e6ed3b3b947c24907. All actual dates with both overhang coordinates nonnegative, slips through .97 Lyapunov time, thresholds within .02 Lyapunov time of half, with genuine tilted one-endpoint normalization. This is not yet a statement on one negative coordinate, all slips, or literal unmarked BGS. No standalone paper.
+
+The 42,188 finite/adverse checks passed independently in normal and optimized interpreted modes. They include actual fixed-strength equilibrium multipliers, nonlinear mixed hard-face quadrature (scaled maximum .677), true finite positive Markov bridge/rare-cylinder tests, and exact signed half-line hinge controls. The 16 finite algebra/rational Lean kernels were checked by Lean 4.33.1 with warnings as errors, without placeholders; no large analytic theorem is certified merely by those algebraic formalizations. Direct external source for the ordinary periodic coboundary step is linked in §4. Mandatory independent gate is separate.
