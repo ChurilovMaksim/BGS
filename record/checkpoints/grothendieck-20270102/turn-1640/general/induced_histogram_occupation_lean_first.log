@@ -1,0 +1,11 @@
+groth-20270102/general/InducedHistogramOccupationFinite.lean:14:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  a * z
+in the target expression
+  1 - z * a - (z * b - z * (a * (z * b))) - z * (z * c) = 1 - (z * a + z * b) + (z * (z * (a * b)) - z * (z * c))
+
+a b c z : Int
+⊢ 1 - z * a - (z * b - z * (a * (z * b))) - z * (z * c) = 1 - (z * a + z * b) + (z * (z * (a * b)) - z * (z * c))
+'kato_telescoping' depends on axioms: [propext, Quot.sound]
+'return_clock_scale' depends on axioms: [propext]
+'occupation_binomial_partition' depends on axioms: [propext, Quot.sound]
+'soft_woodbury_denominator' depends on axioms: [propext, sorryAx]
