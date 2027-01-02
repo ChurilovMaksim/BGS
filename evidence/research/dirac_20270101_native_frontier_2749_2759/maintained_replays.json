@@ -1,0 +1,966 @@
+{
+  "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+  "records": [
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_matrix_scattering_and_haar_compact_obstruction.py",
+      "sha256": "ba19b5acc9744c0fe660bd51894f1265c5a8b082d43c0bbb20c3867f59905e07",
+      "mode": "normal",
+      "returncode": 0,
+      "pass_expected": true,
+      "seconds": 2.485,
+      "log_sha256": "85c37ab0a881841f47caa004487d2e9bb2d6c4290fc078fa16f437e68e053e12",
+      "output": ".08888888888888889,\n      \"trace_mean\": 0.330443155605336,\n      \"trace_square_mean\": 0.19706352220080858,\n      \"variance\": 0.0879022367703856\n    },\n    {\n      \"N\": 3,\n      \"exact_trace_mean\": 0.5,\n      \"exact_trace_square_mean\": 0.23333333333333334,\n      \"exact_variance\": 0.08333333333333333,\n      \"trace_mean\": 0.49382406821671265,\n      \"trace_square_mean\": 0.22937491365652615,\n      \"variance\": 0.08472444086265195\n    },\n    {\n      \"N\": 5,\n      \"exact_trace_mean\": 0.6666666666666666,\n      \"exact_trace_square_mean\": 0.21428571428571427,\n      \"exact_variance\": 0.05555555555555555,\n      \"trace_mean\": 0.6652042947046779,\n      \"trace_square_mean\": 0.2140040631183675,\n      \"variance\": 0.054734341264637915\n    },\n    {\n      \"N\": 8,\n      \"exact_trace_mean\": 0.7777777777777778,\n      \"exact_trace_square_mean\": 0.1696969696969697,\n      \"exact_variance\": 0.031425364758698095,\n      \"trace_mean\": 0.7769580492614216,\n      \"trace_square_mean\": 0.16922270490305336,\n      \"variance\": 0.031469401574856934\n    },\n    {\n      \"N\": 13,\n      \"exact_trace_mean\": 0.8571428571428571,\n      \"exact_trace_square_mean\": 0.12142857142857143,\n      \"exact_variance\": 0.015306122448979591,\n      \"trace_mean\": 0.8618759731163942,\n      \"trace_square_mean\": 0.12288981168282999,\n      \"variance\": 0.015854739730479114\n    },\n    {\n      \"N\": 24,\n      \"exact_trace_mean\": 0.92,\n      \"exact_trace_square_mean\": 0.07339031339031339,\n      \"exact_variance\": 0.005451851851851852,\n      \"trace_mean\": 0.9180723396313536,\n      \"trace_square_mean\": 0.07303974356377364,\n      \"variance\": 0.00539676327038029\n    }\n  ],\n  \"matrix_poisson_moments\": 75,\n  \"matrix_power_Hardy_inner_products\": 540,\n  \"max_angular_orthogonality_error\": 1.0658141037912427e-14,\n  \"sharp_spread_counterexamples\": 252\n}\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_matrix_scattering_and_haar_compact_obstruction.py",
+      "sha256": "ba19b5acc9744c0fe660bd51894f1265c5a8b082d43c0bbb20c3867f59905e07",
+      "mode": "-O",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.021,
+      "log_sha256": "1be2940dc25e2f0eea3c12e61d605c19e2f224347db6ba4398183dedd54e9b0b",
+      "output": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/dirac0101/handoff/frontier_next/computations/verification/verify_dirac_20270101_next_matrix_scattering_and_haar_compact_obstruction.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_matrix_scattering_and_haar_compact_obstruction.py",
+      "sha256": "ba19b5acc9744c0fe660bd51894f1265c5a8b082d43c0bbb20c3867f59905e07",
+      "mode": "-OO",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.02,
+      "log_sha256": "1be2940dc25e2f0eea3c12e61d605c19e2f224347db6ba4398183dedd54e9b0b",
+      "output": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/dirac0101/handoff/frontier_next/computations/verification/verify_dirac_20270101_next_matrix_scattering_and_haar_compact_obstruction.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_matrix_scattering_and_haar_compact_obstruction.py",
+      "sha256": "ba19b5acc9744c0fe660bd51894f1265c5a8b082d43c0bbb20c3867f59905e07",
+      "mode": "env1",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.022,
+      "log_sha256": "1be2940dc25e2f0eea3c12e61d605c19e2f224347db6ba4398183dedd54e9b0b",
+      "output": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/dirac0101/handoff/frontier_next/computations/verification/verify_dirac_20270101_next_matrix_scattering_and_haar_compact_obstruction.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_matrix_scattering_and_haar_compact_obstruction.py",
+      "sha256": "ba19b5acc9744c0fe660bd51894f1265c5a8b082d43c0bbb20c3867f59905e07",
+      "mode": "env2",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.021,
+      "log_sha256": "1be2940dc25e2f0eea3c12e61d605c19e2f224347db6ba4398183dedd54e9b0b",
+      "output": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/dirac0101/handoff/frontier_next/computations/verification/verify_dirac_20270101_next_matrix_scattering_and_haar_compact_obstruction.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_matrix_scattering_and_haar_compact_obstruction.py",
+      "sha256": "ba19b5acc9744c0fe660bd51894f1265c5a8b082d43c0bbb20c3867f59905e07",
+      "mode": "import-O",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.111,
+      "log_sha256": "a4aa7047c200f2b89b1791a990df79ea9716c5f6731d561f85cd9bfca534ada9",
+      "output": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"computations/verification/verify_dirac_20270101_next_matrix_scattering_and_haar_compact_obstruction.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_matrix_echo_clock_and_stationary_rank.py",
+      "sha256": "41ec80e90dca0bc7eb22a8f227574bab7c3e3d37ae0d4d07c5c345a13def38c9",
+      "mode": "normal",
+      "returncode": 0,
+      "pass_expected": true,
+      "seconds": 1.39,
+      "log_sha256": "349d88cb227b30511185825c8a75480608bd553e13dda3d58987106399f2473f",
+      "output": "{\n  \"Dirichlet_pair_checks\": 540,\n  \"Hardy_pair_checks\": 540,\n  \"degree_determinant_checks\": 45,\n  \"flat_comparator_examples\": [\n    {\n      \"N\": 3,\n      \"centered_Gram_trace\": 3.895646037578691e-09,\n      \"max_centered_eigenvalue\": 3.3257659090462533e-09,\n      \"min_intensity_singular\": 2.387216220895306e-05\n    },\n    {\n      \"N\": 5,\n      \"centered_Gram_trace\": 7.325965244563168e-09,\n      \"max_centered_eigenvalue\": 4.320463209480108e-09,\n      \"min_intensity_singular\": 1.6999358652859162e-05\n    },\n    {\n      \"N\": 9,\n      \"centered_Gram_trace\": 4.251035610058678e-09,\n      \"max_centered_eigenvalue\": 1.3388478810483131e-09,\n      \"min_intensity_singular\": 1.4879426494543908e-06\n    },\n    {\n      \"N\": 25,\n      \"centered_Gram_trace\": 1.5609428970502265e-09,\n      \"max_centered_eigenvalue\": 2.4208306545900465e-10,\n      \"min_intensity_singular\": 1.2952215338224428e-07\n    },\n    {\n      \"N\": 41,\n      \"centered_Gram_trace\": 9.799525538855547e-10,\n      \"max_centered_eigenvalue\": 9.438484954100824e-11,\n      \"min_intensity_singular\": 2.3992071383461474e-08\n    },\n    {\n      \"N\": 81,\n      \"centered_Gram_trace\": 4.94215507826069e-10,\n      \"max_centered_eigenvalue\": 2.276806309414313e-11,\n      \"min_intensity_singular\": 1.2925409139131486e-08\n    }\n  ],\n  \"full_rank_coincidence_sight_checks\": 412,\n  \"max_Dirichlet_error\": 2.9132253108538335e-13,\n  \"max_coefficient_moment_error\": 2.0250467969162855e-13,\n  \"perturbed_flat_power_checks\": 54,\n  \"quadratic_Gauss_power_checks\": 328,\n  \"stationary_Fejer_Loewner_checks\": 30\n}\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_matrix_echo_clock_and_stationary_rank.py",
+      "sha256": "41ec80e90dca0bc7eb22a8f227574bab7c3e3d37ae0d4d07c5c345a13def38c9",
+      "mode": "-O",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.02,
+      "log_sha256": "eb4456f4ada65f2b9e94e5df1fe34a9225745363d8c9f09dc0206d254548ba3c",
+      "output": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/dirac0101/handoff/frontier_next/computations/verification/verify_dirac_20270101_next_matrix_echo_clock_and_stationary_rank.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_matrix_echo_clock_and_stationary_rank.py",
+      "sha256": "41ec80e90dca0bc7eb22a8f227574bab7c3e3d37ae0d4d07c5c345a13def38c9",
+      "mode": "-OO",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.023,
+      "log_sha256": "eb4456f4ada65f2b9e94e5df1fe34a9225745363d8c9f09dc0206d254548ba3c",
+      "output": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/dirac0101/handoff/frontier_next/computations/verification/verify_dirac_20270101_next_matrix_echo_clock_and_stationary_rank.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_matrix_echo_clock_and_stationary_rank.py",
+      "sha256": "41ec80e90dca0bc7eb22a8f227574bab7c3e3d37ae0d4d07c5c345a13def38c9",
+      "mode": "env1",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.03,
+      "log_sha256": "eb4456f4ada65f2b9e94e5df1fe34a9225745363d8c9f09dc0206d254548ba3c",
+      "output": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/dirac0101/handoff/frontier_next/computations/verification/verify_dirac_20270101_next_matrix_echo_clock_and_stationary_rank.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_matrix_echo_clock_and_stationary_rank.py",
+      "sha256": "41ec80e90dca0bc7eb22a8f227574bab7c3e3d37ae0d4d07c5c345a13def38c9",
+      "mode": "env2",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.021,
+      "log_sha256": "eb4456f4ada65f2b9e94e5df1fe34a9225745363d8c9f09dc0206d254548ba3c",
+      "output": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/dirac0101/handoff/frontier_next/computations/verification/verify_dirac_20270101_next_matrix_echo_clock_and_stationary_rank.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_matrix_echo_clock_and_stationary_rank.py",
+      "sha256": "41ec80e90dca0bc7eb22a8f227574bab7c3e3d37ae0d4d07c5c345a13def38c9",
+      "mode": "import-O",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.124,
+      "log_sha256": "78a75fe4d2072c0defb4c5a952425891869796a286f8633b94e0df8cb5a8b591",
+      "output": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"computations/verification/verify_dirac_20270101_next_matrix_echo_clock_and_stationary_rank.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_echo_and_stationary_rank_independent.py",
+      "sha256": "41d64760d6db60b940a8ef0fc3658da0941218ad7c11c4bff62e0219140290d5",
+      "mode": "normal",
+      "returncode": 0,
+      "pass_expected": true,
+      "seconds": 0.743,
+      "log_sha256": "20cbed510c9ae5a4e3d0c73b6cd768c39d204571452428b6fd6de2f6db1d0b97",
+      "output": "{\"counts\": {\"degree_clock\": 75, \"dirichlet_coefficient_orthogonality\": 375, \"hardy_coefficient_orthogonality\": 375, \"rank_bound\": 1536, \"stationary_loewner\": 96}, \"scope\": \"independent exact noncommuting finite inner polynomial echoes and deterministic Fejer upper-bound diagnostics only\", \"status\": \"PASS\"}\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_echo_and_stationary_rank_independent.py",
+      "sha256": "41d64760d6db60b940a8ef0fc3658da0941218ad7c11c4bff62e0219140290d5",
+      "mode": "-O",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.029,
+      "log_sha256": "5ee567705103cfaac29d0dcd913044eaea3a22733fb1fb459e6e5fb52a0bcaa1",
+      "output": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/dirac0101/handoff/frontier_next/computations/verification/verify_dirac_20270101_next_echo_and_stationary_rank_independent.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_echo_and_stationary_rank_independent.py",
+      "sha256": "41d64760d6db60b940a8ef0fc3658da0941218ad7c11c4bff62e0219140290d5",
+      "mode": "-OO",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.024,
+      "log_sha256": "5ee567705103cfaac29d0dcd913044eaea3a22733fb1fb459e6e5fb52a0bcaa1",
+      "output": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/dirac0101/handoff/frontier_next/computations/verification/verify_dirac_20270101_next_echo_and_stationary_rank_independent.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_echo_and_stationary_rank_independent.py",
+      "sha256": "41d64760d6db60b940a8ef0fc3658da0941218ad7c11c4bff62e0219140290d5",
+      "mode": "env1",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.031,
+      "log_sha256": "5ee567705103cfaac29d0dcd913044eaea3a22733fb1fb459e6e5fb52a0bcaa1",
+      "output": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/dirac0101/handoff/frontier_next/computations/verification/verify_dirac_20270101_next_echo_and_stationary_rank_independent.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_echo_and_stationary_rank_independent.py",
+      "sha256": "41d64760d6db60b940a8ef0fc3658da0941218ad7c11c4bff62e0219140290d5",
+      "mode": "env2",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.028,
+      "log_sha256": "5ee567705103cfaac29d0dcd913044eaea3a22733fb1fb459e6e5fb52a0bcaa1",
+      "output": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/dirac0101/handoff/frontier_next/computations/verification/verify_dirac_20270101_next_echo_and_stationary_rank_independent.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_echo_and_stationary_rank_independent.py",
+      "sha256": "41d64760d6db60b940a8ef0fc3658da0941218ad7c11c4bff62e0219140290d5",
+      "mode": "import-O",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.168,
+      "log_sha256": "c7bbbfa7614a3122ff1b9f161f64551db8a65287e8ec889e7cee92a5f9aeeb57",
+      "output": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"computations/verification/verify_dirac_20270101_next_echo_and_stationary_rank_independent.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_native_full_position_intensity_rank.py",
+      "sha256": "07d42a43d2538bc37c5c1c5b9e89561b45d49fba59dd229e40dcc40ab1690a40",
+      "mode": "normal",
+      "returncode": 0,
+      "pass_expected": true,
+      "seconds": 0.388,
+      "log_sha256": "a1510c2cea3e7879ace5954a31f04cfca2ef09ecd7c2e01e2e4d78e2f4b41a8b",
+      "output": "{\"clock_controls\": 156, \"flat_intensity_adverse\": 4, \"max_power_identity_error\": 6.526215894710857e-14, \"min_float_flag_singular\": 0.3069061072088685, \"min_float_intensity_singular\": 3.183096243357493e-05, \"moderate_algebraic_times\": 27, \"oblique_flags\": 157, \"scope\": \"finite numerical geometry at moderate t, exact rearrangement; NOT literal 10^-80 numerical proof or uniform conditioning\", \"subset_ranks\": 81}\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_native_full_position_intensity_rank.py",
+      "sha256": "07d42a43d2538bc37c5c1c5b9e89561b45d49fba59dd229e40dcc40ab1690a40",
+      "mode": "-O",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.032,
+      "log_sha256": "23edc5c5ae6ec0fe6e09f157c2748426ac6b01b745b2f7a45b79e6c450f51819",
+      "output": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/dirac0101/handoff/frontier_next/computations/verification/verify_dirac_20270101_next_native_full_position_intensity_rank.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_native_full_position_intensity_rank.py",
+      "sha256": "07d42a43d2538bc37c5c1c5b9e89561b45d49fba59dd229e40dcc40ab1690a40",
+      "mode": "-OO",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.037,
+      "log_sha256": "23edc5c5ae6ec0fe6e09f157c2748426ac6b01b745b2f7a45b79e6c450f51819",
+      "output": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/dirac0101/handoff/frontier_next/computations/verification/verify_dirac_20270101_next_native_full_position_intensity_rank.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_native_full_position_intensity_rank.py",
+      "sha256": "07d42a43d2538bc37c5c1c5b9e89561b45d49fba59dd229e40dcc40ab1690a40",
+      "mode": "env1",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.039,
+      "log_sha256": "23edc5c5ae6ec0fe6e09f157c2748426ac6b01b745b2f7a45b79e6c450f51819",
+      "output": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/dirac0101/handoff/frontier_next/computations/verification/verify_dirac_20270101_next_native_full_position_intensity_rank.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_native_full_position_intensity_rank.py",
+      "sha256": "07d42a43d2538bc37c5c1c5b9e89561b45d49fba59dd229e40dcc40ab1690a40",
+      "mode": "env2",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.024,
+      "log_sha256": "23edc5c5ae6ec0fe6e09f157c2748426ac6b01b745b2f7a45b79e6c450f51819",
+      "output": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/dirac0101/handoff/frontier_next/computations/verification/verify_dirac_20270101_next_native_full_position_intensity_rank.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_native_full_position_intensity_rank.py",
+      "sha256": "07d42a43d2538bc37c5c1c5b9e89561b45d49fba59dd229e40dcc40ab1690a40",
+      "mode": "import-O",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.146,
+      "log_sha256": "1b604c5667b4eda93fdc3b10ece6f22932da70e8699250ed9f29eec53c2718c6",
+      "output": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"computations/verification/verify_dirac_20270101_next_native_full_position_intensity_rank.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_coincidence_discriminant_delay.py",
+      "sha256": "950b9d3da78fefd824c63b2c0af21aecaff90011728bb79acc60beb5a4a76b52",
+      "mode": "normal",
+      "returncode": 0,
+      "pass_expected": true,
+      "seconds": 0.278,
+      "log_sha256": "2739f34ed83de16d758d3d2ca0c5c6fede7381b249e1f01c12044709c42945c9",
+      "output": "{\n  \"all_angle_delay_controls\": 180,\n  \"complete_pin_factorization_controls\": 60,\n  \"worst_delay_inverse_relative_error\": 5.1518608551233746e-11,\n  \"worst_logdet_identity_error\": 1.418894370885937e-07,\n  \"worst_poisson_trace_relative_error\": 1.1802796966443137e-10\n}\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_coincidence_discriminant_delay.py",
+      "sha256": "950b9d3da78fefd824c63b2c0af21aecaff90011728bb79acc60beb5a4a76b52",
+      "mode": "-O",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.026,
+      "log_sha256": "d47ad008ac145395058c8b4a1abc553983fcf3b0978270405d9dd7922c2eda28",
+      "output": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/dirac0101/handoff/frontier_next/computations/verification/verify_dirac_20270101_next_coincidence_discriminant_delay.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_coincidence_discriminant_delay.py",
+      "sha256": "950b9d3da78fefd824c63b2c0af21aecaff90011728bb79acc60beb5a4a76b52",
+      "mode": "-OO",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.032,
+      "log_sha256": "d47ad008ac145395058c8b4a1abc553983fcf3b0978270405d9dd7922c2eda28",
+      "output": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/dirac0101/handoff/frontier_next/computations/verification/verify_dirac_20270101_next_coincidence_discriminant_delay.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_coincidence_discriminant_delay.py",
+      "sha256": "950b9d3da78fefd824c63b2c0af21aecaff90011728bb79acc60beb5a4a76b52",
+      "mode": "env1",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.032,
+      "log_sha256": "d47ad008ac145395058c8b4a1abc553983fcf3b0978270405d9dd7922c2eda28",
+      "output": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/dirac0101/handoff/frontier_next/computations/verification/verify_dirac_20270101_next_coincidence_discriminant_delay.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_coincidence_discriminant_delay.py",
+      "sha256": "950b9d3da78fefd824c63b2c0af21aecaff90011728bb79acc60beb5a4a76b52",
+      "mode": "env2",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.019,
+      "log_sha256": "d47ad008ac145395058c8b4a1abc553983fcf3b0978270405d9dd7922c2eda28",
+      "output": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/dirac0101/handoff/frontier_next/computations/verification/verify_dirac_20270101_next_coincidence_discriminant_delay.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_coincidence_discriminant_delay.py",
+      "sha256": "950b9d3da78fefd824c63b2c0af21aecaff90011728bb79acc60beb5a4a76b52",
+      "mode": "import-O",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.135,
+      "log_sha256": "a9fc4e6d13ede523e03f8c7743bbeb20afb58477e8f9050d43cb39c39b07d61a",
+      "output": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"computations/verification/verify_dirac_20270101_next_coincidence_discriminant_delay.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_coincidence_scattering_discriminant_independent.py",
+      "sha256": "d6fb7e9582b9ed4af34be6c76efadedd71aff6475f5ab2679baa0ef8d68d74cb",
+      "mode": "normal",
+      "returncode": 0,
+      "pass_expected": true,
+      "seconds": 0.237,
+      "log_sha256": "4b3dff13da6821bb4141e4151845f70a596717d44a4480340518164f79cbc7e6",
+      "output": "{\"generic_visible_pair_fixtures\": 36, \"log_discriminant_factorizations\": 36, \"matrix_schur_checks\": 108, \"maximum_log_identity_error\": 1.1805556532351602e-10, \"maximum_normalized_matrix_delay_error\": 9.569710253255038e-12, \"real_pin_poisson_delay_checks\": 36, \"unit_circle_delay_and_positive_determinants\": 216}\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_coincidence_scattering_discriminant_independent.py",
+      "sha256": "d6fb7e9582b9ed4af34be6c76efadedd71aff6475f5ab2679baa0ef8d68d74cb",
+      "mode": "-O",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.019,
+      "log_sha256": "5724d1e7132d5ebdc205a99545f0ee04a11f92c0031c1ebcdc8d2ce97127f5e8",
+      "output": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/dirac0101/handoff/frontier_next/computations/verification/verify_dirac_20270101_next_coincidence_scattering_discriminant_independent.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_coincidence_scattering_discriminant_independent.py",
+      "sha256": "d6fb7e9582b9ed4af34be6c76efadedd71aff6475f5ab2679baa0ef8d68d74cb",
+      "mode": "-OO",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.028,
+      "log_sha256": "5724d1e7132d5ebdc205a99545f0ee04a11f92c0031c1ebcdc8d2ce97127f5e8",
+      "output": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/dirac0101/handoff/frontier_next/computations/verification/verify_dirac_20270101_next_coincidence_scattering_discriminant_independent.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_coincidence_scattering_discriminant_independent.py",
+      "sha256": "d6fb7e9582b9ed4af34be6c76efadedd71aff6475f5ab2679baa0ef8d68d74cb",
+      "mode": "env1",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.031,
+      "log_sha256": "5724d1e7132d5ebdc205a99545f0ee04a11f92c0031c1ebcdc8d2ce97127f5e8",
+      "output": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/dirac0101/handoff/frontier_next/computations/verification/verify_dirac_20270101_next_coincidence_scattering_discriminant_independent.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_coincidence_scattering_discriminant_independent.py",
+      "sha256": "d6fb7e9582b9ed4af34be6c76efadedd71aff6475f5ab2679baa0ef8d68d74cb",
+      "mode": "env2",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.02,
+      "log_sha256": "5724d1e7132d5ebdc205a99545f0ee04a11f92c0031c1ebcdc8d2ce97127f5e8",
+      "output": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/dirac0101/handoff/frontier_next/computations/verification/verify_dirac_20270101_next_coincidence_scattering_discriminant_independent.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_coincidence_scattering_discriminant_independent.py",
+      "sha256": "d6fb7e9582b9ed4af34be6c76efadedd71aff6475f5ab2679baa0ef8d68d74cb",
+      "mode": "import-O",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.128,
+      "log_sha256": "c27decb19e645b51ad6bf8aeed64428275ba07476e1f1f682f904bf3d939ac5a",
+      "output": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"computations/verification/verify_dirac_20270101_next_coincidence_scattering_discriminant_independent.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_peer_cayley_pencil_independent.py",
+      "sha256": "357b6eba80f66dad0310fe0d87ada73f179348c3c9761922f65f522f2bea0092",
+      "mode": "normal",
+      "returncode": 0,
+      "pass_expected": true,
+      "seconds": 0.269,
+      "log_sha256": "4867cbf44da9954b9a5d980103a620fe06f640e1bd84f5c75b390d85441970fb",
+      "output": "{\"counts\": {\"exact_gap_spectrum\": 480, \"low_rank_pencil\": 912, \"rank_compression\": 912, \"raw_trace\": 144, \"uniform_variation_probe\": 3}, \"max_gap_error\": 4.703792910731863e-12, \"scope\": \"synthetic finite unitary coincidence pencil, rank interlacing and signed pulse diagnostics only\", \"status\": \"PASS\"}\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_peer_cayley_pencil_independent.py",
+      "sha256": "357b6eba80f66dad0310fe0d87ada73f179348c3c9761922f65f522f2bea0092",
+      "mode": "-O",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.024,
+      "log_sha256": "985f2bc66af6d2653af9e2ff1f43c3c436a7bd86ddd810d98cc83456586f7e17",
+      "output": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/dirac0101/handoff/frontier_next/computations/verification/verify_dirac_20270101_next_peer_cayley_pencil_independent.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_peer_cayley_pencil_independent.py",
+      "sha256": "357b6eba80f66dad0310fe0d87ada73f179348c3c9761922f65f522f2bea0092",
+      "mode": "-OO",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.021,
+      "log_sha256": "985f2bc66af6d2653af9e2ff1f43c3c436a7bd86ddd810d98cc83456586f7e17",
+      "output": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/dirac0101/handoff/frontier_next/computations/verification/verify_dirac_20270101_next_peer_cayley_pencil_independent.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_peer_cayley_pencil_independent.py",
+      "sha256": "357b6eba80f66dad0310fe0d87ada73f179348c3c9761922f65f522f2bea0092",
+      "mode": "env1",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.02,
+      "log_sha256": "985f2bc66af6d2653af9e2ff1f43c3c436a7bd86ddd810d98cc83456586f7e17",
+      "output": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/dirac0101/handoff/frontier_next/computations/verification/verify_dirac_20270101_next_peer_cayley_pencil_independent.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_peer_cayley_pencil_independent.py",
+      "sha256": "357b6eba80f66dad0310fe0d87ada73f179348c3c9761922f65f522f2bea0092",
+      "mode": "env2",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.022,
+      "log_sha256": "985f2bc66af6d2653af9e2ff1f43c3c436a7bd86ddd810d98cc83456586f7e17",
+      "output": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/dirac0101/handoff/frontier_next/computations/verification/verify_dirac_20270101_next_peer_cayley_pencil_independent.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_peer_cayley_pencil_independent.py",
+      "sha256": "357b6eba80f66dad0310fe0d87ada73f179348c3c9761922f65f522f2bea0092",
+      "mode": "import-O",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.112,
+      "log_sha256": "bccf08b8bf8b957f8946cb4528700db3572548fc6b3928d90d57546b990adc07",
+      "output": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"computations/verification/verify_dirac_20270101_next_peer_cayley_pencil_independent.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_cayley_pencil_independent.py",
+      "sha256": "11eaea6ccd88b8d814022d67449c7a52aeed36f32f8aa40654f4367d9576122e",
+      "mode": "normal",
+      "returncode": 0,
+      "pass_expected": true,
+      "seconds": 0.443,
+      "log_sha256": "0141aec763620078ad36ac699789ac796f17c7f1de214e26276b5b25b0c44bc0",
+      "output": "{\"finite_angular_Cauchy_form\": 100, \"full_signed_Abel_determinants\": 100, \"gap_spectrum_and_signed_power_tests\": 175, \"maximum_normalized_gap_recovery_error\": 1.9339592155322477e-10, \"normalized_positive_pencil_resolvents\": 100, \"rank_counting_thresholds\": 345}\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_cayley_pencil_independent.py",
+      "sha256": "11eaea6ccd88b8d814022d67449c7a52aeed36f32f8aa40654f4367d9576122e",
+      "mode": "-O",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.02,
+      "log_sha256": "bcb96e14e93b1d63f725778da48de8c69c10892cf48a4afd76b4b26ed1177750",
+      "output": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/dirac0101/handoff/frontier_next/computations/verification/verify_dirac_20270101_next_cayley_pencil_independent.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_cayley_pencil_independent.py",
+      "sha256": "11eaea6ccd88b8d814022d67449c7a52aeed36f32f8aa40654f4367d9576122e",
+      "mode": "-OO",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.021,
+      "log_sha256": "bcb96e14e93b1d63f725778da48de8c69c10892cf48a4afd76b4b26ed1177750",
+      "output": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/dirac0101/handoff/frontier_next/computations/verification/verify_dirac_20270101_next_cayley_pencil_independent.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_cayley_pencil_independent.py",
+      "sha256": "11eaea6ccd88b8d814022d67449c7a52aeed36f32f8aa40654f4367d9576122e",
+      "mode": "env1",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.022,
+      "log_sha256": "bcb96e14e93b1d63f725778da48de8c69c10892cf48a4afd76b4b26ed1177750",
+      "output": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/dirac0101/handoff/frontier_next/computations/verification/verify_dirac_20270101_next_cayley_pencil_independent.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_cayley_pencil_independent.py",
+      "sha256": "11eaea6ccd88b8d814022d67449c7a52aeed36f32f8aa40654f4367d9576122e",
+      "mode": "env2",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.023,
+      "log_sha256": "bcb96e14e93b1d63f725778da48de8c69c10892cf48a4afd76b4b26ed1177750",
+      "output": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/dirac0101/handoff/frontier_next/computations/verification/verify_dirac_20270101_next_cayley_pencil_independent.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_cayley_pencil_independent.py",
+      "sha256": "11eaea6ccd88b8d814022d67449c7a52aeed36f32f8aa40654f4367d9576122e",
+      "mode": "import-O",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.141,
+      "log_sha256": "97a14b50a113598a186cc9418957fdd6c2dbad53c1bd552b5f11a9f3480b4a95",
+      "output": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"computations/verification/verify_dirac_20270101_next_cayley_pencil_independent.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_semisimple_normalizer_flux.py",
+      "sha256": "e9dc4a3e279e9421bd5fc9b40383370b71509f500ddf973e9e1418f79c734d3e",
+      "mode": "normal",
+      "returncode": 0,
+      "pass_expected": true,
+      "seconds": 0.724,
+      "log_sha256": "232fb6a52f0ecbba7ed7c24a4793c5ab079aa20d498a5ec0704e5d506db2cf89",
+      "output": "{\"balanced_splits\": 839, \"cycle_orders\": 770, \"flux_integer_controls\": 420, \"missing_anchor_adverse\": 5, \"principal_wrap_controls\": 600, \"scope\": \"finite only; compact classification and actual native asymptotic proof not formalized\", \"tensor_permutation_trace\": 90}\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_semisimple_normalizer_flux.py",
+      "sha256": "e9dc4a3e279e9421bd5fc9b40383370b71509f500ddf973e9e1418f79c734d3e",
+      "mode": "-O",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.027,
+      "log_sha256": "a5e859bd3e2a0dc373eca18b809a346e0a349e93732dff36ba9de51cfa75619b",
+      "output": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/dirac0101/handoff/frontier_next/computations/verification/verify_dirac_20270101_next_semisimple_normalizer_flux.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_semisimple_normalizer_flux.py",
+      "sha256": "e9dc4a3e279e9421bd5fc9b40383370b71509f500ddf973e9e1418f79c734d3e",
+      "mode": "-OO",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.019,
+      "log_sha256": "a5e859bd3e2a0dc373eca18b809a346e0a349e93732dff36ba9de51cfa75619b",
+      "output": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/dirac0101/handoff/frontier_next/computations/verification/verify_dirac_20270101_next_semisimple_normalizer_flux.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_semisimple_normalizer_flux.py",
+      "sha256": "e9dc4a3e279e9421bd5fc9b40383370b71509f500ddf973e9e1418f79c734d3e",
+      "mode": "env1",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.027,
+      "log_sha256": "a5e859bd3e2a0dc373eca18b809a346e0a349e93732dff36ba9de51cfa75619b",
+      "output": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/dirac0101/handoff/frontier_next/computations/verification/verify_dirac_20270101_next_semisimple_normalizer_flux.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_semisimple_normalizer_flux.py",
+      "sha256": "e9dc4a3e279e9421bd5fc9b40383370b71509f500ddf973e9e1418f79c734d3e",
+      "mode": "env2",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.031,
+      "log_sha256": "a5e859bd3e2a0dc373eca18b809a346e0a349e93732dff36ba9de51cfa75619b",
+      "output": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/dirac0101/handoff/frontier_next/computations/verification/verify_dirac_20270101_next_semisimple_normalizer_flux.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_semisimple_normalizer_flux.py",
+      "sha256": "e9dc4a3e279e9421bd5fc9b40383370b71509f500ddf973e9e1418f79c734d3e",
+      "mode": "import-O",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.122,
+      "log_sha256": "56dc18e7e918e53eeefc11b9653bba2a2bd63d73435302a1720d40bcf5c9e6e1",
+      "output": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"computations/verification/verify_dirac_20270101_next_semisimple_normalizer_flux.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_audit_semisimple_product_flux.py",
+      "sha256": "316d610f7856ab5a6f0d3e85a5aeb0df7029b8212475509041e4b900e73d8669",
+      "mode": "normal",
+      "returncode": 0,
+      "pass_expected": true,
+      "seconds": 0.2,
+      "log_sha256": "444d4e63fb9cf89f1b7b338041a2d6086b8411e839cebf121e0cbf3cbeb722f0",
+      "output": "{\"counts\": {\"actual_tensor_cycle_trace\": 16, \"balanced_no_gcd_count\": 256, \"exact_moved_factors_bound\": 16, \"greedy_balanced_split\": 350, \"integer_pair_clock_intervals\": 5784, \"permutation_order_kills\": 16, \"spectator_Lie_dim_bound\": 13, \"unique_dominant_factor\": 13}, \"source\": \"1ba5e9b4839daf81fede69b73d8655ff3d50a6ea40ec26ed7f2a539ab09c2ede\", \"status\": \"PASS\"}\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_audit_semisimple_product_flux.py",
+      "sha256": "316d610f7856ab5a6f0d3e85a5aeb0df7029b8212475509041e4b900e73d8669",
+      "mode": "-O",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.022,
+      "log_sha256": "8126e82a3dad44c6c12895acb378f69993e5a64197865335bff852c9136ab985",
+      "output": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/dirac0101/handoff/frontier_next/computations/verification/verify_dirac_20270101_next_audit_semisimple_product_flux.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_audit_semisimple_product_flux.py",
+      "sha256": "316d610f7856ab5a6f0d3e85a5aeb0df7029b8212475509041e4b900e73d8669",
+      "mode": "-OO",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.021,
+      "log_sha256": "8126e82a3dad44c6c12895acb378f69993e5a64197865335bff852c9136ab985",
+      "output": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/dirac0101/handoff/frontier_next/computations/verification/verify_dirac_20270101_next_audit_semisimple_product_flux.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_audit_semisimple_product_flux.py",
+      "sha256": "316d610f7856ab5a6f0d3e85a5aeb0df7029b8212475509041e4b900e73d8669",
+      "mode": "env1",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.021,
+      "log_sha256": "8126e82a3dad44c6c12895acb378f69993e5a64197865335bff852c9136ab985",
+      "output": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/dirac0101/handoff/frontier_next/computations/verification/verify_dirac_20270101_next_audit_semisimple_product_flux.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_audit_semisimple_product_flux.py",
+      "sha256": "316d610f7856ab5a6f0d3e85a5aeb0df7029b8212475509041e4b900e73d8669",
+      "mode": "env2",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.021,
+      "log_sha256": "8126e82a3dad44c6c12895acb378f69993e5a64197865335bff852c9136ab985",
+      "output": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/dirac0101/handoff/frontier_next/computations/verification/verify_dirac_20270101_next_audit_semisimple_product_flux.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_audit_semisimple_product_flux.py",
+      "sha256": "316d610f7856ab5a6f0d3e85a5aeb0df7029b8212475509041e4b900e73d8669",
+      "mode": "import-O",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.138,
+      "log_sha256": "85adb0f1c53f904f9301a907fb9faabcfddf7a89a935b670f1a3e932708ce59a",
+      "output": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"computations/verification/verify_dirac_20270101_next_audit_semisimple_product_flux.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_check_native_seventy_overlap.py",
+      "sha256": "05696cf6f01890e2dfe44df614a37d87333b9024c842616d60d2d52e433b07a5",
+      "mode": "normal",
+      "returncode": 0,
+      "pass_expected": true,
+      "seconds": 0.577,
+      "log_sha256": "ff5896284798f651297315685a2e1c8c2e4dfd339dae86047140255e7e2a0a8f",
+      "output": "911a83d5746f38a948b9d37a29a1d37546cd25d95070460b923a00ea0e0bbc52; 79520 exact native intermediate harmonic controls, 70 bare aliased witnesses, 70 Gaussian Hessian determinant controls; max separation-error ratio=7.678e-14; PASS finite scoped\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_check_native_seventy_overlap.py",
+      "sha256": "05696cf6f01890e2dfe44df614a37d87333b9024c842616d60d2d52e433b07a5",
+      "mode": "-O",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.023,
+      "log_sha256": "2534ca8ee246e4b058dce2516eeb56e868085f794c805343093813e845b48621",
+      "output": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/dirac0101/handoff/frontier_next/computations/verification/verify_dirac_20270101_next_check_native_seventy_overlap.py\", line 3, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_check_native_seventy_overlap.py",
+      "sha256": "05696cf6f01890e2dfe44df614a37d87333b9024c842616d60d2d52e433b07a5",
+      "mode": "-OO",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.019,
+      "log_sha256": "2534ca8ee246e4b058dce2516eeb56e868085f794c805343093813e845b48621",
+      "output": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/dirac0101/handoff/frontier_next/computations/verification/verify_dirac_20270101_next_check_native_seventy_overlap.py\", line 3, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_check_native_seventy_overlap.py",
+      "sha256": "05696cf6f01890e2dfe44df614a37d87333b9024c842616d60d2d52e433b07a5",
+      "mode": "env1",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.025,
+      "log_sha256": "2534ca8ee246e4b058dce2516eeb56e868085f794c805343093813e845b48621",
+      "output": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/dirac0101/handoff/frontier_next/computations/verification/verify_dirac_20270101_next_check_native_seventy_overlap.py\", line 3, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_check_native_seventy_overlap.py",
+      "sha256": "05696cf6f01890e2dfe44df614a37d87333b9024c842616d60d2d52e433b07a5",
+      "mode": "env2",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.022,
+      "log_sha256": "2534ca8ee246e4b058dce2516eeb56e868085f794c805343093813e845b48621",
+      "output": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/dirac0101/handoff/frontier_next/computations/verification/verify_dirac_20270101_next_check_native_seventy_overlap.py\", line 3, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_check_native_seventy_overlap.py",
+      "sha256": "05696cf6f01890e2dfe44df614a37d87333b9024c842616d60d2d52e433b07a5",
+      "mode": "import-O",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.134,
+      "log_sha256": "c4798ddd9b5ed95e82abf5530db10e8e3c38d86cacff84bce28b4b261d222d32",
+      "output": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"computations/verification/verify_dirac_20270101_next_check_native_seventy_overlap.py\", line 3, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_sparse_arrow_network_independent.py",
+      "sha256": "56359825690591dc83d0caa2ee3a64113c6fc6efaaa1964ffc94bcf0548bff8e",
+      "mode": "normal",
+      "returncode": 0,
+      "pass_expected": true,
+      "seconds": 0.688,
+      "log_sha256": "165319aa3c692db5c0a4cc51c24780b018365160b678ee6493145b40c0c00299",
+      "output": "{\"counts\": {\"cross_cycle_marks\": 16, \"global_absolute_adverse\": 3, \"hook_matrix_orthogonality\": 12548, \"marked_signed_chain\": 147, \"mask_sum\": 65280, \"nonrelative_adverse\": 1, \"pole_order\": 4362, \"stable_marks\": 123, \"support_excluded\": 33280}, \"scope\": \"exact finite pinned arrow and Walsh marked-chain controls; no global marked permutation pressure or physical local decomposition\", \"status\": \"PASS\"}\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_sparse_arrow_network_independent.py",
+      "sha256": "56359825690591dc83d0caa2ee3a64113c6fc6efaaa1964ffc94bcf0548bff8e",
+      "mode": "-O",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.024,
+      "log_sha256": "a8f0fd9261d399630b186bd81c34e488638a30bc1a639a8e1a2b3e8e56b90cf4",
+      "output": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/dirac0101/handoff/frontier_next/computations/verification/verify_dirac_20270101_next_sparse_arrow_network_independent.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_sparse_arrow_network_independent.py",
+      "sha256": "56359825690591dc83d0caa2ee3a64113c6fc6efaaa1964ffc94bcf0548bff8e",
+      "mode": "-OO",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.031,
+      "log_sha256": "a8f0fd9261d399630b186bd81c34e488638a30bc1a639a8e1a2b3e8e56b90cf4",
+      "output": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/dirac0101/handoff/frontier_next/computations/verification/verify_dirac_20270101_next_sparse_arrow_network_independent.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_sparse_arrow_network_independent.py",
+      "sha256": "56359825690591dc83d0caa2ee3a64113c6fc6efaaa1964ffc94bcf0548bff8e",
+      "mode": "env1",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.024,
+      "log_sha256": "a8f0fd9261d399630b186bd81c34e488638a30bc1a639a8e1a2b3e8e56b90cf4",
+      "output": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/dirac0101/handoff/frontier_next/computations/verification/verify_dirac_20270101_next_sparse_arrow_network_independent.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_sparse_arrow_network_independent.py",
+      "sha256": "56359825690591dc83d0caa2ee3a64113c6fc6efaaa1964ffc94bcf0548bff8e",
+      "mode": "env2",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.024,
+      "log_sha256": "a8f0fd9261d399630b186bd81c34e488638a30bc1a639a8e1a2b3e8e56b90cf4",
+      "output": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/dirac0101/handoff/frontier_next/computations/verification/verify_dirac_20270101_next_sparse_arrow_network_independent.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_sparse_arrow_network_independent.py",
+      "sha256": "56359825690591dc83d0caa2ee3a64113c6fc6efaaa1964ffc94bcf0548bff8e",
+      "mode": "import-O",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.115,
+      "log_sha256": "12b5e995193baea592024a589f99cc7f0f20e31a4715f306a97e7eaa0727bd3c",
+      "output": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"computations/verification/verify_dirac_20270101_next_sparse_arrow_network_independent.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_sparse_arrow_and_cycle_defect.py",
+      "sha256": "fba75f0a0a91f998da8b5c5ef84f95dfb6136801691187da676cf8e118f198a4",
+      "mode": "normal",
+      "returncode": 0,
+      "pass_expected": true,
+      "seconds": 0.947,
+      "log_sha256": "04447805f59b3dc088194929c3bdd094f20b4f5ee13e30eb71a089394fdc4920",
+      "output": "{\"arrow_source\": \"2012dee2004b871a4c38f68dd246960dd651672a37ad79ac85d6481dbeb051ac\", \"counts\": {\"exact_noncommon_poles\": 5330, \"exact_sparse_arrow_sign_reversal\": 33220, \"explicit_signed_chain_sum\": 54, \"pointwise_marked_chain_bound\": 3780, \"restricted_hook_exact_kill\": 280}, \"max_errors\": {\"restricted_hook_orthogonality\": 2.2377932840100812e-17, \"signed_path_combine_first\": 2.710505431213761e-20}, \"network_source\": \"6641437c19df6f41e18dcca9d2d7c7741f5786d36490098c00d3d1ea39c1ae2f\", \"status\": \"PASS\"}\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_sparse_arrow_and_cycle_defect.py",
+      "sha256": "fba75f0a0a91f998da8b5c5ef84f95dfb6136801691187da676cf8e118f198a4",
+      "mode": "-O",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.032,
+      "log_sha256": "e8ce366d9cf419f290fac1b8d44b7ef521371ef8135a943718169543ea828859",
+      "output": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/dirac0101/handoff/frontier_next/computations/verification/verify_dirac_20270101_next_sparse_arrow_and_cycle_defect.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_sparse_arrow_and_cycle_defect.py",
+      "sha256": "fba75f0a0a91f998da8b5c5ef84f95dfb6136801691187da676cf8e118f198a4",
+      "mode": "-OO",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.019,
+      "log_sha256": "e8ce366d9cf419f290fac1b8d44b7ef521371ef8135a943718169543ea828859",
+      "output": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/dirac0101/handoff/frontier_next/computations/verification/verify_dirac_20270101_next_sparse_arrow_and_cycle_defect.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_sparse_arrow_and_cycle_defect.py",
+      "sha256": "fba75f0a0a91f998da8b5c5ef84f95dfb6136801691187da676cf8e118f198a4",
+      "mode": "env1",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.031,
+      "log_sha256": "e8ce366d9cf419f290fac1b8d44b7ef521371ef8135a943718169543ea828859",
+      "output": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/dirac0101/handoff/frontier_next/computations/verification/verify_dirac_20270101_next_sparse_arrow_and_cycle_defect.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_sparse_arrow_and_cycle_defect.py",
+      "sha256": "fba75f0a0a91f998da8b5c5ef84f95dfb6136801691187da676cf8e118f198a4",
+      "mode": "env2",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.029,
+      "log_sha256": "e8ce366d9cf419f290fac1b8d44b7ef521371ef8135a943718169543ea828859",
+      "output": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/dirac0101/handoff/frontier_next/computations/verification/verify_dirac_20270101_next_sparse_arrow_and_cycle_defect.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_sparse_arrow_and_cycle_defect.py",
+      "sha256": "fba75f0a0a91f998da8b5c5ef84f95dfb6136801691187da676cf8e118f198a4",
+      "mode": "import-O",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.109,
+      "log_sha256": "d58a8872b352e4b31b0a7753bc73a73eb56153186de6ed2fd1785f20d5381bef",
+      "output": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"computations/verification/verify_dirac_20270101_next_sparse_arrow_and_cycle_defect.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_matrix_slater_independent_peer.py",
+      "sha256": "ab08c66dcda7b4282e7f4160b25b49b2288d0cc0f059361763eac6dc1aeb31b1",
+      "mode": "normal",
+      "returncode": 0,
+      "pass_expected": true,
+      "seconds": 1.249,
+      "log_sha256": "7deef7f67d58871adfc90ce51d96e5657ae092d0e4a05033de16a8a05b4485e8",
+      "output": "{\"counts\": {\"frobenius_square_root\": 40, \"hidden_singular_dust\": 20, \"layer_cake\": 40, \"mixed_carrier_cycles\": 4392, \"purification\": 120, \"step_grid_count\": 720, \"tail_factorization\": 768}, \"max_overlap_distance_to_bound_ratio\": 0.4620882549109495, \"max_projector_gap_to_trace\": 1.824558412647677, \"scope\": \"independent finite positive matrix/purification/escape/rounding controls, not proof of actual native law\", \"status\": \"PASS\"}\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_matrix_slater_independent_peer.py",
+      "sha256": "ab08c66dcda7b4282e7f4160b25b49b2288d0cc0f059361763eac6dc1aeb31b1",
+      "mode": "-O",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.02,
+      "log_sha256": "185849474c2424d099902c715a02a59596330ae6e87b528393f588d6f155cc8a",
+      "output": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/dirac0101/handoff/frontier_next/computations/verification/verify_dirac_20270101_next_matrix_slater_independent_peer.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_matrix_slater_independent_peer.py",
+      "sha256": "ab08c66dcda7b4282e7f4160b25b49b2288d0cc0f059361763eac6dc1aeb31b1",
+      "mode": "-OO",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.018,
+      "log_sha256": "185849474c2424d099902c715a02a59596330ae6e87b528393f588d6f155cc8a",
+      "output": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/dirac0101/handoff/frontier_next/computations/verification/verify_dirac_20270101_next_matrix_slater_independent_peer.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_matrix_slater_independent_peer.py",
+      "sha256": "ab08c66dcda7b4282e7f4160b25b49b2288d0cc0f059361763eac6dc1aeb31b1",
+      "mode": "env1",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.018,
+      "log_sha256": "185849474c2424d099902c715a02a59596330ae6e87b528393f588d6f155cc8a",
+      "output": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/dirac0101/handoff/frontier_next/computations/verification/verify_dirac_20270101_next_matrix_slater_independent_peer.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_matrix_slater_independent_peer.py",
+      "sha256": "ab08c66dcda7b4282e7f4160b25b49b2288d0cc0f059361763eac6dc1aeb31b1",
+      "mode": "env2",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.021,
+      "log_sha256": "185849474c2424d099902c715a02a59596330ae6e87b528393f588d6f155cc8a",
+      "output": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/dirac0101/handoff/frontier_next/computations/verification/verify_dirac_20270101_next_matrix_slater_independent_peer.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_matrix_slater_independent_peer.py",
+      "sha256": "ab08c66dcda7b4282e7f4160b25b49b2288d0cc0f059361763eac6dc1aeb31b1",
+      "mode": "import-O",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.108,
+      "log_sha256": "e353951cfce6d31efaa69a84d0d0ca506545406c598f256b6d9e4fd7a5ab230f",
+      "output": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"computations/verification/verify_dirac_20270101_next_matrix_slater_independent_peer.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_check_matrix_colored_robustness.py",
+      "sha256": "17023952d5eb75df05573568fbb45f8da1902120248d6a763fe31f8a67299f7e",
+      "mode": "normal",
+      "returncode": 0,
+      "pass_expected": true,
+      "seconds": 6.162,
+      "log_sha256": "2e9a865a8b84e1d1915b3582ca1df95f3a118cf383d317b41c97741fda1dd7fc",
+      "output": "{'general_negative_association_infrared_floor.md': '2d2f8ed1e377df7b0f4f5077e6f4c58591aa36b4e6a84264c4f892803d28e22d', 'general_matrix_fermi_sea_inverse_budget.md': 'aa2b3c1ffb81dac685f47a268206581f7687b2b8b638fc669a226ea787fa10de', 'general_colored_slater_complete_profile_closure.md': 'c903b970b1fb7569b323220aa9e29a55603023ca8a713681086f58b3d0b1cce4', 'native_adversarial_rank_phase_port_mark_transfer.md': '0063a6c5ad1244801976d80d80667518a65849ff6621288bdbc46a1221244dd7', 'native_robust_logarithmic_observation_horizon.md': '15ab6ece5230d70d5d64ff7dc309b8200cacf9776545acd4b36e4fcbfec22714'}\nNA floor + colored exact exchange 9807; purification 40; color-tail cycle 520; sparse-rank 54; binary complex tails 75; period count 2500; PASS scoped\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_check_matrix_colored_robustness.py",
+      "sha256": "17023952d5eb75df05573568fbb45f8da1902120248d6a763fe31f8a67299f7e",
+      "mode": "-O",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.022,
+      "log_sha256": "c961082bccf0184cada9676702295a238ee8f63c0f73a183d558a4e701690bc4",
+      "output": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/dirac0101/handoff/frontier_next/computations/verification/verify_dirac_20270101_next_check_matrix_colored_robustness.py\", line 3, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_check_matrix_colored_robustness.py",
+      "sha256": "17023952d5eb75df05573568fbb45f8da1902120248d6a763fe31f8a67299f7e",
+      "mode": "-OO",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.028,
+      "log_sha256": "c961082bccf0184cada9676702295a238ee8f63c0f73a183d558a4e701690bc4",
+      "output": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/dirac0101/handoff/frontier_next/computations/verification/verify_dirac_20270101_next_check_matrix_colored_robustness.py\", line 3, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_check_matrix_colored_robustness.py",
+      "sha256": "17023952d5eb75df05573568fbb45f8da1902120248d6a763fe31f8a67299f7e",
+      "mode": "env1",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.027,
+      "log_sha256": "c961082bccf0184cada9676702295a238ee8f63c0f73a183d558a4e701690bc4",
+      "output": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/dirac0101/handoff/frontier_next/computations/verification/verify_dirac_20270101_next_check_matrix_colored_robustness.py\", line 3, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_check_matrix_colored_robustness.py",
+      "sha256": "17023952d5eb75df05573568fbb45f8da1902120248d6a763fe31f8a67299f7e",
+      "mode": "env2",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.024,
+      "log_sha256": "c961082bccf0184cada9676702295a238ee8f63c0f73a183d558a4e701690bc4",
+      "output": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/dirac0101/handoff/frontier_next/computations/verification/verify_dirac_20270101_next_check_matrix_colored_robustness.py\", line 3, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_check_matrix_colored_robustness.py",
+      "sha256": "17023952d5eb75df05573568fbb45f8da1902120248d6a763fe31f8a67299f7e",
+      "mode": "import-O",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.128,
+      "log_sha256": "31f6a998e7d179b83b2b8a358aee97afe112c6cb04b8172487a7323c1e22dc1e",
+      "output": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"computations/verification/verify_dirac_20270101_next_check_matrix_colored_robustness.py\", line 3, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_exact_source_binding.py",
+      "sha256": "1df65e6435297cd61fe68bfd27f1837516ee67ded94dcd40821fe3767fee220a",
+      "mode": "normal",
+      "returncode": 0,
+      "pass_expected": true,
+      "seconds": 0.047,
+      "log_sha256": "289e7cb9f2e472608305e709951cc69589979d62dfb807183e40b67f69c0ee4b",
+      "output": "{\"exact_source_bound_files\": 89, \"status\": \"PASS\"}\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_exact_source_binding.py",
+      "sha256": "1df65e6435297cd61fe68bfd27f1837516ee67ded94dcd40821fe3767fee220a",
+      "mode": "-O",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.031,
+      "log_sha256": "47d139b2c068efd5cb53ccf063f777787882eee340920d8007a52bd3d296eb0f",
+      "output": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/dirac0101/handoff/frontier_next/computations/verification/verify_dirac_20270101_next_exact_source_binding.py\", line 2, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_exact_source_binding.py",
+      "sha256": "1df65e6435297cd61fe68bfd27f1837516ee67ded94dcd40821fe3767fee220a",
+      "mode": "-OO",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.024,
+      "log_sha256": "47d139b2c068efd5cb53ccf063f777787882eee340920d8007a52bd3d296eb0f",
+      "output": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/dirac0101/handoff/frontier_next/computations/verification/verify_dirac_20270101_next_exact_source_binding.py\", line 2, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_exact_source_binding.py",
+      "sha256": "1df65e6435297cd61fe68bfd27f1837516ee67ded94dcd40821fe3767fee220a",
+      "mode": "env1",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.029,
+      "log_sha256": "47d139b2c068efd5cb53ccf063f777787882eee340920d8007a52bd3d296eb0f",
+      "output": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/dirac0101/handoff/frontier_next/computations/verification/verify_dirac_20270101_next_exact_source_binding.py\", line 2, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_exact_source_binding.py",
+      "sha256": "1df65e6435297cd61fe68bfd27f1837516ee67ded94dcd40821fe3767fee220a",
+      "mode": "env2",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.021,
+      "log_sha256": "47d139b2c068efd5cb53ccf063f777787882eee340920d8007a52bd3d296eb0f",
+      "output": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/dirac0101/handoff/frontier_next/computations/verification/verify_dirac_20270101_next_exact_source_binding.py\", line 2, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "path": "computations/verification/verify_dirac_20270101_next_exact_source_binding.py",
+      "sha256": "1df65e6435297cd61fe68bfd27f1837516ee67ded94dcd40821fe3767fee220a",
+      "mode": "import-O",
+      "returncode": 1,
+      "pass_expected": true,
+      "seconds": 0.139,
+      "log_sha256": "67a2d33592140d6115181c486cae3e902e2bf10aa75198b7aea337332ff473b7",
+      "output": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"computations/verification/verify_dirac_20270101_next_exact_source_binding.py\", line 2, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    }
+  ],
+  "scope": "New exact maintained entrypoint executions, optimized modes intentionally rejected before computation."
+}
