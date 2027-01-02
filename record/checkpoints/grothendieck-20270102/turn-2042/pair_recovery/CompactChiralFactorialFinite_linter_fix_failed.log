@@ -1,0 +1,10 @@
+pair_recovery/CompactChiralFactorialFinite.lean:21:6: error: unsolved goals
+case neg
+i j k : Nat
+hij : ¬i = j
+hik : ¬i = k
+hjk : ¬j = k
+⊢ (if i = j then 0 else 1) = 1 - if i = j then 1 else 0
+'distinctCoefficient' depends on axioms: [propext, sorryAx]
+'cubicDifference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'clarkLinear' depends on axioms: [propext, Classical.choice, Quot.sound]
