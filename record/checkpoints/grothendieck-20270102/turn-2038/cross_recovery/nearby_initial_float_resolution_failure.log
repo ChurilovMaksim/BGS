@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/2405303300ef/cross_recovery/verify_actual_spectral_basis_preserving_nearby_unitary_instability.py", line 89, in <module>
+    out=[one(N,L,D) for N,L in [(401,1),(1681,2),(4001,3),(68921,3)] for D in [None,5,20]]
+         ^^^^^^^^^^
+  File "/workspace/scratch/2405303300ef/cross_recovery/verify_actual_spectral_basis_preserving_nearby_unitary_instability.py", line 70, in one
+    need(np.min(np.diff(np.sort(np.mod(theta1,2*np.pi))))>0,'simple numerical phases')
+  File "/workspace/scratch/2405303300ef/cross_recovery/verify_actual_spectral_basis_preserving_nearby_unitary_instability.py", line 8, in need
+    raise RuntimeError(why)
+RuntimeError: simple numerical phases

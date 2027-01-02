@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/2405303300ef/cross_recovery/verify_actual_spectral_basis_preserving_nearby_unitary_instability.py", line 86, in <module>
+    out=[one(N,L,D) for N,L in [(401,1),(1681,2),(4001,3),(68921,3)] for D in [None,5,20]]
+         ^^^^^^^^^^
+  File "/workspace/scratch/2405303300ef/cross_recovery/verify_actual_spectral_basis_preserving_nearby_unitary_instability.py", line 65, in one
+    need(np.max(np.abs(shift))<.2/N*(D or 1.),'reservoir shift scale')
+  File "/workspace/scratch/2405303300ef/cross_recovery/verify_actual_spectral_basis_preserving_nearby_unitary_instability.py", line 8, in need
+    raise RuntimeError(why)
+RuntimeError: reservoir shift scale

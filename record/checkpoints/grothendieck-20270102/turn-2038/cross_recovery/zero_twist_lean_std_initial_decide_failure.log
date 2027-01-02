@@ -1,0 +1,23 @@
+cross_recovery/ZeroTwistInterpolationFiniteStd.lean:22:2: error: Tactic `decide` failed for proposition
+  2 * (1 - 1 / 2) - 0 = 1
+because its `Decidable` instance
+  instDecidableEqRat (2 * (1 - 1 / 2) - 0) 1
+did not reduce to `isTrue` or `isFalse`.
+
+After unfolding the instances `instDecidableEqRat`, `Int.decEq`, `Int.instDecidableEq`, and `instDecidableEqRat.decEq`, reduction got stuck at the `Decidable` instance
+  match ((2 * (1 - 1 / 2)).sub 0).num, ↑1 with
+  | Int.ofNat a, Int.ofNat b =>
+    match decEq a b with
+    | isTrue h => isTrue ⋯
+    | isFalse h => isFalse ⋯
+  | Int.ofNat a, Int.negSucc a_1 => isFalse ⋯
+  | Int.negSucc a, Int.ofNat a_1 => isFalse ⋯
+  | Int.negSucc a, Int.negSucc b =>
+    match decEq a b with
+    | isTrue h => isTrue ⋯
+    | isFalse h => isFalse ⋯
+'zero_twist_cyclic_three_std' depends on axioms: [propext, Classical.choice, Quot.sound]
+'zero_twist_cyclic_four_std' depends on axioms: [propext, Classical.choice, Quot.sound]
+'zero_twist_vp_low_coeff_std' depends on axioms: [propext, Classical.choice, Quot.sound]
+'zero_twist_vp_edge_coeff_std' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'zero_twist_canonical_square_expansion_std' depends on axioms: [propext, Classical.choice, Quot.sound]
