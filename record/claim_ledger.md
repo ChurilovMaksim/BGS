@@ -11,6 +11,23 @@
 **BGS-TRACE-2771 (proved at stated scope):** [Finite genuine-power obstruction to simultaneous weak Sine2 local statistics](../mathematics/fixed-map/general_weak_sine_impossible_across_genuine_unheated_power_hierarchy.md). Every finite-dimensional unitary admits a bounded continuous local discrepancy from Sine2 at one of a fixed explicit family of genuine powers at most 4096 squared; multiplicities, rare prelimit crowds and dependence of all cyclic origins allowed. Does not determine which power fails or disprove Sine2 for the original map.
 
 **BGS-TRACE-2772 (proved at stated scope):** [Common-power covariance cone, Mellin-zero obstruction and a realizable hyperuniform example](../mathematics/fixed-map/general_power_covariance_cone_mellin_zeros_and_realizable_hyperuniform_law.md). Necessary common-power continuous-covariance cone, equivalence only for all divisor-projection second-order inequalities, conditional Mellin-zero inheritance including multiplicities, and an explicitly realized random two-track positive example. Not a sufficiency criterion for point-process realization, not a result on positions of zeta zeros, and not a native spectral limit.
+
+## 2027-01-01: actual full intensity, Hermitian gap readout, semisimple escape and matrix-color rigidity
+
+- **BGS-TRACE-2749**: proved at stated scope. Sharp matrix logarithm conservation and arbitrary-rank first-return trace excision. [Scope and sources](../mathematics/fixed-map/registration_trace_2749.md).
+- **BGS-TRACE-2750**: proved at stated scope. All-order coherent matrix echo clock Hardy and Dirichlet orthogonality with exact cyclic degree. [Scope and sources](../mathematics/fixed-map/registration_trace_2750.md).
+- **BGS-TRACE-2751**: proved at stated scope. Full actual physical position intensity rank and lossless cyclic coincidence scattering. [Scope and sources](../mathematics/fixed-map/registration_trace_2751.md).
+- **BGS-TRACE-2752**: proved at stated scope. Actual stationary intensity upper singular-rank distribution and flat full-rank obstruction. [Scope and sources](../mathematics/fixed-map/registration_trace_2752.md).
+- **BGS-TRACE-2753**: proved at stated scope. Exact actual physical coincidence scattering discriminant and stationary inverse delay. [Scope and sources](../mathematics/fixed-map/registration_trace_2753.md).
+- **BGS-TRACE-2754**: proved at stated scope. Complete actual pair gap Hermitian Cayley pencil and conditioning-free full signed-clock rank stability. [Scope and sources](../mathematics/fixed-map/registration_trace_2754.md).
+- **BGS-TRACE-2755**: proved at stated scope. Actual amplified flux excludes all irreducible semisimple compact models in polynomial tangent-rank window. [Scope and sources](../mathematics/fixed-map/registration_trace_2755.md).
+- **BGS-TRACE-2756**: proved at stated scope. Actual stationary intensity has seventy nonconstant eigenmodes at scale 1/N. [Scope and sources](../mathematics/fixed-map/registration_trace_2756.md).
+- **BGS-TRACE-2757**: proved at stated scope. Exact sparse-arrow finite determinant exclusion and restricted uniform-coset hook support. [Scope and sources](../mathematics/fixed-map/registration_trace_2757.md).
+- **BGS-TRACE-2758**: proved at stated scope. Matrix Fourier fermion half-Heisenberg budget enforces internal-channel collapse. [Scope and sources](../mathematics/fixed-map/registration_trace_2758.md).
+- **BGS-TRACE-2759**: proved at stated scope. Complete local closure of homogeneous colored Slater projections with Poisson dust. [Scope and sources](../mathematics/fixed-map/registration_trace_2759.md).
+
+The untouched original unheated Sine2 and full zero-twist J2 remain open. No finite-width or structural-model result is promoted to the native asymptotic law.
+
 ## 2027-01-01: actual rank flux, full physical return measurements, and general structural rigidity
 
 - **BGS-TRACE-2736**: proved at stated scope. Actual bounded-degree rational Schur normalizers have amplified native Bott rank loss. [Scope and sources](../mathematics/fixed-map/registration_trace_2736.md).
