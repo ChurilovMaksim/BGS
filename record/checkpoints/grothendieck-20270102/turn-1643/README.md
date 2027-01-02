@@ -1,0 +1,1 @@
+Raw relay checkpoint, 2027-01-02 16:43 EKB. Further all-moment peer review, local physical Haar rank-one perturbation kernel (not stationarity), and exact logical obstructions to L2 from boundary cusp or signed occupation caps. J2 and full sine law remain open. No main admission claims.
