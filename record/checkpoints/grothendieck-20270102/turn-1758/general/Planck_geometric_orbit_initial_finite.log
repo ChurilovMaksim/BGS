@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/2405303300ef/groth-20270102/general/verify_Planck_geometric_orbit_baseline.py", line 82, in <module>
+    upper("affine_centered_baseline",abs(N*centered-1),.01)
+  File "/workspace/scratch/2405303300ef/groth-20270102/general/verify_Planck_geometric_orbit_baseline.py", line 16, in upper
+    if np.any(np.asarray(x)>np.asarray(y)+tol): raise RuntimeError((k,x,y))
+                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: ('affine_centered_baseline', 0.05882352941176461, 0.01)

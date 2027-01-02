@@ -1,0 +1,102 @@
+{
+  "scope": "Fail-closed metadata observation repair, all new hosted gates required; no science or validation tolerance change.",
+  "base": "43f21c8c846dffbef2030cfc18cd99526cf51050",
+  "predecessor": "d6601dc9cd017a3e6d97c6d40ab087b9360e958e",
+  "local_head": "89486a09dbe2b614eed7bd28d77c8f65279f4c81",
+  "remote_head": "e25dff601ec35ff5b684aa49c4af5a1161f1b0c4",
+  "tree": "c3e88f8e327b00a71d21a00275930c4bfc4d4886",
+  "hosted_merge_ref": "54d01d0ff8e33b926ad97a96a2547ab50350e04a",
+  "runs": [
+    53300517048,
+    53300517011
+  ],
+  "changed_paths": [
+    "computations/maintenance/verify_workspace.py",
+    "computations/maintenance/tests/test_workspace_sources.py"
+  ],
+  "validate_versions_source_unchanged_sha256": "4fcf79fbed55580f0ee72d7dceb35435a5a48eaf9199fd7c0599746aa404d3bd",
+  "old_failure_extract_sha256": "323129e64cd42c46afe3ce8690b9aa089bf536e97ad5d41e7bc3303e7cb00058",
+  "new_actual_executable_receipt_sha256": "72aa520cf7a3d6f3c1f97698620efa4688568bf743f16271cefa3b4658a814ff",
+  "actual_execution_rows": [
+    {
+      "name": "verify_neumann_20270102_2773_author",
+      "source": "computations/verification/verify_neumann_20270102_2773_author.py",
+      "sha256": "8efaefa8447900e93961d78dc9c552f9b3af006c1b1bc2f6d4d27dd4dbf06983",
+      "source_unchanged": true,
+      "command": [
+        "/workspace/scratch/2405303300ef/groth-20270102/reconcile/pr731_dependency_fix_preview/venv/bin/python",
+        "/workspace/scratch/2405303300ef/groth-20270102/reconcile/pr731_dependency_fix/computations/verification/verify_neumann_20270102_2773_author.py"
+      ],
+      "exit_code": 0,
+      "execution_status": "passed",
+      "executable_sha256": "889c603f0d17cb54060951bcf4c4f9b8c9ebd9e52b392c70209bbb9755d797d9",
+      "seconds": 3.775,
+      "declared_wall_timeout_seconds": 360,
+      "log_sha256": "d7f67a5320e2702bd79ec241dc26162a77bbc72c34d0b54af899eced8e8fe687"
+    },
+    {
+      "name": "verify_neumann_20270102_2773_peer",
+      "source": "computations/verification/verify_neumann_20270102_2773_peer.py",
+      "sha256": "37e76f3cb58a3a5ce12b59c6c10b6df4ef6f851bfc25af3d0cbbe4d92ce8f582",
+      "source_unchanged": true,
+      "command": [
+        "/workspace/scratch/2405303300ef/groth-20270102/reconcile/pr731_dependency_fix_preview/venv/bin/python",
+        "/workspace/scratch/2405303300ef/groth-20270102/reconcile/pr731_dependency_fix/computations/verification/verify_neumann_20270102_2773_peer.py"
+      ],
+      "exit_code": 0,
+      "execution_status": "passed",
+      "executable_sha256": "889c603f0d17cb54060951bcf4c4f9b8c9ebd9e52b392c70209bbb9755d797d9",
+      "seconds": 24.883,
+      "declared_wall_timeout_seconds": 360,
+      "log_sha256": "465934697cdb185f5c9c920bca1398a2a6fea12a9185e5ad53a3c231d123f4fe"
+    },
+    {
+      "name": "verify_neumann_20270102_2774_author",
+      "source": "computations/verification/verify_neumann_20270102_2774_author.py",
+      "sha256": "1c55d8f04bf332286418c22a608a8ff2eeabc4cbcca20cbf3bf770498eed4a72",
+      "source_unchanged": true,
+      "command": [
+        "/workspace/scratch/2405303300ef/groth-20270102/reconcile/pr731_dependency_fix_preview/venv/bin/python",
+        "/workspace/scratch/2405303300ef/groth-20270102/reconcile/pr731_dependency_fix/computations/verification/verify_neumann_20270102_2774_author.py"
+      ],
+      "exit_code": 0,
+      "execution_status": "passed",
+      "executable_sha256": "889c603f0d17cb54060951bcf4c4f9b8c9ebd9e52b392c70209bbb9755d797d9",
+      "seconds": 4.898,
+      "declared_wall_timeout_seconds": 360,
+      "log_sha256": "5a5c929c05761151516f7e33125cdf5ecd8ed8ceb155694a62c51840c13d0825"
+    },
+    {
+      "name": "verify_neumann_20270102_2774_peer",
+      "source": "computations/verification/verify_neumann_20270102_2774_peer.py",
+      "sha256": "ffa4bc79f38d833f21e3472385f0cdec287d48e21575e984cec72067b102af74",
+      "source_unchanged": true,
+      "command": [
+        "/workspace/scratch/2405303300ef/groth-20270102/reconcile/pr731_dependency_fix_preview/venv/bin/python",
+        "/workspace/scratch/2405303300ef/groth-20270102/reconcile/pr731_dependency_fix/computations/verification/verify_neumann_20270102_2774_peer.py"
+      ],
+      "exit_code": 0,
+      "execution_status": "passed",
+      "executable_sha256": "889c603f0d17cb54060951bcf4c4f9b8c9ebd9e52b392c70209bbb9755d797d9",
+      "seconds": 0.814,
+      "declared_wall_timeout_seconds": 360,
+      "log_sha256": "e8e629f3afeb8368a37e474d2cdada74ce8dfd61803f7e2d6da773ac0e210689"
+    }
+  ],
+  "actual_observed_packages": {
+    "numpy": "2.3.5",
+    "sympy": "1.14.0",
+    "mpmath": "1.3.0",
+    "matplotlib": "3.10.8",
+    "scipy": "1.17.0",
+    "python-flint": "0.8.0",
+    "threadpoolctl": "3.6.0"
+  },
+  "actual_scope_tests": 13,
+  "actual_scope_test_log_sha256": "4d39006139e3d965a61dd74415596ec9a5f6a1721c3f6c4d4f71cd7ebcf43dc8",
+  "source_count": 46978,
+  "source_manifest_sha256": "4ad8ee243d2b5176cb111874680da8a1c9e0d31107c9af04cacc4fbe3844de4e",
+  "complete_plan_tasks": 2671,
+  "complete_plan_sha256": "cac25b4cae9f69dff28bc7c59a1a7244d1d4b4cac393f004766cc4e01fa4cfc4",
+  "complete_plan_receipt_sha256": "87cb9427961a7995f0341e2695ab29e26b891c5a6044a9468989b4f17f8d95ac"
+}

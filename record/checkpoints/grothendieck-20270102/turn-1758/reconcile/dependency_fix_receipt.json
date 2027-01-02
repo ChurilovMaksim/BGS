@@ -1,0 +1,52 @@
+{
+  "scope": "Dependency-only repair; no old-head status credit, all new hosted gates required.",
+  "old_head": "8f2c330e05b6fa8dd7957da786ceba5c96cabff6",
+  "old_tree": "43258d904d05ddcf447968ee613818a22e745b73",
+  "old_failed_shard_zip_sha256": "6015f20840642531f0b15c08303ffdc4ee6c745430d537143ffb23ef5167015f",
+  "old_failed_receipt_sha256": "a5fb06d770672d0005adc871c60fb74084bd517f10ebd92a047b0d5b8eb638ba",
+  "old_failed_row": {
+    "name": "verify_neumann_20270102_2773_author",
+    "source": "computations/verification/verify_neumann_20270102_2773_author.py",
+    "sha256": "8efaefa8447900e93961d78dc9c552f9b3af006c1b1bc2f6d4d27dd4dbf06983",
+    "source_unchanged": true,
+    "command": [
+      "/opt/hostedtoolcache/Python/3.13.18/x64/bin/python",
+      "/home/runner/work/BGS/BGS/computations/verification/verify_neumann_20270102_2773_author.py"
+    ],
+    "exit_code": 1,
+    "execution_status": "failed",
+    "executable_sha256": "a320e4e17ce92f6f9615eb922344155f74fbfa6855ea0aca40266dbecba7a52d",
+    "seconds": 0.165,
+    "declared_wall_timeout_seconds": 360,
+    "log_sha256": "eaa6eeefbac8cb3fc10588219d4b906a037df2620f110268aa57f8f6be0a392d"
+  },
+  "old_failure": "ModuleNotFoundError: threadpoolctl",
+  "local_control_failure_sha256": "4d8b44514bab1f186a712447d4e6ee78fe8f4ec27ab4ca009fe8d3dafea47a73",
+  "pin": "threadpoolctl==3.6.0",
+  "new_local_head": "b3f0c549c1642f1a871b10851c1771120a6f3151",
+  "new_remote_head": "d6601dc9cd017a3e6d97c6d40ab087b9360e958e",
+  "new_tree": "9fc15e984d77b12599f4dbbcd18a7787139e58b1",
+  "base": "43f21c8c846dffbef2030cfc18cd99526cf51050",
+  "only_changed_path": "requirements.txt",
+  "requirements_before_sha256": "efbf60418c3c9480798648e8243bd837c7341c1672a683a46a9490fd25249289",
+  "requirements_after_sha256": "0e6af7db96c955b418cf663a16770e09f6555220b303ec9cf4d94790c3d4135c",
+  "clean_python": "3.13.5",
+  "clean_pinned_package_versions": "reference install.log",
+  "install_log_sha256": "b1e4f6197e85daf7f1472433307353ff72ee794ba7480603916c58cac7a70969",
+  "normal_and_OO_archived_byte_identical": {
+    "2773_author": "d7f67a5320e2702bd79ec241dc26162a77bbc72c34d0b54af899eced8e8fe687",
+    "2773_peer": "465934697cdb185f5c9c920bca1398a2a6fea12a9185e5ad53a3c231d123f4fe",
+    "2774_author": "5a5c929c05761151516f7e33125cdf5ecd8ed8ceb155694a62c51840c13d0825",
+    "2774_peer": "e8e629f3afeb8368a37e474d2cdada74ce8dfd61803f7e2d6da773ac0e210689"
+  },
+  "exact_plan_sha256": "cac25b4cae9f69dff28bc7c59a1a7244d1d4b4cac393f004766cc4e01fa4cfc4",
+  "source_manifest_sha256": "9e214112765a5f5e42f167a444d11185bdf796774fbef10ab6ca3373cf2ebbf4",
+  "source_count": 46978,
+  "tasks": 2671,
+  "plan_receipt_sha256": "26777adab6808be61ece62e16c97424b1a5dc91feec4b265338a92bcf5ecdb9c",
+  "new_runs": [
+    53293819101,
+    53293819029
+  ],
+  "new_hosted_merge_ref": "e6c167662b705f9bd43261509fab71f77babfc53"
+}
