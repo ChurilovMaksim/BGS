@@ -1,0 +1,6 @@
+Bgs.TwoLyapunovDyadic.finite_moment_without_zero (p : Nat → Int) (n : Nat) :
+  recsum (fun k => ↑k * (p k - p (k + 1))) (n + 1) = recsum (fun k => p (k + 1)) n - ↑n * p (n + 1)
+Bgs.TwoLyapunovDyadic.scaled_mixed_zero_axis (u0 v0 u v : Rat) (h : u0 = v0) : u - v - (u0 - v0) = u - v
+Bgs.TwoLyapunovDyadic.normalized_face_Radon (z yp zp : Rat) (h2 : z * zp = 1) : (z * yp - 1) * zp = yp - zp
+Bgs.TwoLyapunovDyadic.double_period_modulus_budget :
+  98 / 100 - 194 / 100 * (1000006 / 1000000) / 2 - 194 / 100 / 1762 > 88 / 10000

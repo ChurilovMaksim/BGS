@@ -1,0 +1,5 @@
+# Author gates for the two-Lyapunov physical spectral calibration
+
+Frozen scientific source cd46f45e. All nonnegative true long-calendar dates: weighted squared unheated trace through .97 Lyapunov time and modulus through 1.94. Complete calendar at each measured high threshold: squared trace through .4, using the separate two-chart negative-date theorem. The exact-half full union at all slips remains open.
+
+The author program has 62,756 controls in normal and optimized mode. They include actual four nonzero-coupling equilibrium weights and an independent true one-dimensional reduction of a two-dimensional macroscopic rough invariant-density integral with logarithmically singular individual quadrants, separation of both faces, mixed Hölder scaling and exact indefinite threshold summation. A finite list of Lean 4.33.1 kernels verifies the exact summation, boundary substitutions and power ledgers with warnings as errors; the continuous dynamics appears in the analytic proof, not a purported complete Lean formalization.
