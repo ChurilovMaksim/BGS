@@ -1,0 +1,1 @@
+Raw relay checkpoint, 2027-01-02 17:38 EKB. One-doubling radial saturation iff weak unit clock, independent reviewed; candidate actual terminal small-Wiener marked Heisenberg trace transfer; further matrix defect and analytic phase results. No native clock gap, no J2/Sine2 closure, no main admission claims.
