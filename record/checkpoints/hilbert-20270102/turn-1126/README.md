@@ -1,0 +1,3 @@
+# 11:26 EKB full provisional research packet
+
+Complete 92-entry ZIP, SHA256 aa9b452baa6f74ffb5bf748a67ff76e8340ea5f8be7e49e19378cd189e57bca8, verified exact Git blob. 30-page 3-pass standalone chapter, PDF SHA ba5280597572dc627f505c7ffdd5f63a3e293d1d27e86e418cc836badc84a6e8, full unchanged seven proofs, 73 source assets and independent gates. Earlier raw proof paths and metadata retained. #727 exact 18/18 and actual ZIP/manifest verified; foreign draft is not changed. Actual main fd8671b0. New native flux ~3.4969e157 in literal finite N=41 only; independent gate pending, no tower divergence assertion. Native cold quartic coboundary analytic independent PASS. No admission to canonical registry yet. Full original BGS/Half/J2 still open.
