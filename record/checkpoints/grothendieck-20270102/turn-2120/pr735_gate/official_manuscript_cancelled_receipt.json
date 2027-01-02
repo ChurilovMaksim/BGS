@@ -1,0 +1,65 @@
+{
+  "status": "BLOCKED_OFFICIAL_MANUSCRIPT_CANCELLED",
+  "job": {
+    "id": 165130816076,
+    "name": "manuscript",
+    "status": "completed",
+    "conclusion": "cancelled",
+    "run_id": 53321243897,
+    "logs_url": null,
+    "steps": [
+      {
+        "name": "Set up job",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 1
+      },
+      {
+        "name": "Run actions/checkout@v5",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 2
+      },
+      {
+        "name": "Run actions/setup-python@v5",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 3
+      },
+      {
+        "name": "Install TeX",
+        "status": "completed",
+        "conclusion": "cancelled",
+        "number": 4
+      },
+      {
+        "name": "Build canonical unified manuscript",
+        "status": "completed",
+        "conclusion": "skipped",
+        "number": 5
+      },
+      {
+        "name": "Post Run actions/setup-python@v5",
+        "status": "completed",
+        "conclusion": "skipped",
+        "number": 9
+      },
+      {
+        "name": "Post Run actions/checkout@v5",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 10
+      },
+      {
+        "name": "Complete job",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 11
+      }
+    ]
+  },
+  "exact_head": "7eff8c85b685d8dfa1ef95fd5e841292979de403",
+  "exact_merge_ref": "d75920070251ddd4473986eeb99b5fc76e584818",
+  "scope": "Runner 15-minute configured job timeout exhausted during apt downloads (texlive-plain-generic), before compilation. Independent manuscript exact PDF already PASS but official required gate not waived. Retry exact unchanged job after attempt completes, no timeout edits.",
+  "log_sha256": "4a8e3b5e2bca75b478ae75f25924f0cf1a99473c329ebc1073096f8d63b07f77"
+}
