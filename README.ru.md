@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2639 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2774.**
-Доказано в заявленном объёме: 2568; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**2644 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2779.**
+Доказано в заявленном объёме: 2573; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,11 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-2779](mathematics/fixed-map/registration_trace_2779.md) | Bloch variance rigidity identifies feedback and canonical Wick trace energy | proved |
+| [BGS-TRACE-2778](mathematics/fixed-map/registration_trace_2778.md) | Exact W6 Wick density and common-character Heisenberg trace calibration | proved |
+| [BGS-TRACE-2777](mathematics/fixed-map/registration_trace_2777.md) | Extensive computable odd Wick phase at each real Heisenberg saddle | proved |
+| [BGS-TRACE-2776](mathematics/fixed-map/registration_trace_2776.md) | Actual quadratic contour for odd rooted saddles through fixed fraction clocks | proved |
+| [BGS-TRACE-2775](mathematics/fixed-map/registration_trace_2775.md) | Literal odd global clipped saddle unfolding and bounded-power parametrix | proved |
 | [BGS-TRACE-2774](mathematics/fixed-map/registration_trace_2774.md) | Literal anti-root normalized raw trace extinction from structural translation disjointness | proved |
 | [BGS-TRACE-2773](mathematics/fixed-map/registration_trace_2773.md) | Unconditional literal paired anti-root pulse normal form and closing-swap comparison | proved |
 | [BGS-TRACE-2772](mathematics/fixed-map/registration_trace_2772.md) | Common-power covariance cone, Mellin-zero obstruction and a realizable hyperuniform example | proved |
@@ -139,11 +144,6 @@ $$
 | [BGS-TRACE-2723](mathematics/fixed-map/registration_trace_2723.md) | Scalar Sine positive ratios force canonical component density and all exponential Hilbert-field moments | proved |
 | [BGS-TRACE-2722](mathematics/fixed-map/registration_trace_2722.md) | Actual all-rational-return selected matched plateau and full spatial signed compensation law | proved |
 | [BGS-TRACE-2721](mathematics/fixed-map/registration_trace_2721.md) | Exact actual canonical charge-resolved signed pair decomposition and rational-return conductor calibration | proved |
-| [BGS-TRACE-2720](mathematics/fixed-map/registration_trace_2720.md) | Actual positive diagonal uniformity on all polynomial torsion quotients and exact 41-adic same-orbit arithmetic echoes | proved |
-| [BGS-TRACE-2719](mathematics/fixed-map/registration_trace_2719.md) | Actual positive diagonal finite-root homoclinic Fourier compression by sparse arithmetic orbit-sum libraries | proved |
-| [BGS-TRACE-2718](mathematics/fixed-map/registration_trace_2718.md) | Exact literal W6 all-character collision-harmonic suppression and marked affine Wick contraction | proved |
-| [BGS-TRACE-2717](mathematics/fixed-map/registration_trace_2717.md) | Uniform all-order absolute Beta localization and compact adjusted microscopic probes | proved |
-| [BGS-TRACE-2716](mathematics/fixed-map/registration_trace_2716.md) | Exact central cyclic Jacobi rank-one Beta and Dirichlet duality for all fixed neutral ratios | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

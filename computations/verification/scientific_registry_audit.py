@@ -1069,6 +1069,12 @@ def audit_recent_frontier(claims: dict[str, dict]) -> None:
             if anti_tex not in row['manuscript'] or i not in anti_numbers:
                 fail(f'{cid}: exact native anti-root proof lacks its own inline anchor')
             continue
+        if 2775 <= i <= 2779:
+            phase_tex = 'manuscript/unified_sections/neumann_20270102_phase_2775_2779.tex'
+            phase_numbers = winding_w6_anchors(ROOT, 'manuscript/unified_sections/neumann_20270102_antiroot_2773_2774.tex', phase_tex)
+            if phase_tex not in row['manuscript'] or i not in phase_numbers:
+                fail(f'{cid}: exact native phase proof lacks its own inline anchor')
+            continue
         if i >= FRONTIER_START and (FRONTIER_TEX not in row["manuscript"] or i not in numbers):
             fail(f"{cid}: proved recent frontier claim lacks an inline manuscript anchor")
 

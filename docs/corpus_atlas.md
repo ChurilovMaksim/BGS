@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**3909 maintained proof notes; 10 topic views; 2639 core claim IDs.**
+**3919 maintained proof notes; 10 topic views; 2644 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 2568 |
+| proved | 2573 |
 | refuted | 1 |
 | verification-pending | 4 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 3707 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 3717 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -807,6 +807,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Uniform relative phase loss and Poisson rare-offset fields on all Heisenberg dates](../mathematics/fixed-map/native_blind_interval_pointwise_relative.md) | `BGS-TRACE-2012` (proved) |
 | [Local loss of phase information for native signed offset records](../mathematics/fixed-map/native_blind_interval_signed_raw_graph_phase_loss.md) | `BGS-TRACE-2007` (proved) |
 | [Sharp polynomial nuclear norm and exact compatible Bloch gap readout](../mathematics/fixed-map/native_bloch_polynomial_nuclear_norm_spectral_gap_transfer.md) | `BGS-TRACE-1525` (proved) |
+| [A Heisenberg variance-rigidity principle identifies the two physical feedback phases and recovers the original canonical energy with finite Wick data](../mathematics/fixed-map/native_bloch_variance_rigidity_identifies_feedback_and_canonical_wick_trace.md) | Consult proof and full ledger |
 | [A sub-Heisenberg block alternative for the full pinned signed factorial problem](../mathematics/fixed-map/native_block_global_factorial_crowding_alternative.md) | `BGS-TRACE-2030` (proved) |
 | [Block-switching one-coordinate absorption for actual coupled W6 words](../mathematics/fixed-map/native_block_switching_joint_slab_absorption.md) | Consult proof and full ledger |
 | [Native block winding residue equidistribution and the macroscopic finite-holonomy obstruction](../mathematics/fixed-map/native_block_winding_residue_equidistribution.md) | `BGS-TRACE-1579` (proved) |
@@ -1070,6 +1071,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Exact-unitary logarithmic native quasimodes with positive nonpair mass and low entropy](../mathematics/fixed-map/native_exact_unitary_logarithmic_positive_nonpair_entropy.md) | Consult proof and full ledger |
 | [Complete signed deletion of extensively low-hit long primitive singleton shores in the literal W6 germ](../mathematics/fixed-map/native_exact_w6_analytic_low_hit_shore_deletion_v2.md) | Consult proof and full ledger |
 | [Exact native W6 primitive determinant product and evaluated all-degree matched ratio kernel](../mathematics/fixed-map/native_exact_w6_primitive_matched_determinant_ratio.md) | `BGS-TRACE-1208` (proved) |
+| [The ordinary Wick phase is a single physical W6 potential: complex calibration and all-character trace approximation](../mathematics/fixed-map/native_exact_w6_wick_density_and_all_character_heisenberg_trace.md) | Consult proof and full ledger |
 | [Exact weighted unmarked Floquet cocycle and the original arithmetic-sector collapse at literal levels 33 through 45](../mathematics/fixed-map/native_exact_weighted_radical_floquet_and_literal_collapse33to45.md) | Consult proof and full ledger |
 | [Exact mixed-action caustic classification and independent all-clock thin echo mechanism](../mathematics/fixed-map/native_explicit_caustic_fibres_and_all_clock_thin_echo_transfer.md) | `BGS-TRACE-1346` (proved) |
 | [Explicit iterated-logarithmic growing-lag signed recurrence for native affine and vertex families](../mathematics/fixed-map/native_explicit_growing_lag_signed_recurrence.md) | `BGS-TRACE-1473` (proved) |
@@ -1524,7 +1526,10 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A single extremal Heisenberg band forces the full unmarked microscopic crystal](../mathematics/fixed-map/native_nyquist_extremizer_full_microscopic_crystal.md) | Consult proof and full ledger |
 | [A single self-consistent half-frame residual determines the entire local spectrum, with no resonant exceptions](../mathematics/fixed-map/native_nyquist_one_frame_crystallization_all_defects.md) | Consult proof and full ledger |
 | [Occupied pair-sum branching versus vertical branching of the genuine signed curvature](../mathematics/fixed-map/native_occupied_curvature_pair_sum_branching.md) | Consult proof and full ledger |
+| [The true odd Heisenberg-clock trace has an extensive Wick phase at each real periodic saddle](../mathematics/fixed-map/native_odd_heisenberg_each_orbit_extensive_wick_phase.md) | Consult proof and full ledger |
 | [An actual distinct-primitive insertion sector with order-one unsigned mass and vanishing signed band](../mathematics/fixed-map/native_odd_primitive_one_step_repeat_insertion_sector.md) | `BGS-TRACE-1137` (proved) |
+| [The literal odd propagator: a determinant-normalized all-orbit trace expansion through a power of the dimension](../mathematics/fixed-map/native_odd_trace_global_clipped_saddles_at_power_periods.md) | Consult proof and full ledger |
+| [An extensive all-sub-Heisenberg principal saddle law for the original odd quantum trace](../mathematics/fixed-map/native_odd_trace_quadratic_contour_all_subheisenberg_saddles.md) | Consult proof and full ledger |
 | [Actual geometric-adjacency pair monitor: scalar survival and unchanged corrected distinct-orbit deletion](../mathematics/fixed-map/native_old_corrected_geometric_adjacency_scalar_pair_survival.md) | Consult proof and full ledger |
 | [Original corrected lift: arbitrary chronological local words retain the half-expansion decay rate](../mathematics/fixed-map/native_old_moving_word_renewal_half_expansion_stability.md) | Consult proof and full ledger |
 | [One immutable orbit address for all dimensions, all Heisenberg clocks and every sensor depth](../mathematics/fixed-map/native_one_address_all_dimensions_nested_orbit_paving.md) | Consult proof and full ledger |
@@ -3622,6 +3627,11 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [BGS-TRACE-2772: Common-power covariance cone, Mellin-zero obstruction and a realizable hyperuniform example](../mathematics/fixed-map/registration_trace_2772.md) | `BGS-TRACE-2772` (proved) |
 | [BGS-TRACE-2773: Unconditional literal paired anti-root pulse normal form and closing-swap comparison](../mathematics/fixed-map/registration_trace_2773.md) | `BGS-TRACE-2773` (proved) |
 | [BGS-TRACE-2774: Literal anti-root normalized raw trace extinction from structural translation disjointness](../mathematics/fixed-map/registration_trace_2774.md) | `BGS-TRACE-2774` (proved) |
+| [BGS-TRACE-2775: Literal odd global clipped saddle unfolding and bounded-power parametrix](../mathematics/fixed-map/registration_trace_2775.md) | `BGS-TRACE-2775` (proved) |
+| [BGS-TRACE-2776: Actual quadratic contour for odd rooted saddles through fixed fraction clocks](../mathematics/fixed-map/registration_trace_2776.md) | `BGS-TRACE-2776` (proved) |
+| [BGS-TRACE-2777: Extensive computable odd Wick phase at each real Heisenberg saddle](../mathematics/fixed-map/registration_trace_2777.md) | `BGS-TRACE-2777` (proved) |
+| [BGS-TRACE-2778: Exact W6 Wick density and common-character Heisenberg trace calibration](../mathematics/fixed-map/registration_trace_2778.md) | `BGS-TRACE-2778` (proved) |
+| [BGS-TRACE-2779: Bloch variance rigidity identifies feedback and canonical Wick trace energy](../mathematics/fixed-map/registration_trace_2779.md) | `BGS-TRACE-2779` (proved) |
 | [Finite-jet interpolation at the literal map: all prescribed short trace data can survive](../mathematics/fixed-map/relative_primitive_actions_preserve_native_jets_20261211.md) | `BGS-TRACE-493` (proved) |
 | [A fixed-age replica obstruction for deterministic circular Dyson heat: extensive Fisher information survives a common uniform rotation](../mathematics/fixed-map/replica_transport_excludes_fixed_age_fisher_saturation.md) | Consult proof and full ledger |
 | [Residual-125 packets and uniform second-order splitting](../mathematics/fixed-map/residual125_uniform_splitting.md) | Consult proof and full ledger |

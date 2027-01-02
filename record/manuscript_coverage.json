@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "d32224ce82124ed2dc28a502e93d92279e29889b30720e1c723cef488535adcc",
+  "registry_sha256": "6af2d2aa08ddd1dfddfef952ae408bdbbda600503f0425776f49f531c095c7bc",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -164,6 +164,7 @@
     "manuscript/unified_sections/grothendieck_20270101_2713_2715.tex",
     "manuscript/unified_sections/grothendieck_20270101_2716_2727.tex",
     "manuscript/unified_sections/neumann_20270102_antiroot_2773_2774.tex",
+    "manuscript/unified_sections/neumann_20270102_phase_2775_2779.tex",
     "manuscript/unified_sections/november_fixed_map_continuation.tex",
     "manuscript/unified_sections/fixed_map_symmetry_crossover_coercivity.tex",
     "manuscript/unified_sections/actual_path_theorems.tex",
@@ -231,15 +232,15 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 2639,
-    "claim_sources": 2398,
-    "claims_with_prose_locator": 2500,
+    "claims": 2644,
+    "claim_sources": 2403,
+    "claims_with_prose_locator": 2505,
     "claims_with_primary_source_breadcrumb": 747,
     "claims_with_editorial_locator": 58,
-    "claims_with_either_locator": 2639,
+    "claims_with_either_locator": 2644,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 3909,
-    "topic_paths_without_direct_registered_claim": 1522
+    "maintained_topic_paths": 3919,
+    "topic_paths_without_direct_registered_claim": 1527
   },
   "claims": [
     {
@@ -123533,6 +123534,257 @@
       ],
       "registered_boundary": "Fixed literal tau, N=41^n, actual anti-return mean normalized squared trace is o(1) uniformly on every compact positive proportional half-clock band. This deletes any bounded number of selected clocks, not O(N) clocks. Correlated opposite fibres retained; no four-leg gap or full signed Half/J2/Sine2 result.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2775",
+      "state": "proved",
+      "title": "Literal odd global clipped saddle unfolding and bounded-power parametrix",
+      "source": "mathematics/fixed-map/registration_trace_2775.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/neumann_20270102_phase_2775_2779.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/neumann_20270102_phase_2775_2779.tex",
+          "line": 9
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FM-021",
+        "BGS-FM-022",
+        "BGS-TRACE-2260"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/neumann_20270102_phase_2775_2779/MANIFEST.json",
+        "evidence/research/neumann_20270102_phase_2775_2779/README.md",
+        "evidence/research/neumann_20270102_phase_2775_2779/2775/raw/turn-1422/global-clipped-saddle-peer/review.md",
+        "evidence/research/neumann_20270102_phase_2775_2779/2775/raw/turn-1422/global-clipped-saddle-author/global_clipped_saddles_finite_OO.json",
+        "evidence/research/neumann_20270102_phase_2775_2779/2775/raw/turn-1422/global-clipped-saddle-author/verify_global_clipped_saddles.py",
+        "evidence/research/neumann_20270102_phase_2775_2779/2775/raw/turn-1422/global-clipped-saddle-author/GlobalClippedSaddleFinite.lean",
+        "evidence/research/neumann_20270102_phase_2775_2779/2775/raw/turn-1422/global-clipped-saddle-author/global_clipped_saddles_lean.log",
+        "evidence/research/neumann_20270102_phase_2775_2779/2775/raw/turn-1422/global-clipped-saddle-author/global_clipped_saddles_finite.json",
+        "evidence/research/neumann_20270102_phase_2775_2779/2775/raw/turn-1422/global-clipped-saddle-author/native_odd_trace_global_clipped_saddles_at_power_periods.md",
+        "evidence/research/neumann_20270102_phase_2775_2779/2775/raw/turn-1422/global-clipped-saddle-author/GLOBAL_CLIPPED_SADDLE_SHA256SUMS",
+        "evidence/research/neumann_20270102_phase_2775_2779/2775/raw/turn-1422/global-clipped-saddle-peer/optimized.json",
+        "evidence/research/neumann_20270102_phase_2775_2779/2775/raw/turn-1422/global-clipped-saddle-peer/PEER_SHA256SUMS",
+        "evidence/research/neumann_20270102_phase_2775_2779/2775/raw/turn-1422/global-clipped-saddle-peer/normal.json",
+        "evidence/research/neumann_20270102_phase_2775_2779/2775/raw/turn-1422/global-clipped-saddle-peer/verify_clipped_periodic_saddles_independent.py",
+        "evidence/research/neumann_20270102_phase_2775_2779/2775/scope_edit_receipt.json",
+        "evidence/research/neumann_20270102_phase_2775_2779/2775/rendered_proof.tex"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_20270102_2775_author.py",
+        "computations/verification/verify_neumann_20270102_2775_peer.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/GlobalClippedSaddleFinite.lean"
+      ],
+      "registered_boundary": "Core eq(1)–(2) literal ordinary rooted odd saddle component and actual third-order parametrix operator error d≤c N^.2. Specific inverse calendar Eq(3), weighted readout and all unregistered downstream corollaries 226ed/0c3/0950/2a75 remain only in immutable raw, not admitted. No full Heisenberg signed trace approximation.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2776",
+      "state": "proved",
+      "title": "Actual quadratic contour for odd rooted saddles through fixed fraction clocks",
+      "source": "mathematics/fixed-map/registration_trace_2776.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/neumann_20270102_phase_2775_2779.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/neumann_20270102_phase_2775_2779.tex",
+          "line": 225
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2775"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/neumann_20270102_phase_2775_2779/MANIFEST.json",
+        "evidence/research/neumann_20270102_phase_2775_2779/README.md",
+        "evidence/research/neumann_20270102_phase_2775_2779/2776/raw/turn-1422/quadratic-saddle-peer/review.md",
+        "evidence/research/neumann_20270102_phase_2775_2779/2776/raw/turn-1431/quadratic-saddle-author/QuadraticAllClockSaddleFinite.lean",
+        "evidence/research/neumann_20270102_phase_2775_2779/2776/raw/turn-1431/quadratic-saddle-author/quadratic_all_clock_saddles_lean.log",
+        "evidence/research/neumann_20270102_phase_2775_2779/2776/raw/turn-1431/quadratic-saddle-author/quadratic_all_clock_saddles_finite.json",
+        "evidence/research/neumann_20270102_phase_2775_2779/2776/raw/turn-1431/quadratic-saddle-author/native_odd_trace_quadratic_contour_all_subheisenberg_saddles.md",
+        "evidence/research/neumann_20270102_phase_2775_2779/2776/raw/turn-1431/quadratic-saddle-author/quadratic_all_clock_saddles_finite_OO.json",
+        "evidence/research/neumann_20270102_phase_2775_2779/2776/raw/turn-1431/quadratic-saddle-author/verify_quadratic_all_clock_saddles.py",
+        "evidence/research/neumann_20270102_phase_2775_2779/2776/raw/turn-1431/quadratic-saddle-author/QUADRATIC_ALL_CLOCK_SADDLE_SHA256SUMS",
+        "evidence/research/neumann_20270102_phase_2775_2779/2776/raw/turn-1422/quadratic-saddle-peer/peer.json",
+        "evidence/research/neumann_20270102_phase_2775_2779/2776/raw/turn-1422/quadratic-saddle-peer/peer_OO.json",
+        "evidence/research/neumann_20270102_phase_2775_2779/2776/raw/turn-1422/quadratic-saddle-peer/check.py",
+        "evidence/research/neumann_20270102_phase_2775_2779/2776/raw/turn-1422/quadratic-saddle-peer/SHA256SUMS",
+        "evidence/research/neumann_20270102_phase_2775_2779/2776/rendered_proof.tex"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_20270102_2776_author.py",
+        "computations/verification/verify_neumann_20270102_2776_peer.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/QuadraticAllClockSaddleFinite.lean"
+      ],
+      "registered_boundary": "Actual cubic-canceling quadratic contour and O(d/N) relative saddle errors up to c_*N; no full signed sum.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2777",
+      "state": "proved",
+      "title": "Extensive computable odd Wick phase at each real Heisenberg saddle",
+      "source": "mathematics/fixed-map/registration_trace_2777.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/neumann_20270102_phase_2775_2779.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/neumann_20270102_phase_2775_2779.tex",
+          "line": 417
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2775",
+        "BGS-TRACE-2776"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/neumann_20270102_phase_2775_2779/MANIFEST.json",
+        "evidence/research/neumann_20270102_phase_2775_2779/README.md",
+        "evidence/research/neumann_20270102_phase_2775_2779/2777/raw/turn-1431/wick-phase-peer/review.md",
+        "evidence/research/neumann_20270102_phase_2775_2779/2777/raw/turn-1430-gates/extensive-wick-author/heisenberg_extensive_wick_finite.json",
+        "evidence/research/neumann_20270102_phase_2775_2779/2777/raw/turn-1430-gates/extensive-wick-author/HEISENBERG_EXTENSIVE_WICK_SHA256SUMS",
+        "evidence/research/neumann_20270102_phase_2775_2779/2777/raw/turn-1430-gates/extensive-wick-author/HeisenbergExtensiveWickFinite.lean",
+        "evidence/research/neumann_20270102_phase_2775_2779/2777/raw/turn-1430-gates/extensive-wick-author/native_odd_heisenberg_each_orbit_extensive_wick_phase.md",
+        "evidence/research/neumann_20270102_phase_2775_2779/2777/raw/turn-1430-gates/extensive-wick-author/verify_heisenberg_extensive_wick_phase.py",
+        "evidence/research/neumann_20270102_phase_2775_2779/2777/raw/turn-1430-gates/extensive-wick-author/heisenberg_extensive_wick_lean.log",
+        "evidence/research/neumann_20270102_phase_2775_2779/2777/raw/turn-1430-gates/extensive-wick-author/heisenberg_extensive_wick_finite_OO.json",
+        "evidence/research/neumann_20270102_phase_2775_2779/2777/raw/turn-1431/wick-phase-peer/peer.json",
+        "evidence/research/neumann_20270102_phase_2775_2779/2777/raw/turn-1431/wick-phase-peer/peer_OO.json",
+        "evidence/research/neumann_20270102_phase_2775_2779/2777/raw/turn-1431/wick-phase-peer/check.py",
+        "evidence/research/neumann_20270102_phase_2775_2779/2777/raw/turn-1431/wick-phase-peer/SHA256SUMS",
+        "evidence/research/neumann_20270102_phase_2775_2779/2777/rendered_proof.tex"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_20270102_2777_author.py",
+        "computations/verification/verify_neumann_20270102_2777_peer.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/HeisenbergExtensiveWickFinite.lean"
+      ],
+      "registered_boundary": "Pure imaginary directly computable extensive Wick phase |Gamma|≤Cd, relative O_D(d/N²) for every genuine unfolded rooted saddle through d≤DN, actual parametrix trace error separately; no componentwise-to-full-signed summation.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2778",
+      "state": "proved",
+      "title": "Exact W6 Wick density and common-character Heisenberg trace calibration",
+      "source": "mathematics/fixed-map/registration_trace_2778.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/neumann_20270102_phase_2775_2779.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/neumann_20270102_phase_2775_2779.tex",
+          "line": 725
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-113",
+        "BGS-TRACE-2112",
+        "BGS-TRACE-625",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-2246",
+        "BGS-TRACE-2777"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/neumann_20270102_phase_2775_2779/MANIFEST.json",
+        "evidence/research/neumann_20270102_phase_2775_2779/README.md",
+        "evidence/research/neumann_20270102_phase_2775_2779/2778/raw/turn-1433/w6-wick-peer/review.md",
+        "evidence/research/neumann_20270102_phase_2775_2779/2778/raw/turn-1436/w6-wick-author/exact_w6_wick_density_lean.log",
+        "evidence/research/neumann_20270102_phase_2775_2779/2778/raw/turn-1436/w6-wick-author/native_exact_w6_wick_density_and_all_character_heisenberg_trace.md",
+        "evidence/research/neumann_20270102_phase_2775_2779/2778/raw/turn-1436/w6-wick-author/exact_w6_wick_density_finite_OO.json",
+        "evidence/research/neumann_20270102_phase_2775_2779/2778/raw/turn-1436/w6-wick-author/EXACT_W6_WICK_DENSITY_SHA256SUMS",
+        "evidence/research/neumann_20270102_phase_2775_2779/2778/raw/turn-1436/w6-wick-author/ExactW6WickDensityFinite.lean",
+        "evidence/research/neumann_20270102_phase_2775_2779/2778/raw/turn-1436/w6-wick-author/verify_exact_w6_wick_density.py",
+        "evidence/research/neumann_20270102_phase_2775_2779/2778/raw/turn-1436/w6-wick-author/exact_w6_wick_density_finite.json",
+        "evidence/research/neumann_20270102_phase_2775_2779/2778/raw/turn-1433/w6-wick-peer/peer.json",
+        "evidence/research/neumann_20270102_phase_2775_2779/2778/raw/turn-1433/w6-wick-peer/peer_OO.json",
+        "evidence/research/neumann_20270102_phase_2775_2779/2778/raw/turn-1433/w6-wick-peer/check.py",
+        "evidence/research/neumann_20270102_phase_2775_2779/2778/raw/turn-1433/w6-wick-peer/SHA256SUMS",
+        "evidence/research/neumann_20270102_phase_2775_2779/2778/rendered_proof.tex"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_20270102_2778_author.py",
+        "computations/verification/verify_neumann_20270102_2778_peer.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/ExactW6WickDensityFinite.lean"
+      ],
+      "registered_boundary": "True winding amplitude and odd scalar calibration for all compatible characters. Gamma close to a real bi-infinite Wick Birkhoff cocycle; identification with actual W6 ground phase by repetitions. Mean-square all-character approximation, with no transfer to a single selected zero character.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2779",
+      "state": "proved",
+      "title": "Bloch variance rigidity identifies feedback and canonical Wick trace energy",
+      "source": "mathematics/fixed-map/registration_trace_2779.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/neumann_20270102_phase_2775_2779.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/neumann_20270102_phase_2775_2779.tex",
+          "line": 1019
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-765",
+        "BGS-TRACE-1539",
+        "BGS-TRACE-1527",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-2246",
+        "BGS-TRACE-2112",
+        "BGS-TRACE-113",
+        "BGS-TRACE-2778"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/neumann_20270102_phase_2775_2779/MANIFEST.json",
+        "evidence/research/neumann_20270102_phase_2775_2779/README.md",
+        "evidence/research/neumann_20270102_phase_2775_2779/2779/raw/turn-1439/feedback-rigidity-peer/review.md",
+        "evidence/research/neumann_20270102_phase_2775_2779/2779/raw/turn-1439/feedback-rigidity-author/bloch_variance_rigidity_finite.json",
+        "evidence/research/neumann_20270102_phase_2775_2779/2779/raw/turn-1439/feedback-rigidity-author/bloch_variance_rigidity_finite_OO.json",
+        "evidence/research/neumann_20270102_phase_2775_2779/2779/raw/turn-1439/feedback-rigidity-author/BlochVarianceRigidityFinite.lean",
+        "evidence/research/neumann_20270102_phase_2775_2779/2779/raw/turn-1439/feedback-rigidity-author/bloch_variance_rigidity_lean.log",
+        "evidence/research/neumann_20270102_phase_2775_2779/2779/raw/turn-1439/feedback-rigidity-author/BLOCH_VARIANCE_RIGIDITY_SHA256SUMS",
+        "evidence/research/neumann_20270102_phase_2775_2779/2779/raw/turn-1439/feedback-rigidity-author/native_bloch_variance_rigidity_identifies_feedback_and_canonical_wick_trace.md",
+        "evidence/research/neumann_20270102_phase_2775_2779/2779/raw/turn-1439/feedback-rigidity-author/verify_bloch_variance_rigidity.py",
+        "evidence/research/neumann_20270102_phase_2775_2779/2779/raw/turn-1439/feedback-rigidity-peer/peer.json",
+        "evidence/research/neumann_20270102_phase_2775_2779/2779/raw/turn-1439/feedback-rigidity-peer/peer_OO.json",
+        "evidence/research/neumann_20270102_phase_2775_2779/2779/raw/turn-1439/feedback-rigidity-peer/check.py",
+        "evidence/research/neumann_20270102_phase_2775_2779/2779/raw/turn-1439/feedback-rigidity-peer/SHA256SUMS",
+        "evidence/research/neumann_20270102_phase_2775_2779/2779/rendered_proof.tex"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_20270102_2779_author.py",
+        "computations/verification/verify_neumann_20270102_2779_peer.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/BlochVarianceRigidityFinite.lean"
+      ],
+      "registered_boundary": "Exact periodic identification of physical correction B2 and Wick cocycle using calibrated common-character variance, exponential error in finite Gamma, additive original zero-character tent-energy transfer O((log N)^-1/2), individual complex trace O(1/N) with B4 retained, scalar-refit strictly positive variance. Full Wick interference not evaluated; no native BGS/Half/J2.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -130102,6 +130354,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_bloch_variance_rigidity_identifies_feedback_and_canonical_wick_trace.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_block_global_factorial_crowding_alternative.md",
       "topics": [
         "fixed-map"
@@ -132191,6 +132450,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1208"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_exact_w6_wick_density_and_all_character_heisenberg_trace.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_exact_weighted_radical_floquet_and_literal_collapse33to45.md",
@@ -135846,6 +136112,13 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/native_odd_heisenberg_each_orbit_extensive_wick_phase.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_odd_primitive_one_step_repeat_insertion_sector.md",
       "topics": [
         "fixed-map"
@@ -135853,6 +136126,20 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1137"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_odd_trace_global_clipped_saddles_at_power_periods.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_odd_trace_quadratic_contour_all_subheisenberg_saddles.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_old_corrected_geometric_adjacency_scalar_pair_survival.md",
@@ -153546,6 +153833,51 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-2774"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2775.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2775"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2776.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2776"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2777.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2777"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2778.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2778"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2779.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2779"
       ]
     },
     {
