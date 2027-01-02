@@ -1,0 +1,69 @@
+{
+  "checks": {
+    "unimodular": 7,
+    "even_mesh_matrix_identity": 7,
+    "exact_periodic_root": 14,
+    "mesh_norm": 14,
+    "scaled_plateau_approach": 7,
+    "cycle_closure": 7,
+    "cycle_telescope": 7,
+    "drift_cycle_lower": 7
+  },
+  "maxerr": {
+    "mesh_norm": 0,
+    "scaled_plateau_approach": 0,
+    "cycle_telescope": 0,
+    "drift_cycle_lower": 0
+  },
+  "actual_bare_exact_mesh": [
+    {
+      "N": "1681",
+      "period": 8,
+      "scaled_relative_error": 0.023161764705882354,
+      "positive_plateau_visits": 1,
+      "uniform_drift_lower": 0.125
+    },
+    {
+      "N": "2825761",
+      "period": 14,
+      "scaled_relative_error": 0.0008727191701121537,
+      "positive_plateau_visits": 1,
+      "uniform_drift_lower": 0.07142857142857142
+    },
+    {
+      "N": "4750104241",
+      "period": 22,
+      "scaled_relative_error": 3.846716685711812e-05,
+      "positive_plateau_visits": 1,
+      "uniform_drift_lower": 0.045454545454545456
+    },
+    {
+      "N": "7984925229121",
+      "period": 28,
+      "scaled_relative_error": 1.2791509305719648e-05,
+      "positive_plateau_visits": 1,
+      "uniform_drift_lower": 0.03571428571428571
+    },
+    {
+      "N": "13422659310152401",
+      "period": 34,
+      "scaled_relative_error": 3.967244914612011e-06,
+      "positive_plateau_visits": 1,
+      "uniform_drift_lower": 0.029411764705882353
+    },
+    {
+      "N": "22563490300366186081",
+      "period": 42,
+      "scaled_relative_error": 2.483486987380062e-07,
+      "positive_plateau_visits": 1,
+      "uniform_drift_lower": 0.023809523809523808
+    },
+    {
+      "N": "37929227194915558802161",
+      "period": 48,
+      "scaled_relative_error": 2.422227261169928e-08,
+      "positive_plateau_visits": 1,
+      "uniform_drift_lower": 0.020833333333333332
+    }
+  ]
+}
