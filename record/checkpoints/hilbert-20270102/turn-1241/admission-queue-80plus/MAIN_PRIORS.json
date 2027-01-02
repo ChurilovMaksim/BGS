@@ -1,0 +1,1061 @@
+{
+  "BGS-FLOW-002": {
+    "boundary": "Simple-spectrum phase curvature and Gaussian expansion at second order in kick time only; fourth-order centered covariance is treated in BGS-FLOW-003. Neither calculation proves CUE for the fixed map. Independent 2026-12-27 review: Independent exact sine curvature at 20 rational phase pairs and absence of infinitesimal Dyson diffusion through second order; finite control and analytic proof remain distinct.",
+    "dependencies": [],
+    "evidence": [
+      "record/audits/legacy_batch2_20261227/flow001004.md",
+      "evidence/executions/20261227/legacy_batch2/replay_legacy_flow001004.txt"
+    ],
+    "external_dependencies": [],
+    "formalization": [],
+    "id": "BGS-FLOW-002",
+    "ledger_status": "EXACT FINITE-N PROJECT CALCULATION + FINITE GUE-BASIS CHECK + AUTHOR CHECK; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ],
+    "source": "mathematics/fixed-map/coboundary_spectral_flow_bound.md",
+    "state": "proved",
+    "title": "Coboundary kicks have sine curvature but no infinitesimal Dyson diffusion",
+    "verifiers": [
+      "computations/verification/coboundary_flow.py",
+      "computations/verification/replay_legacy_flow001004.py"
+    ]
+  },
+  "BGS-FLOW-003": {
+    "boundary": "External Gaussian noise at a fixed unitary. Pair-generator comparison needs microscopic occupancy. No uniform diffusion limit, deterministic noise removal, all-order trace estimate, or novelty claim; original coboundary only has a fixed-N fourth-order covariance statement. Independent 2026-12-27 review: Independent Wick covariance of 1412 entries incl degenerate spectra, permutation-pair Haar U(4) integral exact defect 33/8, generator and corrected drifts. Lean finite harmonic and Haar arithmetic only.",
+    "dependencies": [],
+    "evidence": [
+      "archive/evidence/20260928/quadratic_coboundary_noise.json",
+      "archive/evidence/20260928/quadratic_noise_manifest.json",
+      "record/audits/legacy_batch2_20261227/flow001004.md",
+      "evidence/executions/20261227/legacy_batch2/replay_legacy_flow001004.txt"
+    ],
+    "external_dependencies": [],
+    "formalization": [
+      "formalization/Bgs/Flow001004Elementary.lean"
+    ],
+    "id": "BGS-FLOW-003",
+    "ledger_status": "EXACT FINITE-N PROJECT DERIVATION + BASIS CHECKS + EXACT HAAR U(4) INTEGRAL + AUTHOR CHECK; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ],
+    "source": "mathematics/fixed-map/quadratic_coboundary_noise.md",
+    "state": "proved",
+    "title": "Quadratic coboundary covariance, ellipticity, corrected Dyson generator and transfer boundaries",
+    "verifiers": [
+      "computations/verification/quadratic_coboundary_noise.py",
+      "computations/verification/replay_legacy_flow001004.py"
+    ]
+  },
+  "BGS-FM-001": {
+    "boundary": "Excludes ordinary C1 centralizers/reversors and relevant affine C1 conjugacies in the stated small-coupling range; does not exclude N-dependent quantum symmetries or prove BGS. Independent 2026-12-27 review: Independent full cone/conjugacy, Pell centralizer and period-three argument audit; independently reconstructed exact 32 Fourier modes, four Hessians, rational interval signs and uniform remainder. Existing Fm001Exact covers dictionary/weight/mode count only, not smooth dynamics.",
+    "dependencies": [],
+    "evidence": [
+      "supplement/fixed_map/README.md",
+      "evidence/executions/20261101/lean_batch1/README.md",
+      "record/audits/legacy_batch3_20261227/fm001.md",
+      "evidence/executions/20261227/legacy_batch3/replay_legacy_fm001.txt"
+    ],
+    "external_dependencies": [],
+    "formalization": [
+      "formalization/Bgs/Fm001Statement.lean",
+      "formalization/Bgs/Fm001Exact.lean"
+    ],
+    "id": "BGS-FM-001",
+    "ledger_status": "PROJECT PROOF + FRESH FINITE-REGRESSION; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ],
+    "source": "mathematics/fixed-map/fixed_model_symmetry_theorem.md",
+    "state": "proved",
+    "title": "Frozen-model classical symmetry theorem",
+    "verifiers": [
+      "computations/verification/replay_legacy_fm001.py"
+    ]
+  },
+  "BGS-FM-008": {
+    "boundary": "Odd N not divisible by 7 and nonzero real algebraic coupling only. Every eigenvalue ratio is transcendental but there is no quantitative gap, mixed trace estimate, or claim at 7-divisible dimensions. Independent finite-control coverage: estimates for odd N<502; balance checks only for (N, r) scopes (3, r<4), (5, r<6), (9, r<10), (15, r<16), (25, r<6), (75, r<4), (125, r<4); dimension-rank cases (3, 5, 9, 15, 25, 35, 45). The model cross-factorization branch of fm008_independent.py is guarded by if n % 7 and is silently skipped at N=49, the sole 7-divisible test dimension. Independent 2026-12-27 review: Independent p-adic valuation, extremal minors and Lindemann–Weierstrass application; finite selected valuation checks and Lean balance/valuation arithmetic only, not full transcendence or minor theorem.",
+    "dependencies": [
+      "BGS-FM-005"
+    ],
+    "evidence": [
+      "archive/evidence/20260924/frozen_total_minors.json",
+      "record/fm008_fresh_independent_review.md",
+      "archive/record/fm008_fresh_audit_mapping.json",
+      "archive/evidence/fm008_fresh_audit_20261006/promotion_receipt.json",
+      "record/audits/legacy_batch2_20261227/fm008011.md",
+      "evidence/executions/20261227/legacy_batch2/verify_legacy_fm008011.txt"
+    ],
+    "external_dependencies": [
+      "EXT-POPESCU-2023"
+    ],
+    "formalization": [
+      "formalization/Bgs/Fm008011Elementary.lean"
+    ],
+    "id": "BGS-FM-008",
+    "ledger_status": "PROJECT PROOF + FRESH INDEPENDENT INTERNAL AUDIT + PRIMARY LW STATEMENT/APPLICATION CHECK + EXACT INDEPENDENT FINITE CONTROLS (FINITE RANGES ONLY; 7|N MODEL BRANCH NOT EXERCISED); INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ],
+    "review_scope": "Fresh independent full internal audit at existing odd N>=3,7∤N scope; primary LW statement/application checked. The simple-A/nonzero-entry r1 pair-commutant leaf uses no LW. Historical author review retained.",
+    "source": "mathematics/fixed-map/frozen_algebraic_spectral_simplicity.md",
+    "state": "proved",
+    "title": "Total nonvanishing of frozen metaplectic minors and qualitative fixed-time spectral simplicity",
+    "verifiers": [
+      "computations/verification/frozen_total_minors.py",
+      "computations/verification/fm008_independent.py",
+      "computations/verification/verify_legacy_fm008011.py"
+    ]
+  },
+  "BGS-TRACE-1065": {
+    "boundary": "A simple nonnative unitary and cyclic seed can match both exact native short unmarked and exact short seed spectral moments, including the exact rank-one opening log-depth sum, while its rank-one compressed resonance density has divergent microscopic square energy >=cN/L, L comparable to sqrt N. Analytic finite Fourier deformation, positive exact weight solution and Rouche certify clustered strictly interior shallow poles. This falsifies inference from those scalar inputs and all-order rank-one spectral shift alone, not actual-map BGS. Physical high-band comparator claim only in special zero unmarked prefix case. Independent 2026-12-27 review: Nonnative exact-prefix shallow clustered comparator, special zero-prefix high part only; no historical verifier.",
+    "dependencies": [
+      "BGS-TRACE-1060",
+      "BGS-TRACE-1062"
+    ],
+    "dependency_scope": "Independent contraction, Fourier normalization, positive Toeplitz weights, strict disk interior/cyclicity, determinant and Rouche derivative/product margins. No native numerical experiment asserted.",
+    "evidence": [
+      "evidence/research/shallow_resonance_exact_short_prefix_obstruction/README.md",
+      "record/audits/legacy_batch70_20261227/trace10611067.md",
+      "evidence/executions/20261227/legacy_batch70/replay_legacy_trace10611067_replay.txt"
+    ],
+    "external_dependencies": [],
+    "formalization": [],
+    "id": "BGS-TRACE-1065",
+    "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ],
+    "source": "mathematics/fixed-map/shallow_resonance_exact_short_prefix_obstruction.md",
+    "state": "proved",
+    "title": "Exact-prefix obstruction to shallow resonance angular control",
+    "verifiers": [
+      "computations/verification/replay_legacy_trace10611067_replay.py"
+    ]
+  },
+  "BGS-TRACE-113": {
+    "boundary": "Fixed tau=10^-80, one N0 for every m>=1 and every sufficiently large odd N: |Tr U_N^m|<=C a^m with 1<a<sqrt(lambda). Constants/pressure gap not numerically evaluated; bound is uninformative at m proportional to N; no signed hierarchy or BGS conclusion. Independent 2026-12-27 review: Independent fixed-kick all-time threshold theorem-level implication and critical source convergence/normalization; explicit upstream odd comb, amplitude and contour identities retain their separate scope, no fresh reconstruction of every chart or numerical startup.",
+    "dependencies": [
+      "BGS-TRACE-106"
+    ],
+    "evidence": [
+      "evidence/executions/20261022/trace-closure/receipt.json",
+      "record/audits/legacy_batch9_20261227/trace111116.md",
+      "evidence/executions/20261227/legacy_batch9/replay_legacy_trace111116.txt"
+    ],
+    "external_dependencies": [
+      "EXT-BR-1975"
+    ],
+    "formalization": [],
+    "id": "BGS-TRACE-113",
+    "ledger_status": "ANALYTIC PROOF + ADVERSARIAL AUTHOR CHECK; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+    "manuscript": [
+      "manuscript/unified_sections/inserted_trace_closure.tex"
+    ],
+    "proof_dependencies": [
+      "mathematics/spectral_research/proofs/research_continuation_2026_10_20/odd_trace_and_algebraic_rigidity.md",
+      "mathematics/spectral_research/proofs/research_continuation_2026_10_20/exact_amplitude.md",
+      "mathematics/spectral_research/proofs/research_continuation_2026_10_20/gaussian_cocycle_and_modulus.md"
+    ],
+    "source": "mathematics/fixed-map/fixed_kick_uniform_trace_bound.md",
+    "state": "proved",
+    "title": "Uniform original-family power-trace bound from continuous Gaussian scalar and strict pressure gap",
+    "verifiers": [
+      "computations/verification/trace_closure_checks.py",
+      "computations/verification/replay_legacy_trace111116.py"
+    ]
+  },
+  "BGS-TRACE-1163": {
+    "boundary": "For the literal native zero-boundary 41-power tower at nonzero algebraic physical t, let X* be the algebraically independent exponential coordinates of a rational basis of the generator eigenvalues. An integer Floquet eigenvalue product belongs to Qbar(X*) exactly when all its exponents agree. The prior toric monodromy proof works for a single-valued rational RHS, not merely an algebraic constant. The same excludes any nonconstant product whose nonzero power belongs to the field, not arbitrary algebraic extensions. Projective Floquet powers and the entire literal kick-phase orbit have exact product Haar infinite-time Cesàro law for each fixed N, with all phase-invariant marked trace moments factoring. Symmetric power traces remain Laurent rational functions of X*. No finite Heisenberg-time onset, rate or canonical limit. For actual full Pell period W=U^T M^-T, chronological W^r and full-alphabet uniform shuffle have identical labelled counts, but fixed-N chronological Cesaro spectral law has independent circle phases versus CUE. Their high-clock canonical time-average means agree and variances are O(1/N), despite first trace-square mean N vs 1. Selected recurrences give chronological V_N/N→8/3 and shuffled V_N→8/3 in probability, with shuffled normalized HS distances to native commutant/unitary commutanttending respectively to 1 and sqrt(2); actual distance zero. No repeat-length rate or r=1 inference. All distinct positive literal intensity traces and 1 are algebraically linearly independent via imaginary-time unique largest clock (all odd N with 7 not dividing N). Therefore every finite full canonical weighted V_N on the native tower is transcendental; no distance to algebraic limit is implied. Independent 2026-12-27 review: Relative field and fixed-N late-time joint law, finite transcendence.",
+    "dependencies": [
+      "BGS-TRACE-826",
+      "BGS-TRACE-1005",
+      "BGS-TRACE-1161",
+      "BGS-TRACE-1162"
+    ],
+    "dependency_scope": "Independent review PASS: algebraically independent phase-torus evaluation and extension to secular algebraic closures, right-hand rational functions fixed by monodromy, cancellation by each wall character and reversal, all joint nonzero character exponents transcendental, Haar image torus and exact marked moments. Existing toric monodromy proof reused, not rederived. Scope correct for particular products with powers in base field, no blanket algebraic extension. No fixed-N-uniform estimate. Independent chronology audit PASS full Pell word scalar relation, iid edge covariance and high-clock Cesaro concentration, Haar projected mass/commuting-unitary distance and recurrence-selected full-alphabet comparison. Root checked largest-clock imaginary-time growth and algebraic-time transfer for intensity independence; no new quantitative estimate.",
+    "evidence": [
+      "evidence/research/native_joint_floquet_kick_phase_independence/README.md",
+      "record/audits/legacy_batch75_20261227/trace11591165.md",
+      "evidence/executions/20261227/legacy_batch75/replay_legacy_trace11591165_replay.txt"
+    ],
+    "external_dependencies": [],
+    "formalization": [],
+    "id": "BGS-TRACE-1163",
+    "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ],
+    "source": "mathematics/fixed-map/native_joint_floquet_kick_phase_independence.md",
+    "state": "proved",
+    "title": "Native relative-field Floquet phase obstruction and exact joint late-time Haar law",
+    "verifiers": [
+      "computations/verification/replay_legacy_trace11591165_replay.py"
+    ]
+  },
+  "BGS-TRACE-1249": {
+    "boundary": "For every sufficiently large fixed odd N at literal coupling, exact P(p_h)=0 and all-twist mean squared trace H2=1+O(exp(-cm)) uniformly by the scalar pressure theorem. Actual twist-adjoint transfer has simple scalar peripheral eigenvalue and a common spectral-radius gap on a fixed weaker Holder space. A separate fully untruncated zero-deck weighted nuclear ell^1 transfer contracts the nonscalar subspace uniformly, giving all-odd-dimension all-period positive trace directly. Uniform norm/resolvent prefactors and distinguished zero-twist readout at m~N remain unproved. Independent 2026-12-27 review: Exact modulus pressure zero and uniform Bloch-adjoint spectral radius, not norm; actual anisotropic kick support.",
+    "dependencies": [
+      "BGS-TRACE-019",
+      "BGS-TRACE-1221",
+      "BGS-TRACE-1239"
+    ],
+    "dependency_scope": "Three independent audits of all-period Gaussian and full-fibre Parseval inputs, unitary local Bloch bundle and future stable holonomy, finite-block trace/Markov boundary normalization, recurrence, and two independent audits of uniform spectral-radius Riesz-contour trace extension passed. No uniform operator norm or fixed-twist conclusion asserted. Independent direct proof checked absolute untruncated Dyson regrouping, unique exact zero-character relift, summable weighted columns and trace contraction.",
+    "evidence": [
+      "evidence/research/native_exact_quantum_modulus_pressure_zero_bloch_transfer/README.md",
+      "record/audits/legacy_batch78_20261227/trace12431249.md",
+      "evidence/executions/20261227/legacy_batch78/replay_legacy_trace12431249_independent.txt"
+    ],
+    "external_dependencies": [],
+    "formalization": [
+      "formalization/Bgs/NativeUniqueDeckRelift.lean"
+    ],
+    "id": "BGS-TRACE-1249",
+    "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ],
+    "proof_dependencies": [
+      "mathematics/fixed-map/native_w6_exact_scalar_pressure_matched_factorization.md",
+      "mathematics/fixed-map/physical_dense_winding_mass_and_sign_20261202.md",
+      "mathematics/fixed-map/physical_dense_guarded_core_20261202.md",
+      "mathematics/fixed-map/physical_affine_normalizer_partner_suppression_20261202.md",
+      "mathematics/fixed-map/weighted_periodic_equidistribution.md",
+      "mathematics/spectral_research/proofs/research_continuation_2026_10_20/gaussian_cocycle_and_modulus.md",
+      "mathematics/fixed-map/physical_logarithmic_blank_winding_suppression_2026-12-04.md"
+    ],
+    "source": "mathematics/fixed-map/native_exact_quantum_modulus_pressure_zero_bloch_transfer.md",
+    "state": "proved",
+    "title": "Exact vanishing of the native quantum modulus pressure and uniform Bloch-adjoint spectral radius gap",
+    "verifiers": [
+      "computations/verification/replay_legacy_trace12431249_independent.py"
+    ]
+  },
+  "BGS-TRACE-1297": {
+    "boundary": "Actual loop characters multiply in operator norm at subcritical winding scales; genuine order-one noncentral commutator defect on a positive weight of the larger polynomial frame with one fixed nonzero-mean anchor. Fixed-by-submacro commutators vanish under explicit exponent limit. Even critical leading anti-Wick character products are asymptotically multiplicative in normalized Hilbert–Schmidt norm because the actual conjugacy has pointwise superlinear modulus almost everywhere. The true critical winding quantum correction remains uncontrolled; no gap for arbitrary near-charge clusters or signed statistic. Independent 2026-12-27 review: Scale-resolved holonomy multiplicativity/noncentral curvature, not global quantitative mix.",
+    "dependencies": [
+      "BGS-FM-006",
+      "BGS-FM-018",
+      "BGS-TRACE-1247",
+      "BGS-TRACE-1253",
+      "BGS-TRACE-1290",
+      "BGS-TRACE-1293"
+    ],
+    "dependency_scope": "Independent checks of discrete coherent frame Gaussian Schur product, exact actual one-design noncentral defect and fixed-by-large commutator bounds, early/late finite-relative factor scale, actual entropy-gap pointwise Hölder and critical Hilbert–Schmidt dominated convergence.",
+    "evidence": [
+      "evidence/research/native_holonomy_subcritical_multiplicativity_and_critical_curvature/README.md",
+      "record/audits/legacy_batch81_20261227/trace12921298.md",
+      "evidence/executions/20261227/legacy_batch81/replay_legacy_trace12921298_check.txt"
+    ],
+    "external_dependencies": [],
+    "formalization": [],
+    "id": "BGS-TRACE-1297",
+    "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ],
+    "source": "mathematics/fixed-map/native_holonomy_subcritical_multiplicativity_and_critical_curvature.md",
+    "state": "proved",
+    "title": "Scale-resolved actual holonomy multiplicativity and noncentral curvature",
+    "verifiers": [
+      "computations/verification/replay_legacy_trace12921298_check.py"
+    ]
+  },
+  "BGS-TRACE-1424": {
+    "boundary": "Native rate-separated product unstable/stable strata have uniform fixed-power anisotropic line holes; the conclusion holds for finite adaptive stopping sets with verified distortion and margin. When both Euclidean shore sets have matching fast Fourier-dual axes, the reviewed anisotropic flat Fourier FUP applies to these restricted strata. Source-area almost-everywhere coverage for a fixed avoiding translation does not cover arbitrary product-area disintegrations or quantum joinings. No native full exterior quantum gap or unmarked limit follows. Independent 2026-12-27 review: Rate-separated fixed-power anisotropic porosity finite stopped strata, explicit large-segment stopping margin.",
+    "dependencies": [
+      "BGS-TRACE-1421"
+    ],
+    "dependency_scope": "Dual independent PASS of dynamical rectangle rescaling, exact chart recentering, first-fast threshold with finite-stop distortion margins, and direct application of Jin–Zhang–Zhang Definition 4.7 and Theorem 4.13 to restricted fixed-axis Euclidean sets. Distinct from general variable-exponent FUP.",
+    "evidence": [
+      "evidence/research/native_rate_separated_finite_stop_geometry_and_flat_anisotropic_fup/README.md",
+      "record/audits/legacy_batch87_20261227/trace14181424.md",
+      "evidence/executions/20261227/legacy_batch87/replay_legacy_trace14181424_replay.txt"
+    ],
+    "external_dependencies": [
+      "EXT-JIN-ZHANG-ZHANG-2026-ANISOTROPIC-FUP"
+    ],
+    "formalization": [],
+    "id": "BGS-TRACE-1424",
+    "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ],
+    "source": "mathematics/fixed-map/native_rate_separated_finite_stop_geometry_and_flat_anisotropic_fup.md",
+    "state": "proved",
+    "title": "Fixed-power anisotropic porosity on rate-separated and finite stopped strata",
+    "verifiers": [
+      "computations/verification/replay_legacy_trace14181424_replay.py"
+    ]
+  },
+  "BGS-TRACE-1425": {
+    "boundary": "For fixed smooth separable phases with uniformly nonzero mixed derivatives, fixed-power anisotropically porous shores down to h^sigma (sigma>1/2) satisfy an h^beta operator norm bound. The proof extends the flat Fourier mechanism to a class of smooth product canonical transitions; finite-time quantum propagation, physical chart regularity and excluded rate-balanced/opposing-fast strata remain unproved. Independent 2026-12-27 review: Anisotropic uncertainty for smooth separable nonlinear transitions, primary crossed FUP input.",
+    "dependencies": [
+      "BGS-TRACE-1421",
+      "BGS-TRACE-1424"
+    ],
+    "dependency_scope": "Dual independent PASS of projected one-dimensional porosity and rescaled DJN Prop. 2.10, fast phase linearization with Hilbert-Schmidt error, uniformly bounded slow FIO, separable amplitude Fourier expansion and two-shore Cotlar nonstationary estimates. No automatic native quantum transfer.",
+    "evidence": [
+      "evidence/research/native_separable_nonlinear_anisotropic_fractal_uncertainty/README.md",
+      "record/audits/legacy_batch87_20261227/trace14251431.md",
+      "evidence/executions/20261227/legacy_batch87/replay_legacy_trace14251431_check.txt"
+    ],
+    "external_dependencies": [
+      "EXT-DJN-2022"
+    ],
+    "formalization": [],
+    "id": "BGS-TRACE-1425",
+    "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ],
+    "source": "mathematics/fixed-map/native_separable_nonlinear_anisotropic_fractal_uncertainty.md",
+    "state": "proved",
+    "title": "Anisotropic uncertainty for smooth separable nonlinear phase transitions",
+    "verifiers": [
+      "computations/verification/replay_legacy_trace14251431_check.py"
+    ]
+  },
+  "BGS-TRACE-1431": {
+    "boundary": "For arbitrary actual doubled near-vectors, common local chart dual FUP and positive stopped frame reconstruction enforce a quantitative uniform lower bound on the two-shore rate-bad mass plus the actual hole and near-eigenvector defects. This excludes simultaneous same-fast rate-separated support for near-peripheral exterior vectors, with no coarse cell-count loss. The positive-operator inequality also reduces the full Planck Poisson trace to the bad-rate and actual-hole detector traces with negligible O(N log³N) remainder; the required detector upper bounds are not known. The near-balanced and opposing-fast complement is not controlled; no full exterior gap or canonical unmarked limit is proved. Independent 2026-12-27 review: Local dual FUP exclusion for rate-separated near-vectors, bad/hole detector traces and rates unresolved.",
+    "dependencies": [
+      "BGS-TRACE-1421",
+      "BGS-TRACE-1424",
+      "BGS-TRACE-1425",
+      "BGS-TRACE-1430",
+      "BGS-TRACE-1270"
+    ],
+    "dependency_scope": "Dual independent PASS of coarse anti-Wick reconstruction and no multiplicity loss, stable holonomy projection and tangent regularity with adaptive stopped margin, local squeezed profile/Fourier support and fixed-power thickening, summed local dual FUP bound on arbitrary entangled near-vectors and positive Planck Poisson trace corollary.",
+    "evidence": [
+      "evidence/research/native_actual_local_dual_fup_rate_separated_nearvector_exclusion/README.md",
+      "record/audits/legacy_batch87_20261227/trace14251431.md",
+      "evidence/executions/20261227/legacy_batch87/replay_legacy_trace14251431_check.txt"
+    ],
+    "external_dependencies": [],
+    "formalization": [],
+    "id": "BGS-TRACE-1431",
+    "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ],
+    "source": "mathematics/fixed-map/native_actual_local_dual_fup_rate_separated_nearvector_exclusion.md",
+    "state": "proved",
+    "title": "Actual local dual fractal uncertainty exclusion for rate-separated near-vectors",
+    "verifiers": [
+      "computations/verification/replay_legacy_trace14251431_check.py"
+    ]
+  },
+  "BGS-TRACE-1433": {
+    "boundary": "Actual collective local uncertainty extends to asymmetric two-shore horizons satisfying precise cross-exponent budgets; uniformly bounded relative aspect also gives isotropic all-line holes and actual Cohen FUP exclusion. A further native variable-product-aspect theorem covers arbitrarily slow divergence of the product of reference aspects within a subpower individual budget, with uniform partial-Fourier Cotlar estimates and the actual stopped frame. Opposing cancellation with bounded product, oscillating histories, and the complete unmarked canonical statistic remain open. Independent 2026-12-27 review: Asymmetric bounded variable-aspect collective FUP exclusion in stated geometry.",
+    "dependencies": [
+      "BGS-TRACE-1421",
+      "BGS-TRACE-1424",
+      "BGS-TRACE-1425",
+      "BGS-TRACE-1430",
+      "BGS-TRACE-1431"
+    ],
+    "dependency_scope": "Dual independent PASS of asymmetric scales and separable phase block estimates, finite-stop and two-shore squeeze constraints, exact all-line holes for bounded aspects, primary Cohen Thm 1.1 + almost-orthogonality application, and actual local variable product-aspect partial-Fourier Schur/Cotlar without ambient h-loss. No generic full gap asserted.",
+    "evidence": [
+      "evidence/research/native_general_asymmetric_two_shore_fup_and_variable_aspect_exclusion/README.md",
+      "record/audits/legacy_batch87_20261227/trace14321438.md",
+      "evidence/executions/20261227/legacy_batch87/replay_legacy_trace14321438_replay.txt"
+    ],
+    "external_dependencies": [
+      "EXT-COHEN-2025-HIGHER-FUP",
+      "EXT-DJN-2022"
+    ],
+    "formalization": [],
+    "id": "BGS-TRACE-1433",
+    "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ],
+    "source": "mathematics/fixed-map/native_general_asymmetric_two_shore_fup_and_variable_aspect_exclusion.md",
+    "state": "proved",
+    "title": "Asymmetric, bounded and variable-aspect actual collective fractal uncertainty exclusion",
+    "verifiers": [
+      "computations/verification/replay_legacy_trace14321438_replay.py"
+    ]
+  },
+  "BGS-TRACE-1458": {
+    "boundary": "At any fixed 0<beta<1/2, the joint kick-adjoint stripe of chord radius O(N^-beta) and an arbitrary bare-adjoint microscopic stripe of radius O(1/N) have ordinary projection overlap o(N). The static bare lift transfers the same bound to the stationary microscopic exterior scattering stripe; matched actual S0 micro subspaces and arbitrary matched actual Q phase stripes have dimension o(N). This excludes simultaneous phase localization, not arbitrary microscopic clusters or the complete canonical statistic. Independent 2026-12-27 review: Joint microscopic phase stripe uncertainty for actual static/adjoint dynamics, no full Floquet bound.",
+    "dependencies": [
+      "BGS-TRACE-1157",
+      "BGS-TRACE-1447",
+      "BGS-TRACE-1448",
+      "BGS-TRACE-1450",
+      "BGS-TRACE-1456",
+      "BGS-TRACE-1457",
+      "BGS-TRACE-1363"
+    ],
+    "dependency_scope": "Independent analytic audit PASS: fixed bare power reciprocal WKB, actual joint energy homology and regular deletion, exact 41-adic bare cycle periods and multiplicity-square tail, fixed-H mean ergodic HS, exact adjoint Fourier identity, Fejer low/high split, static rank and lift residual. The direct actual adjoint corollary follows by the exact product Q=AdK Q_b and two spectral-projection residual estimates.",
+    "evidence": [
+      "evidence/research/native_joint_kick_bare_phase_stripe_uncertainty/README.md",
+      "record/audits/legacy_batch88_20261227/trace14531459.md",
+      "evidence/executions/20261227/legacy_batch88/replay_legacy_trace14531459_replay.txt"
+    ],
+    "external_dependencies": [
+      "EXT-BIERSTONE-MILMAN-1988-STRATIFICATION"
+    ],
+    "formalization": [],
+    "id": "BGS-TRACE-1458",
+    "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ],
+    "source": "mathematics/fixed-map/native_joint_kick_bare_phase_stripe_uncertainty.md",
+    "state": "proved",
+    "title": "Joint microscopic phase-stripe uncertainty for the literal static and adjoint dynamics",
+    "verifiers": [
+      "computations/verification/replay_legacy_trace14531459_replay.py"
+    ]
+  },
+  "BGS-TRACE-1586": {
+    "boundary": "Actual true exterior/count mesoscopic circular beta-two reference with R_N grows faster than N/log N with R_N/N tending to zero has uniform central Sine2 and independent separated local windows by rigorous triangular-array KMD comparison. The actual unresampled law or growing residual not proved.",
+    "dependencies": [
+      "BGS-TRACE-651",
+      "BGS-TRACE-1576"
+    ],
+    "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
+    "evidence": [
+      "evidence/research/circular_density_and_dense_native/README.md",
+      "record/audits/legacy_batch107_20261228/trace15851593.md",
+      "evidence/executions/20261228/legacy_batch107/trace1585-1593/independent_exact.log"
+    ],
+    "external_dependencies": [
+      "EXT-KUIJLAARS-MINA-DIAZ-2019"
+    ],
+    "formalization": [
+      "formalization/Bgs/CircularDensitySelectionFinite.lean"
+    ],
+    "id": "BGS-TRACE-1586",
+    "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ],
+    "source": "mathematics/fixed-map/native_growing_exterior_sine_resampling.md",
+    "state": "proved",
+    "title": "Uniform native growing exterior Gibbs resampling Sine bulk and separated windows",
+    "verifiers": [
+      "computations/verification/verify_circular_density_dense_finite.py",
+      "computations/verification/verify_growing_native_exterior_sine.py"
+    ]
+  },
+  "BGS-TRACE-1884": {
+    "boundary": "Literal N=41^33 finite rank 0..3 void/count discrepancy lower bounds using exact common-seam transport; any fixed rank weak Sine limit forces diverging truncated bare matching cost in iterated limit. Exact physical N=41 calibration, full odd noncyclic pin transfer, one-exterior-field UI equivalence conditional on annealed weak Sine, negative filtered-vs-count UI example. No simultaneous rate or asymptotic failure claimed.",
+    "dependencies": [
+      "BGS-TRACE-834",
+      "BGS-TRACE-1458",
+      "BGS-TRACE-1550",
+      "BGS-TRACE-1600",
+      "BGS-TRACE-1864",
+      "BGS-TRACE-1867",
+      "BGS-TRACE-1877",
+      "BGS-TRACE-1880",
+      "BGS-FM-001"
+    ],
+    "dependency_scope": "Exact mathematical statements at named hypotheses and independently reviewed scopes; finite and Lean checks cover constituents only; no full native BGS.",
+    "evidence": [
+      "evidence/research/hilbert_second_wave_20261228/MANIFEST.json",
+      "evidence/research/hilbert_second_wave_20261228/originals/second-wave/general/independent_rank_audit.md",
+      "evidence/research/hilbert_second_wave_20261228/originals/second-wave/spectral/replay.txt",
+      "evidence/research/hilbert_second_wave_20261228/originals/general/independent_N41_audit.md",
+      "evidence/research/hilbert_second_wave_20261228/originals/general/independent_N41_replay.txt",
+      "evidence/research/hilbert_second_wave_20261228/originals/general/independent_single_exterior_audit.md",
+      "evidence/research/hilbert_second_wave_20261228/final-reviewed/1884-independent_rank_audit.md",
+      "evidence/research/hilbert_second_wave_20261228/final-reviewed/1884-ResonantBareCountFinite.lean",
+      "evidence/research/hilbert_second_wave_20261228/integrated_preflight/MANIFEST.json",
+      "record/audits/legacy_batch112_20261229/review.md",
+      "record/audits/legacy_batch112_20261229/review_receipt.json",
+      "record/audits/legacy_batch112_20261229/outputs/independent.log",
+      "record/audits/legacy_batch112_20261229/outputs/ImportCheck.log",
+      "record/remaining_breakthrough_task_20261021.md",
+      "record/audits/editorial_review_cycle42_20261229/lean1883_1884/saturation-rank-receipt.json",
+      "record/audits/editorial_review_cycle42_20261229/lean1883_1884/named_constituents.json"
+    ],
+    "external_dependencies": [
+      "EXT-SOSH-2000",
+      "EXT-LYONS-2014-DPP-NA",
+      "EXT-MCSWIGGEN-2021-UNITARY-HCIZ"
+    ],
+    "formalization": [
+      "formalization/Bgs/NativeRankBudgetFinite.lean",
+      "formalization/Bgs/ResonantBareCountFinite.lean",
+      "formalization/Bgs/SaturationRankConstituents.lean"
+    ],
+    "id": "BGS-TRACE-1884",
+    "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ],
+    "proof_dependencies": [
+      "mathematics/fixed-map/single_exterior_field.md",
+      "mathematics/fixed-map/noncyclic_all_odd.md",
+      "mathematics/fixed-map/literal_N41_clark.md",
+      "mathematics/fixed-map/filtered_vs_count_ui.md"
+    ],
+    "source": "mathematics/fixed-map/native_rank_budget_transport.md",
+    "state": "proved",
+    "title": "Literal rank-budget obstruction and necessary divergent bare transport for Sine limit",
+    "verifiers": [
+      "computations/verification/native_rank_budget.py",
+      "computations/verification/check_resonant_transport.py",
+      "computations/verification/literal_N41_clark.py"
+    ]
+  },
+  "BGS-TRACE-1885": {
+    "boundary": "Conditional exactly k points in any fixed bounded interval of any nonzero stationary compact-band DPP approach flat Jacobi in total variation as k→∞; Sine sharp relative overcrowding asymptotic including shrinking windows under stated bounds and conditional empty expanding halo. Uniform count-profile rate for rough compact symbols and nonbandlimited negative control, finite-dimensional Haar moment/Gram proof. No native convergence or simultaneous native N,k limit.",
+    "dependencies": [
+      "BGS-TRACE-1880"
+    ],
+    "dependency_scope": "Exact mathematical statements at named hypotheses and independently reviewed scopes; finite and Lean checks cover constituents only; no full native BGS.",
+    "evidence": [
+      "evidence/research/hilbert_second_wave_20261228/MANIFEST.json",
+      "evidence/research/hilbert_second_wave_20261228/originals/second-wave/spectral/independent_jacobi_audit.md",
+      "evidence/research/hilbert_second_wave_20261228/originals/second-wave/general/replay.txt",
+      "evidence/research/hilbert_second_wave_20261228/originals/second-wave/general/lean-replay.txt",
+      "evidence/research/hilbert_second_wave_20261228/originals/general/profile-lean.txt",
+      "evidence/research/hilbert_second_wave_20261228/originals/general/profile-replay.txt",
+      "evidence/research/hilbert_second_wave_20261228/final-reviewed/1885-independent_jacobi_audit.md",
+      "evidence/research/hilbert_second_wave_20261228/final-reviewed/1885-verify_orbital_moments.py",
+      "evidence/research/hilbert_second_wave_20261228/final-reviewed/1885-orbital-replay.txt",
+      "evidence/research/hilbert_second_wave_20261228/integrated_preflight/MANIFEST.json",
+      "record/audits/legacy_batch113_20261229/RECEIPT.md",
+      "record/audits/legacy_batch113_20261229/review_receipt.json",
+      "record/audits/legacy_batch113_20261229/root-normal.log"
+    ],
+    "external_dependencies": [
+      "EXT-SOSH-2000",
+      "EXT-MCSWIGGEN-2021-UNITARY-HCIZ",
+      "EXT-COLLINS-SNIADY-2004-UNITARY-WG"
+    ],
+    "formalization": [
+      "formalization/Bgs/OvercrowdingHaloFinite.lean",
+      "formalization/Bgs/CountProfileFinite.lean"
+    ],
+    "id": "BGS-TRACE-1885",
+    "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ],
+    "proof_dependencies": [
+      "mathematics/fixed-map/bandlimited_dpp_count_profile.md",
+      "mathematics/fixed-map/nonbandlimited_halo_counterexample.md",
+      "mathematics/fixed-map/robust_hamming_horizon.md"
+    ],
+    "source": "mathematics/fixed-map/jacobi_overcrowding_halo.md",
+    "state": "proved",
+    "title": "Universal overcrowded bandlimited determinantal Jacobi law and expanding Palm void halo",
+    "verifiers": [
+      "computations/verification/verify_overcrowding_halo.py",
+      "computations/verification/verify_sine_count_profile.py",
+      "computations/verification/verify_orbital_moments.py"
+    ]
+  },
+  "BGS-TRACE-1958": {
+    "boundary": "True literal N=41^n odd rational-twist inverse Fourier root amplitudes are exact finite algebraic-frequency exponential polynomials. Bare arithmetic radical coherent autocorrelation 1 and actual suppression; bare distinct-geometric outside-radical retained sum negative near −(m−1), Lindemann-Weierstrass yields exact finite nonvanishing/transcendence/nonattainment of incompatible algebraic constants for actual algebraic τ. Actual canonical V=4+retained signed cross+o(1), magnitude/sign/limit of retained cross not proved.",
+    "dependencies": [
+      "BGS-TRACE-1242",
+      "BGS-TRACE-1249",
+      "BGS-TRACE-1458",
+      "BGS-TRACE-1910",
+      "BGS-TRACE-1950"
+    ],
+    "dependency_scope": "Exact mathematical statements at named hypotheses and independently reviewed scopes; finite and Lean checks cover constituents only; no full native BGS.",
+    "evidence": [
+      "evidence/research/hilbert_fifteenth_wave_20261228/MANIFEST.json",
+      "evidence/research/hilbert_fifteenth_wave_20261228/originals/fifteenth-wave/spectral/native_w6_arithmetic_radical_cross_replay.txt",
+      "evidence/research/hilbert_fifteenth_wave_20261228/originals/fifteenth-wave/spectral/native_w6_arithmetic_radical_cross_lean_replay.txt",
+      "evidence/research/hilbert_fifteenth_wave_20261228/originals/fifteenth-wave/root/independent_w6_nonvanishing_review.md",
+      "record/audits/legacy_batch145_20261229/RECEIPT.md",
+      "record/audits/legacy_batch145_20261229/review_receipt.json",
+      "record/audits/editorial_review_cycle53_20261229/lean1957_1960/weyl-radical-overlap-receipt.json",
+      "record/audits/editorial_review_cycle53_20261229/lean1957_1960/named_constituents.json",
+      "record/audits/editorial_review_cycle53_20261229/lean1957_1960/ImportCheck.log"
+    ],
+    "external_dependencies": [
+      "EXT-POPESCU-2023"
+    ],
+    "formalization": [
+      "formalization/Bgs/NativeW6RadicalRetainedCrossFinite.lean",
+      "formalization/Bgs/WeylRadicalOverlapConstituents.lean"
+    ],
+    "id": "BGS-TRACE-1958",
+    "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ],
+    "proof_dependencies": [
+      "mathematics/spectral_research/proofs/research_continuation_2026_10_20/odd_trace_and_algebraic_rigidity.md",
+      "mathematics/fixed-map/physical_arithmetic_radical_suppression_20261204.md"
+    ],
+    "source": "mathematics/fixed-map/native_w6_arithmetic_radical_and_retained_signed_cross_nonvanishing.md",
+    "state": "proved",
+    "title": "Actual W6 radical coherent autocorrelation and retained distinct-geometric signed cross nonvanishing",
+    "verifiers": [
+      "computations/verification/check_native_w6_arithmetic_radical_cross.py"
+    ]
+  },
+  "BGS-TRACE-1977": {
+    "boundary": "General matched unitary spectra canonical squared trace stability for unfolded RMS e→0 under source cubic unit-bin occupancy moment O(N), no max displacement or destination crowding; explicit p<3 sharpness counterexamples. Actual native 41-adic bare corridor sharpened to |t|=o(N^-5/3) using arithmetic RMS bound and exact bare moments. Fixed literal τ not covered unless additional crowding and RMS hypotheses proved. The general clock weight is sampled in its continuous compactly supported representative with finite distributional second-derivative measures for w and xw; arbitrary pointwise grid modifications are excluded. The literal tent-square weight is unchanged.",
+    "dependencies": [
+      "BGS-TRACE-1458",
+      "BGS-TRACE-1953",
+      "BGS-TRACE-1973"
+    ],
+    "dependency_scope": "Exact mathematical statements at named hypotheses and independently reviewed scopes; finite and Lean checks cover constituents only; no full native BGS.",
+    "evidence": [
+      "evidence/research/hilbert_eighteenth_wave_20261228/MANIFEST.json",
+      "evidence/research/hilbert_eighteenth_wave_20261228/originals/eighteenth-packet/spectral/native_rms_canonical_transfer_lean_replay.txt",
+      "evidence/research/hilbert_eighteenth_wave_20261228/originals/eighteenth-packet/spectral/native_rms_canonical_transfer_replay.txt",
+      "evidence/research/hilbert_eighteenth_wave_20261228/originals/eighteenth-packet/root/independent_spectator_cocycle_subgroup_cubic_review.md",
+      "record/audits/legacy_batch156_20261229/RECEIPT.md",
+      "record/audits/legacy_batch156_20261229/review_receipt.json",
+      "record/audits/legacy_batch158_20261229/continuous_sampled_weight_scope.patch",
+      "record/audits/legacy_batch158_20261229/review.md",
+      "record/audits/editorial_review_cycle54_20261229/lean1977_1980/canonical-arc-factorial-receipt.json",
+      "record/audits/editorial_review_cycle54_20261229/lean1977_1980/named_constituents.json",
+      "record/audits/editorial_review_cycle54_20261229/lean1977_1980/ImportCheck.log"
+    ],
+    "external_dependencies": [],
+    "formalization": [
+      "formalization/Bgs/NativeRmsCanonicalTransferFinite.lean",
+      "formalization/Bgs/CanonicalArcFactorialConstituents.lean"
+    ],
+    "id": "BGS-TRACE-1977",
+    "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ],
+    "proof_dependencies": [],
+    "source": "mathematics/fixed-map/native_rms_canonical_transfer_and_bare_cubic_window.md",
+    "state": "proved",
+    "title": "Sharp cubic microscopic crowding moment criterion for canonical stability under RMS eigenphase transport",
+    "verifiers": [
+      "computations/verification/check_native_rms_canonical_transfer.py"
+    ]
+  },
+  "BGS-TRACE-1992": {
+    "boundary": "Actual 41-adic bare common-origin limiting cluster process exact Haar 41-adic multiplicity valuation and independent uniform shift, all fixed factorial moments by dominated convergence, explicit void and coincident/separated pair coefficients; actual varying physical coupling with u=N²|t|=N^{o(1)} preserves every fixed local factorial moment (k≥3 also u≤N^η, η<1/k; pair/canonical u=o(N^1/3)). No fixed literal tau or growing-order claim.",
+    "dependencies": [
+      "BGS-TRACE-1458",
+      "BGS-TRACE-1973",
+      "BGS-TRACE-1977",
+      "BGS-TRACE-1980",
+      "BGS-TRACE-1984"
+    ],
+    "dependency_scope": "Exact mathematical statements at named hypotheses and independently reviewed scopes; finite and Lean checks cover constituents only; no full native BGS.",
+    "evidence": [
+      "evidence/research/hilbert_twentyfirst_wave_20261228/MANIFEST.json",
+      "evidence/research/hilbert_twentyfirst_wave_20261228/originals/twentyfirst-packet/spectral/native_bare_all_fixed_local_factorial_window_lean_replay.txt",
+      "evidence/research/hilbert_twentyfirst_wave_20261228/originals/twentyfirst-packet/spectral/native_bare_all_fixed_local_factorial_window_replay.txt",
+      "evidence/research/hilbert_twentyfirst_wave_20261228/originals/twentyfirst-packet/general/independent_linear_and_native_bare_factorial_audit.md",
+      "record/audits/legacy_batch161_20261229/RECEIPT.md",
+      "record/audits/legacy_batch161_20261229/review_receipt.json",
+      "record/audits/legacy_batch161_20261229/independent.normal.log",
+      "record/audits/editorial_review_cycle54_20261229/lean1989_1992/paired-cyclotomic-cluster-receipt.json",
+      "record/audits/editorial_review_cycle54_20261229/lean1989_1992/named_constituents.json",
+      "record/audits/editorial_review_cycle54_20261229/lean1989_1992/ImportCheck.log"
+    ],
+    "external_dependencies": [],
+    "formalization": [
+      "formalization/Bgs/NativeBareAllFixedLocalFactorialWindowFinite.lean",
+      "formalization/Bgs/PairedCyclotomicClusterConstituents.lean"
+    ],
+    "id": "BGS-TRACE-1992",
+    "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ],
+    "proof_dependencies": [],
+    "source": "mathematics/fixed-map/native_bare_all_fixed_local_factorial_window.md",
+    "state": "proved",
+    "title": "Actual bare vanishing-coupling all-fixed factorial window and explicit 41-adic cluster process",
+    "verifiers": [
+      "computations/verification/check_native_bare_all_fixed_local_factorial_window.py"
+    ]
+  },
+  "BGS-TRACE-2006": {
+    "boundary": "On N=41^n one reused actual random closed translated-kick bridge of length N^{o(1)} gives uniform absolute short-arc pair-profile L^p error O((log N)^{-1/2+1/p}) for fixed even p>2, almost surely for p>=6, and absolute canonical MSE O(1/log N), unconditionally even if V_N diverges; deterministic self-mass subtraction gives a basis-independent, possibly signed factorial estimator. Not evaluation of V_N, fixed deterministic bridge, arbitrary adaptive masks, or BGS.",
+    "dependencies": [
+      "BGS-TRACE-433",
+      "BGS-TRACE-1914",
+      "BGS-TRACE-1967",
+      "BGS-TRACE-2000",
+      "BGS-TRACE-2003"
+    ],
+    "dependency_scope": "Literal one-body logarithmic arc count, closed one-axis Weyl gauge, and finite affine projector tensor norm estimate, not the scalar Gaussian law alone. Haar entry-square covariance and dyadic interval bound are proved directly.",
+    "evidence": [
+      "evidence/research/dirac_first_wave_20261228/MANIFEST.json",
+      "evidence/research/dirac_first_wave_20261228/bgs-trace-2006-independent-review.md",
+      "evidence/research/dirac_first_wave_20261228/bgs-trace-2006-python-replay.txt",
+      "evidence/research/dirac_first_wave_20261228/bgs-trace-2006-lean-replay.txt",
+      "record/audits/legacy_batch168_20261229/RECEIPT.md",
+      "record/audits/legacy_batch168_20261229/review_receipt.json",
+      "record/audits/legacy_batch168_20261229/independent.normal.log"
+    ],
+    "external_dependencies": [],
+    "formalization": [
+      "formalization/Bgs/NativeShortClosedEchoPairFinite.lean"
+    ],
+    "id": "BGS-TRACE-2006",
+    "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ],
+    "proof_dependencies": [],
+    "source": "mathematics/fixed-map/native_short_closed_echo_full_local_pair_profile.md",
+    "state": "proved",
+    "title": "One short native closed conjugation echo reads the complete moving local pair profile",
+    "verifiers": [
+      "computations/verification/verify_native_short_closed_echo_full_local_pair_profile.py"
+    ]
+  },
+  "BGS-TRACE-2011": {
+    "boundary": "A single genuinely native closed subpower pulse on any fixed state gives almost-sure origin-averaged Laplace calibration for every prescribed deterministic spectrum, including coincident labels, without pair-count bounds. For simple arrays weighted empirical Exp law gives local TV retention under any vanishing threshold; no stable finite-precision recovery or uncountable data-dependent choice. Not evaluation of Sine-two or fixed native BGS.",
+    "dependencies": [
+      "BGS-TRACE-434",
+      "BGS-TRACE-1967",
+      "BGS-TRACE-2003",
+      "BGS-TRACE-2006"
+    ],
+    "dependency_scope": "Actual short closed balanced twirl, exponential-marking principle of TRACE434 credited (earlier phase-only preparation and in-probability). Fixed deterministic passive arrays and prespecified vectors; exact uniform-origin first intensity. No novel claim of the unthresholded exact visibility at native coordinates (TRACE1115).",
+    "evidence": [
+      "evidence/research/dirac_second_wave_20261228/MANIFEST.json",
+      "evidence/research/dirac_second_wave_20261228/bgs-trace-2011-independent-review.md",
+      "evidence/research/dirac_second_wave_20261228/bgs-trace-2011-python-replay.txt",
+      "evidence/research/dirac_second_wave_20261228/bgs-trace-2011-lean-replay.txt",
+      "evidence/research/dirac_second_wave_20261228/bgs-trace-2011-verify_thresholded_simple_spectrum_local_tv-replay.txt",
+      "record/audits/legacy_batch170_20261229/review.md",
+      "record/audits/legacy_batch170_20261229/review_receipt.json",
+      "record/audits/legacy_batch170_20261229/independent.log"
+    ],
+    "external_dependencies": [],
+    "formalization": [
+      "formalization/Bgs/NativeShortClosedPulseWeakLawFinite.lean"
+    ],
+    "id": "BGS-TRACE-2011",
+    "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ],
+    "proof_dependencies": [
+      "mathematics/fixed-map/thresholded_simple_spectrum_local_tv_addendum.md",
+      "mathematics/fixed-map/native_closed_weyl_gauge_translated_kick_bridge.md",
+      "mathematics/fixed-map/native_short_closed_echo_full_local_pair_profile.md",
+      "mathematics/fixed-map/native_weighted_stretched_log_filtered_echo_and_joint_scaled_bridge_design.md",
+      "mathematics/fixed-map/physical_single_state_spectral_measure.md"
+    ],
+    "source": "mathematics/fixed-map/native_short_closed_pulse_full_weak_spectral_law.md",
+    "state": "proved",
+    "title": "One short closed native pulse recovers the full common-origin weak point-process law almost surely",
+    "verifiers": [
+      "computations/verification/verify_native_short_closed_pulse_full_weak_spectral_law.py",
+      "computations/verification/verify_thresholded_simple_spectrum_local_tv.py"
+    ]
+  },
+  "BGS-TRACE-2025": {
+    "boundary": "At fixed aperture rank, arbitrary deterministic arrays with common-origin matrix-marked Sine2 law retain that law at every moving unitary boundary, with invertible same-port transport and unweighted Sine2 from intensity saturation. On literal tower one frozen closed native pulse prepares aperture; single moving marked boundary is equivalent to pinned weak Sine2. Every rank-r difference has absolute pair-excess drift <=r times W1,1 derivative norm; fixed rank and same weak intensity-one law gives o(1) even without separate pair UI. Simultaneous weak and canonical V=8/3 criterion transfers both ways; sharp O(r) comparator. Neither actual premise established.",
+    "dependencies": [
+      "BGS-TRACE-2011",
+      "BGS-TRACE-017",
+      "BGS-TRACE-1884",
+      "BGS-TRACE-1004"
+    ],
+    "dependency_scope": "Actual short closed balanced pulse, finite CUE Haar determinant benchmark; elementary circle Herglotz positivity, finite matrix Schur covariance and tightness. Prior Najnudel–Virag bead invariance cited as context, not imported theorem. Rank discrepancy/periodic primitive and actual canonical filter identity from TRACE1884/1004; same-intensity weak law and UI of difference, not separate squares.",
+    "evidence": [
+      "evidence/research/dirac_fifth_wave_20261228/MANIFEST.json",
+      "evidence/research/dirac_fifth_wave_20261228/bgs-trace-2025-independent-review.md",
+      "evidence/research/dirac_fifth_wave_20261228/bgs-trace-2025-python-replay.txt",
+      "evidence/research/dirac_fifth_wave_20261228/bgs-trace-2025-lean-replay.txt",
+      "evidence/research/dirac_fifth_wave_20261228/bgs-trace-2025-BoundedRankPairExcessFinite-lean-replay.txt",
+      "evidence/research/dirac_fifth_wave_20261228/bgs-trace-2025-verify_spectral_flow_audit-replay.txt",
+      "evidence/research/dirac_fifth_wave_20261228/bgs-trace-2025-verify_bounded_rank_pair_excess-replay.txt",
+      "record/audits/legacy_batch177_20261229/review.md",
+      "record/audits/legacy_batch177_20261229/review_receipt.json",
+      "record/audits/legacy_batch177_20261229/outputs/independent.log",
+      "record/audits/legacy_batch177_20261229/outputs/ImportCheck.log"
+    ],
+    "external_dependencies": [],
+    "formalization": [
+      "formalization/Bgs/MarkedApertureClarkFinite.lean",
+      "formalization/Bgs/BoundedRankPairExcessFinite.lean"
+    ],
+    "id": "BGS-TRACE-2025",
+    "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ],
+    "proof_dependencies": [
+      "mathematics/fixed-map/bounded_rank_pair_excess_transport.md",
+      "mathematics/fixed-map/factorial_wkb_reduction.md",
+      "mathematics/fixed-map/native_rank_budget_transport.md",
+      "mathematics/fixed-map/native_short_closed_pulse_full_weak_spectral_law.md",
+      "mathematics/fixed-map/weak_sine2_fixed_grid_energy_defect.md",
+      "mathematics/trace-bridge/heisenberg_trace_support.md"
+    ],
+    "source": "mathematics/fixed-map/native_marked_sine_fixed_aperture_clark_transport.md",
+    "state": "proved",
+    "title": "Reversible marked sine transport and signed pair-excess stability at a single moving finite-aperture boundary",
+    "verifiers": [
+      "computations/verification/verify_marked_aperture_clark_transport.py",
+      "computations/verification/verify_spectral_flow_audit.py",
+      "computations/verification/verify_bounded_rank_pair_excess.py"
+    ]
+  },
+  "BGS-TRACE-2036": {
+    "boundary": "For arbitrary deterministic unitary and port, joint microscopic complex nonunitary radius-angle resonance law D1 iff exponential-marked Sine2, under the exact hypotheses; one native prepared port thus equivalent to literal pinned weak Sine2; combine with true open energy c1 to transfer the simultaneous scalar criterion. Macroscopic joint angle-width marginal and cyclicity alone provably insufficient (simple clustered true unitary dilation yields empty microscopic laws). No actual native D1 or canonical value established.",
+    "dependencies": [
+      "BGS-TRACE-2025",
+      "BGS-TRACE-2031",
+      "BGS-TRACE-981",
+      "BGS-TRACE-2011"
+    ],
+    "dependency_scope": "Actual rank-one compression Clark/Blaschke identity, TRACE2025 joint marked Herglotz limit and TRACE2031 opening calibration; exact Haar disk density from registered ZS-2000. Explicit DPP kernel scaling and stationary lift uniqueness. Akemann et al cited contextual priority only.",
+    "evidence": [
+      "evidence/research/dirac_seventh_wave_20261228/MANIFEST.json",
+      "evidence/research/dirac_seventh_wave_20261228/bgs-trace-2036-independent-review.md",
+      "evidence/research/dirac_seventh_wave_20261228/bgs-trace-2036-python-replay.txt",
+      "evidence/research/dirac_seventh_wave_20261228/bgs-trace-2036-lean-replay.txt",
+      "evidence/research/dirac_seventh_wave_20261228/bgs-trace-2036-audit_2036_resonances_independent-replay.txt",
+      "record/audits/legacy_batch182_20261229/review.md",
+      "record/audits/legacy_batch182_20261229/review_receipt.json",
+      "record/audits/legacy_batch182_20261229/outputs/independent.log",
+      "record/audits/legacy_batch182_20261229/outputs/ImportCheck.log"
+    ],
+    "external_dependencies": [
+      "EXT-ZS-2000"
+    ],
+    "formalization": [
+      "formalization/Bgs/ReversibleOnePortResonanceFinite.lean"
+    ],
+    "id": "BGS-TRACE-2036",
+    "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ],
+    "proof_dependencies": [
+      "mathematics/fixed-map/resonance_width_marginal_counterexample.md",
+      "mathematics/fixed-map/native_coordinate_erasure_doubling.md",
+      "mathematics/fixed-map/native_marked_sine_fixed_aperture_clark_transport.md",
+      "mathematics/fixed-map/native_prepared_opening_energy_calibration.md",
+      "mathematics/fixed-map/native_short_closed_pulse_full_weak_spectral_law.md"
+    ],
+    "source": "mathematics/fixed-map/native_reversible_one_port_complex_resonance_law.md",
+    "state": "proved",
+    "title": "A single true one-port complex resonance process is an equivalent reversible criterion for the marked sine law",
+    "verifiers": [
+      "computations/verification/verify_reversible_one_port_complex_resonance_law.py",
+      "computations/verification/audit_2036_resonances_independent.py"
+    ]
+  },
+  "BGS-TRACE-390": {
+    "boundary": "Deterministic finite spectra with a vague local limit and retained intensity. Distinct nonzero modes landing on one frequency share its centered diffraction atom, with a sharp finite-family estimate and thresholded counting; the unthresholded energy extension is false. Weak mixing needs only a first moment. Bounded vector-valued marks give the matrix budget under joint marked convergence. Sharpness examples are constructed arrays, not the physical map. No prelimit square-moment uniform integrability, fixed-map revival, or fixed-coupling limit is asserted. Lean verifies a finite Hilbert-space kernel only. Independent 2026-12-27 review: Independent coherent Bragg capacity, finite rearrangement controls.",
+    "dependencies": [
+      "BGS-TRACE-389"
+    ],
+    "evidence": [
+      "evidence/executions/20261210/coherent-bragg-capacity/README.md",
+      "record/audits/legacy_batch19_20261227/trace389395.md",
+      "evidence/executions/20261227/legacy_batch19/replay_legacy_trace389395_replay.txt"
+    ],
+    "external_dependencies": [
+      "EXT-BJORKLUND-BYLEHN-2026"
+    ],
+    "formalization": [
+      "formalization/Bgs/BraggCapacity.lean"
+    ],
+    "id": "BGS-TRACE-390",
+    "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT AND FINITE NUMERICAL REPLAY; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ],
+    "source": "mathematics/fixed-map/coherent_bragg_capacity.md",
+    "state": "proved",
+    "title": "Coherent Bragg capacity, threshold counts, and marked local-limit budgets",
+    "verifiers": [
+      "computations/verification/replay_coherent_bragg_capacity.py",
+      "computations/verification/replay_legacy_trace389395_replay.py"
+    ]
+  },
+  "BGS-TRACE-625": {
+    "boundary": "Exact raw angular cap for every integer harmonic and Wiener test at Heisenberg clocks. With a sufficiently small fixed linear cutoff in the harmonic, angular discrepancy for geometric sector phases is O(1/N) in the normalized absolute root law. No eigenangle or scalar trace estimate. Independent 2026-12-27 review: Exact Wiener transport of sector harmonics; no generic scalar law.",
+    "dependencies": [
+      "BGS-TRACE-598",
+      "BGS-TRACE-610",
+      "BGS-TRACE-624"
+    ],
+    "evidence": [
+      "evidence/executions/20261212/dense-encounter-phase-wiener/README.md",
+      "record/audits/legacy_batch35_20261227/trace620626.md",
+      "evidence/executions/20261227/legacy_batch35/replay_legacy_trace620626_replay.txt"
+    ],
+    "external_dependencies": [],
+    "formalization": [],
+    "id": "BGS-TRACE-625",
+    "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ],
+    "source": "mathematics/fixed-map/physical_native_exact_wiener_sector_harmonics.md",
+    "state": "proved",
+    "title": "Exact Wiener transport of actual geometric sector harmonics",
+    "verifiers": [
+      "computations/verification/replay_native_exact_wiener_sector_harmonics.py",
+      "computations/verification/replay_legacy_trace620626_replay.py"
+    ]
+  },
+  "BGS-TRACE-826": {
+    "boundary": "For the full original zero-character fixed map at N=41^n and tau=10^-80, the kick spectrum has no rationally collinear triples. For every fixed support bound, nontrivial multiplicative eigenphase relations are confined to boundedly many ranks for all sufficiently large n. Cesaro averaging over starts M at each fixed N before taking N to infinity gives the standard complex Gaussian law of Tr U^M/sqrt(N), jointly at distinct fixed lags, and the shifted canonical squared-tent form factor converges in probability to 8/3. No sparse-exception bound uniform in moment order, full projective torus claim, Heisenberg onset estimate, start-zero value, or microscopic Sine2 law is asserted. Independent 2026-12-27 review: Late-clock Gaussian and shifted plateau in actual 41 tower, stated Jacobi and algebraic guards.",
+    "dependencies": [
+      "BGS-FM-005",
+      "BGS-FM-008",
+      "BGS-TRACE-113",
+      "BGS-FM-007"
+    ],
+    "evidence": [
+      "evidence/research/20261217_native_41_late_clock_gaussian_plateau/README.md",
+      "record/audits/legacy_batch52_20261227/trace823829.md",
+      "evidence/executions/20261227/legacy_batch52/replay_legacy_trace823829_replay.txt"
+    ],
+    "external_dependencies": [
+      "EXT-POPESCU-2023"
+    ],
+    "formalization": [],
+    "id": "BGS-TRACE-826",
+    "ledger_status": "SCOPED ANALYTIC PROOF WITH INDEPENDENT REVIEW AND EXACT FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+    "manuscript": [],
+    "source": "mathematics/fixed-map/physical_native_41_late_clock_gaussian_plateau.md",
+    "state": "proved",
+    "title": "Late-clock Gaussian trace law and shifted plateau on the literal 41-power tower",
+    "verifiers": [
+      "computations/verification/replay_native_41_late_clock_gaussian_plateau.py",
+      "computations/verification/replay_legacy_trace823829_replay.py"
+    ]
+  },
+  "BGS-TRACE-834": {
+    "boundary": "For the original fixed-strength zero-character map at N=41^33, the complete canonical weighted form factor is strictly above 3668326628445241703/1278400500000000000 > 8/3. Four physical demodulated real-trace floors suffice by nonnegativity; a separate finite CUE tail bound is below 4e-51. No new dimension, fixed-strength asymptotic comparison, Sine2 law, or full Lean formalization is established. An independent geometric verification at the same dimension certifies the weaker bound V_N>2.6715 without the special-clock floors; its replays do not certify the stronger constant. Independent 2026-12-27 review: Full physical four-clock separation at literal N=41^33; supplementary audit rederived wide→short, common diagonal and short-transfer annexes, alternate finite geometric proof, all 45 archive invocations successful.",
+    "dependencies": [
+      "BGS-TRACE-672",
+      "BGS-TRACE-786",
+      "BGS-TRACE-813",
+      "BGS-TRACE-815",
+      "BGS-TRACE-825"
+    ],
+    "evidence": [
+      "evidence/research/20261218_native_41_n33_full_four_clock/README.md",
+      "evidence/research/20261222_native_n33_geometric_verification/README.md",
+      "record/audits/legacy_batch56_20261227/trace830836.md",
+      "evidence/executions/20261227/legacy_batch56/replay_legacy_trace830836_independent.txt",
+      "record/audits/legacy_batch56_20261227/trace834-companion-followup.md"
+    ],
+    "external_dependencies": [],
+    "formalization": [],
+    "id": "BGS-TRACE-834",
+    "ledger_status": "SCOPED FINITE PROOF WITH INDEPENDENT AUDIT AND DIRECTED PHASE-RESIDUE REPLAY; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+    "manuscript": [],
+    "proof_dependencies": [
+      "mathematics/fixed-map/physical_native_41_n33_wide_to_short_padic_certificate.md",
+      "mathematics/fixed-map/physical_native_41_n33_common_diagonal_certificate.md",
+      "mathematics/fixed-map/physical_native_41_n33_short_transfer_certificate.md",
+      "mathematics/fixed-map/native_n33_independent_geometric_sign.md"
+    ],
+    "source": "mathematics/fixed-map/physical_native_41_n33_full_four_clock_form_factor.md",
+    "state": "proved",
+    "title": "Full physical four-clock form-factor separation at 41^33",
+    "verifiers": [
+      "computations/verification/replay_bgs_native_linear_two_gauge_Y_norm_mod_p2_bins_20261218.js",
+      "computations/verification/replay_bgs_native_regular_primitive_E_Qdom0_cross_20261218.js",
+      "computations/verification/replay_bgs_native_three_frequency_Born_onsite_J200_20261218.js",
+      "computations/verification/replay_native_41_n33_caustic_cubic_real_test_budget_20261218.py",
+      "computations/verification/replay_native_41_n33_common_diagonal_cosine_tangent_20261218.js",
+      "computations/verification/replay_native_41_n33_common_diagonal_floors_only_20261218.js",
+      "computations/verification/replay_native_41_n33_residual_singular_dominant_cross_20261218.js",
+      "computations/verification/replay_native_41_n33_wide_to_short_J100_certificate_20261218.py",
+      "computations/verification/replay_native_41_width_optimized_physical_stages_20261218.js",
+      "computations/verification/replay_native_J100_Woff_linear_regular_grade5_20261218.py",
+      "computations/verification/replay_native_J100_Woff_untrimmed_multi_caustic_20261218.js",
+      "computations/verification/replay_native_J100_Woff_untrimmed_one_caustic_20261218.js",
+      "computations/verification/replay_native_J100_full_four_clock_sign_from_audited_caps_20261218.py",
+      "computations/verification/replay_native_J100_inherited_common_Born_signed_tail_20261218.js",
+      "computations/verification/replay_native_J100_mixed_Born_p2_offsite_interaction_20261218.js",
+      "computations/verification/replay_native_J100_whole_Q_source_homological_cost_20261218.js",
+      "computations/verification/replay_native_active_Born_Hessian_J200_improvement_20261218.js",
+      "computations/verification/replay_native_four_clock_J200_weighted_onsite_rank_refinement_20261218.js",
+      "computations/verification/replay_native_full_common_Born_weighted_mixed_fibers_20261218.js",
+      "computations/verification/replay_native_joint_common_diagonal_inherited_long_norms_20261218.js",
+      "computations/verification/replay_native_joint_common_diagonal_regular_Gram_and_cross_20261218.js",
+      "computations/verification/replay_native_joint_common_diagonal_regular_derivative_20261218.js",
+      "computations/verification/replay_native_n33_cue_plateau_tail.py",
+      "computations/verification/replay_native_n33_full_four_clock_independent.cjs",
+      "computations/verification/replay_native_n33_geometric_dual.cjs",
+      "computations/verification/replay_native_n33_geometric_matched_ports.cjs",
+      "computations/verification/replay_native_n33_geometric_matcher.cjs",
+      "computations/verification/replay_native_n33_geometric_scalar.cjs",
+      "computations/verification/replay_native_wide_to_same_short_padic_norm_bins_20261218.js",
+      "computations/verification/replay_legacy_trace830836_independent.py"
+    ]
+  },
+  "BGS-TRACE-980": {
+    "boundary": "For the original zero-character fixed-strength map with N=41^n, 1<=n<=29, and m=kT, T=5N/41, 1<=k<=14, the phase-adjusted real derivative of the Bernoulli coordinate-erasure mean at zero depth is strictly negative. At n=28 it is below -4.5e-12 and at n=29 below -2.6e-15. The estimate does not determine the sign at n=30, any fixed positive microscopic depth in the limit, or the unmarked canonical form factor. Independent 2026-12-27 review: Strict finite actual coordinate-erasure response through n29, conservative second-gauge variant also passes; n30 not established.",
+    "dependencies": [
+      "BGS-FM-001",
+      "BGS-TRACE-786",
+      "BGS-TRACE-813"
+    ],
+    "evidence": [
+      "evidence/research/native_finite_erasure_through29/README.md",
+      "record/audits/legacy_batch66_20261227/trace977983.md",
+      "evidence/executions/20261227/legacy_batch66/replay_legacy_trace977983_independent.txt"
+    ],
+    "external_dependencies": [],
+    "formalization": [],
+    "id": "BGS-TRACE-980",
+    "ledger_status": "SCOPED ANALYTIC PROOF; INDEPENDENT REVIEW AND EXACT FINITE REPLAY; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ],
+    "source": "mathematics/fixed-map/native_finite_scalar_erasure_flux_through29.md",
+    "state": "proved",
+    "title": "Finite sign of the physical coordinate-erasure response through level 29",
+    "verifiers": [
+      "computations/verification/replay_native_finite_erasure_flux_through29.py",
+      "computations/verification/replay_legacy_trace977983_independent.py"
+    ]
+  },
+  "BGS-TRACE-997": {
+    "boundary": "At the literal fixed strength, three selected levels n=30,31,32 have T times circular W1 from the bare spectrum below 1.345e-9, 3.53e-7, 9.65e-5 respectively. This supplies finite scalar harmonic lower bounds, not recurrence at an infinite set of levels. Independent 2026-12-27 review: One-seam multicut angular transport finite n30/31/32. Fresh directed refinement: TW1 < 1.342828675e-9, 3.52572374e-7, 9.62706720e-5 respectively, retaining the exact complete finite raw lower comparisons.",
+    "dependencies": [
+      "BGS-TRACE-807",
+      "BGS-TRACE-813",
+      "BGS-TRACE-980",
+      "BGS-TRACE-982"
+    ],
+    "dependency_scope": "TRACE-813 supplies the two exact dynamical conjugations, retained defect and midpoint unitary bridge; TRACE-980 and TRACE-982 provide uniform arithmetic collision bounds. TRACE-807 fixes the bare Pell-angle lattice. The successive direct one-seam static cuts and their directed finite bounds are proved here.",
+    "evidence": [
+      "evidence/research/native_punctured_hard_positional_tube/README.md",
+      "evidence/research/native_punctured_hard_positional_tube/expected.jsonl",
+      "record/audits/legacy_batch68_20261227/trace991997.md",
+      "evidence/executions/20261227/legacy_batch68/replay_legacy_trace991997_independent.txt",
+      "record/audits/editorial_review_cycle35_20261228/native_finite/README.md"
+    ],
+    "external_dependencies": [],
+    "formalization": [],
+    "id": "BGS-TRACE-997",
+    "ledger_status": "PROVED FINITE LITERAL ANGULAR TRANSPORT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ],
+    "proof_dependencies": [
+      "mathematics/fixed-map/native_multicut_fixed_angular_transport_through32.md",
+      "mathematics/fixed-map/native_finite_transport_refinement_through32.md"
+    ],
+    "source": "mathematics/fixed-map/native_multicut_fixed_angular_transport_through32.md",
+    "state": "proved",
+    "title": "Three finite fixed-map angular transport certificates",
+    "verifiers": [
+      "computations/verification/replay_native_punctured_hard_positional_tube.py",
+      "computations/verification/replay_legacy_trace991997_independent.py"
+    ]
+  }
+}

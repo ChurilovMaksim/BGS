@@ -1,0 +1,95 @@
+{
+  "EXT-COHEN-2025-HIGHER-FUP": {
+    "authors": [
+      "Alex Cohen"
+    ],
+    "checked_on": "2026-12-25",
+    "dependency_role": "Isotropic multidimensional porous-set Fourier uncertainty on bounded-aspect restricted native shores",
+    "id": "EXT-COHEN-2025-HIGHER-FUP",
+    "identifier": "DOI:10.4007/annals.2025.202.1.4; arXiv:2305.05022v2",
+    "locator": "Theorem 1.1 and the immediately following almost-orthogonality remark (arXiv v2, Section 1)",
+    "mapping": "Theorem 1.1 requires ball porosity of one shore from h to 1 and line porosity of its Fourier-dual shore from 1 to h^{-1}; the following remark permits the standard almost-orthogonal extension beyond the unit boxes. TRACE-1433 proves both porous shores on restricted native bounded-aspect stopped sets, rescales to the overlap parameter and supplies explicit Cotlar localization. No import to arbitrary variable ratios or to a full quantum spectral gap.",
+    "metadata_audit": "evidence/source_metadata/registry_metadata_20261225_trace1434.json#EXT-COHEN-2025-HIGHER-FUP",
+    "pinned_version": "Annals of Mathematics 202(1), 2025, pp. 265--307; arXiv v2 revised 5 October 2024",
+    "project_sources": [
+      "mathematics/fixed-map/native_general_asymmetric_two_shore_fup_and_variable_aspect_exclusion.md"
+    ],
+    "source_url": "https://annals.math.princeton.edu/2025/202-1/p04",
+    "title": "Fractal uncertainty in higher dimensions"
+  },
+  "EXT-DJN-2022": {
+    "authors": [
+      "Semyon Dyatlov",
+      "Long Jin",
+      "Stéphane Nonnenmacher"
+    ],
+    "checked_on": "2026-12-18",
+    "dependency_role": "One-dimensional porous FUP and local sharp Fourier estimate",
+    "id": "EXT-DJN-2022",
+    "identifier": "arXiv:1906.08923; Journal of the American Mathematical Society 35 (2022), 361–465",
+    "locator": "ArXiv v2 Proposition 2.7 (Fourier confinement), Proposition 2.10 (scale-overlap porous FUP), and Lemma 2.11 (fattening)",
+    "mapping": "Use the positive porosity-scale overlap .015 at the original map on local stable and unstable slices; apply only the stated porous and Fourier inputs, not the paper’s eigenfunction control theorem. The adapted WKB proof pins the actual endpoint derivative hypotheses.",
+    "pinned_version": "arXiv:1906.08923v2, 16 March 2021",
+    "project_sources": [
+      "mathematics/fixed-map/physical_native_fixed_tau_guarded_supported_FUP_geometry.md",
+      "mathematics/fixed-map/physical_native_fixed_tau_stopped_word_WKB.md",
+      "evidence/research/native_near_full_register/source_review.md"
+    ],
+    "source_url": "https://arxiv.org/pdf/1906.08923v2",
+    "title": "Control of eigenfunctions on surfaces of variable curvature"
+  },
+  "EXT-DYATLOV-2019-REAL-FUP": {
+    "authors": [
+      "Semyon Dyatlov"
+    ],
+    "checked_on": "2026-12-24",
+    "dependency_role": "General nondegenerate-phase real porous Fourier integral operator uncertainty",
+    "id": "EXT-DYATLOV-2019-REAL-FUP",
+    "identifier": "arXiv:1903.02599v2; doi:10.1063/1.5094903",
+    "locator": "Definition 2.7 (printed p. 4); Section 2.5, Theorem 2.19 (printed p. 10), equations (2.13), (2.14), (2.17)",
+    "mapping": "Apply general-phase FUP to finitely many actual nonlinear local WKB charts with nonzero mixed derivative and real porous coordinate masks. Exact mesh-bump sampling, mod-eight chirp, finite Weyl propagation and signed gate estimates are local proofs. No unmarked trace estimate is imported.",
+    "metadata_audit": "evidence/source_metadata/registry_metadata_20261224_trace1252.json#EXT-DYATLOV-2019-REAL-FUP",
+    "pinned_version": "v2, 4 August 2019; Journal of Mathematical Physics (2019)",
+    "project_sources": [
+      "mathematics/fixed-map/native_physical_untransported_porous_coordinate_and_coherent_apertures.md"
+    ],
+    "source_url": "https://arxiv.org/abs/1903.02599v2",
+    "title": "An introduction to fractal uncertainty principle"
+  },
+  "EXT-POPESCU-2023": {
+    "authors": [
+      "Sever Angel Popescu"
+    ],
+    "checked_on": "2026-10-04",
+    "id": "EXT-POPESCU-2023",
+    "identifier": "arXiv:2306.14352v2; https://arxiv.org/pdf/2306.14352",
+    "locator": "Theorem 3.2 (the linear independence of exponentials of distinct algebraic exponents over all algebraic coefficients); Corollary 3.2, printed p.16 (nonzero complex algebraic exponent has transcendental exponential)",
+    "mapping": "For nonzero real algebraic time t, collected finite exponential polynomials with real algebraic frequencies vanish at t exactly when identically zero; used with a separate imaginary-time nonvanishing witness for discriminants, resultants and fixed-model traces. The theorem gives no quantitative lower bound. The algebraic-entry antiunitary corollary uses the same input. TRACE-013 uses only Corollary 3.2 and nonzero algebraic-coefficient polynomials at one transcendental exponential for its factorial flat perturbation. FLOW-013 uses Corollary 3.2 for one eigenvalue rotation, ensuring all positive power traces of its abstract clustered starting family are nonzero without quantitative cancellation. FM-024 uses Theorem 3.2 only for its algebraic-entry literal-propagator corollary: spectral projectors of the Hermitian algebraic generator have algebraic entries even with repeated eigenvalues; entrywise separation of the distinct algebraic exponents forces commutation with both A and M. The common-commutant theorem itself is independent of this external input. Additional scoped use: four finite N=21,35,49,63 U-simplicity cases via prior imaginary-time leading-minor discriminant; one-step squared-trace transcendence for all odd N except7 by collected algebraic difference frequencies and unique extreme coefficient, including repeated eigenvalues. No higher-power seven-divisible conclusion. New rank-transfer use: algebraic matrix-polynomial minors of U(t) are collected exponential polynomials; nonzero real algebraic t realizes maximal rank. Derivative-stack ranks give multiplicity-bounded eigenspace dimensions. Separate fresh FM-008 primary-source/application review verifies its existing spectral uses; its r1 pair-commutant leaf does not require LW. Reviewed intermediate-layer application: add simple local branch counts over disjoint complete newest/first-old/residual25 cat eigenspaces, then apply the existing exponential-rank transfer to give 612N/625+7(even e>=4), 612N/625+175(even e>=6), 4333 at N=4375 and 107443 at N=109375. No fixed-time oldform invariant-subspace or full-simplicity conclusion. Odd newest/residual125 application: disjoint complete cat groups give 24N/25, +35, and +875 total at odd depths e>=3,5,7 respectively; the existing exponential-rank theorem transfers these local branch counts to nonzero real algebraic time. No full simplicity or invariant target-time oldform space.",
+    "metadata_audit": "evidence/source_metadata/registry_metadata_20261020.json#EXT-POPESCU-2023",
+    "pinned_version": "v2, 17 September 2023",
+    "project_sources": [
+      "mathematics/fixed-map/frozen_algebraic_spectral_simplicity.md",
+      "mathematics/fixed-map/frozen_common_antireversor_certificate.md",
+      "record/frozen_algebraic_review_20260924.md",
+      "mathematics/spectral-obstructions/arithmetic_word_expansion_obstruction.md",
+      "literature/expansion_wavepacket_sources_20261004.md",
+      "mathematics/fixed-map/dyson_relaxation_obstruction.md",
+      "mathematics/fixed-map/actual_seven_primary_commutant.md",
+      "mathematics/fixed-map/finite_seven_spectral_pivots.md",
+      "mathematics/fixed-map/uniform_trace_square_transcendence.md",
+      "record/finite_seven_pivots_review.md",
+      "record/trace_variance_review.md",
+      "mathematics/fixed-map/algebraic_time_rank_transfer.md",
+      "mathematics/fixed-map/literal_time_multiplicity_bounds.md",
+      "mathematics/fixed-map/finite_cat_first_jet.md",
+      "record/cat_jet_rank_review.md",
+      "record/fm008_fresh_independent_review.md",
+      "record/intermediate_old_layers_promotion.md",
+      "mathematics/fixed-map/odd_sector_count_combination.md",
+      "mathematics/fixed-map/exact_native_pell_lift_barrier_and_intertwiner.md",
+      "mathematics/fixed-map/exact_algebraic_native_pell_root_lift_rigidity.md",
+      "mathematics/fixed-map/algebraic_power_characteristic_rigidity.md"
+    ],
+    "title": "A simple and self-contained proof for the Lindemann-Weierstrass theorem"
+  }
+}
