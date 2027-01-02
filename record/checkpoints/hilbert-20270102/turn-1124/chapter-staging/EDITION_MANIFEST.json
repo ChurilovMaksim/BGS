@@ -1,0 +1,484 @@
+{
+  "article_sha256": "2a5759cbc5f0735b567a71dc3057f3b1772ad0230ab7e59f35a10fc14b828a8e",
+  "base_main": "fd8671b0ac0ce5bf057b6aa3c887b1f2d1163c5e",
+  "compiled_kernels": [
+    {
+      "path": "compiled-kernels/BeadDitherMultiplicityFinite.log",
+      "sha256": "85f3f951dfe8cc94db35707c746bc2759cc866b5203ea72f3156c7aaacfd46a1"
+    },
+    {
+      "path": "compiled-kernels/ClockRieszFinite.log",
+      "sha256": "70fc495123c4c927236736cd6e3931a13204a0d9600e9e4a8200ac0919f9fba5"
+    },
+    {
+      "path": "compiled-kernels/FoliatedCornerFinite.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "compiled-kernels/HaarBeadStrongFellerFinite.log",
+      "sha256": "b2f8238c15a8c14df5e821d8469945fdafebe783d948599d88b1b015c42435e4"
+    },
+    {
+      "path": "compiled-kernels/IndependentLower.log",
+      "sha256": "3542dcd8d7ccb0bcc06ae70aa1334472445e2c66c7d0ad7a452841c74d3d9935"
+    },
+    {
+      "path": "compiled-kernels/IndependentSquare.log",
+      "sha256": "440dfb34d250adc9ac36c3ffbd9f9b867422aa84627be94801abe5606448ab56"
+    },
+    {
+      "path": "compiled-kernels/NativeEdgeBudget.log",
+      "sha256": "eaa808385caf62d7e968a025376ae3884ceb718e89f6beb06cb2a4a628456a03"
+    },
+    {
+      "path": "compiled-kernels/OneFrozenSemicircleRotorFinite.log",
+      "sha256": "b101ee136ca3b02f31b2b215a4519b672f3fdec6ee50a6611fe011b0bfe6635b"
+    },
+    {
+      "path": "compiled-kernels/ShallowPortSquareGapFinite.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "custody": "d60b5f2e8f375f68dca6039b7fad4b7496615a2c",
+  "edition": "2027-01-02 provisional/no allocation",
+  "fulltext_proofs": 7,
+  "records": [
+    {
+      "ancillary": [
+        {
+          "bytes": 1477,
+          "path": "assets/root/HaarBeadStrongFellerFinite.lean",
+          "sha256": "923c71880543dcec07a78fa94bff4f735a40b87aff3d6966cc8e1484824b70f1"
+        },
+        {
+          "bytes": 980,
+          "path": "assets/root/haar_bead_strong_feller_lean.log",
+          "sha256": "b2f8238c15a8c14df5e821d8469945fdafebe783d948599d88b1b015c42435e4"
+        },
+        {
+          "bytes": 3504,
+          "path": "assets/root/verify_haar_bead_strong_feller.py",
+          "sha256": "655f121a1bb2aefad60f9ad4dd9b46bd9dfc7ed3d9ddbe0e1a543be666e1214d"
+        },
+        {
+          "bytes": 323,
+          "path": "assets/root/haar_bead_strong_feller_replay.json",
+          "sha256": "94a9a3dc64c8b51a30115a30115a185f74c4875b8fa624b9289d56e3e1c5fef7"
+        },
+        {
+          "bytes": 230,
+          "path": "assets/fundamental/peer/true_bead_chart_replay.json",
+          "sha256": "4b332ae3943b3be65f27d98331b56e8f9f79c5c16b6b369a77ae1ddcb8d5c416"
+        },
+        {
+          "bytes": 1922,
+          "path": "assets/fundamental/peer/verify_true_bead_principal_cot_chart.py",
+          "sha256": "c393f6ae8ca0757e72d20cd4bda45afd25b506f9272416560463d5847ee4466a"
+        }
+      ],
+      "gate_scope": "scoped analytic peer; bounded finite numerical/adverse; partial Lean; not canonical registration or hosted CI",
+      "independent_review": {
+        "bytes": 7585,
+        "path": "assets/fundamental/peer/independent_bead_strong_feller_and_exact_cot_chart.md",
+        "sha256": "213be564040daa36a7dd21225ab1d35f337387ec82893a9c85f20dcc094d6ff2"
+      },
+      "key": "bead-continuity",
+      "proof": {
+        "bytes": 20966,
+        "path": "assets/root/general_one_haar_bead_strong_feller_local_total_variation.md",
+        "sha256": "cc12fb3ece2d4e1fbbc576a8a422fc0e6b8be84b48e42f06275523bc46e328d3"
+      },
+      "scientific_scope": "Weak simple rooted input and a single Haar reflection: local total-variation output. Not an unconditional native Sine law.",
+      "title": "A single genuine Haar rank-one reflection upgrades weak simple-input universality to local total variation"
+    },
+    {
+      "ancillary": [
+        {
+          "bytes": 1203,
+          "path": "assets/root/BeadDitherMultiplicityFinite.lean",
+          "sha256": "975bed1cd33ccfbcde9796cd8d2aef1e29e4368d2a028be1b9f3b90ba056e9a6"
+        },
+        {
+          "bytes": 929,
+          "path": "assets/root/bead_dither_multiplicity_lean.log",
+          "sha256": "85f3f951dfe8cc94db35707c746bc2759cc866b5203ea72f3156c7aaacfd46a1"
+        },
+        {
+          "bytes": 3196,
+          "path": "assets/root/verify_bead_dither_and_multiplicity.py",
+          "sha256": "b0ba4cae314bac903733a61e03a49188dadc4d34f150be52362011591d4ab0e9"
+        },
+        {
+          "bytes": 261,
+          "path": "assets/root/bead_dither_multiplicity_replay.json",
+          "sha256": "2aa491ea7c73d84c94f2d39bbc06c59d0e3a7442e86e4153a5aed8e49f0b46ff"
+        },
+        {
+          "bytes": 2515,
+          "path": "assets/fundamental/peer/verify_dither_and_riesz_reviews.py",
+          "sha256": "bb272c13a7f8e49a1b30c1a806fbedcd8e38cde11232c61877b5849363fd8c20"
+        },
+        {
+          "bytes": 358,
+          "path": "assets/fundamental/peer/dither_and_riesz_replay.json",
+          "sha256": "c86a1331cc6ad69628c5f0a50494c002883b30799cace0540d3dac998c7357dd"
+        }
+      ],
+      "gate_scope": "scoped analytic peer; bounded finite numerical/adverse; partial Lean; not canonical registration or hosted CI",
+      "independent_review": {
+        "bytes": 4152,
+        "path": "assets/fundamental/peer/independent_bead_dither_review.md",
+        "sha256": "f30f92719e04715ee0742b99a3cbe76fe1a07b4d880c18d74639d9c9bad6543a"
+      },
+      "key": "bead-density",
+      "proof": {
+        "bytes": 20323,
+        "path": "assets/root/general_exact_bead_density_multiplicity_and_native_dither.md",
+        "sha256": "fbc962f27586d712a07d2fff2778fda1bdd1b62ed3f5dc643f0d9db7cea2ab83"
+      },
+      "scientific_scope": "Finite cotangent chart density, genuine rank-one output with multiplicities, and scoped dither. No fixed-phase theorem.",
+      "title": "Exact conditional bead density, sharp multiplicity depth, and a vanishing-dither extension of the native design interface"
+    },
+    {
+      "ancillary": [
+        {
+          "bytes": 2790,
+          "path": "assets/spectral/ShallowPortSquareGapFinite.lean",
+          "sha256": "116d2ebb6b31f6437e5696d0ed784a68a52a8e9826a06e67a29c963fa5549079"
+        },
+        {
+          "bytes": 5221,
+          "path": "assets/spectral/verify_square_gap.py",
+          "sha256": "3b3f9ad5ad1b55baf23b0b878c4c79a9dcdcaa71383fb3cc8ab682796219cb4f"
+        },
+        {
+          "bytes": 1027,
+          "path": "assets/spectral/square_gap_finite.json",
+          "sha256": "721e392be2d0eef2b3c028efda3163048581fe69bef95dcd1dc302a8c9eb6845"
+        },
+        {
+          "bytes": 2647,
+          "path": "assets/spectral/verify_literal_native_shallow.py",
+          "sha256": "ecf073a6c0e014d7ed78d755781897e4adaf8b899095e8e2d3379bec05898fdd"
+        },
+        {
+          "bytes": 3817,
+          "path": "assets/spectral/literal_native_including41.json",
+          "sha256": "44bf7a594391ba18804e9f0870fa5987c3b8914bfc36dd8c166017e2805bea3c"
+        },
+        {
+          "bytes": 3048,
+          "path": "assets/spectral/literal_native_shallow.json",
+          "sha256": "97ed34666980a184102d9b91a3b6d3356a853e24e30e699a80c31df01e8169ee"
+        },
+        {
+          "bytes": 4203,
+          "path": "assets/audit/inverse_square_check.py",
+          "sha256": "c9143a933463a822f8586b7cbf41b4e805a001956ff983d4873e2890e83ff047"
+        },
+        {
+          "bytes": 794,
+          "path": "assets/audit/inverse-square.json",
+          "sha256": "a817b92955e4421e9c950d1e48bf251643be355cd689f8c8b429a47552586651"
+        },
+        {
+          "bytes": 794,
+          "path": "assets/audit/inverse-square-OO.json",
+          "sha256": "a817b92955e4421e9c950d1e48bf251643be355cd689f8c8b429a47552586651"
+        },
+        {
+          "bytes": 1106,
+          "path": "assets/audit/IndependentSquare.lean",
+          "sha256": "291330aaf38ad1cc2a7837dc49fdba5f92eb2cc5f1026873d68ebcdb4b17b614"
+        },
+        {
+          "bytes": 626,
+          "path": "assets/audit/inverse-square-lean.log",
+          "sha256": "440dfb34d250adc9ac36c3ffbd9f9b867422aa84627be94801abe5606448ab56"
+        }
+      ],
+      "gate_scope": "scoped analytic peer; bounded finite numerical/adverse; partial Lean; not canonical registration or hosted CI",
+      "independent_review": {
+        "bytes": 5362,
+        "path": "assets/audit/SQUARE_REVIEW.md",
+        "sha256": "59a05536d66c5503546552e38a9bbe33ccce90ba21a25647c1664e10b3101959"
+      },
+      "key": "closed-square-gap",
+      "proof": {
+        "bytes": 11895,
+        "path": "assets/spectral/native_shallow_port_square_gap_census.md",
+        "sha256": "d55dee8b7fcf37127e9bfa6d2608c2c32b4a2c0969cc70e50dc64289baba975a"
+      },
+      "scientific_scope": "Closed gaps versus actual Haar-port compression poles; repeated sites retain protected boundary poles. No native gap-count estimate.",
+      "title": "A finite, dimension-free square-gap law for genuine shallow resonances"
+    },
+    {
+      "ancillary": [
+        {
+          "bytes": 2111,
+          "path": "assets/fundamental/OneFrozenSemicircleRotorFinite.lean",
+          "sha256": "ef44e03f827abcdee4965446fcb2a67dea3968b2b2d25377ece9a366f97a3ae4"
+        },
+        {
+          "bytes": 1297,
+          "path": "assets/fundamental/one_frozen_rotor_lean.log",
+          "sha256": "b101ee136ca3b02f31b2b215a4519b672f3fdec6ee50a6611fe011b0bfe6635b"
+        },
+        {
+          "bytes": 1059,
+          "path": "assets/fundamental/one_frozen_rotor_replay.json",
+          "sha256": "d6775afb3dc0a7aea3eccb135c5d705c5de48e78a06abf7717994a4969cf7553"
+        },
+        {
+          "bytes": 6446,
+          "path": "assets/fundamental/verify_frozen_semicircle_rotor.py",
+          "sha256": "b8909eec985cd7e30e3fd6f255899169604192db643d21dfc7112cdfaec2f267"
+        },
+        {
+          "bytes": 314,
+          "path": "assets/spectral/peer_frozen_rotor_finite.json",
+          "sha256": "212c25424526eb914cf6ace63c94930ea4fb4066c0a33043126bf7a45dd4701d"
+        },
+        {
+          "bytes": 2645,
+          "path": "assets/spectral/verify_peer_frozen_rotor.py",
+          "sha256": "39edc2eb20accfac407ac13aa2ac583dbcdaa846d1c81df5f445e8f4f17d05cf"
+        }
+      ],
+      "gate_scope": "scoped analytic peer; bounded finite numerical/adverse; partial Lean; not canonical registration or hosted CI",
+      "independent_review": {
+        "bytes": 5656,
+        "path": "assets/spectral/independent_frozen_semicircle_rotor_review.md",
+        "sha256": "a62e1aa2f16680f27f04562dd3441f40586ffdae5ac6c6183ac971b773280239"
+      },
+      "key": "frozen-rotor",
+      "proof": {
+        "bytes": 16300,
+        "path": "assets/fundamental/one_frozen_semicircle_rotor_reconstructs_microscopic_dyson_and_unheated_ui.md",
+        "sha256": "680807fb0b8d208686f9f0bcedec8d31950e3969cb3bb4cbab970a56b73c67f4"
+      },
+      "scientific_scope": "One frozen rotor as a microscopic Dyson probe; conditional count-tail transfer in the direction specified by the theorem.",
+      "title": "A single frozen semicircle rotor as a microscopic Dyson probe, with one-frame transfer of count tails back to the unheated source"
+    },
+    {
+      "ancillary": [
+        {
+          "bytes": 3064,
+          "path": "assets/signed/FoliatedCornerFinite.lean",
+          "sha256": "5aa494f3cc7097e8689bbef261677df3636b4342871b4569d262d88ef36cbd78"
+        },
+        {
+          "bytes": 9466,
+          "path": "assets/signed/verify_foliated_corner.py",
+          "sha256": "d124ba8bdd4564b16d8eb7919d984e8bb67455ac2203f33705dae8e5d15e44f8"
+        },
+        {
+          "bytes": 408,
+          "path": "assets/signed/finite.json",
+          "sha256": "d8e53a07773641d0e41db998da5efb2a4b7461d07f444aa7219a1bbbb6ed2b21"
+        },
+        {
+          "bytes": 408,
+          "path": "assets/signed/finite_OO.json",
+          "sha256": "d8e53a07773641d0e41db998da5efb2a4b7461d07f444aa7219a1bbbb6ed2b21"
+        },
+        {
+          "bytes": 691,
+          "path": "assets/signed/gates.json",
+          "sha256": "80e0fcc2d82f8a102c36c0c1f0cd13e204605eaec4c145757db9d295b0fe05de"
+        },
+        {
+          "bytes": 539,
+          "path": "assets/signed/SHA256SUMS",
+          "sha256": "8ea8a5802783ad2f1a3e168ec3d80b21898d8959db185b1bc6a21ee2605bc34b"
+        },
+        {
+          "bytes": 3276,
+          "path": "assets/geometry/replay_signed_corner_peer.py",
+          "sha256": "ece8ba9ba6a0b30a4ee6f803cbf85fd563218bb5e5091c426c0a4e460377915f"
+        },
+        {
+          "bytes": 261,
+          "path": "assets/geometry/signed_corner_peer_finite.json",
+          "sha256": "86d21295c230fdf96d12c336136c4cad5f2e1f723aa2610fffccf879b317ccb6"
+        }
+      ],
+      "gate_scope": "scoped analytic peer; bounded finite numerical/adverse; partial Lean; not canonical registration or hosted CI",
+      "independent_review": {
+        "bytes": 5307,
+        "path": "assets/geometry/independent_all_self_corner_review.md",
+        "sha256": "a54ee95e503243008a88592b2546e1218408f0f0c9dff4bafd0d7ac7570eec03"
+      },
+      "key": "foliated-self-contact",
+      "proof": {
+        "bytes": 26110,
+        "path": "assets/signed/native_all_self_contacts_foliated_corner_transfer.md",
+        "sha256": "97add2b9478ad6b0c8cd8524218600bed7bee361e1f04a4ae6a98ff85ee7e293"
+      },
+      "scientific_scope": "Exact foliated transfer for specified genuine self-contact contributions. Foreign contacts and unresolved signed mass stay open.",
+      "title": "Exact foliated corner transfer and signed deletion of the entire long self-contact shore"
+    },
+    {
+      "ancillary": [
+        {
+          "bytes": 1278,
+          "path": "assets/audit/lower/record/checkpoints/neumann-20270101/turn-0101/lower-annulus-author/NativeEdgeBudget.lean",
+          "sha256": "40bf3c485406b2b7593d8d4652f11b443bd8b854d24d496435e6ef9964640b1f"
+        },
+        {
+          "bytes": 4041,
+          "path": "assets/audit/lower/record/checkpoints/neumann-20270101/turn-0101/lower-annulus-author/check_edge.py",
+          "sha256": "62c6dea109d64b7a047690c0c5c2532a231a06bbc16a2a0537ef18436080a8ba"
+        },
+        {
+          "bytes": 615,
+          "path": "assets/audit/lower/record/checkpoints/neumann-20270101/turn-0101/lower-annulus-author/SHA256SUMS",
+          "sha256": "6fa6373ba3943cb3826ad2b118565b726ac3d7e6629b1d1ba4cb7179d36ca69b"
+        },
+        {
+          "bytes": 720,
+          "path": "assets/audit/lower/record/checkpoints/neumann-20270101/turn-0101/lower-annulus-author/evidence.md",
+          "sha256": "3917d24ebe924320e15b3ccaf56ed89f471e30870a68164e268f4cfcef29e75f"
+        },
+        {
+          "bytes": 759,
+          "path": "assets/audit/lower/record/checkpoints/neumann-20270101/turn-0101/lower-annulus-author/lean.log",
+          "sha256": "eaa808385caf62d7e968a025376ae3884ceb718e89f6beb06cb2a4a628456a03"
+        },
+        {
+          "bytes": 812,
+          "path": "assets/audit/lower/record/checkpoints/neumann-20270101/turn-0101/lower-annulus-author/replay.json",
+          "sha256": "087af9f4ce2b8ac301f51d24782368cc14511316de2efbaf35328d3de8e673b2"
+        },
+        {
+          "bytes": 812,
+          "path": "assets/audit/lower/record/checkpoints/neumann-20270101/turn-0101/lower-annulus-author/replay_O.json",
+          "sha256": "087af9f4ce2b8ac301f51d24782368cc14511316de2efbaf35328d3de8e673b2"
+        },
+        {
+          "bytes": 2070,
+          "path": "assets/audit/lower/record/checkpoints/neumann-20270101/turn-0103/low-annulus-root/review.md",
+          "sha256": "6297e23c3d99a46127458afdbfed4e75aa169c7139e191295ce3d82111bd3481"
+        },
+        {
+          "bytes": 22783,
+          "path": "assets/audit/lower/record/checkpoints/neumann-20270101/turn-0042/gram-pending/native_hard_half_jacobian_exchange_and_short_return_gram.md",
+          "sha256": "bd53b09d2805398bef1569fc168cb171dfadb7fa10a6947630a4d780081061d4"
+        },
+        {
+          "bytes": 15966,
+          "path": "assets/audit/lower/record/checkpoints/neumann-20270101/turn-0052/large-log-pending/native_normalized_anchor_chronological_trace_and_large_log_annulus.md",
+          "sha256": "bb7a85f5a7790002d5397b52573ddb92509e967085369ad85b3fcd57e4fe7ad4"
+        },
+        {
+          "bytes": 2157,
+          "path": "assets/audit/IndependentLower.lean",
+          "sha256": "84d7420d9c3b408abdfcf9289b50bc9277ebcdab655ad895e3bbfe978670537b"
+        },
+        {
+          "bytes": 646,
+          "path": "assets/audit/lower-lean.log",
+          "sha256": "3542dcd8d7ccb0bcc06ae70aa1334472445e2c66c7d0ad7a452841c74d3d9935"
+        },
+        {
+          "bytes": 3629,
+          "path": "assets/audit/independent_lower.py",
+          "sha256": "0f6db8a8ae3938830857eb5893a69f11d4c3e1e789643458b9c8293c6c94af7b"
+        },
+        {
+          "bytes": 804,
+          "path": "assets/audit/lower-finite.json",
+          "sha256": "37ff5a206c94346ec0cee94813d9e2159182bda1777b5ad8020e2d286f10bd56"
+        },
+        {
+          "bytes": 804,
+          "path": "assets/audit/lower-finite-OO.json",
+          "sha256": "37ff5a206c94346ec0cee94813d9e2159182bda1777b5ad8020e2d286f10bd56"
+        }
+      ],
+      "gate_scope": "scoped analytic peer; bounded finite numerical/adverse; partial Lean; not canonical registration or hosted CI",
+      "independent_review": {
+        "bytes": 5284,
+        "path": "assets/audit/LOWER_REVIEW.md",
+        "sha256": "9255e33e57a151afce4f1f62ef7fe119a0055477f984457ba5713cda9866fa0d"
+      },
+      "key": "short-flag-annulus",
+      "proof": {
+        "bytes": 11650,
+        "path": "assets/audit/lower/record/checkpoints/neumann-20270101/turn-0101/lower-annulus-author/native_small_annular_edge_waves_and_critical_short_trace_criterion.md",
+        "sha256": "11f97d1f0d59f5be784216eaed1748a249c86865b73a6d34a7be429673ba2f2e"
+      },
+      "scientific_scope": "Two prescribed full-root flags; a lower logarithmic region and a marked trace criterion on one symmetric schedule. Not once-counted. The old floating phase/amplitude mismatch is replaced by a consistent independent test; originals remain exact.",
+      "title": "Two native hard-edge waves, and an exact short-trace criterion in the critical logarithmic chamber"
+    },
+    {
+      "ancillary": [
+        {
+          "bytes": 1546,
+          "path": "assets/audit/ClockRieszFinite.lean",
+          "sha256": "f797fdfcc35a5ca55e08df5145a886b88e1c0d9fe2453146bdaf1e4b1db341cd"
+        },
+        {
+          "bytes": 543,
+          "path": "assets/audit/clock-riesz-lean.log",
+          "sha256": "70fc495123c4c927236736cd6e3931a13204a0d9600e9e4a8200ac0919f9fba5"
+        },
+        {
+          "bytes": 5204,
+          "path": "assets/audit/verify_clock_floor.py",
+          "sha256": "269b11e36f7890b899a713d7fea582c968a94b51527191bea6ab563b0823090e"
+        },
+        {
+          "bytes": 1154,
+          "path": "assets/audit/clock-floor.json",
+          "sha256": "6acf037b4cbc4c6f7ea8c38a8484e334f429d23ed7627570f1b2a73e57e7aaf8"
+        },
+        {
+          "bytes": 1154,
+          "path": "assets/audit/clock-floor-OO.json",
+          "sha256": "6acf037b4cbc4c6f7ea8c38a8484e334f429d23ed7627570f1b2a73e57e7aaf8"
+        },
+        {
+          "bytes": 4347,
+          "path": "assets/audit/NATIVE_COVARIANCE_INPUT.md",
+          "sha256": "125eaf5c777fd4f1f4c11e0e0f9ef9a6b14dea4f18d01ca54245e65ffbe6eafa"
+        },
+        {
+          "bytes": 10841,
+          "path": "assets/audit/lower/record/checkpoints/neumann-20270101/turn-limit-recovery/boosted-partial/native_true_boosted_clock_dc_and_power_spectrum.md",
+          "sha256": "4b9793691bd31fd0574436cfa28d462a0f9852752bf95f2093910217c57de0a1"
+        },
+        {
+          "bytes": 2515,
+          "path": "assets/fundamental/peer/verify_dither_and_riesz_reviews.py",
+          "sha256": "bb272c13a7f8e49a1b30c1a806fbedcd8e38cde11232c61877b5849363fd8c20"
+        },
+        {
+          "bytes": 358,
+          "path": "assets/fundamental/peer/dither_and_riesz_replay.json",
+          "sha256": "c86a1331cc6ad69628c5f0a50494c002883b30799cace0540d3dac998c7357dd"
+        }
+      ],
+      "gate_scope": "scoped analytic peer; bounded finite numerical/adverse; partial Lean; not canonical registration or hosted CI",
+      "independent_review": {
+        "bytes": 3572,
+        "path": "assets/fundamental/peer/independent_four_clock_riesz_arc_review.md",
+        "sha256": "715941cda1b323eafa4daafe773ef9c960056fdfa77fda7966292899b322a7e5"
+      },
+      "key": "four-clock-floor",
+      "proof": {
+        "bytes": 7905,
+        "path": "assets/audit/native_centered_four_clock_riesz_arc.md",
+        "sha256": "a1e0be06e3640d26d08212f1c80b174abc70cb4829319370641ccb02a871bd62"
+      },
+      "scientific_scope": "Uniformly positive spectral density, stable short panels and mesoscopic arc mass for the centered mixed four-leg clock. Not a one-body closed-spectrum assertion.",
+      "title": "The native mixed clock is coercive on every Ehrenfest panel and illuminates every mesoscopic Floquet arc"
+    }
+  ],
+  "reservations": {
+    "727": "2728–2735",
+    "728": "2736–2748",
+    "729": "2749–2759"
+  },
+  "source_text_policy": "Unchanged proof bytes embedded once each. Front matter and separators added outside originals. No canonical claim numbers or repository updates."
+}

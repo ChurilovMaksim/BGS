@@ -1,0 +1,68 @@
+# A one-port tangent law for collapsed physical multiplets: orbital corners and one common width scale
+
+Use radian angles before multiplying by $N$. The unitary $U_N$ is deterministic, simple, and **not heated**. Its true codimension-one compression is formed with one complex Haar unit vector per dimension, frozen thereafter; coupling across dimensions can be arbitrary. The theorem describes a jointly angle-and-width marked population, not just its number. The multiplicative marks within one multiplet are NOT independent.
+
+**Setup.** Choose pairwise disjoint, deterministic clusters $p$, each with a fixed $k\ge2$ labels. A center $c_p$ lies within $B\epsilon_p/N$ of each of its labels, written $c_p+\epsilon_p x_{pj}/N$ with $|x_{pj}|\le B$. A center is at circular angular distance at least $r_N/N$ from every exterior label, and distinct centers are at least $r_N/N$ apart. Here $B$ is fixed, $0<r_N\le1$, and $0<\epsilon_p\le\epsilon_N=o(r_N)$. There is NO positive lower bound on internal normalized spacings, and no global regularity, short-trace, rigidity or count-moment hypothesis. All but $o(N)$ clusters have precisely $k-1$ genuine compression poles in $|\zeta-e^{ic_p}|<(B+2)\epsilon_p/N$. Assign a fixed dummy answer to exceptional clusters. Assertions about $o(N)$ clusters hold almost surely, not merely in port expectation. Match the $k-1$ pole marks as an unordered multiset.
+
+For each cluster independently draw $G_1,\dots,G_k\sim\mathrm{Exp}(1)$ for the **comparison law**, not as a physical redraw. Define the $k-1$ ordered zeros $y_\ell$ of
+\[
+ P_{x,G}(y)=\sum_{j=1}^k G_j\prod_{m\ne j}(y-x_m),\qquad
+ v_\ell=\left[2\sum_{j=1}^k\frac{G_j}{(y_\ell-x_j)^2}\right]^{-1}.       \tag{1}
+\]
+At a contact $y_\ell=x_j$ put $v_\ell=0$; this gives the continuous extension from distinct shapes. Then the actual marks
+\[
+ \left(\frac{N(\arg\zeta-c_p)}{\epsilon_p},
+             \frac{-N\log|\zeta|}{\epsilon_p^2}\right)                   \tag{2}
+\]
+obey (1) empirically. Precisely, for any prescribed sequence of deterministic tests on the cluster outputs, bounded by one and uniformly Lipschitz for multiset matching distance truncated at one (arbitrary bounded deterministic cluster tags/weights are allowed), the difference between the sum of the actual tests and the sum of their individual (1) expectations, divided by **$N$**, tends to zero almost surely. Positive spatial density is needed to divide instead by the number of clusters; no inference for an individually specified exceptional multiplet. A countable prescribed test family works on one event. The same holds for finitely many fixed cluster sizes.
+
+## 1. Typical transparent windows for the actual exterior
+
+Let $w_j$ be the true Dirichlet spectral weights and $e_j=Nw_j$. The exterior Cauchy transform is not independent of the cluster. Set
+\[
+ K_p=\sum_{j\notin p}w_j\cot((c_p-\theta_j)/2),\qquad
+ L_p=N^{-1}\sum_{j\notin p}w_j/|e^{ic_p}-e^{i\theta_j}|^2 .
+\]
+By circular packing, $\sum_pL_p\le C N/r_N^2$: at any label angle discard the possible own cluster and order the remaining centers in the two directions up to the antipode. Each annulus of width $r_N/N$ contains at most a constant number and the first distance is at least $r_N/N$. Sum inverse squared angular distance using chord comparability, then sum the weights of total one. Consequently at most $CN\epsilon_N/r_N$ centers violate $L_p\le(\epsilon_Nr_N)^{-1}$.
+
+Temporarily restrict to cluster marks in a fixed compact interval $a\le e_j\le A$ with $a>0$. Put $T=(\epsilon_N r_N)^{-1/2}$; then $T r_N\to\infty$ while $T\epsilon_N\to0$. For $K_p>T$ go to the arc at distances between $r_N/(8N)$ and $r_N/(4N)$ immediately **left** of the center; for $K_p<-T$ use the right arc. There is no exterior eigenangle across that interval or between it and the center. The real exterior cotangent is decreasing, so has magnitude at least $T$ of the indicated sign throughout. The cluster's own contribution on that arc is bounded by $Ck A/r_N<T/2$ eventually. All such chosen arcs are disjoint by separation. The full actual cotangent has an exact Cauchy value distribution under uniform angle since the Schur map $S=(H-1)/(H+1)$ is inner and $S(0)=0$ (see the square-gap census §1). Hence at most $CN/(T r_N)=o(N)$ restricted centers fail $|K_p|\le T$. This is a geometric weak bound on the signed exterior, not an unsigned absolute-field estimate.
+
+In the local complex variable $z=e^{ic_p}(1+i\epsilon_p u/N)$, throughout $|u|\le B+3$ and for the retained centers,
+\[
+ \left|i\epsilon_p e^{ic_p}\sum_{j\notin p}
+                  \frac{w_j}{z-e^{i\theta_j}}\right|
+   \le C_B\epsilon_N\,\bigl(1+T+\epsilon_N L_p\bigr)=o(1).              \tag{3}
+\]
+At $z=e^{ic_p}$ the real part before multiplication by $i\epsilon_p$ is one half the exterior mass and the imaginary part is $\pm K_p/2$. For the change in $z$, all exterior distances stay comparable to their center values, so the resolvent difference costs at most $C_B\epsilon_N L_p$. This proves (3) and preserves its analytic dependence on $u$.
+
+## 2. Simultaneous eigenvalue and width limit, including colliding input shapes
+
+The exact secular equation of the compression in the original eigenvalue chart is $\sum_jw_j/(z-e^{i\theta_j})=0$. Define $\chi_j=N(e^{i\epsilon_p x_{pj}/N}-1)/(i\epsilon_p)=x_{pj}+O_B(\epsilon_N/N)$. Multiplying its scaled version (3) plus the cluster terms by $\prod_{j\in p}(u-\chi_j)$ gives a holomorphic function uniformly within $o(1)$ on $|u|\le B+3$ of $P_{x,e}(u)$. The multiplication introduces no extraneous zero at a simple closed label: there the remaining term has nonzero weight and all its other factors are nonzero. Uniformity here is also in the compact set of shapes and retained marks. Every $P_{x,e}$ has degree $k-1$ with leading coefficient $\sum e_j\ge ka$, and all its roots are real between the extreme $x_j$: the rational sum $\sum e_j/(u-x_j)$ strictly decreases in each distinct gap, with the appropriate exact multiplicities at repeated sites after clearing factors. Thus on $|u|=B+2$ the polynomial modulus is bounded below. Rouché gives precisely $k-1$ roots there. Matching to the corresponding polynomial roots with $o(1)$ errors follows uniformly by compactness, Rouché on disjoint circles about the limiting distinct roots with their full multiplicities, and continuity of roots of the bounded-degree polynomial.
+
+Now for EACH such true eigenvalue the Schur zero identity yields
+\[
+ \frac{\epsilon_p^2}{N(1-|\zeta|^2)}
+       =\sum_{j\in p}\frac{e_j}{|u-\chi_j|^2}
+                      +O_B(\epsilon_N^2 L_p).                           \tag{4}
+\]
+This follows from the real part of the spectral Herglotz transform at the conjugate zero, not from a nonnormal eigenvalue/singular-value identification. The error tends to zero since $\epsilon_N/r_N\to0$. On compact retained marks the internal sum is bounded below positively. At an output root converging to a limiting input site its internal sum diverges, because at least one mark is bounded below; therefore the scaled true width tends to zero there. At a root away from all input sites, (4) and $-\log|\zeta|=(1-|\zeta|^2)(1+o(1))/2$ yield precisely $v_\ell$ with $G$ replaced by $e$. Also $N(\arg\zeta-c_p)/\epsilon_p=\Re u+O_B(\epsilon_N/N)$. These subsequence arguments show uniform multiset matching on the full compact set, **including** nested shape collisions. In particular no positive numerical lower bound for every $P'_{x,e}$ was used.
+
+## 3. Freezing the whole port; explicit joint law
+
+Realize $e_j=G_j/\bar G_N$ with independent unit exponentials within each dimension, $\bar G_N=N^{-1}\sum_{j=1}^NG_j$. Any cross-dimensional coupling of the true ports admits this extension: multiply each Dirichlet vector by an auxiliary independent Gamma$(N,1)$ total. The usual exponential tail bound from the exponential moment and Borel--Cantelli gives $\bar G_N\to1$ almost surely regardless of cross-dimensional dependence. By bounded independent-variable concentration within disjoint clusters, the fraction divided by $N$ of clusters containing some $G_j$ outside $[2a,A/2]$ has limsup at most $k(2a+e^{-A/2})$ almost surely. For example, apply the elementary Hoeffding mgf estimate for variables in $[0,1]$ to their sum: for every fixed deviation $hN$ the bound is $2e^{-c h^2 N}$ because at most $N$ clusters occur. On the compact marks, the map to (1) is uniformly continuous as proved in §2; replacing $e$ by $G$ changes the output by $o(1)$ there. The same bounded concentration applied directly to the independent comparison tests shows their empirical sum divided by $N$ differs from its conditional-on-deterministic-shapes expectation by $o(1)$ almost surely. Send rational $a\downarrow0,A\uparrow\infty$ and intersect countably many full events. This proves the claimed quenched law and the negligible exceptional count even when the expected fraction of prescribed clusters has no limit.
+
+For distinct $x_1<\cdots<x_k$ define $R_j=G_j/\sum G$, $S_0=\sum G$. Then $R$ is uniform on the simplex independently of $S_0\sim\Gamma(k,1)$. The $y$'s are the ordinary orbital principal-minor interlacers (this part is classical, see [Baryshnikov, GUEs and queues, isotropic flag/GC-polyhedron identity](https://pure.tue.nl/ws/files/2815124/531277.pdf)). Explicitly
+\[
+ R_j=\frac{\prod_\ell(x_j-y_\ell)}{\prod_{i\ne j}(x_j-x_i)},\qquad
+ p(y\mid x)=(k-1)!\,\frac{\Delta(y)}{\Delta(x)}
+                     {\bf1}_{x_1<y_1<x_2<\cdots<y_{k-1}<x_k}.
+\]
+The first formula follows by evaluating the monic secular numerator at $x_j$. Its derivative in $y_\ell$ for $j<k$ is $-R_j/(x_j-y_\ell)$; the Cauchy determinant, after canceling the factors in the $R_j$, has modulus $\Delta(y)/\Delta(x)$. Positive interlacers give a positive simplex vector of sum one by the same Lagrange interpolation, so this is the full density. Conditional on $x,y$, *all* widths in (1) equal their deterministic factors $[2\sum_jR_j/(y_\ell-x_j)^2]^{-1}$ times the **same** independent $1/S_0$. When $k=2$ the relative interlacer on $[0,1]$ is uniform, and the width is $R(1-R)/(2S_0)$, $S_0\sim\Gamma(2,1)$. This is a second-order loss law for one physical opening, not $k-1$ independent complex shifts.
+
+## 4. Genuine arithmetic corridor, with the actual kick as a resolved Hamiltonian
+
+For the true family $U=e^{i\tau_N N A_N}M_N$, take $N=41^n$, $0\ne\tau_N$ algebraic with $\epsilon_N=N^2|\tau_N|\to0$. This is a real varying-coupling corridor, NOT the eventual fixed-strength $10^{-80}$ limit. The bounded literal Hermitian kick has uniformly bounded operator norm. The bare angles are teeth with fixed unfolded separation $2\pi\,41/5$; their multiplicities are the actual valuation multiplicities $8\sum_{j=0}^{n-1}{\bf1}_{41^j\mid l}+{\bf1}_{l=0\bmod(5\cdot41^{n-1})}$ in the established bare law (Neumann turn-2302, frozen-actual-port arithmetic leak §2; odd-prime-tower local law). On the tower simplicity of the perturbed family follows from BGS-FM-008. On each tooth $c$ of multiplicity $k$ write $P_c$ for the **original bare spectral projection** and use as tangent input $x$ the actual eigenvalues of $\mathrm{sgn}(\tau_N)P_c A_NP_c$ on this range. They are uniformly bounded. No conjecture about the distribution or minimal internal gaps of these $x$ is needed.
+
+Indeed with $t=N\tau_N$, the unitary path bound matches every closed label within $C|t|$ of its own bare tooth, hence equally many remain in each disjoint tooth cluster. For accuracy at a fixed bounded $k$, join the kick to its $P_c$-block diagonal by multiplying both off-block components by $v\in[0,1]$, leaving the diagonal fixed. For a spectral parameter within $C|t|$ of the bare $\lambda=e^{ic}$, the complementary block of $U_v-z$ is invertible with norm of inverse $O(N)$ by the true bare tooth gap and $N|t|\to0$. Its Schur complement on $P_c$ is $(\lambda-z)P_c+i t\lambda P_c A_NP_c+O(Nt^2)$ uniformly in $v$. The leading matrix is normal, so each actual cluster eigenvalue is within $O(Nt^2)$ of some $\lambda(1+i t a_j)$, with $a_j$ the eigenvalues of the restricted kick. At $v=0$ the exact values are $\lambda e^{it a_j}$. Through the path each count in each connected component of the union of those slightly enlarged disks stays constant; a chain of at most $k$ disks has diameter $O(kNt^2)$. This proves multiplicity-respecting matching. The actual unfolded input positions divided by $\epsilon_N$ thus differ by $O_k(\epsilon_N)$ from the specified signed kick eigenvalues. Apply §§1--3 with (say) $r_N=1$ and the uniform continuity at repeated shapes just proved.
+
+Consequently in this actual corridor the shallow $36/41$ proportion already counted in the prior open-width census is RESOLVED in joint center and width, empirically with true tangent Hamiltonian inputs and common Gamma factors per bounded multiplicity class. More precisely each admissible tooth contributes $k-1$ marked poles in the stated disk up to $o(N)$ total labels for any fixed cutoff $k\le K$. Removing that cutoff costs $O((J+1)41^{-J})$ of original labels for valuations above $J$ (plus $O(n/N)$ at the exceptional tooth), by summing their actual multiplicities. Sending $J\to\infty$ accounts for $N-5\cdot41^{n-1}$ of the $N$ normalized widths. We make **no** assertion that the other $5/41$ form a specified new law, or that the empirical spectra of all the kick compressions have a known limit. The same one-port theorem §§1--3 is valid at fixed literal strength on any actual separated collapsing clusters that are found, but it does not establish that the nonlinear fixed-strength spectrum has such a population. Nor is the closed conditional odd-phase law proved.
