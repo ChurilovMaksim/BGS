@@ -1,0 +1,20 @@
+# The same exact extreme measure holds at a fixed positive-power height
+
+**Rider to d60e32ec663d6e84369680ac53d5faf4d2b65effb8a5e5bc58e99b28cbac3720.** All conclusions of its moving-height bare theorem, for every fixed finite threshold vector and any original physical clock representatives, continue to hold for EVERY integer schedule \(h=h(X)\to\infty\) with \(41^h\le X^\delta\), where one may take \(\delta=10^{-14}\). In particular the normalized bare scores in its strict opposite-sign and common-sign cones can be of order \(X^{2\delta}\) on \(\gg X^{1-\delta}\) exponents \(n\le X\), using \(h=\lfloor\delta\log_{41} X\rfloor\). This is an existence rate, not a practical size prediction. The exact limiting Radon measure (2), and the distinction between bare magnitude and physical finite nonvanishing, are unchanged. The logarithmic-height source remains entirely elementary; this stronger moving power uses one explicit external theorem.
+
+**Primary input.** E. M. Matveev, “An explicit lower bound for a homogeneous rational linear form in the logarithms of algebraic numbers. II”, Izvestiya: Mathematics 64 (2000), 1217–1269, [original English paper, §2, Corollary 2.3 and (2.4),(2.6)](https://www.mathnet.ru/links/11696330cc866d273c92c771a63da235/im314_eng.pdf#page=3), [DOI](https://doi.org/10.1070/IM2000v064n06ABEH000314). Use only its fixed two-number corollary: for \(\Lambda=b_1\log\alpha_1+b_2\log\alpha_2\ne0\) the exponent in its lower bound for \(\log|\Lambda|\) is at most \(C_1(2)D^2 A_1A_2\log(eD)\log(e B^*)\), where \(B^*=\max(|b_1|,|b_2|)\) is explicitly permitted, \(A_j\ge\max(Dh(\alpha_j),|\log\alpha_j|,.16)\), and \(C_1(2)\le2^{32}\). No linear-independence condition on square roots, \(p\)-adic logarithm, effective irrationality conjecture, or estimate for varying algebraic numbers is used.
+
+For the literal pair \((41,\lambda=3+2\sqrt2)\), \(D=2\), real principal logarithms, take \(A_1=8,A_2=2\): \(h(41)=\log41\), \(h(\lambda)=\frac12\log\lambda\) by its monic norm-one quadratic polynomial \(x^2-6x+1\). The coefficient multiplying \(\log(e B^*)\) is at most \(2^{32}\cdot4\cdot8\cdot2\cdot2<10^{12}\). Set \(B_0=10^{12}\). For the nearest integer \(b\) to \(k r/q_0,\ k\ge1\), if \(b=0\) use the trivial bound for \(k r\); otherwise \(bq_0\le 2kr\) since \(kr/q_0\ge1/2\). Thus \(B^*\le5k\), uniformly even for large \(q_0\). The form \(\Lambda=k\log41-bq_0\log\lambda\) is nonzero by the norm-one conjugation argument in d60e32ec §2. Matveev yields
+\[
+           \|kr/q_0\|_{\mathbb R/\mathbb Z}
+                          \ge c\,q_0^{-1}(1+k)^{-B_0}
+\]
+with a fixed possibly tiny positive \(c\); a constant from \(\log\lambda\) and \(5e\) is absorbed into \(c\), not into a false exponent improvement.
+
+Use the very same normalized squared Fejér kernel of that source at \(M=\lfloor X^{2\delta}\rfloor\). For any fixed \(D_0\) and \(1\le q_0\le D_0 X^\delta\), the nonzero Fourier means satisfy \(|\widehat\rho(k)|\le C q_0(1+|k|)^{B_0}/X\). The convolution sup error is at most \(C_{B_0}q_0 M^{B_0+1}/X=o(1)\). The local measure bound and first-moment proof of (5) are therefore unchanged and give uniform full-circle discrepancy
+\[
+        D_X(q_0)\le C_{B_0}\{M^{-1}+q_0M^{B_0+1}/X\},\qquad
+        q_0D_X(q_0)\le C_{B_0,D_0}
+             \{X^{-\delta}+X^{-1+2(B_0+2)\delta}\}=o(1).
+\]
+Here \(2(B_0+2)\delta<1/10\). For each fixed excess order \(\ell\) both exact-valuation moduli \(5\cdot41^{h+\ell},5\cdot41^{h+\ell+1}\) lie in this range with fixed \(D_0=D_0(\ell)\). The residue-and-fraction cells hence converge with the required relative \(o(1)\) error. All other truncations in d60e32ec, including its uniform empirical tail (4), high-valuation counting, finite initial root correction \(O_R(41^h/X)\), and dominance of a unique close spike, remain valid because \(41^h=o(X)\). This proves the claimed upgrade without taking a previously fixed-height limit at \(h=h(X)\) by fiat. It does not imply a continuous-scale extreme law, permit taking all \(\delta>0\), or give any lower size at the literal nonlinear coupling.
