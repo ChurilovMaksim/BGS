@@ -1,0 +1,21 @@
+groth-20270102/general/WeakApertureSpectralMatchingFinite.lean:7:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  f ≥ 0
+  e ≥ 0
+  e - f ≤ 0
+  e ≥ 0
+  c ≥ 0
+  c - e ≥ 1
+  c + e - f ≥ 0
+  b ≥ 0
+  a ≥ 0
+  a - b ≥ 0
+where
+ a := ↑p
+ b := ↑d
+ c := ↑p * ↑d
+ e := ↑(2 * p * d - d * d)
+ f := ↑(2 * p) * ↑d
+'short_angle_quadratic' depends on axioms: [sorryAx]
+'centered_abel_two' depends on axioms: [propext, Quot.sound]
+'microscopic_split' depends on axioms: [propext, Quot.sound]

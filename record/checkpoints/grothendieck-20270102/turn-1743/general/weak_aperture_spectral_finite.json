@@ -1,0 +1,90 @@
+{
+  "checks": {
+    "positive_det_gamma": 22,
+    "Schur_exact_offdiag": 88,
+    "determinant_AMGM": 88,
+    "forward_lower_diag": 88,
+    "inverse_upper": 88,
+    "phase_rounding": 88,
+    "det_blashcke": 66,
+    "bistochastic_rows": 22,
+    "bistochastic_cols": 22,
+    "matched_cost": 22,
+    "fourier_cost_lower": 22,
+    "fourier_cost_tail": 22,
+    "hard_projection": 1,
+    "exact_QE": 1,
+    "exact_QE_matching": 10
+  },
+  "maxerr": {
+    "positive_det_gamma": 3.8857832655276486e-15,
+    "Schur_exact_offdiag": 3.82055498349132e-14,
+    "det_blashcke": 2.625067111716866e-15,
+    "bistochastic_rows": 2.6645352591003757e-15,
+    "bistochastic_cols": 2.4424906541753444e-15,
+    "hard_projection": 7.850462293418876e-17,
+    "exact_QE": 2.7827425071098037e-16
+  },
+  "noncommuting_exact_QE": [
+    {
+      "N": 10,
+      "total_angle_match": 0.01978263347628656,
+      "weighted_schur_sum": 0.22686257221312128,
+      "radial_mean_error": 0.0008319385281133407
+    },
+    {
+      "N": 20,
+      "total_angle_match": 0.00985923926239753,
+      "weighted_schur_sum": 0.11364928390928092,
+      "radial_mean_error": 0.0002073266471678048
+    },
+    {
+      "N": 40,
+      "total_angle_match": 0.00492562420684454,
+      "weighted_schur_sum": 0.056851984436280464,
+      "radial_mean_error": 5.1790719185440534e-05
+    },
+    {
+      "N": 80,
+      "total_angle_match": 0.0024623131186541697,
+      "weighted_schur_sum": 0.028429412943174474,
+      "radial_mean_error": 1.2945123687413407e-05
+    },
+    {
+      "N": 160,
+      "total_angle_match": 0.001231094200054681,
+      "weighted_schur_sum": 0.014215134153399497,
+      "radial_mean_error": 3.2361212454423694e-06
+    },
+    {
+      "N": 320,
+      "total_angle_match": 0.0006155393056062586,
+      "weighted_schur_sum": 0.00710762053995229,
+      "radial_mean_error": 8.090202843202832e-07
+    },
+    {
+      "N": 640,
+      "total_angle_match": 0.0003077686784678768,
+      "weighted_schur_sum": 0.0035538169528271843,
+      "radial_mean_error": 2.0225466592638242e-07
+    },
+    {
+      "N": 1280,
+      "total_angle_match": 0.00015388421761032946,
+      "weighted_schur_sum": 0.0017769093123008114,
+      "radial_mean_error": 5.0563467390851714e-08
+    },
+    {
+      "N": 2560,
+      "total_angle_match": 7.694209313060086e-05,
+      "weighted_schur_sum": 0.000888454759154351,
+      "radial_mean_error": 1.2641484192776886e-08
+    },
+    {
+      "N": 5120,
+      "total_angle_match": 3.8471044490506756e-05,
+      "weighted_schur_sum": 0.0004442273920905892,
+      "radial_mean_error": 3.1597260585769504e-09
+    }
+  ]
+}
