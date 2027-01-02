@@ -99,6 +99,31 @@ class SourcesTest(unittest.TestCase):
             for value in (None, 'unknown'):
                 self.assertTrue(runner.validate_versions(dict(good, **{key:value}),pins,need_cpp=True,need_git=True))
 
+    def test_package_inventory_covers_current_pins_and_rejects_missing_threadpoolctl(self):
+        # Every ordinary pinned distribution must be queried in the actual receipt.
+        requirements = runner.ROOT / 'requirements.txt'
+        pins = dict(line.strip().split('==') for line in requirements.read_text().splitlines()
+                    if line.strip() and not line.lstrip().startswith('#'))
+        self.assertIn('threadpoolctl', pins)
+        with patch.object(runner.importlib.metadata, 'version', side_effect=lambda name: pins[name]):
+            good = runner.package_versions()
+        self.assertEqual(good, pins)
+        self.assertEqual(runner.validate_versions({'packages': good}, requirements,
+                                                  need_cpp=False, need_git=False), [])
+
+        def missing(name):
+            if name == 'threadpoolctl':
+                raise runner.importlib.metadata.PackageNotFoundError(name)
+            return pins[name]
+        with patch.object(runner.importlib.metadata, 'version', side_effect=missing):
+            absent = runner.package_versions()
+        self.assertIsNone(absent['threadpoolctl'])
+        self.assertTrue(any('threadpoolctl:' in error for error in runner.validate_versions(
+            {'packages': absent}, requirements, need_cpp=False, need_git=False)))
+        wrong = dict(good, threadpoolctl='0.0.0')
+        self.assertTrue(any('threadpoolctl:' in error for error in runner.validate_versions(
+            {'packages': wrong}, requirements, need_cpp=False, need_git=False)))
+
     def prepare_runner(self, script='print("finite fixture")\n'):
         directory = self.root / 'computations' / 'verification'
         directory.mkdir(parents=True)

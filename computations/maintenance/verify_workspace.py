@@ -258,6 +258,10 @@ HILBERT_STANDALONE_CHECKS = frozenset({
 # Keep this explicit: other top-level programs may be library fragments or heavy
 # generators and must not enter default CI solely from lexical heuristics.
 REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
+    'verify_neumann_20270102_2773_author',
+    'verify_neumann_20270102_2773_peer',
+    'verify_neumann_20270102_2774_author',
+    'verify_neumann_20270102_2774_peer',
     'verify_groth_20270101_all_order_beta_absolute_localization',
     'verify_groth_20270101_beta_graph_annular_winding_minimal_damping_independent',
     'verify_groth_20270101_beta_graph_norm_complex_perturbations',
@@ -1249,7 +1253,7 @@ def command_version(command: str) -> str | None:
 
 def package_versions() -> dict[str,str | None]:
     out={}
-    for name in ('numpy','sympy','mpmath','matplotlib','scipy','python-flint'):
+    for name in ('numpy','sympy','mpmath','matplotlib','scipy','python-flint','threadpoolctl'):
         try:out[name]=importlib.metadata.version(name)
         except importlib.metadata.PackageNotFoundError:out[name]=None
     return out

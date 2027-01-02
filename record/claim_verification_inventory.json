@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "18440b79d86685ca39b9dc9f8260ddae1a412f06",
+  "source_blob_sha": "2be536a662d0f0ff34e3eafcae306a7d2dbe5122",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -107435,6 +107435,113 @@
         "partial_lean_finite_steps_only"
       ],
       "risk_reassessment": "SCOPED_REVIEW_20270102_GENUINE_POWERS"
+    },
+    {
+      "id": "BGS-TRACE-2773",
+      "title": "Unconditional literal paired anti-root pulse normal form and closing-swap comparison",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "True opposite-fibre paired holonomy pulse product with retained endpoint decks and exact swap trace; any fixed compact proportional band, sufficiently long logarithmic separation and polynomial label radius. Reconstructed unconditional comparison only; original four-leg gap premise G and its conditional estimates are not established.",
+      "evidence": [
+        "evidence/research/neumann_20270102_antiroot_2773_2774/MANIFEST.json",
+        "evidence/research/neumann_20270102_antiroot_2773_2774/README.md",
+        "evidence/research/neumann_20270102_antiroot_2773_2774/2773/peer/review.md",
+        "evidence/research/neumann_20270102_antiroot_2773_2774/2773/author/AUTHOR_GATES.md",
+        "evidence/research/neumann_20270102_antiroot_2773_2774/2773/author/SCOPED_SHA256SUMS",
+        "evidence/research/neumann_20270102_antiroot_2773_2774/2773/author/ScopedAntiPulseFinite.lean",
+        "evidence/research/neumann_20270102_antiroot_2773_2774/2773/author/archived-replay/current.json",
+        "evidence/research/neumann_20270102_antiroot_2773_2774/2773/author/archived-replay/driver/verify_anti_independent_pulse_factorization.py",
+        "evidence/research/neumann_20270102_antiroot_2773_2774/2773/author/archived-replay/expected_ef10aa56.json",
+        "evidence/research/neumann_20270102_antiroot_2773_2774/2773/author/archived-replay/historical_04f42149.md",
+        "evidence/research/neumann_20270102_antiroot_2773_2774/2773/author/archived-replay/historical_4c2334ea.md",
+        "evidence/research/neumann_20270102_antiroot_2773_2774/2773/author/archived-replay/historical_608db577.md",
+        "evidence/research/neumann_20270102_antiroot_2773_2774/2773/author/archived-replay/inverse-global/periodic-center-scattering/verify_periodic_center_scattering.py",
+        "evidence/research/neumann_20270102_antiroot_2773_2774/2773/author/archived-replay/inverse-global/signed-coproduct-recovered/verify_native_signed_difference_level_coproduct.py",
+        "evidence/research/neumann_20270102_antiroot_2773_2774/2773/author/archived-replay/manifest_turn_2350.sha256",
+        "evidence/research/neumann_20270102_antiroot_2773_2774/2773/author/archived-replay/optimization_guard.log",
+        "evidence/research/neumann_20270102_antiroot_2773_2774/2773/author/finite.json",
+        "evidence/research/neumann_20270102_antiroot_2773_2774/2773/author/finite_OO.json",
+        "evidence/research/neumann_20270102_antiroot_2773_2774/2773/author/lean.log",
+        "evidence/research/neumann_20270102_antiroot_2773_2774/2773/author/unconditional_paired_physical_pulse_to_swap.md",
+        "evidence/research/neumann_20270102_antiroot_2773_2774/2773/author/verify_scoped_pulse_native.py",
+        "evidence/research/neumann_20270102_antiroot_2773_2774/2773/peer/SHA256SUMS",
+        "evidence/research/neumann_20270102_antiroot_2773_2774/2773/peer/check.py",
+        "evidence/research/neumann_20270102_antiroot_2773_2774/2773/peer/peer.json",
+        "evidence/research/neumann_20270102_antiroot_2773_2774/2773/peer/peer_OO.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_20270102_2773_author.py",
+        "computations/verification/verify_neumann_20270102_2773_peer.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/ScopedAntiPulseFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 25,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20270102_ANTIROOT"
+    },
+    {
+      "id": "BGS-TRACE-2774",
+      "title": "Literal anti-root normalized raw trace extinction from structural translation disjointness",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Fixed literal tau, N=41^n, actual anti-return mean normalized squared trace is o(1) uniformly on every compact positive proportional half-clock band. This deletes any bounded number of selected clocks, not O(N) clocks. Correlated opposite fibres retained; no four-leg gap or full signed Half/J2/Sine2 result.",
+      "evidence": [
+        "evidence/research/neumann_20270102_antiroot_2773_2774/MANIFEST.json",
+        "evidence/research/neumann_20270102_antiroot_2773_2774/README.md",
+        "evidence/research/neumann_20270102_antiroot_2773_2774/2774/peer/independent_830229_true_antiroot_squared_return_review.md",
+        "evidence/research/neumann_20270102_antiroot_2773_2774/2774/author/LITERAL_RAW_EXTINCTION_SHA256SUMS",
+        "evidence/research/neumann_20270102_antiroot_2773_2774/2774/author/LiteralRawAntiExtinctionFinite.lean",
+        "evidence/research/neumann_20270102_antiroot_2773_2774/2774/author/check_literal_raw_extinction.py",
+        "evidence/research/neumann_20270102_antiroot_2773_2774/2774/author/literal_antiroot_raw_trace_extinction_from_structural_disjointness_squared.md",
+        "evidence/research/neumann_20270102_antiroot_2773_2774/2774/author/literal_raw_extinction.json",
+        "evidence/research/neumann_20270102_antiroot_2773_2774/2774/author/literal_raw_extinction_OO.json",
+        "evidence/research/neumann_20270102_antiroot_2773_2774/2774/author/literal_raw_extinction_lean.log",
+        "evidence/research/neumann_20270102_antiroot_2773_2774/2774/peer/PEER_SHA256SUMS",
+        "evidence/research/neumann_20270102_antiroot_2773_2774/2774/peer/check_actual_squared_anti_transport.py",
+        "evidence/research/neumann_20270102_antiroot_2773_2774/2774/peer/replay.json",
+        "evidence/research/neumann_20270102_antiroot_2773_2774/2774/peer/replay_OO.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_20270102_2774_author.py",
+        "computations/verification/verify_neumann_20270102_2774_peer.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/LiteralRawAntiExtinctionFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 14,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20270102_ANTIROOT"
     }
   ],
   "recovery_upgrade": {

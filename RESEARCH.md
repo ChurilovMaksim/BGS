@@ -1,5 +1,11 @@
 # BGS research brief
 
+## 2027-01-02: independently reviewed literal paired anti-root trace extinction
+
+**BGS-TRACE-2773 (proved at stated scope):** [Unconditional literal paired anti-root pulse normal form and closing-swap comparison](mathematics/fixed-map/registration_trace_2773.md). True opposite-fibre paired holonomy pulse product with retained endpoint decks and exact swap trace; any fixed compact proportional band, sufficiently long logarithmic separation and polynomial label radius. Reconstructed unconditional comparison only; original four-leg gap premise G and its conditional estimates are not established.
+
+**BGS-TRACE-2774 (proved at stated scope):** [Literal anti-root normalized raw trace extinction from structural translation disjointness](mathematics/fixed-map/registration_trace_2774.md). Fixed literal tau, N=41^n, actual anti-return mean normalized squared trace is o(1) uniformly on every compact positive proportional half-clock band. This deletes any bounded number of selected clocks, not O(N) clocks. Correlated opposite fibres retained; no four-leg gap or full signed Half/J2/Sine2 result.
+
 ## 2027-01-01: Exact Beta reflection dual and full Levy generator-core stationarity
 
 **BGS-TRACE-2716 (proved at stated scope):** [Exact central cyclic Jacobi rank-one Beta and Dirichlet duality for all fixed neutral ratios](mathematics/fixed-map/registration_trace_2716.md). Actual same Haar direction central odd-N Jacobi phase, exact finite Dirichlet moment cancellation, multi-ratio derivative partition formula and adjusted Laurent root factorization. Positive radial homogeneous-character mixture but no unbounded radial UI, no actual native reflected law.

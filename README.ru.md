@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2637 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2772.**
-Доказано в заявленном объёме: 2566; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**2639 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2774.**
+Доказано в заявленном объёме: 2568; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,8 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-2774](mathematics/fixed-map/registration_trace_2774.md) | Literal anti-root normalized raw trace extinction from structural translation disjointness | proved |
+| [BGS-TRACE-2773](mathematics/fixed-map/registration_trace_2773.md) | Unconditional literal paired anti-root pulse normal form and closing-swap comparison | proved |
 | [BGS-TRACE-2772](mathematics/fixed-map/registration_trace_2772.md) | Common-power covariance cone, Mellin-zero obstruction and a realizable hyperuniform example | proved |
 | [BGS-TRACE-2771](mathematics/fixed-map/registration_trace_2771.md) | Finite genuine-power obstruction to simultaneous weak Sine2 local statistics | proved |
 | [BGS-TRACE-2727](mathematics/fixed-map/registration_trace_2727.md) | Ergodic full microscopic Lévy outputs retrospectively identify the original law at any bounded time | proved |
@@ -142,8 +144,6 @@ $$
 | [BGS-TRACE-2718](mathematics/fixed-map/registration_trace_2718.md) | Exact literal W6 all-character collision-harmonic suppression and marked affine Wick contraction | proved |
 | [BGS-TRACE-2717](mathematics/fixed-map/registration_trace_2717.md) | Uniform all-order absolute Beta localization and compact adjusted microscopic probes | proved |
 | [BGS-TRACE-2716](mathematics/fixed-map/registration_trace_2716.md) | Exact central cyclic Jacobi rank-one Beta and Dirichlet duality for all fixed neutral ratios | proved |
-| [BGS-TRACE-2715](mathematics/fixed-map/registration_trace_2715.md) | Actual unweighted fixed-aperture spectral law transport from local matrix marks, including invisible multiplicities | proved |
-| [BGS-TRACE-2714](mathematics/fixed-map/registration_trace_2714.md) | Any fixed Haar unitary aperture is retrospective for weak Sine₂; true common-origin Gram–Schmidt comparison | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

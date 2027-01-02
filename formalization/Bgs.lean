@@ -1866,3 +1866,5 @@ import Bgs.ScalarRegularFiniteGlobalUIFinite
 import Bgs.ScalarSineGlobalPVFinite
 import Bgs.GenuinePowerSieveFinite
 import Bgs.CommonPowerCovarianceFinite
+import Bgs.ScopedAntiPulseFinite
+import Bgs.LiteralRawAntiExtinctionFinite

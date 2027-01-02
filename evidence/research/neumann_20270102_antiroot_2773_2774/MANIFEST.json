@@ -1,0 +1,105 @@
+{
+  "schema": "bgs-exact-source-scope-packet-v2",
+  "prospective_base": "4490806e5d71cb8f51510ae739cf4d8dcf51c0ce",
+  "prospective_base_tree": "e638f872b0d5946387bdaf6ee777da19010d72d0",
+  "scope": "Local preview, no hosted admission or full native limit.",
+  "claims": [
+    {
+      "id": "BGS-TRACE-2773",
+      "exact_source": "mathematics/fixed-map/unconditional_paired_physical_pulse_to_swap.md",
+      "sha256": "d307c4a1a9fc3846e51126f0d82b83adf6f1c342d9842ad49e7a6d2258931f2f",
+      "author_and_peer_raw_paths": [
+        "turn-1412/scoped-antipulse-author",
+        "turn-1412/scoped-antipulse-peer"
+      ],
+      "dependencies": [
+        "BGS-TRACE-2617"
+      ],
+      "canonical_verifiers": [
+        "computations/verification/verify_neumann_20270102_2773_author.py",
+        "computations/verification/verify_neumann_20270102_2773_peer.py"
+      ],
+      "bounded_lean": "formalization/Bgs/ScopedAntiPulseFinite.lean",
+      "raw_checkpoint": "d440606c4b7d6fcdd310edb28b7b7807248be296",
+      "scope": "True opposite-fibre paired holonomy pulse product with retained endpoint decks and exact swap trace; any fixed compact proportional band, sufficiently long logarithmic separation and polynomial label radius. Reconstructed unconditional comparison only; original four-leg gap premise G and its conditional estimates are not established."
+    },
+    {
+      "id": "BGS-TRACE-2774",
+      "exact_source": "mathematics/fixed-map/literal_antiroot_raw_trace_extinction_from_structural_disjointness_squared.md",
+      "sha256": "830229050bdffa089140dc15d7cb3e54481eb47a541bf9e516fe324ad57e1e0c",
+      "author_and_peer_raw_paths": [
+        "turn-1351/raw-antipin-author",
+        "turn-1351/raw-antipin-peer"
+      ],
+      "dependencies": [
+        "BGS-TRACE-1253",
+        "BGS-TRACE-1308",
+        "BGS-TRACE-1878",
+        "BGS-TRACE-2148",
+        "BGS-TRACE-2636",
+        "BGS-TRACE-2773"
+      ],
+      "canonical_verifiers": [
+        "computations/verification/verify_neumann_20270102_2774_author.py",
+        "computations/verification/verify_neumann_20270102_2774_peer.py"
+      ],
+      "bounded_lean": "formalization/Bgs/LiteralRawAntiExtinctionFinite.lean",
+      "raw_checkpoint": "d440606c4b7d6fcdd310edb28b7b7807248be296",
+      "scope": "Fixed literal tau, N=41^n, actual anti-return mean normalized squared trace is o(1) uniformly on every compact positive proportional half-clock band. This deletes any bounded number of selected clocks, not O(N) clocks. Correlated opposite fibres retained; no four-leg gap or full signed Half/J2/Sine2 result."
+    }
+  ],
+  "assets": {
+    "evidence/research/neumann_20270102_antiroot_2773_2774/README.md": "0ad644d38d3c246a502af451cbb20d3152c693e30277851e80d1c38c982c30c6",
+    "evidence/research/neumann_20270102_antiroot_2773_2774/2773/peer/peer.json": "465934697cdb185f5c9c920bca1398a2a6fea12a9185e5ad53a3c231d123f4fe",
+    "evidence/research/neumann_20270102_antiroot_2773_2774/2773/peer/peer_OO.json": "465934697cdb185f5c9c920bca1398a2a6fea12a9185e5ad53a3c231d123f4fe",
+    "evidence/research/neumann_20270102_antiroot_2773_2774/2773/peer/check.py": "37e76f3cb58a3a5ce12b59c6c10b6df4ef6f851bfc25af3d0cbbe4d92ce8f582",
+    "evidence/research/neumann_20270102_antiroot_2773_2774/2773/peer/review.md": "0612a83cee97b4f4eac0181c8e7674c34c7a6438b3f378529f7c13def8741cfe",
+    "evidence/research/neumann_20270102_antiroot_2773_2774/2773/peer/SHA256SUMS": "8292155fa4a19b830811722e8b757b50622db9f49b0f9948b19af3252cc0f701",
+    "evidence/research/neumann_20270102_antiroot_2773_2774/2773/author/AUTHOR_GATES.md": "14a67b016541c05ff0de50b09970fb2a6f97265dee44ec3acbb57e8b6981fce3",
+    "evidence/research/neumann_20270102_antiroot_2773_2774/2773/author/finite.json": "d7f67a5320e2702bd79ec241dc26162a77bbc72c34d0b54af899eced8e8fe687",
+    "evidence/research/neumann_20270102_antiroot_2773_2774/2773/author/SCOPED_SHA256SUMS": "69e68b4dd1faf2cbcbede8f5fbcff352c8b448eaad4bc5b4959ba728444a97fb",
+    "evidence/research/neumann_20270102_antiroot_2773_2774/2773/author/finite_OO.json": "d7f67a5320e2702bd79ec241dc26162a77bbc72c34d0b54af899eced8e8fe687",
+    "evidence/research/neumann_20270102_antiroot_2773_2774/2773/author/ScopedAntiPulseFinite.lean": "b2a4d693d72ab411d0df318f4f788a3ff1a94ea953505ff1dc12ab714a11ffa8",
+    "evidence/research/neumann_20270102_antiroot_2773_2774/2773/author/verify_scoped_pulse_native.py": "8efaefa8447900e93961d78dc9c552f9b3af006c1b1bc2f6d4d27dd4dbf06983",
+    "evidence/research/neumann_20270102_antiroot_2773_2774/2773/author/unconditional_paired_physical_pulse_to_swap.md": "d307c4a1a9fc3846e51126f0d82b83adf6f1c342d9842ad49e7a6d2258931f2f",
+    "evidence/research/neumann_20270102_antiroot_2773_2774/2773/author/lean.log": "02f7037819a9401fa94e5b5e14fb55c70bad51da1ff3ec485a7086df4da609a3",
+    "evidence/research/neumann_20270102_antiroot_2773_2774/2773/author/archived-replay/expected_ef10aa56.json": "ef10aa564dc763e0d3396673bf71f4c503be03db598b788ba3c2bad487632dcb",
+    "evidence/research/neumann_20270102_antiroot_2773_2774/2773/author/archived-replay/historical_608db577.md": "608db577dee02f87f7c2e07369b1528481aacf184b519ca2556351f5e5429f99",
+    "evidence/research/neumann_20270102_antiroot_2773_2774/2773/author/archived-replay/historical_4c2334ea.md": "4c2334ea1d6c86e60180bb90b1094d2e9bc24489df42860f1f1c5f72c441f3be",
+    "evidence/research/neumann_20270102_antiroot_2773_2774/2773/author/archived-replay/manifest_turn_2350.sha256": "fd88e4256cbffb162bde736583d56de5c3d3e80b674e29b242859722148a6dfb",
+    "evidence/research/neumann_20270102_antiroot_2773_2774/2773/author/archived-replay/historical_04f42149.md": "04f42149d3ec8cda649b9f629240b00deef1940384dfdcacf29d9d5bf38f9b0a",
+    "evidence/research/neumann_20270102_antiroot_2773_2774/2773/author/archived-replay/optimization_guard.log": "ca82e2f962e675a130cf9f40eefbcfc77fd998541bc87c8dc3dc3a59e90c30af",
+    "evidence/research/neumann_20270102_antiroot_2773_2774/2773/author/archived-replay/current.json": "ef10aa564dc763e0d3396673bf71f4c503be03db598b788ba3c2bad487632dcb",
+    "evidence/research/neumann_20270102_antiroot_2773_2774/2773/author/archived-replay/driver/verify_anti_independent_pulse_factorization.py": "a077d0b486d697f98396cd47224859a64534aacb9658bd65f7ffb030d3860c77",
+    "evidence/research/neumann_20270102_antiroot_2773_2774/2773/author/archived-replay/inverse-global/signed-coproduct-recovered/verify_native_signed_difference_level_coproduct.py": "968cd8198aa8a08b719345758978c81c255b39809e9ce6c907acf0b401e62e13",
+    "evidence/research/neumann_20270102_antiroot_2773_2774/2773/author/archived-replay/inverse-global/periodic-center-scattering/verify_periodic_center_scattering.py": "b225871ac664ab6717efa752f606a6ba6262ca65576c1f670fa119923acba770",
+    "evidence/research/neumann_20270102_antiroot_2773_2774/2774/peer/check_actual_squared_anti_transport.py": "ffa4bc79f38d833f21e3472385f0cdec287d48e21575e984cec72067b102af74",
+    "evidence/research/neumann_20270102_antiroot_2773_2774/2774/peer/independent_830229_true_antiroot_squared_return_review.md": "a6ebe4cba08e10eb1ae6a104f646589179df6f918638391484d9ddf0108059aa",
+    "evidence/research/neumann_20270102_antiroot_2773_2774/2774/peer/replay.json": "e8e629f3afeb8368a37e474d2cdada74ce8dfd61803f7e2d6da773ac0e210689",
+    "evidence/research/neumann_20270102_antiroot_2773_2774/2774/peer/replay_OO.json": "e8e629f3afeb8368a37e474d2cdada74ce8dfd61803f7e2d6da773ac0e210689",
+    "evidence/research/neumann_20270102_antiroot_2773_2774/2774/peer/PEER_SHA256SUMS": "fb23ddc22ee94279878bb0dbbe85ccb295bd887511889f635f7e1dd50453a362",
+    "evidence/research/neumann_20270102_antiroot_2773_2774/2774/author/literal_antiroot_raw_trace_extinction_from_structural_disjointness_squared.md": "830229050bdffa089140dc15d7cb3e54481eb47a541bf9e516fe324ad57e1e0c",
+    "evidence/research/neumann_20270102_antiroot_2773_2774/2774/author/literal_raw_extinction_OO.json": "5a5c929c05761151516f7e33125cdf5ecd8ed8ceb155694a62c51840c13d0825",
+    "evidence/research/neumann_20270102_antiroot_2773_2774/2774/author/literal_raw_extinction.json": "5a5c929c05761151516f7e33125cdf5ecd8ed8ceb155694a62c51840c13d0825",
+    "evidence/research/neumann_20270102_antiroot_2773_2774/2774/author/LITERAL_RAW_EXTINCTION_SHA256SUMS": "b28bf1e58a339a852e8a29e4d68afa9469dc37bbd5b07990d6cc3398e6533def",
+    "evidence/research/neumann_20270102_antiroot_2773_2774/2774/author/literal_raw_extinction_lean.log": "37592a603a97f1e8dd0146e053a55d5cb2c17f853a863e0f9ebf86f4399f8616",
+    "evidence/research/neumann_20270102_antiroot_2773_2774/2774/author/check_literal_raw_extinction.py": "1c55d8f04bf332286418c22a608a8ff2eeabc4cbcca20cbf3bf770498eed4a72",
+    "evidence/research/neumann_20270102_antiroot_2773_2774/2774/author/LiteralRawAntiExtinctionFinite.lean": "9ccbd805be27f0e77d967a3e9b5536f9eef031e1d9b4fc8dc176f65fe9a22596",
+    "mathematics/fixed-map/registration_trace_2773.md": "cc0b68476e2ebb20efaf6815c8cbac7851660db50e156981954b91883ed91966",
+    "mathematics/fixed-map/unconditional_paired_physical_pulse_to_swap.md": "d307c4a1a9fc3846e51126f0d82b83adf6f1c342d9842ad49e7a6d2258931f2f",
+    "computations/verification/verify_neumann_20270102_2773_author.py": "8efaefa8447900e93961d78dc9c552f9b3af006c1b1bc2f6d4d27dd4dbf06983",
+    "computations/verification/verify_neumann_20270102_2773_peer.py": "37e76f3cb58a3a5ce12b59c6c10b6df4ef6f851bfc25af3d0cbbe4d92ce8f582",
+    "formalization/Bgs/ScopedAntiPulseFinite.lean": "b2a4d693d72ab411d0df318f4f788a3ff1a94ea953505ff1dc12ab714a11ffa8",
+    "manuscript/unified_sections/neumann_20270102_antiroot_2773_2774.tex": "5c473f49b7855386e8f26800d5ebb3d4415cfcfff8bd574aead084946d9d75e5",
+    "mathematics/fixed-map/registration_trace_2774.md": "f3a7bfd1309c68223dcceb3d7b96c224293c86c51918027938e0b537c5dc758a",
+    "mathematics/fixed-map/literal_antiroot_raw_trace_extinction_from_structural_disjointness_squared.md": "830229050bdffa089140dc15d7cb3e54481eb47a541bf9e516fe324ad57e1e0c",
+    "computations/verification/verify_neumann_20270102_2774_author.py": "1c55d8f04bf332286418c22a608a8ff2eeabc4cbcca20cbf3bf770498eed4a72",
+    "computations/verification/verify_neumann_20270102_2774_peer.py": "ffa4bc79f38d833f21e3472385f0cdec287d48e21575e984cec72067b102af74",
+    "formalization/Bgs/LiteralRawAntiExtinctionFinite.lean": "9ccbd805be27f0e77d967a3e9b5536f9eef031e1d9b4fc8dc176f65fe9a22596",
+    "evidence/research/neumann_20270102_antiroot_2773_2774/tex_renderer.py": "ab14011865d81e875897d589394978b437117679cc52da2dd2327ea41219b629",
+    "computations/maintenance/tests/test_neumann_antiroot_source_concordance.py": "c24823c9b827e0ca2dad9ca2964fb7fdfc559df6d2c4b5c5c60e2947b1348427",
+    "evidence/research/neumann_20270102_antiroot_2773_2774/metadata_reconciliation.md": "281264c3be9e0258df569d23470f0f2d56f1f08b2d87d16a4746938a84f61487",
+    "evidence/source_metadata/registry_metadata_20270102_antiroot_2773_2774.json": "d380ff0147207817f090cf9b43a66009f5f28a9b7863c0c261e86bd7a563be3b",
+    "evidence/source_metadata/registry_metadata_20270102_antiroot_2773_2774.sha256": "812f271a51fbbd6336efea3e133080f234ab4cbf6def47d89ace4dc0d0b69a8f"
+  }
+}

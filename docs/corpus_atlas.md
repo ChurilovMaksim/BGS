@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**3905 maintained proof notes; 10 topic views; 2637 core claim IDs.**
+**3909 maintained proof notes; 10 topic views; 2639 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 2566 |
+| proved | 2568 |
 | refuted | 1 |
 | verification-pending | 4 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 3703 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 3707 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -514,6 +514,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [The literal prefix through level 25 and the sharp weak-prefix defect of the compatible comparator](../mathematics/fixed-map/literal-finite-prefix-and-sharp-comparator-defect.md) | `BGS-TRACE-1848` (proved) |
 | [Actual one-copy Planck-radius logarithm: primitive-ground reduction, matched moments and DPP-free Clark–Krylov transfer](../mathematics/fixed-map/literal-primitive-log-and-clark-transfer.md) | `BGS-TRACE-1868` (proved) |
 | [A certified finite value of the positive exterior readout at the literal N=41 map](../mathematics/fixed-map/literal_N41_clark.md) | Consult proof and full ledger |
+| [Literal anti-root trace extinction by structural translation disjointness](../mathematics/fixed-map/literal_antiroot_raw_trace_extinction_from_structural_disjointness_squared.md) | Consult proof and full ledger |
 | [A Hölder obstruction to reversing the literal kicked cat](../mathematics/fixed-map/literal_cat_holder_symmetry_20261130.md) | Consult proof and full ledger |
 | [Signed trace filters extend finite dyadic spectral separation at the literal coupling](../mathematics/fixed-map/literal_fixed_coupling_trace_filters_20261130.md) | Consult proof and full ledger |
 | [Fixed-word freeness of the literal kick and cat factors](../mathematics/fixed-map/literal_fixed_word_freeness.md) | Consult proof and full ledger |
@@ -3619,6 +3620,8 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [BGS-TRACE-2727: Ergodic full microscopic Lévy outputs retrospectively identify the original law at any bounded time](../mathematics/fixed-map/registration_trace_2727.md) | `BGS-TRACE-2727` (proved) |
 | [BGS-TRACE-2771: Finite genuine-power obstruction to simultaneous weak Sine2 local statistics](../mathematics/fixed-map/registration_trace_2771.md) | `BGS-TRACE-2771` (proved) |
 | [BGS-TRACE-2772: Common-power covariance cone, Mellin-zero obstruction and a realizable hyperuniform example](../mathematics/fixed-map/registration_trace_2772.md) | `BGS-TRACE-2772` (proved) |
+| [BGS-TRACE-2773: Unconditional literal paired anti-root pulse normal form and closing-swap comparison](../mathematics/fixed-map/registration_trace_2773.md) | `BGS-TRACE-2773` (proved) |
+| [BGS-TRACE-2774: Literal anti-root normalized raw trace extinction from structural translation disjointness](../mathematics/fixed-map/registration_trace_2774.md) | `BGS-TRACE-2774` (proved) |
 | [Finite-jet interpolation at the literal map: all prescribed short trace data can survive](../mathematics/fixed-map/relative_primitive_actions_preserve_native_jets_20261211.md) | `BGS-TRACE-493` (proved) |
 | [A fixed-age replica obstruction for deterministic circular Dyson heat: extensive Fisher information survives a common uniform rotation](../mathematics/fixed-map/replica_transport_excludes_fixed_age_fisher_saturation.md) | Consult proof and full ledger |
 | [Residual-125 packets and uniform second-order splitting](../mathematics/fixed-map/residual125_uniform_splitting.md) | Consult proof and full ledger |
@@ -3716,6 +3719,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Sharp single-width cubic Ward rigidity among all stationary translation-invariant determinantal processes](../mathematics/fixed-map/translation_invariant_dpp_cubic_ward_unique_sine_quantile_stability.md) | Consult proof and full ledger |
 | [Diffusive-length four-leg observability and the full weak Heisenberg corridor in Hilbert–Schmidt operator norm](../mathematics/fixed-map/triangular-weak-haar-corridor.md) | `BGS-TRACE-1721` (proved) |
 | [A marked determinant for all true intensity-remainder wings](../mathematics/fixed-map/true_e_marked_determinant.md) | Consult proof and full ledger |
+| [Reconstructed unconditional physical anti-root pulse-to-swap comparison (exact scope of 04f42149 §§1,3–4)](../mathematics/fixed-map/unconditional_paired_physical_pulse_to_swap.md) | Consult proof and full ledger |
 | [Uniform bounded cat eigenspaces on N=7*5^e](../mathematics/fixed-map/uniform_cat_multiplicity.md) | Consult proof and full ledger |
 | [Uniform massive covariance and formal connected coefficients](../mathematics/fixed-map/uniform_cluster_lemma.md) | Consult proof and full ledger |
 | [Actual kick simplicity for N=7*5^e](../mathematics/fixed-map/uniform_five_cluster_simplicity.md) | `BGS-FM-025` (proved) |
