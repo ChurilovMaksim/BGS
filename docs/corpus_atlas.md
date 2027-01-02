@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**3999 maintained proof notes; 10 topic views; 2682 core claim IDs.**
+**4008 maintained proof notes; 10 topic views; 2684 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 2611 |
+| proved | 2613 |
 | refuted | 1 |
 | verification-pending | 4 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 3797 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 3806 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -965,6 +965,13 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [The critical coupling jets: an explicit induced strong limit, including phase-space observables](../mathematics/fixed-map/native_critical_jet_induced_symbol_strong_limit.md) | `BGS-TRACE-2034` (proved) |
 | [A coherent native adjacent-clock insertion sector at the critical logarithmic scale](../mathematics/fixed-map/native_critical_log_insertion_adjacent_clock_coherent_sector.md) | Consult proof and full ledger |
 | [Critical modular weak-mark spectral geometry and exact occupancy or Abel transfer estimates](../mathematics/fixed-map/native_critical_modular_mark_spectral_geometry_and_occupancy_abel_transfer.md) | `BGS-TRACE-1342` (proved) |
+| [Boundary real cot and actual rank-one interlacing transport at critical opposite width](../mathematics/fixed-map/native_critical_opposite_gaussian_boundary_rankone_transport.md) | Consult proof and full ledger |
+| [Full ungauged critical opposite-resonance marked cot field by analytic sign-defect cancellation](../mathematics/fixed-map/native_critical_opposite_gaussian_full_cot_field.md) | Consult proof and full ledger |
+| [Actual critical opposite-resonance Gaussian probe: full local marked law and gauge-free meromorphic field](../mathematics/fixed-map/native_critical_opposite_gaussian_marked_field.md) | Consult proof and full ledger |
+| [Rare-strip-strength native critical opposite Gaussian real-cot coupling](../mathematics/fixed-map/native_critical_opposite_gaussian_rare_strip_truncated_transport.md) | Consult proof and full ledger |
+| [Rare-strip-strength native critical opposite Gaussian real-cot coupling](../mathematics/fixed-map/native_critical_opposite_gaussian_rare_strip_truncated_transport_polylog.md) | Consult proof and full ledger |
+| [Actual critical opposite-resonance Gaussian fluctuations: unregularized real cot anchor modulo its true conditional mean](../mathematics/fixed-map/native_critical_opposite_gaussian_real_anchor_fluctuation.md) | Consult proof and full ledger |
+| [Actual physical majority reflection at the original critical opposite spectral width has the full cot generator](../mathematics/fixed-map/native_critical_opposite_physical_majority_generator.md) | Consult proof and full ledger |
 | [Exact hard pairing cross transitions are microlocalized at the actual full diagonal](../mathematics/fixed-map/native_critical_pairing_cross_full_diagonal_localization.md) | `BGS-TRACE-1275` (proved) |
 | [Exact monitored critical pairing sectors at native Heisenberg clocks](../mathematics/fixed-map/native_critical_pairing_hard_chord_monitors_exact_trace.md) | `BGS-TRACE-1271` (proved) |
 | [The actual critical Planck covariance: linearly many splitting directions in every cluster, and nonlinear exponential anti-collapse](../mathematics/fixed-map/native_critical_planck_rank_linear_splitting_and_nonlinear_cluster_crowding.md) | Consult proof and full ledger |
@@ -3710,6 +3717,8 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [BGS-TRACE-2772: Common-power covariance cone, Mellin-zero obstruction and a realizable hyperuniform example](../mathematics/fixed-map/registration_trace_2772.md) | `BGS-TRACE-2772` (proved) |
 | [BGS-TRACE-2773: Unconditional literal paired anti-root pulse normal form and closing-swap comparison](../mathematics/fixed-map/registration_trace_2773.md) | `BGS-TRACE-2773` (proved) |
 | [BGS-TRACE-2774: Literal anti-root normalized raw trace extinction from structural translation disjointness](../mathematics/fixed-map/registration_trace_2774.md) | `BGS-TRACE-2774` (proved) |
+| [BGS-TRACE-2780: Critical native opposite-strip Gaussian cot coupling at the truncated rare-event scale](../mathematics/fixed-map/registration_trace_2780.md) | `BGS-TRACE-2780` (proved) |
+| [BGS-TRACE-2781: Full cot generator of the root-centered physical majority reflection at the original critical aperture width](../mathematics/fixed-map/registration_trace_2781.md) | `BGS-TRACE-2781` (proved) |
 | [Finite-jet interpolation at the literal map: all prescribed short trace data can survive](../mathematics/fixed-map/relative_primitive_actions_preserve_native_jets_20261211.md) | `BGS-TRACE-493` (proved) |
 | [A fixed-age replica obstruction for deterministic circular Dyson heat: extensive Fisher information survives a common uniform rotation](../mathematics/fixed-map/replica_transport_excludes_fixed_age_fisher_saturation.md) | Consult proof and full ledger |
 | [Residual-125 packets and uniform second-order splitting](../mathematics/fixed-map/residual125_uniform_splitting.md) | Consult proof and full ledger |

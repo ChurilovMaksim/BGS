@@ -280,6 +280,12 @@ REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
     'verify_dirac_20270101_next2_native_triangle_orientation_affine_projector',
     'verify_dirac_20270101_next2_triangle_orientation_independent',
     'verify_dirac_20270101_next2_exact_source_binding',
+    'verify_dirac_20270102_opposite_critical_marked_independent',
+    'verify_dirac_20270102_opposite_centered_real_anchor',
+    'verify_dirac_20270102_opposite_rare_strip',
+    'verify_dirac_20270102_opposite_physical_majority',
+    'verify_dirac_20270102_opposite_marked_field',
+    'verify_dirac_20270102_opposite_source_binding',
 
     'verify_dirac_20270101_next_matrix_scattering_and_haar_compact_obstruction',
     'verify_dirac_20270101_next_matrix_echo_clock_and_stationary_rank',

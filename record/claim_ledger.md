@@ -1,5 +1,11 @@
 # Claim ledger
 
+## 2027-01-02: critical native cot transport and physical majority response
+
+**BGS-TRACE-2780 (proved at stated scope):** [Critical native opposite-strip Gaussian cot coupling at the truncated rare-event scale](../mathematics/fixed-map/registration_trace_2780.md). Root-centered actual critical covariance, original inverse-iterated-log width: one coupling controls the truncated first moment for each deterministic real offset, uniformly up to the stated growing window. No supremum across poles in one realization, no unrestricted local first moment, and no ambient independence of the structured probe. Fixed-offset and selected-strip antecedents are explicitly credited.
+
+**BGS-TRACE-2781 (proved at stated scope):** [Full cot generator of the root-centered physical majority reflection at the original critical aperture width](../mathematics/fixed-map/registration_trace_2781.md). Actual aperture projection onto the complement of the sampled eigenlabel gives the first-order full cot generator for aligned positive ratio products at root-centered population. This evaluates the comparison identity, not its numerical vanishing. No selected-label population extension, stationarity, Heisenberg cancellation, Half, or weak Sine limit asserted.
+
 ## 2027-01-02: independently reviewed literal paired anti-root trace extinction
 
 **BGS-TRACE-2773 (proved at stated scope):** [Unconditional literal paired anti-root pulse normal form and closing-swap comparison](../mathematics/fixed-map/registration_trace_2773.md). True opposite-fibre paired holonomy pulse product with retained endpoint decks and exact swap trace; any fixed compact proportional band, sufficiently long logarithmic separation and polynomial label radius. Reconstructed unconditional comparison only; original four-leg gap premise G and its conditional estimates are not established.
