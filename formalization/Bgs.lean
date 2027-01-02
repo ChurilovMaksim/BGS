@@ -1873,3 +1873,12 @@ import Bgs.VariableLabelHookFinite
 import Bgs.OpenFlightColorFinite
 import Bgs.ReturnFreePackingFinite
 import Bgs.RankRectangleFinite
+import Bgs.BoundedSchurNormalizerBottFinite
+import Bgs.SelfDualNormalizerRankFluxFinite
+import Bgs.SinglePortFullFormFactorFinite
+import Bgs.MovingFirstArrivalConeFinite
+import Bgs.CyclicBeadDrift
+import Bgs.PhaseDifferenceSubfractionFrame
+import Bgs.PortEchoFinite
+import Bgs.SingleClockConstants
+import Bgs.FermiProfileFinite
