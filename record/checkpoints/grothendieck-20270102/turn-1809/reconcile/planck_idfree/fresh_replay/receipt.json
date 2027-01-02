@@ -1,0 +1,114 @@
+[
+  {
+    "script": "planck_idfree/raw/packet-1627/wick/verify_w6_first_entry_wiener.py",
+    "sha256": "e676d57e0a055eac761bf5c97674a7d4131ffaadfbdafd139d7e010b9b7d68e1",
+    "normal": {
+      "returncode": 0,
+      "sha256": "197d04c52b132cc1c9e065e6ef35662eb77bcf4aae00b49bb29ae35a82701d5b",
+      "stdout": "{\"adverse_matrix_telescope\": 180, \"adverse_noninvariant_character\": 171, \"checks\": 1141, \"max_error\": 2.9103830456733704e-11}\n",
+      "stderr": ""
+    },
+    "OO": {
+      "returncode": 0,
+      "sha256": "197d04c52b132cc1c9e065e6ef35662eb77bcf4aae00b49bb29ae35a82701d5b",
+      "stdout": "{\"adverse_matrix_telescope\": 180, \"adverse_noninvariant_character\": 171, \"checks\": 1141, \"max_error\": 2.9103830456733704e-11}\n",
+      "stderr": ""
+    }
+  },
+  {
+    "script": "planck_idfree/raw/packet-1750/half/result/verify_Planck_terminal_overlap.py",
+    "sha256": "6358919a79f2ef8c69ff319ee17c0e327cafd00f9497a5f434a918d916321dc4",
+    "normal": {
+      "returncode": 0,
+      "sha256": "5f209574060be455d98e78928e447686c2e932893ea36748abad313e507654ca",
+      "stdout": "{\n  \"dyad_det_checks\": 500,\n  \"max_det_error\": 1.6653345369377348e-16,\n  \"overlap_checks\": 12,\n  \"max_scaled_overlap_error\": 2.203607207210467e-16,\n  \"max_odd_parity_error\": 2.7974123455122054e-17,\n  \"near\": [\n    {\n      \"n\": 41,\n      \"scaled_distance\": 0.7615773105863908,\n      \"phase\": -0.07389908263684197,\n      \"residual\": 0.0003860087405173074\n    },\n    {\n      \"n\": 41,\n      \"scaled_distance\": 2.1540659228538015,\n      \"phase\": -2.532615356635293,\n      \"residual\": 0.17095540045108315\n ",
+      "stderr": ""
+    },
+    "OO": {
+      "returncode": 0,
+      "sha256": "5f209574060be455d98e78928e447686c2e932893ea36748abad313e507654ca",
+      "stdout": "{\n  \"dyad_det_checks\": 500,\n  \"max_det_error\": 1.6653345369377348e-16,\n  \"overlap_checks\": 12,\n  \"max_scaled_overlap_error\": 2.203607207210467e-16,\n  \"max_odd_parity_error\": 2.7974123455122054e-17,\n  \"near\": [\n    {\n      \"n\": 41,\n      \"scaled_distance\": 0.7615773105863908,\n      \"phase\": -0.07389908263684197,\n      \"residual\": 0.0003860087405173074\n    },\n    {\n      \"n\": 41,\n      \"scaled_distance\": 2.1540659228538015,\n      \"phase\": -2.532615356635293,\n      \"residual\": 0.17095540045108315\n ",
+      "stderr": ""
+    }
+  },
+  {
+    "script": "planck_idfree/raw/packet-1750/wick/verify_terminal_uncorrected_halo.py",
+    "sha256": "0a71e3cd0abc6082c97b558bef751c9ce2a4307e1e0ec85a17c2bccff54a2ccb",
+    "normal": {
+      "returncode": 0,
+      "sha256": "a6eeca52ff4b9d3603618f82e29911bee213936c17a9204500d54f0523d2f3e2",
+      "stdout": "{\"counts\": {\"gaussian\": 45, \"halo\": 9, \"spectral\": 36}, \"max_errors\": {\"gaussian\": 1.0, \"halo\": 1.53858390871901e-08, \"spectral\": 1.4150845357559552e-13}}\n",
+      "stderr": ""
+    },
+    "OO": {
+      "returncode": 0,
+      "sha256": "a6eeca52ff4b9d3603618f82e29911bee213936c17a9204500d54f0523d2f3e2",
+      "stdout": "{\"counts\": {\"gaussian\": 45, \"halo\": 9, \"spectral\": 36}, \"max_errors\": {\"gaussian\": 1.0, \"halo\": 1.53858390871901e-08, \"spectral\": 1.4150845357559552e-13}}\n",
+      "stderr": ""
+    }
+  },
+  {
+    "script": "planck_idfree/raw/packet-1758/general/verify_Planck_geometric_orbit_baseline.py",
+    "sha256": "21719cac4748baff4b95773f49e593f8dad2d004c3bf1300734113f1b4befc4b",
+    "normal": {
+      "returncode": 0,
+      "sha256": "7dfb8ad8d20be80f269138cdeb9e7df77688aad2e4015f6613c0797340cfc766",
+      "stdout": "{\n  \"checks\": {\n    \"periodic_two_window_trace\": 168,\n    \"cyclic_product_row_TV\": 32,\n    \"imprimitive_rotation_excess\": 5,\n    \"affine_exact_orbit_diagonal\": 5,\n    \"affine_centered_baseline\": 5\n  },\n  \"maxerr\": {\n    \"periodic_two_window_trace\": 1.8318679906315083e-15,\n    \"imprimitive_rotation_excess\": 3.58724037616909e-15\n  },\n  \"affine_uniform_root_group\": [\n    {\n      \"N\": 17,\n      \"m\": 13,\n      \"uncentered_N_times\": 1.7058823529411766,\n      \"baseline_N_times\": 1.7058823529411766,\n   ",
+      "stderr": ""
+    },
+    "OO": {
+      "returncode": 0,
+      "sha256": "7dfb8ad8d20be80f269138cdeb9e7df77688aad2e4015f6613c0797340cfc766",
+      "stdout": "{\n  \"checks\": {\n    \"periodic_two_window_trace\": 168,\n    \"cyclic_product_row_TV\": 32,\n    \"imprimitive_rotation_excess\": 5,\n    \"affine_exact_orbit_diagonal\": 5,\n    \"affine_centered_baseline\": 5\n  },\n  \"maxerr\": {\n    \"periodic_two_window_trace\": 1.8318679906315083e-15,\n    \"imprimitive_rotation_excess\": 3.58724037616909e-15\n  },\n  \"affine_uniform_root_group\": [\n    {\n      \"N\": 17,\n      \"m\": 13,\n      \"uncentered_N_times\": 1.7058823529411766,\n      \"baseline_N_times\": 1.7058823529411766,\n   ",
+      "stderr": ""
+    }
+  },
+  {
+    "script": "planck_idfree/raw/packet-1758/root_planck/verify_geometric_planck_negative_mass.py",
+    "sha256": "d9e71c80ace3b0e0d8f8f9c14a98a098f0ddea3ec0178d8089a88618d13e483c",
+    "normal": {
+      "returncode": 0,
+      "sha256": "4421479f5807382ea6b5365f48ae3a63464549cc5c5fdc7e16487d99723bbf84",
+      "stdout": "{\"counts\": {\"canonical_entry\": 40, \"negative_mass\": 40, \"orbit_Loewner\": 40, \"trace_frame\": 40, \"weighted_gram\": 52164}, \"max_error\": {\"loewner\": 0.0, \"negative\": 0.0, \"weighted\": 0.005286486038}}\n",
+      "stderr": ""
+    },
+    "OO": {
+      "returncode": 0,
+      "sha256": "4421479f5807382ea6b5365f48ae3a63464549cc5c5fdc7e16487d99723bbf84",
+      "stdout": "{\"counts\": {\"canonical_entry\": 40, \"negative_mass\": 40, \"orbit_Loewner\": 40, \"trace_frame\": 40, \"weighted_gram\": 52164}, \"max_error\": {\"loewner\": 0.0, \"negative\": 0.0, \"weighted\": 0.005286486038}}\n",
+      "stderr": ""
+    }
+  },
+  {
+    "script": "planck_idfree/raw/packet-1758/root_planck/verify_planck_weyl_negative_modes.py",
+    "sha256": "ed4ae23f4759d879816fc8a75b7371ba6103c61b161dd92b1955501c611b6cd0",
+    "normal": {
+      "returncode": 0,
+      "sha256": "e210d17e87d391d94fabf7ef706c2be1b98cdc08c57387e605e947b0b21a9b47",
+      "stdout": "{\"counts\": {\"correction_bound\": 4, \"exact_diagonal\": 1484, \"gram\": 1276628, \"negative_interlace\": 4440}, \"max_error\": {\"largest_gram_defect\": 0.043382579552, \"last_defect\": 0.011386130919, \"scaled_defect\": 0.728712378785}}\n",
+      "stderr": ""
+    },
+    "OO": {
+      "returncode": 0,
+      "sha256": "e210d17e87d391d94fabf7ef706c2be1b98cdc08c57387e605e947b0b21a9b47",
+      "stdout": "{\"counts\": {\"correction_bound\": 4, \"exact_diagonal\": 1484, \"gram\": 1276628, \"negative_interlace\": 4440}, \"max_error\": {\"largest_gram_defect\": 0.043382579552, \"last_defect\": 0.011386130919, \"scaled_defect\": 0.728712378785}}\n",
+      "stderr": ""
+    }
+  },
+  {
+    "script": "planck_idfree/raw/packet-1758/wick/verify_planck_operator_trace_ideal.py",
+    "sha256": "92ec41e9a417a1bbf70a45354820721eb4700806d91212ef1a836d119a6d9ad9",
+    "normal": {
+      "returncode": 0,
+      "sha256": "8209187657bf1c89e8e42887914027861f2bf26a81d5cdcd87b8d6d7e6fd3c71",
+      "stdout": "{\"counts\": {\"kernel\": 30, \"phase\": 5, \"trace_norm\": 30}, \"max_values\": {\"kernel\": 9.309503074677274e-17, \"phase\": 3.699554341925874e-36, \"trace_norm\": 1.1938972023081003}}\n",
+      "stderr": ""
+    },
+    "OO": {
+      "returncode": 0,
+      "sha256": "8209187657bf1c89e8e42887914027861f2bf26a81d5cdcd87b8d6d7e6fd3c71",
+      "stdout": "{\"counts\": {\"kernel\": 30, \"phase\": 5, \"trace_norm\": 30}, \"max_values\": {\"kernel\": 9.309503074677274e-17, \"phase\": 3.699554341925874e-36, \"trace_norm\": 1.1938972023081003}}\n",
+      "stderr": ""
+    }
+  }
+]

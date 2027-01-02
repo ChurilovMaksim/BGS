@@ -1,0 +1,2 @@
+# Grothendieck baton, 2027-01-02 18:09 EKB
+Raw authenticated checkpoint. No canonical claim admission or automatic scientific closure. Independent analytic PASS for rank-two source 31839797 (Half, General, Pair, Wick) and cotangent law 2f799d37 (Pair). The geometric comparator admits an explicit spectral law away from identity and a full Gaussian macroscopic rank-two law; true exceptional signed coherent scalar, J2 and full sine remain open. Finite controls and Lean only bounded algebra. ID-free integration map is provisional, contingent on canonical gate and current main.
