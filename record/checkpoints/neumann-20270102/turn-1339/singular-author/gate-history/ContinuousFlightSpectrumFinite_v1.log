@@ -1,0 +1,53 @@
+ContinuousFlightSpectrumFinite.lean:57:113: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  d ≥ 0
+  c ≥ 0
+  c ≥ 1
+  b ≥ 0
+  a ≥ 0
+  a - b ≤ 0
+where
+ a := ↑(tsum xs fun x => (if (!S x) = true then 1 else 0) * w x)
+ b := ↑(tsum xs w)
+ c := ↑(if false = true then 1 else 0) * ↑(w x)
+ d := ↑(w x)
+ContinuousFlightSpectrumFinite.lean:57:113: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  d ≥ 1
+  c ≥ 0
+  b ≥ 0
+  a ≥ 0
+  a - b ≤ 0
+where
+ a := ↑(tsum xs fun x => (if (!S x) = true then 1 else 0) * w x)
+ b := ↑(tsum xs w)
+ c := ↑(w x)
+ d := ↑(if false = true then 1 else 0) * ↑(w x)
+ContinuousFlightSpectrumFinite.lean:57:90: error: This simp argument is unused:
+  Nat.zero_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [cell, h, Bool.not_false, Bool.not_true, reduceIte, Nat.one_mul] at *
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ContinuousFlightSpectrumFinite.lean:61:12: error(lean.unknownIdentifier): Unknown constant `Int.mul_self_nonneg`
+ContinuousFlightSpectrumFinite.lean:60:62: error: unsolved goals
+u v : Int
+⊢ 2 * (u * v) ≤ u ^ 2 + v ^ 2
+'BGS.ContinuousFlightSpectrumFinite.term_mono' depends on axioms: [propext, Quot.sound]
+'BGS.ContinuousFlightSpectrumFinite.term_const_mul' depends on axioms: [propext]
+'BGS.ContinuousFlightSpectrumFinite.threshold_charge' depends on axioms: [propext, Quot.sound]
+'BGS.ContinuousFlightSpectrumFinite.shell_mass' depends on axioms: [propext, Quot.sound]
+'BGS.ContinuousFlightSpectrumFinite.packet_subprob' depends on axioms: [propext, Quot.sound]
+'BGS.ContinuousFlightSpectrumFinite.split_energy' depends on axioms: [sorryAx]
+'BGS.ContinuousFlightSpectrumFinite.left_boundary_amgm' depends on axioms: [sorryAx]
+'BGS.ContinuousFlightSpectrumFinite.squared_tail' depends on axioms: [propext, Quot.sound]
+'BGS.ContinuousFlightSpectrumFinite.symmetric_metric_anchor' does not depend on any axioms
+'BGS.ContinuousFlightSpectrumFinite.finite_rank_capture_mono' depends on axioms: [propext, Quot.sound]
+'BGS.ContinuousFlightSpectrumFinite.complex_interpolation_target' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BGS.ContinuousFlightSpectrumFinite.exact_threshold_not_total_energy' does not depend on any axioms
+'BGS.ContinuousFlightSpectrumFinite.noninteger_order_via_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
