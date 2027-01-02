@@ -1,0 +1,12 @@
+groth-20270102/root_occupancy/AbundantOccupationFinite.lean:13:94: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  b - c ≥ 0
+  a - b ≥ 0
+where
+ a := Int.ofNat q
+ b := x
+ c := Int.ofNat (q + 1)
+'productDeficit' depends on axioms: [propext, Quot.sound]
+'occupancyPatch' depends on axioms: [propext, Quot.sound]
+'marginPair' depends on axioms: [propext, Quot.sound]
+'floorPlusMargin' depends on axioms: [sorryAx]
