@@ -1,0 +1,5 @@
+# Original two-calendar evidence and scope
+
+For frozen proofs 1243d214 and 226ed1d8: 156,850 author proof-independent numerical/exact and adverse checks; normal and Python -OO evidence identical. Tested 9,903 genuine lifted periodic torus paths with all of their chronological odd-comb branch and Poisson momenta (d through 8), explicit actual equilibrium expansion at fixed nonzero strength including windows on both sides of each pulse, all four prescribed holonomies and sign margins, asymmetric periodic nonconstant Jacobian tilings, a Hölder invariant density and raw hinge. None is claimed to simulate a gigantic physical quantum matrix.
+
+The 20 strict Lean 4.33.1 kernels cover exact integer finite summation by parts, second hinge difference, endpoint transport, the lifted odd torus quadratic, and numerical margins; physical hard-edge estimates, fixed-time stationary phase and the improper Fourier integral are proved analytically and not fully formalized in Lean. No separate manuscript or PDF; everything is for admission to the unified article. No assertion of the full unmarked J2 or spectral Sine law.

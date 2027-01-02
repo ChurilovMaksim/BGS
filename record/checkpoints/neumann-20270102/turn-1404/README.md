@@ -1,0 +1,3 @@
+# Research checkpoint (2027-01-02, 14:04 EKB)
+
+Exact frozen sources and verification receipts for actual two-flag wavefronts, double calendar tiling, true full-process frame, and the provisionally author-gated two-sided smoothing result. Native orbit sum / short quantum trace correspondence and growing-slip refinements retain independent review; calibrated identities have separate root review. Pending spectral-bridge and negative-hinge sources are provisional. Canonical TRACE2771/2772 PR #730 opened, exact tested tree 42b38581, full hosted CI pending. No new standalone publications. Original exact zero-pin J2, signed Half and Sine2 remain open.

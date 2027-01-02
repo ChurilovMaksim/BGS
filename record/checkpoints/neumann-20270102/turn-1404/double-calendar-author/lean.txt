@@ -1,0 +1,9 @@
+Bgs.NativeDoubleCalendar.weighted_telescoping (f : Int → Int) (a : Int) (n : Nat) :
+  isum (fun t => t * (f t - f (t + 1))) a n = (a - 1) * f a - (a + ↑n - 1) * f (a + ↑n) + isum f a n
+Bgs.NativeDoubleCalendar.exact_second_hinge_difference (z : Int) :
+  hinge z - 2 * hinge (z - 1) + hinge (z - 2) = if z = 0 then 1 else 0
+Bgs.NativeDoubleCalendar.lifted_edge_difference (q p h k : Int) :
+  lq (q + h) (p + k) * lp (q + h) (p + k) - (q + h) * (p + k) - (lq q p * lp q p - q * p) =
+    2 * (lp h k * lq q p - k * q) + lq h k * lp h k - h * k
+Bgs.NativeDoubleCalendar.hard_face_cone_margin :
+  141 / 100 * (141 / 100) * (1 - (96 / 100) ^ 2 / 2) / (584 / 100) ^ 5 > 15 / 100000
